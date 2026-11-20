@@ -23,8 +23,12 @@ targets = [
 # Sites found by discovery and scored by the cloud audit (data/cloud_scores.json) join the same pool.
 cp = os.path.join(ROOT, 'data', 'cloud_scores.json')
 for r in (json.load(open(cp, encoding='utf-8')) if os.path.exists(cp) else []):
-    if r['status'] == 'audited' and r['total'] < 70 and domain(r['website']) not in done_domains:
-        targets.append({'slug': r['slug'], 'name': r['name'], 'website': r['website'], 'total': r['total']})
+    # Borderline rule: the free vision model can score UI a little high (calibration: up to +3.5),
+    # so model-scored sites up to 74 also enter the gate and are flagged "borderline" in the queue.
+    limit = 74 if r.get('reviewer') == 'model' else 70
+    if r['status'] == 'audited' and r['total'] < limit and domain(r['website']) not in done_domains:
+        targets.append({'slug': r['slug'], 'name': r['name'], 'website': r['website'], 'total': r['total'],
+                        'borderline': r['total'] >= 66 and r.get('reviewer') == 'model'})
 targets.sort(key=lambda t: t['total'])
 if len(sys.argv) > 1 and sys.argv[1].strip() not in ('', '0', 'all'):
     targets = targets[: int(sys.argv[1])]

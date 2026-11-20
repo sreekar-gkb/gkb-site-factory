@@ -71,7 +71,7 @@ for t in targets:
         'ui': sc['ui'], 'ux': sc['ux'], 'reviewer': sc.get('reviewer', 'human'), 'reach': r, 'reviews': reviews, 'social': channels,
         'pages': s['pages'], 'words': s['words'], 'photos': s['own_photos'], 'stock_photos': s['stock_photos'],
         'contact': [k for k, v in s['contact'].items() if v], 'model': jd.get('model'), 'model_reason': jd.get('reason'),
-        'passed': not fails, 'fails': fails, 'checked_at': g['checked_at'],
+        'passed': not fails, 'fails': fails, 'checked_at': g['checked_at'], 'borderline': bool(t.get('borderline')),
     })
 
 passed = sorted([r for r in rows if r['passed']], key=lambda r: (r['reach'], r['score']))
@@ -87,13 +87,15 @@ L = [f'**{len(rows)} sites checked** (score under 70, not yet redesigned). **{le
      'Nothing gets built from this run; the build step takes rank 1 when you start it.', '',
      '| # | Business | Website | Score | Reach | Reviews | Social | Pages | Words | Photos |', '|---|---|---|---|---|---|---|---|---|---|']
 for r in passed:
-    L.append(f"| {r['rank']} | {r['name']} | {r['website']} | {r['score']} | {r['reach']} | {r['reviews']} | {len(r['social'])}/4 | {r['pages']} | {r['words']} | {r['photos']} |")
+    flag = ' ⚠ borderline, model-scored' if r.get('borderline') else (' (model-scored)' if r.get('reviewer') == 'model' else '')
+    L.append(f"| {r['rank']} | {r['name']}{flag} | {r['website']} | {r['score']} | {r['reach']} | {r['reviews']} | {len(r['social'])}/4 | {r['pages']} | {r['words']} | {r['photos']} |")
 L += ['', '<details><summary>Rejected sites and why</summary>', '', '| Business | Score | Reason |', '|---|---|---|']
 for r in failed:
     L.append(f"| {r['name']} ({r['website']}) | {r['score']} | {'; '.join(r['fails']).replace('|', '/')} |")
 L += ['', '</details>', '', 'Gate rules: G1 loads and is not parked/placeholder · G2 at least 3 real pages or sections · '
       'G3 at least 300 words of own text · G4 at least 4 real (non-stock) photos showing their work · G5 contact details · '
       'G6 free model (Groq/OpenRouter) confirms a real interior business site with its own content.',
+      'Model-scored sites (found by discovery, reviewer share judged by a free vision model) between 66 and 74 are marked borderline: calibration showed the model can score up to ~3.5 points high, so they are kept in rather than missed. '
       'Reach = 45% Google reviews (log, 300+ full) + 25% SEO subscore + 10% Lighthouse SEO + 20% social channels.']
 open(os.path.join(ROOT, 'out', 'queue.md'), 'w', encoding='utf-8').write('\n'.join(L))
 print(f'{len(passed)} passed, {len(failed)} rejected')
