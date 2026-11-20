@@ -1,0 +1,9 @@
+{
+  "name": "gkb-site-factory",
+  "private": true,
+  "type": "module",
+  "description": "Discover, audit, redesign, verify and deploy interior-design websites",
+  "dependencies": {
+    "playwright": "1.49.1"
+  }
+}

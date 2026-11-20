@@ -1,0 +1,58 @@
+name: Content gate (build the queue)
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: 'How many sites to check (all = every site under 70)'
+        default: 'all'
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: content-gate
+  cancel-in-progress: false
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Pick sites
+        run: python3 gate/targets.py "${{ inputs.limit }}"
+      - name: Crawl (slow, polite)
+        run: node gate/crawl.mjs
+      - name: Model check (free models)
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: node gate/judge.mjs
+      - name: Rank
+        run: python3 gate/rank.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: content-gate-${{ github.run_number }}
+          path: out/
+          retention-days: 30
+      - name: Save queue
+        run: |
+          git config user.name "gkb-site-factory[bot]"
+          git config user.email "sreekar-gkb@users.noreply.github.com"
+          git add data/queue.json
+          git commit -m "Content gate: update queue (run ${{ github.run_number }})" || echo "no change"
+          git push
+      - name: Post queue as an Issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create queue --color 0E8A16 --description "Content-gate queue" 2>/dev/null || true
+          gh issue create --title "Redesign queue: $(date -u +%F) (run ${{ github.run_number }})" --label queue \
+            --body "$(cat out/queue.md)
+
+          Full crawl evidence (per-site JSON + home screenshots): artifact **content-gate-${{ github.run_number }}** on [this run](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }})."

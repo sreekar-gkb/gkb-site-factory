@@ -1,0 +1,28 @@
+"""Pick the sites the content gate should look at.
+
+Rule: audited sites that scored under 70, minus anything already redesigned.
+Writes out/targets.json. Optional argv[1] = max number of sites (for test runs).
+"""
+import json, os, sys
+from urllib.parse import urlparse
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+scores = json.load(open(os.path.join(ROOT, 'data', 'scores.json'), encoding='utf-8'))
+done = json.load(open(os.path.join(ROOT, 'data', 'redesigned.json'), encoding='utf-8'))
+done_domains = {d['domain'].lower().removeprefix('www.') for d in done}
+
+def domain(u):
+    return urlparse(u or '').netloc.lower().removeprefix('www.')
+
+targets = [
+    {'slug': r['slug'], 'name': r['name'], 'website': r['website'], 'total': r['total']}
+    for r in scores
+    if r['status'] == 'audited' and isinstance(r.get('total'), (int, float)) and r['total'] < 70
+    and domain(r['website']) not in done_domains
+]
+targets.sort(key=lambda t: t['total'])
+if len(sys.argv) > 1 and sys.argv[1].strip() not in ('', '0', 'all'):
+    targets = targets[: int(sys.argv[1])]
+os.makedirs(os.path.join(ROOT, 'out'), exist_ok=True)
+json.dump(targets, open(os.path.join(ROOT, 'out', 'targets.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+print(f'{len(targets)} sites to check (score < 70, not yet redesigned; skipped {len(done_domains)} redesigned)')
