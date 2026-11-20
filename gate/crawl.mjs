@@ -115,9 +115,11 @@ for (const [i, t] of targets.entries()) {
         try {
           const r = await page.goto(u, { waitUntil: 'domcontentloaded', timeout: 30000 });
           await page.waitForLoadState('networkidle', { timeout: 6000 }).catch(() => {});
-          if (!r || r.status() >= 400) { out.errors.push(`${u}: HTTP ${r?.status()}`); continue; }
+          if (!r) { out.errors.push(`${u}: no response`); continue; }
           if (host(page.url()) !== host(origin)) continue;
           const d = await inspect(page);
+          // Some builders (SPA routers) answer 404/500 yet render the page; keep it only if real text shows.
+          if (r.status() >= 400 && d.text.split(/\s+/).length < 80) { out.errors.push(`${u}: HTTP ${r.status()}`); continue; }
           out.pages.push({ url: page.url(), ...d, navLinks: undefined, allLinks: undefined });
         } catch (e) { out.errors.push(`${u}: ${e.message.split('\n')[0]}`); }
       }
