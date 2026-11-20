@@ -41,7 +41,11 @@ async function review(slug, list) {
 Score ONE website: ${A.url}
 Context (measured, do not re-score): title "${d.title || ''}"; H1 ${JSON.stringify(d.h1 || [])}; CTA phrases found ${JSON.stringify(d.ctaTexts || [])}; stack ${JSON.stringify(d.stack || [])}.
 The screenshots follow in this order: ${images.map(([l]) => l).join('; ')}.
-Answer ONLY with JSON: {"ui": n, "ux": n, "mob": n, "cta": n, "content": n, "mismatch": bool, "not_interior": bool, "broken": bool, "notes": "one or two factual sentences about what is visible"}`;
+How the 164 Hyderabad studio sites were scored by human reviewers (match this distribution; do not inflate):
+- ui: median 7. 75% of sites got 4-9. Only 4 of 164 got 12 or more, and only 1 got 13. A score of 11+ means clearly top-10% premium work with no visible weaknesses.
+- Typical WordPress/Wix template with stock-looking layout, sliders, generic headings: ui 5-7 even when tidy.
+- Start from the weaknesses you can SEE, then score.
+Answer ONLY with JSON (list weaknesses first): {"weaknesses": ["..."], "ui": n, "ux": n, "mob": n, "cta": n, "content": n, "mismatch": bool, "not_interior": bool, "broken": bool, "notes": "one or two factual sentences about what is visible"}`;
   const content = [{ type: 'text', text }, ...images.map(([, url]) => ({ type: 'image_url', image_url: { url } }))];
   const errs = [];
   for (const model of list) {

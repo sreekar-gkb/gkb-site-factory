@@ -27,13 +27,18 @@ Q = f"""[out:json][timeout:90];
   nwr["name"~"interior|modular kitchen|wardrobe",i]({BBOX});
 );
 out center tags;"""
-req = urllib.request.Request('https://overpass-api.de/api/interpreter',
-                             data=urllib.parse.urlencode({'data': Q}).encode(),
-                             headers={'User-Agent': 'gkb-site-factory/1.0 (research crawler; low volume)'})
-try:
-    data = json.load(urllib.request.urlopen(req, timeout=120))
-except Exception as e:
-    print(f'OSM: request failed ({e}); will try again next run')
+data, errs = None, []
+for endpoint in ('https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter'):
+    req = urllib.request.Request(endpoint, data=urllib.parse.urlencode({'data': Q}).encode(),
+                                 headers={'User-Agent': 'gkb-site-factory/1.0 (low-volume weekly research query)',
+                                          'Accept': 'application/json, */*',
+                                          'Content-Type': 'application/x-www-form-urlencoded'})
+    try:
+        data = json.load(urllib.request.urlopen(req, timeout=120)); break
+    except Exception as e:
+        errs.append(f'{endpoint}: {e}'); time.sleep(10)
+if data is None:
+    print(f'OSM: request failed ({"; ".join(errs)}); will try again next run')
     json.dump([], open(out_path, 'w')); sys.exit(0)
 
 rows = []
