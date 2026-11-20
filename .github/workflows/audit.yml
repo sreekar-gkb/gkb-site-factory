@@ -1,0 +1,72 @@
+name: Audit new sites
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'new = audit discovered sites; calibrate = re-audit original sites to compare scores'
+        type: choice
+        options: [new, calibrate]
+        default: new
+      count_or_slugs:
+        description: 'new: how many sites (default 5). calibrate: comma-separated original slugs'
+        default: '5'
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: audit
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Pick sites
+        run: python3 audit/pick.py "${{ inputs.mode }}" "${{ inputs.count_or_slugs }}"
+      - name: Measure (Playwright + Lighthouse, one site at a time)
+        run: |
+          CHROME=$(node -e "import('playwright').then(p=>console.log(p.chromium.executablePath()))")
+          python3 -c "import json;[print(t['slug'],t['url']) for t in json.load(open('out/audit_targets.json'))]" | while read slug url; do
+            echo "== $slug $url"
+            timeout 600 node audit/collect.mjs "$slug" "$url" < /dev/null || echo "collect failed"
+            timeout 240 npx lighthouse "$url" --chrome-path="$CHROME" --chrome-flags="--headless=new --no-sandbox" \
+              --only-categories=performance,accessibility,best-practices,seo --output=json --output-path="out/audit/$slug/lh.json" \
+              --quiet --max-wait-for-load=45000 < /dev/null || echo "lighthouse failed"
+            sleep 20
+          done
+      - name: Reviewer share (free vision model)
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: node audit/review.mjs $(python3 -c "import json;print(' '.join(t['slug'] for t in json.load(open('out/audit_targets.json'))))")
+      - name: Score
+        run: python3 audit/finalize.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: audit-${{ github.run_number }}
+          path: out/
+          retention-days: 30
+      - name: Save
+        if: inputs.mode == 'new'
+        run: |
+          git config user.name "gkb-site-factory[bot]"
+          git config user.email "sreekar-gkb@users.noreply.github.com"
+          git add data/cloud_scores.json data/discovered.json 2>/dev/null || true
+          git commit -m "Cloud audit run ${{ github.run_number }}" || echo "no change"
+          git pull --rebase && git push
+      - name: Report as an Issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create audit --color FBCA04 --description "Cloud audit" 2>/dev/null || true
+          gh issue create --title "Audit (${{ inputs.mode }}): $(date -u +%F) (run ${{ github.run_number }})" --label audit \
+            --body "$(cat out/audit.md)
+
+          Evidence (screenshots, audit.json, Lighthouse, model review): artifact **audit-${{ github.run_number }}** on [this run](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }})."

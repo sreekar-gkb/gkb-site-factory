@@ -20,6 +20,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 J = lambda *p: json.load(open(os.path.join(ROOT, *p), encoding='utf-8'))
 targets = J('out', 'targets.json')
 scores = {r['slug']: r for r in J('data', 'scores.json')}
+if os.path.exists(os.path.join(ROOT, 'data', 'cloud_scores.json')):
+    scores.update({r['slug']: r for r in J('data', 'cloud_scores.json')})
 biz = {b['maps_url']: b for b in J('data', 'businesses.json')}
 
 def num(x, d=0.0):
@@ -34,6 +36,8 @@ def reach(s):
     lh = (s.get('lighthouse') or {}).get('seo')
     L = (num(lh) if lh is not None else 50) / 100
     channels = [k for k in ('instagram', 'facebook', 'linkedin', 'youtube') if b.get(k)]
+    if not b:  # discovered business: use the social links found on its own website by the cloud audit
+        channels = [k for k in ('instagram', 'facebook', 'linkedin', 'youtube') if k in (s.get('socials') or [])]
     return round(100 * (.45 * R + .25 * S + .10 * L + .20 * len(channels) / 4), 1), int(rv), channels
 
 rows = []
@@ -64,7 +68,7 @@ for t in targets:
     r, reviews, channels = reach(sc)
     rows.append({
         'slug': slug, 'name': sc['name'], 'website': g.get('final_url') or sc['website'], 'score': sc['total'],
-        'ui': sc['ui'], 'ux': sc['ux'], 'reach': r, 'reviews': reviews, 'social': channels,
+        'ui': sc['ui'], 'ux': sc['ux'], 'reviewer': sc.get('reviewer', 'human'), 'reach': r, 'reviews': reviews, 'social': channels,
         'pages': s['pages'], 'words': s['words'], 'photos': s['own_photos'], 'stock_photos': s['stock_photos'],
         'contact': [k for k, v in s['contact'].items() if v], 'model': jd.get('model'), 'model_reason': jd.get('reason'),
         'passed': not fails, 'fails': fails, 'checked_at': g['checked_at'],

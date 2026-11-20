@@ -4,6 +4,8 @@
   "type": "module",
   "description": "Discover, audit, redesign, verify and deploy interior-design websites",
   "dependencies": {
-    "playwright": "1.49.1"
+    "lighthouse": "12.3.0",
+    "playwright": "1.49.1",
+    "sharp": "0.33.5"
   }
 }
