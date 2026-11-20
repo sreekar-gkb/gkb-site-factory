@@ -1,0 +1,88 @@
+{
+ "generated": "2026-11-20",
+ "rule": "score < 70, content gate G1-G6, ranked by lowest Reach then lowest score",
+ "queue": [],
+ "rejected": [
+  {
+   "slug": "087-saroj-interiors",
+   "name": "SAROJ INTERIORS",
+   "website": "https://sarojinteriors.com/",
+   "score": 35.9,
+   "ui": 2,
+   "ux": 3.5,
+   "reach": 42.4,
+   "reviews": 35,
+   "social": [],
+   "pages": 1,
+   "words": 80,
+   "photos": 8,
+   "stock_photos": 0,
+   "contact": [],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Single-page interior design business site with own text and portfolio images",
+   "passed": false,
+   "fails": [
+    "G3 only 80 words of own text",
+    "G5 no contact details"
+   ],
+   "checked_at": "2026-11-20T10:19:36.744Z"
+  },
+  {
+   "slug": "238-century-interio",
+   "name": "Century Interio",
+   "website": "https://centuryinterio.in/",
+   "score": 39.1,
+   "ui": 3,
+   "ux": 4.5,
+   "reach": 47.9,
+   "reviews": 37,
+   "social": [],
+   "pages": 1,
+   "words": 59,
+   "photos": 1,
+   "stock_photos": 0,
+   "contact": [
+    "tel"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Only a single generic builder page with no business details or portfolio",
+   "passed": false,
+   "fails": [
+    "G3 only 59 words of own text",
+    "G4 only 1 real photo(s)",
+    "G6 model: template/placeholder: Only a single generic builder page with no business details or portfolio"
+   ],
+   "checked_at": "2026-11-20T10:20:37.299Z"
+  },
+  {
+   "slug": "159-outline-space-studio",
+   "name": "Outline Space Studio",
+   "website": "https://www.outlinespaces.com/",
+   "score": 43.3,
+   "ui": 2,
+   "ux": 7,
+   "reach": 56.0,
+   "reviews": 49,
+   "social": [
+    "instagram",
+    "facebook"
+   ],
+   "pages": 1,
+   "words": 35,
+   "photos": 1,
+   "stock_photos": 0,
+   "contact": [
+    "whatsapp"
+   ],
+   "model": null,
+   "model_reason": null,
+   "passed": false,
+   "fails": [
+    "G3 only 35 words of own text",
+    "G4 only 1 real photo(s)",
+    "G6 model: ?: "
+   ],
+   "checked_at": "2026-11-20T10:20:55.779Z"
+  }
+ ]
+}
