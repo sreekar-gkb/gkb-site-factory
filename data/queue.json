@@ -1,7 +1,1302 @@
 {
  "generated": "2026-11-20",
  "rule": "score < 70, content gate G1-G6, ranked by lowest Reach then lowest score",
- "queue": [],
+ "queue": [
+  {
+   "slug": "101-nestova-interiors",
+   "name": "Nestova Interiors™",
+   "website": "https://nestovainteriors.com/Default/Pages/default.aspx",
+   "score": 68.8,
+   "ui": 9,
+   "ux": 10.5,
+   "reach": 33.5,
+   "reviews": 2,
+   "social": [
+    "instagram"
+   ],
+   "pages": 7,
+   "words": 1926,
+   "photos": 56,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Multiple pages with specific interior design content and a project gallery",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T11:34:22.604Z",
+   "rank": 1
+  },
+  {
+   "slug": "209-green-oak-interio",
+   "name": "Green Oak Interio",
+   "website": "http://www.greenoakinterio.com/",
+   "score": 47.4,
+   "ui": 5,
+   "ux": 8,
+   "reach": 39.2,
+   "reviews": 4,
+   "social": [
+    "instagram",
+    "facebook"
+   ],
+   "pages": 5,
+   "words": 307,
+   "photos": 54,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Multiple pages with specific interior design info and portfolio images",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T10:27:34.348Z",
+   "rank": 2
+  },
+  {
+   "slug": "118-inspace-projects",
+   "name": "Inspace Projects",
+   "website": "https://www.inspaceprojects.com/",
+   "score": 60.6,
+   "ui": 6,
+   "ux": 13,
+   "reach": 44.1,
+   "reviews": 40,
+   "social": [],
+   "pages": 7,
+   "words": 793,
+   "photos": 51,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "whatsapp"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Multiple pages with interior‑focused content and project galleries",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T10:55:39.797Z",
+   "rank": 3
+  },
+  {
+   "slug": "182-vemanachary-interiors",
+   "name": "Vemanachary Interiors",
+   "website": "https://vemanacharyinteriors.in/",
+   "score": 60.3,
+   "ui": 5,
+   "ux": 8.5,
+   "reach": 46.1,
+   "reviews": 19,
+   "social": [],
+   "pages": 1,
+   "words": 578,
+   "photos": 12,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Single-page real interior design business site with specific content and portfolio images",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T10:52:55.936Z",
+   "rank": 4
+  },
+  {
+   "slug": "069-teki-s-interior-and-contra",
+   "name": "Teki's Interior and Contracts",
+   "website": "https://tekisinteriorscontracts.com/",
+   "score": 66.2,
+   "ui": 7,
+   "ux": 11,
+   "reach": 46.8,
+   "reviews": 29,
+   "social": [],
+   "pages": 1,
+   "words": 485,
+   "photos": 4,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "whatsapp"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "The site presents specific interior design services, brand details, and client testimonials, indicating a real interior business.",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T11:23:23.290Z",
+   "rank": 5
+  },
+  {
+   "slug": "190-sn-space-studio",
+   "name": "SN Space Studio",
+   "website": "https://snspacestudio.com/",
+   "score": 56.9,
+   "ui": 5,
+   "ux": 9.5,
+   "reach": 48.2,
+   "reviews": 20,
+   "social": [
+    "instagram",
+    "youtube"
+   ],
+   "pages": 6,
+   "words": 331,
+   "photos": 54,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "whatsapp",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "The site shows specific interior design services, project listings, and unique business text.",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T10:41:25.127Z",
+   "rank": 6
+  },
+  {
+   "slug": "170-hygge-interiors",
+   "name": "HYGGE INTERIORS",
+   "website": "https://hyggeinteriors.in/",
+   "score": 61.3,
+   "ui": 6,
+   "ux": 12.5,
+   "reach": 48.2,
+   "reviews": 48,
+   "social": [],
+   "pages": 4,
+   "words": 388,
+   "photos": 69,
+   "stock_photos": 4,
+   "contact": [
+    "tel",
+    "email",
+    "whatsapp",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Multiple pages with business-specific interior design info and project portfolio",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T10:59:58.447Z",
+   "rank": 7
+  },
+  {
+   "slug": "060-fbm-interiors",
+   "name": "FBM Interiors",
+   "website": "https://fbminteriors.com/",
+   "score": 66.0,
+   "ui": 7,
+   "ux": 12.0,
+   "reach": 48.2,
+   "reviews": 65,
+   "social": [],
+   "pages": 6,
+   "words": 952,
+   "photos": 80,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "whatsapp",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Multiple pages with specific interior design content and project gallery",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T11:22:17.368Z",
+   "rank": 8
+  },
+  {
+   "slug": "117-dmor-interiors",
+   "name": "Dmor Interiors",
+   "website": "https://www.dmorinteriors.com/",
+   "score": 65.7,
+   "ui": 10,
+   "ux": 11,
+   "reach": 48.8,
+   "reviews": 34,
+   "social": [],
+   "pages": 7,
+   "words": 1071,
+   "photos": 22,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "The site shows specific interior design services, team info, and project portfolio for Dmor Interiors.",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T11:20:56.059Z",
+   "rank": 9
+  },
+  {
+   "slug": "113-sakae-studio-pvt-ltd",
+   "name": "sakae studio pvt ltd",
+   "website": "https://sakae.in/",
+   "score": 61.2,
+   "ui": 6,
+   "ux": 9.5,
+   "reach": 49.4,
+   "reviews": 56,
+   "social": [],
+   "pages": 6,
+   "words": 2124,
+   "photos": 42,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "The site shows specific interior design services, project portfolio, and original business content.",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T10:58:48.507Z",
+   "rank": 10
+  },
+  {
+   "slug": "165-sri-aaradhya-interiors",
+   "name": "SRI AARADHYA INTERIORS",
+   "website": "https://aaradhyainteriors.com/",
+   "score": 58.8,
+   "ui": 5,
+   "ux": 10,
+   "reach": 50.4,
+   "reviews": 24,
+   "social": [],
+   "pages": 7,
+   "words": 1377,
+   "photos": 47,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "The site is a multi‑page interior design business with specific text and project/gallery content.",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T10:46:25.363Z",
+   "rank": 11
+  },
+  {
+   "slug": "085-tanmaya-interiors",
+   "name": "Tanmaya Interiors",
+   "website": "https://www.tanmayainteriors.com/",
+   "score": 56.4,
+   "ui": 4,
+   "ux": 12.5,
+   "reach": 50.5,
+   "reviews": 73,
+   "social": [],
+   "pages": 7,
+   "words": 501,
+   "photos": 34,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Multiple pages with specific interior design services and project gallery",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T10:37:25.453Z",
+   "rank": 12
+  },
+  {
+   "slug": "133-immaculate-interiors",
+   "name": "Immaculate Interiors",
+   "website": "https://immaculateinteriors.in/",
+   "score": 64.0,
+   "ui": 7,
+   "ux": 10,
+   "reach": 50.5,
+   "reviews": 31,
+   "social": [
+    "instagram"
+   ],
+   "pages": 7,
+   "words": 1096,
+   "photos": 29,
+   "stock_photos": 4,
+   "contact": [
+    "tel",
+    "email",
+    "whatsapp",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "The site shows multiple pages with specific interior design and furniture content and project details.",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T11:09:43.209Z",
+   "rank": 13
+  },
+  {
+   "slug": "051-b---b-associates",
+   "name": "B & B Associates",
+   "website": "http://www.bnbassociates.co.in/",
+   "score": 50.9,
+   "ui": 5,
+   "ux": 11.5,
+   "reach": 51.4,
+   "reviews": 31,
+   "social": [
+    "facebook",
+    "youtube"
+   ],
+   "pages": 7,
+   "words": 876,
+   "photos": 33,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Company site with specific interior design content and project references",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T10:30:09.608Z",
+   "rank": 14
+  },
+  {
+   "slug": "075-ishera-groups",
+   "name": "ISHERA GROUPS",
+   "website": "https://ishera.in/",
+   "score": 58.9,
+   "ui": 7,
+   "ux": 10.5,
+   "reach": 53.0,
+   "reviews": 11,
+   "social": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "pages": 7,
+   "words": 1391,
+   "photos": 40,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Multiple pages with specific interior design content and project images indicate a real interior business site",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T10:47:44.267Z",
+   "rank": 15
+  },
+  {
+   "slug": "094-decocraft-kokapet-gypsum-p",
+   "name": "DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad",
+   "website": "https://decocraftinterior.com/",
+   "score": 68.2,
+   "ui": 6,
+   "ux": 7,
+   "reach": 53.9,
+   "reviews": 14,
+   "social": [],
+   "pages": 1,
+   "words": 615,
+   "photos": 35,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "whatsapp",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "The site shows specific interior services, project stats and a gallery, indicating a real interior business.",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T11:31:19.840Z",
+   "rank": 16
+  },
+  {
+   "slug": "097-eleganzee-interiors",
+   "name": "Eleganzee Interiors",
+   "website": "https://eleganzeeinteriors.com/",
+   "score": 67.1,
+   "ui": 6,
+   "ux": 10,
+   "reach": 54.1,
+   "reviews": 54,
+   "social": [],
+   "pages": 7,
+   "words": 1522,
+   "photos": 31,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "The site presents a genuine interior design business with specific service pages and client/project images.",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T11:25:20.642Z",
+   "rank": 17
+  },
+  {
+   "slug": "247-the-zencraft-interiors",
+   "name": "The Zencraft Interiors",
+   "website": "https://www.thezencraftinteriors.com/",
+   "score": 68.6,
+   "ui": 8,
+   "ux": 14,
+   "reach": 54.7,
+   "reviews": 34,
+   "social": [],
+   "pages": 7,
+   "words": 1181,
+   "photos": 70,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Multiple pages with specific interior design projects and portfolio",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T11:33:07.596Z",
+   "rank": 18
+  },
+  {
+   "slug": "124-na-interior-studio-llp",
+   "name": "NA Interior Studio LLP",
+   "website": "https://www.nainteriorstudio.in/",
+   "score": 69.8,
+   "ui": 11,
+   "ux": 11,
+   "reach": 54.7,
+   "reviews": 34,
+   "social": [],
+   "pages": 7,
+   "words": 2079,
+   "photos": 36,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "whatsapp"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "The site is a multi‑page interior design studio with specific business text and a portfolio of projects.",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T11:40:27.501Z",
+   "rank": 19
+  },
+  {
+   "slug": "11-pristine-interno",
+   "name": "Pristine Interno",
+   "website": "https://pristineinterno.com/",
+   "score": 61.0,
+   "ui": 8,
+   "ux": 8.5,
+   "reach": 55.9,
+   "reviews": 21,
+   "social": [
+    "instagram",
+    "facebook",
+    "linkedin"
+   ],
+   "pages": 2,
+   "words": 1344,
+   "photos": 21,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "The site shows specific interior design content, portfolio images and business-specific text.",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T10:58:23.861Z",
+   "rank": 20
+  },
+  {
+   "slug": "063-viviktha-interiors",
+   "name": "Viviktha Interiors",
+   "website": "https://vivikthainteriors.com/",
+   "score": 61.9,
+   "ui": 7,
+   "ux": 7,
+   "reach": 56.7,
+   "reviews": 13,
+   "social": [
+    "instagram",
+    "youtube"
+   ],
+   "pages": 1,
+   "words": 504,
+   "photos": 22,
+   "stock_photos": 0,
+   "contact": [
+    "tel"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Business interior design site with specific content and portfolio",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T11:02:54.611Z",
+   "rank": 21
+  },
+  {
+   "slug": "073-kaarigari-interiors",
+   "name": "Kaarigari interiors",
+   "website": "https://kaarigariinteriors.in/",
+   "score": 62.5,
+   "ui": 8,
+   "ux": 10.5,
+   "reach": 57.5,
+   "reviews": 18,
+   "social": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "pages": 7,
+   "words": 1579,
+   "photos": 26,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Multiple pages with specific interior design content and project portfolio",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T11:03:40.561Z",
+   "rank": 22
+  },
+  {
+   "slug": "129-space-design-studio",
+   "name": "Space Design Studio",
+   "website": "https://spacedesignstudio.co.in/",
+   "score": 63.1,
+   "ui": 5,
+   "ux": 11.5,
+   "reach": 57.6,
+   "reviews": 144,
+   "social": [],
+   "pages": 7,
+   "words": 1561,
+   "photos": 22,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "whatsapp"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Multiple pages with specific interior design content and project listings",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T11:05:41.528Z",
+   "rank": 23
+  },
+  {
+   "slug": "181-tejas-interiors-pvt-ltd",
+   "name": "Tejas Interiors Pvt Ltd",
+   "website": "http://tejasinteriors.com/",
+   "score": 60.5,
+   "ui": 5,
+   "ux": 11.0,
+   "reach": 59.0,
+   "reviews": 176,
+   "social": [],
+   "pages": 7,
+   "words": 702,
+   "photos": 33,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "whatsapp",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "The site has multiple pages, specific interior design content, and a completed projects gallery.",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T10:53:44.278Z",
+   "rank": 24
+  },
+  {
+   "slug": "246-elaan-interiors",
+   "name": "Elaan Interiors",
+   "website": "https://elaan-interior.com/",
+   "score": 60.8,
+   "ui": 5,
+   "ux": 12.5,
+   "reach": 60.0,
+   "reviews": 16,
+   "social": [
+    "instagram",
+    "facebook",
+    "linkedin",
+    "youtube"
+   ],
+   "pages": 7,
+   "words": 2801,
+   "photos": 75,
+   "stock_photos": 2,
+   "contact": [
+    "tel",
+    "email",
+    "whatsapp",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Multiple pages with specific interior design content and portfolio images indicate a real interior design business",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T10:56:46.421Z",
+   "rank": 25
+  },
+  {
+   "slug": "217-urban-sketch-infra",
+   "name": "Urban Sketch Infra",
+   "website": "https://www.urbansketch.in/",
+   "score": 61.5,
+   "ui": 6,
+   "ux": 12,
+   "reach": 60.3,
+   "reviews": 70,
+   "social": [],
+   "pages": 1,
+   "words": 651,
+   "photos": 9,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Specific interior design business with own text and project mentions",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T11:02:41.904Z",
+   "rank": 26
+  },
+  {
+   "slug": "043-home-swarga",
+   "name": "Home Swarga",
+   "website": "https://homeswarga.com/",
+   "score": 55.2,
+   "ui": 5,
+   "ux": 10.0,
+   "reach": 61.0,
+   "reviews": 50,
+   "social": [
+    "instagram",
+    "facebook",
+    "linkedin"
+   ],
+   "pages": 7,
+   "words": 2483,
+   "photos": 59,
+   "stock_photos": 2,
+   "contact": [
+    "tel",
+    "email",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "The site presents a real interior design business with original service descriptions and project-oriented content.",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T10:33:51.062Z",
+   "rank": 27
+  },
+  {
+   "slug": "127-vicky-infra-design-studio",
+   "name": "Vicky Infra Design Studio",
+   "website": "https://vickyinfradesignstudio.com/",
+   "score": 69.8,
+   "ui": 5,
+   "ux": 13,
+   "reach": 62.9,
+   "reviews": 121,
+   "social": [],
+   "pages": 7,
+   "words": 2249,
+   "photos": 42,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "whatsapp",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "The site shows specific interior design services, portfolio images, and business details, indicating a real interior design studio.",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T11:42:19.214Z",
+   "rank": 28
+  },
+  {
+   "slug": "187-homestyles-interiors",
+   "name": "HomeStyles Interiors",
+   "website": "https://www.homestyles.in/",
+   "score": 65.8,
+   "ui": 6.5,
+   "ux": 12.5,
+   "reach": 63.2,
+   "reviews": 48,
+   "social": [],
+   "pages": 1,
+   "words": 318,
+   "photos": 11,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "whatsapp",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "The site presents specific interior design services, location, contact info, and showcases project videos and images.",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T11:22:02.870Z",
+   "rank": 29
+  },
+  {
+   "slug": "049-idesign-interiors-and-deco",
+   "name": "IDesign Interiors and decors",
+   "website": "https://idesign-interior.com/",
+   "score": 54.3,
+   "ui": 6,
+   "ux": 10,
+   "reach": 64.4,
+   "reviews": 37,
+   "social": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "pages": 6,
+   "words": 502,
+   "photos": 21,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Multiple pages with specific interior design services and project mentions",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T10:32:24.250Z",
+   "rank": 30
+  },
+  {
+   "slug": "042-lucky-interiors",
+   "name": "Lucky interiors",
+   "website": "https://www.luckyinteriorshyd.com/",
+   "score": 59.4,
+   "ui": 6,
+   "ux": 9,
+   "reach": 64.5,
+   "reviews": 148,
+   "social": [],
+   "pages": 1,
+   "words": 394,
+   "photos": 13,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Shows specific interior design services, staff, projects and contact info",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T10:51:26.803Z",
+   "rank": 31
+  },
+  {
+   "slug": "17-perfect-spaces",
+   "name": "PERFECT SPACES",
+   "website": "https://perfectspaces.in/",
+   "score": 69.3,
+   "ui": 4,
+   "ux": 12.5,
+   "reach": 64.8,
+   "reviews": 27,
+   "social": [
+    "instagram",
+    "linkedin"
+   ],
+   "pages": 7,
+   "words": 601,
+   "photos": 169,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "whatsapp",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Shows specific interior design services, projects, and contact info",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T11:37:14.956Z",
+   "rank": 32
+  },
+  {
+   "slug": "220-roiretni-interior",
+   "name": "Roiretni Interior",
+   "website": "https://www.roiretni.in/",
+   "score": 60.5,
+   "ui": 7,
+   "ux": 8.5,
+   "reach": 65.2,
+   "reviews": 56,
+   "social": [],
+   "pages": 1,
+   "words": 721,
+   "photos": 9,
+   "stock_photos": 0,
+   "contact": [
+    "email",
+    "whatsapp"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "The site presents specific interior design services, team info, and project listings.",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T10:55:16.012Z",
+   "rank": 33
+  },
+  {
+   "slug": "15-vamshi-interiors",
+   "name": "Vamshi interiors",
+   "website": "https://www.vamshiinteriors.com/",
+   "score": 59.1,
+   "ui": 5,
+   "ux": 12,
+   "reach": 66.4,
+   "reviews": 82,
+   "social": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "pages": 7,
+   "words": 1008,
+   "photos": 79,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "whatsapp",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Multiple pages with specific interior design text and a gallery showing projects",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T10:50:12.385Z",
+   "rank": 34
+  },
+  {
+   "slug": "091-my-house-interiors--renova",
+   "name": "My House Interiors, Renovations & Constructions",
+   "website": "https://myhousehyd.com/",
+   "score": 49.7,
+   "ui": 6,
+   "ux": 7.5,
+   "reach": 67.9,
+   "reviews": 89,
+   "social": [
+    "instagram",
+    "linkedin"
+   ],
+   "pages": 7,
+   "words": 487,
+   "photos": 31,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Multiple pages with specific interior/renovation content and a project gallery",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T10:28:56.956Z",
+   "rank": 35
+  },
+  {
+   "slug": "146-studio-patron",
+   "name": "STUDIO PATRON",
+   "website": "https://www.studiopatron.in/",
+   "score": 67.9,
+   "ui": 5,
+   "ux": 10.5,
+   "reach": 68.1,
+   "reviews": 47,
+   "social": [
+    "instagram"
+   ],
+   "pages": 7,
+   "words": 2190,
+   "photos": 71,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "whatsapp",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Multiple pages with specific interior design content and project/gallery images",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T11:28:26.568Z",
+   "rank": 36
+  },
+  {
+   "slug": "232-discounted-interior",
+   "name": "Discounted interior",
+   "website": "https://discountedinterior.in/",
+   "score": 64.0,
+   "ui": 6,
+   "ux": 11.8,
+   "reach": 69.1,
+   "reviews": 141,
+   "social": [
+    "instagram",
+    "youtube"
+   ],
+   "pages": 1,
+   "words": 501,
+   "photos": 20,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "The site shows specific interior design services, projects, and client testimonials",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T11:10:51.334Z",
+   "rank": 37
+  },
+  {
+   "slug": "155-one-space-design-studio",
+   "name": "One Space Design Studio",
+   "website": "https://onespaceinteriorsstudio.com/",
+   "score": 63.4,
+   "ui": 5,
+   "ux": 9.5,
+   "reach": 70.6,
+   "reviews": 22,
+   "social": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "pages": 1,
+   "words": 353,
+   "photos": 15,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "whatsapp"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "The site presents a genuine interior design business with original text, service pages, and a gallery of projects.",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T11:09:02.452Z",
+   "rank": 38
+  },
+  {
+   "slug": "072-rainbow-home-renovation",
+   "name": "Rainbow Home Renovation",
+   "website": "https://www.rainbowhomerenovation.com/",
+   "score": 56.8,
+   "ui": 4,
+   "ux": 6.5,
+   "reach": 71.2,
+   "reviews": 131,
+   "social": [
+    "instagram",
+    "youtube"
+   ],
+   "pages": 7,
+   "words": 2103,
+   "photos": 109,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Multi‑page site with specific service text and project images indicating a real interior renovation business",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T10:39:53.299Z",
+   "rank": 39
+  },
+  {
+   "slug": "047-dev-interiors",
+   "name": "Dev Interiors",
+   "website": "https://www.devinteriors.in/",
+   "score": 65.2,
+   "ui": 5,
+   "ux": 11.5,
+   "reach": 71.6,
+   "reviews": 35,
+   "social": [
+    "instagram",
+    "facebook"
+   ],
+   "pages": 7,
+   "words": 6215,
+   "photos": 41,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "whatsapp",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Specific interior design business with multiple pages and project images",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T11:18:23.738Z",
+   "rank": 40
+  },
+  {
+   "slug": "128-golden-star-interio",
+   "name": "Golden Star Interio",
+   "website": "https://www.goldenstarinterio.in/",
+   "score": 67.7,
+   "ui": 6,
+   "ux": 13,
+   "reach": 74.2,
+   "reviews": 93,
+   "social": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "pages": 7,
+   "words": 2703,
+   "photos": 27,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "whatsapp"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Multiple pages with specific interior design content and project images indicate a real interior design business site",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T11:26:43.402Z",
+   "rank": 41
+  },
+  {
+   "slug": "184-luxus-india-pvt--ltd",
+   "name": "Luxus India Pvt. Ltd.",
+   "website": "https://luxus-india.com/",
+   "score": 65.1,
+   "ui": 7,
+   "ux": 12.5,
+   "reach": 78.6,
+   "reviews": 55,
+   "social": [
+    "instagram",
+    "facebook",
+    "linkedin",
+    "youtube"
+   ],
+   "pages": 7,
+   "words": 2560,
+   "photos": 86,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "The site is a multi‑page corporate site for an interior design business with specific text and project‑related images.",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T11:16:52.786Z",
+   "rank": 42
+  },
+  {
+   "slug": "38-cutting-edge-design-studio",
+   "name": "CUTTING EDGE DESIGN STUDIO",
+   "website": "https://cuttingedgeds.com/",
+   "score": 68.0,
+   "ui": 6,
+   "ux": 10,
+   "reach": 82.0,
+   "reviews": 51,
+   "social": [
+    "instagram",
+    "facebook",
+    "linkedin",
+    "youtube"
+   ],
+   "pages": 5,
+   "words": 656,
+   "photos": 41,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "The site has multiple pages, specific interior design content, and a projects portfolio.",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T11:30:19.877Z",
+   "rank": 43
+  },
+  {
+   "slug": "244-decore-designz-interior-de",
+   "name": "Decore Designz Interior Designer Studio",
+   "website": "https://decoredesignz.com/",
+   "score": 65.0,
+   "ui": 5,
+   "ux": 10.5,
+   "reach": 83.9,
+   "reviews": 137,
+   "social": [
+    "instagram",
+    "facebook",
+    "linkedin",
+    "youtube"
+   ],
+   "pages": 7,
+   "words": 9932,
+   "photos": 53,
+   "stock_photos": 8,
+   "contact": [
+    "tel",
+    "email",
+    "whatsapp"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Multiple pages with specific interior design content and project portfolio",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T11:14:44.660Z",
+   "rank": 44
+  },
+  {
+   "slug": "27-soudha-group--architecture-l",
+   "name": "SOUDHA GROUP. Architecture l Interiors l Construction",
+   "website": "https://soudhagroup.com/",
+   "score": 63.1,
+   "ui": 11,
+   "ux": 7.5,
+   "reach": 87.9,
+   "reviews": 135,
+   "social": [
+    "instagram",
+    "facebook",
+    "linkedin",
+    "youtube"
+   ],
+   "pages": 3,
+   "words": 1791,
+   "photos": 18,
+   "stock_photos": 4,
+   "contact": [
+    "tel",
+    "email",
+    "whatsapp"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "The site presents specific company info, services, and portfolio images indicating a real interior/architecture business.",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T11:07:26.932Z",
+   "rank": 45
+  },
+  {
+   "slug": "20-aadya-interiors-and-infrastr",
+   "name": "AADYA Interiors and Infrastructure",
+   "website": "https://www.aadyainteriors.com/",
+   "score": 64.2,
+   "ui": 8,
+   "ux": 10,
+   "reach": 88.6,
+   "reviews": 441,
+   "social": [
+    "instagram",
+    "facebook",
+    "linkedin",
+    "youtube"
+   ],
+   "pages": 7,
+   "words": 4381,
+   "photos": 58,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "whatsapp"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Multiple pages with specific interior design content and project references",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-11-20T11:12:29.009Z",
+   "rank": 46
+  }
+ ],
  "rejected": [
   {
    "slug": "087-saroj-interiors",
@@ -13,19 +1308,18 @@
    "reach": 42.4,
    "reviews": 35,
    "social": [],
-   "pages": 1,
-   "words": 80,
-   "photos": 8,
+   "pages": 2,
+   "words": 322,
+   "photos": 15,
    "stock_photos": 0,
    "contact": [],
    "model": "openai/gpt-oss-120b",
-   "model_reason": "Single-page interior design business site with own text and portfolio images",
+   "model_reason": "Shows specific interior design business info and portfolio",
    "passed": false,
    "fails": [
-    "G3 only 80 words of own text",
     "G5 no contact details"
    ],
-   "checked_at": "2026-11-20T10:19:36.744Z"
+   "checked_at": "2026-11-20T10:24:59.521Z"
   },
   {
    "slug": "238-century-interio",
@@ -45,14 +1339,14 @@
     "tel"
    ],
    "model": "openai/gpt-oss-120b",
-   "model_reason": "Only a single generic builder page with no business details or portfolio",
+   "model_reason": "Only one generic page with minimal unique text and no interior-specific content",
    "passed": false,
    "fails": [
     "G3 only 59 words of own text",
     "G4 only 1 real photo(s)",
-    "G6 model: template/placeholder: Only a single generic builder page with no business details or portfolio"
+    "G6 model: template/placeholder: Only one generic page with minimal unique text and no interior-specific content"
    ],
-   "checked_at": "2026-11-20T10:20:37.299Z"
+   "checked_at": "2026-11-20T10:26:17.335Z"
   },
   {
    "slug": "159-outline-space-studio",
@@ -82,7 +1376,1055 @@
     "G4 only 1 real photo(s)",
     "G6 model: ?: "
    ],
-   "checked_at": "2026-11-20T10:20:55.779Z"
+   "checked_at": "2026-11-20T10:26:34.769Z"
+  },
+  {
+   "slug": "228-das-interior-designer---be",
+   "name": "DAS Interior Designer - Best carpenter Modular Kitchen Interior Designer in Hyderabad Cupboard Carpenter near me Hyderabad",
+   "website": "https://dasinteriordesignerinhyderabad.blogspot.com/",
+   "score": 48.8,
+   "ui": 2,
+   "ux": 4.5,
+   "reach": 64.9,
+   "reviews": 154,
+   "social": [],
+   "pages": 3,
+   "words": 546,
+   "photos": 2,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Business info present but no portfolio or project listings",
+   "passed": false,
+   "fails": [
+    "G4 only 2 real photo(s)"
+   ],
+   "checked_at": "2026-11-20T10:28:30.024Z"
+  },
+  {
+   "slug": "10-imagino-interiors--home-inte",
+   "name": "Imagino Interiors -Home Interiors Design and Decor",
+   "website": "https://www.imaginointeriors.com/",
+   "score": 51.3,
+   "ui": 6,
+   "ux": 6.0,
+   "reach": 51.7,
+   "reviews": 23,
+   "social": [],
+   "pages": 1,
+   "words": 158,
+   "photos": 9,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "The site shows specific interior design services, portfolio items, and business contact info.",
+   "passed": false,
+   "fails": [
+    "G3 only 158 words of own text"
+   ],
+   "checked_at": "2026-11-20T10:31:31.997Z"
+  },
+  {
+   "slug": "189-studio-one-architects",
+   "name": "Studio One Architects",
+   "website": "https://www.studioonearchitectshyd.com/",
+   "score": 52.2,
+   "ui": 6,
+   "ux": 8.5,
+   "reach": 62.1,
+   "reviews": 89,
+   "social": [],
+   "pages": 1,
+   "words": 31,
+   "photos": 1,
+   "stock_photos": 0,
+   "contact": [],
+   "model": null,
+   "model_reason": null,
+   "passed": false,
+   "fails": [
+    "G3 only 31 words of own text",
+    "G4 only 1 real photo(s)",
+    "G5 no contact details",
+    "G6 model: ?: "
+   ],
+   "checked_at": "2026-11-20T10:31:52.508Z"
+  },
+  {
+   "slug": "229-trikuta-design-house---lux",
+   "name": "Trikuta Design House - Luxury Interiors",
+   "website": "https://trikutadesignhouse.com/",
+   "score": 52.5,
+   "ui": 8,
+   "ux": 7.5,
+   "reach": 49.7,
+   "reviews": 31,
+   "social": [
+    "instagram"
+   ],
+   "pages": 1,
+   "words": 228,
+   "photos": 13,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Site shows specific interior design business info and portfolio section",
+   "passed": false,
+   "fails": [
+    "G3 only 228 words of own text"
+   ],
+   "checked_at": "2026-11-20T10:32:09.941Z"
+  },
+  {
+   "slug": "172-shaik-architects",
+   "name": "SHAIK ARCHITECTS",
+   "website": "https://www.shaikarchitects.com/",
+   "score": 55.8,
+   "ui": 6,
+   "ux": 9.5,
+   "reach": 71.5,
+   "reviews": 239,
+   "social": [
+    "instagram",
+    "facebook",
+    "linkedin"
+   ],
+   "pages": 7,
+   "words": 2560,
+   "photos": 28,
+   "stock_photos": 39,
+   "contact": [
+    "tel",
+    "email",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Multiple pages with specific firm info but no clear project portfolio",
+   "passed": false,
+   "fails": [
+    "G4 no project work visible"
+   ],
+   "checked_at": "2026-11-20T10:35:49.260Z"
+  },
+  {
+   "slug": "147-end-variant-interior-and-h",
+   "name": "End Variant Interior and Home Decor Services",
+   "website": "https://endvariant.com/",
+   "score": 55.9,
+   "ui": 6,
+   "ux": 6.5,
+   "reach": 55.8,
+   "reviews": 59,
+   "social": [
+    "instagram"
+   ],
+   "pages": 1,
+   "words": 456,
+   "photos": 3,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Contains specific interior design info, portfolio and contact details",
+   "passed": false,
+   "fails": [
+    "G4 only 3 real photo(s)"
+   ],
+   "checked_at": "2026-11-20T10:37:03.013Z"
+  },
+  {
+   "slug": "080-nestsync",
+   "name": "NestSync",
+   "website": "https://nestsync.in/",
+   "score": 56.5,
+   "ui": 4,
+   "ux": 10.5,
+   "reach": 53.2,
+   "reviews": 18,
+   "social": [
+    "instagram",
+    "youtube"
+   ],
+   "pages": 7,
+   "words": 1188,
+   "photos": 29,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Multiple pages with specific interior design content and portfolio",
+   "passed": false,
+   "fails": [
+    "G1 placeholder (lorem ipsum) text"
+   ],
+   "checked_at": "2026-11-20T10:38:37.974Z"
+  },
+  {
+   "slug": "175-sahani-design-studio",
+   "name": "Sahani design studio",
+   "website": "https://sahanidesignstudio.com/",
+   "score": 57.5,
+   "ui": 5,
+   "ux": 11.5,
+   "reach": 49.3,
+   "reviews": 40,
+   "social": [],
+   "pages": 5,
+   "words": 563,
+   "photos": 34,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "The site shows specific interior design services, team info, and project portfolio",
+   "passed": false,
+   "fails": [
+    "G1 placeholder (lorem ipsum) text"
+   ],
+   "checked_at": "2026-11-20T10:42:39.744Z"
+  },
+  {
+   "slug": "121-aamir---hameeda",
+   "name": "Aamir & Hameeda",
+   "website": "https://www.aandh.co.in/",
+   "score": 57.9,
+   "ui": 6,
+   "ux": 9.5,
+   "reach": 70.5,
+   "reviews": 152,
+   "social": [
+    "instagram",
+    "facebook"
+   ],
+   "pages": 1,
+   "words": 30,
+   "photos": 1,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email"
+   ],
+   "model": null,
+   "model_reason": null,
+   "passed": false,
+   "fails": [
+    "G2 only 0 real page(s), 1 section(s)",
+    "G3 only 30 words of own text",
+    "G4 only 1 real photo(s)",
+    "G6 model: ?: "
+   ],
+   "checked_at": "2026-11-20T10:43:36.963Z"
+  },
+  {
+   "slug": "178-awesome-interiors---constr",
+   "name": "Awesome Interiors & Construction",
+   "website": "https://awesomeinteriors.co.in/#",
+   "score": 58.3,
+   "ui": 7,
+   "ux": 9.0,
+   "reach": 62.3,
+   "reviews": 43,
+   "social": [
+    "instagram",
+    "linkedin"
+   ],
+   "pages": 5,
+   "words": 474,
+   "photos": 11,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Real interior design firm site with own text but no project portfolio displayed",
+   "passed": false,
+   "fails": [
+    "G4 no project work visible"
+   ],
+   "checked_at": "2026-11-20T10:43:54.088Z"
+  },
+  {
+   "slug": "114-rbn-interiors",
+   "name": "RBN INTERIORS",
+   "website": "https://www.rbninteriors.com/",
+   "score": 58.5,
+   "ui": 5,
+   "ux": 10,
+   "reach": 58.1,
+   "reviews": 124,
+   "social": [
+    "facebook",
+    "linkedin"
+   ],
+   "pages": 7,
+   "words": 994,
+   "photos": 17,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "whatsapp"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Multiple pages with specific interior design content but no clear project portfolio",
+   "passed": false,
+   "fails": [
+    "G4 no project work visible"
+   ],
+   "checked_at": "2026-11-20T10:45:14.683Z"
+  },
+  {
+   "slug": "180-just-designs-interiors---e",
+   "name": "JUST DESIGNS INTERIORS & EXTERIORS",
+   "website": "https://just-design-interiors-1.ueniweb.com/",
+   "score": 58.9,
+   "ui": 4,
+   "ux": 9.5,
+   "reach": 61.3,
+   "reviews": 30,
+   "social": [
+    "instagram"
+   ],
+   "pages": 7,
+   "words": 491,
+   "photos": 10,
+   "stock_photos": 1,
+   "contact": [
+    "tel",
+    "email"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Multiple pages for an interior design firm with specific text but no project portfolio",
+   "passed": false,
+   "fails": [
+    "G4 no project work visible"
+   ],
+   "checked_at": "2026-11-20T10:48:46.387Z"
+  },
+  {
+   "slug": "241-arch-space-interiors",
+   "name": "ARCH SPACE INTERIORS",
+   "website": "http://www.archspaceinteriors.com/",
+   "score": 58.9,
+   "ui": 7,
+   "ux": 7.5,
+   "reach": 25.3,
+   "reviews": 1,
+   "social": [
+    "instagram"
+   ],
+   "pages": 1,
+   "words": 133,
+   "photos": 9,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "The site shows specific interior design services, project listings, and contact info indicating a real business.",
+   "passed": false,
+   "fails": [
+    "G3 only 133 words of own text"
+   ],
+   "checked_at": "2026-11-20T10:49:59.332Z"
+  },
+  {
+   "slug": "26-jagah-designs-pvt-ltd",
+   "name": "Jagah Designs Pvt Ltd",
+   "website": "https://jagahdesigns.com/",
+   "score": 59.8,
+   "ui": 7,
+   "ux": 10,
+   "reach": 89.2,
+   "reviews": 425,
+   "social": [
+    "instagram",
+    "facebook",
+    "linkedin",
+    "youtube"
+   ],
+   "pages": 7,
+   "words": 1129,
+   "photos": 25,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "The site is a multi‑page interior design firm with specific text and a project gallery.",
+   "passed": false,
+   "fails": [
+    "G1 placeholder (lorem ipsum) text"
+   ],
+   "checked_at": "2026-11-20T10:51:44.447Z"
+  },
+  {
+   "slug": "198-vofo-dimensions",
+   "name": "VOFO Dimensions",
+   "website": "https://www.vofodimensions.com/",
+   "score": 60.4,
+   "ui": 5,
+   "ux": 9.5,
+   "reach": 51.6,
+   "reviews": 25,
+   "social": [],
+   "pages": 1,
+   "words": 37,
+   "photos": 2,
+   "stock_photos": 0,
+   "contact": [],
+   "model": null,
+   "model_reason": null,
+   "passed": false,
+   "fails": [
+    "G3 only 37 words of own text",
+    "G4 only 2 real photo(s)",
+    "G5 no contact details",
+    "G6 model: ?: "
+   ],
+   "checked_at": "2026-11-20T10:53:24.886Z"
+  },
+  {
+   "slug": "236-modular-kitchen-and-interi",
+   "name": "Modular kitchen and interior works",
+   "website": "https://modularkitcheninteriorworks.in/",
+   "score": 61.3,
+   "ui": 6.5,
+   "ux": 10.0,
+   "reach": 37.2,
+   "reviews": 18,
+   "social": [],
+   "pages": 6,
+   "words": 1700,
+   "photos": 32,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "whatsapp"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Business site with interior services text but no project portfolio",
+   "passed": false,
+   "fails": [
+    "G4 no project work visible"
+   ],
+   "checked_at": "2026-11-20T11:00:44.890Z"
+  },
+  {
+   "slug": "074-jak-interiors",
+   "name": "Jak Interiors",
+   "website": "https://www.jakinteriors.in/",
+   "score": 61.5,
+   "ui": 6,
+   "ux": 10,
+   "reach": 53.7,
+   "reviews": 37,
+   "social": [],
+   "pages": 1,
+   "words": 124,
+   "photos": 2,
+   "stock_photos": 0,
+   "contact": [
+    "tel"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Business site with interior design focus but no specific project portfolio",
+   "passed": false,
+   "fails": [
+    "G3 only 124 words of own text",
+    "G4 only 2 real photo(s)"
+   ],
+   "checked_at": "2026-11-20T11:02:27.765Z"
+  },
+  {
+   "slug": "083-treefold-interiors---decor",
+   "name": "TreeFold Interiors & Decors",
+   "website": "https://www.dhomedesigners.com/",
+   "score": 62.3,
+   "ui": 5,
+   "ux": 7.5,
+   "reach": 88.4,
+   "reviews": 367,
+   "social": [
+    "instagram",
+    "facebook",
+    "linkedin",
+    "youtube"
+   ],
+   "pages": 2,
+   "words": 1881,
+   "photos": 15,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "whatsapp",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Site shows interior design services with unique text but no clear project portfolio",
+   "passed": false,
+   "fails": [
+    "G4 no project work visible"
+   ],
+   "checked_at": "2026-11-20T11:03:14.662Z"
+  },
+  {
+   "slug": "160-kshetra-interiors",
+   "name": "kshetra Interiors",
+   "website": "https://kshetrainteriors.com/",
+   "score": 62.7,
+   "ui": 7,
+   "ux": 10.0,
+   "reach": 55.6,
+   "reviews": 10,
+   "social": [
+    "instagram",
+    "facebook",
+    "linkedin"
+   ],
+   "pages": 1,
+   "words": 12,
+   "photos": 0,
+   "stock_photos": 0,
+   "contact": [
+    "form"
+   ],
+   "model": null,
+   "model_reason": null,
+   "passed": false,
+   "fails": [
+    "G2 only 0 real page(s), 0 section(s)",
+    "G3 only 12 words of own text",
+    "G4 only 0 real photo(s)",
+    "G6 model: ?: "
+   ],
+   "checked_at": "2026-11-20T11:05:05.868Z"
+  },
+  {
+   "slug": "082-the-nest-interior-hub",
+   "name": "The Nest Interior Hub",
+   "website": "https://thenestinteriorhub.co.in/",
+   "score": 62.9,
+   "ui": 5,
+   "ux": 7,
+   "reach": 57.0,
+   "reviews": 33,
+   "social": [],
+   "pages": 1,
+   "words": 578,
+   "photos": 19,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "whatsapp",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Site describes interior design services but lacks project portfolio",
+   "passed": false,
+   "fails": [
+    "G4 no project work visible"
+   ],
+   "checked_at": "2026-11-20T11:05:20.676Z"
+  },
+  {
+   "slug": "08-best-interior",
+   "name": "best Interior",
+   "website": "https://bestinterior.co.in/",
+   "score": 63.2,
+   "ui": 5,
+   "ux": 7.5,
+   "reach": 72.1,
+   "reviews": 27,
+   "social": [
+    "instagram",
+    "facebook",
+    "linkedin",
+    "youtube"
+   ],
+   "pages": 4,
+   "words": 610,
+   "photos": 33,
+   "stock_photos": 0,
+   "contact": [
+    "tel"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Multiple pages with interior design focus but no clear project portfolio",
+   "passed": false,
+   "fails": [
+    "G4 no project work visible"
+   ],
+   "checked_at": "2026-11-20T11:07:59.996Z"
+  },
+  {
+   "slug": "071-custom-edge-interior-desig",
+   "name": "Custom Edge Interior Designs",
+   "website": "https://www.customedge.in/",
+   "score": 63.8,
+   "ui": 10,
+   "ux": 10,
+   "reach": 37.2,
+   "reviews": 7,
+   "social": [],
+   "pages": 1,
+   "words": 209,
+   "photos": 9,
+   "stock_photos": 3,
+   "contact": [
+    "tel",
+    "email"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Shows specific interior design services, portfolio and contact info",
+   "passed": false,
+   "fails": [
+    "G3 only 209 words of own text"
+   ],
+   "checked_at": "2026-11-20T11:09:30.115Z"
+  },
+  {
+   "slug": "154-rohit-interiors",
+   "name": "Rohit Interiors",
+   "website": "https://rohitinteriors.com/",
+   "score": 64.2,
+   "ui": 6,
+   "ux": 11.5,
+   "reach": 58.2,
+   "reviews": 18,
+   "social": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "pages": 7,
+   "words": 1941,
+   "photos": 35,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "whatsapp"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Multiple pages with specific interior design content and project gallery",
+   "passed": false,
+   "fails": [
+    "G1 placeholder (lorem ipsum) text"
+   ],
+   "checked_at": "2026-11-20T11:11:13.140Z"
+  },
+  {
+   "slug": "173-tinkaa-interiors---archite",
+   "name": "TINKAA INTERIORS & ARCHITECTURE",
+   "website": "https://tinkaa.in/",
+   "score": 64.3,
+   "ui": 8,
+   "ux": 9,
+   "reach": 52.4,
+   "reviews": 9,
+   "social": [
+    "instagram"
+   ],
+   "pages": 4,
+   "words": 363,
+   "photos": 3,
+   "stock_photos": 20,
+   "contact": [
+    "tel",
+    "email",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Multiple pages with specific interior design content and project portfolio",
+   "passed": false,
+   "fails": [
+    "G4 only 3 real photo(s)"
+   ],
+   "checked_at": "2026-11-20T11:13:47.888Z"
+  },
+  {
+   "slug": "153-balaji-interior---designer",
+   "name": "Balaji Interior & Designers Hyderabad",
+   "website": "https://balaji-interior-designers-hyd.netlify.app/",
+   "score": 64.4,
+   "ui": 4,
+   "ux": 8.5,
+   "reach": 40.5,
+   "reviews": 1,
+   "social": [
+    "instagram",
+    "facebook"
+   ],
+   "pages": 1,
+   "words": 286,
+   "photos": 7,
+   "stock_photos": 1,
+   "contact": [
+    "tel",
+    "email",
+    "whatsapp"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Contains specific interior design info, services, and project listings for a real business",
+   "passed": false,
+   "fails": [
+    "G3 only 286 words of own text"
+   ],
+   "checked_at": "2026-11-20T11:14:30.323Z"
+  },
+  {
+   "slug": "33-d-design-door",
+   "name": "D Design Door",
+   "website": "https://www.ddesigndoor.com/",
+   "score": 65.5,
+   "ui": 8,
+   "ux": 11.5,
+   "reach": 55.1,
+   "reviews": 37,
+   "social": [
+    "instagram",
+    "facebook"
+   ],
+   "pages": 6,
+   "words": 1152,
+   "photos": 14,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "whatsapp",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Multiple service pages with specific interior design content but no portfolio evidence",
+   "passed": false,
+   "fails": [
+    "G4 no project work visible"
+   ],
+   "checked_at": "2026-11-20T11:19:39.660Z"
+  },
+  {
+   "slug": "059-design-play-interiors",
+   "name": "Design Play interiors",
+   "website": "https://design-play-interiors.grexa.site/",
+   "score": 67.0,
+   "ui": 4,
+   "ux": 11.5,
+   "reach": 50.7,
+   "reviews": 16,
+   "social": [],
+   "pages": 4,
+   "words": 640,
+   "photos": 0,
+   "stock_photos": 0,
+   "contact": [],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Business site with interior focus but no project portfolio",
+   "passed": false,
+   "fails": [
+    "G4 only 0 real photo(s)",
+    "G5 no contact details"
+   ],
+   "checked_at": "2026-11-20T11:23:36.789Z"
+  },
+  {
+   "slug": "18-w-design-studio",
+   "name": "W Design Studio",
+   "website": "https://wdesignstudio.in/",
+   "score": 67.0,
+   "ui": 8,
+   "ux": 13,
+   "reach": 82.7,
+   "reviews": 162,
+   "social": [
+    "instagram",
+    "facebook",
+    "linkedin"
+   ],
+   "pages": 0,
+   "words": 0,
+   "photos": 0,
+   "stock_photos": 0,
+   "contact": [],
+   "model": null,
+   "model_reason": null,
+   "passed": false,
+   "fails": [
+    "G1 did not load: home: page.goto: Timeout 45000ms exceeded."
+   ],
+   "checked_at": "2026-11-20T11:24:25.672Z"
+  },
+  {
+   "slug": "218-design-walls---the-wallpap",
+   "name": "Design Walls - The Wallpaper Company, Kompally",
+   "website": "https://www.designwalls.in/",
+   "score": 67.5,
+   "ui": 8,
+   "ux": 11.2,
+   "reach": 75.0,
+   "reviews": 334,
+   "social": [],
+   "pages": 1,
+   "words": 439,
+   "photos": 20,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "whatsapp"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Business site with interior focus but no clear project portfolio shown",
+   "passed": false,
+   "fails": [
+    "G4 no project work visible"
+   ],
+   "checked_at": "2026-11-20T11:26:28.237Z"
+  },
+  {
+   "slug": "108-ira-creative-design-studio",
+   "name": "Ira Creative Design Studio",
+   "website": "https://www.iracreativedesignstudio.com/",
+   "score": 67.8,
+   "ui": 9,
+   "ux": 10,
+   "reach": 53.1,
+   "reviews": 27,
+   "social": [],
+   "pages": 1,
+   "words": 240,
+   "photos": 13,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Shows interior design studio with project portfolio and specific business info",
+   "passed": false,
+   "fails": [
+    "G3 only 240 words of own text"
+   ],
+   "checked_at": "2026-11-20T11:28:07.763Z"
+  },
+  {
+   "slug": "193-laxmi-interior-studio",
+   "name": "laxmi interior studio",
+   "website": "https://laxmi-interior-studio.grexa.site/",
+   "score": 67.9,
+   "ui": 4,
+   "ux": 11.5,
+   "reach": 42.6,
+   "reviews": 3,
+   "social": [],
+   "pages": 4,
+   "words": 595,
+   "photos": 5,
+   "stock_photos": 0,
+   "contact": [],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Multiple business pages with interior focus but no project portfolio",
+   "passed": false,
+   "fails": [
+    "G4 no project work visible",
+    "G5 no contact details"
+   ],
+   "checked_at": "2026-11-20T11:29:32.247Z"
+  },
+  {
+   "slug": "249-scraft-interior-designers",
+   "name": "sCraft Interior Designers",
+   "website": "https://www.scraftinteriors.in/",
+   "score": 68.2,
+   "ui": 9,
+   "ux": 14,
+   "reach": 50.0,
+   "reviews": 13,
+   "social": [],
+   "pages": 1,
+   "words": 198,
+   "photos": 3,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Shows specific interior design services, locations, and project counts",
+   "passed": false,
+   "fails": [
+    "G3 only 198 words of own text",
+    "G4 only 3 real photo(s)"
+   ],
+   "checked_at": "2026-11-20T11:31:33.923Z"
+  },
+  {
+   "slug": "169-pop-false-ceiling-experts",
+   "name": "POP False Ceiling Experts",
+   "website": "https://pop-false-441215.grexa.site/",
+   "score": 68.5,
+   "ui": 4,
+   "ux": 12,
+   "reach": 53.6,
+   "reviews": 12,
+   "social": [],
+   "pages": 7,
+   "words": 682,
+   "photos": 8,
+   "stock_photos": 0,
+   "contact": [],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Basic business site with generic template, no project portfolio",
+   "passed": false,
+   "fails": [
+    "G4 no project work visible",
+    "G5 no contact details"
+   ],
+   "checked_at": "2026-11-20T11:31:48.232Z"
+  },
+  {
+   "slug": "046-prasail-interiors",
+   "name": "Prasail Interiors",
+   "website": "https://www.prasailinteriors.com/",
+   "score": 68.9,
+   "ui": 8,
+   "ux": 11.5,
+   "reach": 73.2,
+   "reviews": 16,
+   "social": [
+    "instagram",
+    "facebook",
+    "linkedin",
+    "youtube"
+   ],
+   "pages": 7,
+   "words": 2946,
+   "photos": 28,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "whatsapp",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Multiple pages with specific interior design content but no clear portfolio showcase",
+   "passed": false,
+   "fails": [
+    "G4 no project work visible"
+   ],
+   "checked_at": "2026-11-20T11:35:39.141Z"
+  },
+  {
+   "slug": "23-sha-interface-interiors",
+   "name": "Sha Interface Interiors",
+   "website": "https://www.sha-interiors-hyderabad.com/",
+   "score": 69.3,
+   "ui": 5,
+   "ux": 11.5,
+   "reach": 91.7,
+   "reviews": 455,
+   "social": [
+    "instagram",
+    "facebook",
+    "linkedin"
+   ],
+   "pages": 7,
+   "words": 1570,
+   "photos": 11,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email",
+    "whatsapp",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Provides business info and services but no portfolio showcase",
+   "passed": false,
+   "fails": [
+    "G4 no project work visible"
+   ],
+   "checked_at": "2026-11-20T11:39:18.230Z"
+  },
+  {
+   "slug": "151-ma-contractor",
+   "name": "MA CONTRACTOR",
+   "website": "https://macontractor.site/",
+   "score": 69.8,
+   "ui": 5,
+   "ux": 13,
+   "reach": 54.7,
+   "reviews": 51,
+   "social": [],
+   "pages": 6,
+   "words": 3986,
+   "photos": 4,
+   "stock_photos": 39,
+   "contact": [
+    "tel",
+    "whatsapp",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Multi‑page service site with specific interior‑related content but no portfolio showcase",
+   "passed": false,
+   "fails": [
+    "G4 no project work visible"
+   ],
+   "checked_at": "2026-11-20T11:43:29.892Z"
+  },
+  {
+   "slug": "221-sunshith-studios",
+   "name": "Sunshith Studios",
+   "website": "https://sunshith-studios-top.grexa.site/",
+   "score": 69.9,
+   "ui": 4,
+   "ux": 11.5,
+   "reach": 45.3,
+   "reviews": 6,
+   "social": [],
+   "pages": 6,
+   "words": 766,
+   "photos": 1,
+   "stock_photos": 0,
+   "contact": [
+    "tel"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Site describes interior design services but lacks portfolio or project showcase",
+   "passed": false,
+   "fails": [
+    "G4 only 1 real photo(s)"
+   ],
+   "checked_at": "2026-11-20T11:44:55.077Z"
   }
  ]
 }
