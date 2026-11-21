@@ -39,6 +39,8 @@ else:
     if san and not san.get('ok', True):
         L += [f"## {T.get('name')}: NOT published (harvest incomplete)", '',
               'The harvester could not collect the full site, so the build stopped before any design work: ' + '; '.join(san.get('problems', [])) + '.', '']
+    elif log.get('stopped'):
+        L += [f"## {T.get('name')}: NOT published (paused)", '', 'The build stopped because the free model limits for today were used up. Nothing was deployed; it can be re-run tomorrow. ' + log['stopped'][:300], '']
     else:
         L += [f"## {T.get('name')}: NOT published", '', 'The site was built but did not pass every check after the fix rounds, so nothing was deployed.', '']
 L += [f"Queue rank #{T.get('rank')} · audit score {T.get('score')} · reach {T.get('reach')}", '',

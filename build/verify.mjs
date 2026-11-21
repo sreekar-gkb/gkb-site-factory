@@ -29,7 +29,9 @@ export async function verify({ dir, base, site, previous = [] }) {
     page.on('console', m => { if (m.type() === 'error' && !/favicon|Download the React DevTools/i.test(m.text())) errors.push(`${where}: console: ${m.text().slice(0, 300)}`); });
     page.on('pageerror', e => errors.push(`${where}: page error: ${String(e.stack || e).slice(0, 500)}`));
   };
-  const scrollAll = page => page.evaluate(async () => { for (let y = 0; y < document.documentElement.scrollHeight; y += 500) { scrollTo(0, y); await new Promise(r => setTimeout(r, 60)); } scrollTo(0, document.documentElement.scrollHeight); await new Promise(r => setTimeout(r, 600)); scrollTo(0, 0); });
+  // Scrolls the page to trigger lazy content. Never throws: if the page navigates mid-scroll, wait and retry once.
+  const scrollAll = async page => { for (let t = 0; t < 2; t++) { try { await page.waitForLoadState('load', { timeout: 15000 }).catch(() => {}); await scrollOnce(page); return; } catch { await page.waitForTimeout(1500); } } };
+  const scrollOnce = page => page.evaluate(async () => { for (let y = 0; y < document.documentElement.scrollHeight; y += 500) { scrollTo(0, y); await new Promise(r => setTimeout(r, 60)); } scrollTo(0, document.documentElement.scrollHeight); await new Promise(r => setTimeout(r, 600)); scrollTo(0, 0); });
 
   // ---- 1. every page: status, noindex, mandatory GKB elements, text, images, links ----
   const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 } });
@@ -165,12 +167,14 @@ export async function verify({ dir, base, site, previous = [] }) {
   for (const pth of site.pages.slice(0, 6).map(p => p.path)) {
     await page.goto(base + pth, { waitUntil: 'networkidle' }).catch(() => {});
     await scrollAll(page);
-    await page.addScriptTag({ content: AXE });
-    const r = await page.evaluate(async () => (await window.axe.run(document, { resultTypes: ['violations'] })).violations
-      .filter(v => v.impact === 'critical' || v.impact === 'serious')
-      .map(v => ({ id: v.id, impact: v.impact, targets: v.nodes.map(n => n.target.join(' ')).filter(t => !/gkb-/.test(t)).slice(0, 4) }))
-      .filter(v => v.targets.length));
-    r.forEach(v => axeFails.push(`${pth}: ${v.impact} ${v.id} at ${v.targets.join(' | ')}`));
+    try {
+      await page.addScriptTag({ content: AXE });
+      const r = await page.evaluate(async () => (await window.axe.run(document, { resultTypes: ['violations'] })).violations
+        .filter(v => v.impact === 'critical' || v.impact === 'serious')
+        .map(v => ({ id: v.id, impact: v.impact, targets: v.nodes.map(n => n.target.join(' ')).filter(t => !/gkb-/.test(t)).slice(0, 4) }))
+        .filter(v => v.targets.length));
+      r.forEach(v => axeFails.push(`${pth}: ${v.impact} ${v.id} at ${v.targets.join(' | ')}`));
+    } catch (e) { axeFails.push(`${pth}: could not run the accessibility scan (${e.message.split('\n')[0]}); the page may be navigating on its own`); }
   }
   const axeClasses = axeFails.join(' ').match(/\.[a-z][\w-]*/gi)?.map(c => c.slice(1)) || [];
   add('accessibility: no critical/serious axe violations', !axeFails.length, axeFails.slice(0, 10).join('; ') || 'ok', axeFails.some(f => /color-contrast/.test(f)) ? 'theme.css' : ownerOf(dir, axeClasses));

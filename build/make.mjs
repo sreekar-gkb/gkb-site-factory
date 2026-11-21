@@ -46,10 +46,15 @@ All text and photos are the business's own, taken from its current website. Ever
 console.log('install:', sh('npm ci --no-audit --no-fund').ok ? 'ok' : 'FAILED');
 
 // ---- design ----
-const brief = await makeBrief(site, brand, registry, ideaBank);
+// When every free model is exhausted (daily caps), stop cleanly and say so in the report.
+const limitStop = e => { log.stopped = 'free model limits reached: ' + String(e.message).slice(0, 400); log.passed = false; saveLog();
+  fs.writeFileSync('out/build/verify.json', JSON.stringify([{ check: 'free models available', pass: false, details: log.stopped }], null, 1));
+  console.log('NOT PUBLISHED: ' + log.stopped); process.exit(1); };
+const guard = p => p.catch(limitStop);
+const brief = await guard(makeBrief(site, brand, registry, ideaBank));
 log.brief = brief; saveLog();
 console.log(`brief: ${brief.palette_name} · ${brief.typefaces.display} + ${brief.typefaces.body} (model ${brief.model}, ${brief.rounds} round(s))`);
-log.files_by_model = await writeDesign(WORK, site, brief); saveLog();
+log.files_by_model = await guard(writeDesign(WORK, site, brief)); saveLog();
 
 // ---- static checks ----
 const ALLOWED_IMPORTS = /^(react|react\/.*|next\/link|next\/navigation|three|three\/.*|@react-three\/fiber|@react-three\/drei|gsap|gsap\/ScrollTrigger|lenis|lenis\/.*|@\/lib\/site|@\/components\/Img|@\/components\/SceneLazy)$/;
@@ -93,7 +98,8 @@ async function serveAndVerify() {
   const srv = spawn('npx', ['next', 'start', '-p', PORT], { cwd: WORK, stdio: 'ignore', detached: true });
   try {
     for (let i = 0; i < 60; i++) { try { if ((await fetch(`http://localhost:${PORT}/`)).ok) break; } catch { /* starting */ } await new Promise(r => setTimeout(r, 1000)); }
-    return await verify({ dir: WORK, base: `http://localhost:${PORT}`, site, previous });
+    try { return await verify({ dir: WORK, base: `http://localhost:${PORT}`, site, previous }); }
+    catch (e) { return [{ check: 'verifier ran to completion', pass: false, details: 'verifier error: ' + String(e.message || e).split('\n')[0].slice(0, 300), file: 'Motion.tsx' }]; }
   } finally { try { process.kill(-srv.pid); } catch { srv.kill(); } }
 }
 
@@ -110,7 +116,7 @@ for (let round = 0; round <= MAX_ROUNDS; round++) {
     for (const [file, list] of Object.entries(errs)) {
       failCount[file] = (failCount[file] || 0) + 1;
       const rewrite = failCount[file] % 3 === 2; // 2nd and 5th failure: fresh, simpler rewrite instead of another patch
-      const m = rewrite ? await regenerate(WORK, site, brief, file, list.join('\n')) : await fixFile(WORK, file, list.join('\n'), brief);
+      const m = await guard(rewrite ? regenerate(WORK, site, brief, file, list.join('\n')) : fixFile(WORK, file, list.join('\n'), brief));
       log.fixes.push({ round, file, reason: (rewrite ? 'rewrite after repeated errors: ' : 'build/lint/type errors: ') + list.slice(0, 3).join(' / ').slice(0, 400), model: m });
       console.log(`  ${rewrite ? 'rewrote' : 'fixed'} ${file}: ${(list[0] || '').slice(0, 160)}`);
     }
@@ -128,7 +134,7 @@ for (let round = 0; round <= MAX_ROUNDS; round++) {
   for (const f of failed) (byFile[f.file || 'theme.css'] ||= []).push(`${f.check}: ${f.details}`);
   for (const [file, list] of Object.entries(byFile)) {
     if (!DESIGN_FILES.includes(file)) continue;
-    const m = await fixFile(WORK, file, list.join('\n'), brief); log.fixes.push({ round, file, reason: list.join(' / ').slice(0, 300), model: m });
+    const m = await guard(fixFile(WORK, file, list.join('\n'), brief)); log.fixes.push({ round, file, reason: list.join(' / ').slice(0, 300), model: m });
   }
 }
 
