@@ -1,6 +1,6 @@
-## Nestova Interiors™: NOT published (paused)
+## Nestova Interiors™: NOT published (stopped)
 
-The build stopped because the free model limits for today were used up. Nothing was deployed; it can be re-run tomorrow. free model limits reached: Could not produce a valid, unique design brief in 3 rounds: Your previous brief was rejected: Not unique enough: vs Indesign Studio (Jubilee Hills): only 4/9 different (same: palette, hero, motion, navigation, close). Change those dimensions. Fix these problems.
+The build stopped before the site was finished, so nothing was deployed: stopped: Could not produce a valid, unique design brief in 5 rounds: Your previous brief was rejected: Not unique enough: vs Indesign Studio (Jubilee Hills): only 4/9 different. Too close on: hero (theirs: "Real veneer double doors swing open in 3D onto their living-room render; warm dust in the light spill"); layout (theirs: "Chaptered editorial with a pinned split stage (3D left, room panel right)"); motion (theirs: "GSAP ScrollTrigger scrub + Lenis smooth scroll; pinned sections; sideways project rail"); navigation (theirs: "Fixed transparent bar, solid on scroll, centred links, amber pill 
 
 Queue rank #1 · audit score 68.8 · reach 33.5
 
@@ -29,9 +29,9 @@ Phone: ![phone](../blob/main/reports/nestova-interiors-concept/after-phone.jpg?r
 
 | | Check | Details |
 |---|---|---|
-| ❌ | free models available | free model limits reached: Could not produce a valid, unique design brief in 3 rounds: Your previous brief was rejected: Not unique enough: vs Indesign Studio (Jubilee Hills): only 4/9 different (same: palette, hero, motion, navigation, close). Change those dimensions. Fix these problems. |
+| ❌ | design brief and files produced | stopped: Could not produce a valid, unique design brief in 5 rounds: Your previous brief was rejected: Not unique enough: vs Indesign Studio (Jubilee Hills): only 4/9 different. Too close on: hero (theirs: "Real veneer double doors swing open in 3D onto their living-room render; warm dust in the lig |
 
 Fix rounds used: 0 · fixes: 0
-Models: {"gemini-2.5-pro": 3, "gemini-3.7-flash": 1, "openai/gpt-oss-120b": 6} · total requests 10
+Models: {"gemini-2.5-pro": 5, "gemini-3.8-flash": 1, "gemini-3.7-flash": 1, "openai/gpt-oss-120b": 10} · total requests 17
 
 Every page carries the "Unofficial redesign concept by GKB Labs" strip and noindex. The enquiry form and chatbot store nothing.
