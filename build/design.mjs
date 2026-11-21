@@ -45,7 +45,7 @@ Home page opening text: ${firstText.slice(0, 900)}`;
 export async function makeBrief(site, brand, registry, ideaBank) {
   const reg = registry.map(r => `- ${r.site}: ${DIMS.map(d => `${d}=${JSON.stringify(r[d])}`).join('; ')}`).join('\n');
   let feedback = '';
-  for (let round = 1; round <= 3; round++) {
+  for (let round = 1; round <= 5; round++) {
     const { text, model } = await ask({
       label: `brief r${round}`, json: true, maxTokens: 3000,
       system: 'You are the design director of a premium web studio. You design one-of-a-kind websites for interior-design businesses. Answer with one JSON object only.',
@@ -93,14 +93,20 @@ Return exactly:
       const judge = await ask({
         label: `uniqueness vs ${r.site}`, json: true, maxTokens: 1200, prefer: 'groq',
         system: 'You compare two website design concepts dimension by dimension. Answer with JSON only.',
-        user: `For each dimension say "same" if the two concepts are substantially the same idea (same concept, even if worded differently), else "different".
+        user: `For each dimension say "same" if the two concepts share the same distinctive core idea (same concept, even if worded differently), else "different".
+Judge the distinctive idea, not generic traits that almost every website shares (a sticky header, a contact band at the end, fade-in on scroll, a dark background): those alone do not make two concepts the same.
 A (new): ${JSON.stringify({ hero: b.hero, three_d: b.three_d, interaction: b.interaction, layout: b.layout, motion: b.motion, navigation: b.navigation, close: b.close })}
 B (existing ${r.site}): ${JSON.stringify({ hero: r.hero, three_d: r.three_d, interaction: r.interaction, layout: r.layout, motion: r.motion, navigation: r.navigation, close: r.close })}
 Return {"hero": "same|different", "three_d": "...", "interaction": "...", "layout": "...", "motion": "...", "navigation": "...", "close": "..."}`,
       });
       let v = {}; try { v = jsonOf(judge.text); } catch { v = {}; }
       for (const d of DIMS.slice(2)) (v[d] === 'different') ? differ++ : same.push(d);
-      if (differ < 7) fails.push(`vs ${r.site}: only ${differ}/9 different (same: ${same.join(', ')})`);
+      if (differ < 7) {
+        // Tell the model exactly what the existing site used for each clashing dimension, so it can move away from it.
+        const used = same.map(d => d === 'palette' ? `palette (theirs: bg ${r.palette_hex?.bg}, accent ${r.palette_hex?.accent}; yours must move the bg or the accent clearly away, e.g. a different hue family or light vs dark)`
+          : d === 'typefaces' ? `typefaces (theirs: ${JSON.stringify(r.typefaces)})` : `${d} (theirs: ${JSON.stringify(r[d]).slice(0, 220)})`);
+        fails.push(`vs ${r.site}: only ${differ}/9 different. Too close on: ${used.join('; ')}`);
+      }
       b.uniqueness = [...(b.uniqueness || []), { vs: r.site, different: differ, same }];
     }
     if (fails.length) errs.push(`Not unique enough: ${fails.join('; ')}. Change those dimensions.`);
@@ -108,7 +114,7 @@ Return {"hero": "same|different", "three_d": "...", "interaction": "...", "layou
     feedback = `Your previous brief was rejected: ${errs.join(' ')} Fix these problems.`;
     console.log('  brief rejected:', errs.join(' | '));
   }
-  throw new Error('Could not produce a valid, unique design brief in 3 rounds: ' + feedback);
+  throw new Error('Could not produce a valid, unique design brief in 5 rounds: ' + feedback);
 }
 
 // ---------- Step 2: design-layer files ----------

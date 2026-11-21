@@ -47,8 +47,8 @@ console.log('install:', sh('npm ci --no-audit --no-fund').ok ? 'ok' : 'FAILED');
 
 // ---- design ----
 // When every free model is exhausted (daily caps), stop cleanly and say so in the report.
-const limitStop = e => { log.stopped = 'free model limits reached: ' + String(e.message).slice(0, 400); log.passed = false; saveLog();
-  fs.writeFileSync('out/build/verify.json', JSON.stringify([{ check: 'free models available', pass: false, details: log.stopped }], null, 1));
+const limitStop = e => { log.stopped = (/^All models failed/.test(e.message) ? 'free model limits reached: ' : 'stopped: ') + String(e.message).slice(0, 600); log.passed = false; saveLog();
+  fs.writeFileSync('out/build/verify.json', JSON.stringify([{ check: /^free model/.test(log.stopped) ? 'free models available' : 'design brief and files produced', pass: false, details: log.stopped }], null, 1));
   console.log('NOT PUBLISHED: ' + log.stopped); process.exit(1); };
 const guard = p => p.catch(limitStop);
 const brief = await guard(makeBrief(site, brand, registry, ideaBank));
