@@ -21,7 +21,7 @@ if not pick:
 project = (re.sub(r'[^a-z0-9]+', '-', pick['name'].lower()).strip('-')[:40].strip('-') + '-concept')
 os.makedirs(P('out', 'build'), exist_ok=True)
 t = {'slug': pick['slug'], 'name': pick['name'].strip(), 'website': pick['website'], 'score': pick['score'], 'reach': pick['reach'],
-     'rank': pick.get('rank'), 'project': project}
+     'rank': pick.get('rank'), 'project': project, 'gate': {'pages': pick.get('pages'), 'words': pick.get('words'), 'photos': pick.get('photos')}}
 json.dump(t, open(P('out', 'build', 'target.json'), 'w', encoding='utf-8'), indent=1)
 print(f"Building #{t['rank']} {t['name']} ({t['website']}) as {project}")
 print(f"::notice::Building {t['name']} -> {project}")

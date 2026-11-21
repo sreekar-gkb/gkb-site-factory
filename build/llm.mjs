@@ -29,26 +29,30 @@ async function getChain() {
 }
 
 /** Ask the chain. Returns { text, model }. Throws only if every model fails. */
-export async function ask({ system, user, maxTokens = 8000, json = false, label = 'task' }) {
+export async function ask({ system, user, maxTokens = 8000, json = false, label = 'task', prefer = 'openrouter' }) {
   const errs = [];
-  for (const p of await getChain()) {
+  const all = await getChain();
+  // Short judgment calls go to Groq first (fast, generous daily limit); long files to OpenRouter (large context).
+  const order = prefer === 'groq' ? [...all.filter(p => p.provider === 'groq'), ...all.filter(p => p.provider !== 'groq')] : all;
+  for (const p of order) {
     for (let attempt = 0; attempt < 3; attempt++) {
       const body = { model: p.model, temperature: 0.4, max_tokens: maxTokens, messages: [{ role: 'system', content: system }, { role: 'user', content: user }] };
       if (json && p.provider === 'groq') body.response_format = { type: 'json_object' };
       if (p.provider === 'groq' && p.model.includes('gpt-oss')) body.reasoning_effort = 'medium';
       let r, j;
       try {
-        usage.requests++; usage.by_model[p.model] = (usage.by_model[p.model] || 0) + 1; save();
         r = await fetch(p.url, { method: 'POST', headers: { Authorization: `Bearer ${p.key}`, 'Content-Type': 'application/json' }, body: JSON.stringify(body), signal: AbortSignal.timeout(300000) });
         j = await r.json().catch(() => ({}));
       } catch (e) { errs.push(`${p.model}: ${e.message}`); break; }
       if (r.status === 429) {
+        usage.rate_limited = (usage.rate_limited || 0) + 1; save();
         const wait = Math.min(Number(r.headers.get('retry-after')) || 40, 90);
         const daily = /per[- ]day|daily|free-models-per-day/i.test(j.error?.message || '');
         console.log(`  [${label}] ${p.model} rate-limited${daily ? ' (daily cap)' : ''}, ${daily ? 'skipping' : `waiting ${wait}s`}`);
         if (daily) break;
         await sleep(wait * 1000); continue;
       }
+      usage.requests++; usage.by_model[p.model] = (usage.by_model[p.model] || 0) + 1; save();
       if (!r.ok) { errs.push(`${p.model}: ${r.status} ${(j.error?.message || '').slice(0, 160)}`); break; }
       const text = j.choices?.[0]?.message?.content || '';
       if (!text.trim()) { errs.push(`${p.model}: empty reply`); break; }

@@ -35,7 +35,12 @@ L = []
 if status == 'passed':
     L += [f"## {T.get('name')}: live", '', f"**Live site:** {url}", f"**Code:** https://github.com/{repo} (private)", f"**Original site:** {T.get('website')}", '']
 else:
-    L += [f"## {T.get('name')}: NOT published", '', 'The site was built but did not pass every check after 3 fix rounds, so nothing was deployed.', '']
+    san = harvest.get('sanity', {})
+    if san and not san.get('ok', True):
+        L += [f"## {T.get('name')}: NOT published (harvest incomplete)", '',
+              'The harvester could not collect the full site, so the build stopped before any design work: ' + '; '.join(san.get('problems', [])) + '.', '']
+    else:
+        L += [f"## {T.get('name')}: NOT published", '', 'The site was built but did not pass every check after the fix rounds, so nothing was deployed.', '']
 L += [f"Queue rank #{T.get('rank')} · audit score {T.get('score')} · reach {T.get('reach')}", '',
       '| Before (their current site) | After (concept) |', '|---|---|',
       f"| ![before](../blob/main/reports/{proj}/before.jpg?raw=true) | ![after](../blob/main/reports/{proj}/after.jpg?raw=true) |", '',

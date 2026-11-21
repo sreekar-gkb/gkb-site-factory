@@ -62,7 +62,8 @@ async function sitemapUrls(origin) {
 function extract() {
   const abs = u => { try { return new URL(u, location.href).href; } catch { return null; } };
   const vis = el => { const s = getComputedStyle(el); if (s.display === 'none' || s.visibility === 'hidden' || +s.opacity === 0) return false; const r = el.getBoundingClientRect(); return r.width > 0 && r.height > 0; };
-  const CHROME = 'header, nav, footer, [role="banner"], [role="navigation"], [role="contentinfo"], aside, script, style, noscript, template, svg, iframe, form, button, select';
+  // Note: <form> is NOT skipped: ASP.NET WebForms sites wrap the entire page in one <form>.
+  const CHROME = 'header, nav, footer, [role="banner"], [role="navigation"], [role="contentinfo"], aside, script, style, noscript, template, svg, iframe, button, select, textarea, input, label';
   const POPUP = /cookie|consent|gdpr|popup|modal|newsletter|whatsapp-|wa-chat|chat-widget/i;
   const BLOCKY = 'p, h1, h2, h3, h4, h5, h6, li, blockquote, figcaption, ul, ol, table, section, article, div';
   const clean = s => (s || '').replace(/\s+/g, ' ').trim();
@@ -167,8 +168,10 @@ const disallow = await robots(origin);
 const allowed = u => { try { const p = new URL(u).pathname; return !disallow.some(r => r && p.startsWith(r)); } catch { return false; } };
 const ok = u => u && host(u) === H && /^https?:/.test(u) && !FILE.test(u) && !SKIP.test(u) && allowed(u);
 
-const queue = [homeUrl], seen = new Set([homeUrl]), navLabel = new Map();
-const enqueue = (u, label, front) => { const n = norm(u); if (!n || !ok(n) || seen.has(n)) return; seen.add(n); front ? queue.splice(1, 0, n) : queue.push(n); if (label && !navLabel.has(n)) navLabel.set(n, label); };
+const key = u => u.toLowerCase(); // IIS/ASP.NET URLs are case-insensitive: /Default.aspx == /default.aspx
+const queue = [homeUrl], seen = new Set([key(homeUrl)]), navLabel = new Map();
+const contentSeen = new Set();
+const enqueue = (u, label, front) => { const n = norm(u); if (!n || !ok(n) || seen.has(key(n))) return; seen.add(key(n)); front ? queue.splice(1, 0, n) : queue.push(n); if (label && !navLabel.has(n)) navLabel.set(n, label); };
 const pages = [];
 const scroll = () => page.evaluate(async () => { const h = Math.min(document.documentElement.scrollHeight, 40000); for (let y = 0; y < h; y += 600) { scrollTo(0, y); await new Promise(r => setTimeout(r, 180)); } scrollTo(0, 0); }).catch(() => {});
 
@@ -188,6 +191,9 @@ for (let i = 0; i < queue.length && pages.length < MAX_PAGES; i++) {
   }
   await scroll(); await page.waitForTimeout(1200);
   const d = await page.evaluate(extract);
+  const sig = JSON.stringify(d.body.filter(b => b.t !== 'imgurl')).slice(0, 20000) + '|' + d.body.filter(b => b.t === 'imgurl').length;
+  if (i > 0 && contentSeen.has(sig)) { report.skipped_pages.push(`${url}: same content as an earlier page`); continue; }
+  contentSeen.add(sig);
   pages.push({ url: i === 0 ? homeUrl : norm(page.url()) || url, ...d });
   report.pages.push({ url, blocks: d.body.length });
   console.log(`page ${pages.length}: ${url} (${d.body.length} blocks)`);
@@ -332,6 +338,15 @@ fs.writeFileSync('out/build/sources.json', JSON.stringify({ pages: sitePages.map
 report.finished = new Date().toISOString();
 report.summary = { pages: sitePages.length, text_blocks: sitePages.reduce((n, p) => n + p.blocks.filter(b => b.t !== 'img').length, 0) + footer.length, images: images.length, logo: !!logo,
   words: JSON.stringify(sitePages.map(p => p.blocks)).split(/\s+/).length, phones: site.business.phones.length, emails: site.business.emails.length };
+// Sanity check against what the content gate saw on the same site: stop before any model work if the
+// harvest clearly missed content (a crawler problem must never become a site with missing data).
+const gate = T.gate || {};
+const problems = [];
+if (gate.photos && images.length < Math.min(gate.photos, 4)) problems.push(`only ${images.length} images harvested; the content gate saw ${gate.photos}`);
+if (gate.photos >= 8 && images.length < gate.photos * 0.5) problems.push(`only ${images.length} images harvested vs ${gate.photos} seen by the content gate`);
+if (gate.words && report.summary.words < gate.words * 0.4) problems.push(`only ~${report.summary.words} words harvested vs ${gate.words} seen by the content gate`);
+report.sanity = problems.length ? { ok: false, problems } : { ok: true, gate };
 fs.writeFileSync('out/build/harvest-report.json', JSON.stringify(report, null, 1));
+if (problems.length) { console.log('HARVEST INCOMPLETE: ' + problems.join('; ')); await browser.close(); process.exit(2); }
 console.log('Harvest:', JSON.stringify(report.summary), 'images', JSON.stringify({ ...report.images, failed: report.images.failed.length }));
 await browser.close();

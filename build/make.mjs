@@ -4,11 +4,12 @@
 // Usage: WORK=/tmp/site node build/make.mjs
 import fs from 'node:fs';
 import { execSync, spawn } from 'node:child_process';
-import { makeBrief, writeDesign, fixFile, DESIGN_FILES } from './design.mjs';
+import { makeBrief, writeDesign, fixFile, regenerate, DESIGN_FILES } from './design.mjs';
 import { verify } from './verify.mjs';
 
 const WORK = process.env.WORK || '/tmp/site';
-const MAX_ROUNDS = 3;
+const MAX_ROUNDS = 3;   // runtime-verification fix rounds
+const MAX_STATIC = 6;   // compile/lint fix rounds (a file failing twice is rewritten from scratch)
 const PORT = process.env.PORT || '3100';
 const T = JSON.parse(fs.readFileSync('out/build/target.json', 'utf8'));
 const site = JSON.parse(fs.readFileSync('out/build/site/site.json', 'utf8'));
@@ -81,14 +82,23 @@ async function serveAndVerify() {
 }
 
 let final = null;
+const failCount = {};
+let staticRounds = 0;
 for (let round = 0; round <= MAX_ROUNDS; round++) {
   const errs = staticChecks();
-  const rec = { round, static_errors: Object.fromEntries(Object.entries(errs).map(([k, v]) => [k, v.length])) };
+  const rec = { round, static_round: staticRounds, static_errors: Object.fromEntries(Object.entries(errs).map(([k, v]) => [k, v.slice(0, 15)])) };
   if (errs._scaffold) { rec.fatal = 'scaffold error (not a design problem): ' + errs._scaffold.slice(0, 5).join(' | '); log.rounds.push(rec); saveLog(); break; }
   if (Object.keys(errs).length) {
     log.rounds.push(rec); saveLog();
-    if (round === MAX_ROUNDS) break;
-    for (const [file, list] of Object.entries(errs)) { const m = await fixFile(WORK, file, list.join('\n'), brief); log.fixes.push({ round, file, reason: 'build/lint/type errors', model: m }); }
+    if (++staticRounds > MAX_STATIC) break;
+    for (const [file, list] of Object.entries(errs)) {
+      failCount[file] = (failCount[file] || 0) + 1;
+      const rewrite = failCount[file] % 3 === 2; // 2nd and 5th failure: fresh, simpler rewrite instead of another patch
+      const m = rewrite ? await regenerate(WORK, site, brief, file, list.join('\n')) : await fixFile(WORK, file, list.join('\n'), brief);
+      log.fixes.push({ round, file, reason: (rewrite ? 'rewrite after repeated errors: ' : 'build/lint/type errors: ') + list.slice(0, 3).join(' / ').slice(0, 400), model: m });
+      console.log(`  ${rewrite ? 'rewrote' : 'fixed'} ${file}: ${(list[0] || '').slice(0, 160)}`);
+    }
+    round--; // compile fixes have their own budget and do not use up a runtime round
     continue;
   }
   const results = await serveAndVerify();

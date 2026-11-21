@@ -91,7 +91,7 @@ Return exactly:
       const tf = JSON.stringify(r.typefaces).toLowerCase();
       (!tf.includes((b.typefaces?.display || '').toLowerCase()) && !tf.includes((b.typefaces?.body || '').toLowerCase())) ? differ++ : same.push('typefaces');
       const judge = await ask({
-        label: `uniqueness vs ${r.site}`, json: true, maxTokens: 1200,
+        label: `uniqueness vs ${r.site}`, json: true, maxTokens: 1200, prefer: 'groq',
         system: 'You compare two website design concepts dimension by dimension. Answer with JSON only.',
         user: `For each dimension say "same" if the two concepts are substantially the same idea (same concept, even if worded differently), else "different".
 A (new): ${JSON.stringify({ hero: b.hero, three_d: b.three_d, interaction: b.interaction, layout: b.layout, motion: b.motion, navigation: b.navigation, close: b.close })}
@@ -131,7 +131,8 @@ Must render a <nav aria-label="Main"> containing a next/link <Link> to EVERY ite
   { file: 'Hero.tsx', contract: `export function Hero({ site, images }: { site: Site; images: Img[] }) - home page first screen (server component).
 Must render exactly one <h1> containing site.business.name. Must render <SceneLazy /> inside an element with class "hero__scene" that has an explicit height on every screen size (the 3D must be visible on phones too). May show site.business.tagline and some of images (use <Img img={...} eager />). Implements the brief's hero concept.` },
   { file: 'Scene.tsx', contract: `'use client'; export function Scene(): the 3D scene with @react-three/fiber <Canvas> (dpr={[1, 2]}, gl={{ antialias: true, powerPreference: 'low-power' }}) and @react-three/drei helpers if useful.
-Primitive/procedural geometry and lights only, under ~40 meshes (use instancing for repeats). Animate with useFrame; when prefers-reduced-motion is set, keep it still. Use the palette colours as literal hex values. Must render without errors and look intentional at any aspect ratio. Implements the brief's 3D concept.` },
+Primitive/procedural geometry and lights only, under ~40 meshes (use instancing for repeats).
+TypeScript patterns that compile with our exact versions (three 0.170, @react-three/fiber 9, drei 10): refs are useRef<THREE.Mesh>(null) / useRef<THREE.Group>(null) / useRef<THREE.InstancedMesh>(null) with "import * as THREE from 'three'"; always check ref.current before use; useFrame((state, delta) => ...); instancing via <instancedMesh ref={ref} args={[undefined, undefined, count]}> with setMatrixAt in useEffect; never read refs during render. A compiling reference is included below: build your own scene but follow its typing patterns exactly. Animate with useFrame; when prefers-reduced-motion is set, keep it still. Use the palette colours as literal hex values. Must render without errors and look intentional at any aspect ratio. Implements the brief's 3D concept.` },
   { file: 'Section.tsx', contract: `export function Section({ index, heading, children }: { index: number; heading?: string; children: ReactNode }) (import type { ReactNode } from 'react').
 Wraps one content section of any page. If heading is given render it as <h2>. Always render children (the business's text blocks and galleries) fully; never truncate or hide them. May vary the layout by index (e.g. alternating) per the brief's layout grammar. Add data-reveal to elements that Motion should animate.` },
   { file: 'Gallery.tsx', contract: `export function Gallery({ images }: { images: Img[] }): renders EVERY image in the array with <Img img={...} /> - never slice, never filter, never hide. All images must be in the DOM and visible on screen when scrolled to (no display:none, no zero size, no off-canvas carousels hiding images). Layout per the brief (grid, masonry, editorial). May be a client component with the brief's signature interaction (e.g. hover reveal, lightbox) as long as every image stays visible in the page flow.` },
@@ -148,20 +149,33 @@ const THEME = `theme.css: the complete stylesheet for the site.
 - Style every class used by the components below, plus these fixed-scaffold classes: .site-main, .page-head (sub-page title), .footer-blocks, .contact-facts, .contact-facts__logo (max-height 72px), .contact-facts__name, .contact-facts__social (links in a row), .thanks, and plain p, ul, li, blockquote, h3, h4 inside sections.
 - Responsive breakpoints for 320-1920px; no horizontal overflow anywhere.`;
 
+const PLACEHOLDER = {};
+async function writeOne(dir, site, brief, f, note = '') {
+  const sum = `Business: ${site.business.name}. Pages: ${site.pages.map(p => p.label).join(', ')}. ${site.images.length} business photos.`;
+  PLACEHOLDER[f.file] ||= fs.readFileSync(`${dir}/src/design/${f.file}`, 'utf8');
+  const skeleton = f.file === 'Scene.tsx'
+    ? `\n\nCompiling reference for typings (do not copy its look):\n\`\`\`tsx\n${fs.readFileSync('build/skeletons/Scene.tsx', 'utf8')}\`\`\``
+    : '';
+  const { text, model } = await ask({
+    label: f.file + (note ? ' (rewrite)' : ''), maxTokens: 8000,
+    system: 'You are a senior front-end engineer who builds award-winning, accessible websites. You write complete, compiling files.',
+    user: `Write src/design/${f.file} for this site.\n\nDesign brief:\n${JSON.stringify(brief, null, 1)}\n\n${sum}\n\nContract:\n${f.contract}\n\n${COMMON}${note}\n\nPlaceholder version (same interface; replace its look entirely):\n\`\`\`tsx\n${PLACEHOLDER[f.file]}\`\`\`${skeleton}`,
+  });
+  fs.writeFileSync(`${dir}/src/design/${f.file}`, code(text));
+  return model;
+}
+
+/** Fresh rewrite of a file that keeps failing to compile: simpler, same contract. */
+export async function regenerate(dir, site, brief, file, errors) {
+  const f = FILES.find(x => x.file === file);
+  if (!f) return fixFile(dir, file, errors, brief);
+  return writeOne(dir, site, brief, f, `\n\nIMPORTANT: earlier versions of this file failed to compile/lint with:\n${errors.slice(0, 3000)}\nWrite a SIMPLER version that certainly compiles: fewer features, explicit types, no clever generics. Keep the design intent.`);
+}
+
 export async function writeDesign(dir, site, brief) {
   const briefText = JSON.stringify(brief, null, 1);
-  const sum = `Business: ${site.business.name}. Pages: ${site.pages.map(p => p.label).join(', ')}. ${site.images.length} business photos.`;
   const made = {};
-  for (const f of FILES) {
-    const ref = fs.readFileSync(`${dir}/src/design/${f.file}`, 'utf8');
-    const { text, model } = await ask({
-      label: f.file, maxTokens: 8000,
-      system: 'You are a senior front-end engineer who builds award-winning, accessible websites. You write complete, compiling files.',
-      user: `Write src/design/${f.file} for this site.\n\nDesign brief:\n${briefText}\n\n${sum}\n\nContract:\n${f.contract}\n\n${COMMON}\n\nPlaceholder version (same interface; replace its look entirely):\n\`\`\`tsx\n${ref}\`\`\``,
-    });
-    fs.writeFileSync(`${dir}/src/design/${f.file}`, code(text));
-    made[f.file] = model;
-  }
+  for (const f of FILES) made[f.file] = await writeOne(dir, site, brief, f);
   const comps = FILES.map(f => `/* ${f.file} */\n${fs.readFileSync(`${dir}/src/design/${f.file}`, 'utf8')}`).join('\n');
   const { text, model } = await ask({
     label: 'theme.css', maxTokens: 10000,
