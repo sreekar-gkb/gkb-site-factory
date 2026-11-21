@@ -171,6 +171,7 @@ export async function verify({ dir, base, site, previous = [] }) {
 
   // ---- 7. accessibility (axe): no critical or serious violations outside the fixed GKB elements ----
   const axeFails = [];
+  const contrastNodes = []; // {sel, fg, bg, need} for the automatic colour repair in make.mjs
   for (const pth of site.pages.slice(0, 6).map(p => p.path)) {
     await page.goto(base + pth, { waitUntil: 'networkidle' }).catch(() => {});
     await scrollAll(page);
@@ -178,13 +179,25 @@ export async function verify({ dir, base, site, previous = [] }) {
       await page.addScriptTag({ content: AXE });
       const r = await page.evaluate(async () => (await window.axe.run(document, { resultTypes: ['violations'] })).violations
         .filter(v => v.impact === 'critical' || v.impact === 'serious')
-        .map(v => ({ id: v.id, impact: v.impact, targets: v.nodes.map(n => n.target.join(' ')).filter(t => !/gkb-/.test(t)).slice(0, 4) }))
+        .map(v => ({ id: v.id, impact: v.impact, targets: v.nodes.map(n => {
+          const t = n.target.join(' ');
+          // Give the fixer what it needs: the measured colours and where the element sits (ancestor classes).
+          const c = (n.any || []).find(a => a.data && a.data.fgColor)?.data;
+          let path = '';
+          try { let el = document.querySelector(t); const chain = []; while (el && el !== document.body && chain.length < 5) { if (el.className && typeof el.className === 'string') chain.unshift(el.tagName.toLowerCase() + '.' + el.className.trim().split(/\s+/).join('.')); el = el.parentElement; } path = chain.join(' > '); } catch { /* bad selector */ }
+          return t + (c ? ` [text ${c.fgColor} on background ${c.bgColor} = ${c.contrastRatio}:1, needs ${c.expectedContrastRatio}]` : '') + (path ? ` (inside ${path})` : '');
+        }).filter(t => !/gkb-/.test(t.split(' [')[0])).slice(0, 4) }))
         .filter(v => v.targets.length));
       r.forEach(v => axeFails.push(`${pth}: ${v.impact} ${v.id} at ${v.targets.join(' | ')}`));
+      contrastNodes.push(...await page.evaluate(async () => (await window.axe.run(document, { runOnly: ['color-contrast'], resultTypes: ['violations'] })).violations
+        .flatMap(v => v.nodes).map(n => ({ sel: n.target.join(' '), ...((n.any || []).find(a => a.data && a.data.fgColor)?.data || {}) }))
+        .filter(n => n.fgColor && n.bgColor && !/gkb-/.test(n.sel))
+        .map(n => ({ sel: n.sel, fg: n.fgColor, bg: n.bgColor, need: parseFloat(n.expectedContrastRatio) || 4.5 }))));
     } catch (e) { axeFails.push(`${pth}: could not run the accessibility scan (${e.message.split('\n')[0]}); the page may be navigating on its own`); }
   }
   const axeClasses = axeFails.join(' ').match(/\.[a-z][\w-]*/gi)?.map(c => c.slice(1)) || [];
   add('accessibility: no critical/serious axe violations', !axeFails.length, axeFails.slice(0, 10).join('; ') || 'ok', axeFails.some(f => /color-contrast/.test(f)) ? 'theme.css' : ownerOf(dir, axeClasses));
+  if (contrastNodes.length) results[results.length - 1].contrast = contrastNodes;
 
   // ---- 8. console / runtime errors anywhere ----
   const uniqErr = [...new Set(errors)];

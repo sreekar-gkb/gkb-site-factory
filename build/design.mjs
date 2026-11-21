@@ -13,7 +13,7 @@ const toHex = rgb => '#' + rgb.map(v => Math.max(0, Math.min(255, Math.round(v))
 const mix = (a, b, t) => toHex(hex(a).map((v, i) => v + (hex(b)[i] - v) * t));
 
 /** Nudges a colour toward black or white until it reaches the target contrast on `bg`. */
-function ensure(color, bg, target) {
+export function ensure(color, bg, target) {
   if (contrast(color, bg) >= target) return color;
   const toward = lum(hex(bg)) > 0.4 ? '#000000' : '#ffffff';
   for (let t = 0.05; t <= 1; t += 0.05) { const c = mix(color, toward, t); if (contrast(c, bg) >= target) return c; }

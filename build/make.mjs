@@ -4,7 +4,7 @@
 // Usage: WORK=/tmp/site node build/make.mjs
 import fs from 'node:fs';
 import { execSync, spawn } from 'node:child_process';
-import { makeBrief, writeDesign, fixFile, regenerate, DESIGN_FILES } from './design.mjs';
+import { makeBrief, writeDesign, fixFile, regenerate, DESIGN_FILES, ensure } from './design.mjs';
 import { verify } from './verify.mjs';
 import postcss from 'postcss';
 
@@ -106,7 +106,8 @@ async function serveAndVerify() {
 let final = null;
 const failCount = {};
 let staticRounds = 0;
-for (let round = 0; round <= MAX_ROUNDS; round++) {
+let contrastExtra = false;
+for (let round = 0; round <= MAX_ROUNDS + 1; round++) {
   const errs = staticChecks();
   const rec = { round, static_round: staticRounds, static_errors: Object.fromEntries(Object.entries(errs).map(([k, v]) => [k, v.slice(0, 15)])) };
   if (errs._scaffold) { rec.fatal = 'scaffold error (not a design problem): ' + errs._scaffold.slice(0, 5).join(' | '); log.rounds.push(rec); saveLog(); break; }
@@ -129,9 +130,24 @@ for (let round = 0; round <= MAX_ROUNDS; round++) {
   console.log(`round ${round}: ${results.length - failed.length}/${results.length} checks pass`);
   failed.forEach(f => console.log(`  FAIL ${f.check}: ${f.details}`));
   final = results;
-  if (!failed.length || round === MAX_ROUNDS) break;
+  // Low contrast is mechanical: fix it by measurement (nudge the text colour until it meets the WCAG ratio
+  // on its measured background) instead of asking a model to guess colours.
+  const a11y = failed.find(f => f.contrast?.length);
+  const onlyContrast = a11y && failed.length === 1 && !/(critical|serious) (?!color-contrast)/.test(a11y.details);
+  if (!failed.length || (round >= MAX_ROUNDS && !(onlyContrast && !contrastExtra))) break;
+  if (round >= MAX_ROUNDS) contrastExtra = true; // one extra verification just for the automatic contrast repair
+  if (a11y) {
+    const rules = new Map();
+    for (const n of a11y.contrast) if (/^#[0-9a-f]{6}$/i.test(n.fg) && /^#[0-9a-f]{6}$/i.test(n.bg)) rules.set(n.sel, ensure(n.fg, n.bg, n.need + 0.3));
+    if (rules.size) {
+      fs.appendFileSync(`${WORK}/src/design/theme.css`, `\n/* Automatic contrast repair by the GKB verifier (measured colours, WCAG AA) */\n${[...rules].map(([s, c]) => `${s} { color: ${c} !important; }`).join('\n')}\n`);
+      log.fixes.push({ round, file: 'theme.css', reason: `automatic contrast repair: ${rules.size} element(s)`, model: 'none (measured)' });
+      console.log(`  contrast repair: ${rules.size} element(s) recoloured by measurement`);
+      if (onlyContrast) continue;
+    }
+  }
   const byFile = {};
-  for (const f of failed) (byFile[f.file || 'theme.css'] ||= []).push(`${f.check}: ${f.details}`);
+  for (const f of failed) { if (f === a11y && onlyContrast) continue; (byFile[f.file || 'theme.css'] ||= []).push(`${f.check}: ${f.details}`); }
   for (const [file, list] of Object.entries(byFile)) {
     if (!DESIGN_FILES.includes(file)) continue;
     const m = await guard(fixFile(WORK, file, list.join('\n'), brief)); log.fixes.push({ round, file, reason: list.join(' / ').slice(0, 300), model: m });
