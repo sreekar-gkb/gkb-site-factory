@@ -88,8 +88,10 @@ export async function ask({ system, user, maxTokens = 8000, json = false, label 
 
 /** First fenced code block, or the whole reply if there is none. */
 export function code(text) {
-  const m = text.match(/```[a-zA-Z]*\n([\s\S]*?)```/);
-  return (m ? m[1] : text).trim() + '\n';
+  const m = text.match(/```[a-zA-Z]*\r?\n([\s\S]*?)```/);
+  // No closing fence (reply cut off or model forgot it): still drop an opening ```lang line and a stray trailing fence.
+  const body = m ? m[1] : text.replace(/^\s*```[a-zA-Z]*\r?\n/, '').replace(/\r?\n```\s*$/, '');
+  return body.trim() + '\n';
 }
 
 /** First JSON object in a reply. */

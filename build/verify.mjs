@@ -45,6 +45,13 @@ export async function verify({ dir, base, site, previous = [] }) {
     if (!resp) continue;
     if (resp.status() !== 200) { add(`page ${p.path} loads`, false, `HTTP ${resp.status()}`); continue; }
     await scrollAll(page);
+    // Lazy images inside sideways carousels or closed tabs never enter the viewport during a vertical scroll.
+    // Force them to load so "broken" means the file really failed, not "not requested yet".
+    await page.evaluate(async () => {
+      const imgs = [...document.querySelectorAll('img[data-media-id]')];
+      imgs.forEach(i => { i.loading = 'eager'; });
+      await Promise.race([Promise.all(imgs.map(i => i.complete ? null : new Promise(r => { i.addEventListener('load', r, { once: true }); i.addEventListener('error', r, { once: true }); }))), new Promise(r => setTimeout(r, 15000))]);
+    }).catch(() => {});
     const d = await page.evaluate(() => {
       const q = s => document.querySelector(s);
       const vis = el => { if (!el) return false; const r = el.getBoundingClientRect(); const s = getComputedStyle(el); return r.width > 0 && r.height > 0 && s.visibility !== 'hidden' && s.display !== 'none' && +s.opacity > 0.05; };
@@ -83,7 +90,7 @@ export async function verify({ dir, base, site, previous = [] }) {
   const broken = need.filter(id => seenImgs.has(id) && !seenImgs.get(id).ok);
   const hidden = need.filter(id => seenImgs.has(id) && seenImgs.get(id).ok && !seenImgs.get(id).vis);
   add(`all ${need.length} original images rendered, loading and visible`, !missing.length && !broken.length && !hidden.length,
-    `missing ${missing.length}${missing.length ? ' (' + missing.slice(0, 20).join(', ') + ')' : ''}; broken ${broken.length}; hidden ${hidden.length}${hidden.length ? ' (' + hidden.slice(0, 20).join(', ') + ')' : ''}`, 'Gallery.tsx');
+    `missing ${missing.length}${missing.length ? ' (' + missing.slice(0, 20).join(', ') + ')' : ''}; broken ${broken.length}${broken.length ? ' (' + broken.slice(0, 20).join(', ') + ': the <img> src does not load; keep the src exactly as the Img component / img() helper returns it)' : ''}; hidden ${hidden.length}${hidden.length ? ' (' + hidden.slice(0, 20).join(', ') + ')' : ''}`, 'Gallery.tsx');
 
   // ---- 3. all original text present ----
   const T = norm(allText);
