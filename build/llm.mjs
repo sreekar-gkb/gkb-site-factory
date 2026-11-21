@@ -1,10 +1,12 @@
-// Free-model client for the build stage. Tries OpenRouter free models first (large context), then
-// Groq. Waits on rate limits, falls through on errors, and counts every request in
+// Free-model client for the build stage. Chain for long design files: Gemini Pro -> OpenRouter free
+// models -> Gemini Flash -> Groq; short judgment calls start with Groq. Waits on rate limits, falls through on errors, and counts every request in
 // out/build/llm-usage.json so each Issue reports exactly which models did the work.
 import fs from 'node:fs';
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
-const OR = process.env.OPENROUTER_API_KEY, GQ = process.env.GROQ_API_KEY;
+const OR = process.env.OPENROUTER_API_KEY, GQ = process.env.GROQ_API_KEY, GM = process.env.GEMINI_API_KEY;
+const GM_URL = 'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions';
+const exhausted = new Set(); // daily cap used up: OpenRouter/Groq per provider, Gemini per model
 const OR_PREFER = ['nvidia/nemotron-3-ultra-550b-a55b:free', 'google/gemma-4-31b-it:free', 'baidu/ernie-5.5-flash-preview:free', 'inclusionai/ling-3.2-flash:free'];
 const GROQ = ['openai/gpt-oss-120b', 'qwen/qwen3.8-27b'];
 const USAGE = 'out/build/llm-usage.json';
@@ -19,12 +21,28 @@ async function getChain() {
     const d = await (await fetch('https://openrouter.ai/api/v1/models', { signal: AbortSignal.timeout(20000) })).json();
     free = d.data.filter(m => m.id.endsWith(':free') && (m.context_length || 0) >= 64000).map(m => m.id);
   } catch { /* offline list */ }
+  // Gemini: discover the newest Pro and Flash models this key can use.
+  let gPro = [], gFlash = [];
+  if (GM) {
+    try {
+      const d = await (await fetch('https://generativelanguage.googleapis.com/v1beta/openai/models', { headers: { Authorization: `Bearer ${GM}` }, signal: AbortSignal.timeout(20000) })).json();
+      const ids = (d.data || []).map(m => m.id.replace(/^models\//, '')).filter(id => /^gemini-[\d.]+-(pro|flash)(-preview(-[\w-]+)?)?$/.test(id) && !/lite|image|tts|audio|live|thinking-exp/.test(id));
+      const ver = id => parseFloat(id.match(/^gemini-([\d.]+)/)[1]) + (/preview/.test(id) ? -0.01 : 0);
+      ids.sort((a, b) => ver(b) - ver(a));
+      gPro = ids.filter(id => /-pro/.test(id)).slice(0, 2);
+      gFlash = ids.filter(id => /-flash/.test(id)).slice(0, 2);
+    } catch { gPro = []; gFlash = []; }
+  }
+  const gm = model => ({ provider: 'gemini', model, url: GM_URL, key: GM });
   const orList = [...OR_PREFER.filter(id => free.includes(id) || !free.length), ...free.filter(id => !OR_PREFER.includes(id))].slice(0, 6);
   chain = [
+    ...gPro.map(gm),
     ...(OR ? orList.map(model => ({ provider: 'openrouter', model, url: 'https://openrouter.ai/api/v1/chat/completions', key: OR })) : []),
+    ...gFlash.map(gm),
     ...(GQ ? GROQ.map(model => ({ provider: 'groq', model, url: 'https://api.groq.com/openai/v1/chat/completions', key: GQ })) : []),
   ];
-  if (!chain.length) throw new Error('No model keys (OPENROUTER_API_KEY / GROQ_API_KEY)');
+  if (!chain.length) throw new Error('No model keys (GEMINI_API_KEY / OPENROUTER_API_KEY / GROQ_API_KEY)');
+  console.log('Model chain:', chain.map(p => `${p.provider}:${p.model}`).join(' -> '));
   return chain;
 }
 
@@ -35,6 +53,7 @@ export async function ask({ system, user, maxTokens = 8000, json = false, label 
   // Short judgment calls go to Groq first (fast, generous daily limit); long files to OpenRouter (large context).
   const order = prefer === 'groq' ? [...all.filter(p => p.provider === 'groq'), ...all.filter(p => p.provider !== 'groq')] : all;
   for (const p of order) {
+    if (exhausted.has(p.provider === 'gemini' ? p.model : p.provider)) continue;
     for (let attempt = 0; attempt < 3; attempt++) {
       const body = { model: p.model, temperature: 0.4, max_tokens: maxTokens, messages: [{ role: 'system', content: system }, { role: 'user', content: user }] };
       if (json && p.provider === 'groq') body.response_format = { type: 'json_object' };
@@ -46,14 +65,17 @@ export async function ask({ system, user, maxTokens = 8000, json = false, label 
       } catch (e) { errs.push(`${p.model}: ${e.message}`); break; }
       if (r.status === 429) {
         usage.rate_limited = (usage.rate_limited || 0) + 1; save();
-        const wait = Math.min(Number(r.headers.get('retry-after')) || 40, 90);
-        const daily = /per[- ]day|daily|free-models-per-day/i.test(j.error?.message || '');
+        const msg = j.error?.message || (Array.isArray(j) ? j[0]?.error?.message : '') || '';
+        const hint = Number((msg.match(/retry in ([\d.]+)s/i) || [])[1]);
+        const wait = Math.min(Number(r.headers.get('retry-after')) || (hint ? Math.ceil(hint) + 2 : 40), 90);
+        const daily = /per[- _]?day|daily|free-models-per-day|PerDay/i.test(msg);
+        if (daily) exhausted.add(p.provider === 'gemini' ? p.model : p.provider);
         console.log(`  [${label}] ${p.model} rate-limited${daily ? ' (daily cap)' : ''}, ${daily ? 'skipping' : `waiting ${wait}s`}`);
         if (daily) break;
         await sleep(wait * 1000); continue;
       }
       usage.requests++; usage.by_model[p.model] = (usage.by_model[p.model] || 0) + 1; save();
-      if (!r.ok) { errs.push(`${p.model}: ${r.status} ${(j.error?.message || '').slice(0, 160)}`); break; }
+      if (!r.ok) { errs.push(`${p.model}: ${r.status} ${(j.error?.message || (Array.isArray(j) ? j[0]?.error?.message : '') || '').slice(0, 160)}`); break; }
       const text = j.choices?.[0]?.message?.content || '';
       if (!text.trim()) { errs.push(`${p.model}: empty reply`); break; }
       console.log(`  [${label}] answered by ${p.model}`);
