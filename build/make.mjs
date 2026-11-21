@@ -6,6 +6,7 @@ import fs from 'node:fs';
 import { execSync, spawn } from 'node:child_process';
 import { makeBrief, writeDesign, fixFile, regenerate, DESIGN_FILES } from './design.mjs';
 import { verify } from './verify.mjs';
+import postcss from 'postcss';
 
 const WORK = process.env.WORK || '/tmp/site';
 const MAX_ROUNDS = 3;   // runtime-verification fix rounds
@@ -51,9 +52,22 @@ console.log(`brief: ${brief.palette_name} · ${brief.typefaces.display} + ${brie
 log.files_by_model = await writeDesign(WORK, site, brief); saveLog();
 
 // ---- static checks ----
+const ALLOWED_IMPORTS = /^(react|react\/.*|next\/link|next\/navigation|three|three\/.*|@react-three\/fiber|@react-three\/drei|gsap|gsap\/ScrollTrigger|lenis|lenis\/.*|@\/lib\/site|@\/components\/Img|@\/components\/SceneLazy)$/;
+
 function staticChecks() {
   const errs = {};
   const add = (file, msg) => { (errs[file] ||= []).push(msg); };
+  // 1. Imports: only installed, allowed packages (precise message instead of a confusing compile error).
+  for (const f of DESIGN_FILES.filter(x => x.endsWith('.tsx'))) {
+    const src = fs.readFileSync(`${WORK}/src/design/${f}`, 'utf8');
+    for (const m of src.matchAll(/^\s*import\s+(?:[^'"]*?\s+from\s+)?['"]([^'"]+)['"]/gm)) {
+      if (!ALLOWED_IMPORTS.test(m[1])) add(f, `${f}: import "${m[1]}" is not allowed/not installed. Remove it and implement the effect with the allowed imports only (react, next/link, next/navigation, three, @react-three/fiber, @react-three/drei, gsap, gsap/ScrollTrigger, lenis, @/lib/site, @/components/Img, @/components/SceneLazy).`);
+    }
+  }
+  // 2. CSS: parse theme.css with PostCSS for an exact line/column and reason.
+  try { postcss.parse(fs.readFileSync(`${WORK}/src/design/theme.css`, 'utf8'), { from: 'theme.css' }); }
+  catch (e) { add('theme.css', `theme.css:${e.line}:${e.column} CSS syntax error: ${e.reason}. Nearby: ${(e.source || '').split('\n').slice(Math.max(0, (e.line || 1) - 3), (e.line || 1) + 2).join(' / ').slice(0, 300)}. Note: plain CSS only (no SCSS nesting with &, no // comments, no @apply, no Tailwind).`); }
+  if (Object.keys(errs).length) return errs;
   const tsc = sh('npx tsc --noEmit --pretty false');
   for (const line of tsc.out.split('\n')) { const m = line.match(/src\/design\/([\w.]+)\(\d+,\d+\): (.*)/); if (m) add(m[1], m[0]); else if (/error TS/.test(line)) add('_scaffold', line); }
   const es = sh('npx eslint . -f json');
@@ -65,9 +79,11 @@ function staticChecks() {
   if (!Object.keys(errs).length) {
     const b = sh('npx next build');
     if (!b.ok) {
-      const lines = b.out.split('\n').filter(l => /error|Error|failed|src\/design/i.test(l)).slice(0, 40).join('\n');
-      const f = (b.out.match(/src\/design\/([\w.]+)/) || [])[1];
-      add(f || (/\.css/.test(b.out) ? 'theme.css' : 'Hero.tsx'), lines || b.out.slice(-2000));
+      const clean = b.out.split('\n').filter(l => !/^<w>|webpack\.cache|PackFileCacheStrategy/.test(l));
+      const at = clean.findIndex(l => /Failed to compile|Build error|Error occurred prerendering|Type error|Syntax error/i.test(l));
+      const block = (at >= 0 ? clean.slice(at, at + 40) : clean.filter(l => /error|failed|src\/design/i.test(l)).slice(0, 40)).join('\n');
+      const f = (block.match(/src\/design\/([\w.]+)/) || b.out.match(/src\/design\/([\w.]+)/) || [])[1];
+      add(f || (/\.css/.test(block) ? 'theme.css' : 'Hero.tsx'), block || clean.slice(-60).join('\n'));
     }
   }
   return errs;

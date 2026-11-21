@@ -117,6 +117,8 @@ const COMMON = `Rules for every file:
 - Allowed imports ONLY: react, next/link, next/navigation, three, @react-three/fiber, @react-three/drei, gsap, gsap/ScrollTrigger, lenis,
   '@/lib/site' (types Site, Img, Block; helpers), '@/components/Img' ({ Img } renders a business photo, props { img, className?, eager?, sizes? }),
   '@/components/SceneLazy' ({ SceneLazy } client-only mount of the 3D scene).
+- NOT installed, never import: framer-motion, motion, styled-components, tailwind, clsx, any icon library. Lenis options: new Lenis({ lerp: 0.1, smoothWheel: true }) (there is no "smooth" option). MeshStandardMaterial has no "transmission" (that is MeshPhysicalMaterial).
+- theme.css is plain CSS: no SCSS nesting with &, no // comments, no @apply, no Tailwind directives.
 - Never invent business facts, numbers, awards, testimonials or claims. Text may only come from the props/site data, plus short UI labels ("Menu", "Close", "Scroll").
 - No external URLs, images, models or textures. Only the business photos passed in props.
 - Accessible: visible focus states, buttons and links >= 44px tap height on touch, meaningful aria-labels, respects prefers-reduced-motion.
