@@ -21,7 +21,9 @@ const SKIP = /\/(wp-admin|wp-login|wp-json|cart|checkout|my-account|feed|tag|aut
 function norm(u) {
   try {
     const x = new URL(u); x.hash = '';
-    const keep = [...x.searchParams.keys()].filter(k => /^(page_id|p|id|pid)$/i.test(k));
+    // Keep every query parameter except tracking/session noise: many older CMSs (ASP.NET, PHP) select the
+    // page by query string, e.g. default.aspx?Page=About%20Us.
+    const keep = [...x.searchParams.keys()].filter(k => !/^(utm_\w+|fbclid|gclid|mibextid|ref|share|replytocom|sessionid|sid|_ga|amp)$/i.test(k)).sort();
     const q = new URLSearchParams(); keep.forEach(k => q.set(k, x.searchParams.get(k)));
     x.search = q.toString() ? '?' + q : '';
     return x.href.replace(/\/$/, '');
@@ -266,7 +268,10 @@ const usedPaths = new Set();
 function sitePath(u, i) {
   if (i === 0) return '/';
   let p = new URL(u).pathname.toLowerCase().replace(/\.(aspx?|php|html?)$/, '').replace(/\/default$/, '').replace(/[^a-z0-9/]+/g, '-').replace(/-+/g, '-').replace(/\/+/g, '/').replace(/(^-|-$)/g, '').replace(/\/$/, '');
-  const q = new URL(u).searchParams; for (const [k, v] of q) p += `-${k}-${v}`.toLowerCase().replace(/[^a-z0-9-]/g, '');
+  const q = new URL(u).searchParams;
+  const named = [...q.entries()].find(([k]) => /^(page|pagename|p|slug|title|name|section|cat|category)$/i.test(k));
+  if (named && /[a-z]/i.test(named[1])) p = '/' + named[1].toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+  else for (const [k, v] of q) p += `-${k}-${v}`.toLowerCase().replace(/[^a-z0-9-]/g, '');
   if (!p || p === '/') p = `/page-${i}`;
   if (!p.startsWith('/')) p = '/' + p;
   let out = p, k = 2; while (usedPaths.has(out) || out === '/thanks') out = `${p}-${k++}`;
