@@ -1,5 +1,5 @@
-// Free-model client for the build stage. Chain for long design files: Gemini Pro -> OpenRouter free
-// models -> Gemini Flash -> Groq; short judgment calls start with Groq. Waits on rate limits, falls through on errors, and counts every request in
+// Free-model client for the build stage. Chain for long design files: Gemini Pro -> Gemini Flash ->
+// OpenRouter free models -> Groq; short judgment calls start with Groq. Waits on rate limits, falls through on errors, and counts every request in
 // out/build/llm-usage.json so each Issue reports exactly which models did the work.
 import fs from 'node:fs';
 
@@ -26,7 +26,7 @@ async function getChain() {
   if (GM) {
     try {
       const d = await (await fetch('https://generativelanguage.googleapis.com/v1beta/openai/models', { headers: { Authorization: `Bearer ${GM}` }, signal: AbortSignal.timeout(20000) })).json();
-      const ids = (d.data || []).map(m => m.id.replace(/^models\//, '')).filter(id => /^gemini-[\d.]+-(pro|flash)(-preview(-[\w-]+)?)?$/.test(id) && !/lite|image|tts|audio|live|thinking-exp/.test(id));
+      const ids = (d.data || []).map(m => m.id.replace(/^models\//, '')).filter(id => /^gemini-[\d.]+-(pro|flash)(-preview(-[\w-]+)?)?$/.test(id) && !/lite|image|tts|audio|live|thinking-exp|customtools|computer-use/.test(id));
       const ver = id => parseFloat(id.match(/^gemini-([\d.]+)/)[1]) + (/preview/.test(id) ? -0.01 : 0);
       ids.sort((a, b) => ver(b) - ver(a));
       gPro = ids.filter(id => /-pro/.test(id)).slice(0, 2);
@@ -37,8 +37,8 @@ async function getChain() {
   const orList = [...OR_PREFER.filter(id => free.includes(id) || !free.length), ...free.filter(id => !OR_PREFER.includes(id))].slice(0, 6);
   chain = [
     ...gPro.map(gm),
-    ...(OR ? orList.map(model => ({ provider: 'openrouter', model, url: 'https://openrouter.ai/api/v1/chat/completions', key: OR })) : []),
     ...gFlash.map(gm),
+    ...(OR ? orList.map(model => ({ provider: 'openrouter', model, url: 'https://openrouter.ai/api/v1/chat/completions', key: OR })) : []),
     ...(GQ ? GROQ.map(model => ({ provider: 'groq', model, url: 'https://api.groq.com/openai/v1/chat/completions', key: GQ })) : []),
   ];
   if (!chain.length) throw new Error('No model keys (GEMINI_API_KEY / OPENROUTER_API_KEY / GROQ_API_KEY)');
