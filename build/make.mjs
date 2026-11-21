@@ -1,0 +1,114 @@
+// Build one concept site end to end (everything except deploy):
+// assemble scaffold + harvested content -> unique brief -> design files -> up to 3 fix rounds of
+// static checks (tsc, eslint, next build) and runtime verification. Exit 0 only if every check passes.
+// Usage: WORK=/tmp/site node build/make.mjs
+import fs from 'node:fs';
+import { execSync, spawn } from 'node:child_process';
+import { makeBrief, writeDesign, fixFile, DESIGN_FILES } from './design.mjs';
+import { verify } from './verify.mjs';
+
+const WORK = process.env.WORK || '/tmp/site';
+const MAX_ROUNDS = 3;
+const PORT = process.env.PORT || '3100';
+const T = JSON.parse(fs.readFileSync('out/build/target.json', 'utf8'));
+const site = JSON.parse(fs.readFileSync('out/build/site/site.json', 'utf8'));
+const brand = JSON.parse(fs.readFileSync('out/build/brand.json', 'utf8'));
+const registry = JSON.parse(fs.readFileSync('registry/fingerprints.json', 'utf8'));
+const previous = JSON.parse(fs.readFileSync('data/redesigned.json', 'utf8'));
+const regMd = fs.readFileSync('registry/DESIGN_REGISTRY.md', 'utf8');
+const ideaBank = regMd.slice(regMd.indexOf('## Directions already used')).slice(0, 3000);
+const log = { target: T, started: new Date().toISOString(), rounds: [], fixes: [] };
+const saveLog = () => fs.writeFileSync('out/build/make-log.json', JSON.stringify(log, null, 1));
+
+const sh = (cmd, opts = {}) => {
+  try { return { ok: true, out: execSync(cmd, { cwd: WORK, encoding: 'utf8', stdio: 'pipe', maxBuffer: 64 << 20, ...opts }) }; }
+  catch (e) { return { ok: false, out: `${e.stdout || ''}\n${e.stderr || ''}` }; }
+};
+
+// ---- assemble ----
+fs.rmSync(WORK, { recursive: true, force: true });
+fs.cpSync('template', WORK, { recursive: true, filter: s => !/node_modules|[\\/]\.next/.test(s) });
+fs.writeFileSync(`${WORK}/src/content/site.json`, JSON.stringify(site, null, 1));
+fs.cpSync('out/build/site/media', `${WORK}/public/media`, { recursive: true });
+fs.writeFileSync(`${WORK}/README.md`, `# ${site.business.name}: concept website by GKB Labs
+
+Unofficial redesign concept of ${site.business.website}, built by the GKB Site Factory.
+All text and photos are the business's own, taken from its current website. Every page is noindex.
+
+- Run: \`npm ci && npm run dev\`
+- Content: \`src/content/site.json\` (pages, text blocks, contact facts) and \`public/media/\` (photos)
+- Design: \`src/design/\` (theme, navigation, hero, 3D scene, sections, gallery, closing band, motion) and \`src/design/design.json\` (the design brief)
+- Fixed GKB elements: \`src/gkb/\` (concept strip, watermark, footer credit, chatbot)
+- Before going live for the business: remove the concept strip and noindex (src/app/layout.tsx, next.config.ts) and wire the enquiry form.
+`);
+console.log('install:', sh('npm ci --no-audit --no-fund').ok ? 'ok' : 'FAILED');
+
+// ---- design ----
+const brief = await makeBrief(site, brand, registry, ideaBank);
+log.brief = brief; saveLog();
+console.log(`brief: ${brief.palette_name} · ${brief.typefaces.display} + ${brief.typefaces.body} (model ${brief.model}, ${brief.rounds} round(s))`);
+log.files_by_model = await writeDesign(WORK, site, brief); saveLog();
+
+// ---- static checks ----
+function staticChecks() {
+  const errs = {};
+  const add = (file, msg) => { (errs[file] ||= []).push(msg); };
+  const tsc = sh('npx tsc --noEmit --pretty false');
+  for (const line of tsc.out.split('\n')) { const m = line.match(/src\/design\/([\w.]+)\(\d+,\d+\): (.*)/); if (m) add(m[1], m[0]); else if (/error TS/.test(line)) add('_scaffold', line); }
+  const es = sh('npx eslint . -f json');
+  try {
+    for (const f of JSON.parse(es.out.slice(es.out.indexOf('[')))) for (const m of f.messages) if (m.severity === 2) {
+      const d = f.filePath.match(/src[\\/]design[\\/]([\w.]+)/); d ? add(d[1], `${d[1]}:${m.line}:${m.column} ${m.ruleId}: ${m.message}`) : add('_scaffold', `${f.filePath}:${m.line} ${m.message}`);
+    }
+  } catch { if (!es.ok) add('_scaffold', 'eslint failed: ' + es.out.slice(0, 600)); }
+  if (!Object.keys(errs).length) {
+    const b = sh('npx next build');
+    if (!b.ok) {
+      const lines = b.out.split('\n').filter(l => /error|Error|failed|src\/design/i.test(l)).slice(0, 40).join('\n');
+      const f = (b.out.match(/src\/design\/([\w.]+)/) || [])[1];
+      add(f || (/\.css/.test(b.out) ? 'theme.css' : 'Hero.tsx'), lines || b.out.slice(-2000));
+    }
+  }
+  return errs;
+}
+
+async function serveAndVerify() {
+  const srv = spawn('npx', ['next', 'start', '-p', PORT], { cwd: WORK, stdio: 'ignore', detached: true });
+  try {
+    for (let i = 0; i < 60; i++) { try { if ((await fetch(`http://localhost:${PORT}/`)).ok) break; } catch { /* starting */ } await new Promise(r => setTimeout(r, 1000)); }
+    return await verify({ dir: WORK, base: `http://localhost:${PORT}`, site, previous });
+  } finally { try { process.kill(-srv.pid); } catch { srv.kill(); } }
+}
+
+let final = null;
+for (let round = 0; round <= MAX_ROUNDS; round++) {
+  const errs = staticChecks();
+  const rec = { round, static_errors: Object.fromEntries(Object.entries(errs).map(([k, v]) => [k, v.length])) };
+  if (errs._scaffold) { rec.fatal = 'scaffold error (not a design problem): ' + errs._scaffold.slice(0, 5).join(' | '); log.rounds.push(rec); saveLog(); break; }
+  if (Object.keys(errs).length) {
+    log.rounds.push(rec); saveLog();
+    if (round === MAX_ROUNDS) break;
+    for (const [file, list] of Object.entries(errs)) { const m = await fixFile(WORK, file, list.join('\n'), brief); log.fixes.push({ round, file, reason: 'build/lint/type errors', model: m }); }
+    continue;
+  }
+  const results = await serveAndVerify();
+  rec.checks = results; log.rounds.push(rec); saveLog();
+  const failed = results.filter(r => !r.pass);
+  console.log(`round ${round}: ${results.length - failed.length}/${results.length} checks pass`);
+  failed.forEach(f => console.log(`  FAIL ${f.check}: ${f.details}`));
+  final = results;
+  if (!failed.length || round === MAX_ROUNDS) break;
+  const byFile = {};
+  for (const f of failed) (byFile[f.file || 'theme.css'] ||= []).push(`${f.check}: ${f.details}`);
+  for (const [file, list] of Object.entries(byFile)) {
+    if (!DESIGN_FILES.includes(file)) continue;
+    const m = await fixFile(WORK, file, list.join('\n'), brief); log.fixes.push({ round, file, reason: list.join(' / ').slice(0, 300), model: m });
+  }
+}
+
+const passed = !!final && final.every(r => r.pass);
+log.passed = passed; log.finished = new Date().toISOString();
+log.static_ok = !!final; saveLog();
+fs.writeFileSync('out/build/verify.json', JSON.stringify(final || [], null, 1));
+console.log(passed ? 'ALL CHECKS PASSED' : 'NOT PUBLISHED: checks still failing after fix rounds');
+process.exit(passed ? 0 : 1);

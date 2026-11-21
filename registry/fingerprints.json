@@ -1,0 +1,14 @@
+[
+ {
+  "site": "Indesign Studio (Jubilee Hills)", "url": "https://indesign-studio-concept.vercel.app",
+  "palette": "Deep forest green #101a16, bone #efe9df, LED amber #e7b25c", "palette_hex": {"bg": "#101a16", "accent": "#e7b25c"},
+  "typefaces": "Fraunces (serif display) + Geist (sans)",
+  "hero": "Real veneer double doors swing open in 3D onto their living-room render; warm dust in the light spill",
+  "three_d": "three.js floor plan: paper drawing, walls rise, furnished 3D apartment, room tour",
+  "interaction": "Rooms picked in the 3D plan carry into the enquiry; day/night dimmer relights a real bedroom render",
+  "layout": "Chaptered editorial with a pinned split stage (3D left, room panel right)",
+  "motion": "GSAP ScrollTrigger scrub + Lenis smooth scroll; pinned sections; sideways project rail",
+  "navigation": "Fixed transparent bar, solid on scroll, centred links, amber pill CTA",
+  "close": "Dark form + giant wordmark footer + GKB credit band"
+ }
+]

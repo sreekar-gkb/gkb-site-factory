@@ -1,0 +1,70 @@
+/* Fixed GKB elements. Colours, radius and fonts come from the site's own theme variables
+   (--bg --surface --fg --muted --accent --accent-contrast --radius --font-display --font-body),
+   so the credit fits each design without breaking its uniqueness. */
+
+.gkb-strip {
+  position: relative; z-index: 60;
+  padding: 6px 16px; text-align: center;
+  font: 500 12px/1.4 var(--font-body, system-ui), system-ui, sans-serif;
+  background: var(--fg, #111); color: var(--bg, #fff);
+}
+
+.gkb-logo { display: inline-flex; align-items: center; background: #fff; border-radius: 6px; padding: 4px 8px; line-height: 0; }
+.gkb-logo img { height: auto; }
+
+.gkb-wm {
+  position: fixed; left: 16px; bottom: 16px; z-index: 70;
+  display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 6px 12px 6px 6px;
+  border-radius: var(--radius, 999px); text-decoration: none;
+  background: var(--surface, #fff); color: var(--fg, #111);
+  box-shadow: 0 6px 24px rgb(0 0 0 / 0.18); font: 600 13px/1 var(--font-body, system-ui), system-ui, sans-serif;
+  transition: opacity .3s, transform .3s;
+}
+.gkb-wm[data-hidden="true"] { opacity: 0; transform: translateY(12px); pointer-events: none; }
+@media (max-width: 560px) { .gkb-wm__text { display: none; } .gkb-wm { padding-right: 10px; } }
+
+.gkb-credit {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 24px max(16px, 5vw) calc(24px + env(safe-area-inset-bottom));
+  background: var(--fg, #111); color: var(--bg, #fff);
+  font: 400 14px/1.4 var(--font-body, system-ui), system-ui, sans-serif;
+}
+.gkb-credit__brand { display: flex; align-items: center; gap: 14px; }
+.gkb-credit__brand small { opacity: .8; }
+.gkb-credit__cta {
+  display: inline-flex; flex-direction: column; gap: 4px; padding: 12px 18px; text-decoration: none;
+  border-radius: var(--radius, 12px); background: var(--accent, #c80); color: var(--accent-contrast, #fff);
+}
+.gkb-credit__cta b { display: inline-flex; align-items: center; gap: 8px; font-size: 16px; }
+
+.gkb-chat { position: fixed; right: 16px; bottom: 16px; z-index: 71; display: flex; flex-direction: column; align-items: flex-end; gap: 10px;
+  font: 400 14px/1.45 var(--font-body, system-ui), system-ui, sans-serif; }
+.gkb-chat__toggle { min-height: 48px; min-width: 48px; padding: 0 18px; border: 0; border-radius: var(--radius, 999px); cursor: pointer;
+  background: var(--accent, #c80); color: var(--accent-contrast, #fff); font-weight: 700; box-shadow: 0 6px 24px rgb(0 0 0 / .22); }
+.gkb-chat__panel { width: min(360px, calc(100vw - 32px)); max-height: min(70vh, 560px); display: flex; flex-direction: column;
+  background: var(--surface, #fff); color: var(--fg, #111); border-radius: var(--radius, 16px); overflow: hidden; box-shadow: 0 16px 48px rgb(0 0 0 / .28); }
+.gkb-chat__panel header { display: grid; grid-template-columns: 1fr auto; padding: 12px 14px; background: var(--fg, #111); color: var(--bg, #fff); }
+.gkb-chat__panel header small { grid-column: 1; opacity: .75; font-size: 12px; }
+.gkb-chat__panel header button { grid-row: 1 / span 2; grid-column: 2; background: none; border: 0; color: inherit; font-size: 24px; cursor: pointer; min-width: 44px; }
+.gkb-chat__list { flex: 1; overflow-y: auto; padding: 12px; display: flex; flex-direction: column; gap: 8px; }
+.gkb-chat__msg { margin: 0; padding: 8px 12px; border-radius: 12px; max-width: 88%; }
+.gkb-chat__msg--bot { background: color-mix(in srgb, var(--fg, #111) 8%, transparent); align-self: flex-start; }
+.gkb-chat__msg--you { background: var(--accent, #c80); color: var(--accent-contrast, #fff); align-self: flex-end; }
+.gkb-chat__chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 12px 8px; }
+.gkb-chat__chips button { border: 1px solid color-mix(in srgb, var(--fg, #111) 25%, transparent); background: none; color: inherit;
+  border-radius: 999px; padding: 6px 10px; min-height: 32px; cursor: pointer; font: inherit; font-size: 13px; }
+.gkb-chat__panel form { display: flex; gap: 6px; padding: 10px; border-top: 1px solid color-mix(in srgb, var(--fg, #111) 12%, transparent); }
+.gkb-chat__panel input { flex: 1; min-width: 0; min-height: 44px; padding: 0 10px; border-radius: 10px; font: inherit; font-size: 16px;
+  border: 1px solid color-mix(in srgb, var(--fg, #111) 25%, transparent); background: var(--bg, #fff); color: var(--fg, #111); }
+.gkb-chat__panel form button { min-height: 44px; padding: 0 14px; border: 0; border-radius: 10px; background: var(--accent, #c80); color: var(--accent-contrast, #fff); font-weight: 700; cursor: pointer; }
+
+/* Demo enquiry form (shared, themed by variables) */
+.enquiry { display: grid; gap: 12px; max-width: 520px; }
+.enquiry label { display: grid; gap: 6px; font-weight: 600; }
+.enquiry input, .enquiry textarea { font: inherit; font-size: 16px; padding: 12px; border-radius: var(--radius, 10px);
+  border: 1px solid color-mix(in srgb, var(--fg, #111) 25%, transparent); background: var(--surface, #fff); color: var(--fg, #111); }
+.enquiry button { justify-self: start; min-height: 48px; padding: 0 22px; border: 0; border-radius: var(--radius, 999px);
+  background: var(--accent, #c80); color: var(--accent-contrast, #fff); font-weight: 700; cursor: pointer; }
+.enquiry small { opacity: .7; }
+
+@media (prefers-reduced-motion: reduce) { .gkb-wm { transition: none; } }

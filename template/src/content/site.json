@@ -1,0 +1,18 @@
+{
+  "business": {
+    "name": "Sample Studio", "tagline": "Template test content", "description": "Placeholder content used only to test-build the scaffold.",
+    "website": "https://example.com", "phones": ["+91 90000 00000"], "emails": ["hello@example.com"], "whatsapp": "",
+    "address": "Hyderabad", "hours": "", "socials": { "instagram": "https://instagram.com/example" }
+  },
+  "logo": null,
+  "pages": [
+    { "path": "/", "title": "Home", "label": "Home", "blocks": [
+      { "t": "h", "level": 2, "text": "What we do" }, { "t": "p", "text": "We design homes." },
+      { "t": "list", "items": ["Kitchens", "Wardrobes"] } ] },
+    { "path": "/about-us", "title": "About us", "label": "About", "blocks": [
+      { "t": "h", "level": 2, "text": "Our story" }, { "t": "p", "text": "Founded in Hyderabad." }, { "t": "quote", "text": "Great work." } ] },
+    { "path": "/projects/villa", "title": "Villa project", "label": "Villa", "blocks": [ { "t": "p", "text": "A villa." } ] }
+  ],
+  "footer": [ { "t": "p", "text": "Footer note." } ],
+  "images": []
+}

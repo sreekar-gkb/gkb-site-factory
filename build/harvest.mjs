@@ -1,0 +1,337 @@
+// Harvest a business's current website: every page (up to MAX_PAGES), every text block in order,
+// every image (downloaded, converted to WebP, visual duplicates merged), contact facts, logo, brand
+// colours and fonts. Output is the ground truth the rebuilt site must contain in full.
+// Usage: node build/harvest.mjs   (reads out/build/target.json, writes out/build/site/ + reports)
+// Politeness: one page at a time, 3-5 s between pages, 250 ms between image downloads, robots.txt respected.
+import { chromium } from 'playwright';
+import sharp from 'sharp';
+import fs from 'node:fs';
+import path from 'node:path';
+
+const MAX_PAGES = 40, MAX_IMAGES = 600;
+const T = JSON.parse(fs.readFileSync('out/build/target.json', 'utf8'));
+const OUT = 'out/build/site';
+fs.mkdirSync(`${OUT}/media`, { recursive: true });
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const pause = (a, b) => sleep(a + Math.random() * (b - a));
+const host = u => { try { return new URL(u).hostname.toLowerCase().replace(/^www\./, ''); } catch { return ''; } };
+const FILE = /\.(pdf|jpe?g|png|webp|gif|svg|zip|docx?|xlsx?|mp4|mp3|avif)(\?|$)/i;
+const SKIP = /\/(wp-admin|wp-login|wp-json|cart|checkout|my-account|feed|tag|author|login|register|cdn-cgi)\b|\/page\/\d+|\?(replytocom|share)=/i;
+
+function norm(u) {
+  try {
+    const x = new URL(u); x.hash = '';
+    const keep = [...x.searchParams.keys()].filter(k => /^(page_id|p|id|pid)$/i.test(k));
+    const q = new URLSearchParams(); keep.forEach(k => q.set(k, x.searchParams.get(k)));
+    x.search = q.toString() ? '?' + q : '';
+    return x.href.replace(/\/$/, '');
+  } catch { return null; }
+}
+
+async function robots(origin) {
+  try {
+    const r = await fetch(origin + '/robots.txt', { signal: AbortSignal.timeout(10000) });
+    if (!r.ok) return [];
+    const rules = []; let applies = false, sawRule = false;
+    for (const raw of (await r.text()).split(/\r?\n/)) {
+      const m = raw.replace(/#.*/, '').trim().match(/^([a-z-]+)\s*:\s*(.*)$/i); if (!m) continue;
+      const k = m[1].toLowerCase(), v = m[2].trim();
+      if (k === 'user-agent') { if (sawRule) { applies = false; sawRule = false; } if (v === '*') applies = true; }
+      else if (k === 'disallow' || k === 'allow') { sawRule = true; if (applies && k === 'disallow' && v) rules.push(v.replace(/\*.*$/, '')); }
+    }
+    return rules;
+  } catch { return []; }
+}
+
+async function sitemapUrls(origin) {
+  const out = new Set();
+  const read = async (u, depth = 0) => {
+    try {
+      const r = await fetch(u, { signal: AbortSignal.timeout(15000) }); if (!r.ok) return;
+      const xml = await r.text();
+      const locs = [...xml.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/gi)].map(m => m[1].replace(/&amp;/g, '&'));
+      if (/<sitemapindex/i.test(xml) && depth < 1) { for (const l of locs.slice(0, 6)) await read(l, depth + 1); }
+      else locs.forEach(l => out.add(l));
+    } catch { /* no sitemap */ }
+  };
+  await read(origin + '/sitemap.xml'); if (!out.size) await read(origin + '/sitemap_index.xml');
+  return [...out];
+}
+
+// ---------- in-page extraction (runs in the browser) ----------
+function extract() {
+  const abs = u => { try { return new URL(u, location.href).href; } catch { return null; } };
+  const vis = el => { const s = getComputedStyle(el); if (s.display === 'none' || s.visibility === 'hidden' || +s.opacity === 0) return false; const r = el.getBoundingClientRect(); return r.width > 0 && r.height > 0; };
+  const CHROME = 'header, nav, footer, [role="banner"], [role="navigation"], [role="contentinfo"], aside, script, style, noscript, template, svg, iframe, form, button, select';
+  const POPUP = /cookie|consent|gdpr|popup|modal|newsletter|whatsapp-|wa-chat|chat-widget/i;
+  const BLOCKY = 'p, h1, h2, h3, h4, h5, h6, li, blockquote, figcaption, ul, ol, table, section, article, div';
+  const clean = s => (s || '').replace(/\s+/g, ' ').trim();
+  const bestSrc = img => {
+    const set = img.getAttribute('srcset') || img.getAttribute('data-srcset') || '';
+    let best = null, bw = 0;
+    for (const part of set.split(',')) { const [u, w] = part.trim().split(/\s+/); const n = parseInt(w) || 0; if (u && n >= bw) { best = u; bw = n; } }
+    return abs(best || img.getAttribute('data-src') || img.getAttribute('data-lazy-src') || img.getAttribute('data-original') || img.currentSrc || img.src);
+  };
+
+  function walk(root, skipChrome) {
+    const blocks = [], seen = new Set();
+    const pushText = (t, text) => { text = clean(text); if (text.length < 2) return; const k = t + '|' + text; if (seen.has(k)) return; seen.add(k); blocks.push({ t, text }); };
+    const pushImg = (url, w, h, alt) => { if (!url || url.startsWith('data:')) return; blocks.push({ t: 'imgurl', url, w, h, alt: clean(alt).slice(0, 140) }); };
+    const HIDDEN_CONTENT = /accordion|tab|collapse|faq|panel|slide|carousel|swiper|slick|owl|gallery|lightbox/i;
+    const visit = (el, hiddenOk = false) => {
+      if (el.nodeType !== 1) return;
+      if (skipChrome && el.matches(CHROME)) return;
+      if (el.matches('script, style, noscript, template, svg, iframe')) return;
+      const idc = (el.id || '') + ' ' + (typeof el.className === 'string' ? el.className : '');
+      if (POPUP.test(idc)) return;
+      if (!hiddenOk && !vis(el) && el.tagName !== 'IMG') {
+        // Hidden slides, tabs and accordion panels are real content: keep their text and images.
+        if (HIDDEN_CONTENT.test(idc) || el.closest('[class*="slide"], [class*="carousel"], [class*="swiper"], [class*="accordion"], [class*="tab"]')) {
+          [...el.children].forEach(c => visit(c, true)); return;
+        }
+        // Anything else hidden (mobile duplicates, closed menus): images only.
+        el.querySelectorAll('img').forEach(im => { const u = bestSrc(im); if (u) pushImg(u, im.naturalWidth, im.naturalHeight, im.alt || ''); });
+        return;
+      }
+      const tag = el.tagName;
+      // background images on any visible element of meaningful size
+      const bg = getComputedStyle(el).backgroundImage;
+      if (bg && bg.includes('url(')) { const r = el.getBoundingClientRect(); if (r.width >= 150 && r.height >= 100) for (const m of bg.matchAll(/url\(["']?([^"')]+)["']?\)/g)) pushImg(abs(m[1]), Math.round(r.width), Math.round(r.height), el.getAttribute('aria-label') || ''); }
+      if (/^H[1-6]$/.test(tag)) { const t = clean(el.innerText); if (t) { const k = 'h|' + t; if (!seen.has(k)) { seen.add(k); blocks.push({ t: 'h', level: +tag[1], text: t }); } } el.querySelectorAll('img').forEach(c => visit(c, hiddenOk)); return; }
+      if (tag === 'UL' || tag === 'OL') {
+        const items = [...el.children].filter(li => li.tagName === 'LI' && vis(li)).map(li => clean(li.innerText)).filter(Boolean);
+        if (items.length) { const k = 'list|' + items.join('|'); if (!seen.has(k)) { seen.add(k); blocks.push({ t: 'list', items }); } }
+        el.querySelectorAll('img').forEach(c => visit(c, hiddenOk)); return;
+      }
+      if (tag === 'BLOCKQUOTE') { pushText('quote', el.innerText); el.querySelectorAll('img').forEach(c => visit(c, hiddenOk)); return; }
+      if (tag === 'P' || tag === 'FIGCAPTION' || tag === 'DT' || tag === 'DD') { pushText('p', el.innerText); el.querySelectorAll('img').forEach(c => visit(c, hiddenOk)); return; }
+      if (tag === 'IMG') {
+        const r = el.getBoundingClientRect();
+        const w = el.naturalWidth || r.width, h = el.naturalHeight || r.height;
+        // Size is checked again after download, so lazy/hidden images (size 0 here) are still collected.
+        if (hiddenOk || !el.complete || (Math.max(w, r.width) >= 100 && Math.max(h, r.height) >= 80)) pushImg(bestSrc(el), Math.round(w), Math.round(h), el.alt || el.title || '');
+        return;
+      }
+      if (tag === 'A') {
+        const href = el.getAttribute('href') || '';
+        if (/\.(jpe?g|png|webp)(\?|$)/i.test(href)) { const im = el.querySelector('img'); pushImg(abs(href), im?.naturalWidth || 0, im?.naturalHeight || 0, im?.alt || ''); if (im) return; }
+      }
+      if (tag === 'TABLE') { for (const tr of el.querySelectorAll('tr')) { const cells = [...tr.children].map(c => clean(c.innerText)).filter(Boolean); if (cells.length) pushText('p', cells.join(' · ')); } return; }
+      // Leaf text inside generic containers (page builders put copy in divs/spans)
+      const hasBlockChild = [...el.children].some(c => c.matches(BLOCKY) || c.querySelector(BLOCKY));
+      if (!hasBlockChild) {
+        const own = clean([...el.childNodes].map(n => (n.nodeType === 3 ? n.textContent : n.nodeType === 1 && !n.matches(CHROME) ? n.innerText : '')).join(' '));
+        if (own.split(' ').length >= 2 && own.length >= 3) { pushText('p', own); el.querySelectorAll('img').forEach(c => visit(c, hiddenOk)); return; }
+      }
+      [...el.children].forEach(c => visit(c, hiddenOk));
+    };
+    visit(root);
+    return blocks;
+  }
+
+  const body = walk(document.body, true);
+  const footEl = document.querySelector('footer, [role="contentinfo"]');
+  const footer = footEl ? walk(footEl, false) : [];
+  const headerEl = document.querySelector('header, [role="banner"]') || document.body;
+  const logoEl = [...headerEl.querySelectorAll('img')].find(i => /logo/i.test(i.src + i.alt + i.className + (i.parentElement?.className || ''))) || headerEl.querySelector('img');
+  const links = [...document.querySelectorAll('a[href]')].map(a => ({ href: abs(a.getAttribute('href')), text: clean(a.innerText).slice(0, 40), nav: !!a.closest('header, nav, [role="navigation"]') }));
+  const colorCount = {};
+  const addC = c => { const m = c && c.match(/rgba?\((\d+),\s*(\d+),\s*(\d+)(?:,\s*([\d.]+))?/); if (!m || (m[4] !== undefined && +m[4] < 0.5)) return; const [r, g, b] = [+m[1], +m[2], +m[3]]; if (Math.max(r, g, b) - Math.min(r, g, b) < 18) return; const hex = '#' + [r, g, b].map(x => x.toString(16).padStart(2, '0')).join(''); colorCount[hex] = (colorCount[hex] || 0) + 1; };
+  document.querySelectorAll('header, nav, footer, a, button, h1, h2, h3, [class*="btn"], [class*="button"]').forEach(el => { const s = getComputedStyle(el); addC(s.backgroundColor); addC(s.color); addC(s.borderTopColor); });
+  const h1 = document.querySelector('h1, h2');
+  return {
+    title: document.title, metaDesc: document.querySelector('meta[name="description"]')?.content || '',
+    body, footer, links,
+    logo: logoEl ? { url: bestSrc(logoEl), alt: logoEl.alt } : null,
+    text: document.body.innerText,
+    tel: [...document.querySelectorAll('a[href^="tel:"]')].map(a => a.getAttribute('href').slice(4)),
+    mail: [...document.querySelectorAll('a[href^="mailto:"]')].map(a => a.getAttribute('href').slice(7).split('?')[0]),
+    wa: [...document.querySelectorAll('a[href*="wa.me"], a[href*="whatsapp.com"]')].map(a => a.href),
+    social: [...document.querySelectorAll('a[href]')].map(a => a.href).filter(h => /instagram\.com|facebook\.com|linkedin\.com|youtube\.com|pinterest\.|twitter\.com|x\.com\//i.test(h)),
+    colors: Object.entries(colorCount).sort((a, b) => b[1] - a[1]).slice(0, 6).map(([c]) => c),
+    fonts: { heading: h1 ? getComputedStyle(h1).fontFamily : '', body: getComputedStyle(document.body).fontFamily },
+  };
+}
+
+// ---------- crawl ----------
+const browser = await chromium.launch({ headless: true });
+const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+const page = await ctx.newPage();
+const report = { target: T, started: new Date().toISOString(), pages: [], errors: [], skipped_pages: [] };
+
+await page.goto(T.website, { waitUntil: 'domcontentloaded', timeout: 60000 });
+await page.waitForLoadState('networkidle', { timeout: 10000 }).catch(() => {});
+const origin = new URL(page.url()).origin, H = host(origin), homeUrl = norm(page.url());
+await page.screenshot({ path: 'out/build/before.jpg', type: 'jpeg', quality: 70 });
+const disallow = await robots(origin);
+const allowed = u => { try { const p = new URL(u).pathname; return !disallow.some(r => r && p.startsWith(r)); } catch { return false; } };
+const ok = u => u && host(u) === H && /^https?:/.test(u) && !FILE.test(u) && !SKIP.test(u) && allowed(u);
+
+const queue = [homeUrl], seen = new Set([homeUrl]), navLabel = new Map();
+const enqueue = (u, label, front) => { const n = norm(u); if (!n || !ok(n) || seen.has(n)) return; seen.add(n); front ? queue.splice(1, 0, n) : queue.push(n); if (label && !navLabel.has(n)) navLabel.set(n, label); };
+const pages = [];
+const scroll = () => page.evaluate(async () => { const h = Math.min(document.documentElement.scrollHeight, 40000); for (let y = 0; y < h; y += 600) { scrollTo(0, y); await new Promise(r => setTimeout(r, 180)); } scrollTo(0, 0); }).catch(() => {});
+
+for (let i = 0; i < queue.length && pages.length < MAX_PAGES; i++) {
+  const url = queue[i];
+  if (i > 0) {
+    await pause(3000, 5000);
+    try {
+      const r = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 45000 });
+      await page.waitForLoadState('networkidle', { timeout: 8000 }).catch(() => {});
+      if (host(page.url()) !== H) { report.skipped_pages.push(`${url}: redirects off-site`); continue; }
+      if (r && r.status() >= 400) {
+        const words = await page.evaluate(() => document.body.innerText.split(/\s+/).length).catch(() => 0);
+        if (words < 80) { report.skipped_pages.push(`${url}: HTTP ${r.status()}`); continue; }
+      }
+    } catch (e) { report.errors.push(`${url}: ${e.message.split('\n')[0]}`); continue; }
+  }
+  await scroll(); await page.waitForTimeout(1200);
+  const d = await page.evaluate(extract);
+  pages.push({ url: i === 0 ? homeUrl : norm(page.url()) || url, ...d });
+  report.pages.push({ url, blocks: d.body.length });
+  console.log(`page ${pages.length}: ${url} (${d.body.length} blocks)`);
+  if (i === 0) {
+    d.links.filter(l => l.nav).forEach(l => enqueue(l.href, l.text, false));
+    for (const u of await sitemapUrls(origin)) enqueue(u, '', false);
+  }
+  d.links.forEach(l => enqueue(l.href, l.nav ? l.text : '', false));
+}
+report.pages_found = seen.size;
+if (queue.length > MAX_PAGES) report.truncated = `${queue.length} pages found; first ${MAX_PAGES} harvested`;
+
+// ---------- images: download, convert, dedupe ----------
+const allImgUrls = [];
+const addUrl = u => { if (u && !allImgUrls.includes(u)) allImgUrls.push(u); };
+for (const p of pages) for (const b of [...p.body, ...(p === pages[0] ? p.footer : [])]) if (b.t === 'imgurl') addUrl(b.url);
+const logoUrl = pages[0]?.logo?.url;
+const media = new Map(); // url -> id
+const hashes = []; // {id, hash, area}
+const images = [];
+
+async function dhash(buf) {
+  const px = await sharp(buf).grayscale().resize(9, 8, { fit: 'fill' }).raw().toBuffer();
+  let h = 0n; for (let y = 0; y < 8; y++) for (let x = 0; x < 8; x++) { h = (h << 1n) | (px[y * 9 + x] > px[y * 9 + x + 1] ? 1n : 0n); }
+  return h;
+}
+const ham = (a, b) => { let x = a ^ b, n = 0; while (x) { n += Number(x & 1n); x >>= 1n; } return n; };
+
+async function download(url) {
+  const r = await fetch(url, { headers: { Referer: origin + '/', 'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131 Safari/537.36' }, signal: AbortSignal.timeout(30000) });
+  if (!r.ok) throw new Error(`HTTP ${r.status}`);
+  return Buffer.from(await r.arrayBuffer());
+}
+
+let n = 0;
+report.images = { found: allImgUrls.length, saved: 0, merged_duplicates: 0, too_small: 0, failed: [] };
+for (const url of allImgUrls.slice(0, MAX_IMAGES)) {
+  try {
+    const buf = await download(url);
+    const meta = await sharp(buf, { animated: false }).metadata();
+    if (!meta.width || meta.width < 100 || meta.height < 80) { report.images.too_small++; continue; }
+    const h = await dhash(buf);
+    const dup = hashes.find(x => ham(x.hash, h) <= 3);
+    if (dup) {
+      media.set(url, dup.id); report.images.merged_duplicates++;
+      if (meta.width * meta.height > dup.area) { // keep the larger copy
+        const info = await sharp(buf).rotate().resize({ width: 1920, withoutEnlargement: true }).webp({ quality: 78 }).toFile(`${OUT}/media/${dup.id}.webp`);
+        Object.assign(images.find(i => i.id === dup.id), { w: info.width, h: info.height }); dup.area = meta.width * meta.height;
+      }
+      continue;
+    }
+    const id = `m${String(++n).padStart(3, '0')}`;
+    const info = await sharp(buf).rotate().resize({ width: 1920, withoutEnlargement: true }).webp({ quality: 78 }).toFile(`${OUT}/media/${id}.webp`);
+    hashes.push({ id, hash: h, area: meta.width * meta.height }); media.set(url, id);
+    images.push({ id, src: `/media/${id}.webp`, w: info.width, h: info.height, alt: '', orig: url });
+    report.images.saved++;
+  } catch (e) { report.images.failed.push(`${url}: ${e.message}`); }
+  await sleep(250);
+}
+if (allImgUrls.length > MAX_IMAGES) report.images.truncated = `${allImgUrls.length} images found; first ${MAX_IMAGES} processed`;
+
+let logo = null;
+if (logoUrl) {
+  try { const buf = await download(logoUrl); await sharp(buf).resize({ height: 160, withoutEnlargement: true }).webp({ quality: 90 }).toFile(`${OUT}/media/logo.webp`); logo = '/media/logo.webp'; }
+  catch (e) { report.errors.push(`logo: ${e.message}`); }
+}
+
+// ---------- assemble site.json ----------
+const usedPaths = new Set();
+function sitePath(u, i) {
+  if (i === 0) return '/';
+  let p = new URL(u).pathname.toLowerCase().replace(/\.(aspx?|php|html?)$/, '').replace(/\/default$/, '').replace(/[^a-z0-9/]+/g, '-').replace(/-+/g, '-').replace(/\/+/g, '/').replace(/(^-|-$)/g, '').replace(/\/$/, '');
+  const q = new URL(u).searchParams; for (const [k, v] of q) p += `-${k}-${v}`.toLowerCase().replace(/[^a-z0-9-]/g, '');
+  if (!p || p === '/') p = `/page-${i}`;
+  if (!p.startsWith('/')) p = '/' + p;
+  let out = p, k = 2; while (usedPaths.has(out) || out === '/thanks') out = `${p}-${k++}`;
+  usedPaths.add(out); return out;
+}
+const clip = (s, n) => (s.length > n ? s.slice(0, s.lastIndexOf(' ', n) > 8 ? s.lastIndexOf(' ', n) : n).trim() : s);
+const stripBrand = t => clip(t.split(/\s[|–—-]\s/)[0].trim() || t, 70);
+
+function toBlocks(raw) {
+  const out = []; let pending = [];
+  const flush = () => { if (pending.length) { out.push({ t: 'img', ids: [...new Set(pending)] }); pending = []; } };
+  for (const b of raw) {
+    if (b.t === 'imgurl') { const id = media.get(b.url); if (id) { pending.push(id); const im = images.find(i => i.id === id); if (im && !im.alt && b.alt) im.alt = b.alt; } continue; }
+    flush(); out.push(b);
+  }
+  flush(); return out;
+}
+
+// Body text that repeats on 3+ pages is boilerplate: keep its first occurrence only.
+const freq = new Map();
+for (const p of pages) for (const b of new Set(p.body.filter(b => b.t !== 'imgurl').map(b => JSON.stringify(b)))) freq.set(b, (freq.get(b) || 0) + 1);
+const kept = new Set();
+const sitePages = pages.map((p, i) => {
+  const body = p.body.filter(b => { if (b.t === 'imgurl') return true; const k = JSON.stringify(b); if ((freq.get(k) || 0) < 3) return true; if (kept.has(k)) return false; kept.add(k); return true; });
+  const h1 = body.find(b => b.t === 'h' && b.level === 1)?.text;
+  const title = i === 0 ? 'Home' : stripBrand(h1 || p.title || `Page ${i}`);
+  const label = i === 0 ? 'Home' : clip(navLabel.get(p.url) || title, 24);
+  return { path: sitePath(p.url, i), title, label, source_url: p.url, blocks: toBlocks(body) };
+});
+// Footer of the home page (texts already in a page body are not repeated).
+const bodyTexts = new Set(sitePages.flatMap(p => p.blocks.map(b => JSON.stringify(b))));
+const footer = toBlocks((pages[0]?.footer || []).filter(b => b.t === 'imgurl' || !bodyTexts.has(JSON.stringify(b))));
+
+// Images that were downloaded but are referenced by no block (e.g. merged later) are appended to their first page.
+const referenced = new Set([...sitePages, { blocks: footer }].flatMap(p => p.blocks.flatMap(b => (b.t === 'img' ? b.ids : []))));
+const orphans = images.filter(i => !referenced.has(i.id)).map(i => i.id);
+if (orphans.length) sitePages[0].blocks.push({ t: 'img', ids: orphans });
+images.forEach((im, k) => { if (!im.alt) im.alt = `Photo ${k + 1} from ${T.name}`; });
+
+// Contact facts from every page.
+const all = pages.map(p => p.text).join('\n');
+const uniq = a => [...new Set(a.map(s => s.trim()).filter(Boolean))];
+const phoneNorm = p => p.replace(/[^\d+]/g, '').replace(/^0/, '+91').replace(/^(\d{10})$/, '+91$1');
+const phones = uniq([...pages.flatMap(p => p.tel), ...(all.match(/(?:\+91[\s-]?)?[6-9]\d{4}[\s-]?\d{5}\b|\b0\d{2,4}[\s-]\d{3,4}[\s-]?\d{4}\b/g) || [])]);
+const phonesOut = []; const seenP = new Set();
+for (const p of phones) { const k = phoneNorm(p).slice(-10); if (k.length === 10 && !seenP.has(k)) { seenP.add(k); phonesOut.push(p.trim()); } }
+const emails = uniq([...pages.flatMap(p => p.mail), ...(all.match(/[\w.+-]+@[\w-]+\.[\w.]{2,}/g) || [])]).filter(e => !/\.(png|jpe?g|webp|gif)$/i.test(e) && !/sentry|wixpress|example/i.test(e)).map(e => e.toLowerCase());
+const waLink = pages.flatMap(p => p.wa)[0] || '';
+const wa = (waLink.match(/(?:wa\.me\/|phone=)(\+?\d{10,13})/) || [])[1] || '';
+const addrLine = (all.match(/[^\n]{0,160}(?:Hyderabad|Secunderabad|Telangana)[^\n]{0,60}\b5\d{5}\b[^\n]{0,20}/i) || all.match(/[^\n]{10,160}\b50\d{4}\b/) || [''])[0].replace(/^(address|location|office)\s*[:\-]\s*/i, '').trim();
+const hours = (all.match(/(?:mon(?:day)?|open)[^\n]{0,60}\d{1,2}(?::\d{2})?\s*(?:am|a\.m\.)[^\n]{0,30}\d{1,2}(?::\d{2})?\s*(?:pm|p\.m\.)[^\n]{0,30}/i) || [''])[0].trim();
+const socials = {};
+for (const u of uniq(pages.flatMap(p => p.social))) {
+  const k = /instagram/i.test(u) ? 'instagram' : /facebook/i.test(u) ? 'facebook' : /linkedin/i.test(u) ? 'linkedin' : /youtube/i.test(u) ? 'youtube' : /pinterest/i.test(u) ? 'pinterest' : 'x';
+  if (!socials[k] && !/sharer|share\?|intent\/tweet/i.test(u)) socials[k] = u;
+}
+const home0 = pages[0];
+const firstP = sitePages[0].blocks.find(b => b.t === 'p')?.text || '';
+const site = {
+  business: {
+    name: T.name.replace(/\s+/g, ' ').trim(), tagline: clip(home0.metaDesc || '', 160), description: clip(home0.metaDesc || firstP, 400),
+    website: T.website, phones: phonesOut.slice(0, 4), emails: emails.slice(0, 3), whatsapp: wa, address: addrLine.slice(0, 220), hours: hours.slice(0, 120), socials,
+  },
+  logo, pages: sitePages.map(({ source_url, ...p }) => p), footer, images: images.map(({ orig, ...i }) => i),
+};
+fs.writeFileSync(`${OUT}/site.json`, JSON.stringify(site, null, 1));
+fs.writeFileSync('out/build/brand.json', JSON.stringify({ colors: home0.colors, fonts: home0.fonts, title: home0.title, metaDesc: home0.metaDesc }, null, 1));
+fs.writeFileSync('out/build/sources.json', JSON.stringify({ pages: sitePages.map(p => ({ path: p.path, source_url: p.source_url })), images: images.map(i => ({ id: i.id, orig: i.orig })) }, null, 1));
+report.finished = new Date().toISOString();
+report.summary = { pages: sitePages.length, text_blocks: sitePages.reduce((n, p) => n + p.blocks.filter(b => b.t !== 'img').length, 0) + footer.length, images: images.length, logo: !!logo,
+  words: JSON.stringify(sitePages.map(p => p.blocks)).split(/\s+/).length, phones: site.business.phones.length, emails: site.business.emails.length };
+fs.writeFileSync('out/build/harvest-report.json', JSON.stringify(report, null, 1));
+console.log('Harvest:', JSON.stringify(report.summary), 'images', JSON.stringify({ ...report.images, failed: report.images.failed.length }));
+await browser.close();
