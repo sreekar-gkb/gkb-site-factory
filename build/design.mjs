@@ -95,6 +95,7 @@ Return exactly:
         system: 'You compare two website design concepts dimension by dimension. Answer with JSON only.',
         user: `For each dimension say "same" if the two concepts share the same distinctive core idea (same concept, even if worded differently), else "different".
 Judge the distinctive idea, not generic traits that almost every website shares (a sticky header, a contact band at the end, fade-in on scroll, a dark background): those alone do not make two concepts the same.
+Every site is built with the same toolkit (react-three-fiber for 3D, GSAP + ScrollTrigger and Lenis for motion), so naming the same library never makes a dimension "same": compare what the visitor actually sees and does.
 A (new): ${JSON.stringify({ hero: b.hero, three_d: b.three_d, interaction: b.interaction, layout: b.layout, motion: b.motion, navigation: b.navigation, close: b.close })}
 B (existing ${r.site}): ${JSON.stringify({ hero: r.hero, three_d: r.three_d, interaction: r.interaction, layout: r.layout, motion: r.motion, navigation: r.navigation, close: r.close })}
 Return {"hero": "same|different", "three_d": "...", "interaction": "...", "layout": "...", "motion": "...", "navigation": "...", "close": "..."}`,
