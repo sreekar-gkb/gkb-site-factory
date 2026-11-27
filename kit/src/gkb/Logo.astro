@@ -1,0 +1,9 @@
+---
+// The GKB Labs logo is drawn for a light ground, so it always sits on its own white tile.
+const { height = 30 } = Astro.props as { height?: number };
+---
+<span class="gkb-logo">
+  <img src="/gkb/gkb-labs-logo.png"
+    srcset="/gkb/gkb-labs-logo.png 1x, /gkb/gkb-labs-logo@2x.png 2x, /gkb/gkb-labs-logo@3x.png 3x"
+    alt="GKB Labs, get IT straight" width={Math.round((height * 165) / 61)} height={height} loading="lazy" decoding="async" />
+</span>

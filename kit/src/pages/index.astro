@@ -1,0 +1,9 @@
+---
+// Home page. The layout comes from src/design/spec.json "home":
+//   showcase -> src/homes/Showcase.astro (full-screen photo hero; luxury residential)
+//   practice -> src/homes/Practice.astro (split hero with key facts, clients, process; established firms)
+import Showcase from '../homes/Showcase.astro';
+import Practice from '../homes/Practice.astro';
+import { spec } from '../lib/site';
+---
+{spec.home === 'practice' ? <Practice /> : <Showcase />}

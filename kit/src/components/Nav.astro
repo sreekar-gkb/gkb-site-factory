@@ -1,0 +1,64 @@
+---
+// Top navigation, same links and order as the business's own site. On the home page it starts transparent
+// over the hero photo and turns solid after scrolling. Phones get a full-screen menu.
+import { site, navLinks, tel, phone } from '../lib/site';
+const { overlay = false } = Astro.props as { overlay?: boolean };
+const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+---
+<header class:list={['nav', { 'nav--overlay': overlay }]} data-nav-bar transition:animate="none">
+  <div class="nav__in">
+    <a href="/" class="nav__brand" aria-label={`${site.business.name}, home`}>
+      {site.logo ? <img src={site.logo} alt="" width="56" height="56" /> : <span>{site.business.name}</span>}
+    </a>
+    <nav aria-label="Main">
+      <ul>{navLinks.map(l => l.children ? (
+        <li class="nav__dd">
+          <a href={l.href} aria-current={l.children.some(c => c.href === path) ? 'page' : undefined} aria-haspopup="true">{l.label} <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 4l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></a>
+          <ul class="nav__sub">{l.children.map(c => <li><a href={c.href} aria-current={c.href === path ? 'page' : undefined}>{c.label}</a></li>)}</ul>
+        </li>
+      ) : <li><a href={l.href} aria-current={l.href === path ? 'page' : undefined}>{l.label}</a></li>)}</ul>
+    </nav>
+    {phone && <a class="btn nav__cta" href={tel}>Call Now</a>}
+    <button type="button" class="nav__menu" data-menu-toggle aria-expanded="false" aria-controls="mobile-menu" aria-label="Menu"><span></span><span></span></button>
+  </div>
+</header>
+<div class="mmenu" data-menu id="mobile-menu">
+  <ul>{navLinks.flatMap(l => l.children ?? [l]).map((l, i) => <li style={`--i:${i}`}><a href={l.href} aria-current={l.href === path ? 'page' : undefined}>{l.label}</a></li>)}</ul>
+  {phone && <a class="btn" href={tel}>Call {phone}</a>}
+</div>
+<style>
+  /* Solid (no backdrop blur): blurring everything behind a pinned bar costs a repaint on every scroll frame. */
+  .nav { position: relative; z-index: 50; background: var(--bg);
+    border-bottom: 1px solid color-mix(in srgb, var(--accent) 18%, transparent); transition: background-color .4s, border-color .4s; }
+  .nav--overlay { background: linear-gradient(rgb(0 0 0 / .55), transparent); border-color: transparent; margin-bottom: -88px; }
+  .nav--overlay[data-scrolled="true"] { background: var(--bg); border-color: color-mix(in srgb, var(--accent) 18%, transparent); }
+  .nav__in { width: min(1320px, 100% - 32px); margin-inline: auto; display: flex; align-items: center; gap: 28px; min-height: 88px; }
+  .nav__brand { margin-right: auto; display: flex; align-items: center; font: 500 1.3rem/1 var(--font-display); text-decoration: none; color: var(--ink); }
+  .nav__brand img { height: 56px; width: auto; }
+  .nav ul { display: flex; gap: 30px; list-style: none; margin: 0; padding: 0; }
+  .nav ul a { position: relative; display: block; padding: 10px 0; text-decoration: none; color: color-mix(in srgb, var(--ink) 82%, transparent);
+    font: 400 .9rem/1 var(--font-body); letter-spacing: .04em; transition: color .3s; }
+  .nav ul a::after { content: ''; position: absolute; left: 0; right: 0; bottom: 2px; height: 1px; background: var(--accent); transform: scaleX(0); transition: transform .35s; }
+  .nav ul a:hover, .nav ul a[aria-current="page"] { color: var(--accent-text); }
+  .nav ul a:hover::after, .nav ul a[aria-current="page"]::after { transform: scaleX(1); }
+  .nav ul a svg { display: inline; vertical-align: 1px; margin-left: 2px; }
+  .nav__dd { position: relative; }
+  .nav ul.nav__sub { position: absolute; top: 100%; left: -18px; display: grid; gap: 0; min-width: 210px; padding: 10px 0; background: var(--bg);
+    border: 1px solid color-mix(in srgb, var(--accent) 22%, transparent); border-radius: var(--r); box-shadow: 0 18px 40px rgb(0 0 0 / .3);
+    opacity: 0; visibility: hidden; transform: translateY(6px); transition: opacity .25s, transform .25s, visibility .25s; }
+  .nav__dd:hover .nav__sub, .nav__dd:focus-within .nav__sub { opacity: 1; visibility: visible; transform: none; }
+  .nav__sub a { padding: 11px 18px; white-space: nowrap; }
+  .nav__sub a::after { display: none; }
+  .nav__cta { min-height: 44px; padding: 0 1.3em; }
+  .nav__menu { display: none; position: relative; z-index: 90; width: 48px; height: 48px; place-content: center; gap: 7px; border: 0; background: none; color: var(--ink); cursor: pointer; }
+  .nav__menu span { display: block; width: 26px; height: 1.5px; background: currentColor; transition: transform .3s; }
+  .nav__menu[aria-expanded="true"] span:first-child { transform: translateY(4.25px) rotate(45deg); }
+  .nav__menu[aria-expanded="true"] span:last-child { transform: translateY(-4.25px) rotate(-45deg); }
+  .mmenu { position: fixed; inset: 0; z-index: 80; display: none; flex-direction: column; justify-content: center; gap: 36px; padding: 180px 28px 48px; background: var(--bg); overflow-y: auto; }
+  .mmenu[data-open] { display: flex; }
+  .mmenu ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+  .mmenu li { animation: gkbRise .5s calc(var(--i) * 45ms) both; }
+  .mmenu a:not(.btn) { font: 500 clamp(2rem, 9vw, 2.8rem)/1.3 var(--font-display); text-decoration: none; }
+  .mmenu a[aria-current="page"] { color: var(--accent-text); }
+  @media (max-width: 1080px) { .nav nav, .nav__cta { display: none; } .nav__menu { display: grid; } .nav__in { min-height: 72px; } .nav__brand img { height: 46px; } .nav--overlay { margin-bottom: -72px; } }
+</style>

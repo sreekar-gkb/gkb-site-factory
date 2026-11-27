@@ -1,0 +1,30 @@
+---
+// Mandatory GKB demo chat assistant, bottom-right on every page. Answers only from the business's own
+// published content (chat-data.ts); sends and stores nothing. Stays open across page changes.
+import { plainName } from '../lib/site';
+---
+<div class="gkb-chat" data-gkb="chatbot" data-open="false" transition:persist="gkb-chat">
+  <section class="gkb-chat__panel" id="gkb-chat-panel" aria-label={`Ask about ${plainName}`} hidden>
+    <header class="gkb-chat__head">
+      <span class="gkb-chat__dot" aria-hidden="true"></span>
+      <div><b>Ask {plainName}</b><small>Demo assistant · sends and stores nothing</small></div>
+      <button type="button" data-chat-close aria-label="Close chat">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </header>
+    <div class="gkb-chat__list" aria-live="polite"></div>
+    <div class="gkb-chat__chips"></div>
+    <form class="gkb-chat__form">
+      <input type="text" placeholder="Type a question" aria-label="Your question" data-gkb="chat-input" autocomplete="off" maxlength="200" />
+      <button type="submit" aria-label="Send">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6"/></svg>
+      </button>
+    </form>
+  </section>
+  <button type="button" class="gkb-chat__toggle" data-gkb="chat-toggle" aria-expanded="false" aria-controls="gkb-chat-panel" aria-label="Open chat assistant">
+    <svg class="gkb-chat__ico-open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h.01M12 10h.01M16 10h.01" stroke-width="2.4" stroke-linecap="round"/></svg>
+    <svg class="gkb-chat__ico-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    <span class="gkb-chat__label">Ask us</span>
+  </button>
+</div>
+<script>import './chat';</script>

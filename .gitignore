@@ -3,3 +3,5 @@ out/
 .next/
 *.tsbuildinfo
 __pycache__/
+dist/
+.astro/

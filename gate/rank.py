@@ -74,8 +74,15 @@ for t in targets:
         'passed': not fails, 'fails': fails, 'checked_at': g['checked_at'], 'borderline': bool(t.get('borderline')),
     })
 
-passed = sorted([r for r in rows if r['passed']], key=lambda r: (r['reach'], r['score']))
-failed = sorted([r for r in rows if not r['passed']], key=lambda r: r['score'])
+# Merge with the existing queue: sites judged in this run replace their old entries, all others are kept
+# (a refill run only judges new sites and must not drop the rest of the queue).
+qp = os.path.join(ROOT, 'data', 'queue.json')
+old = json.load(open(qp, encoding='utf-8')) if os.path.exists(qp) else {}
+fresh = {r['slug'] for r in rows}
+keep_q = [r for r in old.get('queue', []) if r.get('slug') not in fresh]
+keep_r = [r for r in old.get('rejected', []) if r.get('slug') not in fresh]
+passed = sorted(keep_q + [r for r in rows if r['passed']], key=lambda r: (r['reach'], r['score']))
+failed = sorted(keep_r + [r for r in rows if not r['passed']], key=lambda r: r['score'])
 for i, r in enumerate(passed, 1): r['rank'] = i
 today = datetime.date.today().isoformat()
 json.dump({'generated': today, 'rule': 'score < 70, content gate G1-G6, ranked by lowest Reach then lowest score',

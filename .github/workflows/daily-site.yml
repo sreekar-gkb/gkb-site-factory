@@ -1,0 +1,94 @@
+name: Daily site (one business, queue to live link)
+# Every day: the worst-scoring business in the queue is harvested, mapped and designed by free models, built,
+# verified, compared with their current site, reviewed, deployed to Cloudflare Pages (noindex) and reported as
+# an Issue with the live link and an email draft. Nothing is emailed: the draft waits for approval.
+# When fewer than 7 businesses are left in the queue, it starts a refill (discover -> audit -> content gate).
+on:
+  schedule:
+    - cron: '30 2 * * *'   # 08:00 IST
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: 'Queue slug to build instead of the next one (optional)'
+        default: ''
+      deploy:
+        description: 'Deploy to Cloudflare (no = build, verify and review only)'
+        type: choice
+        options: ['yes', 'no']
+        default: 'yes'
+permissions:
+  contents: write
+  issues: write
+  actions: write
+concurrency:
+  group: daily-site
+  cancel-in-progress: false
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            kit/package-lock.json
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Build one site, queue to live link
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          # Deploy only when asked and when the Cloudflare secrets exist.
+          DEPLOY: ${{ (inputs.deploy || 'yes') == 'yes' && secrets.CLOUDFLARE_API_TOKEN != '' && '1' || '0' }}
+        run: node pipeline/daily.mjs "${{ inputs.slug }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: site-${{ github.run_number }}
+          path: |
+            out/build/compare/
+            out/build/original/
+            out/build/shots/
+            out/build/photos-*.jpg
+            out/build/*.json
+            out/build/*.md
+            out/build/*.log
+          retention-days: 30
+      - name: Save records
+        if: always()
+        run: |
+          git config user.name "gkb-site-factory[bot]"
+          git config user.email "sreekar-gkb@users.noreply.github.com"
+          git add data/build_attempts.json data/redesigned.json registry/kit-sites.json sites/ 2>/dev/null || true
+          git commit -m "Daily site run ${{ github.run_number }}: $(node -e "const s=require('./out/build/status.json');console.log((s.target?.project||'none')+' '+s.outcome)" 2>/dev/null)" || echo "no change"
+          git pull --rebase --autostash && git push
+      - name: Report as an Issue
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create daily-site --color 5319E7 --description "Daily site run" 2>/dev/null || true
+          T=$(node -e "const s=require('./out/build/status.json');console.log((s.target?.name||'no site')+': '+s.outcome)" 2>/dev/null || echo "run failed")
+          { cat out/build/summary.md 2>/dev/null || echo "No summary (the run stopped early)."; echo; echo "Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"; } > /tmp/body.md
+          gh issue create --title "Site of the day $(date -u +%F): $T" --label daily-site --body-file /tmp/body.md
+      - name: Refill the queue when it runs low
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          LEFT=$(python3 -c "
+          import json
+          from urllib.parse import urlparse
+          d=lambda u: urlparse(u or '').netloc.lower().removeprefix('www.')
+          q=json.load(open('data/queue.json')).get('queue',[]); done={r.get('domain') for r in json.load(open('data/redesigned.json'))}
+          a=json.load(open('data/build_attempts.json'))
+          print(sum(1 for r in q if d(r['website']) not in done and a.get(r['slug'],{}).get('failed',0)<2))")
+          echo "Businesses left in the queue: $LEFT"
+          if [ "$LEFT" -lt 7 ]; then gh workflow run discover.yml -f searches=4 && echo "Refill started (discover -> audit -> content gate)"; fi

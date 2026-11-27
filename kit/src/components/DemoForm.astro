@@ -1,0 +1,30 @@
+---
+// Demo enquiry form. This is a concept site: submitting sends and stores nothing; it shows a note with the
+// business's real phone number instead.
+import { site, tel, phone } from '../lib/site';
+---
+<form class="df" data-demo-form>
+  <div class="df__row">
+    <label><span>Your name</span><input name="name" autocomplete="name" required /></label>
+    <label><span>Phone number</span><input name="phone" type="tel" autocomplete="tel" required /></label>
+  </div>
+  <label><span>Email address</span><input name="email" type="email" autocomplete="email" /></label>
+  <label><span>Your message</span><textarea name="message" rows="4"></textarea></label>
+  <button type="submit" class="btn">Send message</button>
+  <p class="df__note" data-demo-note hidden role="status">
+    This is a concept website, so nothing was sent.{phone && <span> Please call {site.business.name} on <a href={tel}>{phone}</a>.</span>}
+  </p>
+  <small class="muted">Demo form: this concept stores nothing.</small>
+</form>
+<style>
+  .df { display: grid; gap: 18px; }
+  .df__row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .df label { display: grid; gap: 8px; }
+  .df label span { font: 500 .74rem/1 var(--font-body); letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
+  .df input, .df textarea { font: inherit; font-size: 16px; padding: 14px 16px; border-radius: var(--r); color: var(--ink);
+    border: 1px solid color-mix(in srgb, var(--ink) 18%, transparent); background: color-mix(in srgb, var(--bg) 70%, transparent); transition: border-color .3s; }
+  .df input:focus, .df textarea:focus { outline: none; border-color: var(--accent); }
+  .df button { justify-self: start; }
+  .df__note { padding: 14px; border: 1px solid var(--accent); border-radius: var(--r); }
+  @media (max-width: 560px) { .df__row { grid-template-columns: 1fr; } }
+</style>

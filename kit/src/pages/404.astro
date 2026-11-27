@@ -1,0 +1,9 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import { site } from '../lib/site';
+---
+<Base title="Page not found">
+  <PageHero title="Page not found" image={site.hero.image} />
+  <section class="section"><div class="wrap"><p>This page does not exist in the concept site.</p><a class="btn" href="/">Back to home</a></div></section>
+</Base>

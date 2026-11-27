@@ -1,28 +1,56 @@
 # GKB Site Factory
 
-Cloud pipeline that finds Hyderabad interior-design websites, audits them, picks the ones worth
-redesigning, rebuilds them, verifies them and deploys each to its own Vercel project.
-Everything runs in GitHub Actions; nothing runs on a PC.
+Finds interior-design businesses with weak websites, rebuilds one site a day from their own content and
+photos, checks it, deploys it to Cloudflare Pages (hidden from search engines) and drafts an outreach email
+for a person to approve. Everything runs in GitHub Actions; no PC needs to be on.
 
-## Workflows (Actions tab → pick one → Run workflow)
+## The daily run (`Daily site`, 08:00 IST)
+`pipeline/daily.mjs`, one business per day:
+
+| Step | Script | Who decides |
+|---|---|---|
+| Pick the worst-scoring business in the queue not yet built | `build/pick.py` | code |
+| Harvest every page, text block, photo, contact detail (slow, polite) | `build/harvest.mjs` | code |
+| Screenshot their current site (desktop + phone) | `pipeline/original.mjs` | code |
+| Photo roles (hero, featured, logos, decorative) from contact sheets | `pipeline/content-ai.mjs` | free vision model, size rules as fallback |
+| Content map: pointers into their harvest, never written text | `pipeline/content-ai.mjs` + `pipeline/lib/map.mjs` | free model; code checks every pointer and sends errors back (4 rounds) |
+| Design spec: accent from their brand, ground tone, font pair, layout | `pipeline/spec-ai.mjs` + `pipeline/lib/color.mjs` | free model for taste; code for contrast (WCAG AA) and uniqueness |
+| Build the static site from the kit | `pipeline/build.mjs` + `kit/` | code |
+| Verify: 15 checks (every page/photo/text, links, overflow, axe, chat, smoothness, LCP, Lighthouse) | `pipeline/verify.mjs` | code; any failure stops the run |
+| Side-by-side with their current site | `pipeline/compare.mjs` | code |
+| Design review against their site; "hold" stops the deploy | `pipeline/review-ai.mjs` | free vision model |
+| Deploy, live checks, Lighthouse on the live URL | `pipeline/deploy.mjs` | code (wrangler) |
+| Email draft (never sent) | `pipeline/email.mjs` | fixed template, measured facts only |
+| Record + Issue with the live link and the draft | `pipeline/daily.mjs`, workflow | code |
+
+When fewer than 7 businesses are left, the run starts the refill: `Discover new businesses` → `Audit new
+sites` → `Content gate` run one after another by themselves. Discovery works through the planned Hyderabad
+searches in `data/discovery_queries.json`, then adds the next city automatically.
+
+## Other workflows
 | Workflow | What it does |
 |---|---|
-| Check secrets | Confirms every key still works (prints only pass/fail, never values) |
-| Discover new businesses | Runs the next few planned Google Maps searches slowly (3-6 min between searches, 20-40 s between scrolls, stops on CAPTCHA), adds OpenStreetMap weekly, skips anything already known (place ID, domain, phone, name), saves `data/discovered.json`, posts an Issue |
-| Audit new sites | Scores discovered sites on the original 100-point rubric (same formulas, verified identical on all 164 original sites): Playwright + Lighthouse measure 74 points; a free vision model judges the 26-point reviewer share from screenshots (labelled model-judged). `calibrate` mode re-audits original sites to compare. Saves `data/cloud_scores.json`, posts an Issue |
-| Content gate | Crawls every site scoring under 70 slowly, checks it is a real site with real work, ranks by lowest Reach, saves `data/queue.json` and posts the queue as an Issue |
+| Check secrets | Confirms every key still works (pass/fail only, never values) |
+| Discover new businesses | Next few Google Maps searches, slowly (stops on CAPTCHA) + OpenStreetMap weekly; saves `data/discovered.json` |
+| Audit new sites | 100-point rubric: Playwright + Lighthouse measure 74 points, a free vision model the 26-point reviewer share |
+| Content gate | Checks each site under 70 is a real business site with real work; merges results into `data/queue.json` |
 
 ## Folders
 ```
-data/        businesses.json (372 from Google Maps), scores.json (audit), redesigned.json, queue.json
-discover/    discovery: maps.mjs + osm.py → merge.py (plan in data/discovery_queries.json)
-audit/       cloud audit: pick.py → collect.mjs + Lighthouse → review.mjs → finalize.py (score_lib.py = original formulas)
-gate/        content gate: targets.py → crawl.mjs → judge.mjs → rank.py
-registry/    DESIGN_REGISTRY.md: fingerprint of every redesigned site (uniqueness rule)
+kit/          the Astro site kit every concept is built from (read kit/AGENTS.md)
+pipeline/     daily run steps (above); fixtures/ = reviewed maps and specs used as examples and tests
+build/        harvest.mjs, llm.mjs (free-model client: Gemini -> OpenRouter -> Groq), pick.py
+sites/<project>/  inputs and results of every run: map, spec, photo roles, checks, review, email draft
+data/         businesses, scores, queue, redesigned, build_attempts, discovery plan
+registry/     kit-sites.json (design of every site built; uniqueness), DESIGN_REGISTRY.md
+discover/ audit/ gate/   finding, scoring and gating businesses
 ```
 
 ## Secrets
-`GH_PAT`, `VERCEL_TOKEN`, `VERCEL_ORG_ID`, `GROQ_API_KEY`, `OPENROUTER_API_KEY`
+`GEMINI_API_KEY`, `GROQ_API_KEY`, `OPENROUTER_API_KEY` (free models), `CLOUDFLARE_API_TOKEN` (Account ›
+Cloudflare Pages › Edit) and `CLOUDFLARE_ACCOUNT_ID`. Without the Cloudflare pair the daily run builds, checks
+and reviews but does not deploy.
 
-## Models
-Free models only: Groq (gpt-oss-120b, qwen3.8-27b) first, OpenRouter free models as fallback.
+## Run locally
+`npm ci && (cd kit && npm ci)`, keys in the environment, then `node pipeline/daily.mjs` (or `DEPLOY=0`).
+A reviewed map can be rebuilt without models: `node pipeline/map-apply.mjs pipeline/fixtures/bnb-map.json`.

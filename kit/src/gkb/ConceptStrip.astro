@@ -1,0 +1,9 @@
+---
+// Top strip on every page, pinned with the navigation (Base.astro .topbar): says this is an unofficial concept
+// and links to the business's real website.
+const { name, website } = Astro.props as { name: string; website: string };
+---
+<div class="gkb-strip" data-gkb="strip" role="note">
+  <b>Unofficial redesign concept by GKB Labs.</b> Not the official {name} website.
+  <a href={website} target="_blank" rel="noopener" data-gkb="strip-link">Visit their site</a>
+</div>

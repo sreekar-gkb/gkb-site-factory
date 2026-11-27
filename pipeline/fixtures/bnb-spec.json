@@ -1,0 +1,37 @@
+{
+ "palette": {
+  "bg": "#1d2124",
+  "surface": "#252a2e",
+  "raised": "#2e3439",
+  "ink": "#f1ede6",
+  "muted": "#b0b5b7",
+  "accent": "#b8562b",
+  "accentInk": "#ffffff",
+  "accentText": "#e08a5c",
+  "paper": "#f3eee6",
+  "paperInk": "#1d2124",
+  "paperMuted": "#55595c",
+  "paperAccent": "#a24a22"
+ },
+ "fonts": {
+  "display": "Archivo",
+  "body": "Manrope",
+  "css": "https://fonts.googleapis.com/css2?family=Archivo:wght@600&family=Manrope:wght@400;600&display=swap",
+  "weight": 600
+ },
+ "motion": "editorial",
+ "radius": "soft",
+ "home": "practice",
+ "pageImages": {
+  "about": "m133",
+  "services": "m075",
+  "process": "m135",
+  "gallery": "m111",
+  "clients": "m140",
+  "team": "m118",
+  "news": "m117",
+  "contact": "m134"
+ },
+ "fontPair": "archivo-manrope",
+ "note": "B & B Associates brand: their own terracotta #cc6633 (deepened to #b8562b so white button text passes contrast) on their dark graphite header colour, with warm sand paper bands. Archivo (institutional grotesk) + Manrope. Practice layout: an established design-and-build contractor since 1987 with institutional clients."
+}

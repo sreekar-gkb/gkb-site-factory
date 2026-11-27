@@ -1,0 +1,154 @@
+// Content map -> the kit's site.json. A map says WHERE each section's text and photos are in the harvest
+// (out/build/site/site.json); this code copies the exact text, so nothing can be invented.
+//   text pointer   [pagePath, blockIndex]            a paragraph or heading
+//                  [pagePath, blockIndex, itemIndex] one item of a list block
+//   photo          "m012", or a photo-group pointer [pagePath, blockIndex] (expands to all its ids)
+//   plain string   used as is: only short UI labels, or verbatim text the harvest truncated
+// Used by pipeline/map-apply.mjs (reviewed fixture maps) and pipeline/content-ai.mjs (maps written by a model).
+// applyMap() throws a readable Error on any bad pointer, and reports which harvested text it did not use.
+
+/** Numbered harvest, as shown to people and models: "=== /about" then "3 p Our story ..." per block. */
+export function blocksText(H, { maxText = Infinity } = {}) {
+  const out = [];
+  const short = s => (s.length > maxText ? s.slice(0, maxText) + '…' : s);
+  const meta = new Map(H.images.map(i => [i.id, `${i.w}x${i.h}`]));
+  for (const p of H.pages) {
+    out.push(`\n=== ${p.path}`);
+    p.blocks.forEach((b, i) => out.push(`${i} ${b.t} ${b.t === 'img' ? b.ids.map(id => `${id}(${meta.get(id) || '?'})`).join(',')
+      : b.t === 'list' ? b.items.map((x, k) => `[${k}] ${short(x)}`).join(' | ') : short(b.text)}`));
+  }
+  return out.join('\n');
+}
+
+export function applyMap(H, T, M) {
+  const touched = new Set();
+  const page = path => { const p = H.pages.find(x => x.path === path); if (!p) throw new Error(`no harvested page "${path}" (pages: ${H.pages.map(x => x.path).join(', ')})`); return p; };
+  const block = (path, i) => { const b = page(path).blocks[i]; if (!b) throw new Error(`no block ${path}#${i} (that page has ${page(path).blocks.length} blocks)`); touched.add(`${path}#${i}`); return b; };
+  const fix = s => s.replace(/^[»›>\s]+/, '').replace(/\s*\.{2,}$/, '').replace(/([a-z])\.([A-Z])/g, '$1. $2').replace(/\s+/g, ' ').trim();
+  const tx = ptr => {
+    if (!ptr) return '';
+    if (typeof ptr === 'string') return ptr;
+    if (!Array.isArray(ptr) || typeof ptr[0] !== 'string') throw new Error(`text pointer must be [page, block] or a string, got ${JSON.stringify(ptr)}`);
+    const b = block(ptr[0], ptr[1]);
+    if (b.t === 'img') throw new Error(`${JSON.stringify(ptr)} is a photo group, not text`);
+    if (b.t === 'list') { if (ptr[2] == null) throw new Error(`${JSON.stringify(ptr)} is a list: add an item index`); if (b.items[ptr[2]] == null) throw new Error(`${JSON.stringify(ptr)}: list has ${b.items.length} items`); return fix(b.items[ptr[2]]); }
+    return fix(b.text);
+  };
+  const items = ptr => { const b = block(ptr[0], ptr[1]); if (b.t !== 'list') throw new Error(`${JSON.stringify(ptr)} is not a list`); return b.items.map(fix); };
+  // Very long paragraphs (several run into one on the original) are split at sentence ends into chunks of
+  // ~350-500 characters. Words are never changed.
+  const split = s => {
+    if (s.length < 600) return [s];
+    const sentences = s.match(/[^.!?]+[.!?]+(\s|$)/g) || [s]; const out = []; let cur = '';
+    for (const x of sentences) { if (cur.length > 350 && cur.length + x.length > 500) { out.push(cur.trim()); cur = ''; } cur += x; }
+    if (cur.trim()) out.push(cur.trim());
+    return out;
+  };
+  const paras = ptrs => (ptrs || []).map(tx).filter(Boolean).flatMap(split);
+  const imgs = (path, i) => { const b = block(path, i); if (b.t !== 'img') throw new Error(`${path}#${i} is not a photo group`); return b.ids; };
+  const used = new Set();
+  const ok = id => { if (!H.images.some(i => i.id === id)) throw new Error(`unknown photo "${id}"`); used.add(id); return id; };
+  const decorative = new Set(M.decorative || []);
+  const photos = list => (list || []).flatMap(x => (typeof x === 'string' ? [x] : imgs(x[0], x[1]))).filter(id => !decorative.has(id)).map(ok);
+  const SMALL = new Set(['and', 'or', 'of', 'the', 'in', 'on', 'for', 'to', 'by', 'with', 'at']);
+  // Headings written in capitals ("MODULAR KITCHEN") read better in title case; words stay the same.
+  const title = s => s === s.toUpperCase() && /[A-Z]{3}/.test(s)
+    ? s.toLowerCase().replace(/[a-z][a-z'’]*/g, (w, k) => (k > 0 && SMALL.has(w) ? w : w[0].toUpperCase() + w.slice(1)))
+        .replace(/\b(Tv|Ltd|Mep|Coa|Leed|Bpo|Acp|Nsic|Gi|Upvc|Wpc|Pvc|Mdf|Hdf|Led)\b/gi, m => m.toUpperCase()).replace(/\bLTD\b/g, 'Ltd')
+    : s;
+  const fmtPhone = p => { const d = p.replace(/\D/g, '').replace(/^0/, ''); const m = d.match(/^(?:91)?([6-9]\d{4})(\d{5})$/); return m ? `+91 ${m[1]} ${m[2]}` : p.trim(); };
+  const slugify = s => s.toLowerCase().replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  const opt = (key, f) => (M[key] ? f(M[key]) : undefined);
+  const at = (base, x) => (Array.isArray(x) ? x : [base, x]); // old maps give bare block numbers on a fixed page
+  if (!M.hero?.heading || !M.hero?.image) throw new Error('hero.heading and hero.image are required');
+  if (!M.services?.items?.length) throw new Error('services.items is required (at least one service)');
+
+  const site = {
+    business: {
+      ...H.business, ...(M.business || {}),
+      name: (M.business?.name ?? H.business.name).replace(/\s+/g, ' ').trim(),
+      website: T.website.replace(/Default\/Pages\/default\.aspx$/i, ''),
+      city: M.business?.city ?? 'Hyderabad',
+      phones: (M.business?.phones ?? H.business.phones).map(fmtPhone),
+      emails: M.business?.emails ?? H.business.emails,
+      address: M.business?.address ? tx(M.business.address) : H.business.address,
+      socials: Object.fromEntries(Object.entries(H.business.socials).filter(([, u]) => { try { return new URL(u).pathname.replace(/\/$/, '').length > 1; } catch { return false; } })),
+      description: tx(M.description ?? M.hero.sub),
+    },
+    logo: H.logo,
+    hero: { heading: tx(M.hero.heading), sub: tx(M.hero.sub), image: ok(M.hero.image), ctas: M.hero.ctas || [] },
+    intro: opt('intro', m => ({ eyebrow: m.eyebrow || 'About', heading: title(tx(m.heading)), paragraphs: paras(m.paragraphs), image: ok(m.image), link: m.link || '' })),
+    services: { heading: title(tx(M.services.heading)) || 'Services', items: M.services.items.map(s => ({ title: title(tx(s.title)), text: tx(s.text), image: s.image ? ok(s.image) : undefined, icon: s.icon })) },
+    highlights: opt('highlights', m => ({ heading: title(tx(m.heading)), items: m.items.map(h => ({ title: title(tx(h.title)), text: tx(h.text), icon: h.icon })) })),
+    featured: opt('featured', m => ({ heading: title(tx(m.heading)) || 'Projects', images: photos(m.images) })),
+    stats: opt('stats', m => ({ image: m.image ? ok(m.image) : undefined, items: m.items.map(([value, label]) => ({ value: String(value), label: tx(label) })) })),
+    testimonials: opt('testimonials', m => ({ heading: tx(m.heading), intro: tx(m.intro),
+      items: m.items.map(([q, n, r]) => ({ quote: tx(at('/', q)), name: tx(at('/', n)), role: r == null ? '' : tx(at('/', r)) })) })),
+    aboutPage: opt('aboutPage', m => ({
+      heading: title(tx(m.heading)) || 'About Us', intro: paras(m.intro),
+      sections: (m.sections || []).map(s => ({ heading: title(tx(s.heading)), paragraphs: paras(s.paragraphs) })),
+      images: photos(m.images), closing: m.closing ? { heading: title(tx(m.closing.heading)), paragraphs: paras(m.closing.paragraphs) } : undefined,
+    })),
+    products: opt('products', m => ({ heading: tx(m.heading), intro: (m.intro || []).map(tx),
+      groups: m.groups.map(g => ({ title: title(tx(g.title)), paragraphs: (g.paragraphs || []).map(tx), images: photos(g.images) })) })),
+    serviceDetails: opt('serviceDetails', d => {
+      const P = '/services';
+      const titles = []; for (let i = d.tabTitles[0]; i <= d.tabTitles[1]; i++) titles.push(tx([P, i]));
+      const ps = []; for (let i = d.tabParagraphs[0]; i <= d.tabParagraphs[1]; i++) ps.push(tx([P, i]));
+      if (ps.length !== titles.length * d.perTab) throw new Error(`services: ${titles.length} tabs but ${ps.length} paragraphs`);
+      return { intro: d.intro.map(tx), tabs: titles.map((t, k) => ({ title: t, paragraphs: ps.slice(k * d.perTab, (k + 1) * d.perTab), image: ok(d.images[k]) })) };
+    }),
+    servicePages: opt('servicePages', list => list.map(s => { const t = title(tx(s.title)); const ps = paras(s.paragraphs); if (!ps.length) throw new Error(`servicePages "${t}": needs at least one paragraph`); return { slug: s.slug ?? slugify(t), title: t, paragraphs: ps, list: s.list ? items(s.list) : [], images: photos(s.images) }; })),
+    process: opt('process', m => ({ heading: title(tx(m.heading)) || 'Our Process', intro: tx(m.intro), steps: m.steps.map(([t, x]) => ({ title: title(tx(t)), text: tx(x) })) })),
+    clients: opt('clients', m => ({ heading: title(tx(m.heading)) || 'Clients', intro: tx(m.intro), names: (m.names || []).flatMap(items), logos: photos(m.logos) })),
+    team: opt('team', m => ({ heading: title(tx(m.heading)) || 'Our Team', members: m.members.map(p => ({ name: title(tx(p.name)), role: title(tx(p.role)), paragraphs: paras(p.paragraphs), image: p.image ? ok(p.image) : undefined })) })),
+    news: opt('news', m => ({ heading: title(tx(m.heading)) || 'News', items: m.items.map(([t, im]) => ({ title: tx(t), image: ok(im) })) })),
+    careers: opt('careers', m => {
+      const out = []; let cur = null;
+      page(m.page).blocks.forEach((b, i) => {
+        touched.add(`${m.page}#${i}`);
+        if (b.t === 'h') { cur = { heading: title(fix(b.text)), paragraphs: [], list: [] }; out.push(cur); return; }
+        if (!cur) return;
+        if (b.t === 'list') { cur.list.push(...b.items.map(fix)); return; }
+        if (b.t !== 'p') return;
+        if (/•/.test(b.text)) cur.list.push(...b.text.split('•').map(s => s.trim()).filter(Boolean));
+        else cur.paragraphs.push(...split(fix(b.text)));
+      });
+      return { sections: out.filter(s => s.paragraphs.length || s.list.length) };
+    }),
+    gallery: opt('gallery', m => ({ groups: m.groups.map(g => Array.isArray(g) ? { title: title(tx([g[0], g[1]])), images: photos([[g[0], g[2]]]) } : { title: title(tx(g.title)), images: photos(g.images) }).filter(g => g.images.length) })),
+    blog: opt('blog', m => ({ intro: (m.intro || []).map(tx), posts: m.posts.map(([im, t, x]) => ({ image: Array.isArray(im) ? ok(imgs(im[0], im[1])[0]) : typeof im === 'string' ? ok(im) : ok(imgs('/blog', im)[0]), title: tx(at('/blog', t)), text: tx(at('/blog', x)) })) })),
+    video: opt('video', m => ({ title: tx(m.title), youtube: m.youtube })),
+    contact: opt('contact', m => ({ heading: title(tx(m.heading)) || 'Contact Us', intro: tx(m.intro) })),
+    labels: M.labels || {},
+    footer: { about: tx(M.footer?.about) || '', services: (M.footer?.services || []).map(s => title(tx(s))) },
+    images: [],
+  };
+  for (const k of Object.keys(site)) if (site[k] === undefined) delete site[k];
+  if (site.gallery && !site.gallery.groups.length) delete site.gallery;
+
+  // Only photos the site shows; alt text says what each one is.
+  const bare = site.business.name.replace(/[™®]/g, '').trim(), where = new Map();
+  const tag = (list, label) => list.forEach((id, k) => where.has(id) || where.set(id, `${label} by ${bare}, photo ${k + 1}`));
+  site.servicePages?.forEach(s => tag(s.images, s.title));
+  site.gallery?.groups.forEach(g => tag(g.images, g.title));
+  site.products?.groups.forEach(g => tag(g.images, g.title));
+  site.news?.items.forEach(n => where.has(n.image) || where.set(n.image, n.title));
+  site.team?.members.forEach(m => m.image && !where.has(m.image) && where.set(m.image, `${m.name}${m.role ? ', ' + m.role : ''}`));
+  site.clients?.logos.forEach((id, k) => where.has(id) || where.set(id, `Client logo ${k + 1}`));
+  site.images = H.images.filter(i => used.has(i.id)).map((i, k) => ({ ...i, alt: (M.alt?.[i.id]) || where.get(i.id) || `Interior by ${bare}, photo ${k + 1}` }));
+
+  // Coverage: substantial harvested text the map did not use (a model is asked to place it or say why not).
+  const seenText = new Set();
+  const unused = [];
+  for (const p of H.pages) p.blocks.forEach((b, i) => {
+    if (b.t === 'img' || touched.has(`${p.path}#${i}`)) return;
+    const t = b.t === 'list' ? b.items.join(' | ') : b.text;
+    const words = t.split(/\s+/).length;
+    if (words < 8 || seenText.has(t)) return;
+    seenText.add(t);
+    unused.push({ ptr: [p.path, i], t: b.t, words, text: t.slice(0, 140) });
+  });
+  const usedPhotos = used.size, allPhotos = H.images.length;
+  return { site, unused, usedPhotos, allPhotos };
+}

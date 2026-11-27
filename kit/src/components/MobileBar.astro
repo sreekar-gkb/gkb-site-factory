@@ -1,0 +1,21 @@
+---
+// Phones only: a fixed bottom bar with Call and Enquiry, like the business's own site has.
+import { tel, phone } from '../lib/site';
+import Icon from './Icon.astro';
+---
+{phone && (
+  <nav class="mbar" aria-label="Quick contact">
+    <a href={tel}><Icon name="phone" size={18} /> Call</a>
+    <a href="/contact"><Icon name="mail" size={18} /> Enquiry</a>
+  </nav>
+)}
+<style>
+  .mbar { display: none; }
+  @media (max-width: 860px) {
+    .mbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 65; display: grid; grid-template-columns: 1fr 1fr;
+      padding-bottom: env(safe-area-inset-bottom); background: var(--bg); border-top: 1px solid color-mix(in srgb, var(--accent) 35%, transparent); }
+    .mbar a { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 60px; text-decoration: none;
+      font: 500 .82rem/1 var(--font-body); letter-spacing: .14em; text-transform: uppercase; }
+    .mbar a:first-child { background: var(--accent); color: var(--accent-ink); }
+  }
+</style>

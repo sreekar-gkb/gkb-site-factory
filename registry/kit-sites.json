@@ -1,0 +1,5 @@
+[
+ {"project": "indesign-studio-concept", "slug": "indesign", "name": "Indesign Studio (Jubilee Hills)", "url": "https://indesign-studio-concept.vercel.app", "fontPair": "fraunces-geist", "ground": "green", "accent": "#e7b25c", "home": "custom", "note": "Hand-built before the kit."},
+ {"project": "nestova-interiors-concept", "slug": "101-nestova-interiors", "name": "Nestova Interiors", "url": "https://nestova-interiors-concept.pages.dev", "fontPair": "playfair-poppins", "ground": "neutral", "accent": "#d4af37", "home": "showcase", "built": "2026-11-27"},
+ {"project": "bnb-associates-concept", "slug": "051-b---b-associates", "name": "B & B Associates", "url": "https://bnb-associates-concept.pages.dev", "fontPair": "archivo-manrope", "ground": "charcoal", "accent": "#b8562b", "home": "practice", "built": "2026-11-27"}
+]

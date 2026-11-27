@@ -17,11 +17,16 @@ treatment, ending/close pattern. If it does not, change the plan, not this file.
 | # | Site | Palette | Typefaces | Hero concept | 3D concept | Signature interaction | Layout grammar | Motion style | Navigation | Close |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1 | Indesign Studio (Jubilee Hills) | Deep forest green #101a16, bone #efe9df, LED amber #e7b25c | Fraunces (serif display) + Geist (sans) | Real veneer double doors swing open in 3D onto their living-room render; warm dust in the light spill | three.js floor plan: paper drawing → walls rise → furnished 3D apartment, room tour | Rooms picked in the 3D plan carry into the enquiry; day/night dimmer relights a real bedroom render | Chaptered editorial with a pinned split stage (3D left, room panel right) | GSAP ScrollTrigger scrub + Lenis smooth scroll; pinned sections; sideways project rail | Fixed transparent bar → solid on scroll, centred links, amber pill CTA | Dark form + giant wordmark footer + GKB credit band |
+| 2 | Nestova Interiors (kit, showcase home) | Near-black #0b0a09, gold #d4af37, ivory paper bands | Playfair Display + Poppins (their own) | Full-screen photo hero, centred gold-gradient heading | Depth + warm light sweep shader on their own hero photo (mouse only) | Grouped lightbox with 3D tilt; review carousel | Original-first: every section of their site in their order, dark/paper alternating bands | Lenis + GSAP reveals, counters, parallax stats band | Transparent over hero -> solid black, gold Call Now | Get Free Consultation band + 4-column footer + GKB credit |
+| 3 | B & B Associates (kit, practice home) | Graphite #1d2124, their terracotta #b8562b/#e08a5c, warm sand #f3eee6 | Archivo 600 + Manrope | Split hero: their headline + facts row (1987 / 100+ / 4 / 13) beside framed photo | Same depth shader on their photo (kit default; next site needs a different 3D idea) | Numbered services list whose photo preview follows hover; client-name marquee | Practice layout: service detail pages with galleries, process timeline drawn on scroll, project bento | GSAP scrub line-draw, editorial reveals | Solid graphite bar, About dropdown (Profile/Team/News), terracotta CTA | Contact Our Expert band + client logo wall + GKB credit |
 
 ## Directions already used (avoid for later sites)
 - Forest green / bone / amber palette; Fraunces + Geist pairing.
 - Door-opening hero; floor-plan-to-3D-home object; day/night dimmer.
 - Pinned split stage; horizontal pinned project rail; giant wordmark footer.
+- Black + gold, Playfair + Poppins, full-screen centred photo hero (Nestova).
+- Graphite + terracotta + sand, Archivo + Manrope, split hero with facts row, hover-preview services list, client marquee (B & B).
+- Depth/light-sweep shader on the hero photo is used twice now: the next site needs a different 3D moment.
 
 ## Idea bank for future sites (pick per brand, never repeat)
 - Hero: material-swatch wall that assembles into a room; camera dolly through a single room; light sweeping across a marble slab; architectural section drawing that extrudes; modular-kitchen cabinets that fold open; pooja-room brass lamp glow.

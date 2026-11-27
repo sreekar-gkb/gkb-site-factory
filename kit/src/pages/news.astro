@@ -1,0 +1,30 @@
+---
+// News and events exactly as the business published them: each photo with its caption.
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import PhotoLink from '../components/PhotoLink.astro';
+import Consult from '../components/Consult.astro';
+import { site, pageImage, label } from '../lib/site';
+if (!site.news) return Astro.redirect('/');
+const n = site.news!;
+---
+<Base title={label('news', 'News & Events')} description={n.items.map(i => i.title).slice(0, 4).join('. ') + '.'}>
+  <PageHero title={n.heading} image={pageImage('news')} crumb={label('news', 'News & Events')} />
+  <section class="section on-paper">
+    <div class="wrap nw" data-reveal="stagger">
+      {n.items.map(it => (
+        <figure class="nw__card">
+          <PhotoLink id={it.image} group="news" sizes="(max-width: 700px) 100vw, 33vw" class="nw__img" />
+          <figcaption>{it.title}</figcaption>
+        </figure>
+      ))}
+    </div>
+  </section>
+  <Consult />
+</Base>
+<style>
+  .nw { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr)); gap: clamp(20px, 3vw, 36px); perspective: 1200px; }
+  .nw__card { margin: 0; display: grid; gap: 16px; align-content: start; }
+  .nw__card > :global(.nw__img) { aspect-ratio: 4 / 3; }
+  .nw__card figcaption { font: 500 1.12rem/1.4 var(--font-display); padding-left: 16px; border-left: 2px solid var(--paper-accent); }
+</style>

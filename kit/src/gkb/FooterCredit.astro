@@ -1,0 +1,15 @@
+---
+import Logo from './Logo.astro';
+import PhoneIcon from './PhoneIcon.astro';
+import { GKB } from './index';
+---
+<div class="gkb-credit" data-gkb="credit">
+  <div class="gkb-credit__brand">
+    <Logo height={40} />
+    <small>Website concept,<br />design and build</small>
+  </div>
+  <a class="gkb-credit__cta" href={`tel:${GKB.tel}`}>
+    <span>Talk to our expert</span>
+    <b><PhoneIcon /> {GKB.phone}</b>
+  </a>
+</div>

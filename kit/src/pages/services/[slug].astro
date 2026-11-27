@@ -1,0 +1,80 @@
+---
+// One page per service (site.servicePages), like the business's own service pages: their text, their
+// photos of that work in a lightbox grid, the other services alongside, and next/previous links.
+import Base from '../../layouts/Base.astro';
+import PageHero from '../../components/PageHero.astro';
+import PhotoLink from '../../components/PhotoLink.astro';
+import Icon from '../../components/Icon.astro';
+import Consult from '../../components/Consult.astro';
+import { site, pageImage, tel, phone, label } from '../../lib/site';
+
+export function getStaticPaths() {
+  return (site.servicePages ?? []).map((p, i) => ({ params: { slug: p.slug }, props: { i } }));
+}
+const all = site.servicePages!;
+const { i } = Astro.props as { i: number };
+const s = all[i];
+const prev = all[(i - 1 + all.length) % all.length], next = all[(i + 1) % all.length];
+const [lead, ...rest] = s.paragraphs;
+---
+<Base title={s.title} description={lead.slice(0, 160)}>
+  <PageHero title={s.title} image={s.images[0] ?? pageImage('services')} crumb={`${label('services', 'Services')} / ${s.title}`} />
+  <section class="section on-paper">
+    <div class="wrap sd">
+      <div>
+        <span class="eyebrow">{label('services', 'Services')} {String(i + 1).padStart(2, '0')} / {String(all.length).padStart(2, '0')}</span>
+        <h2 data-reveal>{s.title}</h2>
+        <p class="lead" data-reveal>{lead}</p>
+        {rest.map(p => <p class="muted" data-reveal>{p}</p>)}
+        {s.list.length > 0 && <ul class="sd__list" data-reveal="stagger">{s.list.map(x => <li>{x}</li>)}</ul>}
+        <div class="btns sd__cta">
+          {phone && <a class="btn" href={tel}>Call {phone}</a>}
+          <a class="btn btn--ghost" href="/contact">{label('contact', 'Contact')}</a>
+        </div>
+      </div>
+      <nav class="sd__side" aria-label="All services">
+        <h2 class="sd__sideh">{label('services', 'Services')}</h2>
+        <ul>{all.map(p => <li><a href={`/services/${p.slug}`} aria-current={p.slug === s.slug ? 'page' : undefined}>{p.title}</a></li>)}</ul>
+      </nav>
+    </div>
+  </section>
+  {s.images.length > 0 && (
+    <section class="section">
+      <div class="wrap">
+        <div class="head"><span class="eyebrow">{s.images.length} photos</span><h2 data-reveal>{s.title}</h2></div>
+        <div class="sg" data-reveal="stagger">
+          {s.images.map(id => <PhotoLink id={id} group={s.slug} sizes="(max-width: 700px) 50vw, 33vw" class="sg__i" />)}
+        </div>
+      </div>
+    </section>
+  )}
+  <nav class="pn wrap" aria-label="More services">
+    <a href={`/services/${prev.slug}`} class="pn__a"><span><Icon name="arrow" size={16} /> Previous</span>{prev.title}</a>
+    <a href={`/services/${next.slug}`} class="pn__a pn__a--next"><span>Next <Icon name="arrow" size={16} /></span>{next.title}</a>
+  </nav>
+  <Consult />
+</Base>
+<style>
+  .sd { display: grid; grid-template-columns: 1fr 320px; gap: clamp(40px, 6vw, 96px); align-items: start; }
+  .sd__cta { margin-top: 36px; }
+  .sd__list { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 10px; max-width: 68ch; }
+  .sd__list li { position: relative; padding-left: 26px; color: var(--paper-muted); }
+  .sd__list li::before { content: ''; position: absolute; left: 0; top: .72em; width: 12px; height: 1px; background: var(--paper-accent); }
+  .sd__side { position: sticky; top: 120px; padding: 28px; background: color-mix(in srgb, var(--paper-ink) 4%, var(--paper)); border-radius: var(--r-lg); border-top: 2px solid var(--paper-accent); }
+  .sd__sideh { font: 600 .78rem/1 var(--font-body); letter-spacing: .2em; text-transform: uppercase; color: var(--paper-accent); margin-bottom: 14px; }
+  .sd__side ul { list-style: none; margin: 0; padding: 0; display: grid; }
+  .sd__side a { display: block; padding: 9px 0; text-decoration: none; font-size: .92rem; line-height: 1.35; color: var(--paper-muted); border-bottom: 1px solid color-mix(in srgb, var(--paper-ink) 8%, transparent); transition: color .3s, padding .3s; }
+  .sd__side a:hover { color: var(--paper-ink); padding-left: 6px; }
+  .sd__side a[aria-current="page"] { color: var(--paper-accent); font-weight: 600; }
+  .sg { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; perspective: 1200px; }
+  .sg > :global(.sg__i) { aspect-ratio: 4 / 3; }
+  .pn { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; padding-block: 8px 64px; }
+  .pn__a { display: grid; gap: 8px; padding: 26px 28px; border: 1px solid color-mix(in srgb, var(--ink) 14%, transparent); border-radius: var(--r-lg); text-decoration: none;
+    font: 500 1.15rem/1.3 var(--font-display); transition: border-color .3s, background-color .3s; }
+  .pn__a span { display: inline-flex; gap: 8px; align-items: center; font: 500 .74rem/1 var(--font-body); letter-spacing: .2em; text-transform: uppercase; color: var(--accent-text); }
+  .pn__a:first-child span :global(svg) { transform: rotate(180deg); }
+  .pn__a--next { text-align: right; } .pn__a--next span { justify-content: flex-end; }
+  .pn__a:hover { border-color: var(--accent); background: color-mix(in srgb, var(--ink) 3%, transparent); }
+  @media (max-width: 900px) { .sd { grid-template-columns: 1fr; } .sd__side { position: static; } .sg { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 560px) { .pn { grid-template-columns: 1fr; } .pn__a--next { text-align: left; } .pn__a--next span { justify-content: flex-start; } }
+</style>

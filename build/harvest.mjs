@@ -86,7 +86,8 @@ function extract() {
       if (skipChrome && el.matches(CHROME)) return;
       if (el.matches('script, style, noscript, template, svg, iframe')) return;
       const idc = (el.id || '') + ' ' + (typeof el.className === 'string' ? el.className : '');
-      if (POPUP.test(idc)) return;
+      // Pop-ups are skipped, but "popup-gallery" / "popup-img" (lightbox galleries) are real content.
+      if (POPUP.test(idc) && !/gallery|popup-img|lightbox/i.test(idc)) return;
       if (!hiddenOk && !vis(el) && el.tagName !== 'IMG') {
         // Hidden slides, tabs and accordion panels are real content: keep their text and images.
         if (HIDDEN_CONTENT.test(idc) || el.closest('[class*="slide"], [class*="carousel"], [class*="swiper"], [class*="accordion"], [class*="tab"]')) {

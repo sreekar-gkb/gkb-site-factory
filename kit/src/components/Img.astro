@@ -1,0 +1,12 @@
+---
+// Every photo goes through here: lazy loading, real width/height (no layout jumps) and smaller copies for
+// phones (the pipeline writes media/m001-480.webp and -960.webp when the original is large enough).
+import { img } from '../lib/site';
+interface Props { id: string; sizes?: string; eager?: boolean; class?: string; alt?: string; [k: string]: unknown }
+const { id, sizes = '(max-width: 760px) 100vw, 50vw', eager = false, class: cls, alt, ...rest } = Astro.props;
+const i = img(id);
+const smaller = [480, 960].filter(w => i.w > w * 1.15);
+const srcset = smaller.length ? [...smaller.map(w => `${i.src.replace(/\.webp$/, `-${w}.webp`)} ${w}w`), `${i.src} ${i.w}w`].join(', ') : undefined;
+---
+<img src={i.src} srcset={srcset} sizes={srcset ? sizes : undefined} width={i.w} height={i.h} alt={alt ?? i.alt}
+  loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : undefined} decoding={eager ? 'sync' : 'async'} class={cls} {...rest} />

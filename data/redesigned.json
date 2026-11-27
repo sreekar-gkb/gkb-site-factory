@@ -1,3 +1,23 @@
 [
-  {"name": "Indesign Studio", "domain": "indesignstudio.in", "slug_hint": "indesign", "repo": "sreekar-gkb/indesign-studio-concept", "url": "https://indesign-studio-concept.vercel.app"}
+ {
+  "name": "Indesign Studio",
+  "domain": "indesignstudio.in",
+  "slug_hint": "indesign",
+  "repo": "sreekar-gkb/indesign-studio-concept",
+  "url": "https://indesign-studio-concept.vercel.app"
+ },
+ {
+  "name": "Nestova Interiors",
+  "domain": "nestovainteriors.com",
+  "project": "nestova-interiors-concept",
+  "url": "https://nestova-interiors-concept.pages.dev",
+  "built": "2026-11-27"
+ },
+ {
+  "name": "B & B Associates",
+  "domain": "bnbassociates.co.in",
+  "project": "bnb-associates-concept",
+  "url": "https://bnb-associates-concept.pages.dev",
+  "built": "2026-11-27"
+ }
 ]

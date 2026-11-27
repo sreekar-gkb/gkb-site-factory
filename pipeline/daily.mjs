@@ -1,0 +1,99 @@
+// The daily run: one business, from the queue to a live concept site and an email draft for approval.
+//   pick -> harvest their site -> screenshot their site -> AI content map -> AI design spec -> build ->
+//   verify (15 checks) -> side-by-side comparison -> AI design review -> deploy (Cloudflare Pages) ->
+//   email draft (never sent) -> record
+// Every step's result lands in out/build/status.json; out/build/summary.md is the GitHub Issue body.
+// A failed check or a "hold" from the design review stops before deploy; nothing half-finished goes live.
+// Usage: node pipeline/daily.mjs [slug]      (slug: build that queue entry instead of the next one)
+//        DEPLOY=0 node pipeline/daily.mjs    (everything except deploy, email and record)
+import fs from 'node:fs';
+import { spawnSync } from 'node:child_process';
+
+const slug = process.argv[2] || '';
+const canDeploy = process.env.DEPLOY !== '0';
+const status = { started: new Date().toISOString(), steps: [] };
+fs.rmSync('out/build', { recursive: true, force: true });
+fs.mkdirSync('out/build', { recursive: true });
+const save = () => fs.writeFileSync('out/build/status.json', JSON.stringify(status, null, 1));
+const read = (f, d = null) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return d; } };
+
+function step(name, cmd, args, { timeoutMin = 60, allowFail = false } = {}) {
+  const t0 = Date.now();
+  console.log(`\n=== ${name}`);
+  const r = spawnSync(cmd, args, { stdio: 'inherit', timeout: timeoutMin * 60000, env: process.env, shell: process.platform === 'win32' });
+  const s = { name, ok: r.status === 0, seconds: Math.round((Date.now() - t0) / 1000), exit: r.status ?? String(r.signal || r.error?.message) };
+  status.steps.push(s); save();
+  if (!s.ok && !allowFail) throw Object.assign(new Error(`${name} failed (exit ${s.exit})`), { step: name });
+  return s.ok;
+}
+
+let outcome = 'failed', why = '';
+try {
+  step('Pick the next business', 'python3', ['build/pick.py', slug].filter(Boolean), { timeoutMin: 2 });
+  status.target = read('out/build/target.json');
+  step('Harvest their website (slow, polite)', 'node', ['build/harvest.mjs'], { timeoutMin: 60 });
+  step('Screenshot their current site', 'node', ['pipeline/original.mjs'], { timeoutMin: 30, allowFail: true });
+  step('AI content map', 'node', ['pipeline/content-ai.mjs'], { timeoutMin: 30 });
+  step('AI design spec', 'node', ['pipeline/spec-ai.mjs'], { timeoutMin: 10 });
+  step('Build the site', 'node', ['pipeline/build.mjs'], { timeoutMin: 20 });
+  const verified = step('Verify (15 checks)', 'node', ['pipeline/verify.mjs'], { timeoutMin: 30, allowFail: true });
+  step('Side-by-side comparison', 'node', ['pipeline/compare.mjs'], { timeoutMin: 20, allowFail: true });
+  if (!verified) throw Object.assign(new Error('verification failed'), { step: 'verify' });
+  step('AI design review', 'node', ['pipeline/review-ai.mjs'], { timeoutMin: 10, allowFail: true });
+  const review = read('out/build/review.json', {});
+  if (review.verdict === 'hold') throw Object.assign(new Error(`design review says hold: ${review.summary || ''}`), { step: 'review' });
+  if (!canDeploy) { outcome = 'built, not deployed (DEPLOY=0)'; }
+  else {
+    step('Deploy to Cloudflare Pages', 'node', ['pipeline/deploy.mjs'], { timeoutMin: 20 });
+    status.live = read('out/build/deploy.json')?.live;
+    step('Draft the email (not sent)', 'node', ['pipeline/email.mjs'], { timeoutMin: 2, allowFail: true });
+    outcome = 'live';
+  }
+} catch (e) {
+  why = e.message;
+  console.log(`\nSTOPPED: ${why}`);
+}
+status.outcome = outcome; status.why = why; status.finished = new Date().toISOString(); save();
+
+// ---------- record ----------
+const T = read('out/build/target.json');
+if (T) {
+  const attempts = read('data/build_attempts.json', {});
+  const a = attempts[T.slug] || { failed: 0, passed: 0 };
+  if (outcome === 'live') a.passed++; else if (canDeploy) a.failed++;
+  a.last = new Date().toISOString().slice(0, 10); a.lastOutcome = outcome === 'live' ? 'live' : why.slice(0, 160);
+  attempts[T.slug] = a; fs.writeFileSync('data/build_attempts.json', JSON.stringify(attempts, null, 1));
+  // Reviewable inputs of every run, kept in the repo (the built site itself is rebuilt from these).
+  const keep = `sites/${T.project}`; fs.mkdirSync(keep, { recursive: true });
+  for (const f of ['target.json', 'map.json', 'spec.json', 'photos.json', 'content-ai.json', 'spec-ai.json', 'verify.json', 'review.json', 'deploy.json', 'email.md', 'status.json'])
+    if (fs.existsSync(`out/build/${f}`)) fs.copyFileSync(`out/build/${f}`, `${keep}/${f}`);
+  if (outcome === 'live') {
+    const spec = read('out/build/spec.json');
+    const red = read('data/redesigned.json', []);
+    const dom = new URL(T.website).hostname.replace(/^www\./, '');
+    if (!red.some(r => r.domain === dom)) red.push({ name: T.name, domain: dom, project: T.project, url: status.live, built: a.last });
+    fs.writeFileSync('data/redesigned.json', JSON.stringify(red, null, 1));
+    const reg = read('registry/kit-sites.json', []).filter(r => r.project !== T.project);
+    reg.push({ project: T.project, slug: T.slug, name: T.name, url: status.live, fontPair: spec.fontPair, ground: spec.ground, accent: spec.palette.accent, home: spec.home, built: a.last });
+    fs.writeFileSync('registry/kit-sites.json', JSON.stringify(reg, null, 1));
+  }
+}
+
+// ---------- summary (Issue body) ----------
+const verify = read('out/build/verify.json'), review = read('out/build/review.json'), spec = read('out/build/spec.json'), cai = read('out/build/content-ai.json'), usage = read('out/build/llm-usage.json');
+const lines = [];
+lines.push(`## ${T ? `${T.name}: ${outcome === 'live' ? 'live' : outcome}` : 'No business picked'}`);
+if (T) lines.push(`Their site: ${T.website} (audit score ${T.score}/100)${status.live ? `  \n**Concept: ${status.live}**` : ''}`);
+if (why) lines.push(`\n**Stopped at:** ${why}`);
+lines.push('\n### Steps\n| Step | Result | Time |\n|---|---|---|', ...status.steps.map(s => `| ${s.name} | ${s.ok ? 'ok' : `failed (${s.exit})`} | ${s.seconds} s |`));
+if (verify?.results) lines.push('\n### Checks\n' + verify.results.map(r => `- ${r.pass ? 'PASS' : '**FAIL**'} ${r.check}${r.details ? `: ${String(r.details).slice(0, 160)}` : ''}`).join('\n'));
+if (review) lines.push(`\n### Design review (${review.model || 'no model'}): ${review.verdict}\n${review.summary || review.reason || ''}` +
+  (review.pages || []).map(p => `\n- ${p.page}: ${p.verdict}${(p.missing || []).length ? `; missing: ${p.missing.join('; ')}` : ''}${(p.broken || []).length ? `; broken: ${p.broken.join('; ')}` : ''}`).join(''));
+if (spec) lines.push(`\n### Design\nAccent ${spec.palette.accent} on ${spec.ground} ground, ${spec.fonts.display} + ${spec.fonts.body}, ${spec.home} home. ${spec.note || ''}`);
+if (cai?.result) lines.push(`\n### Content\n${cai.result.photos} photos used; sections: ${cai.result.sections.join(', ')}; photo roles by ${cai.photos?.source}; map rounds: ${cai.rounds.length}`);
+if (usage) lines.push(`\n### Models\n${usage.requests} requests: ${Object.entries(usage.by_model || {}).map(([m, n]) => `${m} x${n}`).join(', ')}${usage.rate_limited ? `; rate-limited ${usage.rate_limited}x` : ''}`);
+if (fs.existsSync('out/build/email.md')) lines.push('\n### Email draft (NOT sent: approve and send it yourself)\n' + fs.readFileSync('out/build/email.md', 'utf8'));
+lines.push('\nScreenshots (before/after) are in this run\'s artifact "site-<run>".');
+fs.writeFileSync('out/build/summary.md', lines.join('\n'));
+console.log(`\nOutcome: ${outcome}${why ? ` (${why})` : ''}`);
+process.exit(outcome === 'live' || outcome.startsWith('built') ? 0 : 1);

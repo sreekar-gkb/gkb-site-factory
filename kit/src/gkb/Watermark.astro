@@ -1,0 +1,12 @@
+---
+// Credit badge, bottom-left. src/lib/ui.ts hides it while the footer credit band is on screen.
+import Logo from './Logo.astro';
+import PhoneIcon from './PhoneIcon.astro';
+import { GKB } from './index';
+---
+<a class="gkb-wm" data-gkb="watermark" data-hidden="false" href={`tel:${GKB.tel}`}
+  aria-label={`Concept by ${GKB.name}. Talk to our expert on ${GKB.phone}`}>
+  <Logo height={22} />
+  <span class="gkb-wm__text">Talk to our expert</span>
+  <PhoneIcon />
+</a>

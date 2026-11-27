@@ -30,7 +30,13 @@ for r in (json.load(open(cp, encoding='utf-8')) if os.path.exists(cp) else []):
         targets.append({'slug': r['slug'], 'name': r['name'], 'website': r['website'], 'total': r['total'],
                         'borderline': r['total'] >= 66 and r.get('reviewer') == 'model'})
 targets.sort(key=lambda t: t['total'])
-if len(sys.argv) > 1 and sys.argv[1].strip() not in ('', '0', 'all'):
+# "new" (used by the automatic refill): only sites the gate has never judged, i.e. not already in the queue
+# or its rejected list. Saves hours of re-crawling sites whose verdict is known.
+if len(sys.argv) > 1 and sys.argv[1].strip() == 'new':
+    q = json.load(open(os.path.join(ROOT, 'data', 'queue.json'), encoding='utf-8')) if os.path.exists(os.path.join(ROOT, 'data', 'queue.json')) else {}
+    judged = {r.get('slug') for r in q.get('queue', []) + q.get('rejected', [])}
+    targets = [t for t in targets if t['slug'] not in judged]
+elif len(sys.argv) > 1 and sys.argv[1].strip() not in ('', '0', 'all'):
     targets = targets[: int(sys.argv[1])]
 os.makedirs(os.path.join(ROOT, 'out'), exist_ok=True)
 json.dump(targets, open(os.path.join(ROOT, 'out', 'targets.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)

@@ -1,5 +1,9 @@
 name: Content gate (build the queue)
 on:
+  # Runs by itself after each audit run (automatic refill: judges only sites never judged before), or by hand.
+  workflow_run:
+    workflows: ["Audit new sites"]
+    types: [completed]
   workflow_dispatch:
     inputs:
       limit:
@@ -13,6 +17,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   gate:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 330
     steps:
@@ -24,7 +29,7 @@ jobs:
       - run: npm ci
       - run: npx playwright install --with-deps chromium
       - name: Pick sites
-        run: python3 gate/targets.py "${{ inputs.limit }}"
+        run: python3 gate/targets.py "${{ inputs.limit || 'new' }}"
       - name: Crawl (slow, polite)
         run: node gate/crawl.mjs
       - name: Model check (free models)

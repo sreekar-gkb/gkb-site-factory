@@ -1,0 +1,59 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Icon from '../components/Icon.astro';
+import Consult from '../components/Consult.astro';
+import { site, pageImage, email, tel, phone } from '../lib/site';
+// Built only if the business's site has this section; otherwise the page sends visitors home.
+if (!site.careers) return Astro.redirect('/');
+const [first, ...others] = site.careers!.sections;
+// Cards with a role list go last (full width); the rest pair up side by side.
+const rest = [...others.filter(s => !s.list.length), ...others.filter(s => s.list.length)];
+// The role list belongs right after the sentence that introduces it ("...may include:").
+const listAt = (s: { paragraphs: string[] }) => { const i = s.paragraphs.findIndex(p => p.trim().endsWith(':')); return i < 0 ? s.paragraphs.length - 1 : i; };
+---
+<Base title="Careers" description={first.paragraphs[0]}>
+  <PageHero title="Careers" image={pageImage('careers')} />
+  <section class="section on-paper">
+    <div class="wrap cr">
+      <div>
+        <span class="eyebrow">Careers</span>
+        <h2 data-reveal>{first.heading}</h2>
+      </div>
+      <div>{first.paragraphs.map((p, i) => <p class={i ? 'muted' : 'lead'} data-reveal>{p}</p>)}</div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap cr__grid" data-reveal="stagger">
+      {rest.map(s => (
+        <article class:list={['cr__card', { 'cr__card--wide': s.list.length > 0 }]}>
+          <h3>{s.heading}</h3>
+          {s.paragraphs.map((p, i) => (
+            <>
+              <p class="muted">{p}</p>
+              {s.list.length > 0 && i === listAt(s) && <ul class="cr__roles">{s.list.map(r => <li><Icon name="star" size={16} />{r}</li>)}</ul>}
+            </>
+          ))}
+        </article>
+      ))}
+    </div>
+    {(email || phone) && (
+      <div class="wrap cr__apply" data-reveal>
+        {email && <a class="btn" href={`mailto:${email}`}>{email}</a>}
+        {phone && <a class="btn btn--ghost" href={tel}>{phone}</a>}
+      </div>
+    )}
+  </section>
+  <Consult />
+</Base>
+<style>
+  .cr { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(32px, 6vw, 96px); }
+  .cr__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .cr__card { padding: 44px 40px; background: var(--surface); border-radius: var(--r-lg); border-top: 1px solid var(--accent); }
+  .cr__card--wide { grid-column: 1 / -1; }
+  .cr__roles { list-style: none; margin: 8px 0 26px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+  .cr__roles li { display: flex; gap: 12px; align-items: center; padding: 16px 18px; border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent); border-radius: var(--r); }
+  .cr__roles :global(svg) { color: var(--accent-text); flex: none; }
+  .cr__apply { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 40px; }
+  @media (max-width: 860px) { .cr, .cr__grid { grid-template-columns: 1fr; } }
+</style>

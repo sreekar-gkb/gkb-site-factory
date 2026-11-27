@@ -1,0 +1,65 @@
+---
+// Services: the business's main services as photo cards, then every service in detail as tabs (like their
+// own site), each with its photo. Without JavaScript all panels show one after another.
+import Base from '../../layouts/Base.astro';
+import PageHero from '../../components/PageHero.astro';
+import Img from '../../components/Img.astro';
+import ServiceCards from '../../components/ServiceCards.astro';
+import Consult from '../../components/Consult.astro';
+import { site, pageImage } from '../../lib/site';
+const d = site.serviceDetails;
+---
+<Base title="Services" description={d?.intro[0]}>
+  <PageHero title="Services" image={pageImage('services')} />
+  {d && d.intro.length > 0 && (
+    <section class="section--tight on-paper">
+      <div class="wrap sintro">{d.intro.map((p, i) => <p class={i ? 'muted' : 'lead'} data-reveal>{p}</p>)}</div>
+    </section>
+  )}
+  <section class="section">
+    <div class="wrap">
+      <div class="head"><span class="eyebrow">Services</span><h2 data-reveal>{site.services.heading}</h2></div>
+      <ServiceCards />
+    </div>
+  </section>
+  {d && (
+    <section class="section on-surface">
+      <div class="wrap tabs" data-tabs>
+        <div class="tabs__list" role="tablist" aria-label="Services in detail">
+          {d.tabs.map((t, i) => <button type="button" role="tab" id={`tab-${i}`} aria-controls={`panel-${i}`} aria-selected={i === 0 ? 'true' : 'false'}><span>{String(i + 1).padStart(2, '0')}</span>{t.title}</button>)}
+        </div>
+        <div class="tabs__panels">
+          {d.tabs.map((t, i) => (
+            <div role="tabpanel" id={`panel-${i}`} aria-labelledby={`tab-${i}`} class="tabs__panel" tabindex="0">
+              {t.image && <div class="photo tabs__img"><Img id={t.image} sizes="(max-width: 900px) 100vw, 55vw" /></div>}
+              <h3>{t.title}</h3>
+              {t.paragraphs.map(p => <p class="muted">{p}</p>)}
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+  <Consult />
+</Base>
+<style>
+  .sintro { columns: 2 340px; column-gap: 56px; }
+  .tabs { display: grid; grid-template-columns: 360px 1fr; gap: clamp(32px, 5vw, 72px); align-items: start; }
+  .tabs__list { display: grid; gap: 2px; position: sticky; top: 120px; }
+  .tabs__list button { display: flex; gap: 18px; align-items: baseline; text-align: left; padding: 20px 22px; border: 0; border-left: 2px solid transparent; cursor: pointer;
+    background: transparent; color: var(--muted); font: 400 1.02rem/1.35 var(--font-body); transition: background-color .3s, color .3s, border-color .3s; }
+  .tabs__list button span { font: 500 .8rem/1 var(--font-body); letter-spacing: .1em; color: var(--accent-text); opacity: .7; }
+  .tabs__list button:hover { color: var(--ink); background: color-mix(in srgb, var(--ink) 4%, transparent); }
+  .tabs__list button[aria-selected="true"] { color: var(--ink); background: var(--raised); border-color: var(--accent); }
+  .tabs__panel { animation: gkbRise .6s cubic-bezier(.2,.7,.2,1) both; }
+  .tabs__panel + .tabs__panel { margin-top: 64px; }
+  [data-enhanced] .tabs__panel + .tabs__panel { margin-top: 0; }
+  .tabs__img { aspect-ratio: 16 / 9; margin-bottom: 36px; }
+  .tabs__panel h3 { font-size: clamp(1.8rem, 2vw + 1rem, 2.6rem); color: var(--accent-text); }
+  @media (max-width: 900px) {
+    .tabs { grid-template-columns: 1fr; }
+    .tabs__list { position: static; display: flex; overflow-x: auto; gap: 8px; scrollbar-width: none; margin-inline: -16px; padding-inline: 16px; }
+    .tabs__list button { flex: none; border: 1px solid color-mix(in srgb, var(--ink) 15%, transparent); border-radius: 999px; padding: 12px 18px; }
+    .tabs__list button[aria-selected="true"] { border-color: var(--accent); }
+  }
+</style>

@@ -1,0 +1,48 @@
+---
+// Gallery grouped by room, like the business's own gallery, with filter chips and the lightbox.
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import PhotoLink from '../components/PhotoLink.astro';
+import Consult from '../components/Consult.astro';
+import { site, pageImage, plainName } from '../lib/site';
+// Built only if the business's site has this section; otherwise the page sends visitors home.
+if (!site.gallery) return Astro.redirect('/');
+const groups = site.gallery!.groups;
+const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+const total = groups.reduce((n, g) => n + g.images.length, 0);
+---
+<Base title="Gallery" description={`${total} photos of interiors by ${plainName}: ${groups.map(g => g.title).join(', ')}.`}>
+  <PageHero title="Gallery" image={pageImage('gallery')} />
+  <section class="section">
+    <div class="wrap">
+      <div class="gf" data-filter role="group" aria-label="Show photos of">
+        <button type="button" data-filter-value="all" aria-pressed="true">All <span>{total}</span></button>
+        {groups.map(g => <button type="button" data-filter-value={slug(g.title)} aria-pressed="false">{g.title} <span>{g.images.length}</span></button>)}
+      </div>
+      {groups.map(g => (
+        <div class="gg" data-filter-item={slug(g.title)}>
+          <h2 class="gg__title"><span class="eyebrow">{g.images.length} photos</span>{g.title}</h2>
+          <div class="gg__grid" data-reveal="stagger">
+            {g.images.map(id => <PhotoLink id={id} group={slug(g.title)} sizes="(max-width: 700px) 50vw, 25vw" class="gg__item" />)}
+          </div>
+        </div>
+      ))}
+    </div>
+  </section>
+  <Consult />
+</Base>
+<style>
+  .gf { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 56px; }
+  .gf button { display: inline-flex; gap: 10px; align-items: center; min-height: 46px; padding: 0 22px; border-radius: 999px; cursor: pointer;
+    border: 1px solid color-mix(in srgb, var(--ink) 20%, transparent); background: none; color: var(--ink); font: 400 .92rem/1 var(--font-body); transition: all .3s; }
+  .gf button span { font-size: .75rem; color: var(--accent-text); }
+  .gf button:hover { border-color: var(--accent); }
+  .gf button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+  .gf button[aria-pressed="true"] span { color: var(--accent-ink); }
+  .gg + .gg { margin-top: 72px; }
+  .gg__title { display: grid; gap: 0; font-size: clamp(1.8rem, 2vw + 1rem, 2.8rem); margin-bottom: 28px; }
+  .gg__title .eyebrow { margin-bottom: 10px; }
+  .gg__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; perspective: 1200px; }
+  .gg__grid > :global(.gg__item) { aspect-ratio: 1; }
+  @media (max-width: 800px) { .gg__grid { grid-template-columns: 1fr 1fr; } }
+</style>

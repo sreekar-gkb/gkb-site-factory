@@ -1,5 +1,9 @@
 name: Audit new sites
 on:
+  # Runs by itself after each discovery run (the automatic queue refill), or by hand.
+  workflow_run:
+    workflows: ["Discover new businesses"]
+    types: [completed]
   workflow_dispatch:
     inputs:
       mode:
@@ -18,6 +22,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   audit:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 180
     steps:
@@ -29,7 +34,7 @@ jobs:
       - run: npm ci
       - run: npx playwright install --with-deps chromium
       - name: Pick sites
-        run: python3 audit/pick.py "${{ inputs.mode }}" "${{ inputs.count_or_slugs }}"
+        run: python3 audit/pick.py "${{ inputs.mode || 'new' }}" "${{ inputs.count_or_slugs || '10' }}"
       - name: Measure (Playwright + Lighthouse, one site at a time)
         run: |
           CHROME=$(node -e "import('playwright').then(p=>console.log(p.chromium.executablePath()))")
@@ -54,7 +59,7 @@ jobs:
           path: out/
           retention-days: 30
       - name: Save
-        if: inputs.mode == 'new'
+        if: (inputs.mode || 'new') == 'new'
         run: |
           git config user.name "gkb-site-factory[bot]"
           git config user.email "sreekar-gkb@users.noreply.github.com"
@@ -66,7 +71,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh label create audit --color FBCA04 --description "Cloud audit" 2>/dev/null || true
-          gh issue create --title "Audit (${{ inputs.mode }}): $(date -u +%F) (run ${{ github.run_number }})" --label audit \
+          gh issue create --title "Audit (${{ inputs.mode || 'new' }}): $(date -u +%F) (run ${{ github.run_number }})" --label audit \
             --body "$(cat out/audit.md)
 
           Evidence (screenshots, audit.json, Lighthouse, model review): artifact **audit-${{ github.run_number }}** on [this run](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }})."

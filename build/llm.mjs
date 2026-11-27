@@ -14,12 +14,14 @@ const usage = fs.existsSync(USAGE) ? JSON.parse(fs.readFileSync(USAGE, 'utf8')) 
 const save = () => { fs.mkdirSync('out/build', { recursive: true }); fs.writeFileSync(USAGE, JSON.stringify(usage, null, 1)); };
 
 let chain = null;
+const VISION = new Set(); // OpenRouter free models that accept images (Gemini always does; Groq text models do not)
 async function getChain() {
   if (chain) return chain;
   let free = [];
   try {
     const d = await (await fetch('https://openrouter.ai/api/v1/models', { signal: AbortSignal.timeout(20000) })).json();
     free = d.data.filter(m => m.id.endsWith(':free') && (m.context_length || 0) >= 64000).map(m => m.id);
+    for (const m of d.data) if (m.id.endsWith(':free') && (m.architecture?.input_modalities || []).includes('image')) VISION.add(m.id);
   } catch { /* offline list */ }
   // Gemini: discover the newest Pro and Flash models this key can use.
   let gPro = [], gFlash = [];
@@ -33,12 +35,13 @@ async function getChain() {
       gFlash = ids.filter(id => /-flash/.test(id)).slice(0, 2);
     } catch { gPro = []; gFlash = []; }
   }
-  const gm = model => ({ provider: 'gemini', model, url: GM_URL, key: GM });
+  const gm = model => ({ provider: 'gemini', model, url: GM_URL, key: GM, vision: true });
   const orList = [...OR_PREFER.filter(id => free.includes(id) || !free.length), ...free.filter(id => !OR_PREFER.includes(id))].slice(0, 6);
   chain = [
     ...gPro.map(gm),
     ...gFlash.map(gm),
-    ...(OR ? orList.map(model => ({ provider: 'openrouter', model, url: 'https://openrouter.ai/api/v1/chat/completions', key: OR })) : []),
+    ...(OR ? orList.map(model => ({ provider: 'openrouter', model, url: 'https://openrouter.ai/api/v1/chat/completions', key: OR, vision: VISION.has(model) })) : []),
+    ...(OR ? [...VISION].filter(m => !orList.includes(m)).slice(0, 3).map(model => ({ provider: 'openrouter', model, url: 'https://openrouter.ai/api/v1/chat/completions', key: OR, vision: true })) : []),
     ...(GQ ? GROQ.map(model => ({ provider: 'groq', model, url: 'https://api.groq.com/openai/v1/chat/completions', key: GQ })) : []),
   ];
   if (!chain.length) throw new Error('No model keys (GEMINI_API_KEY / OPENROUTER_API_KEY / GROQ_API_KEY)');
@@ -47,15 +50,19 @@ async function getChain() {
 }
 
 /** Ask the chain. Returns { text, model }. Throws only if every model fails. */
-export async function ask({ system, user, maxTokens = 8000, json = false, label = 'task', prefer = 'openrouter' }) {
+/** images: optional data: or https URLs; then only models that can see images are asked. */
+export async function ask({ system, user, maxTokens = 8000, json = false, label = 'task', prefer = 'openrouter', images = [] }) {
   const errs = [];
   const all = await getChain();
   // Short judgment calls go to Groq first (fast, generous daily limit); long files to OpenRouter (large context).
-  const order = prefer === 'groq' ? [...all.filter(p => p.provider === 'groq'), ...all.filter(p => p.provider !== 'groq')] : all;
+  let order = prefer === 'groq' ? [...all.filter(p => p.provider === 'groq'), ...all.filter(p => p.provider !== 'groq')] : all;
+  if (images.length) order = order.filter(p => p.vision);
+  if (!order.length) throw new Error(`No vision-capable model available for ${label}`);
+  const content = images.length ? [{ type: 'text', text: user }, ...images.map(url => ({ type: 'image_url', image_url: { url } }))] : user;
   for (const p of order) {
     if (exhausted.has(p.provider === 'gemini' ? p.model : p.provider)) continue;
     for (let attempt = 0; attempt < 3; attempt++) {
-      const body = { model: p.model, temperature: 0.4, max_tokens: maxTokens, messages: [{ role: 'system', content: system }, { role: 'user', content: user }] };
+      const body = { model: p.model, temperature: 0.4, max_tokens: maxTokens, messages: [{ role: 'system', content: system }, { role: 'user', content }] };
       if (json && p.provider === 'groq') body.response_format = { type: 'json_object' };
       if (p.provider === 'groq' && p.model.includes('gpt-oss')) body.reasoning_effort = 'medium';
       let r, j;

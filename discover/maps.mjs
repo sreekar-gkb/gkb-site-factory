@@ -16,6 +16,14 @@ const N = Math.max(1, Number(process.argv[2] || 3));
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const pause = (a, b) => sleep(a + Math.random() * (b - a));
 const queries = JSON.parse(fs.readFileSync('data/discovery_queries.json', 'utf8'));
+// Hyderabad first (the planned list); when every planned search has run, the next city's searches are
+// added automatically, in this order, so discovery never stops.
+const CITIES = ['Bengaluru', 'Chennai', 'Pune', 'Vijayawada', 'Visakhapatnam', 'Mumbai', 'Kochi', 'Coimbatore', 'Ahmedabad', 'Delhi'];
+if (!queries.some(q => !q.done_at)) {
+  const next = CITIES.find(c => !queries.some(q => q.q.includes(c)));
+  if (next) for (const t of ['interior designers in', 'interior design studio', 'home interiors company', 'modular kitchen interiors', 'office interior designers', 'luxury interior designers'])
+    queries.push({ q: `${t} ${next}`, kind: `new city: ${next}`, done_at: null });
+}
 const todo = queries.filter(q => !q.done_at).slice(0, N);
 fs.mkdirSync('out/maps', { recursive: true });
 if (!todo.length) { console.log('All planned searches have run. Add more to data/discovery_queries.json.'); process.exit(0); }

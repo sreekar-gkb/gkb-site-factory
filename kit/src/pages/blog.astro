@@ -1,0 +1,44 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Img from '../components/Img.astro';
+import Consult from '../components/Consult.astro';
+import { site, pageImage } from '../lib/site';
+// Built only if the business's site has this section; otherwise the page sends visitors home.
+if (!site.blog) return Astro.redirect('/');
+const b = site.blog!;
+---
+<Base title="Blog" description={b.intro[0]}>
+  <PageHero title="Blog" image={pageImage('blog')} />
+  {b.intro.length > 0 && (
+    <section class="section--tight on-paper"><div class="wrap bintro">{b.intro.map((p, i) => <p class={i ? 'muted' : 'lead'} data-reveal>{p}</p>)}</div></section>
+  )}
+  <section class="section">
+    <div class="wrap bl" data-reveal="stagger">
+      {b.posts.map((p, i) => (
+        <article class="bl__card">
+          {p.image && <div class="photo bl__img"><Img id={p.image} sizes="(max-width: 700px) 100vw, 260px" /></div>}
+          <div>
+            <span class="bl__n">{String(i + 1).padStart(2, '0')}</span>
+            <h2>{p.title}</h2>
+            <p class="muted">{p.text}</p>
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+  <Consult />
+</Base>
+<style>
+  .bintro { columns: 2 340px; column-gap: 56px; }
+  .bl { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .bl__card { display: grid; grid-template-columns: 220px 1fr; gap: 28px; padding: 24px; background: var(--surface); border-radius: var(--r-lg);
+    border: 1px solid color-mix(in srgb, var(--accent) 15%, transparent); transition: border-color .4s, transform .4s; }
+  .bl__card:hover { border-color: var(--accent); transform: translateY(-4px); }
+  .bl__img { aspect-ratio: 25 / 22; }
+  .bl__n { font: 500 .8rem/1 var(--font-body); letter-spacing: .2em; color: var(--accent-text); }
+  .bl h2 { font-size: 1.6rem; margin: 12px 0 14px; }
+  .bl p { font-size: .95rem; }
+  @media (max-width: 1000px) { .bl { grid-template-columns: 1fr; } }
+  @media (max-width: 560px) { .bl__card { grid-template-columns: 1fr; } }
+</style>

@@ -1,0 +1,35 @@
+---
+// The business's main services as tall photo cards: photo, gold icon, title and their description.
+import Img from './Img.astro';
+import Icon from './Icon.astro';
+import { site, serviceHref } from '../lib/site';
+---
+<div class="sc" data-reveal="stagger">
+  {site.services.items.map((s, i) => (
+    <a class="sc__card" href={serviceHref(s.title)}>
+      {s.image && <div class="sc__img"><Img id={s.image} sizes="(max-width: 860px) 100vw, 33vw" /></div>}
+      <div class="sc__body">
+        <span class="sc__icon">{s.icon ? <Icon name={s.icon} size={30} /> : String(i + 1).padStart(2, '0')}</span>
+        <h3>{s.title}</h3>
+        {s.text && <p>{s.text}</p>}
+        <span class="sc__more">View service <Icon name="arrow" size={16} /></span>
+      </div>
+    </a>
+  ))}
+</div>
+<style>
+  .sc { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 22px; }
+  .sc__card { position: relative; display: flex; min-height: 560px; overflow: hidden; border-radius: var(--r-lg); text-decoration: none; isolation: isolate; background: var(--raised); }
+  .sc__img { position: absolute; inset: 0; z-index: -2; }
+  .sc__img :global(img) { width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s cubic-bezier(.2,.7,.2,1); }
+  .sc__card::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(to top, rgb(6 5 4 / .95) 10%, rgb(6 5 4 / .35) 60%, rgb(6 5 4 / .1)); transition: background .5s; }
+  .sc__body { margin-top: auto; padding: 34px 32px; transform: translateY(42px); transition: transform .6s cubic-bezier(.2,.7,.2,1); }
+  .sc__icon { display: grid; place-items: center; width: 62px; height: 62px; margin-bottom: 22px; border: 1px solid var(--accent); border-radius: 999px; color: var(--accent-text); background: rgb(0 0 0 / .35); backdrop-filter: blur(6px); }
+  .sc h3 { color: #fff; }
+  .sc p { color: rgb(255 255 255 / .78); margin-bottom: 18px; }
+  .sc__more { display: inline-flex; gap: 10px; align-items: center; font: 500 .76rem/1 var(--font-body); letter-spacing: .18em; text-transform: uppercase; color: var(--accent-text); opacity: 0; transition: opacity .5s; }
+  .sc__card:hover .sc__img :global(img), .sc__card:focus-visible .sc__img :global(img) { transform: scale(1.07); }
+  .sc__card:hover .sc__body, .sc__card:focus-visible .sc__body { transform: none; }
+  .sc__card:hover .sc__more, .sc__card:focus-visible .sc__more { opacity: 1; }
+  @media (hover: none) { .sc__body { transform: none; } .sc__more { opacity: 1; } .sc__card { min-height: 480px; } }
+</style>

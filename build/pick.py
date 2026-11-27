@@ -1,4 +1,4 @@
-"""Choose the site to build: the given slug, or the highest-ranked queue entry that is not yet
+"""Choose the site to build: the given slug, or the worst-scoring queue entry that is not yet
 redesigned and has not failed twice. Writes out/build/target.json."""
 import json, os, re, sys
 from urllib.parse import urlparse
@@ -12,6 +12,9 @@ done = {dom(r.get('domain') and 'http://' + r['domain'] or r.get('website', ''))
 attempts = load(P('data', 'build_attempts.json'), {})
 want = (sys.argv[1] if len(sys.argv) > 1 else '').strip()
 pick = None
+# Worst site first: the lowest audit score (slowest, least premium, most broken) among sites that passed the
+# content gate; ties go to the lower online reach. Sites already built are skipped (data/redesigned.json).
+queue = sorted(queue, key=lambda r: (r.get('score', 100), r.get('reach', 100)))
 for r in queue:
     if want and r['slug'] != want: continue
     if not want and (dom(r['website']) in done or attempts.get(r['slug'], {}).get('failed', 0) >= 2): continue

@@ -1,0 +1,102 @@
+// Step 4 of the daily pipeline: assemble a standalone site folder from the kit + this business's data,
+// then build it to static files.
+//   out/sites/<project>/            full copy of kit/ (this folder becomes the business's own repo)
+//     src/content/site.json         from out/build/content.json
+//     src/design/spec.json          from out/build/spec.json
+//     public/media/                 the photos used, plus a 960 px copy of each large one for phones
+//     dist/                         the built site that gets deployed
+// Usage: node pipeline/build.mjs
+import fs from 'node:fs';
+import path from 'node:path';
+import { execSync } from 'node:child_process';
+import sharp from 'sharp';
+
+const T = JSON.parse(fs.readFileSync('out/build/target.json', 'utf8'));
+const site = JSON.parse(fs.readFileSync('out/build/content.json', 'utf8'));
+const spec = JSON.parse(fs.readFileSync('out/build/spec.json', 'utf8'));
+const DIR = path.resolve('out/sites', T.project);
+const KIT = path.resolve('kit');
+const t0 = Date.now();
+
+// Remove the node_modules link on its own first, so a recursive delete can never walk into the kit's copy.
+try { fs.unlinkSync(path.join(DIR, 'node_modules')); } catch { /* no link */ }
+// On Windows a folder that is some process's current directory cannot be deleted, but its contents can.
+try { fs.rmSync(DIR, { recursive: true, force: true, maxRetries: 5, retryDelay: 400 }); }
+catch (e) {
+  if (e.code !== 'EPERM' && e.code !== 'EBUSY') throw e;
+  for (const f of fs.readdirSync(DIR)) fs.rmSync(path.join(DIR, f), { recursive: true, force: true, maxRetries: 5, retryDelay: 400 });
+}
+fs.cpSync(KIT, DIR, { recursive: true, filter: s => !/[\\/](node_modules|dist|\.astro)([\\/]|$)/.test(path.relative(KIT, s) ? '/' + path.relative(KIT, s) : '') });
+fs.writeFileSync(`${DIR}/src/content/site.json`, JSON.stringify(site, null, 1));
+// Fonts are self-hosted: one less outside server for phones to reach, and the site never depends on Google.
+// Only the latin subsets are kept (Google serves one file per subset per weight).
+async function selfHostFonts() {
+  const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36';
+  const css = await (await fetch(spec.fonts.css, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(20000) })).text();
+  const blocks = css.split(/(?=\/\* [\w-]+ \*\/)/).filter(b => /^\/\* latin \*\//.test(b.trim()));
+  if (!blocks.length) throw new Error('no latin font faces in Google response');
+  fs.mkdirSync(`${DIR}/public/fonts`, { recursive: true });
+  let out = '', k = 0;
+  for (const b of blocks) {
+    const url = (b.match(/url\((https:[^)]+\.woff2)\)/) || [])[1]; if (!url) continue;
+    const name = `f${++k}.woff2`;
+    fs.writeFileSync(`${DIR}/public/fonts/${name}`, Buffer.from(await (await fetch(url, { signal: AbortSignal.timeout(20000) })).arrayBuffer()));
+    out += b.replace(url, `/fonts/${name}`);
+  }
+  fs.writeFileSync(`${DIR}/public/fonts/fonts.css`, out);
+  return k;
+}
+let fontFiles = 0;
+try { fontFiles = await selfHostFonts(); spec.fonts.css = '/fonts/fonts.css'; }
+catch (e) { console.log(`Fonts stay on Google Fonts (${e.message})`); }
+fs.writeFileSync(`${DIR}/src/design/spec.json`, JSON.stringify(spec, null, 1));
+
+// Media: only what the content uses.
+fs.mkdirSync(`${DIR}/public/media`, { recursive: true });
+let smalls = 0;
+for (const im of site.images) {
+  const src = `out/build/site${im.src}`;
+  fs.copyFileSync(src, `${DIR}/public${im.src}`);
+  // Smaller copies for phones and thumbnails (Img.astro lists them in srcset).
+  for (const w of [480, 960]) if (im.w > w * 1.15) { await sharp(src).resize({ width: w }).webp({ quality: 72 }).toFile(`${DIR}/public${im.src.replace(/\.webp$/, `-${w}.webp`)}`); smalls++; }
+}
+if (site.logo) fs.copyFileSync(`out/build/site${site.logo}`, `${DIR}/public${site.logo}`);
+
+fs.writeFileSync(`${DIR}/README.md`, `# ${site.business.name}: concept website by GKB Labs
+
+Unofficial redesign concept of ${site.business.website}, built by the GKB Site Factory from the GKB kit.
+All text and photos are the business's own, taken from its current website. Every page is noindex.
+
+- Run: \`npm ci && npm run dev\` (http://localhost:4321)
+- Build: \`npm run build\` (static files in \`dist/\`)
+- Change text, photos or contact details: \`src/content/site.json\`
+- Change the design: \`src/design/spec.json\` (options in \`src/design/catalog.json\` and \`fonts.json\`)
+- How the code is organised: \`AGENTS.md\`
+
+Before any official launch (needs the business's written permission): remove the concept strip and noindex
+(\`src/layouts/Base.astro\`, \`public/_headers\`) and connect the enquiry form to their email.
+`);
+
+// Dependencies: in CI a clean install from the lock file; locally a link to the kit's installed copy.
+if (process.env.CI) execSync('npm ci --no-audit --no-fund', { cwd: DIR, stdio: 'inherit' });
+else fs.symlinkSync(path.join(KIT, 'node_modules'), path.join(DIR, 'node_modules'), process.platform === 'win32' ? 'junction' : 'dir');
+
+let out = '';
+// Type check first: a mistake in the kit or a malformed content file stops here with a readable error.
+try { execSync('npx astro check', { cwd: DIR, env: { ...process.env, ASTRO_TELEMETRY_DISABLED: '1' }, encoding: 'utf8', stdio: 'pipe', maxBuffer: 64 << 20 }); }
+catch (e) {
+  const log = `${e.stdout || ''}\n${e.stderr || ''}`;
+  fs.writeFileSync('out/build/build-error.log', log);
+  console.error('TYPE CHECK FAILED:\n' + log.split('\n').filter(l => /error|\.ts|\.astro/.test(l)).slice(-30).join('\n'));
+  process.exit(1);
+}
+try { out = execSync('npx astro build', { cwd: DIR, env: { ...process.env, ASTRO_TELEMETRY_DISABLED: '1' }, encoding: 'utf8', stdio: 'pipe', maxBuffer: 64 << 20 }); }
+catch (e) {
+  const log = `${e.stdout || ''}\n${e.stderr || ''}`;
+  fs.writeFileSync('out/build/build-error.log', log);
+  console.error('BUILD FAILED. Last lines:\n' + log.split('\n').slice(-40).join('\n'));
+  process.exit(1);
+}
+fs.writeFileSync('out/build/build.log', out);
+const files = execSync('find dist -type f | wc -l', { cwd: DIR, encoding: 'utf8', shell: process.platform === 'win32' ? 'bash' : '/bin/sh' }).trim();
+console.log(`Built ${T.project} in ${((Date.now() - t0) / 1000).toFixed(0)} s: ${files} files, ${site.images.length} photos (${smalls} phone copies), ${fontFiles} font files -> ${path.relative(process.cwd(), DIR)}/dist`);

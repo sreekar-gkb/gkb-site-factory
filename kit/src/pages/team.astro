@@ -1,0 +1,34 @@
+---
+// The people behind the business, in their own words, with their photos.
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Img from '../components/Img.astro';
+import Consult from '../components/Consult.astro';
+import { site, pageImage, label } from '../lib/site';
+if (!site.team) return Astro.redirect('/');
+const t = site.team!;
+---
+<Base title={label('team', 'Our Team')} description={`${t.members.map(m => `${m.name}${m.role ? ', ' + m.role : ''}`).join('; ')}.`}>
+  <PageHero title={t.heading} image={pageImage('team')} crumb={label('team', 'Our Team')} />
+  {t.members.map((m, k) => (
+    <section class:list={['section', { 'on-paper': k % 2 === 0 }]}>
+      <div class:list={['wrap', 'tm2', { 'tm2--flip': k % 2 === 1, 'tm2--solo': !m.image }]}>
+        {m.image && <div class="tm2__media frame" data-reveal><div class="photo tm2__photo"><Img id={m.image} sizes="(max-width: 900px) 90vw, 36vw" /></div></div>}
+        <div>
+          {m.role && <span class="eyebrow">{m.role}</span>}
+          <h2 data-reveal>{m.name}</h2>
+          {m.paragraphs.map((p, i) => <p class={i ? 'muted' : 'lead'} data-reveal>{p}</p>)}
+        </div>
+      </div>
+    </section>
+  ))}
+  <Consult />
+</Base>
+<style>
+  .tm2 { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(48px, 7vw, 110px); align-items: start; }
+  .tm2--solo { grid-template-columns: 1fr; max-width: 860px; }
+  .tm2--flip { grid-template-columns: 7fr 5fr; } .tm2--flip .tm2__media { order: 2; }
+  .tm2__media { position: sticky; top: 120px; }
+  .tm2__photo { aspect-ratio: 4 / 5; }
+  @media (max-width: 900px) { .tm2, .tm2--flip { grid-template-columns: 1fr; } .tm2--flip .tm2__media { order: 0; } .tm2__media { position: static; max-width: 460px; } }
+</style>

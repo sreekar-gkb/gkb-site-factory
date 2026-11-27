@@ -1,0 +1,25 @@
+---
+// One shared lightbox for every photo grid. Opens on the clicked photo and steps through photos of the same
+// group (data-group), or all photos on the page. Behaviour in src/lib/ui.ts.
+---
+<dialog id="lightbox" class="lb" aria-label="Photo viewer">
+  <figure><img alt="" /><figcaption data-lb-caption></figcaption></figure>
+  <div class="lb__bar">
+    <button type="button" data-prev aria-label="Previous photo">&larr;</button>
+    <span data-count-label></span>
+    <button type="button" data-next aria-label="Next photo">&rarr;</button>
+  </div>
+  <button type="button" class="lb__close" data-close aria-label="Close">&times;</button>
+</dialog>
+<style>
+  .lb { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: rgb(8 7 6 / .96); color: #fff; }
+  .lb[open] { display: grid; grid-template-rows: 1fr auto; place-items: center; animation: lbIn .3s ease both; }
+  .lb figure { margin: 0; display: grid; gap: 12px; place-items: center; }
+  .lb img { max-width: 92vw; max-height: 78dvh; object-fit: contain; }
+  .lb figcaption { font-size: .85rem; color: rgb(255 255 255 / .7); }
+  .lb__bar { display: flex; gap: 18px; align-items: center; padding: 12px 12px 28px; font-size: .85rem; letter-spacing: .1em; }
+  .lb button { min-width: 50px; min-height: 50px; border-radius: 999px; border: 1px solid rgb(255 255 255 / .35); background: none; color: #fff; font-size: 20px; cursor: pointer; }
+  .lb button:hover { border-color: var(--accent); color: var(--accent); }
+  .lb__close { position: absolute; top: 16px; right: 16px; }
+  @keyframes lbIn { from { opacity: 0; } }
+</style>

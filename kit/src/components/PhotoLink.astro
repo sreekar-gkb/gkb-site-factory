@@ -1,0 +1,22 @@
+---
+// A photo that opens the shared lightbox. data-tilt gives it a gentle 3D tilt toward the pointer (ui.ts).
+import Img from './Img.astro';
+import { img } from '../lib/site';
+interface Props { id: string; sizes?: string; class?: string; group?: string; tilt?: boolean }
+const { id, sizes, class: cls, group, tilt = true } = Astro.props;
+---
+<a href={img(id).src} class:list={['photo', 'plink', cls]} data-lightbox data-group={group} data-tilt={tilt ? '' : undefined}
+  aria-label={`Open photo: ${img(id).alt}`}>
+  <Img id={id} sizes={sizes} />
+  <span class="plink__zoom" aria-hidden="true">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.5-4.5M11 8v6M8 11h6"/></svg>
+  </span>
+</a>
+<style>
+  /* No permanent will-change: on a gallery of 100+ photos that would create 100+ GPU layers. ui.ts tilts on hover only. */
+  .plink { display: block; }
+  .plink::after { content: ''; position: absolute; inset: 10px; border: 1px solid var(--accent); border-radius: var(--r); opacity: 0; transform: scale(1.04); transition: opacity .5s, transform .5s; pointer-events: none; }
+  .plink__zoom { position: absolute; inset: 0; display: grid; place-items: center; color: #fff; background: rgb(0 0 0 / .35); opacity: 0; transition: opacity .5s; }
+  .plink:hover::after, .plink:focus-visible::after { opacity: 1; transform: none; }
+  .plink:hover .plink__zoom, .plink:focus-visible .plink__zoom { opacity: 1; }
+</style>
