@@ -1,0 +1,325 @@
+{
+ "decorative": [],
+ "business": {
+  "phones": [
+   "7095577770",
+   "9848036236"
+  ],
+  "emails": [
+   "greenoakinterio@gmail.com"
+  ],
+  "address": [
+   "/contact",
+   3
+  ]
+ },
+ "description": [
+  "/",
+  0,
+  0
+ ],
+ "hero": {
+  "heading": [
+   "/",
+   0,
+   0
+  ],
+  "sub": [
+   "/",
+   3
+  ],
+  "image": "m001",
+  "ctas": [
+   "Call Now",
+   "Contact Us"
+  ]
+ },
+ "intro": {
+  "eyebrow": "About",
+  "heading": [
+   "/",
+   2
+  ],
+  "paragraphs": [
+   [
+    "/",
+    3
+   ]
+  ],
+  "image": "m005",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": [
+   "/portfolio",
+   0,
+   0
+  ],
+  "items": [
+   {
+    "title": [
+     "/portfolio",
+     2
+    ],
+    "image": "m014"
+   },
+   {
+    "title": [
+     "/portfolio",
+     4
+    ],
+    "image": "m022"
+   },
+   {
+    "title": [
+     "/portfolio",
+     6
+    ],
+    "image": "m027"
+   },
+   {
+    "title": [
+     "/portfolio",
+     8
+    ],
+    "image": "m035"
+   },
+   {
+    "title": [
+     "/portfolio",
+     10
+    ],
+    "image": "m039"
+   },
+   {
+    "title": [
+     "/portfolio",
+     12
+    ],
+    "image": "m043"
+   },
+   {
+    "title": [
+     "/portfolio",
+     14
+    ],
+    "image": "m047"
+   },
+   {
+    "title": [
+     "/portfolio",
+     16
+    ],
+    "image": "m054"
+   }
+  ]
+ },
+ "highlights": {
+  "heading": [
+   "/",
+   5
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     5
+    ],
+    "text": [
+     "/",
+     6
+    ]
+   }
+  ]
+ },
+ "featured": {
+  "heading": [
+   "/portfolio",
+   0,
+   0
+  ],
+  "images": [
+   "m014",
+   "m015",
+   "m016",
+   "m017",
+   "m022",
+   "m023"
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": [
+     "/portfolio",
+     2
+    ],
+    "images": [
+     [
+      "/portfolio",
+      3
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/portfolio",
+     4
+    ],
+    "images": [
+     [
+      "/portfolio",
+      5
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/portfolio",
+     6
+    ],
+    "images": [
+     [
+      "/portfolio",
+      7
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/portfolio",
+     8
+    ],
+    "images": [
+     [
+      "/portfolio",
+      9
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/portfolio",
+     10
+    ],
+    "images": [
+     [
+      "/portfolio",
+      11
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/portfolio",
+     12
+    ],
+    "images": [
+     [
+      "/portfolio",
+      13
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/portfolio",
+     14
+    ],
+    "images": [
+     [
+      "/portfolio",
+      15
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/portfolio",
+     16
+    ],
+    "images": [
+     [
+      "/portfolio",
+      17
+     ]
+    ]
+   }
+  ]
+ },
+ "aboutPage": {
+  "heading": [
+   "/",
+   2
+  ],
+  "intro": [
+   [
+    "/",
+    3
+   ]
+  ],
+  "sections": [
+   {
+    "heading": [
+     "/",
+     5
+    ],
+    "paragraphs": [
+     [
+      "/",
+      6
+     ]
+    ]
+   }
+  ],
+  "images": []
+ },
+ "contact": {
+  "heading": [
+   "/contact",
+   2
+  ],
+  "intro": [
+   "/contact",
+   4
+  ]
+ },
+ "labels": {
+  "about": "About Us",
+  "services": "Portfolio",
+  "gallery": "Portfolio",
+  "contact": "Contact Us"
+ },
+ "footer": {
+  "about": [
+   "/",
+   3
+  ],
+  "services": [
+   [
+    "/portfolio",
+    2
+   ],
+   [
+    "/portfolio",
+    4
+   ],
+   [
+    "/portfolio",
+    6
+   ],
+   [
+    "/portfolio",
+    8
+   ],
+   [
+    "/portfolio",
+    10
+   ],
+   [
+    "/portfolio",
+    12
+   ]
+  ]
+ }
+}

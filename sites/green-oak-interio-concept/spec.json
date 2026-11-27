@@ -1,0 +1,42 @@
+{
+ "palette": {
+  "bg": "#121314",
+  "surface": "#1b1d1d",
+  "raised": "#242728",
+  "ink": "#e9eff2",
+  "muted": "#a1abaf",
+  "accent": "#288266",
+  "accentInk": "#ffffff",
+  "accentText": "#31a17e",
+  "paper": "#f0f8f5",
+  "paperInk": "#171a1c",
+  "paperMuted": "#656d72",
+  "paperAccent": "#257a60"
+ },
+ "fonts": {
+  "display": "Bodoni Moda",
+  "body": "Figtree",
+  "css": "https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@600&family=Figtree:wght@400;600&display=swap",
+  "weight": 600
+ },
+ "motion": "calm",
+ "radius": "soft",
+ "home": "showcase",
+ "pageImages": {
+  "about": "m019",
+  "products": "m020",
+  "services": "m032",
+  "process": "m033",
+  "careers": "m034",
+  "gallery": "m054",
+  "clients": "m005",
+  "team": "m051",
+  "news": "m052",
+  "blog": "m058",
+  "contact": "m060"
+ },
+ "fontPair": "bodoni-figtree",
+ "ground": "charcoal",
+ "brandAccent": "#2A8A6C",
+ "note": "A deep teal accent grounds the bright brand palette, charcoal adds premium depth, and a high‑fashion Bodoni + Figtree pair conveys luxury while a showcase hero and soft UI radiate calm elegance. (chosen by openai/gpt-oss-120b; brand colours #78d830, #18c078, #90d818, #3fb58b)"
+}

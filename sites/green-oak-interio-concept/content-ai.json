@@ -1,0 +1,52 @@
+{
+ "photos": {
+  "source": "size rules (no vision model)",
+  "hero": "m054",
+  "intro": "m001",
+  "featured": [
+   "m002",
+   "m003",
+   "m004",
+   "m019",
+   "m020",
+   "m032",
+   "m033",
+   "m034"
+  ],
+  "logos": [],
+  "people": [],
+  "decorative": []
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "model": "openai/gpt-oss-120b",
+   "problems": [
+    "[\"/portfolio\",0] is a list: add an item index"
+   ],
+   "unused": null,
+   "bigUnused": 0
+  },
+  {
+   "round": 2,
+   "model": "openai/gpt-oss-120b",
+   "problems": [],
+   "unused": 0,
+   "bigUnused": 0
+  }
+ ],
+ "result": {
+  "photos": "50/61",
+  "sections": [
+   "hero",
+   "intro",
+   "services",
+   "highlights",
+   "featured",
+   "aboutPage",
+   "gallery",
+   "contact"
+  ],
+  "unused": 0
+ }
+}
