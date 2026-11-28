@@ -7,13 +7,13 @@
  ],
  "round1": {
   "choice": {
-   "accent": "#2A8A6C",
+   "accent": "#2a7d3f",
    "ground": "charcoal",
    "fontPair": "bodoni-figtree",
    "home": "showcase",
    "motion": "calm",
    "radius": "soft",
-   "why": "A deep teal accent grounds the bright brand palette, charcoal adds premium depth, and a high‑fashion Bodoni + Figtree pair conveys luxury while a showcase hero and soft UI radiate calm elegance.",
+   "why": "A deep emerald accent on a charcoal backdrop with luxurious Bodoni + Figtree fonts creates a calm, premium showcase experience.",
    "model": "openai/gpt-oss-120b"
   },
   "problems": []
@@ -25,13 +25,13 @@
    "raised": "#242728",
    "ink": "#e9eff2",
    "muted": "#a1abaf",
-   "accent": "#288266",
+   "accent": "#2a7d3f",
    "accentInk": "#ffffff",
-   "accentText": "#31a17e",
-   "paper": "#f0f8f5",
+   "accentText": "#37a352",
+   "paper": "#f0f8f2",
    "paperInk": "#171a1c",
    "paperMuted": "#656d72",
-   "paperAccent": "#257a60"
+   "paperAccent": "#2a7d3f"
   },
   "fonts": {
    "display": "Bodoni Moda",
@@ -43,22 +43,22 @@
   "radius": "soft",
   "home": "showcase",
   "pageImages": {
-   "about": "m019",
-   "products": "m020",
-   "services": "m032",
+   "about": "m002",
+   "products": "m014",
+   "services": "m019",
    "process": "m033",
-   "careers": "m034",
-   "gallery": "m054",
-   "clients": "m005",
-   "team": "m051",
-   "news": "m052",
-   "blog": "m058",
-   "contact": "m060"
+   "careers": "m037",
+   "gallery": "m039",
+   "clients": "m054",
+   "team": "m058",
+   "news": "m005",
+   "blog": "m020",
+   "contact": "m032"
   },
   "fontPair": "bodoni-figtree",
   "ground": "charcoal",
-  "brandAccent": "#2A8A6C",
-  "note": "A deep teal accent grounds the bright brand palette, charcoal adds premium depth, and a high‑fashion Bodoni + Figtree pair conveys luxury while a showcase hero and soft UI radiate calm elegance. (chosen by openai/gpt-oss-120b; brand colours #78d830, #18c078, #90d818, #3fb58b)"
+  "brandAccent": "#2a7d3f",
+  "note": "A deep emerald accent on a charcoal backdrop with luxurious Bodoni + Figtree fonts creates a calm, premium showcase experience. (chosen by openai/gpt-oss-120b; brand colours #78d830, #18c078, #90d818, #3fb58b)"
  },
  "contrast": [
   {
@@ -79,23 +79,23 @@
   },
   {
    "pair": "accentText on surface",
-   "ratio": 5.27
+   "ratio": 5.26
   },
   {
    "pair": "accentInk on accent",
-   "ratio": 4.69
+   "ratio": 5.12
   },
   {
    "pair": "paperInk on paper",
-   "ratio": 16.2
+   "ratio": 16.17
   },
   {
    "pair": "paperMuted on paper",
-   "ratio": 4.88
+   "ratio": 4.87
   },
   {
    "pair": "paperAccent on paper",
-   "ratio": 4.82
+   "ratio": 4.73
   }
  ]
 }

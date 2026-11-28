@@ -1,18 +1,30 @@
 {
- "source": "size rules (no vision model)",
- "hero": "m054",
- "intro": "m001",
+ "source": "gemini-3.8-flash",
+ "hero": "m001",
+ "intro": "m051",
  "featured": [
   "m002",
-  "m003",
-  "m004",
+  "m014",
   "m019",
-  "m020",
-  "m032",
   "m033",
-  "m034"
+  "m037",
+  "m039",
+  "m054",
+  "m058"
  ],
- "logos": [],
+ "logos": [
+  "m006",
+  "m007",
+  "m008",
+  "m009",
+  "m010",
+  "m011",
+  "m012",
+  "m013"
+ ],
  "people": [],
- "decorative": []
+ "decorative": [
+  "m061"
+ ],
+ "notes": "Good selection of detailed interior design renders and project photos across residential and commercial spaces, along with material supplier logos."
 }
