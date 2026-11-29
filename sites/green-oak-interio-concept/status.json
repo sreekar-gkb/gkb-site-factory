@@ -1,5 +1,5 @@
 {
- "started": "2026-11-28T10:45:39.041Z",
+ "started": "2026-11-29T10:51:03.307Z",
  "steps": [
   {
    "name": "Pick the next business",
@@ -10,19 +10,19 @@
   {
    "name": "Harvest their website (slow, polite)",
    "ok": true,
-   "seconds": 157,
+   "seconds": 144,
    "exit": 0
   },
   {
    "name": "Screenshot their current site",
    "ok": true,
-   "seconds": 108,
+   "seconds": 88,
    "exit": 0
   },
   {
    "name": "AI content map",
    "ok": true,
-   "seconds": 693,
+   "seconds": 129,
    "exit": 0
   },
   {
@@ -54,5 +54,5 @@
  },
  "outcome": "failed",
  "why": "Build the site failed (exit 1)",
- "finished": "2026-11-28T11:01:38.780Z"
+ "finished": "2026-11-29T10:57:05.986Z"
 }

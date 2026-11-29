@@ -1,16 +1,16 @@
 {
- "source": "gemini-3.8-flash",
- "hero": "m001",
- "intro": "m051",
+ "source": "google/gemma-4-31b-it:free",
+ "hero": "m054",
+ "intro": "m020",
  "featured": [
-  "m002",
-  "m014",
-  "m019",
+  "m001",
+  "m003",
+  "m022",
   "m033",
-  "m037",
-  "m039",
-  "m054",
-  "m058"
+  "m046",
+  "m051",
+  "m058",
+  "m061"
  ],
  "logos": [
   "m006",
@@ -23,8 +23,6 @@
   "m013"
  ],
  "people": [],
- "decorative": [
-  "m061"
- ],
- "notes": "Good selection of detailed interior design renders and project photos across residential and commercial spaces, along with material supplier logos."
+ "decorative": [],
+ "notes": "Photos are generally sharp and professional, with a good variety of high-resolution interior shots."
 }

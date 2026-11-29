@@ -1,42 +1,42 @@
 {
  "palette": {
-  "bg": "#121314",
-  "surface": "#1b1d1d",
-  "raised": "#242728",
-  "ink": "#e9eff2",
-  "muted": "#a1abaf",
-  "accent": "#2a7d3f",
+  "bg": "#151710",
+  "surface": "#1f2117",
+  "raised": "#2a2d1f",
+  "ink": "#eff2e9",
+  "muted": "#acafa1",
+  "accent": "#2a8366",
   "accentInk": "#ffffff",
-  "accentText": "#37a352",
-  "paper": "#f0f8f2",
-  "paperInk": "#171a1c",
-  "paperMuted": "#656d72",
-  "paperAccent": "#2a7d3f"
+  "accentText": "#35a681",
+  "paper": "#f0f8f5",
+  "paperInk": "#1c1e15",
+  "paperMuted": "#696d60",
+  "paperAccent": "#277c60"
  },
  "fonts": {
-  "display": "Bodoni Moda",
+  "display": "Rufina",
   "body": "Figtree",
-  "css": "https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@600&family=Figtree:wght@400;600&display=swap",
-  "weight": 600
+  "css": "https://fonts.googleapis.com/css2?family=Rufina:wght@700&family=Figtree:wght@400;600&display=swap",
+  "weight": 700
  },
  "motion": "calm",
  "radius": "soft",
  "home": "showcase",
  "pageImages": {
-  "about": "m002",
-  "products": "m014",
-  "services": "m019",
+  "about": "m001",
+  "products": "m003",
+  "services": "m022",
   "process": "m033",
-  "careers": "m037",
-  "gallery": "m039",
-  "clients": "m054",
-  "team": "m058",
+  "careers": "m046",
+  "gallery": "m051",
+  "clients": "m058",
+  "team": "m061",
   "news": "m005",
-  "blog": "m020",
-  "contact": "m032"
+  "blog": "m019",
+  "contact": "m020"
  },
- "fontPair": "bodoni-figtree",
- "ground": "charcoal",
- "brandAccent": "#2a7d3f",
- "note": "A deep emerald accent on a charcoal backdrop with luxurious Bodoni + Figtree fonts creates a calm, premium showcase experience. (chosen by openai/gpt-oss-120b; brand colours #78d830, #18c078, #90d818, #3fb58b)"
+ "fontPair": "rufina-figtree",
+ "ground": "olive",
+ "brandAccent": "#2c8b6c",
+ "note": "A deeper olive‑green accent grounds the bright brand palette, paired with a sculpted premium font and soft UI to highlight their custom, high‑end residential projects. (chosen by openai/gpt-oss-120b; brand colours #78d830, #18c078, #90d818, #3fb58b)"
 }
