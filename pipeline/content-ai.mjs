@@ -36,7 +36,16 @@ async function sheets() {
   return out;
 }
 
-function ruleRoles() {
+async function looksLikeLogo(i) {
+  if (i.w > 700 || i.h > 450) return false;
+  try {
+    const { channels } = await sharp('out/build/site' + i.src).flatten({ background: '#ffffff' }).stats();
+    const light = channels.slice(0, 3).reduce((n, c) => n + c.mean, 0) / 3, spread = channels.slice(0, 3).reduce((n, c) => n + c.stdev, 0) / 3;
+    return light > 200 && spread < 70; // mostly white page with a mark on it
+  } catch { return false; }
+}
+
+async function ruleRoles() {
   const big = H.images.filter(i => i.w >= 600 && i.h >= 380).sort((a, b) => b.w * b.h - a.w * a.h);
   const land = big.filter(i => i.w / i.h >= 1.2);
   return {
@@ -44,7 +53,7 @@ function ruleRoles() {
     hero: (land[0] || big[0] || H.images[0]).id,
     intro: (big[1] || big[0] || H.images[0]).id,
     featured: big.slice(2, 10).map(i => i.id),
-    logos: H.images.filter(i => i.w <= 320 && i.h <= 200 && i.w / i.h >= 1.2).map(i => i.id),
+    logos: (await Promise.all(H.images.map(async i => ((await looksLikeLogo(i)) ? i.id : null)))).filter(Boolean),
     people: [],
     decorative: H.images.filter(i => i.w < 160 || i.h < 120).map(i => i.id),
   };
@@ -70,15 +79,15 @@ Return JSON:
     const r = jsonOf(text);
     const clean = a => (Array.isArray(a) ? a : []).filter(id => ids.has(id));
     const roles = { source: model, hero: ids.has(r.hero) ? r.hero : null, intro: ids.has(r.intro) ? r.intro : null, featured: clean(r.featured), logos: clean(r.logos), people: clean(r.people), decorative: clean(r.decorative), notes: r.notes || '' };
-    const rules = ruleRoles();
-    roles.hero ||= rules.hero; roles.intro ||= rules.intro; if (roles.featured.length < 3) roles.featured = rules.featured;
+    const rules = await ruleRoles();
+    roles.hero ||= rules.hero; roles.intro ||= rules.intro; if (!roles.logos.length) roles.logos = rules.logos; if (roles.featured.length < 3) roles.featured = rules.featured;
     // A hero smaller than 900px wide looks soft on a full-screen banner: take the largest landscape photo the model did not mark decorative.
     const h = imgById.get(roles.hero);
     if (h.w < 900) { const alt = H.images.filter(i => i.w >= 1000 && i.w / i.h >= 1.2 && !roles.decorative.includes(i.id)).sort((a, b) => b.w - a.w)[0]; if (alt) roles.hero = alt.id; }
     return roles;
   } catch (e) {
     console.log(`Photo roles by size rules: ${e.message.slice(0, 1200)}`);
-    return ruleRoles();
+    return await ruleRoles();
   }
 }
 
@@ -168,7 +177,7 @@ Write the map for THIS business.`;
   for (let round = 1; round <= 4; round++) {
     const r = { round };
     try {
-      const { text, model } = await ask({ label: `content map ${round}`, system, user, maxTokens: 12000, json: true });
+      const { text, model } = await ask({ label: `content map ${round}`, system, user, maxTokens: 12000, json: true, prefer: 'fast' });
       r.model = model;
       const M = jsonOf(text);
       M.decorative = [...new Set([...(M.decorative || []), ...roles.decorative])].filter(id => id !== M.hero?.image);

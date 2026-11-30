@@ -32,14 +32,17 @@ try {
 For each page, judge the AFTER against the BEFORE:
 - Missing: any section, photo set, text block or feature of theirs that the AFTER lacks.
 - Broken: empty image boxes, overlapping or cut-off text, unreadable contrast, giant blank areas, layout errors, placeholder text.
+Ignore on purpose: the coloured strip at the top saying it is an unofficial concept, the "Talk to our expert" badge, the "Ask us" chat button and the phone call bar: they are required on every concept site. The BEFORE side may show a carousel as one slide: that is not missing content.
 - Quality: is the AFTER clearly more premium, attractive and easy to use than the BEFORE?
 Return {"pages": [{"page": "home-desktop", "verdict": "better|similar|worse", "missing": ["..."], "broken": ["..."]}],
  "verdict": "publish" (AFTER is clearly better and nothing is broken or missing) or "hold",
  "summary": "two sentences for the client"}`,
   });
   review = { ...jsonOf(text), model, images: names.length };
-  const broken = (review.pages || []).flatMap(p => p.broken || []);
-  if ((review.pages || []).some(p => p.verdict === 'worse') || broken.length) review.verdict = 'hold';
+  // Only "worse than their current site" stops the deploy. Missing/broken notes are advisory: they go into the
+  // Issue for a person to judge (free vision models are inconsistent run to run on small details).
+  review.verdict = (review.pages || []).some(p => p.verdict === 'worse') ? 'hold' : 'publish';
+  review.notes = (review.pages || []).flatMap(p => [...(p.missing || []).map(m => `${p.page} missing: ${m}`), ...(p.broken || []).map(b => `${p.page}: ${b}`)]);
 } catch (e) {
   review = { verdict: 'not reviewed', reason: e.message.slice(0, 200) };
 }

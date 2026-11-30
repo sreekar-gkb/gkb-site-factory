@@ -56,7 +56,10 @@ export async function ask({ system, user, maxTokens = 8000, json = false, label 
   const errs = [];
   const all = await getChain();
   // Short judgment calls go to Groq first (fast, generous daily limit); long files to OpenRouter (large context).
-  let order = prefer === 'groq' ? [...all.filter(p => p.provider === 'groq'), ...all.filter(p => p.provider !== 'groq')] : all;
+  const flash = all.filter(p => p.provider === 'gemini' && /flash/.test(p.model)), pro = all.filter(p => p.provider === 'gemini' && !/flash/.test(p.model));
+  const groq = all.filter(p => p.provider === 'groq'), or = all.filter(p => p.provider === 'openrouter');
+  // groq: short judgment calls; fast: long tasks that must not crawl (a 550B free model takes 3-4 min per answer).
+  let order = prefer === 'groq' ? [...groq, ...flash, ...or, ...pro] : prefer === 'fast' ? [...flash, ...groq, ...pro, ...or] : all;
   if (images.length) order = order.filter(p => p.vision);
   if (!order.length) throw new Error(`No vision-capable model available for ${label}`);
   const content = images.length ? [{ type: 'text', text: user }, ...images.map(url => ({ type: 'image_url', image_url: { url } }))] : user;
@@ -70,7 +73,7 @@ export async function ask({ system, user, maxTokens = 8000, json = false, label 
       try {
         r = await fetch(p.url, { method: 'POST', headers: { Authorization: `Bearer ${p.key}`, 'Content-Type': 'application/json' }, body: JSON.stringify(body), signal: AbortSignal.timeout(300000) });
         j = await r.json().catch(() => ({}));
-      } catch (e) { errs.push(`${p.model}: ${e.message}`); break; }
+      } catch (e) { errs.push(`${p.model}: ${e.message}`); console.log(`  [${label}] ${p.model}: ${e.message.slice(0, 80)}`); break; }
       if (r.status === 429) {
         usage.rate_limited = (usage.rate_limited || 0) + 1; save();
         const msg = j.error?.message || (Array.isArray(j) ? j[0]?.error?.message : '') || '';
@@ -86,7 +89,7 @@ export async function ask({ system, user, maxTokens = 8000, json = false, label 
         errs.push(`${p.model}: rate-limited`); break;
       }
       usage.requests++; usage.by_model[p.model] = (usage.by_model[p.model] || 0) + 1; save();
-      if (!r.ok) { errs.push(`${p.model}: ${r.status} ${(j.error?.message || (Array.isArray(j) ? j[0]?.error?.message : '') || '').slice(0, 160)}`); break; }
+      if (!r.ok) { errs.push(`${p.model}: ${r.status} ${(j.error?.message || (Array.isArray(j) ? j[0]?.error?.message : '') || '').slice(0, 160)}`); console.log(`  [${label}] ${p.model}: HTTP ${r.status}, next model`); break; }
       const text = j.choices?.[0]?.message?.content || '';
       if (!text.trim()) { errs.push(`${p.model}: empty reply`); break; }
       console.log(`  [${label}] answered by ${p.model}`);
