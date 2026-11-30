@@ -172,6 +172,28 @@ if (await page.$('[data-scene]')) {
 }
 add('3D moment loads and responds', threeD, threeWhy);
 
+// Reveals: scroll every page like a visitor; every section that fades in must end up visible.
+{
+  const notShown = [];
+  // A fresh tab per page: a reused tab restores its old scroll position on reload and would skip sections.
+  const rc = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+  for (const p of paths) {
+    const rp = await rc.newPage();
+    await rp.goto(BASE + p, { waitUntil: 'load' }); await rp.waitForTimeout(400);
+    await rp.mouse.move(700, 450);
+    const h = await rp.evaluate(() => document.documentElement.scrollHeight);
+    for (let y = 0; y < h; y += 300) { await rp.mouse.wheel(0, 300); await rp.waitForTimeout(90); }
+    await rp.waitForTimeout(1800);
+    const hidden = await rp.evaluate(() => [...document.querySelectorAll('[data-reveal]')].filter(e => {
+      const t = e.dataset.reveal === 'stagger' ? e.firstElementChild : e; return t && Number(getComputedStyle(t).opacity) < 0.9 && e.getBoundingClientRect().height > 0;
+    }).map(e => `${e.tagName.toLowerCase()}.${String(e.className).split(' ')[0]}`));
+    if (hidden.length) notShown.push(`${p}: ${hidden.slice(0, 3).join(', ')}`);
+    await rp.close();
+  }
+  await rc.close();
+  add('every section appears when scrolled to', !notShown.length, notShown.slice(0, 5).join('; '));
+}
+
 // Accessibility (axe): no serious or critical problems on home and one inner page.
 // Reduced motion for this check, so axe never measures text halfway through a fade-in.
 const axeIssues = [];

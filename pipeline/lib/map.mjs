@@ -124,9 +124,28 @@ export function applyMap(H, T, M) {
     footer: { about: tx(M.footer?.about) || '', services: (M.footer?.services || []).map(s => title(tx(s))) },
     images: [],
   };
+  const dropped = [];
+  // Hero heading: a generic page title ("About Us") or a long sentence is replaced from their own words:
+  // the first sentence of that text (or of the sub-line) when it is short, otherwise their business name.
+  {
+    const GENERIC = /^(about(\s+us)?|home|welcome|services|our services|contact(\s+us)?|gallery|portfolio|projects|our projects|who we are)\.?$/i;
+    const h = site.hero.heading || '';
+    // Long is fine for a one-line tagline; a paragraph (two sentences, or 110+ characters) is not.
+    const paragraph = h.length > 110 || (h.length > 70 && /[.!?]\s+\S/.test(h));
+    if (GENERIC.test(h.trim()) || paragraph) {
+      const firstOf = s => (s.match(/^.{8,70}?[.!?](?=\s|$)/) || [])[0];
+      const fromH = paragraph ? firstOf(h) : null, fromSub = firstOf(site.hero.sub || '');
+      const pickText = fromH || fromSub;
+      if (pickText && !GENERIC.test(pickText.replace(/[.!?]$/, ''))) {
+        const rest = (fromH ? h : site.hero.sub).slice(pickText.length).trim();
+        site.hero.heading = pickText.replace(/\.$/, '');
+        site.hero.sub = rest || (fromH ? site.hero.sub : '');
+      } else site.hero.heading = site.business.name;
+      dropped.push(`hero.heading "${h.slice(0, 40)}" replaced by "${site.hero.heading}"`);
+    }
+  }
   // Empty or incomplete sections are dropped (the kit's schema rejects them, and an empty block looks broken).
   // Each drop is reported, so a model's wrong pointer shows up in the run's Issue instead of failing the build.
-  const dropped = [];
   const keepIf = (key, okay, why) => { if (site[key] && !okay(site[key])) { dropped.push(`${key}: ${why}`); delete site[key]; } };
   const filled = s => typeof s === 'string' && s.trim().length > 0;
   if (site.highlights) site.highlights.items = site.highlights.items.filter(i => filled(i.title));

@@ -44,6 +44,7 @@ for (const [kind, vp] of [['desktop', { width: 1440, height: 900 }], ['phone', {
       document.querySelectorAll('img, iframe').forEach(i => { i.loading = 'eager'; });
       await Promise.race([Promise.all([...document.images].map(i => i.complete ? 0 : new Promise(r => { i.onload = i.onerror = r; }))), new Promise(r => setTimeout(r, 6000))]);
       scrollTo(0, 0);
+      document.querySelectorAll('[data-reveal]').forEach(e => e.classList.add('is-in', 'rv-done'));
     });
     await page.waitForTimeout(1200);
     if (await page.$('iframe')) await page.waitForTimeout(4000);

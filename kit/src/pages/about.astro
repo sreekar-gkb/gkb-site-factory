@@ -10,6 +10,8 @@ if (!site.aboutPage) return Astro.redirect('/');
 const a = site.aboutPage!;
 const [lead, ...rest] = a.intro;
 const sidePhotos = (site.intro ? [site.intro.image] : []).concat(a.images).slice(0, 2);
+// A band of photos looks broken with one or two in it: shown only with 3+ photos not already beside the text.
+const stripPhotos = a.images.filter(id => !sidePhotos.includes(id));
 ---
 <Base title="About" description={lead}>
   <PageHero title="About Us" image={pageImage('about')} />
@@ -41,9 +43,9 @@ const sidePhotos = (site.intro ? [site.intro.image] : []).concat(a.images).slice
     </section>
   )}
 
-  {a.images.length > 0 && (
-    <section class="strip" data-reveal="stagger">
-      {a.images.map(id => <PhotoLink id={id} group="about" sizes="(max-width: 700px) 50vw, 25vw" class="strip__item" />)}
+  {stripPhotos.length >= 3 && (
+    <section class="strip" data-reveal="stagger" style={`--n:${Math.min(stripPhotos.length, 4)}`}>
+      {stripPhotos.slice(0, 8).map(id => <PhotoLink id={id} group="about" sizes="(max-width: 700px) 50vw, 25vw" class="strip__item" />)}
     </section>
   )}
 
@@ -65,7 +67,7 @@ const sidePhotos = (site.intro ? [site.intro.image] : []).concat(a.images).slice
   .vals { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 24px; }
   .vals__card { padding: 44px 40px; background: var(--surface); border-radius: var(--r-lg); border-top: 1px solid var(--accent); }
   .vals__n { display: block; font: 500 2.6rem/1 var(--font-display); color: var(--accent-text); margin-bottom: 22px; }
-  .strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; padding: 6px; background: var(--bg); }
+  .strip { display: grid; grid-template-columns: repeat(var(--n, 4), 1fr); gap: 6px; padding: 6px; background: var(--bg); }
   .strip > :global(.strip__item) { aspect-ratio: 1; border-radius: 0; }
   .phil { text-align: center; display: grid; justify-items: center; }
   .phil .eyebrow::after { content: ''; width: 36px; height: 1px; background: currentColor; }

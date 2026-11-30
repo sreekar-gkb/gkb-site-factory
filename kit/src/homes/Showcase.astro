@@ -63,7 +63,10 @@ const badge = stats?.items.find(s => /project/i.test(s.label)) ?? stats?.items[0
     <section class="section on-paper">
       <div class="wrap">
         <div class="head head--center"><span class="eyebrow">Features</span><h2 data-reveal>{highlights.heading}</h2></div>
-        <ul class="hl" data-reveal="stagger">
+        {highlights.items.length === 1 ? (
+          // A single item reads as one statement under the heading, not a lone card repeating the heading.
+          <p class="hl-one" data-reveal>{highlights.items[0].text || highlights.items[0].title}</p>
+        ) : <ul class="hl" data-reveal="stagger">
           {highlights.items.map(h => (
             <li>
               <span class="hl__icon"><Icon name={h.icon ?? 'star'} size={34} /></span>
@@ -71,7 +74,7 @@ const badge = stats?.items.find(s => /project/i.test(s.label)) ?? stats?.items[0
               {h.text && <p class="muted">{h.text}</p>}
             </li>
           ))}
-        </ul>
+        </ul>}
       </div>
     </section>
   )}
@@ -100,10 +103,24 @@ const badge = stats?.items.find(s => /project/i.test(s.label)) ?? stats?.items[0
   )}
 
   {testimonials && <section class="section on-paper"><div class="wrap"><Testimonials /></div></section>}
+  {site.clients && site.clients.logos.length > 0 && (
+    <section class="section--tight on-paper lgs">
+      <div class="wrap">
+        <p class="eyebrow lgs__h">{site.clients.heading}</p>
+        <ul class="lgs__row" data-reveal="stagger">{site.clients.logos.slice(0, 10).map(id => <li><Img id={id} sizes="200px" /></li>)}</ul>
+      </div>
+    </section>
+  )}
   <Consult />
 </Base>
 
 <style>
+  /* Client / brand logos */
+  .lgs__h { display: flex; justify-content: center; }
+  .lgs__h::after { content: ''; width: 36px; height: 1px; background: currentColor; }
+  .lgs__row { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: clamp(28px, 5vw, 64px); }
+  .lgs__row :global(img) { height: 64px; width: auto; max-width: 170px; object-fit: contain; mix-blend-mode: multiply; }
+
   /* Hero */
   .hero { position: relative; min-height: max(640px, min(100svh, 960px)); display: grid; align-items: center; overflow: hidden; isolation: isolate; text-align: center; }
   .hero__media { position: absolute; inset: 0; z-index: -2; }
@@ -131,6 +148,7 @@ const badge = stats?.items.find(s => /project/i.test(s.label)) ?? stats?.items[0
   @media (max-width: 900px) { .ab { grid-template-columns: 1fr; } .ab__badge { right: 12px; bottom: -24px; } }
 
   /* Why choose us */
+  .hl-one { max-width: 46ch; margin: 0 auto; text-align: center; font: 400 clamp(1.3rem, 1vw + 1.05rem, 1.9rem)/1.55 var(--font-display); color: var(--paper-ink); }
   .hl { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); }
   .hl li { padding: 12px 30px 8px; text-align: center; border-left: 1px solid color-mix(in srgb, var(--paper-ink) 12%, transparent); }
   .hl li:first-child { border-left: 0; }

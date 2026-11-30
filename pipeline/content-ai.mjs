@@ -142,7 +142,7 @@ function lint(M, roles) {
   }
   try {
     const h = M.hero?.heading && Array.isArray(M.hero.heading) ? applyMap(H, T, { hero: { heading: M.hero.heading, image: M.hero.image || roles.hero }, services: { items: [{ title: 'x' }] } }).site.hero.heading : '';
-    if (h.length > 70) problems.push(`hero.heading is ${h.length} characters ("${h.slice(0, 60)}..."): point it to a SHORT heading or tagline of theirs (under 70 characters, e.g. their main headline or company name line) and put the long sentence in hero.sub`);
+    if (h.length > 100 || (h.length > 70 && /[.!?]\s+\S/.test(h))) problems.push(`hero.heading is ${h.length} characters ("${h.slice(0, 60)}..."): point it to a SHORT heading or tagline of theirs (under 70 characters, e.g. their main headline or company name line) and put the long sentence in hero.sub`);
   } catch { /* pointer errors are reported by applyMap */ }
   if (M.hero?.image && roles.decorative.includes(M.hero.image)) problems.push(`hero.image ${M.hero.image} is a decorative image: use ${roles.hero}`);
   return problems;

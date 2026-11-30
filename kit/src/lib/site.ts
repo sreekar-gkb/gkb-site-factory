@@ -41,6 +41,9 @@ export const navLinks: NavLink[] = [
   ...(site.blog ? [{ href: '/blog', label: L('blog', 'Blog') }] : []),
   { href: '/contact', label: L('contact', 'Contact') },
 ];
+// Two pages never share a label: the later one falls back to its plain name.
+{ const seen = new Set<string>(); const plain: Record<string, string> = { '/products': 'Products', '/services': 'Services', '/process': 'Our Process', '/careers': 'Careers', '/gallery': 'Gallery', '/clients': 'Clients', '/blog': 'Blog', '/contact': 'Contact', '/about': 'About' };
+  for (const l of navLinks) { if (seen.has(l.label.toLowerCase()) && plain[l.href]) l.label = plain[l.href]; seen.add(l.label.toLowerCase()); } }
 export const label = L;
 /** Link for a service title: its own page when the site has service pages. */
 export const serviceHref = (title: string) => site.servicePages?.find(p => p.title === title) ? `/services/${site.servicePages!.find(p => p.title === title)!.slug}` : '/services';
