@@ -11,6 +11,14 @@ on:
       slug:
         description: 'Queue slug to build instead of the next one (optional)'
         default: ''
+      resume_run:
+        description: 'Resume: number of an earlier Daily site run to continue (its site-N and harvest-N files are reused)'
+        default: ''
+      from_step:
+        description: 'Resume from this step (needs resume_run)'
+        type: choice
+        options: [build, content, spec, verify, review, deploy]
+        default: build
       deploy:
         description: 'Deploy to Cloudflare (no = build, verify and review only)'
         type: choice
@@ -38,6 +46,17 @@ jobs:
             kit/package-lock.json
       - run: npm ci
       - run: npx playwright install --with-deps chromium
+      - name: Download the earlier run's files (resume)
+        if: inputs.resume_run != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ID=$(gh run list --workflow=daily-site.yml --limit 100 --json databaseId,number --jq ".[] | select(.number == ${{ inputs.resume_run }}) | .databaseId")
+          [ -n "$ID" ] || { echo "No Daily site run number ${{ inputs.resume_run }}"; exit 1; }
+          mkdir -p out/build/site
+          gh run download "$ID" -n "site-${{ inputs.resume_run }}" -D out/build
+          gh run download "$ID" -n "harvest-${{ inputs.resume_run }}" -D out/build/site || echo "No saved harvest for that run: the site will be harvested again (no model calls)"
+          ls out/build
       - name: Build one site, queue to live link
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -47,6 +66,7 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           # Deploy only when asked and when the Cloudflare secrets exist.
           DEPLOY: ${{ (inputs.deploy || 'yes') == 'yes' && secrets.CLOUDFLARE_API_TOKEN != '' && '1' || '0' }}
+          FROM_STEP: ${{ inputs.resume_run != '' && inputs.from_step || '' }}
         run: node pipeline/daily.mjs "${{ inputs.slug }}"
       - uses: actions/upload-artifact@v4
         if: always()
@@ -61,6 +81,14 @@ jobs:
             out/build/*.md
             out/build/*.log
           retention-days: 30
+      # Their harvested pages and photos, kept a week so a failed run can be resumed without harvesting again.
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: harvest-${{ github.run_number }}
+          path: out/build/site/
+          retention-days: 7
+          if-no-files-found: ignore
       - name: Save records
         if: always()
         run: |

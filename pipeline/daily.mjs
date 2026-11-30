@@ -5,19 +5,33 @@
 // Every step's result lands in out/build/status.json; out/build/summary.md is the GitHub Issue body.
 // A failed check or a "hold" from the design review stops before deploy; nothing half-finished goes live.
 // Usage: node pipeline/daily.mjs [slug]      (slug: build that queue entry instead of the next one)
+//        FROM_STEP=build node pipeline/daily.mjs   resume: out/build already holds an earlier run's files
+//        (harvest, map, spec...); steps before FROM_STEP are skipped. Steps: content, spec, build, verify, review, deploy
 //        DEPLOY=0 node pipeline/daily.mjs    (everything except deploy, email and record)
 import fs from 'node:fs';
 import { spawnSync } from 'node:child_process';
 
 const slug = process.argv[2] || '';
 const canDeploy = process.env.DEPLOY !== '0';
-const status = { started: new Date().toISOString(), steps: [] };
-fs.rmSync('out/build', { recursive: true, force: true });
-fs.mkdirSync('out/build', { recursive: true });
+const STEPS = ['pick', 'harvest', 'original', 'content', 'spec', 'build', 'verify', 'compare', 'review', 'deploy'];
+const from = process.env.FROM_STEP || '';
+if (from && !STEPS.includes(from)) { console.error(`FROM_STEP must be one of ${STEPS.join(', ')}`); process.exit(2); }
+// Runs from before the resume feature kept no harvest: then the site is harvested again (about 2 minutes,
+// no model calls) and everything else of the earlier run (map, design, screenshots) is reused.
+const haveHarvest = fs.existsSync('out/build/site/site.json');
+const skip = key => from && STEPS.indexOf(key) < STEPS.indexOf(from) && !(key === 'harvest' && !haveHarvest);
+const status = { started: new Date().toISOString(), steps: [], resumedFrom: from || undefined };
+if (!from) { fs.rmSync('out/build', { recursive: true, force: true }); fs.mkdirSync('out/build', { recursive: true }); }
+else {
+  for (const f of ['target.json'].concat(STEPS.indexOf(from) > STEPS.indexOf('content') ? ['map.json'] : []).concat(STEPS.indexOf(from) > STEPS.indexOf('spec') ? ['spec.json'] : []))
+    if (!fs.existsSync(`out/build/${f}`)) { console.error(`Cannot resume from "${from}": out/build/${f} is missing (download the earlier run's site and harvest artifacts first)`); process.exit(2); }
+  console.log(`Resuming from "${from}" with the earlier run's files`);
+}
 const save = () => fs.writeFileSync('out/build/status.json', JSON.stringify(status, null, 1));
 const read = (f, d = null) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return d; } };
 
-function step(name, cmd, args, { timeoutMin = 60, allowFail = false } = {}) {
+function step(name, cmd, args, { timeoutMin = 60, allowFail = false, key = '' } = {}) {
+  if (key && skip(key)) { console.log(`\n=== ${name}: reused from the earlier run`); status.steps.push({ name, ok: true, seconds: 0, reused: true }); save(); return true; }
   const t0 = Date.now();
   console.log(`\n=== ${name}`);
   const r = spawnSync(cmd, args, { stdio: 'inherit', timeout: timeoutMin * 60000, env: process.env, shell: process.platform === 'win32' });
@@ -29,19 +43,22 @@ function step(name, cmd, args, { timeoutMin = 60, allowFail = false } = {}) {
 
 let outcome = 'failed', why = '';
 try {
-  step('Pick the next business', 'python3', ['build/pick.py', slug].filter(Boolean), { timeoutMin: 2 });
+  step('Pick the next business', 'python3', ['build/pick.py', slug].filter(Boolean), { timeoutMin: 2, key: 'pick' });
   status.target = read('out/build/target.json');
-  step('Harvest their website (slow, polite)', 'node', ['build/harvest.mjs'], { timeoutMin: 60 });
-  step('Screenshot their current site', 'node', ['pipeline/original.mjs'], { timeoutMin: 30, allowFail: true });
-  step('AI content map', 'node', ['pipeline/content-ai.mjs'], { timeoutMin: 30 });
-  step('AI design spec', 'node', ['pipeline/spec-ai.mjs'], { timeoutMin: 10 });
+  step('Harvest their website (slow, polite)', 'node', ['build/harvest.mjs'], { timeoutMin: 60, key: 'harvest' });
+  step('Screenshot their current site', 'node', ['pipeline/original.mjs'], { timeoutMin: 30, allowFail: true, key: 'original' });
+  if (skip('content')) step('Content from the earlier map', 'node', ['pipeline/map-apply.mjs', 'out/build/map.json'], { timeoutMin: 2 });
+  else step('AI content map', 'node', ['pipeline/content-ai.mjs'], { timeoutMin: 30 });
+  step('AI design spec', 'node', ['pipeline/spec-ai.mjs'], { timeoutMin: 10, key: 'spec' });
+  // The built site is not kept between runs, so it is always rebuilt (16 s) from the map and spec.
   step('Build the site', 'node', ['pipeline/build.mjs'], { timeoutMin: 20 });
-  const verified = step('Verify (15 checks)', 'node', ['pipeline/verify.mjs'], { timeoutMin: 30, allowFail: true });
-  step('Side-by-side comparison', 'node', ['pipeline/compare.mjs'], { timeoutMin: 20, allowFail: true });
+  const verified = skip('verify') ? read('out/build/verify.json', {}).passed === true : step('Verify (16 checks)', 'node', ['pipeline/verify.mjs'], { timeoutMin: 30, allowFail: true });
+  step('Side-by-side comparison', 'node', ['pipeline/compare.mjs'], { timeoutMin: 20, allowFail: true, key: 'compare' });
   if (!verified) throw Object.assign(new Error('verification failed'), { step: 'verify' });
-  step('AI design review', 'node', ['pipeline/review-ai.mjs'], { timeoutMin: 10, allowFail: true });
+  step('AI design review', 'node', ['pipeline/review-ai.mjs'], { timeoutMin: 10, allowFail: true, key: 'review' });
   const review = read('out/build/review.json', {});
-  if (review.verdict === 'hold') throw Object.assign(new Error(`design review says hold: ${review.summary || ''}`), { step: 'review' });
+  // Resuming after the review means a person has looked at it and chose to continue: the old verdict is not applied.
+  if (review.verdict === 'hold' && !skip('review')) throw Object.assign(new Error(`design review says hold: ${review.summary || ''}`), { step: 'review' });
   if (!canDeploy) { outcome = 'built, not deployed (DEPLOY=0)'; }
   else {
     step('Deploy to Cloudflare Pages', 'node', ['pipeline/deploy.mjs'], { timeoutMin: 20 });

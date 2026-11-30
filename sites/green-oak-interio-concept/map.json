@@ -1,14 +1,5 @@
 {
- "decorative": [
-  "m006",
-  "m007",
-  "m008",
-  "m009",
-  "m010",
-  "m011",
-  "m012",
-  "m013"
- ],
+ "decorative": [],
  "business": {
   "phones": [
    "+91 7095577770",
@@ -53,9 +44,13 @@
    [
     "/",
     3
+   ],
+   [
+    "/",
+    6
    ]
   ],
-  "image": "m001",
+  "image": "m033",
   "link": "Read more"
  },
  "services": {
@@ -119,7 +114,7 @@
      "/portfolio",
      16
     ],
-    "image": "m055"
+    "image": "m054"
    }
   ]
  },
@@ -148,14 +143,30 @@
    0
   ],
   "images": [
-   "m002",
-   "m003",
-   "m004",
-   "m019",
-   "m020",
-   "m032",
-   "m033",
-   "m034"
+   "m014",
+   "m022",
+   "m036",
+   "m042",
+   "m046",
+   "m051",
+   "m058"
+  ]
+ },
+ "clients": {
+  "heading": [
+   "/",
+   7
+  ],
+  "names": [],
+  "logos": [
+   "m006",
+   "m007",
+   "m008",
+   "m009",
+   "m010",
+   "m011",
+   "m012",
+   "m013"
   ]
  },
  "aboutPage": {
@@ -184,7 +195,8 @@
    }
   ],
   "images": [
-   "m005"
+   "m005",
+   "m033"
   ]
  },
  "gallery": {
@@ -301,6 +313,7 @@
   "about": "About Us",
   "services": "Portfolio",
   "gallery": "Portfolio",
+  "clients": "Brands",
   "contact": "Contact Us"
  },
  "footer": {
