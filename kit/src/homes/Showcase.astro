@@ -12,6 +12,8 @@ import Video from '../components/Video.astro';
 import { site, img, tel, phone } from '../lib/site';
 const { hero, intro, highlights, featured, stats, testimonials } = site;
 const heroImg = img(hero.image);
+// Project grid: whole rows only (4 across, 2 on phones), so no row ends with an empty tile; 3 photos make one row of 3.
+const fpImages = featured ? (featured.images.length < 4 ? featured.images : featured.images.slice(0, Math.floor(featured.images.length / 4) * 4)) : [];
 const badge = stats?.items.find(s => /project/i.test(s.label)) ?? stats?.items[0];
 ---
 <Base title="Home" overlayNav>
@@ -85,8 +87,8 @@ const badge = stats?.items.find(s => /project/i.test(s.label)) ?? stats?.items[0
         <div><span class="eyebrow">Projects</span><h2 data-reveal>{featured.heading}</h2></div>
         {site.gallery && <a class="link-arrow" href="/gallery">View gallery <Icon name="arrow" size={16} /></a>}
       </div>
-      <div class="fp__grid" data-reveal="stagger">
-        {featured.images.map(id => <PhotoLink id={id} group="featured" sizes="(max-width: 700px) 50vw, 25vw" class="fp__item" />)}
+      <div class="fp__grid" data-reveal="stagger" style={`--cols:${Math.min(fpImages.length, 4)}`}>
+        {fpImages.map(id => <PhotoLink id={id} group="featured" sizes="(max-width: 700px) 50vw, 25vw" class="fp__item" />)}
       </div>
     </section>
   )}
@@ -162,7 +164,7 @@ const badge = stats?.items.find(s => /project/i.test(s.label)) ?? stats?.items[0
 
   /* Featured projects: edge to edge, like their grid */
   .fp { padding-bottom: 0; }
-  .fp__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; padding-inline: 6px; perspective: 1200px; }
+  .fp__grid { display: grid; grid-template-columns: repeat(var(--cols, 4), 1fr); gap: 6px; padding-inline: 6px; perspective: 1200px; }
   .fp__grid > :global(.fp__item) { aspect-ratio: 3 / 4; border-radius: 0; }
   @media (max-width: 700px) { .fp__grid { grid-template-columns: 1fr 1fr; } }
 

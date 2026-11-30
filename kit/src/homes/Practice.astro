@@ -129,7 +129,7 @@ const isYear = (v: string) => /^(19|20)[0-9][0-9]$/.test(v);
           {site.gallery && <a class="link-arrow" href="/gallery">{label('galleryMore', 'View portfolio')} <Icon name="arrow" size={16} /></a>}
         </div>
         <div class="mo" data-reveal="stagger">
-          {featured.images.slice(0, 7).map((id, i) => <PhotoLink id={id} group="featured" sizes={i === 0 ? '(max-width: 700px) 100vw, 50vw' : '(max-width: 700px) 50vw, 25vw'} class={`mo__i mo__i--${i}`} />)}
+          {featured.images.slice(0, featured.images.length >= 7 ? 7 : featured.images.length >= 5 ? 5 : featured.images.length).map((id, i) => <PhotoLink id={id} group="featured" sizes={i === 0 ? '(max-width: 700px) 100vw, 50vw' : '(max-width: 700px) 50vw, 25vw'} class={`mo__i mo__i--${i}`} />)}
         </div>
       </div>
     </section>
@@ -246,7 +246,7 @@ const isYear = (v: string) => /^(19|20)[0-9][0-9]$/.test(v);
   .pr__rail span { position: absolute; inset: 0; background: var(--accent); transform-origin: left center; }
   @media (max-width: 900px) { .pr__steps { grid-template-columns: 1fr 1fr; row-gap: 36px; } .pr__rail { display: none; } }
 
-  /* Project mosaic */
+  /* Project mosaic: 7 photos (big + 4 + 2 wide) or 5 (big + 4) fill whole rows */
   .mo { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: clamp(150px, 16vw, 230px); gap: 12px; perspective: 1200px; }
   .mo > :global(.mo__i--0) { grid-column: span 2; grid-row: span 2; }
   .mo > :global(.mo__i--5), .mo > :global(.mo__i--6) { grid-column: span 2; }
