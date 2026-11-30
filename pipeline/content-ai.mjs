@@ -77,7 +77,7 @@ Return JSON:
     if (h.w < 900) { const alt = H.images.filter(i => i.w >= 1000 && i.w / i.h >= 1.2 && !roles.decorative.includes(i.id)).sort((a, b) => b.w - a.w)[0]; if (alt) roles.hero = alt.id; }
     return roles;
   } catch (e) {
-    console.log(`Photo roles by size rules: ${e.message.slice(0, 160)}`);
+    console.log(`Photo roles by size rules: ${e.message.slice(0, 1200)}`);
     return ruleRoles();
   }
 }

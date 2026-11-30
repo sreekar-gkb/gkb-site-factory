@@ -38,8 +38,9 @@ async function getChain() {
   const gm = model => ({ provider: 'gemini', model, url: GM_URL, key: GM, vision: true });
   const orList = [...OR_PREFER.filter(id => free.includes(id) || !free.length), ...free.filter(id => !OR_PREFER.includes(id))].slice(0, 6);
   chain = [
-    ...gPro.map(gm),
+    // Flash first: its free tier allows far more requests per day than Pro (Pro's free quota runs out after a few calls).
     ...gFlash.map(gm),
+    ...gPro.map(gm),
     ...(OR ? orList.map(model => ({ provider: 'openrouter', model, url: 'https://openrouter.ai/api/v1/chat/completions', key: OR, vision: VISION.has(model) })) : []),
     ...(OR ? [...VISION].filter(m => !orList.includes(m)).slice(0, 3).map(model => ({ provider: 'openrouter', model, url: 'https://openrouter.ai/api/v1/chat/completions', key: OR, vision: true })) : []),
     ...(GQ ? GROQ.map(model => ({ provider: 'groq', model, url: 'https://api.groq.com/openai/v1/chat/completions', key: GQ })) : []),

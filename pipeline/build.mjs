@@ -27,6 +27,8 @@ catch (e) {
   for (const f of fs.readdirSync(DIR)) fs.rmSync(path.join(DIR, f), { recursive: true, force: true, maxRetries: 5, retryDelay: 400 });
 }
 fs.cpSync(KIT, DIR, { recursive: true, filter: s => !/[\\/](node_modules|dist|\.astro)([\\/]|$)/.test(path.relative(KIT, s) ? '/' + path.relative(KIT, s) : '') });
+// src/content and src/design are empty in the kit (git does not keep empty folders): create them.
+for (const d of ['src/content', 'src/design']) fs.mkdirSync(`${DIR}/${d}`, { recursive: true });
 fs.writeFileSync(`${DIR}/src/content/site.json`, JSON.stringify(site, null, 1));
 // Fonts are self-hosted: one less outside server for phones to reach, and the site never depends on Google.
 // Only the latin subsets are kept (Google serves one file per subset per weight).
