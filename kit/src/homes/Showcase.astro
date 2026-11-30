@@ -132,7 +132,7 @@ const badge = stats?.items.find(s => /project/i.test(s.label)) ?? stats?.items[0
   .hero__text { padding-block: 150px 120px; display: grid; justify-items: center; }
   .hero .eyebrow { color: var(--accent-text); }
   .hero .eyebrow::after { content: ''; width: 36px; height: 1px; background: currentColor; }
-  .hero h1 { max-width: 15ch; color: transparent; background: linear-gradient(100deg, #f6e3b8 10%, var(--accent) 45%, #f3dba6 70%, var(--accent)); -webkit-background-clip: text; background-clip: text; }
+  .hero h1 { max-width: 15ch; color: transparent; background: linear-gradient(100deg, color-mix(in srgb, var(--accent-text) 45%, #fff) 10%, var(--accent-text) 45%, color-mix(in srgb, var(--accent-text) 55%, #fff) 70%, var(--accent-text)); /* light tints of the site's own accent */ -webkit-background-clip: text; background-clip: text; }
   .hero h1.hero__h--long { font-size: clamp(2.2rem, 2.6vw + 1rem, 3.8rem); max-width: 22ch; line-height: 1.12; }
   .hero p { font-size: clamp(1.02rem, .5vw + .95rem, 1.25rem); color: rgb(255 255 255 / .88); max-width: 56ch; margin-bottom: 2.2em; }
   .hero .btns { justify-content: center; }

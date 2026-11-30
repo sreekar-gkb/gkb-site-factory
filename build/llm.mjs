@@ -80,7 +80,10 @@ export async function ask({ system, user, maxTokens = 8000, json = false, label 
         if (daily) exhausted.add(p.provider === 'gemini' ? p.model : p.provider);
         console.log(`  [${label}] ${p.model} rate-limited${daily ? ' (daily cap)' : ''}, ${daily ? 'skipping' : `waiting ${wait}s`}`);
         if (daily) break;
-        await sleep(wait * 1000); continue;
+        // Per-minute limit: one short wait if the model asks for under 10 s, otherwise straight to the next model
+        // (waiting 40 s three times per model made one step take 13 minutes).
+        if (attempt === 0 && wait <= 10) { await sleep(wait * 1000); continue; }
+        errs.push(`${p.model}: rate-limited`); break;
       }
       usage.requests++; usage.by_model[p.model] = (usage.by_model[p.model] || 0) + 1; save();
       if (!r.ok) { errs.push(`${p.model}: ${r.status} ${(j.error?.message || (Array.isArray(j) ? j[0]?.error?.message : '') || '').slice(0, 160)}`); break; }

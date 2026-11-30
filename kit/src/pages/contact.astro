@@ -19,7 +19,7 @@ const map = b.address ? `https://maps.google.com/maps?q=${encodeURIComponent(`${
         {c?.intro && <p class="muted" data-reveal>{c.intro}</p>}
         <ul class="ct__facts" data-reveal="stagger">
           {site.business.phones.length > 0 && <li><span class="ct__icon"><Icon name="phone" size={22} /></span><div><small>Phone</small>{site.business.phones.map(p => <a href={'tel:' + p.replace(/[^0-9+]/g, '')}>{p}</a>)}</div></li>}
-          {email && <li><span class="ct__icon"><Icon name="mail" size={22} /></span><div><small>Email</small><a href={`mailto:${email}`}>{email}</a></div></li>}
+          {site.business.emails.length > 0 && <li><span class="ct__icon"><Icon name="mail" size={22} /></span><div><small>Email</small>{site.business.emails.map(e => <a href={`mailto:${e}`}>{e}</a>)}</div></li>}
           {wa && <li><span class="ct__icon"><Icon name="whatsapp" size={22} /></span><div><small>WhatsApp</small><a href={wa} target="_blank" rel="noopener">Message us</a></div></li>}
           {b.address && <li><span class="ct__icon"><Icon name="pin" size={22} /></span><div><small>Address</small><span>{b.address}</span></div></li>}
         </ul>
