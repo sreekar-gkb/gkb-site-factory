@@ -198,7 +198,9 @@ add('3D moment loads and responds', threeD, threeWhy);
 // Reduced motion for this check, so axe never measures text halfway through a fade-in.
 const axeIssues = [];
 await page.emulateMedia({ reducedMotion: 'reduce' });
-for (const p of ['/', '/services', '/about', '/contact']) {
+// Home, the main inner pages this site actually has, and one more page (sites differ in which pages exist).
+const axePages = [...new Set(['/', '/services', '/about', '/contact', ...paths.filter(p => p !== '/').slice(0, 1)].filter(p => paths.includes(p)))];
+for (const p of axePages) {
   await page.goto(BASE + p, { waitUntil: 'load' }); await scrollAll(page);
   await page.addScriptTag({ content: AXE });
   const v = await page.evaluate(async () => (await window.axe.run(document, { resultTypes: ['violations'] })).violations.filter(x => ['serious', 'critical'].includes(x.impact)).map(x => `${x.id} (${x.nodes.length}): ${x.nodes[0]?.target}`));
@@ -231,17 +233,18 @@ add('accessibility: no serious/critical axe issues', !axeIssues.length, axeIssue
   await cp.context().close();
 }
 
-// Page transition: click a nav link, the new page must arrive without errors.
+// Page transition: click the first inner page in the nav; the new page must arrive (with its heading) without errors.
 await page.goto(BASE + '/', { waitUntil: 'load' });
 const before = errors.length;
-const navLink = page.locator('header a[href="/about"]').first();
+const target = (await page.locator('header nav a[href^="/"]').evaluateAll(as => as.map(a => a.getAttribute('href')))).find(h => h !== '/' && paths.includes(h.replace(/\/$/, '')));
 let transOk = false;
-if (await navLink.isVisible().catch(() => false)) {
-  await navLink.click(); await page.waitForURL('**/about', { timeout: 10000 }).catch(() => {});
+if (target) {
+  await page.locator(`header nav a[href="${target}"]`).first().click();
+  await page.waitForURL(u => new URL(u).pathname.replace(/\/$/, '') === target.replace(/\/$/, ''), { timeout: 10000 }).catch(() => {});
   await page.waitForTimeout(1200);
-  transOk = page.url().endsWith('/about') && /about/i.test(await page.locator('h1').first().textContent()) && errors.length === before;
+  transOk = new URL(page.url()).pathname.replace(/\/$/, '') === target.replace(/\/$/, '') && (await page.locator('h1').count()) > 0 && errors.length === before;
 }
-add('page transition (nav click) works', transOk, transOk ? 'ok' : `url ${page.url()}`);
+add('page transition (nav click) works', transOk, transOk ? `ok (${target})` : `url ${page.url()}, wanted ${target}`);
 
 
 // Weight and speed of the home page (desktop, local network; real-world numbers come from Lighthouse in CI).
