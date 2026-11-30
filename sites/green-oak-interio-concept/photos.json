@@ -1,16 +1,16 @@
 {
  "source": "particle-ai/particle-1:free",
  "hero": "m054",
- "intro": "m033",
+ "intro": "m019",
  "featured": [
-  "m001",
   "m014",
+  "m022",
   "m027",
-  "m044",
-  "m046",
+  "m032",
   "m039",
+  "m046",
   "m051",
-  "m022"
+  "m055"
  ],
  "logos": [
   "m006",
@@ -24,5 +24,5 @@
  ],
  "people": [],
  "decorative": [],
- "notes": "Photos are generally sharp and well-lit, with a few darker or lower-resolution tiles."
+ "notes": "Photos are generally sharp and well-lit, with a few lower-resolution or cluttered shots."
 }
