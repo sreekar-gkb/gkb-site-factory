@@ -6,9 +6,9 @@
  },
  "209-green-oak-interio": {
   "failed": 0,
-  "passed": 0,
+  "passed": 1,
   "last": "2026-11-30",
-  "lastOutcome": "",
+  "lastOutcome": "live",
   "note": "reset 2026-11-30: earlier failures were pipeline bugs (fixed)"
  }
 }
