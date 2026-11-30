@@ -1,28 +1,19 @@
 {
- "source": "gemini-3.7-flash",
+ "source": "particle-ai/particle-1:free",
  "hero": "m054",
- "intro": "m058",
+ "intro": "m001",
  "featured": [
-  "m001",
-  "m016",
-  "m025",
+  "m002",
+  "m003",
+  "m004",
+  "m019",
+  "m020",
+  "m032",
   "m033",
-  "m036",
-  "m039",
-  "m047",
-  "m052"
+  "m034"
  ],
- "logos": [
-  "m006",
-  "m007",
-  "m008",
-  "m009",
-  "m010",
-  "m011",
-  "m012",
-  "m013"
- ],
+ "logos": [],
  "people": [],
  "decorative": [],
- "notes": "A collection of 3D design visualizations and completed interior projects covering residential and commercial spaces."
+ "notes": "Most project photos are sharp and well-lit, though some smaller thumbnails are lower resolution."
 }

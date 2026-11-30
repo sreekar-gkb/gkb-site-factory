@@ -1,80 +1,60 @@
 {
  "photos": {
-  "source": "gemini-3.7-flash",
+  "source": "particle-ai/particle-1:free",
   "hero": "m054",
-  "intro": "m058",
+  "intro": "m001",
   "featured": [
-   "m001",
-   "m016",
-   "m025",
+   "m002",
+   "m003",
+   "m004",
+   "m019",
+   "m020",
+   "m032",
    "m033",
-   "m036",
-   "m039",
-   "m047",
-   "m052"
+   "m034"
   ],
-  "logos": [
-   "m006",
-   "m007",
-   "m008",
-   "m009",
-   "m010",
-   "m011",
-   "m012",
-   "m013"
-  ],
+  "logos": [],
   "people": [],
   "decorative": [],
-  "notes": "A collection of 3D design visualizations and completed interior projects covering residential and commercial spaces."
+  "notes": "Most project photos are sharp and well-lit, though some smaller thumbnails are lower resolution."
  },
  "rounds": [
   {
    "round": 1,
-   "model": "gemini-3.7-flash",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
    "problems": [
-    "section careers: no sections with text: point to the right blocks, or leave the section out"
+    "hero.heading is 132 characters (\"Welcome To Green Oak. To be a leader in the interior design ...\"): point it to a SHORT heading or tagline of theirs (under 70 characters, e.g. their main headline or company name line) and put the long sentence in hero.sub",
+    "section stats: no numbers: point to the right blocks, or leave the section out",
+    "section careers: no sections with text: point to the right blocks, or leave the section out",
+    "section clients: no names or logos: point to the right blocks, or leave the section out"
    ],
    "unused": 0,
    "bigUnused": 0,
    "dropped": [
-    "careers: no sections with text"
+    "stats: no numbers",
+    "careers: no sections with text",
+    "clients: no names or logos"
    ]
   },
   {
    "round": 2,
-   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "problems": [
-    "section careers: no sections with text: point to the right blocks, or leave the section out"
-   ],
-   "unused": 0,
-   "bigUnused": 0,
-   "dropped": [
-    "careers: no sections with text"
-   ]
-  },
-  {
-   "round": 3,
-   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "model": "baidu/ernie-5.5-flash-preview:free",
    "problems": [],
    "unused": 0,
    "bigUnused": 0,
-   "dropped": [
-    "careers: no sections with text"
-   ]
+   "dropped": []
   }
  ],
  "result": {
-  "dropped": [
-   "careers: no sections with text"
-  ],
-  "photos": "58/61",
+  "dropped": [],
+  "photos": "61/61",
   "sections": [
    "hero",
    "intro",
    "services",
+   "highlights",
    "featured",
    "aboutPage",
-   "clients",
    "gallery",
    "contact"
   ],
