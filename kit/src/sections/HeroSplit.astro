@@ -1,0 +1,44 @@
+---
+// Hero "split": their headline and key facts (stats) on the left, their photo framed on the right with the
+// depth layer and a corner bracket. Established firms, commercial work.
+import Img from '../components/Img.astro';
+import { site, tel, phone } from '../lib/site';
+import { isYear } from '../lib/recipe';
+const { hero, stats } = site;
+---
+<section class="hs t-base">
+  <div class="wrap hs__grid">
+    <div>
+      <span class="eyebrow intro">{site.business.name}</span>
+      <h1 class:list={['intro', { 'hs__h--long': hero.heading.length > 48 }]}>{hero.heading}</h1>
+      {hero.sub && <p class="hs__sub intro">{hero.sub}</p>}
+      <div class="btns intro">
+        {phone && <a class="btn" href={tel} data-magnetic>{hero.ctas[0] ?? 'Call Now'}</a>}
+        <a class="btn btn--ghost" href="/contact" data-magnetic>{hero.ctas[1] ?? 'Contact us'}</a>
+      </div>
+      {stats && <dl class="hs__facts intro">{stats.items.map(s => <div><dt data-count={isYear(s.value) ? undefined : ''}>{s.value}</dt><dd>{s.label}</dd></div>)}</dl>}
+    </div>
+    <div class="hs__media intro">
+      <div class="hs__photo shape" data-depth>
+        <div class="depth" data-depth-layer><Img id={hero.image} eager sizes="(max-width: 900px) 100vw, 50vw" alt="" class="hs__img" /></div>
+        <span class="depth-sweep" aria-hidden="true"></span>
+      </div>
+      <span class="hs__corner" aria-hidden="true"></span>
+    </div>
+  </div>
+</section>
+<style>
+  .hs { position: relative; overflow: hidden; background: radial-gradient(80% 90% at 0% 0%, color-mix(in srgb, var(--accent) 12%, transparent), transparent 60%), var(--bg); }
+  .hs__grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(40px, 6vw, 96px); align-items: center; min-height: min(calc(100svh - 130px), 860px); padding-block: clamp(48px, 7vw, 96px); }
+  .hs h1 { font-size: clamp(2.5rem, 3.6vw + 1rem, 4.9rem); line-height: 1.02; letter-spacing: -0.02em; max-width: 14ch; }
+  .hs h1.hs__h--long { font-size: clamp(2.2rem, 2.4vw + 1rem, 3.7rem); max-width: 20ch; line-height: 1.08; }
+  .hs__sub { font-size: clamp(1rem, .4vw + .95rem, 1.2rem); color: var(--muted); max-width: 46ch; margin-bottom: 2em; }
+  .hs__facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 20px; margin: clamp(40px, 5vw, 64px) 0 0; padding-top: 28px; border-top: 1px solid var(--line); }
+  .hs__facts dt { font: var(--display-weight) clamp(2rem, 2vw + 1rem, 2.9rem)/1 var(--font-display); color: var(--accent-text); letter-spacing: -0.02em; }
+  .hs__facts dd { margin: 8px 0 0; font-size: .86rem; line-height: 1.4; color: var(--muted); }
+  .hs__media { position: relative; }
+  .hs__photo { position: relative; aspect-ratio: 4 / 5; max-height: 74svh; width: 100%; overflow: hidden; background: var(--raised); }
+  .hs__photo :global(.hs__img) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .hs__corner { position: absolute; left: -22px; bottom: -22px; width: 46%; height: 46%; border-left: 2px solid var(--accent); border-bottom: 2px solid var(--accent); pointer-events: none; }
+  @media (max-width: 900px) { .hs__grid { grid-template-columns: 1fr; min-height: 0; padding-block: 40px 56px; } .hs__photo { aspect-ratio: 4 / 3; } .hs__corner { left: -10px; bottom: -10px; } }
+</style>

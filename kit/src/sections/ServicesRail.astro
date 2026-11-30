@@ -1,0 +1,43 @@
+---
+// Services "rail": a sideways rail of tall photo cards you can drag or swipe (Embla, loaded only here),
+// with arrow buttons and a progress line. Services without a photo show their icon on a tinted card.
+import Img from '../components/Img.astro';
+import Icon from '../components/Icon.astro';
+import SectionHead from '../components/SectionHead.astro';
+import { site, serviceHref, label } from '../lib/site';
+const { tone = 't-base' } = Astro.props as { tone?: string };
+---
+<section class:list={['section', tone]}>
+  <div class="wrap">
+    <SectionHead eyebrow={label('services', 'Services')} title={site.services.heading} link={{ href: '/services', text: label('allServices', 'All services') }} />
+  </div>
+  <div class="rail" data-rail>
+    <div class="rail__viewport" data-rail-viewport>
+      <ul class="rail__track">
+        {site.services.items.map((s, i) => (
+          <li class="rail__slide">
+            <a class="sr__card card" href={serviceHref(s.title)} data-glow>
+              <div class="sr__img photo">{s.image ? <Img id={s.image} sizes="(max-width: 700px) 80vw, 30vw" /> : <span class="sr__icon"><Icon name={s.icon ?? 'sofa'} size={56} /></span>}</div>
+              <div class="sr__body"><h3>{s.title}</h3>{s.text && <p class="muted">{s.text}</p>}</div>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+    <div class="wrap rail__ctrl">
+      <span class="rail__bar"><span data-rail-progress></span></span>
+      <button type="button" data-rail-prev aria-label="Previous"><Icon name="arrow-left" size={20} /></button>
+      <button type="button" data-rail-next aria-label="Next"><Icon name="arrow-right" size={20} /></button>
+    </div>
+  </div>
+</section>
+<style>
+  .sr__card { display: grid; height: 100%; overflow: hidden; text-decoration: none; }
+  .sr__img { aspect-ratio: 4 / 5; border-radius: 0; display: grid; place-items: center; }
+  .sr__img :global(img) { width: 100%; height: 100%; object-fit: cover; }
+  .sr__icon { color: var(--accent-text); }
+  .sr__body { padding: 22px 24px 26px; }
+  .sr__body h3 { margin: 8px 0 6px; font-size: clamp(1.15rem, .5vw + 1rem, 1.4rem); }
+  .sr__body p { font-size: .92rem; margin: 0; }
+  .sr__card:hover :global(img) { transform: scale(1.06); }
+</style>

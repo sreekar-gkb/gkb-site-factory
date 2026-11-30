@@ -1,0 +1,6 @@
+---
+// Reviews "carousel": their client reviews, three across with arrows, dots and gentle autoplay.
+import Testimonials from '../components/Testimonials.astro';
+const { tone = 't-alt' } = Astro.props as { tone?: string };
+---
+<section class:list={['section', tone]}><div class="wrap"><Testimonials /></div></section>

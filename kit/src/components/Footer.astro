@@ -1,14 +1,16 @@
 ---
-// Footer with the same four columns as the business's own site: about, links, services, contact.
+// Footer with the same four columns as the business's own site: about, links, services, contact. Always dark.
+// Variant "wordmark" (spec.recipe.footer) adds their name in huge outlined letters across the bottom.
 import { site, navLinks, tel, phone, email, serviceHref } from '../lib/site';
 import Icon from './Icon.astro';
+import { recipe } from '../lib/recipe';
 const b = site.business;
 // Their about text, shortened to whole sentences that fit a footer column (the full text is on the About page).
 const aboutText = site.footer.about || b.description || '';
 const footerAbout = aboutText.length <= 240 ? aboutText : (aboutText.match(/^.{40,230}?[.!?](?=\s|$)/)?.[0] ?? aboutText.slice(0, aboutText.lastIndexOf(' ', 220)) + '…');
 const services = site.footer.services.length ? site.footer.services : site.services.items.map(s => s.title);
 ---
-<footer class="ft">
+<footer class="ft t-dark">
   <div class="wrap ft__grid">
     <div class="ft__brand">
       {site.logo ? <img src={site.logo} alt={b.name} width="72" height="72" loading="lazy" /> : <strong>{b.name}</strong>}
@@ -34,6 +36,7 @@ const services = site.footer.services.length ? site.footer.services : site.servi
       </ul>
     </div>
   </div>
+  {recipe.footer === 'wordmark' && <p class="ft__word" aria-hidden="true" style={`--wl:${b.name.replace(/[™®]/g, '').length}`}>{b.name.replace(/[™®]/g, '')}</p>}
 </footer>
 <style>
   .ft { background: color-mix(in srgb, var(--bg) 70%, #000); padding-block: 84px 56px; border-top: 1px solid color-mix(in srgb, var(--accent) 22%, transparent); font-size: .92rem; }
@@ -54,4 +57,6 @@ const services = site.footer.services.length ? site.footer.services : site.servi
   .ft__social a:hover { background: var(--accent); color: var(--accent-ink); }
   @media (max-width: 960px) { .ft__grid { grid-template-columns: 1fr 1fr; } }
   @media (max-width: 560px) { .ft__grid { grid-template-columns: 1fr; gap: 36px; } }
+  .ft__word { margin: clamp(40px, 6vw, 80px) 0 0; padding-inline: 2vw; font: var(--display-weight) min(12rem, calc(165vw / var(--wl))) /.9 var(--font-display); letter-spacing: -0.03em; white-space: nowrap; overflow: hidden; text-overflow: clip; text-align: center;
+    color: transparent; -webkit-text-stroke: 1px color-mix(in srgb, var(--accent-text) 55%, transparent); }
 </style>

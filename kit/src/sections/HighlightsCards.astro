@@ -1,0 +1,29 @@
+---
+// Highlights "cards": numbered cards in the site's card style with a soft glow that follows the mouse.
+import SectionHead from '../components/SectionHead.astro';
+import { site } from '../lib/site';
+const { tone = 't-alt' } = Astro.props as { tone?: string };
+const h = site.highlights!;
+---
+<section class:list={['section', tone]}>
+  <div class="wrap">
+    <SectionHead eyebrow={site.business.name.replace(/[™®]/g, '')} title={h.heading} align={h.items.length === 1 ? 'center' : 'split'} />
+    {h.items.length === 1 ? <p class="statement-one" data-reveal>{h.items[0].text || h.items[0].title}</p> : <ul class="hc" data-reveal="stagger" style={`--cols:${Math.min(h.items.length, 3)}`}>
+      {h.items.map((x, i) => (
+        <li class="card hc__card" data-glow>
+          <span class="hc__n">{String(i + 1).padStart(2, '0')}</span>
+          <h3>{x.title}</h3>
+          {x.text && <p class="muted">{x.text}</p>}
+        </li>
+      ))}
+    </ul>}
+  </div>
+</section>
+<style>
+  .hc { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(var(--cols), 1fr); gap: 20px; }
+  .hc__card { padding: clamp(28px, 3vw, 44px); overflow: hidden; }
+  .hc__n { display: block; font: var(--display-weight) clamp(2.4rem, 2vw + 1.6rem, 3.6rem)/1 var(--font-display); color: var(--accent-text); opacity: .9; margin-bottom: 20px; }
+  .hc__card h3 { font-size: 1.3rem; }
+  .hc__card p { margin: 0; font-size: .95rem; }
+  @media (max-width: 900px) { .hc { grid-template-columns: 1fr; } }
+</style>

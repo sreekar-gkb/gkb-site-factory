@@ -1,0 +1,25 @@
+---
+// Stats "band": their numbers counting up over one of their photos that moves slower than the page (parallax).
+import Img from '../components/Img.astro';
+import { site } from '../lib/site';
+import { isYear, photoPool } from '../lib/recipe';
+const s = site.stats!;
+const photo = s.image ?? photoPool([site.hero.image])[1] ?? site.hero.image;
+---
+<section class="sb t-dark">
+  <div class="sb__img" data-parallax="0.25"><Img id={photo} sizes="100vw" alt="" /></div>
+  <dl class="wrap sb__grid" data-reveal="stagger" style={`--cols:${Math.min(s.items.length, 4)}`}>
+    {s.items.map(x => <div><dt data-count={isYear(x.value) ? undefined : ''}>{x.value}</dt><dd>{x.label}</dd></div>)}
+  </dl>
+</section>
+<style>
+  .sb { position: relative; overflow: hidden; isolation: isolate; padding-block: clamp(80px, 10vw, 140px); }
+  .sb__img { position: absolute; inset: -20% 0; z-index: -2; }
+  .sb__img :global(img) { width: 100%; height: 100%; object-fit: cover; }
+  .sb::after { content: ''; position: absolute; inset: 0; z-index: -1; background: color-mix(in srgb, var(--bg) 80%, transparent); }
+  .sb__grid { display: grid; grid-template-columns: repeat(var(--cols), 1fr); gap: 24px; margin-block: 0; text-align: center; }
+  .sb__grid > div + div { border-left: 1px solid color-mix(in srgb, var(--accent-text) 30%, transparent); }
+  .sb dt { font: var(--display-weight) clamp(3rem, 5.6vw, 5.2rem)/1 var(--font-display); color: var(--accent-text); }
+  .sb dd { margin: 12px 0 0; font: 500 .78rem/1.4 var(--font-body); letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
+  @media (max-width: 700px) { .sb__grid { grid-template-columns: 1fr 1fr; row-gap: 44px; } .sb__grid > div:nth-child(odd) { border-left: 0; } }
+</style>

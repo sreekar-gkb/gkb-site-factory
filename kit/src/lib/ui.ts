@@ -1,7 +1,9 @@
 // Interface behaviours shared by every page. Re-runs after every page transition.
 //   [data-menu-toggle]      opens/closes the mobile menu ([data-menu])
 //   [data-nav-bar]          data-scrolled="true" after 40 px
-//   [data-lightbox]         photo links open the shared <dialog id="lightbox">, stepping within data-group
+//   [data-lightbox]         photo links open PhotoSwipe (loaded on first click), stepping within data-group
+//   [data-magnetic]         buttons drift toward the pointer · [data-glow] cards light up under the pointer
+//   [data-rail]             draggable sideways rail (Embla, loaded only where used): [data-rail-viewport/-prev/-next/-progress]
 //   [data-tilt]             gentle 3D tilt toward the pointer (mouse only)
 //   [data-depth]            hero photo layer ([data-depth-layer]) leans toward the pointer; rAF runs only while it moves
 //   [data-carousel]         review carousel: arrows, dots, autoplay (paused on hover/focus/touch)
@@ -28,31 +30,44 @@ function setup() {
   const onScroll = () => bar?.setAttribute('data-scrolled', String(scrollY > 40));
   onScroll(); on(window, 'scroll', onScroll, { passive: true });
 
-  // Lightbox
-  const dlg = document.getElementById('lightbox') as HTMLDialogElement | null;
-  let list: HTMLAnchorElement[] = [], idx = 0;
-  const show = (i: number) => {
-    if (!dlg || !list.length) return;
-    idx = (i + list.length) % list.length;
-    const a = list[idx], im = dlg.querySelector('img')!, alt = a.querySelector('img')?.alt || '';
-    im.src = a.href; im.alt = alt;
-    dlg.querySelector('[data-lb-caption]')!.textContent = alt;
-    dlg.querySelector('[data-count-label]')!.textContent = `${idx + 1} / ${list.length}`;
-    if (!dlg.open) dlg.showModal();
-  };
-  document.querySelectorAll<HTMLAnchorElement>('[data-lightbox]').forEach(a => on(a, 'click', e => {
+  // Lightbox: PhotoSwipe (pinch-zoom, swipe, keyboard), loaded only when a photo is first opened. Steps within data-group.
+  document.querySelectorAll<HTMLAnchorElement>('[data-lightbox]').forEach(a => on(a, 'click', async e => {
     e.preventDefault();
     const g = a.dataset.group;
-    list = [...document.querySelectorAll<HTMLAnchorElement>(g ? `[data-lightbox][data-group="${g}"]` : '[data-lightbox]')].filter(x => x.offsetParent !== null);
-    show(list.indexOf(a));
+    const list = [...document.querySelectorAll<HTMLAnchorElement>(g ? `[data-lightbox][data-group="${g}"]` : '[data-lightbox]')].filter(x => x.offsetParent !== null);
+    const [{ default: PhotoSwipe }] = await Promise.all([import('photoswipe'), import('photoswipe/style.css')]);
+    new PhotoSwipe({
+      dataSource: list.map(x => ({ src: x.href, width: Number(x.dataset.w) || 1600, height: Number(x.dataset.h) || 1200, alt: x.querySelector('img')?.alt || '' })),
+      index: Math.max(0, list.indexOf(a)), bgOpacity: 0.94, showHideAnimationType: 'fade', wheelToZoom: true,
+    }).init();
   }));
-  if (dlg) {
-    on(dlg.querySelector('[data-prev]')!, 'click', () => show(idx - 1));
-    on(dlg.querySelector('[data-next]')!, 'click', () => show(idx + 1));
-    on(dlg.querySelector('[data-close]')!, 'click', () => dlg.close());
-    on(dlg, 'click', e => { if (e.target === dlg) dlg.close(); });
-    on(dlg, 'keydown', e => { const k = (e as KeyboardEvent).key; if (k === 'ArrowLeft') show(idx - 1); if (k === 'ArrowRight') show(idx + 1); });
-  }
+
+  // Magnetic buttons: drift a few pixels toward the pointer (mouse only).
+  if (fine) document.querySelectorAll<HTMLElement>('[data-magnetic]').forEach(el => {
+    on(el, 'pointermove', e => { const r = el.getBoundingClientRect(); const x = (e as PointerEvent).clientX - r.left - r.width / 2, y = (e as PointerEvent).clientY - r.top - r.height / 2;
+      el.style.transform = `translate(${(x * 0.18).toFixed(1)}px, ${(y * 0.3).toFixed(1)}px)`; });
+    on(el, 'pointerleave', () => { el.style.transform = ''; });
+  });
+
+  // Cursor glow: cards with [data-glow] light up where the pointer is (CSS reads --mx/--my).
+  if (fine) document.querySelectorAll<HTMLElement>('[data-glow]').forEach(el => on(el, 'pointermove', e => {
+    const r = el.getBoundingClientRect(); el.style.setProperty('--mx', `${(e as PointerEvent).clientX - r.left}px`); el.style.setProperty('--my', `${(e as PointerEvent).clientY - r.top}px`);
+  }));
+
+  // Rails: draggable sideways rails (Embla), loaded only on pages that have one. Without JavaScript the rail
+  // is a native horizontal scroller.
+  const rails = document.querySelectorAll<HTMLElement>('[data-rail]');
+  if (rails.length) import('embla-carousel').then(({ default: Embla }) => rails.forEach(r => {
+    const vp = r.querySelector<HTMLElement>('[data-rail-viewport]'); if (!vp) return;
+    const api = Embla(vp, { align: 'start', containScroll: 'trimSnaps', dragFree: true });
+    r.dataset.ready = 'true';
+    const bar = r.querySelector<HTMLElement>('[data-rail-progress]');
+    const paint = () => bar?.style.setProperty('--p', String(Math.max(0.08, Math.min(1, api.scrollProgress()))));
+    api.on('scroll', paint); api.on('reInit', paint); paint();
+    r.querySelector('[data-rail-prev]')?.addEventListener('click', () => api.scrollPrev(), { signal: ac.signal });
+    r.querySelector('[data-rail-next]')?.addEventListener('click', () => api.scrollNext(), { signal: ac.signal });
+    ac.signal.addEventListener('abort', () => api.destroy());
+  }));
 
   // Hero depth: eased toward the pointer; the animation-frame loop stops as soon as the layer settles.
   if (fine) document.querySelectorAll<HTMLElement>('[data-depth]').forEach(box => {

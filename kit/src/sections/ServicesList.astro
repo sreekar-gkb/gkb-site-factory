@@ -1,0 +1,46 @@
+---
+// Services "list": a numbered list of every service; on a computer the photo on the right changes to the
+// service under the mouse (ui.ts data-preview); on phones each row shows its own thumbnail.
+import Img from '../components/Img.astro';
+import Icon from '../components/Icon.astro';
+import SectionHead from '../components/SectionHead.astro';
+import { site, img, serviceHref, label } from '../lib/site';
+const { tone = 't-base' } = Astro.props as { tone?: string };
+const svc = site.services.items;
+const first = svc.find(s => s.image)?.image;
+---
+<section class:list={['section', tone]} data-preview>
+  <div class="wrap">
+    <SectionHead eyebrow={label('services', 'Services')} title={site.services.heading} link={{ href: '/services', text: label('allServices', 'All services') }} />
+    <div class="sl">
+      <ol class="sl__list">
+        {svc.map((s, i) => (
+          <li data-img={s.image ? img(s.image).src : undefined}>
+            <a href={serviceHref(s.title)}>
+              <span class="sl__t">{s.title}</span>
+              {s.image && <span class="sl__thumb photo"><Img id={s.image} sizes="96px" alt="" /></span>}
+              <Icon name="arrow-up-right" size={20} />
+            </a>
+          </li>
+        ))}
+      </ol>
+      {first && <div class="sl__preview" aria-hidden="true"><div class="photo shape sl__frame"><img data-preview-img src={img(first).src} alt="" width={img(first).w} height={img(first).h} loading="lazy" /></div></div>}
+    </div>
+  </div>
+</section>
+<style>
+  .sl { display: grid; grid-template-columns: 1.25fr 1fr; gap: clamp(32px, 5vw, 80px); align-items: start; }
+  .sl__list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+  .sl__list li { border-bottom: 1px solid var(--line); }
+  .sl__list a { display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 16px; padding: 20px 6px; text-decoration: none; transition: padding .35s, color .35s, background-color .35s; }
+  .sl__n { font: 600 .8rem/1 var(--font-body); color: var(--accent-text); letter-spacing: .08em; }
+  .sl__t { font: var(--display-weight) clamp(1.1rem, .6vw + 1rem, 1.45rem)/1.3 var(--font-display); }
+  .sl__thumb { display: none; width: 64px; height: 48px; border-radius: var(--r); }
+  .sl__list :global(svg) { color: var(--accent-text); opacity: 0; transform: translate(-6px, 6px); transition: opacity .35s, transform .35s; }
+  .sl__list a:hover, .sl__list a:focus-visible { padding-left: 18px; color: var(--accent-text); background: color-mix(in srgb, var(--ink) 4%, transparent); }
+  .sl__list a:hover :global(svg), .sl__list a:focus-visible :global(svg) { opacity: 1; transform: none; }
+  .sl__preview { position: sticky; top: 140px; }
+  .sl__frame { aspect-ratio: 4 / 5; }
+  .sl__frame img { transition: opacity .35s; }
+  @media (max-width: 900px) { .sl { grid-template-columns: 1fr; } .sl__preview { display: none; } .sl__thumb { display: block; } .sl__list a { grid-template-columns: 1fr auto; } .sl__list :global(svg) { display: none; } }
+</style>

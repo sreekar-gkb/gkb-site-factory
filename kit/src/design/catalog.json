@@ -1,0 +1,103 @@
+{
+ "about": "Every design option of the kit, in plain words. pipeline/spec-ai.mjs shows this to the design model, which picks one option per key; code then enforces contrast and uniqueness (each new site differs from every earlier one on most keys). Components: src/sections/<Type><Variant>.astro and src/styles/global.css.",
+ "tokens": {
+  "mode": {
+   "dark": "dark main ground with light bands between: dramatic, luxury, night",
+   "light": "light main ground with dark bands between: airy, fresh, corporate, residential"
+  },
+  "shape": {
+   "rect": "sharp rectangles: architectural, strict",
+   "soft": "rounded corners: friendly, modern",
+   "arch": "arched tops: residential, elegant, soft",
+   "angled": "slanted edges: dynamic, bold",
+   "pill": "fully rounded: playful, young"
+  },
+  "cards": {
+   "solid": "filled panels",
+   "outline": "thin outlined panels: minimal, luxury",
+   "lifted": "white panels with soft shadow: corporate, clean",
+   "glass": "translucent panels: contemporary, light"
+  },
+  "buttons": {
+   "square": "square corners: formal",
+   "soft": "slightly rounded",
+   "pill": "fully rounded: friendly"
+  },
+  "heads": {
+   "normal": "headings as written",
+   "caps": "headings in spaced capitals: luxury, fashion, bold",
+   "italic": "headings with italic accents: editorial, refined"
+  },
+  "eyebrow": {
+   "none": "no small labels above headings: headings speak alone (recommended)",
+   "line": "small label after a short line",
+   "dot": "small label after a dot",
+   "index": "small label after a dash"
+  },
+  "texture": {
+   "none": "clean surfaces",
+   "grain": "faint film grain over the page: warm, crafted, luxury"
+  }
+ },
+ "recipe": {
+  "hero": {
+   "fullbleed": "full-screen photo, centred tinted headline (luxury homes)",
+   "split": "headline and key numbers left, framed photo right (established firms with facts)",
+   "editorial": "full-screen photo, huge headline bottom-left, floating contact card (bold studios)",
+   "arch": "headline left, photo in a tall arch with a layered second photo and rotating badge (residential, elegant)",
+   "mosaic": "headline left, three photos layered at different depths (portfolio-rich studios)"
+  },
+  "about": {
+   "badge": "photo in an offset frame with a floating number",
+   "stack": "text beside two overlapping photos",
+   "statement": "opening sentence set large, rest in columns, strip of three photos"
+  },
+  "services": {
+   "cards": "tall photo cards with hover reveal (3-6 services)",
+   "list": "numbered list with photo preview on hover (many services, commercial)",
+   "rail": "draggable sideways rail of photo cards (4+ services)",
+   "bento": "mixed-size tile grid (4+ services with photos)"
+  },
+  "highlights": {
+   "icons": "columns with round line icons",
+   "cards": "numbered cards with a glow that follows the mouse",
+   "statement": "full-width rows with large titles"
+  },
+  "projects": {
+   "grid": "edge-to-edge 4-column grid",
+   "mosaic": "bento of one large and smaller photos",
+   "masonry": "staggered columns, photos uncropped (4+ photos)",
+   "rail": "large draggable sideways rail (4+ photos)"
+  },
+  "stats": {
+   "band": "numbers over a parallax photo",
+   "inline": "large numbers on the ground with dividers"
+  },
+  "process": {
+   "rail": "numbered dots joined by a line that draws itself",
+   "steps": "pinned heading with step cards scrolling beside it"
+  },
+  "reviews": {
+   "carousel": "three reviews across with arrows",
+   "spotlight": "one large review at a time"
+  },
+  "logos": {
+   "wall": "calm grid of client/brand logos",
+   "marquee": "endless strip of client names or logos under the hero"
+  },
+  "cta": {
+   "band": "large heading and buttons on a tinted dark band",
+   "split": "photo half and contact details half",
+   "accent": "brand colour as the ground with a rotating badge (bold)"
+  },
+  "pageHero": {
+   "photo": "inner pages open with a darkened full-width photo",
+   "split": "title beside a photo in the signature shape",
+   "type": "very large title and a thin photo strip"
+  },
+  "footer": {
+   "columns": "four columns",
+   "wordmark": "four columns plus their name in huge outlined letters"
+  }
+ }
+}

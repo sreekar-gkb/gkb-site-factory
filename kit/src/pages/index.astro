@@ -1,9 +1,69 @@
 ---
-// Home page. The layout comes from src/design/spec.json "home":
-//   showcase -> src/homes/Showcase.astro (full-screen photo hero; luxury residential)
-//   practice -> src/homes/Practice.astro (split hero with key facts, clients, process; established firms)
-import Showcase from '../homes/Showcase.astro';
-import Practice from '../homes/Practice.astro';
-import { spec } from '../lib/site';
+// Home page, assembled from the section variants this site's recipe chose (src/lib/recipe.ts, src/sections/).
+// Order follows a typical interior studio's own home page: hero -> clients strip -> about -> services ->
+// highlights -> projects -> numbers -> process -> reviews -> video -> logos -> call to action.
+// Section tones alternate (t-alt, t-base, ...) so the page has a rhythm of light and dark bands in either mode.
+import Base from '../layouts/Base.astro';
+import Video from '../components/Video.astro';
+import Consult from '../components/Consult.astro';
+import HeroFullbleed from '../sections/HeroFullbleed.astro';
+import HeroSplit from '../sections/HeroSplit.astro';
+import HeroEditorial from '../sections/HeroEditorial.astro';
+import HeroArch from '../sections/HeroArch.astro';
+import HeroMosaic from '../sections/HeroMosaic.astro';
+import AboutBadge from '../sections/AboutBadge.astro';
+import AboutStack from '../sections/AboutStack.astro';
+import AboutStatement from '../sections/AboutStatement.astro';
+import ServicesCards from '../sections/ServicesCards.astro';
+import ServicesList from '../sections/ServicesList.astro';
+import ServicesRail from '../sections/ServicesRail.astro';
+import ServicesBento from '../sections/ServicesBento.astro';
+import HighlightsIcons from '../sections/HighlightsIcons.astro';
+import HighlightsCards from '../sections/HighlightsCards.astro';
+import HighlightsStatement from '../sections/HighlightsStatement.astro';
+import ProjectsGrid from '../sections/ProjectsGrid.astro';
+import ProjectsMosaic from '../sections/ProjectsMosaic.astro';
+import ProjectsMasonry from '../sections/ProjectsMasonry.astro';
+import ProjectsRail from '../sections/ProjectsRail.astro';
+import StatsBand from '../sections/StatsBand.astro';
+import StatsInline from '../sections/StatsInline.astro';
+import ProcessRail from '../sections/ProcessRail.astro';
+import ProcessSteps from '../sections/ProcessSteps.astro';
+import ReviewsCarousel from '../sections/ReviewsCarousel.astro';
+import ReviewsSpotlight from '../sections/ReviewsSpotlight.astro';
+import LogosWall from '../sections/LogosWall.astro';
+import LogosMarquee from '../sections/LogosMarquee.astro';
+import { site } from '../lib/site';
+import { recipe as r, overlayHero } from '../lib/recipe';
+
+const HERO = { fullbleed: HeroFullbleed, split: HeroSplit, editorial: HeroEditorial, arch: HeroArch, mosaic: HeroMosaic }[r.hero];
+const ABOUT = { badge: AboutBadge, stack: AboutStack, statement: AboutStatement }[r.about];
+// Rails and bento need at least 4 items to look intentional; with fewer, the cards / grid variant is used.
+const nSvc = site.services.items.length, nPrj = site.featured?.images.length ?? 0;
+const SERVICES = { cards: ServicesCards, list: ServicesList, rail: ServicesRail, bento: ServicesBento }[(r.services === 'rail' || r.services === 'bento') && nSvc < 4 ? 'cards' : r.services];
+const HIGHLIGHTS = { icons: HighlightsIcons, cards: HighlightsCards, statement: HighlightsStatement }[r.highlights];
+const PROJECTS = { grid: ProjectsGrid, mosaic: ProjectsMosaic, masonry: ProjectsMasonry, rail: ProjectsRail }[(r.projects === 'rail' || r.projects === 'masonry') && nPrj < 4 ? 'grid' : r.projects];
+const PROCESS = { rail: ProcessRail, steps: ProcessSteps }[r.process];
+const REVIEWS = { carousel: ReviewsCarousel, spotlight: ReviewsSpotlight }[r.reviews];
+const c = site.clients;
+const marquee = r.logos === 'marquee' && c && (c.names.length >= 4 || c.logos.length >= 4);
+const wall = c && c.logos.length > 0 && !(marquee && c.names.length < 4);
+// The split hero already shows the numbers; other heroes get a numbers section.
+const showStats = site.stats && r.hero !== 'split';
+// Alternate tones for sections in order of appearance.
+let k = 0; const tone = () => (k++ % 2 === 0 ? 't-alt' : 't-base');
 ---
-{spec.home === 'practice' ? <Practice /> : <Showcase />}
+<Base title="Home" overlayNav={overlayHero} preloadHero>
+  <HERO />
+  {marquee && <LogosMarquee tone={c!.names.length >= 4 ? tone() : 't-light'} />}
+  {site.intro && <ABOUT tone={tone()} />}
+  <SERVICES tone={tone()} />
+  {site.highlights && <HIGHLIGHTS tone={tone()} />}
+  {site.featured && <PROJECTS tone={tone()} />}
+  {showStats && (r.stats === 'band' ? <StatsBand /> : <StatsInline tone={tone()} />)}
+  {site.process && <PROCESS tone={tone()} />}
+  {site.testimonials && <REVIEWS tone={tone()} />}
+  {site.video && <section class:list={['section--tight', tone()]}><div class="wrap" style="max-width:1040px"><Video /></div></section>}
+  {wall && <LogosWall />}
+  <Consult />
+</Base>

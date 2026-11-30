@@ -1,0 +1,13 @@
+---
+// Services "cards": tall photo cards; title over the photo, their text and a link slide up on hover.
+import SectionHead from '../components/SectionHead.astro';
+import ServiceCards from '../components/ServiceCards.astro';
+import { site, label } from '../lib/site';
+const { tone = 't-base' } = Astro.props as { tone?: string };
+---
+<section class:list={['section', tone]}>
+  <div class="wrap">
+    <SectionHead eyebrow={label('services', 'Services')} title={site.services.heading} link={{ href: '/services', text: label('allServices', 'All services') }} />
+    <ServiceCards />
+  </div>
+</section>

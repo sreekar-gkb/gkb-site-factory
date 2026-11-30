@@ -1,0 +1,41 @@
+---
+// About "statement": their first paragraph set large like an editorial pull-quote, the rest in two quiet
+// columns, then a strip of three of their photos uncovered one by one as you scroll.
+import Img from '../components/Img.astro';
+import Icon from '../components/Icon.astro';
+import { site } from '../lib/site';
+import { photoPool } from '../lib/recipe';
+const { tone = 't-alt' } = Astro.props as { tone?: string };
+const i = site.intro!;
+// The large statement is their opening sentence(s), up to ~180 characters; the rest of that paragraph and the
+// other paragraphs follow in two quiet columns. Every word stays, in order.
+const first = i.paragraphs[0];
+const cut = first.length <= 200 ? first.length : (first.slice(0, 200).match(/^[\s\S]*[.!?]["”’]?(?=\s)/)?.[0].length ?? first.length);
+const lead = first.slice(0, cut).trim();
+const rest = [first.slice(cut).trim(), ...i.paragraphs.slice(1)].filter(Boolean);
+const strip = [i.image, ...photoPool([site.hero.image, i.image])].slice(0, 3);
+---
+<section class:list={['section', tone]} id="intro">
+  <div class="wrap sm">
+    <div class="sm__top">
+      <span class="eyebrow">{i.eyebrow}</span>
+      <h2 class="sm__h" data-reveal="words">{i.heading}</h2>
+    </div>
+    <p class="sm__lead" data-reveal>{lead}</p>
+    {rest.length > 0 && <div class="sm__cols">{rest.map(p => <p class="muted" data-reveal>{p}</p>)}</div>}
+    {i.link && site.aboutPage && <a class="link-arrow" href="/about">{i.link} <Icon name="arrow" size={16} /></a>}
+  </div>
+  <div class="wrap sm__strip">
+    {strip.map((id, k) => <div class={`photo shape sm__p sm__p--${k}`} data-reveal="clip" style={`transition-delay:${k * 120}ms`}><Img id={id} sizes="(max-width: 700px) 100vw, 33vw" /></div>)}
+  </div>
+</section>
+<style>
+  .sm { display: grid; gap: 28px; }
+  .sm__top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 20px; }
+  .sm__h { margin: 0; font-size: clamp(1.6rem, 1.6vw + 1rem, 2.4rem); }
+  .sm__lead { max-width: 30ch; margin: 0; font: var(--display-weight) clamp(1.6rem, 2.2vw + 1rem, 3.1rem)/1.28 var(--font-display); letter-spacing: -0.01em; }
+  .sm__cols { columns: 2 340px; column-gap: 56px; }
+  .sm__strip { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 16px; margin-top: clamp(40px, 6vw, 80px); }
+  .sm__p { aspect-ratio: 4 / 3; }
+  @media (max-width: 700px) { .sm__strip { grid-template-columns: 1fr 1fr; } .sm__p--0 { grid-column: span 2; aspect-ratio: 16 / 10; } }
+</style>

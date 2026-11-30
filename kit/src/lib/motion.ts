@@ -46,6 +46,14 @@ function start() {
     setTimeout(() => el.classList.add('rv-done'), settle);
   }),
     { rootMargin: '0px 0px -12% 0px' });
+  // data-reveal="words": wrap each word (text-only headings) so the words can rise one by one.
+  document.querySelectorAll<HTMLElement>('[data-reveal="words"]').forEach(el => {
+    if (el.dataset.split || el.children.length) return;
+    const words = (el.textContent || '').trim().split(/\s+/);
+    el.textContent = '';
+    words.forEach((w, i) => { const o = document.createElement('span'); o.className = 'w'; const n = document.createElement('span'); n.style.setProperty('--i', String(i)); n.textContent = w; o.append(n); el.append(o, document.createTextNode(i < words.length - 1 ? ' ' : '')); });
+    el.dataset.split = 'true';
+  });
   document.querySelectorAll<HTMLElement>('[data-reveal]').forEach(el => {
     if (el.dataset.reveal === 'stagger') [...el.children].forEach((c, i) => (c as HTMLElement).style.setProperty('--i', String(Math.min(i, 12))));
     io!.observe(el);

@@ -1,63 +1,85 @@
 # AGENTS.md: how this site is built
 
 A static Astro site for one interior design business, rebuilt from the business's own website by the
-GKB Labs site factory. **Content lives in one file, design in another. Components rarely need changing.**
+GKB Labs site factory. **Content lives in one file, design in another. Components are prebuilt; a site is a
+combination of them.**
 
 ## The two input files
 | File | What it holds | Rules |
 |---|---|---|
-| `src/content/site.json` | The business's own text, photos and contact details, section by section, mirroring their original site | Only their own words and photos (copied by `pipeline/map-apply.mjs`, never written by a model). Shape: `SiteSchema` in `src/lib/schema.ts`. Every section except `hero`, `services`, `images` is optional: leave it out and its page or block is not built |
-| `src/design/spec.json` | Palette (12 colours), fonts + heading weight, motion preset, corner radius, home layout, banner photo per page | Shape: `SpecSchema`. Colours used as text must pass WCAG AA on their ground (the verifier checks) |
+| `src/content/site.json` | The business's own text, photos and contact details, section by section, mirroring their original site | Only their own words and photos (copied by `pipeline/lib/map.mjs`, never written by a model). Shape: `SiteSchema` in `src/lib/schema.ts`. Every section except `hero`, `services`, `images` is optional: leave it out and its page or block is not built |
+| `src/design/spec.json` | Palette (12 colours), fonts, **mode**, **style tokens**, **recipe** (which variant of each section), motion, banner photos | Shape: `SpecSchema`. Options are described in plain words in `src/design/catalog.json` |
 
 The build stops with a readable message (`site.json is invalid: services.items.0.title: Required`) if either file is wrong.
 
+## Design system (what makes each site different)
+- **Mode** `dark | light`: the main ground. Sections alternate tones (`t-base`, `t-alt`); `t-dark`, `t-light`, `t-accent` are fixed. Inside any tone use only `--bg --surface --raised --ink --muted --accent-text --line` (+ `--accent --accent-ink`).
+- **Style tokens** (data-* on `<html>`, `src/styles/global.css`): `shape` (rect/soft/arch/angled/pill, class `.shape`), `cards` (solid/outline/lifted/glass, class `.card`), `buttons` (square/soft/pill), `heads` (normal/caps/italic), `eyebrow` (line/dot/index), `texture` (none/grain).
+- **Recipe**: one variant per section, `src/sections/<Type><Variant>.astro`:
+
+| Slot | Variants |
+|---|---|
+| hero | Fullbleed, Split, Editorial, Arch, Mosaic |
+| about | Badge, Stack, Statement |
+| services | Cards, List, Rail, Bento |
+| highlights | Icons, Cards, Statement |
+| projects | Grid, Mosaic, Masonry, Rail |
+| stats | Band, Inline |
+| process | Rail, Steps |
+| reviews | Carousel, Spotlight |
+| logos | Wall, Marquee |
+| cta | Band, Split, Accent (all pages, via `components/Consult.astro`) |
+| pageHero | photo, split, type (all inner pages, via `components/PageHero.astro`) |
+| footer | columns, wordmark |
+
+`src/pages/index.astro` assembles the home page from the recipe; `src/lib/recipe.ts` resolves it (legacy `home: showcase|practice` presets fill any slot the recipe leaves out). Variants that need 4+ items fall back (rail/bento -> cards, rail/masonry -> grid).
+
 ## Pages (built only when their section exists)
-| Route | Section in site.json | Notes |
-|---|---|---|
-| `/` | hero, intro, services, highlights, featured, stats, testimonials, process, clients | Layout from `spec.home`: `showcase` (`src/homes/Showcase.astro`, full-screen photo hero) or `practice` (`src/homes/Practice.astro`, split hero with facts, client marquee, services list with photo preview, process timeline) |
-| `/about` | aboutPage | dropdown children `/team`, `/news` when those exist |
-| `/services` | services (+ serviceDetails tabs) | photo cards; each links to `/services/<slug>` when `servicePages` exists |
-| `/services/<slug>` | servicePages[] | their text, their photos of that work, sidebar of all services, prev/next |
-| `/process` | process | vertical timeline, line draws on scroll |
-| `/products`, `/careers`, `/gallery`, `/clients`, `/team`, `/news`, `/blog` | same name | |
-| `/contact` | contact + business | facts, demo form (stores nothing), map |
-| `/llms.txt` | everything | plain-text summary for AI assistants |
+| Route | Section in site.json |
+|---|---|
+| `/` | hero, intro, services, highlights, featured, stats, process, testimonials, clients, video |
+| `/about` (+ `/team`, `/news` in a dropdown) | aboutPage, team, news |
+| `/services`, `/services/<slug>` | services, servicePages (their text and photos per service) |
+| `/process`, `/products`, `/careers`, `/gallery`, `/clients`, `/blog` | same name |
+| `/contact` | contact + business: facts, demo form (stores nothing), map |
+| `/llms.txt`, `/gkb-chat.json` | plain-text summary for AI assistants; answers for the demo chat |
 
 Nav labels use the business's own words via `site.labels` (e.g. `{"gallery": "Portfolio"}`).
+
+## Libraries (pinned; loaded only where used)
+| Library | Used for |
+|---|---|
+| Astro 5.18.2 | static site, page transitions (ClientRouter) |
+| GSAP 3.13 (ScrollTrigger; SplitText, Flip, DrawSVG available) | parallax, line drawing, counters |
+| Lenis 1.3.11 | smooth scrolling |
+| Embla Carousel 8.6 | draggable rails (`[data-rail]`), imported only on pages with a rail |
+| PhotoSwipe 5.4.4 | zoomable, swipeable lightbox, imported on the first photo click |
+| lucide-static 1.72 | 2,300+ line icons inlined at build (`<Icon name="sofa" />`), zero runtime |
+| three 0.180 | optional WebGL scenes (`src/scenes`), not used by the default heroes |
+
+## Motion and micro-interactions (data attributes)
+`data-reveal` (fade+rise), `data-reveal="stagger"`, `="clip"` (photo uncovered), `="words"` (heading words rise),
+`data-parallax`, `data-draw="x|y"`, `data-count`, `data-depth` (hero photo on a CSS 3D layer), `data-tilt`,
+`data-magnetic` (buttons drift to the pointer), `data-glow` (card glow under the pointer), `data-rail`,
+`data-preview`, `data-carousel`, `data-lightbox`. Components: `Badge.astro` (rotating circular text), `SectionHead.astro`.
 
 ## Where things live
 ```
 src/lib/schema.ts        shapes of site.json and spec.json (read this first)
 src/lib/site.ts          loads + validates both files; helpers: img(id), navLinks, label(), serviceHref(), tel, wa, email
-src/layouts/Base.astro   every page's shell: head (noindex, inlined fonts, JSON-LD), GKB strip, nav, footer, GKB credit, watermark, phone bar
-src/homes/               the two home layouts
-src/pages/               one file per route (table above)
-src/components/          Img (every photo: srcset, lazy), PhotoLink + Lightbox, PageHero, Nav, Footer, Consult, ServiceCards, Testimonials, DemoForm, MobileBar, Icon
-src/lib/ui.ts [data-depth] the hero's 3D moment: their photo on a CSS 3D layer that leans toward the mouse + a light sweep (GPU only, no WebGL)
-src/scenes/              optional WebGL scenes (plain three.js) for [data-scene]; loader.ts mounts them on mouse devices after idle. Not used by
-                         the two home layouts: a full-screen WebGL hero cost 50-150 ms per frame while scrolling (measured 2026-11-27)
-src/lib/motion.ts        scroll motion from data attributes: data-reveal / data-reveal="stagger" (one IntersectionObserver + CSS),
-                         data-parallax, data-count, data-draw="x|y" (GSAP); Lenis smooth scroll
-src/lib/ui.ts            menu, lightbox, tilt, carousel, tabs, gallery filter, service photo preview (data-preview), demo form, watermark hiding
-src/styles/global.css    design system: dark ground + .on-paper / .on-surface bands, .eyebrow, .head, .btn, .link-arrow, .photo, .frame
-src/gkb/                 mandatory GKB Labs elements: strip (pinned, links to their real site), watermark, credit band, demo chat
-                         assistant (answers from site.json only, /gkb-chat.json). Never remove; restyle only through theme colours
+src/lib/recipe.ts        which variant each slot uses; photoPool() for layered layouts
+src/sections/            every section variant (the design library)
+src/layouts/Base.astro   shell: head (noindex, inlined fonts, JSON-LD), tones and tokens on <html>, GKB strip + nav, footer, GKB elements
+src/components/          Img, PhotoLink, PageHero, Nav, Footer, Consult, ServiceCards, Testimonials, Icon, Badge, SectionHead, Video, DemoForm, MobileBar
+src/lib/motion.ts, ui.ts  motion and interactions (above)
+src/gkb/                 mandatory GKB Labs elements: pinned strip with a link to their real site, watermark, credit band, demo chat
 public/_headers          Cloudflare headers: X-Robots-Tag noindex, caching
 ```
 
-## Theme variables (use only these in styles)
-`--bg --surface --raised --ink --muted --accent --accent-ink --accent-text` (dark ground),
-`--paper --paper-ink --paper-muted --paper-accent` (light bands, class `.on-paper`),
-`--font-display --font-body --display-weight --r --r-lg`. Never hard-code a colour.
-
-## Commands
-`npm run dev` (local), `npm run check` (types + schema), `npm run build` (static site in `dist/`).
-Full checks: from the factory root, `node pipeline/verify.mjs` (every page, every photo and text block, links,
-overflow, accessibility, speed, noindex, GKB elements).
-
 ## Rules
 - Never invent text, reviews, numbers or photos. If the business does not have it, leave the section out.
-- Every page stays `noindex` (meta + `X-Robots-Tag`); the GKB strip, watermark and credit band stay on every page.
-- 3D only on the business's own photos, only on mouse devices, never blocking the first paint.
-- Smooth first: animate only transform/opacity; no backdrop-filter on pinned bars, no permanent will-change on lists of photos,
-  no masks over moving content. The verifier times every frame while scrolling and fails a site with slow frames.
+- Every page stays `noindex`; the GKB strip, watermark, credit band and chat stay on every page.
+- Animate only transform/opacity; no backdrop-filter on pinned bars, no permanent will-change on photo lists, no masks over
+  moving content. The verifier times scrolling and fails a site with slow frames.
+- A new variant: add `src/sections/<Type><Name>.astro` (theme variables only), list it in `schema.ts` (recipe enum),
+  `catalog.json` (plain-words description), `lib/recipe.ts` and `pages/index.astro`.

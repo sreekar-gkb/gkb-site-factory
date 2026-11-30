@@ -140,11 +140,14 @@ for (const w of [360, 390, 768, 1024, 1440, 1920]) {
   const pg = await c.newPage(); watch(pg, `${w}px`);
   for (const p of (w === 390 || w === 1440) ? paths : ['/']) {
     await pg.goto(BASE + p, { waitUntil: 'load' }); await scrollAll(pg);
-    const o = await pg.evaluate(() => {
+    const measure = () => pg.evaluate(() => {
       const W = document.documentElement.clientWidth;
-      const bad = [...document.querySelectorAll('body *')].filter(e => { const r = e.getBoundingClientRect(); return r.right > W + 1 && r.width > 0 && !e.closest('[class*="gr"],[class*="tm"],dialog') && getComputedStyle(e).position !== 'fixed'; });
+      const inFixed = e => { for (let n = e; n; n = n.parentElement) if (getComputedStyle(n).position === 'fixed') return true; return false; };
+      const bad = [...document.querySelectorAll('body *')].filter(e => { const r = e.getBoundingClientRect(); return r.right > W + 1 && r.width > 0 && !e.closest('[class*="gr"],[class*="tm"],dialog') && !inFixed(e); });
       return { scroll: document.documentElement.scrollWidth > W + 1, el: bad.slice(0, 3).map(e => `${e.tagName.toLowerCase()}.${[...e.classList].join('.')}`) };
     });
+    let o = await measure();
+    if (o.scroll) { await pg.waitForTimeout(1200); o = await measure(); } // a reading taken mid-animation settles; a real overflow stays
     if (o.scroll) overflow.push(`${w}px ${p}: ${o.el.join(', ')}`);
     if (p === '/' && (w === 390 || w === 1440)) await pg.screenshot({ path: `${SHOTS}/home-${w}.png`, fullPage: true });
   }

@@ -1,0 +1,36 @@
+---
+// Process "steps": heading pinned on the left while their steps scroll by on the right, each with a large
+// number and their own description.
+import Icon from '../components/Icon.astro';
+import { site, label } from '../lib/site';
+const { tone = 't-alt' } = Astro.props as { tone?: string };
+const p = site.process!;
+---
+<section class:list={['section', tone]}>
+  <div class="wrap ps">
+    <div class="ps__head">
+      <span class="eyebrow">{label('process', 'Our Process')}</span>
+      <h2 data-reveal="words">{p.heading}</h2>
+      {p.intro && <p class="muted">{p.intro}</p>}
+      <a class="link-arrow" href="/process">{label('processMore', 'How we work')} <Icon name="arrow" size={16} /></a>
+    </div>
+    <ol class="ps__list">
+      {p.steps.map((s, i) => (
+        <li class="card ps__step" data-reveal data-glow>
+          <span class="ps__n">{String(i + 1).padStart(2, '0')}</span>
+          <div><h3>{s.title}</h3><p class="muted">{s.text}</p></div>
+        </li>
+      ))}
+    </ol>
+  </div>
+</section>
+<style>
+  .ps { display: grid; grid-template-columns: 1fr 1.4fr; gap: clamp(40px, 6vw, 96px); align-items: start; }
+  .ps__head { position: sticky; top: 150px; }
+  .ps__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
+  .ps__step { display: grid; grid-template-columns: 84px 1fr; gap: 20px; padding: 28px 30px; overflow: hidden; }
+  .ps__n { font: var(--display-weight) clamp(2.2rem, 2vw + 1.4rem, 3.2rem)/1 var(--font-display); color: var(--accent-text); }
+  .ps__step h3 { font-size: 1.25rem; margin-bottom: .3em; }
+  .ps__step p { margin: 0; font-size: .95rem; }
+  @media (max-width: 900px) { .ps { grid-template-columns: 1fr; } .ps__head { position: static; } .ps__step { grid-template-columns: 56px 1fr; } }
+</style>

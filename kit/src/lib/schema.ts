@@ -7,7 +7,8 @@ import { z } from 'astro/zod';
 
 const id = z.string().regex(/^(m\d{3}|logo)$/, 'photo ids look like m001');
 const t = z.string().min(1);
-const icon = z.enum(['home', 'kitchen', 'bed', 'certificate', 'palette', 'factory', 'shield', 'office', 'light', 'tools', 'ruler', 'star']);
+// Any Lucide icon name (node_modules/lucide-static/icons) or a kit alias (components/Icon.astro); unknown names show a neutral icon.
+const icon = z.string().regex(/^[a-z0-9-]+$/);
 
 export const SiteSchema = z.object({
   business: z.object({
@@ -59,9 +60,34 @@ export const SpecSchema = z.object({
   motion: z.enum(['calm', 'editorial', 'lively']).default('calm'),
   radius: z.enum(['sharp', 'soft', 'round']).default('sharp'),
   pageImages: z.record(z.string(), id).default({}),
-  // Home page layout: 'showcase' = full-screen photo hero, centred (luxury residential);
-  // 'practice' = split hero with key facts, client marquee, process timeline (established firms, commercial work).
+  // Legacy preset; a recipe (below) overrides it slot by slot. src/design/catalog.json describes every option.
   home: z.enum(['showcase', 'practice']).default('showcase'),
+  // Site mode: the main ground is dark (light bands between) or light (dark bands between).
+  mode: z.enum(['dark', 'light']).default('dark'),
+  // Style tokens (global.css): each site combines them differently.
+  shape: z.enum(['rect', 'soft', 'arch', 'angled', 'pill']).default('soft'),
+  cards: z.enum(['solid', 'outline', 'lifted', 'glass']).default('solid'),
+  buttons: z.enum(['square', 'soft', 'pill']).default('soft'),
+  heads: z.enum(['normal', 'caps', 'italic']).default('normal'),
+  eyebrow: z.enum(['none', 'line', 'dot', 'index']).default('none'),
+  texture: z.enum(['none', 'grain']).default('none'),
+  // Measured by pipeline/build.mjs: a 'light' logo vanishes on light grounds, a 'dark' one on dark grounds.
+  logoTone: z.enum(['light', 'dark', 'mixed']).default('mixed'),
+  // Which variant of each section the site uses (src/sections/<Type><Variant>.astro).
+  recipe: z.object({
+    hero: z.enum(['fullbleed', 'split', 'editorial', 'arch', 'mosaic']).optional(),
+    about: z.enum(['badge', 'stack', 'statement']).optional(),
+    services: z.enum(['cards', 'list', 'rail', 'bento']).optional(),
+    highlights: z.enum(['icons', 'cards', 'statement']).optional(),
+    projects: z.enum(['grid', 'mosaic', 'masonry', 'rail']).optional(),
+    stats: z.enum(['band', 'inline']).optional(),
+    process: z.enum(['rail', 'steps']).optional(),
+    reviews: z.enum(['carousel', 'spotlight']).optional(),
+    logos: z.enum(['wall', 'marquee']).optional(),
+    cta: z.enum(['band', 'split', 'accent']).optional(),
+    pageHero: z.enum(['photo', 'split', 'type']).optional(),
+    footer: z.enum(['columns', 'wordmark']).optional(),
+  }).default({}),
 });
 
 export type Site = z.infer<typeof SiteSchema>;

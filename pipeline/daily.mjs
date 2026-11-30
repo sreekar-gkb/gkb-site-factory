@@ -95,7 +95,8 @@ if (T) {
     if (!red.some(r => r.domain === dom)) red.push({ name: T.name, domain: dom, project: T.project, url: status.live, built: a.last });
     fs.writeFileSync('data/redesigned.json', JSON.stringify(red, null, 1));
     const reg = read('registry/kit-sites.json', []).filter(r => r.project !== T.project);
-    reg.push({ project: T.project, slug: T.slug, name: T.name, url: status.live, fontPair: spec.fontPair, ground: spec.ground, accent: spec.palette.accent, home: spec.home, built: a.last });
+    reg.push({ project: T.project, slug: T.slug, name: T.name, url: status.live, fontPair: spec.fontPair, ground: spec.ground, accent: spec.palette.accent,
+      mode: spec.mode, shape: spec.shape, cards: spec.cards, buttons: spec.buttons, heads: spec.heads, eyebrow: spec.eyebrow, texture: spec.texture, recipe: spec.recipe, built: a.last });
     fs.writeFileSync('registry/kit-sites.json', JSON.stringify(reg, null, 1));
   }
 }

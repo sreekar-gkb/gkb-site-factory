@@ -1,31 +1,8 @@
 ---
-// Closing band on every page: the business's own call to action ("Get Free Consultation") with call,
-// email and contact page buttons.
-import { site, tel, phone, email, wa } from '../lib/site';
-const heading = site.hero.ctas[1] ?? site.hero.ctas[0] ?? 'Get in touch';
-const text = site.contact?.intro ?? '';
+// Closing call to action on every page, in the variant this site's recipe chose (src/sections/Cta*.astro).
+import CtaBand from '../sections/CtaBand.astro';
+import CtaSplit from '../sections/CtaSplit.astro';
+import CtaAccent from '../sections/CtaAccent.astro';
+import { recipe } from '../lib/recipe';
 ---
-<section class="cs">
-  <div class="wrap cs__in" data-reveal>
-    <div>
-      <span class="eyebrow">{site.business.name}</span>
-      <h2>{heading}</h2>
-      {text && <p class="muted">{text}</p>}
-    </div>
-    <div class="btns cs__btns">
-      {phone && <a class="btn" href={tel}>{site.hero.ctas[0] ?? 'Call'} &middot; {phone}</a>}
-      {wa && <a class="btn btn--ghost" href={wa} target="_blank" rel="noopener">WhatsApp</a>}
-      {email && <a class="btn btn--ghost" href={`mailto:${email}`}>Email us</a>}
-      <a class="btn btn--ghost" href="/contact">Enquiry form</a>
-    </div>
-  </div>
-</section>
-<style>
-  .cs { position: relative; padding-block: clamp(72px, 9vw, 130px); background:
-    radial-gradient(60% 120% at 100% 0%, color-mix(in srgb, var(--accent) 16%, transparent), transparent 60%), var(--surface);
-    border-top: 1px solid color-mix(in srgb, var(--accent) 22%, transparent); }
-  .cs__in { display: grid; grid-template-columns: 1.2fr 1fr; gap: 40px; align-items: center; }
-  .cs h2 { font-size: clamp(2.3rem, 4vw + 1rem, 4.4rem); margin-bottom: .3em; }
-  .cs__btns { justify-content: flex-end; }
-  @media (max-width: 900px) { .cs__in { grid-template-columns: 1fr; } .cs__btns { justify-content: flex-start; } }
-</style>
+{recipe.cta === 'split' ? <CtaSplit /> : recipe.cta === 'accent' ? <CtaAccent /> : <CtaBand />}

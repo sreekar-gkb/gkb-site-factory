@@ -2,10 +2,10 @@
 // A photo that opens the shared lightbox. data-tilt gives it a gentle 3D tilt toward the pointer (ui.ts).
 import Img from './Img.astro';
 import { img } from '../lib/site';
-interface Props { id: string; sizes?: string; class?: string; group?: string; tilt?: boolean }
-const { id, sizes, class: cls, group, tilt = true } = Astro.props;
+interface Props { id: string; sizes?: string; class?: string; group?: string; tilt?: boolean; style?: string }
+const { id, sizes, class: cls, group, tilt = false, style } = Astro.props;
 ---
-<a href={img(id).src} class:list={['photo', 'plink', cls]} data-lightbox data-group={group} data-tilt={tilt ? '' : undefined}
+<a href={img(id).src} class:list={['photo', 'plink', cls]} data-lightbox data-group={group} data-w={img(id).w} data-h={img(id).h} style={style} data-tilt={tilt ? '' : undefined}
   aria-label={`Open photo: ${img(id).alt}`}>
   <Img id={id} sizes={sizes} />
   <span class="plink__zoom" aria-hidden="true">

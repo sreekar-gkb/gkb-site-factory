@@ -1,0 +1,45 @@
+---
+// Hero "mosaic": headline left; on the right three of their photos stacked as layers at different depths
+// that drift apart as you scroll (parallax), each with the signature shape. Portfolio-rich studios.
+import Img from '../components/Img.astro';
+import { site, tel, phone } from '../lib/site';
+import { photoPool } from '../lib/recipe';
+const { hero } = site;
+const [p2, p3] = photoPool([hero.image]);
+---
+<section class="hm t-base">
+  <div class="wrap hm__grid">
+    <div class="hm__text">
+      <span class="eyebrow intro">{site.business.name}</span>
+      <h1 class:list={['intro', { 'hm__h--long': hero.heading.length > 44 }]}>{hero.heading}</h1>
+      {hero.sub && <p class="intro">{hero.sub}</p>}
+      <div class="btns intro">
+        {phone && <a class="btn" href={tel} data-magnetic>{hero.ctas[0] ?? 'Call Now'}</a>}
+        <a class="btn btn--ghost" href="/contact" data-magnetic>{hero.ctas[1] ?? 'Contact us'}</a>
+      </div>
+    </div>
+    <div class="hm__stack intro">
+      <div class="hm__p hm__p--1 photo shape" data-depth><div class="depth" data-depth-layer><Img id={hero.image} eager sizes="(max-width: 900px) 80vw, 34vw" alt="" /></div></div>
+      {p2 && <div class="hm__p hm__p--2 photo shape" data-parallax="-0.25"><Img id={p2} sizes="(max-width: 900px) 45vw, 20vw" alt="" /></div>}
+      {p3 && <div class="hm__p hm__p--3 photo shape" data-parallax="0.3"><Img id={p3} sizes="(max-width: 900px) 40vw, 16vw" alt="" /></div>}
+      <span class="hm__dots" aria-hidden="true"></span>
+    </div>
+  </div>
+</section>
+<style>
+  .hm { position: relative; overflow: hidden; }
+  .hm__grid { display: grid; grid-template-columns: 1fr 1.05fr; gap: clamp(40px, 6vw, 96px); align-items: center; min-height: min(calc(100svh - 130px), 880px); padding-block: clamp(56px, 7vw, 110px); }
+  .hm h1 { font-size: clamp(2.6rem, 4vw + 1rem, 5.2rem); line-height: 1.02; max-width: 13ch; }
+  .hm h1.hm__h--long { font-size: clamp(2.2rem, 2.6vw + 1rem, 3.9rem); max-width: 19ch; }
+  .hm__text p { color: var(--muted); font-size: clamp(1rem, .4vw + .95rem, 1.2rem); max-width: 46ch; margin-bottom: 2em; }
+  .hm__stack { position: relative; aspect-ratio: 1 / 1.02; }
+  .hm__p { position: absolute; box-shadow: var(--shadow); }
+  .hm__p :global(img) { width: 100%; height: 100%; object-fit: cover; }
+  .hm__p--1 { left: 14%; top: 6%; width: 64%; height: 78%; z-index: 1; }
+  .hm__p--1 .depth { position: absolute; inset: 0; }
+  .hm__p--2 { right: 0; top: 0; width: 34%; height: 40%; z-index: 2; border: 6px solid var(--bg); }
+  .hm__p--3 { left: 0; bottom: 0; width: 40%; height: 36%; z-index: 2; border: 6px solid var(--bg); }
+  .hm__dots { position: absolute; right: 6%; bottom: 4%; width: 120px; height: 90px; z-index: 0; opacity: .5;
+    background-image: radial-gradient(var(--accent-text) 1.5px, transparent 1.6px); background-size: 14px 14px; }
+  @media (max-width: 900px) { .hm__grid { grid-template-columns: 1fr; min-height: 0; } }
+</style>

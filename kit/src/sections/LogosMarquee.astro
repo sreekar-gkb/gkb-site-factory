@@ -1,0 +1,36 @@
+---
+// Logos "marquee": an endless, slow strip of their client names (or logos) right under the hero; pauses on hover.
+import Img from '../components/Img.astro';
+import { site } from '../lib/site';
+const { tone = 't-alt' } = Astro.props as { tone?: string };
+const c = site.clients!;
+const useNames = c.names.length >= 4;
+const items = useNames ? c.names : c.logos;
+---
+{items.length > 0 && (
+  <section class:list={['mq', tone]} aria-label={c.heading}>
+    <p class="mq__label">{c.heading}</p>
+    <div class="mq__viewport">
+      <ul class="mq__track" style={`--dur:${Math.max(30, items.length * 3.2)}s`}>
+        {[...items, ...items].map((n, i) => <li aria-hidden={i >= items.length ? 'true' : undefined}>{useNames ? n : <Img id={n} sizes="160px" alt={i < items.length ? `Client logo ${i + 1}` : ''} />}</li>)}
+      </ul>
+    </div>
+  </section>
+)}
+<style>
+  .mq { padding-block: 24px; border-bottom: 1px solid var(--line); display: flex; align-items: center; gap: 28px; }
+  .mq__label { flex: none; margin: 0 0 0 max(16px, calc((100vw - 1240px) / 2)); font: 600 .72rem/1.3 var(--font-body); letter-spacing: .22em; text-transform: uppercase; color: var(--accent-text); max-width: 14ch; }
+  /* Edge fades are overlays in the band's colour, not a mask (masking moving content repaints every frame). */
+  .mq__viewport { position: relative; overflow: hidden; flex: 1; }
+  .mq__viewport::before, .mq__viewport::after { content: ''; position: absolute; top: 0; bottom: 0; width: 6%; z-index: 1; pointer-events: none; }
+  .mq__viewport::before { left: 0; background: linear-gradient(90deg, var(--bg), transparent); }
+  .mq__viewport::after { right: 0; background: linear-gradient(270deg, var(--bg), transparent); }
+  .mq__track { display: flex; align-items: center; gap: 48px; width: max-content; list-style: none; margin: 0; padding: 0; animation: mq var(--dur) linear infinite; will-change: transform; }
+  .mq__track li { font: var(--display-weight) .95rem/1 var(--font-display); letter-spacing: .06em; white-space: nowrap; display: flex; align-items: center; gap: 48px; }
+  .mq__track li::after { content: ''; width: 6px; height: 6px; border-radius: 99px; background: var(--accent-text); opacity: .6; }
+  .mq__track :global(img) { height: 44px; width: auto; max-width: 140px; object-fit: contain; mix-blend-mode: multiply; }
+  .mq:hover .mq__track { animation-play-state: paused; }
+  @keyframes mq { to { transform: translateX(-50%); } }
+  @media (max-width: 700px) { .mq { flex-direction: column; align-items: stretch; gap: 14px; } .mq__label { margin: 0 16px; max-width: none; } }
+  @media (prefers-reduced-motion: reduce) { .mq__track { animation: none; flex-wrap: wrap; width: auto; row-gap: 12px; padding-inline: 16px; } .mq__track li[aria-hidden] { display: none; } }
+</style>

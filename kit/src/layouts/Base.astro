@@ -6,7 +6,6 @@ import { ClientRouter, fade } from 'astro:transitions';
 import { site, spec, img } from '../lib/site';
 import Nav from '../components/Nav.astro';
 import Footer from '../components/Footer.astro';
-import Lightbox from '../components/Lightbox.astro';
 import MobileBar from '../components/MobileBar.astro';
 import { ConceptStrip, Watermark, FooterCredit, Chatbot } from '../gkb';
 import '../styles/global.css';
@@ -16,9 +15,13 @@ interface Props { title: string; description?: string; overlayNav?: boolean; pre
 const { title, description = site.business.description, overlayNav = false, preloadHero = overlayNav } = Astro.props;
 const b = site.business;
 const p = spec.palette;
+// Two colour sets (global.css "tones"): dark --d-* and light --l-*, plus the brand accent. Every text colour was
+// contrast-checked on its ground by the design step (pipeline/lib/color.mjs).
 const vars = Object.entries({
-  bg: p.bg, surface: p.surface, raised: p.raised, ink: p.ink, muted: p.muted, accent: p.accent, 'accent-ink': p.accentInk, 'accent-text': p.accentText,
-  paper: p.paper, 'paper-ink': p.paperInk, 'paper-muted': p.paperMuted, 'paper-accent': p.paperAccent,
+  'd-bg': p.bg, 'd-surface': p.surface, 'd-raised': p.raised, 'd-ink': p.ink, 'd-muted': p.muted, 'd-accent-text': p.accentText,
+  'l-bg': p.paper, 'l-surface': `color-mix(in srgb, ${p.paper} 93%, ${p.paperInk})`, 'l-raised': `color-mix(in srgb, ${p.paper} 35%, #fff)`,
+  'l-ink': p.paperInk, 'l-muted': p.paperMuted, 'l-accent-text': p.paperAccent,
+  accent: p.accent, 'accent-ink': p.accentInk,
 }).map(([k, v]) => `--${k}:${v}`).join(';') + `;--font-display:'${spec.fonts.display}',Georgia,serif;--font-body:'${spec.fonts.body}',system-ui,sans-serif;--display-weight:${spec.fonts.weight}`;
 
 const ld = {
@@ -37,14 +40,15 @@ const hero = img(site.hero.image);
 const heroSet = [480, 960].filter(w => hero.w > w * 1.15).map(w => `${hero.src.replace(/\.webp$/, `-${w}.webp`)} ${w}w`).concat(`${hero.src} ${hero.w}w`).join(', ');
 ---
 <!doctype html>
-<html lang="en" data-motion={spec.motion} data-radius={spec.radius} style={vars}>
+<html lang="en" data-motion={spec.motion} data-radius={spec.radius} data-mode={spec.mode} data-shape={spec.shape} data-cards={spec.cards}
+  data-buttons={spec.buttons} data-heads={spec.heads} data-eyebrow={spec.eyebrow} data-texture={spec.texture} data-logo={spec.logoTone} style={vars}>
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="robots" content="noindex, nofollow" />
   <title>{fullTitle}</title>
   <meta name="description" content={description} />
-  <meta name="theme-color" content={p.bg} />
+  <meta name="theme-color" content={spec.mode === 'light' ? p.paper : p.bg} />
   <link rel="icon" href={site.logo ?? '/gkb/gkb-labs-logo.png'} />
   <link rel="alternate" type="text/plain" href="/llms.txt" title="Plain-text summary for AI assistants" />
   {preloadHero && <link rel="preload" as="image" href={hero.src} imagesrcset={heroSet} imagesizes={overlayNav ? '100vw' : '(max-width: 900px) 100vw, 50vw'} fetchpriority="high" />}
@@ -68,7 +72,6 @@ const heroSet = [480, 960].filter(w => hero.w > w * 1.15).map(w => `${hero.src.r
   <Watermark />
   <Chatbot />
   <MobileBar />
-  <Lightbox />
   <script>
     import '../lib/ui';
     import '../lib/motion';

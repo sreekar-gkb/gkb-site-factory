@@ -10,10 +10,12 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execSync } from 'node:child_process';
 import sharp from 'sharp';
+import { fixLight } from './lib/color.mjs';
 
 const T = JSON.parse(fs.readFileSync('out/build/target.json', 'utf8'));
 const site = JSON.parse(fs.readFileSync('out/build/content.json', 'utf8'));
 const spec = JSON.parse(fs.readFileSync('out/build/spec.json', 'utf8'));
+spec.palette = fixLight(spec.palette); // light-ground text must pass on the card ground too (older specs predate this)
 const DIR = path.resolve('out/sites', T.project);
 const KIT = path.resolve('kit');
 const t0 = Date.now();
@@ -51,6 +53,16 @@ async function selfHostFonts() {
 let fontFiles = 0;
 try { fontFiles = await selfHostFonts(); spec.fonts.css = '/fonts/fonts.css'; }
 catch (e) { console.log(`Fonts stay on Google Fonts (${e.message})`); }
+// Logo brightness: a mostly-white logo needs a dark chip on light grounds (and the reverse); the kit reads spec.logoTone.
+if (site.logo) {
+  try {
+    const { data, info } = await sharp(path.join('out/build/site', site.logo)).ensureAlpha().resize(64, 64, { fit: 'inside' }).raw().toBuffer({ resolveWithObject: true });
+    let sum = 0, n = 0;
+    for (let i = 0; i < data.length; i += info.channels) { if (data[i + 3] < 128) continue; const l = 0.2126 * data[i] + 0.7152 * data[i + 1] + 0.0722 * data[i + 2]; sum += l; n++; }
+    const mean = n ? sum / n : 128;
+    spec.logoTone = mean > 170 ? 'light' : mean < 80 ? 'dark' : 'mixed';
+  } catch { spec.logoTone = 'mixed'; }
+}
 fs.writeFileSync(`${DIR}/src/design/spec.json`, JSON.stringify(spec, null, 1));
 
 // Media: only what the content uses.

@@ -1,0 +1,46 @@
+---
+// Reviews "spotlight": one review at a time, set large like a pull-quote, sliding with arrows and dots
+// (same carousel behaviour as the three-across version, one per view).
+import Icon from '../components/Icon.astro';
+import { site } from '../lib/site';
+const { tone = 't-alt' } = Astro.props as { tone?: string };
+const t = site.testimonials!;
+---
+<section class:list={['section', tone]}>
+  <div class="wrap rs" data-carousel>
+    <div class="rs__top">
+      <div><span class="eyebrow">{t.heading}</span>{t.intro && <p class="muted rs__intro">{t.intro}</p>}</div>
+      <div class="rs__arrows">
+        <button type="button" data-car-prev aria-label="Previous review"><Icon name="arrow-left" size={20} /></button>
+        <button type="button" data-car-next aria-label="Next review"><Icon name="arrow-right" size={20} /></button>
+      </div>
+    </div>
+    <ul class="rs__track" data-car-track tabindex="0" aria-label="Client reviews">
+      {t.items.map(r => (
+        <li class="rs__item">
+          <span class="rs__mark" aria-hidden="true">&ldquo;</span>
+          <blockquote>{r.quote}</blockquote>
+          <p class="rs__who"><strong>{r.name}</strong>{r.role && <span class="muted"> · {r.role}</span>}</p>
+        </li>
+      ))}
+    </ul>
+    <div class="rs__dots tm__dots" data-car-dots></div>
+  </div>
+</section>
+<style>
+  .rs__top { display: flex; justify-content: space-between; align-items: center; gap: 20px; margin-bottom: 20px; }
+  .rs__intro { margin: 0; }
+  .rs__arrows { display: flex; gap: 10px; }
+  .rs__arrows button { width: 54px; height: 54px; border-radius: 999px; border: 1px solid var(--line); background: none; color: var(--ink); cursor: pointer; transition: background-color .3s, color .3s; }
+  .rs__arrows button:hover { background: var(--accent); color: var(--accent-ink); }
+  .rs__track { list-style: none; margin: 0; padding: 0; display: grid; grid-auto-flow: column; grid-auto-columns: 100%; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; }
+  .rs__track::-webkit-scrollbar { display: none; }
+  .rs__item { scroll-snap-align: start; padding-right: 8px; }
+  .rs__mark { display: block; height: 60px; color: var(--accent-text); font: 500 8rem/1 var(--font-display); }
+  .rs blockquote { margin: 0 0 28px; max-width: 34ch; font: var(--display-weight) clamp(1.5rem, 1.6vw + 1rem, 2.6rem)/1.35 var(--font-display); }
+  .rs__who { margin: 0; }
+  .rs__dots { display: flex; gap: 10px; margin-top: 30px; }
+  .rs__dots :global(button) { width: 28px; height: 28px; border: 0; background: none; cursor: pointer; padding: 0; display: grid; place-items: center; }
+  .rs__dots :global(button)::before { content: ''; width: 8px; height: 8px; border-radius: 999px; background: var(--line); transition: width .3s, background-color .3s; }
+  .rs__dots :global(button[aria-current="true"])::before { width: 26px; background: var(--accent-text); }
+</style>

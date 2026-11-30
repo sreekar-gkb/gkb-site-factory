@@ -1,0 +1,19 @@
+---
+// Rotating circular badge: their own words (name, city, a year) set on a circle, slowly turning (CSS only),
+// with an icon in the middle. A layered accent for heroes and about sections.
+import Icon from './Icon.astro';
+interface Props { text: string; icon?: string; size?: number; class?: string }
+const { text, icon = 'sparkles', size = 132, class: cls } = Astro.props;
+const words = `${text.toUpperCase()} • `.repeat(Math.max(1, Math.ceil(46 / (text.length + 3)))).slice(0, 64);
+const id = 'b' + Math.abs([...text].reduce((h, c) => (h * 31 + c.charCodeAt(0)) | 0, 7)).toString(36);
+---
+<div class:list={['badge', cls]} style={`--bs:${size}px`} aria-hidden="true">
+  <svg class="spin" viewBox="0 0 120 120"><defs><path id={id} d="M60 60m-48 0a48 48 0 1 1 96 0a48 48 0 1 1 -96 0" /></defs>
+    <text><textPath href={`#${id}`} textLength="300">{words}</textPath></text></svg>
+  <span class="badge__icon"><Icon name={icon} size={Math.round(size * .26)} /></span>
+</div>
+<style>
+  .badge { position: relative; width: var(--bs); height: var(--bs); border-radius: 999px; background: var(--accent); color: var(--accent-ink); display: grid; place-items: center; box-shadow: 0 14px 40px rgb(0 0 0 / .25); }
+  .badge svg { position: absolute; inset: 6px; width: calc(100% - 12px); height: calc(100% - 12px); }
+  .badge text { font: 600 9.5px/1 var(--font-body); letter-spacing: .14em; fill: currentColor; }
+</style>

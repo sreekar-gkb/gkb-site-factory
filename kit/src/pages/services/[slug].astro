@@ -58,14 +58,14 @@ const [lead, ...rest] = s.paragraphs;
   .sd { display: grid; grid-template-columns: 1fr 320px; gap: clamp(40px, 6vw, 96px); align-items: start; }
   .sd__cta { margin-top: 36px; }
   .sd__list { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 10px; max-width: 68ch; }
-  .sd__list li { position: relative; padding-left: 26px; color: var(--paper-muted); }
-  .sd__list li::before { content: ''; position: absolute; left: 0; top: .72em; width: 12px; height: 1px; background: var(--paper-accent); }
-  .sd__side { position: sticky; top: 120px; padding: 28px; background: color-mix(in srgb, var(--paper-ink) 4%, var(--paper)); border-radius: var(--r-lg); border-top: 2px solid var(--paper-accent); }
-  .sd__sideh { font: 600 .78rem/1 var(--font-body); letter-spacing: .2em; text-transform: uppercase; color: var(--paper-accent); margin-bottom: 14px; }
+  .sd__list li { position: relative; padding-left: 26px; color: var(--muted); }
+  .sd__list li::before { content: ''; position: absolute; left: 0; top: .72em; width: 12px; height: 1px; background: var(--accent-text); }
+  .sd__side { position: sticky; top: 120px; padding: 28px; background: color-mix(in srgb, var(--ink) 4%, var(--bg)); border-radius: var(--r-lg); border-top: 2px solid var(--accent-text); }
+  .sd__sideh { font: 600 .78rem/1 var(--font-body); letter-spacing: .2em; text-transform: uppercase; color: var(--accent-text); margin-bottom: 14px; }
   .sd__side ul { list-style: none; margin: 0; padding: 0; display: grid; }
-  .sd__side a { display: block; padding: 9px 0; text-decoration: none; font-size: .92rem; line-height: 1.35; color: var(--paper-muted); border-bottom: 1px solid color-mix(in srgb, var(--paper-ink) 8%, transparent); transition: color .3s, padding .3s; }
-  .sd__side a:hover { color: var(--paper-ink); padding-left: 6px; }
-  .sd__side a[aria-current="page"] { color: var(--paper-accent); font-weight: 600; }
+  .sd__side a { display: block; padding: 9px 0; text-decoration: none; font-size: .92rem; line-height: 1.35; color: var(--muted); border-bottom: 1px solid color-mix(in srgb, var(--ink) 8%, transparent); transition: color .3s, padding .3s; }
+  .sd__side a:hover { color: var(--ink); padding-left: 6px; }
+  .sd__side a[aria-current="page"] { color: var(--accent-text); font-weight: 600; }
   .sg { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; perspective: 1200px; }
   .sg > :global(.sg__i) { aspect-ratio: 4 / 3; }
   .pn { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; padding-block: 8px 64px; }

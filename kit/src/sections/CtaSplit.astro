@@ -1,0 +1,40 @@
+---
+// Call to action "split": one of their photos on one half (uncovered as you scroll), their call to action
+// with phone, email, address and buttons on the other.
+import Img from '../components/Img.astro';
+import Icon from '../components/Icon.astro';
+import { site, tel, phone, email } from '../lib/site';
+import { photoPool } from '../lib/recipe';
+const heading = site.hero.ctas[1] ?? site.hero.ctas[0] ?? 'Get in touch';
+const photo = photoPool([site.hero.image]).at(-1) ?? site.hero.image;
+const b = site.business;
+---
+<section class="cx t-alt">
+  <div class="cx__media" data-reveal="clip"><Img id={photo} sizes="(max-width: 900px) 100vw, 50vw" alt="" /></div>
+  <div class="cx__text">
+    <span class="eyebrow">{b.name}</span>
+    <h2 data-reveal="words">{heading}</h2>
+    {site.contact?.intro && <p class="muted">{site.contact.intro}</p>}
+    <ul class="cx__facts">
+      {phone && <li><Icon name="phone" size={18} /><a href={tel}>{phone}</a></li>}
+      {email && <li><Icon name="mail" size={18} /><a href={`mailto:${email}`}>{email}</a></li>}
+      {b.address && <li><Icon name="pin" size={18} /><span>{b.address}</span></li>}
+    </ul>
+    <div class="btns">
+      {phone && <a class="btn" href={tel} data-magnetic>{site.hero.ctas[0] ?? 'Call Now'}</a>}
+      <a class="btn btn--ghost" href="/contact">Enquiry form</a>
+    </div>
+  </div>
+</section>
+<style>
+  .cx { display: grid; grid-template-columns: 1fr 1fr; min-height: 560px; }
+  .cx__media { position: relative; overflow: hidden; }
+  .cx__media :global(img) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .cx__text { padding: clamp(48px, 7vw, 110px) clamp(24px, 6vw, 96px); align-self: center; }
+  .cx h2 { font-size: clamp(2.2rem, 3vw + 1rem, 4rem); }
+  .cx__facts { list-style: none; margin: 0 0 30px; padding: 0; display: grid; gap: 12px; }
+  .cx__facts li { display: grid; grid-template-columns: 18px 1fr; gap: 12px; color: var(--muted); }
+  .cx__facts :global(svg) { color: var(--accent-text); margin-top: 4px; }
+  .cx__facts a { text-decoration: none; }
+  @media (max-width: 900px) { .cx { grid-template-columns: 1fr; } .cx__media { min-height: 300px; } }
+</style>

@@ -1,0 +1,35 @@
+---
+// About "stack": their text first, then two of their photos overlapping as layers that drift at different
+// speeds while scrolling, with a thin accent outline behind them.
+import Img from '../components/Img.astro';
+import Icon from '../components/Icon.astro';
+import { site } from '../lib/site';
+import { photoPool } from '../lib/recipe';
+const { tone = 't-alt' } = Astro.props as { tone?: string };
+const i = site.intro!;
+const second = photoPool([site.hero.image, i.image])[0];
+---
+<section class:list={['section', tone]} id="intro">
+  <div class="wrap st2">
+    <div class="st2__text">
+      <span class="eyebrow">{i.eyebrow}</span>
+      <h2 data-reveal="words">{i.heading}</h2>
+      {i.paragraphs.map((p, k) => <p class={k ? 'muted' : 'lead'} data-reveal>{p}</p>)}
+      {i.link && site.aboutPage && <a class="link-arrow" href="/about">{i.link} <Icon name="arrow" size={16} /></a>}
+    </div>
+    <div class="st2__media">
+      <span class="st2__outline shape" aria-hidden="true"></span>
+      <div class="st2__a photo shape" data-reveal="clip"><Img id={i.image} sizes="(max-width: 900px) 80vw, 32vw" /></div>
+      {second && <div class="st2__b photo shape" data-parallax="-0.2"><Img id={second} sizes="(max-width: 900px) 50vw, 20vw" /></div>}
+    </div>
+  </div>
+</section>
+<style>
+  .st2 { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(48px, 8vw, 120px); align-items: center; }
+  .st2__media { position: relative; aspect-ratio: 1 / 1.05; }
+  .st2__outline { position: absolute; left: 10%; top: 0; width: 70%; height: 82%; border: 1px solid var(--accent-text); opacity: .6; }
+  .st2__a { position: absolute; left: 0; top: 8%; width: 70%; height: 82%; box-shadow: var(--shadow); }
+  .st2__b { position: absolute; right: 0; bottom: 0; width: 48%; height: 52%; border: 8px solid var(--bg); box-shadow: var(--shadow); }
+  .st2__a :global(img), .st2__b :global(img) { width: 100%; height: 100%; object-fit: cover; }
+  @media (max-width: 900px) { .st2 { grid-template-columns: 1fr; } }
+</style>

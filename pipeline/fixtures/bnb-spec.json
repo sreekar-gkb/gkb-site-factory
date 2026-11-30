@@ -33,5 +33,26 @@
   "contact": "m134"
  },
  "fontPair": "archivo-manrope",
- "note": "B & B Associates brand: their own terracotta #cc6633 (deepened to #b8562b so white button text passes contrast) on their dark graphite header colour, with warm sand paper bands. Archivo (institutional grotesk) + Manrope. Practice layout: an established design-and-build contractor since 1987 with institutional clients."
+ "note": "B & B Associates brand: their own terracotta #cc6633 (deepened to #b8562b so white button text passes contrast) on their dark graphite header colour, with warm sand paper bands. Archivo (institutional grotesk) + Manrope. Practice layout: an established design-and-build contractor since 1987 with institutional clients.",
+ "mode": "light",
+ "shape": "soft",
+ "cards": "lifted",
+ "buttons": "square",
+ "heads": "normal",
+ "eyebrow": "index",
+ "texture": "none",
+ "recipe": {
+  "hero": "split",
+  "about": "stack",
+  "services": "list",
+  "highlights": "statement",
+  "projects": "mosaic",
+  "stats": "inline",
+  "process": "rail",
+  "reviews": "carousel",
+  "logos": "marquee",
+  "cta": "split",
+  "pageHero": "split",
+  "footer": "columns"
+ }
 }

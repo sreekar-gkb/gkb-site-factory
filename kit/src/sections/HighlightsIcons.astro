@@ -1,0 +1,37 @@
+---
+// Highlights "icons": their points (why choose us, vision/mission/values) in columns, each with a round line
+// icon that fills on hover. A single point reads as one centred statement.
+import Icon from '../components/Icon.astro';
+import SectionHead from '../components/SectionHead.astro';
+import { site } from '../lib/site';
+const { tone = 't-alt' } = Astro.props as { tone?: string };
+const h = site.highlights!;
+const ICONS = ['award', 'palette', 'factory', 'shield-check', 'ruler', 'sparkles', 'hammer', 'heart-handshake'];
+---
+<section class:list={['section', tone]}>
+  <div class="wrap">
+    <SectionHead eyebrow={site.business.name.replace(/[™®]/g, '')} title={h.heading} align="center" />
+    {h.items.length === 1 ? <p class="statement-one" data-reveal>{h.items[0].text || h.items[0].title}</p> : (
+      <ul class="hi" data-reveal="stagger">
+        {h.items.map((x, i) => (
+          <li>
+            <span class="hi__icon"><Icon name={x.icon ?? ICONS[i % ICONS.length]} size={32} /></span>
+            <h3>{x.title}</h3>
+            {x.text && <p class="muted">{x.text}</p>}
+          </li>
+        ))}
+      </ul>
+    )}
+  </div>
+</section>
+<style>
+  .hi { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); }
+  .hi li { padding: 12px 28px 8px; text-align: center; border-left: 1px solid var(--line); }
+  .hi li:first-child { border-left: 0; }
+  .hi__icon { display: inline-grid; place-items: center; width: 84px; height: 84px; margin-bottom: 22px; border-radius: 999px; color: var(--accent-text);
+    border: 1px solid color-mix(in srgb, var(--accent-text) 45%, transparent); transition: background-color .4s, color .4s, transform .4s; }
+  .hi li:hover .hi__icon { background: var(--accent); color: var(--accent-ink); transform: translateY(-4px) rotate(-6deg); }
+  .hi h3 { font-size: 1.3rem; }
+  .hi p { margin-inline: auto; font-size: .95rem; }
+  @media (max-width: 700px) { .hi li { border-left: 0; } }
+</style>

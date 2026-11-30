@@ -24,6 +24,17 @@ const lum = hex => { const c = hexToRgb(hex).map(v => { v /= 255; return v <= 0.
 export const contrast = (a, b) => { const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p); return (x + 0.05) / (y + 0.05); };
 export const hueDistance = (a, b) => { const d = Math.abs(hslOf(a)[0] - hslOf(b)[0]) % 360; return d > 180 ? 360 - d : d; };
 
+/** CSS color-mix(in srgb, a t, b) as a hex (the kit's light card ground is paper 93% + paperInk). */
+export const mixHex = (a, b, t) => { const x = hexToRgb(a), y = hexToRgb(b); return rgbToHex(x.map((v, i) => v * t + y[i] * (1 - t))); };
+export const paperSurface = p => mixHex(p.paper, p.paperInk, 0.93);
+
+/** Re-check the light-ground text colours on every light ground the kit paints (paper, cards, white) and push any
+ *  that fall short. Safe to run on an existing palette (build.mjs does, so older specs are repaired too). */
+export function fixLight(p) {
+  const grounds = [p.paper, paperSurface(p), '#ffffff'];
+  return { ...p, paperMuted: pushTo(p.paperMuted, grounds, 4.6, -1), paperAccent: pushTo(p.paperAccent, grounds, 4.6, -1) };
+}
+
 /** Move a colour's lightness up (dir 1) or down (-1) until it reaches `min` contrast on every ground. */
 export function pushTo(hex, grounds, min = 4.5, dir = 1) {
   let [h, s, l] = hslOf(hex);
@@ -55,12 +66,13 @@ export function buildPalette(accentHex, ground = 'neutral') {
   const paperInk = hsl(gh, Math.max(gs, 0.1), 0.1);
   const paperMuted = pushTo(hsl(gh, 0.06, 0.42), [paper, '#ffffff'], 4.8, -1);
   const paperAccent = pushTo(accentHex, [paper, '#ffffff'], 4.6, -1);
-  return { bg, surface, raised, ink, muted, accent, accentInk, accentText, paper, paperInk, paperMuted, paperAccent };
+  return fixLight({ bg, surface, raised, ink, muted, accent, accentInk, accentText, paper, paperInk, paperMuted, paperAccent });
 }
 
 /** Every text/ground pair the kit uses, with its contrast; all must be >= 4.5. */
 export function paletteReport(p) {
   const pairs = [['ink', 'bg'], ['muted', 'bg'], ['muted', 'surface'], ['accentText', 'bg'], ['accentText', 'surface'], ['accentInk', 'accent'],
-    ['paperInk', 'paper'], ['paperMuted', 'paper'], ['paperAccent', 'paper']];
-  return pairs.map(([t, g]) => ({ pair: `${t} on ${g}`, ratio: +contrast(p[t], p[g]).toFixed(2) }));
+    ['paperInk', 'paper'], ['paperMuted', 'paper'], ['paperAccent', 'paper'], ['paperMuted', 'paperSurface'], ['paperAccent', 'paperSurface']];
+  const q = { ...p, paperSurface: paperSurface(p) };
+  return pairs.map(([t, g]) => ({ pair: `${t} on ${g}`, ratio: +contrast(q[t], q[g]).toFixed(2) }));
 }

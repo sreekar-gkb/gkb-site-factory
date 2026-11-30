@@ -11,7 +11,7 @@ const c = site.clients!;
 <Base title={label('clients', 'Clients')} description={c.names.length ? `${c.names.length} clients including ${c.names.slice(0, 6).join(', ')}.` : `Clients of ${c.heading}.`}>
   <PageHero title={c.heading} image={pageImage('clients')} crumb={label('clients', 'Clients')} />
   {c.logos.length > 0 && (
-    <section class="section--tight on-paper">
+    <section class="section--tight t-light">
       <ul class="wrap cl__logos" data-reveal="stagger">{c.logos.map(id => <li><Img id={id} sizes="200px" /></li>)}</ul>
     </section>
   )}
