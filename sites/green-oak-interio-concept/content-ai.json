@@ -1,17 +1,17 @@
 {
  "photos": {
   "source": "particle-ai/particle-1:free",
-  "hero": "m054",
-  "intro": "m019",
+  "hero": "m034",
+  "intro": "m054",
   "featured": [
    "m014",
    "m022",
    "m027",
-   "m032",
    "m039",
-   "m046",
-   "m051",
-   "m055"
+   "m049",
+   "m053",
+   "m021",
+   "m043"
   ],
   "logos": [
    "m006",
@@ -25,24 +25,28 @@
   ],
   "people": [],
   "decorative": [],
-  "notes": "Photos are generally sharp and well-lit, with a few lower-resolution or cluttered shots."
+  "notes": "Project photos are generally sharp and well-lit, though some thumbnails are small."
  },
  "rounds": [
   {
    "round": 1,
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
    "problems": [
-    "servicePages \"Modular Kitchen Designs\": needs at least one paragraph"
+    "section hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\": point to the right blocks, or leave the section out",
+    "section careers: no sections with text: point to the right blocks, or leave the section out"
    ],
-   "unused": null,
+   "unused": 0,
    "bigUnused": 0,
-   "dropped": []
+   "dropped": [
+    "hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\"",
+    "careers: no sections with text"
+   ]
   },
   {
    "round": 2,
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
    "problems": [
-    "servicePages \"Wardrobe Designs\": needs at least one paragraph"
+    "hero.heading and hero.image are required"
    ],
    "unused": null,
    "bigUnused": 0,
@@ -51,22 +55,32 @@
   {
    "round": 3,
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "problems": [
-    "servicePages \"TV Unit Designs\": needs at least one paragraph"
-   ],
-   "unused": null,
+   "problems": [],
+   "unused": 0,
    "bigUnused": 0,
-   "dropped": []
-  },
-  {
-   "round": 4,
-   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "problems": [
-    "servicePages \"Pooja Unit Designs\": needs at least one paragraph"
-   ],
-   "unused": null,
-   "bigUnused": 0,
-   "dropped": []
+   "dropped": [
+    "hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\"",
+    "careers: no sections with text"
+   ]
   }
- ]
+ ],
+ "result": {
+  "dropped": [
+   "hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\"",
+   "careers: no sections with text"
+  ],
+  "photos": "57/61",
+  "sections": [
+   "hero",
+   "intro",
+   "services",
+   "highlights",
+   "featured",
+   "aboutPage",
+   "clients",
+   "gallery",
+   "contact"
+  ],
+  "unused": 0
+ }
 }
