@@ -20,6 +20,9 @@ export function blocksText(H, { maxText = Infinity } = {}) {
   return out.join('\n');
 }
 
+/** An address has a number (plot, PIN code) or several comma-separated parts, and is not a call to action. */
+export const looksLikeAddress = a => !!a && a.length >= 15 && (/\d/.test(a) || (a.match(/,/g) || []).length >= 2) && !/^(call|give us|contact|get in touch|reach us|write to us)/i.test(a.trim());
+
 export function applyMap(H, T, M) {
   const touched = new Set();
   const page = path => { const p = H.pages.find(x => x.path === path); if (!p) throw new Error(`no harvested page "${path}" (pages: ${H.pages.map(x => x.path).join(', ')})`); return p; };
@@ -71,7 +74,7 @@ export function applyMap(H, T, M) {
       city: M.business?.city ?? 'Hyderabad',
       phones: (M.business?.phones ?? H.business.phones).map(fmtPhone),
       emails: M.business?.emails ?? H.business.emails,
-      address: M.business?.address ? tx(M.business.address) : H.business.address,
+      address: (() => { const a = M.business?.address ? tx(M.business.address) : ''; return looksLikeAddress(a) ? a : H.business.address; })(),
       socials: Object.fromEntries(Object.entries(H.business.socials).filter(([, u]) => { try { return new URL(u).pathname.replace(/\/$/, '').length > 1; } catch { return false; } })),
       description: tx(M.description ?? M.hero.sub),
     },

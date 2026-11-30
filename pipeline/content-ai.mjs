@@ -11,7 +11,7 @@
 import fs from 'node:fs';
 import sharp from 'sharp';
 import { ask, jsonOf } from '../build/llm.mjs';
-import { applyMap, blocksText } from './lib/map.mjs';
+import { applyMap, blocksText, looksLikeAddress } from './lib/map.mjs';
 
 const H = JSON.parse(fs.readFileSync('out/build/site/site.json', 'utf8'));
 const T = JSON.parse(fs.readFileSync('out/build/target.json', 'utf8'));
@@ -185,6 +185,25 @@ Write the map for THIS business.`;
       let applied = null;
       try { applied = applyMap(H, T, M); } catch (e) { problems.unshift(e.message); }
       const bigUnused = applied ? applied.unused.filter(u => u.words >= 25) : [];
+      if (applied) {
+        // Their photos are the point of the site: under half of the real ones used means sections were missed.
+        const real = H.images.filter(i => !(M.decorative || []).includes(i.id) && !roles.logos.includes(i.id)).length;
+        const shown = applied.usedPhotos - (applied.site.clients?.logos.length || 0);
+        if (real >= 8 && shown < real * 0.5) {
+          const groups = H.pages.flatMap(p => p.blocks.map((b, i) => (b.t === 'img' && b.ids.length >= 3 ? `["${p.path}", ${i}] (${b.ids.length} photos)` : null))).filter(Boolean);
+          problems.push(`only ${shown} of their ${real} project photos are used: put their photo groups into gallery.groups / servicePages / featured: ${groups.slice(0, 12).join(', ')}`);
+        }
+        const addrPtr = M.business?.address;
+        if (Array.isArray(addrPtr)) {
+          const b = H.pages.find(p => p.path === addrPtr[0])?.blocks[addrPtr[1]];
+          const text = b ? (b.t === 'list' ? b.items[addrPtr[2]] || '' : b.text || '') : '';
+          if (!looksLikeAddress(text)) problems.push(`business.address points to "${String(text).slice(0, 40)}", which is not an address: point to their street address block, or leave business.address out`);
+        }
+        // Their about text cut short: the intro/about should carry their full paragraphs.
+        const aboutWords = (applied.site.aboutPage?.intro || applied.site.intro?.paragraphs || []).join(' ').split(/\s+/).length;
+        const longest = Math.max(0, ...H.pages.flatMap(p => p.blocks.filter(b => b.t === 'p').map(b => b.text.split(/\s+/).length)));
+        if (longest >= 60 && aboutWords < 40) problems.push(`the about text has only ${aboutWords} words while their site has paragraphs of ${longest} words: point intro.paragraphs / aboutPage.intro to their full about paragraphs`);
+      }
       // An empty section usually means a wrong pointer: the first two rounds ask the model to fix or remove it.
       if (applied && round <= 2) for (const d of applied.dropped) problems.push(`section ${d}: point to the right blocks, or leave the section out`);
       r.problems = problems; r.unused = applied?.unused.length ?? null; r.bigUnused = bigUnused.length; r.dropped = applied?.dropped || [];
