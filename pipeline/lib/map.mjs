@@ -124,8 +124,37 @@ export function applyMap(H, T, M) {
     footer: { about: tx(M.footer?.about) || '', services: (M.footer?.services || []).map(s => title(tx(s))) },
     images: [],
   };
+  // Empty or incomplete sections are dropped (the kit's schema rejects them, and an empty block looks broken).
+  // Each drop is reported, so a model's wrong pointer shows up in the run's Issue instead of failing the build.
+  const dropped = [];
+  const keepIf = (key, okay, why) => { if (site[key] && !okay(site[key])) { dropped.push(`${key}: ${why}`); delete site[key]; } };
+  const filled = s => typeof s === 'string' && s.trim().length > 0;
+  if (site.highlights) site.highlights.items = site.highlights.items.filter(i => filled(i.title));
+  if (site.stats) site.stats.items = site.stats.items.filter(i => filled(i.value) && filled(i.label));
+  if (site.testimonials) site.testimonials.items = site.testimonials.items.filter(i => filled(i.quote) && filled(i.name));
+  if (site.aboutPage) site.aboutPage.sections = site.aboutPage.sections.filter(s => filled(s.heading) && s.paragraphs.length);
+  if (site.aboutPage && !site.aboutPage.intro.length && site.aboutPage.sections.length) site.aboutPage.intro = site.aboutPage.sections.shift().paragraphs;
+  if (site.products) site.products.groups = site.products.groups.filter(g => filled(g.title) && (g.paragraphs.length || g.images.length));
+  if (site.blog) site.blog.posts = site.blog.posts.filter(p => filled(p.title) && filled(p.text));
+  if (site.process) site.process.steps = site.process.steps.filter(s => filled(s.title) && filled(s.text));
+  if (site.team) site.team.members = site.team.members.filter(m => filled(m.name) && m.paragraphs.length);
+  if (site.news) site.news.items = site.news.items.filter(n => filled(n.title));
+  keepIf('intro', s => filled(s.heading) && s.paragraphs.length, 'no heading or paragraphs');
+  keepIf('highlights', s => filled(s.heading) && s.items.length, 'no items');
+  keepIf('featured', s => s.images.length >= 3, 'fewer than 3 photos');
+  keepIf('stats', s => s.items.length, 'no numbers');
+  keepIf('testimonials', s => filled(s.heading) && s.items.length, 'no reviews');
+  keepIf('aboutPage', s => s.intro.length, 'no text');
+  keepIf('products', s => s.groups.length, 'no groups');
+  keepIf('careers', s => s.sections.length, 'no sections with text');
+  keepIf('gallery', s => s.groups.length, 'no photos');
+  keepIf('blog', s => s.posts.length, 'no posts');
+  keepIf('process', s => s.steps.length >= 2, 'fewer than 2 steps');
+  keepIf('clients', s => s.names.length || s.logos.length, 'no names or logos');
+  keepIf('team', s => s.members.length, 'no members');
+  keepIf('news', s => s.items.length, 'no items');
+  keepIf('contact', s => filled(s.heading), 'no heading');
   for (const k of Object.keys(site)) if (site[k] === undefined) delete site[k];
-  if (site.gallery && !site.gallery.groups.length) delete site.gallery;
 
   // Only photos the site shows; alt text says what each one is.
   const bare = site.business.name.replace(/[™®]/g, '').trim(), where = new Map();
@@ -150,5 +179,5 @@ export function applyMap(H, T, M) {
     unused.push({ ptr: [p.path, i], t: b.t, words, text: t.slice(0, 140) });
   });
   const usedPhotos = used.size, allPhotos = H.images.length;
-  return { site, unused, usedPhotos, allPhotos };
+  return { site, unused, usedPhotos, allPhotos, dropped };
 }

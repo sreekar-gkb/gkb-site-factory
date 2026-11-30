@@ -90,7 +90,7 @@ if (verify?.results) lines.push('\n### Checks\n' + verify.results.map(r => `- ${
 if (review) lines.push(`\n### Design review (${review.model || 'no model'}): ${review.verdict}\n${review.summary || review.reason || ''}` +
   (review.pages || []).map(p => `\n- ${p.page}: ${p.verdict}${(p.missing || []).length ? `; missing: ${p.missing.join('; ')}` : ''}${(p.broken || []).length ? `; broken: ${p.broken.join('; ')}` : ''}`).join(''));
 if (spec) lines.push(`\n### Design\nAccent ${spec.palette.accent} on ${spec.ground} ground, ${spec.fonts.display} + ${spec.fonts.body}, ${spec.home} home. ${spec.note || ''}`);
-if (cai?.result) lines.push(`\n### Content\n${cai.result.photos} photos used; sections: ${cai.result.sections.join(', ')}; photo roles by ${cai.photos?.source}; map rounds: ${cai.rounds.length}`);
+if (cai?.result) lines.push(`\n### Content\n${cai.result.photos} photos used; sections: ${cai.result.sections.join(', ')}; photo roles by ${cai.photos?.source}; map rounds: ${cai.rounds.length}${cai.result.dropped?.length ? `\nDropped as empty: ${cai.result.dropped.join('; ')}` : ''}`);
 if (usage) lines.push(`\n### Models\n${usage.requests} requests: ${Object.entries(usage.by_model || {}).map(([m, n]) => `${m} x${n}`).join(', ')}${usage.rate_limited ? `; rate-limited ${usage.rate_limited}x` : ''}`);
 if (fs.existsSync('out/build/email.md')) lines.push('\n### Email draft (NOT sent: approve and send it yourself)\n' + fs.readFileSync('out/build/email.md', 'utf8'));
 lines.push('\nScreenshots (before/after) are in this run\'s artifact "site-<run>".');

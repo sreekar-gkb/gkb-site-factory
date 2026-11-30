@@ -37,7 +37,7 @@ export const SiteSchema = z.object({
   // How the business works, step by step (their "Our Process" page).
   process: z.object({ heading: t, intro: z.string().default(''), steps: z.array(z.object({ title: t, text: t })).min(2) }).optional(),
   // Who they have worked for: names as published, plus client logos if their site shows them.
-  clients: z.object({ heading: t, intro: z.string().default(''), names: z.array(t).min(1), logos: z.array(id).default([]) }).optional(),
+  clients: z.object({ heading: t, intro: z.string().default(''), names: z.array(t).default([]), logos: z.array(id).default([]) }).refine(c => c.names.length || c.logos.length, 'clients needs names or logos').optional(),
   team: z.object({ heading: t, members: z.array(z.object({ name: t, role: z.string().default(''), paragraphs: z.array(t).min(1), image: id.optional() })).min(1) }).optional(),
   news: z.object({ heading: t, items: z.array(z.object({ title: t, image: id })).min(1) }).optional(),
   // Their own YouTube video (id from the embed URL), shown as a click-to-play still.

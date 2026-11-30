@@ -44,7 +44,7 @@ const isYear = (v: string) => /^(19|20)[0-9][0-9]$/.test(v);
     </div>
   </section>
 
-  {clients && (
+  {clients && clients.names.length > 0 && (
     <section class="mq on-paper" aria-label={clients.heading}>
       <p class="mq__label">{clients.heading}</p>
       <div class="mq__viewport">

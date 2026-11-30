@@ -8,14 +8,14 @@ import { site, pageImage, label } from '../lib/site';
 if (!site.clients) return Astro.redirect('/');
 const c = site.clients!;
 ---
-<Base title={label('clients', 'Clients')} description={`${c.names.length} clients including ${c.names.slice(0, 6).join(', ')}.`}>
+<Base title={label('clients', 'Clients')} description={c.names.length ? `${c.names.length} clients including ${c.names.slice(0, 6).join(', ')}.` : `Clients of ${c.heading}.`}>
   <PageHero title={c.heading} image={pageImage('clients')} crumb={label('clients', 'Clients')} />
   {c.logos.length > 0 && (
     <section class="section--tight on-paper">
       <ul class="wrap cl__logos" data-reveal="stagger">{c.logos.map(id => <li><Img id={id} sizes="200px" /></li>)}</ul>
     </section>
   )}
-  <section class="section">
+  {c.names.length > 0 && <section class="section">
     <div class="wrap">
       <div class="head head--split">
         <div><span class="eyebrow">{c.names.length} {label('clients', 'Clients').toLowerCase()}</span><h2 data-reveal>{c.heading}</h2></div>
@@ -25,7 +25,7 @@ const c = site.clients!;
         {c.names.map((n, i) => <li><span>{String(i + 1).padStart(2, '0')}</span>{n}</li>)}
       </ol>
     </div>
-  </section>
+  </section>}
   <Consult />
 </Base>
 <style>

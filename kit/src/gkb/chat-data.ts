@@ -61,7 +61,8 @@ const intents: Intent[] = [
     reply: `${site.process.heading}: ${site.process.steps.map((s, i) => `${i + 1}. ${s.title}`).join(', ')}.`,
     links: page('/process', label('process', 'Our Process')), chips: ['Book a visit', 'See projects'] }] : []),
   ...(site.clients ? [{ keys: ['client', 'clients', 'customers', 'worked with', 'companies', 'who have you'],
-    reply: `${name} lists ${site.clients.names.length} clients, including ${site.clients.names.slice(0, 8).join(', ')}.`,
+    reply: site.clients.names.length ? `${name} lists ${site.clients.names.length} clients, including ${site.clients.names.slice(0, 8).join(', ')}.`
+      : `${name} shows ${site.clients.logos.length} client logos on its website.`,
     links: page('/clients', label('clients', 'Clients')), chips: ['See projects', 'What do you do?'] }] : []),
   ...(site.team ? [{ keys: ['team', 'founder', 'owner', 'architect', 'engineer', 'people', 'staff'],
     reply: site.team.members.map(m => `${m.name}${m.role ? ` (${m.role})` : ''}`).join(', ') + '.',

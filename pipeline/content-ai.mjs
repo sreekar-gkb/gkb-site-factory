@@ -172,7 +172,9 @@ Write the map for THIS business.`;
       let applied = null;
       try { applied = applyMap(H, T, M); } catch (e) { problems.unshift(e.message); }
       const bigUnused = applied ? applied.unused.filter(u => u.words >= 25) : [];
-      r.problems = problems; r.unused = applied?.unused.length ?? null; r.bigUnused = bigUnused.length;
+      // An empty section usually means a wrong pointer: the first two rounds ask the model to fix or remove it.
+      if (applied && round <= 2) for (const d of applied.dropped) problems.push(`section ${d}: point to the right blocks, or leave the section out`);
+      r.problems = problems; r.unused = applied?.unused.length ?? null; r.bigUnused = bigUnused.length; r.dropped = applied?.dropped || [];
       if (applied && !problems.length) {
         best = { M, applied };
         if (!bigUnused.length || round >= 3) { log.rounds.push(r); save(); return best; }
@@ -199,6 +201,6 @@ console.log(`Photo roles (${roles.source}): hero ${roles.hero}, ${roles.featured
 const { M, applied } = await writeMap(roles);
 fs.writeFileSync('out/build/map.json', JSON.stringify(M, null, 1));
 fs.writeFileSync('out/build/content.json', JSON.stringify(applied.site, null, 1));
-log.result = { photos: `${applied.usedPhotos}/${applied.allPhotos}`, sections: Object.keys(applied.site).filter(k => !['business', 'logo', 'images', 'labels', 'footer'].includes(k)), unused: applied.unused.length };
+log.result = { dropped: applied.dropped, photos: `${applied.usedPhotos}/${applied.allPhotos}`, sections: Object.keys(applied.site).filter(k => !['business', 'logo', 'images', 'labels', 'footer'].includes(k)), unused: applied.unused.length };
 save();
 console.log(`Content map OK: ${applied.usedPhotos}/${applied.allPhotos} photos, sections ${log.result.sections.join(', ')}; ${applied.unused.length} longer text blocks left out`);
