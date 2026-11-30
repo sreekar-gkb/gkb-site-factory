@@ -1,5 +1,5 @@
 {
- "started": "2026-11-30T08:42:26.098Z",
+ "started": "2026-11-30T09:52:59.731Z",
  "steps": [
   {
    "name": "Pick the next business",
@@ -10,8 +10,8 @@
   {
    "name": "Harvest their website (slow, polite)",
    "ok": true,
-   "seconds": 210,
-   "exit": 0
+   "seconds": 0,
+   "reused": true
   },
   {
    "name": "Screenshot their current site",
@@ -21,42 +21,12 @@
   },
   {
    "name": "AI content map",
-   "ok": true,
-   "seconds": 513,
-   "exit": 0
-  },
-  {
-   "name": "AI design spec",
-   "ok": true,
-   "seconds": 5,
-   "exit": 0
-  },
-  {
-   "name": "Build the site",
-   "ok": true,
-   "seconds": 15,
-   "exit": 0
-  },
-  {
-   "name": "Verify (16 checks)",
-   "ok": true,
-   "seconds": 108,
-   "exit": 0
-  },
-  {
-   "name": "Side-by-side comparison",
-   "ok": true,
-   "seconds": 50,
-   "exit": 0
-  },
-  {
-   "name": "AI design review",
-   "ok": true,
-   "seconds": 14,
-   "exit": 0
+   "ok": false,
+   "seconds": 63,
+   "exit": 1
   }
  ],
- "resumedFrom": "review",
+ "resumedFrom": "content",
  "target": {
   "slug": "209-green-oak-interio",
   "name": "Green Oak Interio",
@@ -72,6 +42,6 @@
   }
  },
  "outcome": "failed",
- "why": "design review says hold: The concept looks far more premium and the service grid, brand strip and contact styling are a clear step up from the current site. Before it goes to the client we need to fix the contact page, where the address block wrongly reads 'Give Us A Call', and restore the full About Us copy that has been cut to one line.",
- "finished": "2026-11-30T08:57:40.510Z"
+ "why": "AI content map failed (exit 1)",
+ "finished": "2026-11-30T09:54:02.883Z"
 }

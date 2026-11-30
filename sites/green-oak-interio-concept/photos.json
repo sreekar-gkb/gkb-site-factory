@@ -1,24 +1,28 @@
 {
- "source": "size rules (no vision model)",
+ "source": "google/gemma-4-31b-it:free",
  "hero": "m054",
- "intro": "m001",
+ "intro": "m020",
  "featured": [
-  "m002",
+  "m001",
   "m003",
-  "m004",
-  "m019",
-  "m020",
-  "m032",
+  "m022",
   "m033",
-  "m034"
+  "m046",
+  "m048",
+  "m052",
+  "m058"
  ],
  "logos": [
   "m006",
   "m007",
   "m008",
+  "m009",
+  "m010",
   "m011",
+  "m012",
   "m013"
  ],
  "people": [],
- "decorative": []
+ "decorative": [],
+ "notes": "Photos are generally sharp and high-resolution, showcasing a professional range of interior projects."
 }

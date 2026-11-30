@@ -1,27 +1,31 @@
 {
  "photos": {
-  "source": "size rules (no vision model)",
+  "source": "google/gemma-4-31b-it:free",
   "hero": "m054",
-  "intro": "m001",
+  "intro": "m020",
   "featured": [
-   "m002",
+   "m001",
    "m003",
-   "m004",
-   "m019",
-   "m020",
-   "m032",
+   "m022",
    "m033",
-   "m034"
+   "m046",
+   "m048",
+   "m052",
+   "m058"
   ],
   "logos": [
    "m006",
    "m007",
    "m008",
+   "m009",
+   "m010",
    "m011",
+   "m012",
    "m013"
   ],
   "people": [],
-  "decorative": []
+  "decorative": [],
+  "notes": "Photos are generally sharp and high-resolution, showcasing a professional range of interior projects."
  },
  "rounds": [
   {
@@ -38,43 +42,31 @@
    "round": 2,
    "model": "qwen/qwen3.8-27b",
    "problems": [
-    "section hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\": point to the right blocks, or leave the section out",
-    "section careers: no sections with text: point to the right blocks, or leave the section out"
+    "[\"/\",0] is a list: add an item index"
    ],
-   "unused": 0,
+   "unused": null,
    "bigUnused": 0,
-   "dropped": [
-    "hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\"",
-    "careers: no sections with text"
-   ]
+   "dropped": []
   },
   {
    "round": 3,
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "problems": [
+    "[\"/portfolio\",0] is a list: add an item index"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 4,
    "model": "openai/gpt-oss-120b",
-   "problems": [],
-   "unused": 1,
-   "bigUnused": 1,
-   "dropped": [
-    "hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\"",
-    "careers: no sections with text"
-   ]
+   "problems": [
+    "unknown photo \"/portfolio,3\""
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
   }
- ],
- "result": {
-  "dropped": [
-   "hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\"",
-   "careers: no sections with text"
-  ],
-  "photos": "18/61",
-  "sections": [
-   "hero",
-   "intro",
-   "services",
-   "highlights",
-   "featured",
-   "clients",
-   "contact"
-  ],
-  "unused": 1
- }
+ ]
 }
