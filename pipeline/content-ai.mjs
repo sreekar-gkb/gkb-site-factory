@@ -183,7 +183,7 @@ Write the map for THIS business.`;
       M.decorative = [...new Set([...(M.decorative || []), ...roles.decorative])].filter(id => id !== M.hero?.image);
       const problems = lint(M, roles);
       let applied = null;
-      try { applied = applyMap(H, T, M); } catch (e) { problems.unshift(e.message); }
+      try { applied = applyMap(H, T, M); } catch (e) { problems.unshift(...e.message.split(' | ')); }
       const bigUnused = applied ? applied.unused.filter(u => u.words >= 25) : [];
       if (applied) {
         // Their photos are the point of the site: under half of the real ones used means sections were missed.

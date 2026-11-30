@@ -23,8 +23,40 @@ export function blocksText(H, { maxText = Infinity } = {}) {
 /** An address has a number (plot, PIN code) or several comma-separated parts, and is not a call to action. */
 export const looksLikeAddress = a => !!a && a.length >= 15 && (/\d/.test(a) || (a.match(/,/g) || []).length >= 2) && !/^(call|give us|contact|get in touch|reach us|write to us)/i.test(a.trim());
 
-export function applyMap(H, T, M) {
+/** Repairs format slips free models often make, so only real content mistakes go back to them:
+ *  "/page,3" written as text -> ["/page", 3]; services.items given as one list pointer -> one item per list entry;
+ *  items given as bare pointers -> { title: pointer }. */
+export function normalizeMap(H, M0) {
+  const M = JSON.parse(JSON.stringify(M0));
+  const PTR = /^\s*(\/[^,\s]*)\s*,\s*(\d+)\s*(?:,\s*(\d+)\s*)?$/;
+  const walk = v => {
+    if (typeof v === 'string') { const m = v.match(PTR); return m ? [m[1], +m[2], ...(m[3] != null ? [+m[3]] : [])] : v; }
+    if (Array.isArray(v)) return v.map(walk);
+    if (v && typeof v === 'object') { for (const k of Object.keys(v)) v[k] = walk(v[k]); }
+    return v;
+  };
+  walk(M);
+  const isPtr = x => Array.isArray(x) && typeof x[0] === 'string' && Number.isInteger(x[1]);
+  const listAt = p => { const b = H.pages.find(x => x.path === p[0])?.blocks[p[1]]; return b?.t === 'list' ? b : null; };
+  for (const key of ['services', 'highlights']) {
+    const sec = M[key];
+    if (!sec) continue;
+    if (isPtr(sec.items) && listAt(sec.items)) sec.items = listAt(sec.items).items.map((_, k) => ({ title: [sec.items[0], sec.items[1], k] }));
+    if (Array.isArray(sec.items)) sec.items = sec.items.flatMap(it => {
+      if (isPtr(it)) { const l = it.length === 2 && listAt(it); return l ? l.items.map((_, k) => ({ title: [it[0], it[1], k] })) : [{ title: it }]; }
+      if (it && isPtr(it.title) && it.title.length === 2 && listAt(it.title)) { const l = listAt(it.title); return l.items.map((_, k) => ({ ...it, title: [it.title[0], it.title[1], k] })); }
+      return [it];
+    });
+  }
+  return M;
+}
+
+export function applyMap(H, T, M0) {
+  const M = normalizeMap(H, M0);
   const touched = new Set();
+  // Every problem is collected and reported together, so a model can fix all of them in one round.
+  const errors = [];
+  const must = (key, f, fallback) => { try { return f(); } catch (e) { errors.push(`${key}: ${e.message}`); return fallback; } };
   const page = path => { const p = H.pages.find(x => x.path === path); if (!p) throw new Error(`no harvested page "${path}" (pages: ${H.pages.map(x => x.path).join(', ')})`); return p; };
   const block = (path, i) => { const b = page(path).blocks[i]; if (!b) throw new Error(`no block ${path}#${i} (that page has ${page(path).blocks.length} blocks)`); touched.add(`${path}#${i}`); return b; };
   const fix = s => s.replace(/^[»›>\s]+/, '').replace(/\s*\.{2,}$/, '').replace(/([a-z])\.([A-Z])/g, '$1. $2').replace(/\s+/g, ' ').trim();
@@ -61,13 +93,14 @@ export function applyMap(H, T, M) {
     : s;
   const fmtPhone = p => { const d = p.replace(/\D/g, '').replace(/^0/, ''); const m = d.match(/^(?:91)?([6-9]\d{4})(\d{5})$/); return m ? `+91 ${m[1]} ${m[2]}` : p.trim(); };
   const slugify = s => s.toLowerCase().replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-  const opt = (key, f) => (M[key] ? f(M[key]) : undefined);
+  const opt = (key, f) => { if (!M[key]) return undefined; try { return f(M[key]); } catch (e) { errors.push(`${key}: ${e.message}`); return undefined; } };
   const at = (base, x) => (Array.isArray(x) ? x : [base, x]); // old maps give bare block numbers on a fixed page
-  if (!M.hero?.heading || !M.hero?.image) throw new Error('hero.heading and hero.image are required');
-  if (!M.services?.items?.length) throw new Error('services.items is required (at least one service)');
+  if (!M.hero?.heading || !M.hero?.image) errors.push('hero: heading and image are required');
+  if (!M.services?.items?.length) errors.push('services: items is required (at least one service, e.g. {"title": ["/page", block, item]})');
+  const fallbackImg = H.images[0]?.id;
 
   const site = {
-    business: {
+    business: must('business', () => ({
       ...H.business, ...(M.business || {}),
       name: (M.business?.name ?? H.business.name).replace(/\s+/g, ' ').trim(),
       website: T.website.replace(/Default\/Pages\/default\.aspx$/i, ''),
@@ -76,12 +109,12 @@ export function applyMap(H, T, M) {
       emails: M.business?.emails ?? H.business.emails,
       address: (() => { const a = M.business?.address ? tx(M.business.address) : ''; return looksLikeAddress(a) ? a : H.business.address; })(),
       socials: Object.fromEntries(Object.entries(H.business.socials).filter(([, u]) => { try { return new URL(u).pathname.replace(/\/$/, '').length > 1; } catch { return false; } })),
-      description: tx(M.description ?? M.hero.sub),
-    },
+      description: tx(M.description ?? M.hero?.sub),
+    }), { ...H.business }),
     logo: H.logo,
-    hero: { heading: tx(M.hero.heading), sub: tx(M.hero.sub), image: ok(M.hero.image), ctas: M.hero.ctas || [] },
+    hero: must('hero', () => ({ heading: tx(M.hero.heading), sub: tx(M.hero.sub), image: ok(M.hero.image), ctas: M.hero.ctas || [] }), { heading: H.business.name, sub: '', image: fallbackImg, ctas: [] }),
     intro: opt('intro', m => ({ eyebrow: m.eyebrow || 'About', heading: title(tx(m.heading)), paragraphs: paras(m.paragraphs), image: ok(m.image), link: m.link || '' })),
-    services: { heading: title(tx(M.services.heading)) || 'Services', items: M.services.items.map(s => ({ title: title(tx(s.title)), text: tx(s.text), image: s.image ? ok(s.image) : undefined, icon: s.icon })) },
+    services: must('services', () => ({ heading: title(tx(M.services.heading)) || 'Services', items: M.services.items.map(s => ({ title: title(tx(s.title)), text: tx(s.text), image: s.image ? ok(s.image) : undefined, icon: s.icon })) }), { heading: 'Services', items: [] }),
     highlights: opt('highlights', m => ({ heading: title(tx(m.heading)), items: m.items.map(h => ({ title: title(tx(h.title)), text: tx(h.text), icon: h.icon })) })),
     featured: opt('featured', m => ({ heading: title(tx(m.heading)) || 'Projects', images: photos(m.images) })),
     stats: opt('stats', m => ({ image: m.image ? ok(m.image) : undefined, items: m.items.map(([value, label]) => ({ value: String(value), label: tx(label) })) })),
@@ -178,6 +211,7 @@ export function applyMap(H, T, M) {
   keepIf('team', s => s.members.length, 'no members');
   keepIf('news', s => s.items.length, 'no items');
   keepIf('contact', s => filled(s.heading), 'no heading');
+  if (errors.length) throw new Error(errors.join(' | '));
   for (const k of Object.keys(site)) if (site[k] === undefined) delete site[k];
 
   // Only photos the site shows; alt text says what each one is.
