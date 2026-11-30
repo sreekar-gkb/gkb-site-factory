@@ -1,18 +1,18 @@
 {
  "passed": false,
- "at": "2026-11-30T06:56:48.695Z",
+ "at": "2026-11-30T07:27:04.610Z",
  "lighthouse": {
-  "perf": 87,
+  "perf": 90,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 3.4,
-  "cls": 0.008,
-  "tbt_ms": 22,
-  "weight_kb": 449
+  "lcp_s": 3.1,
+  "cls": 0.009,
+  "tbt_ms": 46,
+  "weight_kb": 397
  },
  "results": [
   {
-   "check": "all 6 pages load",
+   "check": "all 12 pages load",
    "pass": true,
    "details": ""
   },
@@ -22,14 +22,14 @@
    "details": ""
   },
   {
-   "check": "all 57 photos appear and load",
+   "check": "all 56 photos appear and load",
    "pass": true,
    "details": "missing 0 ; broken 0 "
   },
   {
-   "check": "all 47 text blocks and contact facts present",
-   "pass": false,
-   "details": "\"greenoakinterio@gmail.com\""
+   "check": "all 41 text blocks and contact facts present",
+   "pass": true,
+   "details": ""
   },
   {
    "check": "no broken internal links",
@@ -53,8 +53,8 @@
   },
   {
    "check": "accessibility: no serious/critical axe issues",
-   "pass": true,
-   "details": ""
+   "pass": false,
+   "details": "/about html-has-lang (1): html; /about meta-refresh (1): meta[http-equiv=\"refresh\"]"
   },
   {
    "check": "demo chat assistant opens and answers from site facts",
@@ -63,18 +63,18 @@
   },
   {
    "check": "page transition (nav click) works",
-   "pass": true,
-   "details": "ok"
+   "pass": false,
+   "details": "url http://127.0.0.1:41407/"
   },
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 1.97 s, 385 KB loaded before scrolling (153 KB JS)"
+   "details": "LCP 1.75 s, 338 KB loaded before scrolling (153 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
    "pass": true,
-   "details": "827 chars"
+   "details": "773 chars"
   },
   {
    "check": "no console or network errors",
@@ -84,12 +84,12 @@
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "294 frames, 95th percentile 16.7 ms, 0 over 50 ms"
+   "details": "323 frames, 95th percentile 16.7 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":87,\"a11y\":100,\"bp\":100,\"lcp_s\":3.4,\"cls\":0.008,\"tbt_ms\":22,\"weight_kb\":449}"
+   "details": "{\"perf\":90,\"a11y\":100,\"bp\":100,\"lcp_s\":3.1,\"cls\":0.009,\"tbt_ms\":46,\"weight_kb\":397}"
   }
  ]
 }

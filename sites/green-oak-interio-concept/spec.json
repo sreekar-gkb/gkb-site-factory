@@ -1,23 +1,23 @@
 {
  "palette": {
-  "bg": "#0f1713",
-  "surface": "#16221c",
-  "raised": "#1f2e26",
-  "ink": "#e9f2ed",
-  "muted": "#a1afa8",
-  "accent": "#4a9c2b",
-  "accentInk": "#0f1713",
-  "accentText": "#50a82e",
-  "paper": "#f2f8f0",
-  "paperInk": "#141f1a",
-  "paperMuted": "#636f68",
-  "paperAccent": "#3b7c22"
+  "bg": "#121314",
+  "surface": "#1b1d1d",
+  "raised": "#242728",
+  "ink": "#e9eff2",
+  "muted": "#a1abaf",
+  "accent": "#268065",
+  "accentInk": "#ffffff",
+  "accentText": "#30a07d",
+  "paper": "#f0f8f5",
+  "paperInk": "#171a1c",
+  "paperMuted": "#656d72",
+  "paperAccent": "#257c62"
  },
  "fonts": {
-  "display": "DM Serif Display",
-  "body": "DM Sans",
-  "css": "https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;600&display=swap",
-  "weight": 400
+  "display": "Rufina",
+  "body": "Figtree",
+  "css": "https://fonts.googleapis.com/css2?family=Rufina:wght@700&family=Figtree:wght@400;600&display=swap",
+  "weight": 700
  },
  "motion": "calm",
  "radius": "soft",
@@ -25,18 +25,18 @@
  "pageImages": {
   "about": "m014",
   "products": "m022",
-  "services": "m027",
-  "process": "m039",
-  "careers": "m049",
-  "gallery": "m053",
-  "clients": "m021",
-  "team": "m043",
-  "news": "m054",
-  "blog": "m005",
-  "contact": "m019"
+  "services": "m032",
+  "process": "m040",
+  "careers": "m046",
+  "gallery": "m021",
+  "clients": "m055",
+  "team": "m053",
+  "news": "m019",
+  "blog": "m020",
+  "contact": "m033"
  },
- "fontPair": "dmserif-dmsans",
- "ground": "green",
- "brandAccent": "#4a9c2b",
- "note": "A deeper green accent grounds the bright brand, paired with a warm residential font and soft UI to convey premium, calm interior design. (chosen by openai/gpt-oss-120b; brand colours #78d830, #18c078, #90d818, #3fb58b)"
+ "fontPair": "rufina-figtree",
+ "ground": "charcoal",
+ "brandAccent": "#2a8c6e",
+ "note": "A deep teal accent against a charcoal ground with a warm residential font pair creates a premium, calm showcase layout that highlights Green Oak’s design expertise. (chosen by openai/gpt-oss-120b; brand colours #78d830, #18c078, #90d818, #3fb58b)"
 }

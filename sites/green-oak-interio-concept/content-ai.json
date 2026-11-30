@@ -1,17 +1,17 @@
 {
  "photos": {
   "source": "particle-ai/particle-1:free",
-  "hero": "m034",
-  "intro": "m054",
+  "hero": "m054",
+  "intro": "m033",
   "featured": [
    "m014",
    "m022",
-   "m027",
-   "m039",
-   "m049",
-   "m053",
+   "m032",
+   "m040",
+   "m046",
    "m021",
-   "m043"
+   "m055",
+   "m053"
   ],
   "logos": [
    "m006",
@@ -25,7 +25,7 @@
   ],
   "people": [],
   "decorative": [],
-  "notes": "Project photos are generally sharp and well-lit, though some thumbnails are small."
+  "notes": "Most project photos are sharp and well-lit, though several smaller thumbnails are lower resolution."
  },
  "rounds": [
   {
@@ -46,11 +46,13 @@
    "round": 2,
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
    "problems": [
-    "hero.heading and hero.image are required"
+    "section hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\": point to the right blocks, or leave the section out"
    ],
-   "unused": null,
+   "unused": 0,
    "bigUnused": 0,
-   "dropped": []
+   "dropped": [
+    "hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\""
+   ]
   },
   {
    "round": 3,
@@ -69,16 +71,15 @@
    "hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\"",
    "careers: no sections with text"
   ],
-  "photos": "57/61",
+  "photos": "56/61",
   "sections": [
    "hero",
    "intro",
    "services",
    "highlights",
    "featured",
-   "aboutPage",
+   "servicePages",
    "clients",
-   "gallery",
    "contact"
   ],
   "unused": 0
