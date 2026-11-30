@@ -1,5 +1,5 @@
 {
- "started": "2026-11-30T07:36:42.055Z",
+ "started": "2026-11-30T08:03:12.137Z",
  "steps": [
   {
    "name": "Pick the next business",
@@ -10,49 +10,49 @@
   {
    "name": "Harvest their website (slow, polite)",
    "ok": true,
-   "seconds": 137,
+   "seconds": 145,
    "exit": 0
   },
   {
    "name": "Screenshot their current site",
    "ok": true,
-   "seconds": 85,
+   "seconds": 87,
    "exit": 0
   },
   {
    "name": "AI content map",
    "ok": true,
-   "seconds": 264,
+   "seconds": 934,
    "exit": 0
   },
   {
    "name": "AI design spec",
    "ok": true,
-   "seconds": 2,
+   "seconds": 1,
    "exit": 0
   },
   {
    "name": "Build the site",
    "ok": true,
-   "seconds": 23,
+   "seconds": 14,
    "exit": 0
   },
   {
    "name": "Verify (15 checks)",
    "ok": true,
-   "seconds": 184,
+   "seconds": 119,
    "exit": 0
   },
   {
    "name": "Side-by-side comparison",
    "ok": true,
-   "seconds": 90,
+   "seconds": 63,
    "exit": 0
   },
   {
    "name": "AI design review",
    "ok": true,
-   "seconds": 71,
+   "seconds": 58,
    "exit": 0
   }
  ],
@@ -71,6 +71,6 @@
   }
  },
  "outcome": "failed",
- "why": "design review says hold: The concept is a clear upgrade: the dark, editorial layout, serif typography and teal accents feel far more premium than the current site, and the new Portfolio and Gallery grids plus category filters make the work much easier to browse. One fix before we show it: the home page portfolio grid has an empty black tile at the end of the last row that needs a photo or removal.",
- "finished": "2026-11-30T07:50:57.976Z"
+ "why": "design review says hold: The concept is a clear step up: the serif typography, deep green palette and structured portfolio grids make Green Oak look far more premium and easier to browse than the current site. Before we show it, we need to restore the client's brand/partner logo strip on the home page and tidy the floating helper pills that clip the image cards.",
+ "finished": "2026-11-30T08:26:53.340Z"
 }

@@ -1,30 +1,21 @@
 {
  "photos": {
-  "source": "particle-ai/particle-1:free",
+  "source": "size rules (no vision model)",
   "hero": "m054",
-  "intro": "m033",
+  "intro": "m001",
   "featured": [
-   "m014",
-   "m022",
-   "m036",
-   "m042",
-   "m046",
-   "m051",
-   "m058"
+   "m002",
+   "m003",
+   "m004",
+   "m019",
+   "m020",
+   "m032",
+   "m033",
+   "m034"
   ],
-  "logos": [
-   "m006",
-   "m007",
-   "m008",
-   "m009",
-   "m010",
-   "m011",
-   "m012",
-   "m013"
-  ],
+  "logos": [],
   "people": [],
-  "decorative": [],
-  "notes": "Most project photos are sharp and well-lit, though a few smaller thumbnails are lower resolution."
+  "decorative": []
  },
  "rounds": [
   {
@@ -32,31 +23,41 @@
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
    "problems": [
     "section hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\": point to the right blocks, or leave the section out",
-    "section careers: no sections with text: point to the right blocks, or leave the section out"
+    "section careers: no sections with text: point to the right blocks, or leave the section out",
+    "section clients: no names or logos: point to the right blocks, or leave the section out"
    ],
    "unused": 0,
    "bigUnused": 0,
    "dropped": [
     "hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\"",
-    "careers: no sections with text"
+    "careers: no sections with text",
+    "clients: no names or logos"
    ]
   },
   {
    "round": 2,
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
    "problems": [
-    "section hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\": point to the right blocks, or leave the section out",
-    "section careers: no sections with text: point to the right blocks, or leave the section out"
+    "section hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\": point to the right blocks, or leave the section out"
    ],
    "unused": 0,
    "bigUnused": 0,
    "dropped": [
-    "hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\"",
-    "careers: no sections with text"
+    "hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\""
    ]
   },
   {
    "round": 3,
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "problems": [
+    "hero.heading and hero.image are required"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 4,
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
    "problems": [],
    "unused": 0,
@@ -70,7 +71,7 @@
   "dropped": [
    "hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\""
   ],
-  "photos": "57/61",
+  "photos": "53/61",
   "sections": [
    "hero",
    "intro",
@@ -78,7 +79,6 @@
    "highlights",
    "featured",
    "aboutPage",
-   "clients",
    "gallery",
    "contact"
   ],

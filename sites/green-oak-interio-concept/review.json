@@ -3,38 +3,52 @@
   {
    "page": "home-desktop",
    "verdict": "better",
-   "missing": [],
+   "missing": [
+    "Brands logo strip (Gyproc, Saint-Gobain, REHAU, etc.) from the old home page",
+    "Hero scroll-down indicator / carousel dots"
+   ],
    "broken": [
-    "Portfolio gallery grid (part 3) has an empty black tile in the bottom-right cell where a photo should be"
+    "Floating 'Talk to our expert' pill slightly overlaps the About image card edge",
+    "Floating chat bubble sits over the portfolio grid imagery"
    ]
   },
   {
    "page": "home-phone",
    "verdict": "better",
-   "missing": [],
+   "missing": [
+    "Brands logo strip (Gyproc, Saint-Gobain, REHAU, etc.)",
+    "Portfolio category grid not visible in the mobile flow shown"
+   ],
    "broken": []
   },
   {
    "page": "about-desktop",
    "verdict": "better",
    "missing": [],
-   "broken": []
+   "broken": [
+    "Core values block is a very large dark card with a small amount of text, leaving a big empty area",
+    "'Talk to our expert' pill overlaps the left image card"
+   ]
   },
   {
    "page": "services-desktop",
    "verdict": "better",
    "missing": [],
-   "broken": []
+   "broken": [
+    "'Talk to our expert' pill overlaps the left edge of the first portfolio tile"
+   ]
   },
   {
    "page": "gallery-desktop",
    "verdict": "better",
-   "missing": [],
+   "missing": [
+    "Bedroom Designs section not visible in the concept screenshots shown (old page had the heading)"
+   ],
    "broken": []
   }
  ],
  "verdict": "hold",
- "summary": "The concept is a clear upgrade: the dark, editorial layout, serif typography and teal accents feel far more premium than the current site, and the new Portfolio and Gallery grids plus category filters make the work much easier to browse. One fix before we show it: the home page portfolio grid has an empty black tile at the end of the last row that needs a photo or removal.",
+ "summary": "The concept is a clear step up: the serif typography, deep green palette and structured portfolio grids make Green Oak look far more premium and easier to browse than the current site. Before we show it, we need to restore the client's brand/partner logo strip on the home page and tidy the floating helper pills that clip the image cards.",
  "model": "particle-ai/particle-1:free",
  "images": 12
 }
