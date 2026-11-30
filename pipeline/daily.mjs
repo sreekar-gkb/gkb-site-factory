@@ -19,7 +19,11 @@ if (from && !STEPS.includes(from)) { console.error(`FROM_STEP must be one of ${S
 // Runs from before the resume feature kept no harvest: then the site is harvested again (about 2 minutes,
 // no model calls) and everything else of the earlier run (map, design, screenshots) is reused.
 const haveHarvest = fs.existsSync('out/build/site/site.json');
-const skip = key => from && STEPS.indexOf(key) < STEPS.indexOf(from) && !(key === 'harvest' && !haveHarvest);
+// A fresh harvest can number pages and blocks differently, so an earlier map and design no longer fit it:
+// then the content map and design are made again (a few model calls); the screenshots are still reused.
+const redo = new Set(haveHarvest ? [] : ['harvest', 'content', 'spec', 'verify', 'compare']);
+if (from && redo.size) console.log('No saved harvest: harvesting again and remaking the content map and design for it');
+const skip = key => from && STEPS.indexOf(key) < STEPS.indexOf(from) && !redo.has(key);
 const status = { started: new Date().toISOString(), steps: [], resumedFrom: from || undefined };
 if (!from) { fs.rmSync('out/build', { recursive: true, force: true }); fs.mkdirSync('out/build', { recursive: true }); }
 else {
