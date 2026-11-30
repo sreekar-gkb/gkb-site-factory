@@ -10,5 +10,11 @@
   "last": "2026-11-30",
   "lastOutcome": "live",
   "note": "reset 2026-11-30: earlier failures were pipeline bugs (fixed)"
+ },
+ "091-my-house-interiors--renova": {
+  "failed": 1,
+  "passed": 0,
+  "last": "2026-11-30",
+  "lastOutcome": "Harvest their website (slow, polite) failed (exit 1)"
  }
 }
