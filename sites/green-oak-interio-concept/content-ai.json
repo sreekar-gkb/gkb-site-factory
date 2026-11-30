@@ -6,12 +6,11 @@
   "featured": [
    "m014",
    "m022",
-   "m032",
-   "m040",
+   "m036",
+   "m042",
    "m046",
-   "m021",
-   "m055",
-   "m053"
+   "m051",
+   "m058"
   ],
   "logos": [
    "m006",
@@ -25,7 +24,7 @@
   ],
   "people": [],
   "decorative": [],
-  "notes": "Most project photos are sharp and well-lit, though several smaller thumbnails are lower resolution."
+  "notes": "Most project photos are sharp and well-lit, though a few smaller thumbnails are lower resolution."
  },
  "rounds": [
   {
@@ -46,12 +45,14 @@
    "round": 2,
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
    "problems": [
-    "section hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\": point to the right blocks, or leave the section out"
+    "section hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\": point to the right blocks, or leave the section out",
+    "section careers: no sections with text: point to the right blocks, or leave the section out"
    ],
    "unused": 0,
    "bigUnused": 0,
    "dropped": [
-    "hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\""
+    "hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\"",
+    "careers: no sections with text"
    ]
   },
   {
@@ -61,25 +62,24 @@
    "unused": 0,
    "bigUnused": 0,
    "dropped": [
-    "hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\"",
-    "careers: no sections with text"
+    "hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\""
    ]
   }
  ],
  "result": {
   "dropped": [
-   "hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\"",
-   "careers: no sections with text"
+   "hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\""
   ],
-  "photos": "56/61",
+  "photos": "57/61",
   "sections": [
    "hero",
    "intro",
    "services",
    "highlights",
    "featured",
-   "servicePages",
+   "aboutPage",
    "clients",
+   "gallery",
    "contact"
   ],
   "unused": 0

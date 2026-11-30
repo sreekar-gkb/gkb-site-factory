@@ -3,37 +3,27 @@
   {
    "page": "home-desktop",
    "verdict": "better",
-   "missing": [
-    "Brands logo strip (Gyproc, Saint-Gobain, Rehau, Greenply, etc.) is gone entirely",
-    "Original hero headline 'Welcome To Green Oak' replaced by a generic 'About Us' hero, losing the welcome message as the first thing a visitor reads"
-   ],
-   "broken": []
+   "missing": [],
+   "broken": [
+    "Portfolio gallery grid (part 3) has an empty black tile in the bottom-right cell where a photo should be"
+   ]
   },
   {
    "page": "home-phone",
    "verdict": "better",
-   "missing": [
-    "Brands logo strip not carried over to mobile",
-    "Hero welcome headline replaced by 'About Us'"
-   ],
+   "missing": [],
    "broken": []
   },
   {
    "page": "about-desktop",
-   "verdict": "similar",
-   "missing": [
-    "BEFORE capture for this page is blank, so no content could be verified as carried over"
-   ],
-   "broken": [
-    "Very large empty black block sits directly under the About Us block, leaving a dead half-page of nothing"
-   ]
+   "verdict": "better",
+   "missing": [],
+   "broken": []
   },
   {
    "page": "services-desktop",
    "verdict": "better",
-   "missing": [
-    "BEFORE capture for this page is blank, so no content could be verified as carried over"
-   ],
+   "missing": [],
    "broken": []
   },
   {
@@ -44,7 +34,7 @@
   }
  ],
  "verdict": "hold",
- "summary": "The concept is a clear step up in polish, typography and image presentation, and the gallery and services grids look genuinely premium. Before we show it, we need the client's brand logo strip restored on the home page and the large empty black gap on the About page filled or removed.",
+ "summary": "The concept is a clear upgrade: the dark, editorial layout, serif typography and teal accents feel far more premium than the current site, and the new Portfolio and Gallery grids plus category filters make the work much easier to browse. One fix before we show it: the home page portfolio grid has an empty black tile at the end of the last row that needs a photo or removal.",
  "model": "particle-ai/particle-1:free",
  "images": 12
 }
