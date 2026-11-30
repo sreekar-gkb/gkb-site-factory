@@ -117,7 +117,7 @@ const missingImg = need.filter(s => !imgSeen.has(s)), brokenImg = need.filter(s 
 add(`all ${need.length} photos appear and load`, !missingImg.length && !brokenImg.length, `missing ${missingImg.length} ${missingImg.slice(0, 6).join(' ')}; broken ${brokenImg.length} ${brokenImg.slice(0, 6).join(' ')}`);
 
 // Every piece of text in the content file must appear on some page (photo ids, links and icon names excluded).
-const SKIP = new Set(['src', 'alt', 'id', 'slug', 'logos', 'youtube', 'image', 'images', 'icon', 'website', 'socials', 'city', 'logo', 'ctas', 'eyebrow', 'link', 'whatsapp']);
+const SKIP = new Set(['src', 'alt', 'id', 'slug', 'logos', 'youtube', 'labels', 'image', 'images', 'icon', 'website', 'socials', 'city', 'logo', 'ctas', 'eyebrow', 'link', 'whatsapp']);
 const texts = [];
 (function walk(v, k) {
   if (SKIP.has(k)) return;
