@@ -1,17 +1,17 @@
 {
  "photos": {
-  "source": "particle-ai/particle-1:free",
+  "source": "gemini-3.7-flash",
   "hero": "m054",
-  "intro": "m033",
+  "intro": "m058",
   "featured": [
    "m001",
-   "m019",
-   "m023",
+   "m016",
+   "m025",
+   "m033",
+   "m036",
    "m039",
-   "m051",
-   "m053",
-   "m055",
-   "m057"
+   "m047",
+   "m052"
   ],
   "logos": [
    "m006",
@@ -25,29 +25,56 @@
   ],
   "people": [],
   "decorative": [],
-  "notes": "Photo quality is generally good, with sharp wide interior shots and a few smaller thumbnails."
+  "notes": "A collection of 3D design visualizations and completed interior projects covering residential and commercial spaces."
  },
  "rounds": [
   {
    "round": 1,
+   "model": "gemini-3.7-flash",
+   "problems": [
+    "section careers: no sections with text: point to the right blocks, or leave the section out"
+   ],
+   "unused": 0,
+   "bigUnused": 0,
+   "dropped": [
+    "careers: no sections with text"
+   ]
+  },
+  {
+   "round": 2,
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "problems": [
+    "section careers: no sections with text: point to the right blocks, or leave the section out"
+   ],
+   "unused": 0,
+   "bigUnused": 0,
+   "dropped": [
+    "careers: no sections with text"
+   ]
+  },
+  {
+   "round": 3,
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
    "problems": [],
    "unused": 0,
-   "bigUnused": 0
+   "bigUnused": 0,
+   "dropped": [
+    "careers: no sections with text"
+   ]
   }
  ],
  "result": {
+  "dropped": [
+   "careers: no sections with text"
+  ],
   "photos": "58/61",
   "sections": [
    "hero",
    "intro",
    "services",
-   "highlights",
    "featured",
-   "stats",
    "aboutPage",
    "clients",
-   "careers",
    "gallery",
    "contact"
   ],

@@ -1,17 +1,17 @@
 {
  "palette": {
-  "bg": "#0d1819",
-  "surface": "#142324",
-  "raised": "#1b3032",
-  "ink": "#e9f1f2",
-  "muted": "#a1aeaf",
-  "accent": "#288268",
+  "bg": "#121314",
+  "surface": "#1b1d1d",
+  "raised": "#242728",
+  "ink": "#e9eff2",
+  "muted": "#a1abaf",
+  "accent": "#288266",
   "accentInk": "#ffffff",
-  "accentText": "#34a987",
+  "accentText": "#31a17e",
   "paper": "#f0f8f5",
-  "paperInk": "#122021",
-  "paperMuted": "#636d6f",
-  "paperAccent": "#257a62"
+  "paperInk": "#171a1c",
+  "paperMuted": "#656d72",
+  "paperAccent": "#257a60"
  },
  "fonts": {
   "display": "DM Serif Display",
@@ -24,19 +24,19 @@
  "home": "showcase",
  "pageImages": {
   "about": "m001",
-  "products": "m019",
-  "services": "m023",
-  "process": "m039",
-  "careers": "m051",
-  "gallery": "m053",
-  "clients": "m055",
-  "team": "m057",
+  "products": "m016",
+  "services": "m025",
+  "process": "m033",
+  "careers": "m036",
+  "gallery": "m039",
+  "clients": "m047",
+  "team": "m052",
   "news": "m005",
-  "blog": "m020",
-  "contact": "m032"
+  "blog": "m019",
+  "contact": "m020"
  },
  "fontPair": "dmserif-dmsans",
- "ground": "teal",
- "brandAccent": "#2a8a6e",
- "note": "A deeper teal accent grounds the vibrant brand, paired with a warm residential font and a showcase hero to highlight bespoke, premium interiors. (chosen by openai/gpt-oss-120b; brand colours #78d830, #18c078, #90d818, #3fb58b)"
+ "ground": "charcoal",
+ "brandAccent": "#2a8a6c",
+ "note": "A calm, premium showcase with rich charcoal grounding highlights the brand’s fresh green accents and warm residential typography. (chosen by openai/gpt-oss-120b; brand colours #78d830, #18c078, #90d818, #3fb58b)"
 }

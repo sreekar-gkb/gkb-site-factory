@@ -1,9 +1,8 @@
 {
- "decorative": [],
  "business": {
   "phones": [
-   "+91 7095577770",
-   "+91 9848036236"
+   "7095577770",
+   "9848036236"
   ],
   "emails": [
    "greenoakinterio@gmail.com"
@@ -15,7 +14,8 @@
  },
  "description": [
   "/",
-  3
+  0,
+  0
  ],
  "hero": {
   "heading": [
@@ -23,21 +23,14 @@
    0,
    0
   ],
-  "sub": [
-   "/",
-   3
-  ],
   "image": "m054",
   "ctas": [
    "Call Now",
    "Give Us A Call"
   ]
  },
- "stats": {
-  "items": []
- },
  "intro": {
-  "eyebrow": "About",
+  "eyebrow": "About Us",
   "heading": [
    "/",
    2
@@ -48,8 +41,7 @@
     3
    ]
   ],
-  "image": "m033",
-  "link": "Read more"
+  "image": "m058"
  },
  "services": {
   "heading": [
@@ -63,28 +55,28 @@
      "/portfolio",
      2
     ],
-    "image": "m014"
+    "image": "m016"
    },
    {
     "title": [
      "/portfolio",
      4
     ],
-    "image": "m022"
+    "image": "m025"
    },
    {
     "title": [
      "/portfolio",
      6
     ],
-    "image": "m027"
+    "image": "m033"
    },
    {
     "title": [
      "/portfolio",
      8
     ],
-    "image": "m035"
+    "image": "m036"
    },
    {
     "title": [
@@ -112,25 +104,7 @@
      "/portfolio",
      16
     ],
-    "image": "m054"
-   }
-  ]
- },
- "highlights": {
-  "heading": [
-   "/",
-   5
-  ],
-  "items": [
-   {
-    "title": [
-     "/",
-     5
-    ],
-    "text": [
-     "/",
-     6
-    ]
+    "image": "m055"
    }
   ]
  },
@@ -142,13 +116,13 @@
   ],
   "images": [
    "m001",
-   "m019",
-   "m023",
+   "m016",
+   "m025",
+   "m033",
+   "m036",
    "m039",
-   "m051",
-   "m053",
-   "m055",
-   "m057"
+   "m047",
+   "m052"
   ]
  },
  "clients": {
@@ -156,7 +130,6 @@
    "/",
    7
   ],
-  "names": [],
   "logos": [
    "m006",
    "m007",
@@ -194,12 +167,8 @@
    }
   ],
   "images": [
-   "m005",
-   "m001"
+   "m005"
   ]
- },
- "careers": {
-  "page": "/careers"
  },
  "gallery": {
   "groups": [
@@ -301,6 +270,9 @@
    }
   ]
  },
+ "careers": {
+  "page": "/careers"
+ },
  "contact": {
   "heading": [
    "/contact",
@@ -308,16 +280,14 @@
   ],
   "intro": [
    "/contact",
-   3
+   8
   ]
  },
  "labels": {
   "about": "About Us",
-  "services": "Portfolio",
   "gallery": "Portfolio",
-  "clients": "Brands",
-  "contact": "Contact Us",
-  "careers": "Careers"
+  "careers": "Careers",
+  "contact": "Contact Us"
  },
  "footer": {
   "about": [
@@ -343,12 +313,13 @@
    ],
    [
     "/portfolio",
-    10
+    12
    ],
    [
     "/portfolio",
-    12
+    16
    ]
   ]
- }
+ },
+ "decorative": []
 }
