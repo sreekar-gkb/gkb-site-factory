@@ -33,7 +33,7 @@ export const SiteSchema = z.object({
   gallery: z.object({ groups: z.array(z.object({ title: t, images: z.array(id).min(1) })).min(1) }).optional(),
   blog: z.object({ intro: z.array(t).default([]), posts: z.array(z.object({ title: t, text: t, image: id.optional() })).min(1) }).optional(),
   // One page per service at /services/<slug>, each with the business's own text and photos.
-  servicePages: z.array(z.object({ slug: z.string().regex(/^[a-z0-9-]+$/), title: t, paragraphs: z.array(t).min(1), list: z.array(t).default([]), images: z.array(id).default([]) })).min(1).optional(),
+  servicePages: z.array(z.object({ slug: z.string().regex(/^[a-z0-9-]+$/), title: t, paragraphs: z.array(t).default([]), list: z.array(t).default([]), images: z.array(id).default([]) })).min(1).optional(),
   // How the business works, step by step (their "Our Process" page).
   process: z.object({ heading: t, intro: z.string().default(''), steps: z.array(z.object({ title: t, text: t })).min(2) }).optional(),
   // Who they have worked for: names as published, plus client logos if their site shows them.

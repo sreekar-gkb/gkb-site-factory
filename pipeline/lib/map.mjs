@@ -98,7 +98,7 @@ export function applyMap(H, T, M) {
       if (ps.length !== titles.length * d.perTab) throw new Error(`services: ${titles.length} tabs but ${ps.length} paragraphs`);
       return { intro: d.intro.map(tx), tabs: titles.map((t, k) => ({ title: t, paragraphs: ps.slice(k * d.perTab, (k + 1) * d.perTab), image: ok(d.images[k]) })) };
     }),
-    servicePages: opt('servicePages', list => list.map(s => { const t = title(tx(s.title)); const ps = paras(s.paragraphs); if (!ps.length) throw new Error(`servicePages "${t}": needs at least one paragraph`); return { slug: s.slug ?? slugify(t), title: t, paragraphs: ps, list: s.list ? items(s.list) : [], images: photos(s.images) }; })),
+    servicePages: opt('servicePages', list => list.map(s => { const t = title(tx(s.title)); const ps = paras(s.paragraphs); return { slug: s.slug ?? slugify(t), title: t, paragraphs: ps, list: s.list ? items(s.list) : [], images: photos(s.images) }; })),
     process: opt('process', m => ({ heading: title(tx(m.heading)) || 'Our Process', intro: tx(m.intro), steps: m.steps.map(([t, x]) => ({ title: title(tx(t)), text: tx(x) })) })),
     clients: opt('clients', m => ({ heading: title(tx(m.heading)) || 'Clients', intro: tx(m.intro), names: (m.names || []).flatMap(items), logos: photos(m.logos) })),
     team: opt('team', m => ({ heading: title(tx(m.heading)) || 'Our Team', members: m.members.map(p => ({ name: title(tx(p.name)), role: title(tx(p.role)), paragraphs: paras(p.paragraphs), image: p.image ? ok(p.image) : undefined })) })),
@@ -158,6 +158,8 @@ export function applyMap(H, T, M) {
   if (site.process) site.process.steps = site.process.steps.filter(s => filled(s.title) && filled(s.text));
   if (site.team) site.team.members = site.team.members.filter(m => filled(m.name) && m.paragraphs.length);
   if (site.news) site.news.items = site.news.items.filter(n => filled(n.title));
+  if (site.servicePages) site.servicePages = site.servicePages.filter(p => p.paragraphs.length || p.images.length);
+  keepIf('servicePages', s => s.length, 'no service has text or photos');
   keepIf('intro', s => filled(s.heading) && s.paragraphs.length, 'no heading or paragraphs');
   keepIf('highlights', s => filled(s.heading) && s.items.length, 'no items');
   keepIf('featured', s => s.images.length >= 3, 'fewer than 3 photos');

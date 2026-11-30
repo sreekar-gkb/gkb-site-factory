@@ -17,14 +17,14 @@ const s = all[i];
 const prev = all[(i - 1 + all.length) % all.length], next = all[(i + 1) % all.length];
 const [lead, ...rest] = s.paragraphs;
 ---
-<Base title={s.title} description={lead.slice(0, 160)}>
+<Base title={s.title} description={(lead || `${s.title} by ${site.business.name}: ${s.images.length} photos.`).slice(0, 160)}>
   <PageHero title={s.title} image={s.images[0] ?? pageImage('services')} crumb={`${label('services', 'Services')} / ${s.title}`} />
   <section class="section on-paper">
     <div class="wrap sd">
       <div>
         <span class="eyebrow">{label('services', 'Services')} {String(i + 1).padStart(2, '0')} / {String(all.length).padStart(2, '0')}</span>
         <h2 data-reveal>{s.title}</h2>
-        <p class="lead" data-reveal>{lead}</p>
+        {lead && <p class="lead" data-reveal>{lead}</p>}
         {rest.map(p => <p class="muted" data-reveal>{p}</p>)}
         {s.list.length > 0 && <ul class="sd__list" data-reveal="stagger">{s.list.map(x => <li>{x}</li>)}</ul>}
         <div class="btns sd__cta">
