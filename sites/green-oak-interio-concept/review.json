@@ -4,51 +4,55 @@
    "page": "home-desktop",
    "verdict": "better",
    "missing": [
-    "Brands logo strip (Gyproc, Saint-Gobain, REHAU, etc.) from the old home page",
-    "Hero scroll-down indicator / carousel dots"
+    "The full About Us body copy — the opening quote paragraph, the craftsmanship paragraph and the 'Despite its knowledge and experience…' paragraph are all cut down to a single sentence",
+    "The 'Brands' section heading (logos are kept, heading is dropped)"
    ],
    "broken": [
-    "Floating 'Talk to our expert' pill slightly overlaps the About image card edge",
-    "Floating chat bubble sits over the portfolio grid imagery"
+    "The 'Pooja Unit Designs' service tile image is washed out and near-invisible compared with the other tiles"
    ]
   },
   {
    "page": "home-phone",
    "verdict": "better",
    "missing": [
-    "Brands logo strip (Gyproc, Saint-Gobain, REHAU, etc.)",
-    "Portfolio category grid not visible in the mobile flow shown"
+    "The full About Us body copy (same reduction to one sentence as desktop)"
    ],
-   "broken": []
-  },
-  {
-   "page": "about-desktop",
-   "verdict": "better",
-   "missing": [],
    "broken": [
-    "Core values block is a very large dark card with a small amount of text, leaving a big empty area",
-    "'Talk to our expert' pill overlaps the left image card"
+    "A large empty dark band sits directly under the hero before the About Us block, leaving a dead stretch of screen on mobile"
    ]
   },
   {
    "page": "services-desktop",
    "verdict": "better",
    "missing": [],
-   "broken": [
-    "'Talk to our expert' pill overlaps the left edge of the first portfolio tile"
-   ]
+   "broken": []
   },
   {
-   "page": "gallery-desktop",
-   "verdict": "better",
+   "page": "contact-phone",
+   "verdict": "worse",
    "missing": [
-    "Bedroom Designs section not visible in the concept screenshots shown (old page had the heading)"
+    "The 'Last Name' form field",
+    "The 'Text With Us' label above the email address"
    ],
-   "broken": []
+   "broken": [
+    "The ADDRESS block displays the text 'Give Us A Call' instead of the street address — the address content is wrong",
+    "A large empty dark area sits below the contact form, and the footer content is not visible in the capture"
+   ]
   }
  ],
  "verdict": "hold",
- "summary": "The concept is a clear step up: the serif typography, deep green palette and structured portfolio grids make Green Oak look far more premium and easier to browse than the current site. Before we show it, we need to restore the client's brand/partner logo strip on the home page and tidy the floating helper pills that clip the image cards.",
+ "summary": "The concept looks far more premium and the service grid, brand strip and contact styling are a clear step up from the current site. Before it goes to the client we need to fix the contact page, where the address block wrongly reads 'Give Us A Call', and restore the full About Us copy that has been cut to one line.",
  "model": "particle-ai/particle-1:free",
- "images": 12
+ "images": 11,
+ "notes": [
+  "home-desktop missing: The full About Us body copy — the opening quote paragraph, the craftsmanship paragraph and the 'Despite its knowledge and experience…' paragraph are all cut down to a single sentence",
+  "home-desktop missing: The 'Brands' section heading (logos are kept, heading is dropped)",
+  "home-desktop: The 'Pooja Unit Designs' service tile image is washed out and near-invisible compared with the other tiles",
+  "home-phone missing: The full About Us body copy (same reduction to one sentence as desktop)",
+  "home-phone: A large empty dark band sits directly under the hero before the About Us block, leaving a dead stretch of screen on mobile",
+  "contact-phone missing: The 'Last Name' form field",
+  "contact-phone missing: The 'Text With Us' label above the email address",
+  "contact-phone: The ADDRESS block displays the text 'Give Us A Call' instead of the street address — the address content is wrong",
+  "contact-phone: A large empty dark area sits below the contact form, and the footer content is not visible in the capture"
+ ]
 }

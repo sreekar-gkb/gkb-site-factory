@@ -9,11 +9,11 @@
   "choice": {
    "accent": "#2a8f6e",
    "ground": "green",
-   "fontPair": "bodoni-figtree",
+   "fontPair": "dmserif-dmsans",
    "home": "showcase",
    "motion": "calm",
    "radius": "soft",
-   "why": "A deep green accent on a rich green ground with elegant Bodoni‑FigTree typography creates a calm, premium showcase for residential interiors.",
+   "why": "A deeper green accent grounds the bright brand, paired with warm residential fonts and a soft, calm showcase layout for premium interior appeal.",
    "model": "openai/gpt-oss-120b"
   },
   "problems": []
@@ -34,31 +34,31 @@
    "paperAccent": "#247b5f"
   },
   "fonts": {
-   "display": "Bodoni Moda",
-   "body": "Figtree",
-   "css": "https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@600&family=Figtree:wght@400;600&display=swap",
-   "weight": 600
+   "display": "DM Serif Display",
+   "body": "DM Sans",
+   "css": "https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;600&display=swap",
+   "weight": 400
   },
   "motion": "calm",
   "radius": "soft",
   "home": "showcase",
   "pageImages": {
-   "about": "m002",
-   "products": "m003",
-   "services": "m004",
-   "process": "m019",
-   "careers": "m020",
-   "gallery": "m032",
-   "clients": "m033",
-   "team": "m034",
-   "news": "m001",
+   "about": "m054",
+   "products": "m005",
+   "services": "m054",
+   "process": "m005",
+   "careers": "m054",
+   "gallery": "m005",
+   "clients": "m054",
+   "team": "m005",
+   "news": "m054",
    "blog": "m005",
-   "contact": "m051"
+   "contact": "m054"
   },
-  "fontPair": "bodoni-figtree",
+  "fontPair": "dmserif-dmsans",
   "ground": "green",
   "brandAccent": "#2a8f6e",
-  "note": "A deep green accent on a rich green ground with elegant Bodoni‑FigTree typography creates a calm, premium showcase for residential interiors. (chosen by openai/gpt-oss-120b; brand colours #78d830, #18c078, #90d818, #3fb58b)"
+  "note": "A deeper green accent grounds the bright brand, paired with warm residential fonts and a soft, calm showcase layout for premium interior appeal. (chosen by openai/gpt-oss-120b; brand colours #78d830, #18c078, #90d818, #3fb58b)"
  },
  "contrast": [
   {

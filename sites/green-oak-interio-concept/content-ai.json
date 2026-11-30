@@ -13,75 +13,68 @@
    "m033",
    "m034"
   ],
-  "logos": [],
+  "logos": [
+   "m006",
+   "m007",
+   "m008",
+   "m011",
+   "m013"
+  ],
   "people": [],
   "decorative": []
  },
  "rounds": [
   {
    "round": 1,
-   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "model": "openai/gpt-oss-120b",
    "problems": [
-    "section hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\": point to the right blocks, or leave the section out",
-    "section careers: no sections with text: point to the right blocks, or leave the section out",
-    "section clients: no names or logos: point to the right blocks, or leave the section out"
-   ],
-   "unused": 0,
-   "bigUnused": 0,
-   "dropped": [
-    "hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\"",
-    "careers: no sections with text",
-    "clients: no names or logos"
-   ]
-  },
-  {
-   "round": 2,
-   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "problems": [
-    "section hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\": point to the right blocks, or leave the section out"
-   ],
-   "unused": 0,
-   "bigUnused": 0,
-   "dropped": [
-    "hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\""
-   ]
-  },
-  {
-   "round": 3,
-   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "problems": [
-    "hero.heading and hero.image are required"
+    "services.items is required (at least one service)"
    ],
    "unused": null,
    "bigUnused": 0,
    "dropped": []
   },
   {
-   "round": 4,
-   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "problems": [],
+   "round": 2,
+   "model": "qwen/qwen3.8-27b",
+   "problems": [
+    "section hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\": point to the right blocks, or leave the section out",
+    "section careers: no sections with text: point to the right blocks, or leave the section out"
+   ],
    "unused": 0,
    "bigUnused": 0,
    "dropped": [
-    "hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\""
+    "hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\"",
+    "careers: no sections with text"
+   ]
+  },
+  {
+   "round": 3,
+   "model": "openai/gpt-oss-120b",
+   "problems": [],
+   "unused": 1,
+   "bigUnused": 1,
+   "dropped": [
+    "hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\"",
+    "careers: no sections with text"
    ]
   }
  ],
  "result": {
   "dropped": [
-   "hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\""
+   "hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\"",
+   "careers: no sections with text"
   ],
-  "photos": "53/61",
+  "photos": "18/61",
   "sections": [
    "hero",
    "intro",
    "services",
    "highlights",
    "featured",
-   "aboutPage",
-   "gallery",
+   "clients",
    "contact"
   ],
-  "unused": 0
+  "unused": 1
  }
 }
