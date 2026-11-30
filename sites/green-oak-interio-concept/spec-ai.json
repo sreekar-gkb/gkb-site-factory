@@ -7,95 +7,95 @@
  ],
  "round1": {
   "choice": {
-   "accent": "#2a8f6e",
-   "ground": "green",
-   "fontPair": "dmserif-dmsans",
+   "accent": "#146b4a",
+   "ground": "charcoal",
+   "fontPair": "rufina-figtree",
    "home": "showcase",
    "motion": "calm",
    "radius": "soft",
-   "why": "A deeper green accent grounds the bright brand, paired with warm residential fonts and a soft, calm showcase layout for premium interior appeal.",
+   "why": "A deep teal accent against a charcoal ground with the sculptural Rufina + Figtree pair gives a calm, premium feel that highlights Green Oak’s residential expertise.",
    "model": "openai/gpt-oss-120b"
   },
   "problems": []
  },
  "spec": {
   "palette": {
-   "bg": "#0f1713",
-   "surface": "#16221c",
-   "raised": "#1f2e26",
-   "ink": "#e9f2ed",
-   "muted": "#a1afa8",
-   "accent": "#2a8f6e",
-   "accentInk": "#0f1713",
-   "accentText": "#31a780",
-   "paper": "#f0f8f5",
-   "paperInk": "#141f1a",
-   "paperMuted": "#636f68",
-   "paperAccent": "#247b5f"
+   "bg": "#121314",
+   "surface": "#1b1d1d",
+   "raised": "#242728",
+   "ink": "#e9eff2",
+   "muted": "#a1abaf",
+   "accent": "#146b4a",
+   "accentInk": "#ffffff",
+   "accentText": "#1ea371",
+   "paper": "#f0f8f4",
+   "paperInk": "#171a1c",
+   "paperMuted": "#656d72",
+   "paperAccent": "#146b4a"
   },
   "fonts": {
-   "display": "DM Serif Display",
-   "body": "DM Sans",
-   "css": "https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;600&display=swap",
-   "weight": 400
+   "display": "Rufina",
+   "body": "Figtree",
+   "css": "https://fonts.googleapis.com/css2?family=Rufina:wght@700&family=Figtree:wght@400;600&display=swap",
+   "weight": 700
   },
   "motion": "calm",
   "radius": "soft",
   "home": "showcase",
   "pageImages": {
-   "about": "m054",
-   "products": "m005",
-   "services": "m054",
-   "process": "m005",
-   "careers": "m054",
-   "gallery": "m005",
-   "clients": "m054",
-   "team": "m005",
-   "news": "m054",
-   "blog": "m005",
-   "contact": "m054"
+   "about": "m001",
+   "products": "m002",
+   "services": "m014",
+   "process": "m022",
+   "careers": "m027",
+   "gallery": "m039",
+   "clients": "m046",
+   "team": "m055",
+   "news": "m005",
+   "blog": "m019",
+   "contact": "m020"
   },
-  "fontPair": "dmserif-dmsans",
-  "ground": "green",
-  "brandAccent": "#2a8f6e",
-  "note": "A deeper green accent grounds the bright brand, paired with warm residential fonts and a soft, calm showcase layout for premium interior appeal. (chosen by openai/gpt-oss-120b; brand colours #78d830, #18c078, #90d818, #3fb58b)"
+  "fontPair": "rufina-figtree",
+  "ground": "charcoal",
+  "brandAccent": "#146b4a",
+  "note": "A deep teal accent against a charcoal ground with the sculptural Rufina + Figtree pair gives a calm, premium feel that highlights Green Oak’s residential expertise. (chosen by openai/gpt-oss-120b; brand colours #78d830, #18c078, #90d818, #3fb58b)"
  },
  "contrast": [
   {
    "pair": "ink on bg",
-   "ratio": 15.96
+   "ratio": 16.03
   },
   {
    "pair": "muted on bg",
-   "ratio": 8
+   "ratio": 7.94
   },
   {
    "pair": "muted on surface",
-   "ratio": 7.2
+   "ratio": 7.22
   },
   {
    "pair": "accentText on bg",
-   "ratio": 6.05
+   "ratio": 5.79
   },
   {
    "pair": "accentText on surface",
-   "ratio": 5.45
+   "ratio": 5.27
   },
   {
    "pair": "accentInk on accent",
-   "ratio": 4.56
+   "ratio": 6.5
   },
   {
    "pair": "paperInk on paper",
-   "ratio": 15.68
+   "ratio": 16.19
   },
   {
    "pair": "paperMuted on paper",
-   "ratio": 4.86
+   "ratio": 4.88
   },
   {
    "pair": "paperAccent on paper",
-   "ratio": 4.77
+   "ratio": 6.01
   }
  ]
 }

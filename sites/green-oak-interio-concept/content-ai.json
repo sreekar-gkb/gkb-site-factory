@@ -1,17 +1,17 @@
 {
  "photos": {
-  "source": "google/gemma-4-31b-it:free",
+  "source": "particle-ai/particle-1:free",
   "hero": "m054",
-  "intro": "m020",
+  "intro": "m033",
   "featured": [
    "m001",
-   "m003",
+   "m002",
+   "m014",
    "m022",
-   "m033",
+   "m027",
+   "m039",
    "m046",
-   "m048",
-   "m052",
-   "m058"
+   "m055"
   ],
   "logos": [
    "m006",
@@ -25,14 +25,14 @@
   ],
   "people": [],
   "decorative": [],
-  "notes": "Photos are generally sharp and high-resolution, showcasing a professional range of interior projects."
+  "notes": "Most project photos are sharp and well-lit, though some smaller thumbnails are lower resolution."
  },
  "rounds": [
   {
    "round": 1,
    "model": "openai/gpt-oss-120b",
    "problems": [
-    "services.items is required (at least one service)"
+    "services: [\"/portfolio\",0] is a list: add an item index"
    ],
    "unused": null,
    "bigUnused": 0,
@@ -42,7 +42,7 @@
    "round": 2,
    "model": "qwen/qwen3.8-27b",
    "problems": [
-    "[\"/\",0] is a list: add an item index"
+    "services: unknown photo \"/portfolio,3\""
    ],
    "unused": null,
    "bigUnused": 0,
@@ -51,22 +51,30 @@
   {
    "round": 3,
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "problems": [
-    "[\"/portfolio\",0] is a list: add an item index"
-   ],
-   "unused": null,
+   "problems": [],
+   "unused": 0,
    "bigUnused": 0,
-   "dropped": []
-  },
-  {
-   "round": 4,
-   "model": "openai/gpt-oss-120b",
-   "problems": [
-    "unknown photo \"/portfolio,3\""
-   ],
-   "unused": null,
-   "bigUnused": 0,
-   "dropped": []
+   "dropped": [
+    "hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\""
+   ]
   }
- ]
+ ],
+ "result": {
+  "dropped": [
+   "hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\""
+  ],
+  "photos": "59/61",
+  "sections": [
+   "hero",
+   "intro",
+   "services",
+   "highlights",
+   "featured",
+   "aboutPage",
+   "clients",
+   "gallery",
+   "contact"
+  ],
+  "unused": 0
+ }
 }

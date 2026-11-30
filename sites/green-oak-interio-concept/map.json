@@ -10,7 +10,7 @@
   ],
   "address": [
    "/contact",
-   4
+   3
   ]
  },
  "description": [
@@ -29,7 +29,7 @@
    0,
    0
   ],
-  "image": "m001",
+  "image": "m054",
   "ctas": [
    "Call Now",
    "Contact Us"
@@ -44,49 +44,15 @@
   "paragraphs": [
    [
     "/",
-    0,
-    0
+    3
    ]
   ],
-  "image": "m005",
+  "image": "m033",
   "link": "Read more"
- },
- "highlights": {
-  "heading": [
-   "/",
-   5
-  ],
-  "items": [
-   {
-    "title": [
-     "/",
-     5
-    ],
-    "text": [
-     "/",
-     6
-    ]
-   }
-  ]
- },
- "featured": {
-  "heading": [
-   "/",
-   0,
-   0
-  ],
-  "images": [
-   "m014",
-   "m022",
-   "m027",
-   "m035",
-   "m039",
-   "m043"
-  ]
  },
  "services": {
   "heading": [
-   "/",
+   "/portfolio",
    0,
    0
   ],
@@ -149,11 +115,47 @@
    }
   ]
  },
+ "highlights": {
+  "heading": [
+   "/",
+   5
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     5
+    ],
+    "text": [
+     "/",
+     6
+    ]
+   }
+  ]
+ },
+ "featured": {
+  "heading": [
+   "/portfolio",
+   0,
+   0
+  ],
+  "images": [
+   "m001",
+   "m002",
+   "m014",
+   "m022",
+   "m027",
+   "m039",
+   "m046",
+   "m055"
+  ]
+ },
  "clients": {
   "heading": [
    "/",
    7
   ],
+  "names": [],
   "logos": [
    "m006",
    "m007",
@@ -165,8 +167,134 @@
    "m013"
   ]
  },
- "careers": {
-  "page": "/careers"
+ "aboutPage": {
+  "heading": [
+   "/",
+   2
+  ],
+  "intro": [
+   [
+    "/",
+    3
+   ]
+  ],
+  "sections": [
+   {
+    "heading": [
+     "/",
+     5
+    ],
+    "paragraphs": [
+     [
+      "/",
+      6
+     ]
+    ]
+   }
+  ],
+  "images": [
+   "m005"
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": [
+     "/portfolio",
+     2
+    ],
+    "images": [
+     [
+      "/portfolio",
+      3
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/portfolio",
+     4
+    ],
+    "images": [
+     [
+      "/portfolio",
+      5
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/portfolio",
+     6
+    ],
+    "images": [
+     [
+      "/portfolio",
+      7
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/portfolio",
+     8
+    ],
+    "images": [
+     [
+      "/portfolio",
+      9
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/portfolio",
+     10
+    ],
+    "images": [
+     [
+      "/portfolio",
+      11
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/portfolio",
+     12
+    ],
+    "images": [
+     [
+      "/portfolio",
+      13
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/portfolio",
+     14
+    ],
+    "images": [
+     [
+      "/portfolio",
+      15
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/portfolio",
+     16
+    ],
+    "images": [
+     [
+      "/portfolio",
+      17
+     ]
+    ]
+   }
+  ]
  },
  "contact": {
   "heading": [
@@ -179,15 +307,15 @@
   ]
  },
  "labels": {
-  "portfolio": "Portfolio",
-  "careers": "Careers",
+  "about": "About Us",
+  "services": "Portfolio",
+  "gallery": "Portfolio",
   "contact": "Contact Us"
  },
  "footer": {
   "about": [
    "/",
-   0,
-   0
+   3
   ],
   "services": [
    [

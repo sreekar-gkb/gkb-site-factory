@@ -3,23 +3,20 @@
   {
    "page": "home-desktop",
    "verdict": "better",
-   "missing": [
-    "The full About Us body copy — the opening quote paragraph, the craftsmanship paragraph and the 'Despite its knowledge and experience…' paragraph are all cut down to a single sentence",
-    "The 'Brands' section heading (logos are kept, heading is dropped)"
-   ],
-   "broken": [
-    "The 'Pooja Unit Designs' service tile image is washed out and near-invisible compared with the other tiles"
-   ]
+   "missing": [],
+   "broken": []
   },
   {
    "page": "home-phone",
    "verdict": "better",
-   "missing": [
-    "The full About Us body copy (same reduction to one sentence as desktop)"
-   ],
-   "broken": [
-    "A large empty dark band sits directly under the hero before the About Us block, leaving a dead stretch of screen on mobile"
-   ]
+   "missing": [],
+   "broken": []
+  },
+  {
+   "page": "about-desktop",
+   "verdict": "better",
+   "missing": [],
+   "broken": []
   },
   {
    "page": "services-desktop",
@@ -28,31 +25,15 @@
    "broken": []
   },
   {
-   "page": "contact-phone",
-   "verdict": "worse",
-   "missing": [
-    "The 'Last Name' form field",
-    "The 'Text With Us' label above the email address"
-   ],
-   "broken": [
-    "The ADDRESS block displays the text 'Give Us A Call' instead of the street address — the address content is wrong",
-    "A large empty dark area sits below the contact form, and the footer content is not visible in the capture"
-   ]
+   "page": "gallery-desktop",
+   "verdict": "better",
+   "missing": [],
+   "broken": []
   }
  ],
- "verdict": "hold",
- "summary": "The concept looks far more premium and the service grid, brand strip and contact styling are a clear step up from the current site. Before it goes to the client we need to fix the contact page, where the address block wrongly reads 'Give Us A Call', and restore the full About Us copy that has been cut to one line.",
+ "verdict": "publish",
+ "summary": "The concept keeps every section of the current site — hero, About Us, Core values, the eight service categories, the full gallery and all brand logos — and presents them in a far more premium, editorial layout with a consistent dark-green palette and clear calls to action. Navigation, filtering and the contact block are noticeably easier to use, and no layout or image faults were found.",
  "model": "particle-ai/particle-1:free",
- "images": 11,
- "notes": [
-  "home-desktop missing: The full About Us body copy — the opening quote paragraph, the craftsmanship paragraph and the 'Despite its knowledge and experience…' paragraph are all cut down to a single sentence",
-  "home-desktop missing: The 'Brands' section heading (logos are kept, heading is dropped)",
-  "home-desktop: The 'Pooja Unit Designs' service tile image is washed out and near-invisible compared with the other tiles",
-  "home-phone missing: The full About Us body copy (same reduction to one sentence as desktop)",
-  "home-phone: A large empty dark band sits directly under the hero before the About Us block, leaving a dead stretch of screen on mobile",
-  "contact-phone missing: The 'Last Name' form field",
-  "contact-phone missing: The 'Text With Us' label above the email address",
-  "contact-phone: The ADDRESS block displays the text 'Give Us A Call' instead of the street address — the address content is wrong",
-  "contact-phone: A large empty dark area sits below the contact form, and the footer content is not visible in the capture"
- ]
+ "images": 12,
+ "notes": []
 }
