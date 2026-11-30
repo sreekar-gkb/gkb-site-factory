@@ -7,95 +7,95 @@
  ],
  "round1": {
   "choice": {
-   "accent": "#2c8b6c",
-   "ground": "olive",
-   "fontPair": "rufina-figtree",
+   "accent": "#2a8a6e",
+   "ground": "teal",
+   "fontPair": "dmserif-dmsans",
    "home": "showcase",
    "motion": "calm",
    "radius": "soft",
-   "why": "A deeper olive‑green accent grounds the bright brand palette, paired with a sculpted premium font and soft UI to highlight their custom, high‑end residential projects.",
+   "why": "A deeper teal accent grounds the vibrant brand, paired with a warm residential font and a showcase hero to highlight bespoke, premium interiors.",
    "model": "openai/gpt-oss-120b"
   },
   "problems": []
  },
  "spec": {
   "palette": {
-   "bg": "#151710",
-   "surface": "#1f2117",
-   "raised": "#2a2d1f",
-   "ink": "#eff2e9",
-   "muted": "#acafa1",
-   "accent": "#2a8366",
+   "bg": "#0d1819",
+   "surface": "#142324",
+   "raised": "#1b3032",
+   "ink": "#e9f1f2",
+   "muted": "#a1aeaf",
+   "accent": "#288268",
    "accentInk": "#ffffff",
-   "accentText": "#35a681",
+   "accentText": "#34a987",
    "paper": "#f0f8f5",
-   "paperInk": "#1c1e15",
-   "paperMuted": "#696d60",
-   "paperAccent": "#277c60"
+   "paperInk": "#122021",
+   "paperMuted": "#636d6f",
+   "paperAccent": "#257a62"
   },
   "fonts": {
-   "display": "Rufina",
-   "body": "Figtree",
-   "css": "https://fonts.googleapis.com/css2?family=Rufina:wght@700&family=Figtree:wght@400;600&display=swap",
-   "weight": 700
+   "display": "DM Serif Display",
+   "body": "DM Sans",
+   "css": "https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;600&display=swap",
+   "weight": 400
   },
   "motion": "calm",
   "radius": "soft",
   "home": "showcase",
   "pageImages": {
    "about": "m001",
-   "products": "m003",
-   "services": "m022",
-   "process": "m033",
-   "careers": "m046",
-   "gallery": "m051",
-   "clients": "m058",
-   "team": "m061",
+   "products": "m019",
+   "services": "m023",
+   "process": "m039",
+   "careers": "m051",
+   "gallery": "m053",
+   "clients": "m055",
+   "team": "m057",
    "news": "m005",
-   "blog": "m019",
-   "contact": "m020"
+   "blog": "m020",
+   "contact": "m032"
   },
-  "fontPair": "rufina-figtree",
-  "ground": "olive",
-  "brandAccent": "#2c8b6c",
-  "note": "A deeper olive‑green accent grounds the bright brand palette, paired with a sculpted premium font and soft UI to highlight their custom, high‑end residential projects. (chosen by openai/gpt-oss-120b; brand colours #78d830, #18c078, #90d818, #3fb58b)"
+  "fontPair": "dmserif-dmsans",
+  "ground": "teal",
+  "brandAccent": "#2a8a6e",
+  "note": "A deeper teal accent grounds the vibrant brand, paired with a warm residential font and a showcase hero to highlight bespoke, premium interiors. (chosen by openai/gpt-oss-120b; brand colours #78d830, #18c078, #90d818, #3fb58b)"
  },
  "contrast": [
   {
    "pair": "ink on bg",
-   "ratio": 15.96
+   "ratio": 15.78
   },
   {
    "pair": "muted on bg",
-   "ratio": 8.09
+   "ratio": 7.91
   },
   {
    "pair": "muted on surface",
-   "ratio": 7.3
+   "ratio": 7.09
   },
   {
    "pair": "accentText on bg",
-   "ratio": 5.96
+   "ratio": 6.17
   },
   {
    "pair": "accentText on surface",
-   "ratio": 5.37
+   "ratio": 5.53
   },
   {
    "pair": "accentInk on accent",
-   "ratio": 4.63
+   "ratio": 4.68
   },
   {
    "pair": "paperInk on paper",
-   "ratio": 15.61
+   "ratio": 15.51
   },
   {
    "pair": "paperMuted on paper",
-   "ratio": 4.92
+   "ratio": 4.93
   },
   {
    "pair": "paperAccent on paper",
-   "ratio": 4.7
+   "ratio": 4.82
   }
  ]
 }

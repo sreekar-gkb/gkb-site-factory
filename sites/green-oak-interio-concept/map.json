@@ -6,7 +6,6 @@
    "+91 9848036236"
   ],
   "emails": [
-   "#",
    "greenoakinterio@gmail.com"
   ],
   "address": [
@@ -34,6 +33,9 @@
    "Give Us A Call"
   ]
  },
+ "stats": {
+  "items": []
+ },
  "intro": {
   "eyebrow": "About",
   "heading": [
@@ -44,13 +46,9 @@
    [
     "/",
     3
-   ],
-   [
-    "/",
-    6
    ]
   ],
-  "image": "m020",
+  "image": "m033",
   "link": "Read more"
  },
  "services": {
@@ -118,6 +116,24 @@
    }
   ]
  },
+ "highlights": {
+  "heading": [
+   "/",
+   5
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     5
+    ],
+    "text": [
+     "/",
+     6
+    ]
+   }
+  ]
+ },
  "featured": {
   "heading": [
    "/portfolio",
@@ -126,13 +142,13 @@
   ],
   "images": [
    "m001",
-   "m003",
-   "m022",
-   "m033",
-   "m046",
+   "m019",
+   "m023",
+   "m039",
    "m051",
-   "m058",
-   "m061"
+   "m053",
+   "m055",
+   "m057"
   ]
  },
  "clients": {
@@ -179,8 +195,11 @@
   ],
   "images": [
    "m005",
-   "m020"
+   "m001"
   ]
+ },
+ "careers": {
+  "page": "/careers"
  },
  "gallery": {
   "groups": [
@@ -281,9 +300,6 @@
     ]
    }
   ]
- },
- "careers": {
-  "page": "/careers"
  },
  "contact": {
   "heading": [
