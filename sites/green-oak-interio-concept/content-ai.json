@@ -2,52 +2,64 @@
  "photos": {
   "source": "particle-ai/particle-1:free",
   "hero": "m054",
-  "intro": "m001",
+  "intro": "m033",
   "featured": [
-   "m002",
-   "m003",
-   "m004",
-   "m019",
-   "m020",
-   "m032",
-   "m033",
-   "m034"
+   "m001",
+   "m014",
+   "m027",
+   "m044",
+   "m046",
+   "m039",
+   "m051",
+   "m022"
   ],
-  "logos": [],
+  "logos": [
+   "m006",
+   "m007",
+   "m008",
+   "m009",
+   "m010",
+   "m011",
+   "m012",
+   "m013"
+  ],
   "people": [],
   "decorative": [],
-  "notes": "Most project photos are sharp and well-lit, though some smaller thumbnails are lower resolution."
+  "notes": "Photos are generally sharp and well-lit, with a few darker or lower-resolution tiles."
  },
  "rounds": [
   {
    "round": 1,
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
    "problems": [
-    "hero.heading is 132 characters (\"Welcome To Green Oak. To be a leader in the interior design ...\"): point it to a SHORT heading or tagline of theirs (under 70 characters, e.g. their main headline or company name line) and put the long sentence in hero.sub",
-    "section stats: no numbers: point to the right blocks, or leave the section out",
-    "section careers: no sections with text: point to the right blocks, or leave the section out",
-    "section clients: no names or logos: point to the right blocks, or leave the section out"
+    "[\"/portfolio\",0] is a list: add an item index",
+    "hero.heading is 132 characters (\"Welcome To Green Oak. To be a leader in the interior design ...\"): point it to a SHORT heading or tagline of theirs (under 70 characters, e.g. their main headline or company name line) and put the long sentence in hero.sub"
    ],
-   "unused": 0,
+   "unused": null,
    "bigUnused": 0,
-   "dropped": [
-    "stats: no numbers",
-    "careers: no sections with text",
-    "clients: no names or logos"
-   ]
+   "dropped": []
   },
   {
    "round": 2,
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "error": "Expected ',' or '}' after property value in JSON at position 1737 (line 1 column 1738)"
+  },
+  {
+   "round": 3,
    "model": "baidu/ernie-5.5-flash-preview:free",
    "problems": [],
    "unused": 0,
    "bigUnused": 0,
-   "dropped": []
+   "dropped": [
+    "careers: no sections with text"
+   ]
   }
  ],
  "result": {
-  "dropped": [],
-  "photos": "61/61",
+  "dropped": [
+   "careers: no sections with text"
+  ],
+  "photos": "58/61",
   "sections": [
    "hero",
    "intro",
@@ -55,6 +67,7 @@
    "highlights",
    "featured",
    "aboutPage",
+   "clients",
    "gallery",
    "contact"
   ],

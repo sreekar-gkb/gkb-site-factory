@@ -15,7 +15,8 @@
  },
  "description": [
   "/",
-  3
+  0,
+  0
  ],
  "hero": {
   "heading": [
@@ -49,7 +50,7 @@
     6
    ]
   ],
-  "image": "m001",
+  "image": "m033",
   "link": "Read more"
  },
  "services": {
@@ -142,14 +143,31 @@
    0
   ],
   "images": [
-   "m002",
-   "m003",
-   "m004",
-   "m019",
-   "m020",
-   "m032",
-   "m033",
-   "m034"
+   "m001",
+   "m014",
+   "m027",
+   "m044",
+   "m046",
+   "m039",
+   "m051",
+   "m022"
+  ]
+ },
+ "clients": {
+  "heading": [
+   "/",
+   7
+  ],
+  "names": [],
+  "logos": [
+   "m006",
+   "m007",
+   "m008",
+   "m009",
+   "m010",
+   "m011",
+   "m012",
+   "m013"
   ]
  },
  "aboutPage": {
@@ -180,6 +198,9 @@
   "images": [
    "m005"
   ]
+ },
+ "careers": {
+  "page": "/careers"
  },
  "gallery": {
   "groups": [
@@ -278,18 +299,6 @@
       17
      ]
     ]
-   },
-   {
-    "title": [
-     "/",
-     7
-    ],
-    "images": [
-     [
-      "/",
-      8
-     ]
-    ]
    }
   ]
  },
@@ -307,12 +316,14 @@
   "about": "About Us",
   "services": "Portfolio",
   "gallery": "Portfolio",
+  "clients": "Brands",
   "contact": "Contact Us"
  },
  "footer": {
   "about": [
    "/",
-   3
+   0,
+   0
   ],
   "services": [
    [

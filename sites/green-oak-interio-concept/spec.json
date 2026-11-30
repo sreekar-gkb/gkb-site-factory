@@ -1,42 +1,42 @@
 {
  "palette": {
-  "bg": "#0f1713",
-  "surface": "#16221c",
-  "raised": "#1f2e26",
-  "ink": "#e9f2ed",
-  "muted": "#a1afa8",
-  "accent": "#2a5d3f",
+  "bg": "#121314",
+  "surface": "#1b1d1d",
+  "raised": "#242728",
+  "ink": "#e9eff2",
+  "muted": "#a1abaf",
+  "accent": "#2A7A3C",
   "accentInk": "#ffffff",
-  "accentText": "#4ba771",
-  "paper": "#f0f8f3",
-  "paperInk": "#141f1a",
-  "paperMuted": "#636f68",
-  "paperAccent": "#2a5d3f"
+  "accentText": "#38a451",
+  "paper": "#f0f8f1",
+  "paperInk": "#171a1c",
+  "paperMuted": "#656d72",
+  "paperAccent": "#2a7a3c"
  },
  "fonts": {
-  "display": "Rufina",
+  "display": "Bodoni Moda",
   "body": "Figtree",
-  "css": "https://fonts.googleapis.com/css2?family=Rufina:wght@700&family=Figtree:wght@400;600&display=swap",
-  "weight": 700
+  "css": "https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@600&family=Figtree:wght@400;600&display=swap",
+  "weight": 600
  },
  "motion": "calm",
  "radius": "soft",
  "home": "showcase",
  "pageImages": {
-  "about": "m002",
-  "products": "m003",
-  "services": "m004",
-  "process": "m019",
-  "careers": "m020",
-  "gallery": "m032",
-  "clients": "m033",
-  "team": "m034",
-  "news": "m001",
-  "blog": "m005",
-  "contact": "m051"
+  "about": "m001",
+  "products": "m014",
+  "services": "m027",
+  "process": "m044",
+  "careers": "m046",
+  "gallery": "m039",
+  "clients": "m051",
+  "team": "m022",
+  "news": "m005",
+  "blog": "m019",
+  "contact": "m020"
  },
- "fontPair": "rufina-figtree",
- "ground": "green",
- "brandAccent": "#2a5d3f",
- "note": "A deep green accent grounds the vibrant brand while a soft, calm aesthetic and premium Rufina + Figtree typography highlight Green Oak Interio’s bespoke, residential elegance. (chosen by openai/gpt-oss-120b; brand colours #78d830, #18c078, #90d818, #3fb58b)"
+ "fontPair": "bodoni-figtree",
+ "ground": "charcoal",
+ "brandAccent": "#2A7A3C",
+ "note": "A deeper green accent against a charcoal ground with a luxury Bodoni‑FigTree font pair creates a premium, calm showcase that highlights Green Oak’s residential expertise. (chosen by openai/gpt-oss-120b; brand colours #78d830, #18c078, #90d818, #3fb58b)"
 }

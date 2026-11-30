@@ -1,19 +1,28 @@
 {
  "source": "particle-ai/particle-1:free",
  "hero": "m054",
- "intro": "m001",
+ "intro": "m033",
  "featured": [
-  "m002",
-  "m003",
-  "m004",
-  "m019",
-  "m020",
-  "m032",
-  "m033",
-  "m034"
+  "m001",
+  "m014",
+  "m027",
+  "m044",
+  "m046",
+  "m039",
+  "m051",
+  "m022"
  ],
- "logos": [],
+ "logos": [
+  "m006",
+  "m007",
+  "m008",
+  "m009",
+  "m010",
+  "m011",
+  "m012",
+  "m013"
+ ],
  "people": [],
  "decorative": [],
- "notes": "Most project photos are sharp and well-lit, though some smaller thumbnails are lower resolution."
+ "notes": "Photos are generally sharp and well-lit, with a few darker or lower-resolution tiles."
 }
