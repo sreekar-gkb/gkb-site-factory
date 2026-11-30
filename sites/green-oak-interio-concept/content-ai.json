@@ -13,32 +13,75 @@
    "m033",
    "m034"
   ],
-  "logos": [
-   "m006",
-   "m007",
-   "m008",
-   "m011",
-   "m013"
-  ],
+  "logos": [],
   "people": [],
   "decorative": []
  },
  "rounds": [
   {
    "round": 1,
-   "error": "No vision-capable model available for content map 1"
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "problems": [
+    "section hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\": point to the right blocks, or leave the section out",
+    "section careers: no sections with text: point to the right blocks, or leave the section out",
+    "section clients: no names or logos: point to the right blocks, or leave the section out"
+   ],
+   "unused": 0,
+   "bigUnused": 0,
+   "dropped": [
+    "hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\"",
+    "careers: no sections with text",
+    "clients: no names or logos"
+   ]
   },
   {
    "round": 2,
-   "error": "No vision-capable model available for content map 2"
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "problems": [
+    "section hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\": point to the right blocks, or leave the section out"
+   ],
+   "unused": 0,
+   "bigUnused": 0,
+   "dropped": [
+    "hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\""
+   ]
   },
   {
    "round": 3,
-   "error": "No vision-capable model available for content map 3"
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "problems": [
+    "hero.heading and hero.image are required"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
   },
   {
    "round": 4,
-   "error": "No vision-capable model available for content map 4"
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "problems": [],
+   "unused": 0,
+   "bigUnused": 0,
+   "dropped": [
+    "hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\""
+   ]
   }
- ]
+ ],
+ "result": {
+  "dropped": [
+   "hero.heading \"Welcome To Green Oak. To be a leader in \" replaced by \"Welcome To Green Oak\""
+  ],
+  "photos": "53/61",
+  "sections": [
+   "hero",
+   "intro",
+   "services",
+   "highlights",
+   "featured",
+   "aboutPage",
+   "gallery",
+   "contact"
+  ],
+  "unused": 0
+ }
 }

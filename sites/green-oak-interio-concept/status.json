@@ -1,5 +1,5 @@
 {
- "started": "2026-11-30T08:32:26.191Z",
+ "started": "2026-11-30T08:37:33.001Z",
  "steps": [
   {
    "name": "Pick the next business",
@@ -10,8 +10,8 @@
   {
    "name": "Harvest their website (slow, polite)",
    "ok": true,
-   "seconds": 0,
-   "reused": true
+   "seconds": 206,
+   "exit": 0
   },
   {
    "name": "Screenshot their current site",
@@ -21,42 +21,12 @@
   },
   {
    "name": "Content from the earlier map",
-   "ok": true,
+   "ok": false,
    "seconds": 0,
-   "exit": 0
-  },
-  {
-   "name": "AI design spec",
-   "ok": true,
-   "seconds": 0,
-   "reused": true
-  },
-  {
-   "name": "Build the site",
-   "ok": true,
-   "seconds": 17,
-   "exit": 0
-  },
-  {
-   "name": "Verify (16 checks)",
-   "ok": true,
-   "seconds": 161,
-   "exit": 0
-  },
-  {
-   "name": "Side-by-side comparison",
-   "ok": true,
-   "seconds": 73,
-   "exit": 0
-  },
-  {
-   "name": "AI design review",
-   "ok": true,
-   "seconds": 1,
-   "exit": 0
+   "exit": 1
   }
  ],
- "resumedFrom": "build",
+ "resumedFrom": "review",
  "target": {
   "slug": "209-green-oak-interio",
   "name": "Green Oak Interio",
@@ -71,7 +41,7 @@
    "photos": 54
   }
  },
- "outcome": "built, not deployed (DEPLOY=0)",
- "why": "",
- "finished": "2026-11-30T08:36:38.432Z"
+ "outcome": "failed",
+ "why": "Content from the earlier map failed (exit 1)",
+ "finished": "2026-11-30T08:40:59.406Z"
 }
