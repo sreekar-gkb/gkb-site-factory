@@ -92,7 +92,7 @@ Keys (all optional except hero and services):
  "decorative": [photo ids that are not real photos],
  "business": {"phones": [...digits as published...], "emails": [...], "address": text pointer},
  "description": text pointer (one sentence that says what they do),
- "hero": {"heading": text pointer (their main headline or tagline), "sub": text pointer, "image": photo id, "ctas": ["Call Now", "<their own call-to-action words, e.g. Get Free Consultation>"]},
+ "hero": {"heading": text pointer to a SHORT headline or tagline (under 70 characters), "sub": text pointer (one supporting sentence; their mission line goes here), "image": photo id, "ctas": ["Call Now", "<their own call-to-action words, e.g. Get Free Consultation>"]},
  "stats": {"items": [["15+", text pointer or short label]]}  ONLY numbers written in their text,
  "intro": {"eyebrow": "About", "heading": text pointer, "paragraphs": [text pointers], "image": photo id, "link": "Read more"},
  "services": {"heading": text pointer, "items": [{"title": text pointer, "text": text pointer (optional), "image": photo id (optional)}]},
@@ -112,7 +112,7 @@ Keys (all optional except hero and services):
  "blog": {"posts": [[photo id, title pointer, text pointer]]},
  "video": {"title": "...", "youtube": "<11-char id from a youtube embed on their site>"},
  "contact": {"heading": text pointer, "intro": text pointer},
- "labels": {"gallery": "Portfolio", ...their own nav words for pages: about, services, process, gallery, clients, team, news, contact},
+ "labels": {"gallery": "Portfolio", ...their own nav words, ONLY for pages this map includes: about, services, process, gallery, clients, team, news, contact},
  "footer": {"about": text pointer, "services": [up to 6 service title pointers]}
 }
 Rules: mirror THEIR site: every real section they have should appear (services, projects, about, process, testimonials, clients, team...). Skip navigation/footer boilerplate, cookie text, "read more" links, copyright lines. Headings must point to headings or short texts, paragraphs to paragraphs. Put every substantial paragraph of theirs somewhere (about page, service pages, intro).`;
@@ -140,6 +140,10 @@ function lint(M, roles) {
     const n = String(value).match(/\d+/)?.[0];
     if (n && !new RegExp(`\\b${n}\\b`).test(fullText)) problems.push(`stats value "${value}" does not appear in their text: remove it`);
   }
+  try {
+    const h = M.hero?.heading && Array.isArray(M.hero.heading) ? applyMap(H, T, { hero: { heading: M.hero.heading, image: M.hero.image || roles.hero }, services: { items: [{ title: 'x' }] } }).site.hero.heading : '';
+    if (h.length > 70) problems.push(`hero.heading is ${h.length} characters ("${h.slice(0, 60)}..."): point it to a SHORT heading or tagline of theirs (under 70 characters, e.g. their main headline or company name line) and put the long sentence in hero.sub`);
+  } catch { /* pointer errors are reported by applyMap */ }
   if (M.hero?.image && roles.decorative.includes(M.hero.image)) problems.push(`hero.image ${M.hero.image} is a decorative image: use ${roles.hero}`);
   return problems;
 }

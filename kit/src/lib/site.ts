@@ -37,7 +37,7 @@ export const navLinks: NavLink[] = [
   ...(site.process ? [{ href: '/process', label: L('process', 'Our Process') }] : []),
   ...(site.careers ? [{ href: '/careers', label: L('careers', 'Careers') }] : []),
   ...(site.gallery ? [{ href: '/gallery', label: L('gallery', 'Gallery') }] : []),
-  ...(site.clients ? [{ href: '/clients', label: L('clients', 'Clients') }] : []),
+  ...(site.clients ? [{ href: '/clients', label: L('clients', site.clients.heading.length <= 18 ? site.clients.heading : 'Clients') }] : []),
   ...(site.blog ? [{ href: '/blog', label: L('blog', 'Blog') }] : []),
   { href: '/contact', label: L('contact', 'Contact') },
 ];

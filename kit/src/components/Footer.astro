@@ -3,13 +3,16 @@
 import { site, navLinks, tel, phone, email, serviceHref } from '../lib/site';
 import Icon from './Icon.astro';
 const b = site.business;
+// Their about text, shortened to whole sentences that fit a footer column (the full text is on the About page).
+const aboutText = site.footer.about || b.description || '';
+const footerAbout = aboutText.length <= 240 ? aboutText : (aboutText.match(/^.{40,230}?[.!?](?=\s|$)/)?.[0] ?? aboutText.slice(0, aboutText.lastIndexOf(' ', 220)) + '…');
 const services = site.footer.services.length ? site.footer.services : site.services.items.map(s => s.title);
 ---
 <footer class="ft">
   <div class="wrap ft__grid">
     <div class="ft__brand">
       {site.logo ? <img src={site.logo} alt={b.name} width="72" height="72" loading="lazy" /> : <strong>{b.name}</strong>}
-      {(site.footer.about || b.description) && <p class="muted">{site.footer.about || b.description}</p>}
+      {footerAbout && <p class="muted">{footerAbout}</p>}
       {Object.keys(b.socials).length > 0 && (
         <ul class="ft__social">{Object.entries(b.socials).map(([k, u]) => <li><a href={u} rel="noopener" target="_blank" aria-label={k}><Icon name={k} size={18} /></a></li>)}</ul>
       )}
