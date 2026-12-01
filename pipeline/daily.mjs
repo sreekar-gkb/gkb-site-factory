@@ -71,7 +71,7 @@ function record(T) {
   attempts[T.slug] = a; fs.writeFileSync('data/build_attempts.json', JSON.stringify(attempts, null, 1));
   // Reviewable inputs of every run, kept in the repo (the built site itself is rebuilt from these).
   const keep = `sites/${T.project}`; fs.mkdirSync(keep, { recursive: true });
-  for (const f of ['target.json', 'map.json', 'spec.json', 'photos.json', 'content-ai.json', 'spec-ai.json', 'verify.json', 'review.json', 'deploy.json', 'email.md', 'status.json'])
+  for (const f of ['target.json', 'map.json', 'content.json', 'spec.json', 'looks.json', 'photos.json', 'content-ai.json', 'spec-ai.json', 'verify.json', 'review.json', 'deploy.json', 'email.md', 'status.json'])
     if (fs.existsSync(`out/build/${f}`)) fs.copyFileSync(`out/build/${f}`, `${keep}/${f}`);
   if (outcome === 'live') {
     const spec = read('out/build/spec.json');

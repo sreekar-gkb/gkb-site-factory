@@ -11,7 +11,7 @@ const h = site.highlights!;
     {h.items.length === 1 ? <p class="statement-one" data-reveal>{h.items[0].text || h.items[0].title}</p> : <ul class="hc" data-reveal="stagger" style={`--cols:${Math.min(h.items.length, 3)}`}>
       {h.items.map((x, i) => (
         <li class="card hc__card" data-glow>
-          <span class="hc__n">{String(i + 1).padStart(2, '0')}</span>
+          <span class="hc__bar" aria-hidden="true"></span>
           <h3>{x.title}</h3>
           {x.text && <p class="muted">{x.text}</p>}
         </li>
@@ -22,7 +22,8 @@ const h = site.highlights!;
 <style>
   .hc { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(var(--cols), 1fr); gap: 20px; }
   .hc__card { padding: clamp(28px, 3vw, 44px); overflow: hidden; }
-  .hc__n { display: block; font: var(--display-weight) clamp(2.4rem, 2vw + 1.6rem, 3.6rem)/1 var(--font-display); color: var(--accent-text); opacity: .9; margin-bottom: 20px; }
+  .hc__bar { display: block; width: 44px; height: 3px; border-radius: 3px; background: var(--accent); margin-bottom: 26px; transition: width .4s cubic-bezier(.2,.7,.2,1); }
+  .hc__card:hover .hc__bar { width: 72px; }
   .hc__card h3 { font-size: 1.3rem; }
   .hc__card p { margin: 0; font-size: .95rem; }
   @media (max-width: 900px) { .hc { grid-template-columns: 1fr; } }

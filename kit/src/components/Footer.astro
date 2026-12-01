@@ -33,6 +33,7 @@ const services = site.footer.services.length ? site.footer.services : site.servi
         {b.address && <li><Icon name="pin" size={18} /><span>{b.address}</span></li>}
         {phone && <li><Icon name="phone" size={18} /><a href={tel}>{phone}</a></li>}
         {email && <li><Icon name="mail" size={18} /><a href={`mailto:${email}`}>{email}</a></li>}
+        {b.hours && <li><Icon name="clock" size={18} /><span>{b.hours}</span></li>}
       </ul>
     </div>
   </div>

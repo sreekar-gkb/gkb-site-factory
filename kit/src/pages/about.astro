@@ -9,8 +9,9 @@ import { site, pageImage } from '../lib/site';
 if (!site.aboutPage) return Astro.redirect('/');
 const a = site.aboutPage!;
 const [lead, ...rest] = a.intro;
-const sidePhotos = (site.intro ? [site.intro.image] : []).concat(a.images).slice(0, 2);
-// A band of photos looks broken with one or two in it: shown only with 3+ photos not already beside the text.
+// Duplicates removed first: the intro photo is often also their first About photo (it pushed a photo off the page).
+const sidePhotos = [...new Set((site.intro ? [site.intro.image] : []).concat(a.images))].slice(0, 2);
+// Every other About photo goes in the band below (never dropped); one or two get wide frames instead of squares.
 const stripPhotos = a.images.filter(id => !sidePhotos.includes(id));
 ---
 <Base title="About" description={lead}>
@@ -34,7 +35,6 @@ const stripPhotos = a.images.filter(id => !sidePhotos.includes(id));
       <div class="wrap vals" data-reveal="stagger">
         {a.sections.map((s, i) => (
           <article class="vals__card">
-            <span class="vals__n">{String(i + 1).padStart(2, '0')}</span>
             <h3>{s.heading}</h3>
             {s.paragraphs.map(p => <p class="muted">{p}</p>)}
           </article>
@@ -43,9 +43,9 @@ const stripPhotos = a.images.filter(id => !sidePhotos.includes(id));
     </section>
   )}
 
-  {stripPhotos.length >= 3 && (
-    <section class="strip" data-reveal="stagger" style={`--n:${Math.min(stripPhotos.length, 4)}`}>
-      {stripPhotos.slice(0, 8).map(id => <PhotoLink id={id} group="about" sizes="(max-width: 700px) 50vw, 25vw" class="strip__item" />)}
+  {stripPhotos.length > 0 && (
+    <section class:list={['strip', { 'strip--wide': stripPhotos.length <= 2 }]} data-reveal="stagger" style={`--n:${Math.min(stripPhotos.length, 4)}`}>
+      {stripPhotos.map(id => <PhotoLink id={id} group="about" sizes="(max-width: 700px) 50vw, 25vw" class="strip__item" />)}
     </section>
   )}
 
@@ -66,9 +66,9 @@ const stripPhotos = a.images.filter(id => !sidePhotos.includes(id));
   .about__p--1 { aspect-ratio: 1; width: 56%; margin: -28% 0 0 auto; border: 8px solid var(--bg); }
   .vals { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 24px; }
   .vals__card { padding: 44px 40px; background: var(--surface); border-radius: var(--r-lg); border-top: 1px solid var(--accent); }
-  .vals__n { display: block; font: 500 2.6rem/1 var(--font-display); color: var(--accent-text); margin-bottom: 22px; }
   .strip { display: grid; grid-template-columns: repeat(var(--n, 4), 1fr); gap: 6px; padding: 6px; background: var(--bg); }
   .strip > :global(.strip__item) { aspect-ratio: 1; border-radius: 0; }
+  .strip--wide > :global(.strip__item) { aspect-ratio: 16 / 7; }
   .phil { text-align: center; display: grid; justify-items: center; }
   .phil .eyebrow::after { content: ''; width: 36px; height: 1px; background: currentColor; }
   .phil blockquote { margin: 0; max-width: 34ch; font: 400 clamp(1.6rem, 1.6vw + 1.1rem, 2.5rem)/1.4 var(--font-display); }

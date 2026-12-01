@@ -6,6 +6,7 @@ import fs from 'node:fs';
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const OR = process.env.OPENROUTER_API_KEY, GQ = process.env.GROQ_API_KEY, GM = process.env.GEMINI_API_KEY;
 const GM_URL = 'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions';
+const tooBig = new Set(); // task|model pairs that answered 413 (request too large)
 const exhausted = new Set(); // daily cap used up: OpenRouter/Groq per provider, Gemini per model
 const OR_PREFER = ['nvidia/nemotron-3-ultra-550b-a55b:free', 'google/gemma-4-31b-it:free', 'baidu/ernie-5.5-flash-preview:free', 'inclusionai/ling-3.2-flash:free'];
 const GROQ = ['openai/gpt-oss-120b', 'qwen/qwen3.8-27b'];
@@ -64,7 +65,7 @@ export async function ask({ system, user, maxTokens = 8000, json = false, label 
   if (!order.length) throw new Error(`No vision-capable model available for ${label}`);
   const content = images.length ? [{ type: 'text', text: user }, ...images.map(url => ({ type: 'image_url', image_url: { url } }))] : user;
   for (const p of order) {
-    if (exhausted.has(p.provider === 'gemini' ? p.model : p.provider)) continue;
+    if (exhausted.has(p.provider === 'gemini' ? p.model : p.provider) || exhausted.has(`${p.provider}:${p.model}`) || tooBig.has(`${label.replace(/\s*\d+$/, '')}|${p.model}`)) continue;
     for (let attempt = 0; attempt < 3; attempt++) {
       const body = { model: p.model, temperature: 0.4, max_tokens: maxTokens, messages: [{ role: 'system', content: system }, { role: 'user', content }] };
       if (json && p.provider === 'groq') body.response_format = { type: 'json_object' };
@@ -89,6 +90,10 @@ export async function ask({ system, user, maxTokens = 8000, json = false, label 
         errs.push(`${p.model}: rate-limited`); break;
       }
       usage.requests++; usage.by_model[p.model] = (usage.by_model[p.model] || 0) + 1; save();
+      // 404: the model was withdrawn (gemini-2.5-pro, 2026-12); 413: this task is too big for it. Either way it is
+      // not asked again for this task (404: for the rest of this step).
+      if (r.status === 404) exhausted.add(p.provider === 'gemini' ? p.model : `${p.provider}:${p.model}`);
+      if (r.status === 413) tooBig.add(`${label.replace(/\s*\d+$/, '')}|${p.model}`);
       if (!r.ok) { errs.push(`${p.model}: ${r.status} ${(j.error?.message || (Array.isArray(j) ? j[0]?.error?.message : '') || '').slice(0, 160)}`); console.log(`  [${label}] ${p.model}: HTTP ${r.status}, next model`); break; }
       const text = j.choices?.[0]?.message?.content || '';
       if (!text.trim()) { errs.push(`${p.model}: empty reply`); break; }

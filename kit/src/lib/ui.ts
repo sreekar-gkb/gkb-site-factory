@@ -25,7 +25,8 @@ function loadAhead() {
   document.querySelectorAll<HTMLImageElement>('img[loading="lazy"]').forEach(i => { if (!i.closest('[data-rail], [data-carousel]')) ahead!.observe(i); });
 }
 function setup() {
-  loadAhead();
+  // Only after the page (and its hero photo) has loaded: earlier, these downloads competed with the hero.
+  if (document.readyState === 'complete') loadAhead(); else addEventListener('load', loadAhead, { once: true });
   const ac = new AbortController();
   const on = (t: EventTarget, e: string, f: EventListener, o: AddEventListenerOptions = {}) => t.addEventListener(e, f, { ...o, signal: ac.signal });
   const fine = matchMedia('(pointer: fine)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches;

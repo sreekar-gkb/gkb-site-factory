@@ -152,7 +152,17 @@ export function applyMap(H, T, M0) {
       });
       return { sections: out.filter(s => s.paragraphs.length || s.list.length) };
     }),
-    gallery: opt('gallery', m => ({ groups: m.groups.map(g => Array.isArray(g) ? { title: title(tx([g[0], g[1]])), images: photos([[g[0], g[2]]]) } : { title: title(tx(g.title)), images: photos(g.images) }).filter(g => g.images.length) })),
+    gallery: opt('gallery', m => ({ groups: m.groups.map(g => {
+      let t = Array.isArray(g) ? [g[0], g[1]] : g.title, im = Array.isArray(g) ? (g[2] != null ? [[g[0], g[2]]] : []) : (g.images || []);
+      // Common slip (models repeat it after being told): [page, photoGroup] with no title, or a title pointing at
+      // photos. The photos are used, and the page's own first heading (else its name) becomes the title.
+      if (Array.isArray(t) && typeof t[0] === 'string' && page(t[0]).blocks[t[1]]?.t === 'img') {
+        if (!im.some(p => Array.isArray(p) && p[0] === t[0] && p[1] === t[1])) im = [t, ...im];
+        const blocks = page(t[0]).blocks, h = blocks.findIndex(b => b.t === 'h');
+        t = h >= 0 ? [t[0], h] : (t[0].split('/').filter(Boolean).pop() || 'Projects').replace(/[-_]+/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
+      }
+      return { title: title(tx(t)), images: photos(im) };
+    }).filter(g => g.images.length) })),
     blog: opt('blog', m => ({ intro: (m.intro || []).map(tx), posts: m.posts.map(([im, t, x]) => ({ image: Array.isArray(im) ? ok(imgs(im[0], im[1])[0]) : typeof im === 'string' ? ok(im) : ok(imgs('/blog', im)[0]), title: tx(at('/blog', t)), text: tx(at('/blog', x)) })) })),
     video: opt('video', m => ({ title: tx(m.title), youtube: m.youtube })),
     contact: opt('contact', m => ({ heading: title(tx(m.heading)) || 'Contact Us', intro: tx(m.intro) })),

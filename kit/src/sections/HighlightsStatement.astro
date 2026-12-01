@@ -13,7 +13,6 @@ const h = site.highlights!;
       {h.items.map((x, i) => (
         <li data-reveal>
           <span class="hst__line" aria-hidden="true"><span data-draw="x"></span></span>
-          <span class="num">{String(i + 1).padStart(2, '0')}</span>
           <h3>{x.title}</h3>
           <p class="muted">{x.text}</p>
         </li>
@@ -24,10 +23,10 @@ const h = site.highlights!;
 <style>
   .hst__one { margin-top: 32px; }
   .hst { list-style: none; margin: clamp(32px, 4vw, 56px) 0 0; padding: 0; }
-  .hst li { position: relative; display: grid; grid-template-columns: 60px minmax(0, 1fr) minmax(0, 1.3fr); gap: 24px; align-items: baseline; padding: 30px 0; }
+  .hst li { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 24px; align-items: baseline; padding: 30px 0; }
   .hst__line { position: absolute; left: 0; right: 0; top: 0; height: 1px; background: var(--line); }
   .hst__line span { position: absolute; inset: 0; background: var(--accent-text); transform-origin: left center; }
   .hst h3 { margin: 0; font-size: clamp(1.3rem, 1vw + 1rem, 1.9rem); }
   .hst p { margin: 0; }
-  @media (max-width: 760px) { .hst li { grid-template-columns: 40px 1fr; } .hst p { grid-column: 2; } }
+  @media (max-width: 760px) { .hst li { grid-template-columns: 1fr; gap: 10px; } }
 </style>

@@ -1,9 +1,10 @@
 ---
 // The GKB Labs logo is drawn for a light ground, so it always sits on its own white tile.
-const { height = 30 } = Astro.props as { height?: number };
+// eager: the watermark badge shows it from the first screen (lazy made it pop in about a second late).
+const { height = 30, eager = false } = Astro.props as { height?: number; eager?: boolean };
 ---
 <span class="gkb-logo">
   <img src="/gkb/gkb-labs-logo.png"
     srcset="/gkb/gkb-labs-logo.png 1x, /gkb/gkb-labs-logo@2x.png 2x, /gkb/gkb-labs-logo@3x.png 3x"
-    alt="GKB Labs, get IT straight" width={Math.round((height * 165) / 61)} height={height} loading="lazy" decoding="async" />
+    alt="GKB Labs, get IT straight" width={Math.round((height * 165) / 61)} height={height} loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'low' : undefined} decoding="async" />
 </span>
