@@ -1,0 +1,58 @@
+---
+// Services "tiles": photo tiles with the title on them that turn over in 3D on hover or keyboard focus to show
+// their text on the brand colour. On touch screens nothing turns: the text sits under the photo.
+import Img from '../components/Img.astro';
+import Icon from '../components/Icon.astro';
+import SectionHead from '../components/SectionHead.astro';
+import Orn from '../components/Orn.astro';
+import { site, serviceHref, label, links } from '../lib/site';
+import { P } from '../lib/recipe';
+const { tone = 't-base' } = Astro.props as { tone?: string };
+---
+<section class:list={['section', tone]} {...P('services')}>
+  <Orn />
+  <div class="wrap">
+    <SectionHead eyebrow={label('services', 'Services')} title={site.services.heading} link={links.services ? { href: links.services, text: label('allServices', 'All services') } : undefined} />
+    <ul class="sx" data-reveal="stagger">
+      {site.services.items.map(s => (
+        <li class="sx__tile p-plane">
+          <div class="sx__flip">
+            <div class="sx__front photo shape p-ratio">
+              {s.image ? <Img id={s.image} sizes="(max-width: 700px) 100vw, 30vw" alt="" /> : <span class="sx__icon"><Icon name={s.icon ?? 'sofa'} size={56} /></span>}
+              <h3 class="p-text">{s.title}</h3>
+            </div>
+            <div class="sx__back t-accent p-text">
+              {s.text && <p>{s.text}</p>}
+              <a class="link-arrow" href={serviceHref(s.title)} aria-label={s.title}>{label('viewService', 'View service')} <Icon name="arrow" size={16} /></a>
+            </div>
+          </div>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>
+<style>
+  .sx { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 24px; }
+  .sx__tile { perspective: 1200px; border-radius: var(--r-lg); }
+  .sx__flip { position: relative; transform-style: preserve-3d; transition: transform .9s cubic-bezier(.2,.7,.2,1); }
+  .sx__front { aspect-ratio: 4 / 5; display: grid; place-items: center; backface-visibility: hidden; background: var(--surface); }
+  .sx__front :global(img) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .sx__front::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgb(0 0 0 / .72), transparent 55%); }
+  .sx__front:not(:has(img))::after { display: none; }
+  .sx__icon { color: var(--accent-text); }
+  .sx h3 { position: absolute; z-index: 1; left: 20px; right: 20px; bottom: 18px; margin: 0; font-size: clamp(1.2rem, .6vw + 1rem, 1.6rem); color: #fff; }
+  .sx__front:not(:has(img)) h3 { color: var(--ink); }
+  .sx__back { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; gap: 12px; padding: 28px; overflow: auto; border-radius: var(--r-lg); transform: rotateY(180deg); backface-visibility: hidden; }
+  .sx__back p { margin: 0; font-size: .95rem; line-height: 1.6; }
+  .sx__back .link-arrow { margin-top: 4px; align-self: flex-start; }
+  :global([data-align="center"]) .sx__back { align-items: center; }
+  :global([data-align="center"]) .sx__back .link-arrow { align-self: center; }
+  @media (hover: hover) {
+    .sx__tile:hover .sx__flip, .sx__tile:focus-within .sx__flip { transform: rotateY(180deg); }
+  }
+  /* Touch: no turning; the back becomes a text block under the photo. */
+  @media (hover: none) {
+    .sx__back { position: static; transform: none; margin-top: -8px; border-radius: 0 0 var(--r-lg) var(--r-lg); }
+    .sx__tile { overflow: hidden; }
+  }
+</style>

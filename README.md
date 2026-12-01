@@ -10,13 +10,13 @@ for a person to approve. Everything runs in GitHub Actions; no PC needs to be on
 | Step | Script | Who decides |
 |---|---|---|
 | Pick the worst-scoring business in the queue not yet built | `build/pick.py` | code |
-| Harvest every page, text block, photo, contact detail (slow, polite) | `build/harvest.mjs` | code |
+| Harvest every page, text block, photo, contact detail and their menu (slow, polite) | `build/harvest.mjs` | code |
 | Screenshot their current site (desktop + phone) | `pipeline/original.mjs` | code |
 | Photo roles (hero, featured, logos, decorative) from contact sheets | `pipeline/content-ai.mjs` | free vision model, size rules as fallback |
-| Content map: pointers into their harvest, never written text | `pipeline/content-ai.mjs` + `pipeline/lib/map.mjs` | free model; code checks every pointer and sends errors back (4 rounds) |
-| Design spec: accent from their brand, ground tone, font pair, layout | `pipeline/spec-ai.mjs` + `pipeline/lib/color.mjs` | free model for taste; code for contrast (WCAG AA) and uniqueness |
+| Content map: pointers into their harvest, never written text; one concept page per page of theirs, their menu | `pipeline/content-ai.mjs` + `pipeline/lib/map.mjs` | free model; code checks every pointer and sends errors back (4 rounds); code plans the pages |
+| Design spec: accent from their brand, ground tone, font pair, section variants + parameters, motion | `pipeline/spec-ai.mjs` + `pipeline/lib/color.mjs` + `pipeline/lib/layouts.mjs` | free model for taste; code for contrast (WCAG AA), uniqueness and no layout reuse per slot |
 | Build the static site from the kit | `pipeline/build.mjs` + `kit/` | code |
-| Verify: 15 checks (every page/photo/text, links, overflow, axe, chat, smoothness, LCP, Lighthouse) | `pipeline/verify.mjs` | code; any failure stops the run |
+| Verify: 17 checks (their pages = our pages, every photo/text, links, overflow, axe, chat, smoothness, LCP, Lighthouse) | `pipeline/verify.mjs` | code; any failure stops the run |
 | Side-by-side with their current site | `pipeline/compare.mjs` | code |
 | Design review against their site; "hold" stops the deploy | `pipeline/review-ai.mjs` | free vision model |
 | Deploy, live checks, Lighthouse on the live URL | `pipeline/deploy.mjs` | code (wrangler) |
@@ -37,12 +37,13 @@ searches in `data/discovery_queries.json`, then adds the next city automatically
 
 ## Folders
 ```
-kit/          the Astro site kit every concept is built from (read kit/AGENTS.md)
+kit/          the Astro site kit every concept is built from (read kit/AGENTS.md; kit/LIBRARY.md = every variant and
+              parameter with the layouts still unused, written by `node pipeline/library.mjs`)
 pipeline/     daily run steps (above); fixtures/ = reviewed maps and specs used as examples and tests
 build/        harvest.mjs, llm.mjs (free-model client: Gemini -> OpenRouter -> Groq), pick.py
 sites/<project>/  inputs and results of every run: map, spec, photo roles, checks, review, email draft
 data/         businesses, scores, queue, redesigned, build_attempts, discovery plan
-registry/     kit-sites.json (design of every site built; uniqueness), DESIGN_REGISTRY.md
+registry/     kit-sites.json (design and per-slot layout of every site built; uniqueness), looks/, DESIGN_REGISTRY.md
 discover/ audit/ gate/   finding, scoring and gating businesses
 ```
 

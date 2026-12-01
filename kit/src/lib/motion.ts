@@ -3,7 +3,9 @@
 //   data-parallax="0.15"   moves at a different speed while scrolling (positive = slower)
 //   data-count             counts up the leading number in its text
 //   data-draw="x" | "y"    a line that draws itself across (x) or down (y) as its parent scrolls through view
-// The preset (calm | editorial | lively) comes from <html data-motion>. Everything is skipped for
+// The preset (calm | editorial | lively | drift | crisp | cinematic) comes from <html data-motion>; its parameters from
+// <html data-reveal-style> (rise | fade | scale | slide: how blocks arrive, global.css) and data-pace (even | brisk:
+// a quarter faster). Everything is skipped for
 // people who ask their device to reduce motion. Re-runs after every page transition.
 // Speed: GSAP (about 70 KB) is only downloaded on pages that use parallax, counters or drawn lines; smooth
 // scrolling (Lenis) runs on requestAnimationFrame. Content already on screen at load is shown at once (no fade).
@@ -14,6 +16,9 @@ const PRESETS = {
   calm: { dur: 0.6, y: 20, stagger: 0.06, parallax: 0.7 },
   editorial: { dur: 0.55, y: 32, stagger: 0.08, parallax: 1 },
   lively: { dur: 0.45, y: 44, stagger: 0.05, parallax: 1.4 },
+  drift: { dur: 0.95, y: 30, stagger: 0.11, parallax: 1.7 },
+  crisp: { dur: 0.32, y: 12, stagger: 0.035, parallax: 0.4 },
+  cinematic: { dur: 0.8, y: 60, stagger: 0.12, parallax: 1.25 },
 } as const;
 
 const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -28,7 +33,9 @@ let io: IntersectionObserver | null = null;
 function start() {
   const root = document.documentElement;
   if (reduced()) { root.classList.remove('js-motion'); return; }
-  const p = PRESETS[(root.dataset.motion as keyof typeof PRESETS) || 'calm'] ?? PRESETS.calm;
+  const base = PRESETS[(root.dataset.motion as keyof typeof PRESETS) || 'calm'] ?? PRESETS.calm;
+  const pace = root.dataset.pace === 'brisk' ? 0.75 : 1;
+  const p = { ...base, dur: base.dur * pace, stagger: base.stagger * pace };
   root.style.setProperty('--rv-y', `${p.y}px`); root.style.setProperty('--rv-d', `${p.dur}s`); root.style.setProperty('--rv-s', `${p.stagger * 1000}ms`);
   const me = ++run;
   // Anything already on screen is shown as it is: a fade on first paint only makes the page look slow.

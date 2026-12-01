@@ -1,0 +1,39 @@
+---
+// Reviews "split": one of their photos stays beside their reviews as they scroll, each review set as a quote
+// between thin lines.
+import Img from '../components/Img.astro';
+import Orn from '../components/Orn.astro';
+import { site } from '../lib/site';
+import { photoPool, P } from '../lib/recipe';
+const { tone = 't-alt' } = Astro.props as { tone?: string };
+const t = site.testimonials!;
+const pool = photoPool();
+const photo = pool[3] ?? pool[pool.length - 1] ?? site.hero.image;
+---
+<section class:list={['section', tone]} {...P('reviews')}>
+  <Orn />
+  <div class="wrap rv p-flip">
+    <div class="rv__photo photo shape p-ratio" data-reveal="clip"><Img id={photo} sizes="(max-width: 900px) 100vw, 40vw" alt="" /></div>
+    <div class="rv__body">
+      <span class="eyebrow">{t.heading}</span>
+      {t.intro && <p class="muted">{t.intro}</p>}
+      <ul class="rv__list" data-reveal="stagger">
+        {t.items.map(r => (
+          <li>
+            <blockquote>{r.quote}</blockquote>
+            <p class="rv__who"><strong>{r.name}</strong>{r.role && <span class="muted"> · {r.role}</span>}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </div>
+</section>
+<style>
+  .rv { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(32px, 6vw, 96px); align-items: start; }
+  .rv__photo { aspect-ratio: 4 / 5; position: sticky; top: 130px; }
+  .rv__list { list-style: none; margin: 28px 0 0; padding: 0; border-top: 1px solid var(--line); }
+  .rv__list li { padding: 28px 0; border-bottom: 1px solid var(--line); }
+  .rv blockquote { margin: 0 0 14px; font: var(--display-weight) clamp(1.15rem, .8vw + 1rem, 1.55rem)/1.45 var(--font-display); }
+  .rv__who { margin: 0; font-size: .9rem; }
+  @media (max-width: 900px) { .rv { grid-template-columns: 1fr; } .rv__photo { position: relative; top: 0; aspect-ratio: 4 / 3; } }
+</style>

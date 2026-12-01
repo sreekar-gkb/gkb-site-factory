@@ -1,0 +1,45 @@
+---
+// Process "accordion": heading and intro on one side, their steps as rows on the other; each row opens (native
+// <details>, first one open) to show its description. align=center stacks the heading centred above the rows.
+import Icon from '../components/Icon.astro';
+import Orn from '../components/Orn.astro';
+import { site, label, links } from '../lib/site';
+import { P } from '../lib/recipe';
+const { tone = 't-alt' } = Astro.props as { tone?: string };
+const p = site.process!;
+---
+<section class:list={['section', tone]} {...P('process')}>
+  <Orn />
+  <div class="wrap pa p-flip">
+    <div class="pa__head p-text">
+      <span class="eyebrow">{label('process', 'Our Process')}</span>
+      <h2 data-reveal="words">{p.heading}</h2>
+      {p.intro && <p class="muted">{p.intro}</p>}
+      {links.process && <a class="link-arrow" href={links.process}>{label('processMore', 'How we work')} <Icon name="arrow" size={16} /></a>}
+    </div>
+    <div class="pa__list" data-reveal>
+      {p.steps.map((s, i) => (
+        <details open={i === 0}>
+          <summary><h3>{s.title}</h3><span class="pa__sign" aria-hidden="true"></span></summary>
+          <p class="muted">{s.text}</p>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>
+<style>
+  .pa { display: grid; grid-template-columns: 1fr 1.5fr; gap: clamp(36px, 6vw, 96px); align-items: start; }
+  :global([data-align="center"]) .pa { grid-template-columns: 1fr; max-width: 820px; }
+  .pa__list { border-top: 1px solid var(--line); }
+  details { border-bottom: 1px solid var(--line); }
+  summary { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 24px 0; cursor: pointer; list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary h3 { margin: 0; font-size: clamp(1.1rem, .6vw + 1rem, 1.45rem); transition: color .3s; }
+  summary:hover h3 { color: var(--accent-text); }
+  .pa__sign { position: relative; flex: none; width: 16px; height: 16px; }
+  .pa__sign::before, .pa__sign::after { content: ''; position: absolute; left: 0; right: 0; top: 7px; height: 2px; background: var(--accent-text); transition: transform .35s; }
+  .pa__sign::after { transform: rotate(90deg); }
+  details[open] .pa__sign::after { transform: rotate(0); }
+  details p { margin: 0; padding: 0 40px 26px 0; max-width: 60ch; }
+  @media (max-width: 900px) { .pa { grid-template-columns: 1fr; } }
+</style>

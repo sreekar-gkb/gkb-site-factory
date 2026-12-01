@@ -4,6 +4,7 @@
 // Sections mirror the business's original site. Optional sections can be left out and their page or
 // block is simply not built. The build fails with a readable message if a file breaks these rules.
 import { z } from 'astro/zod';
+import CAT from '../design/catalog.json';
 
 const id = z.string().regex(/^(m\d{3}|logo)$/, 'photo ids look like m001');
 const t = z.string().min(1);
@@ -44,12 +45,36 @@ export const SiteSchema = z.object({
   // Their own YouTube video (id from the embed URL), shown as a click-to-play still.
   video: z.object({ title: t, youtube: z.string().regex(/^[A-Za-z0-9_-]{11}$/, 'YouTube video id') }).optional(),
   contact: z.object({ heading: t, intro: z.string().default('') }).optional(),
+  // Their other pages, rebuilt from their own blocks (pipeline/lib/map.mjs pagePlan): headings, text, lists and
+  // photos in their order; an FAQ page also has question/answer pairs (shown as an accordion).
+  extraPages: z.array(z.object({
+    id: z.string().regex(/^[a-z0-9-]+$/), title: t, image: id.optional(), intro: z.array(t).default([]),
+    sections: z.array(z.object({ heading: z.string().default(''), paragraphs: z.array(t).default([]), list: z.array(t).default([]), images: z.array(id).default([]),
+      tiles: z.array(z.object({ image: id, title: t })).default([]) })).default([]),
+    faq: z.array(z.object({ q: t, a: z.array(t).min(1) })).default([]),
+    // Their page asks visitors to send something (resume, registration): the demo form is shown on it.
+    form: z.boolean().default(false),
+  })).optional(),
+  // Every page of their site, one concept page each (same path), in the order of their site. kind = which kit
+  // page template shows it; ref = which service page / gallery group / extra page. Empty in older content files:
+  // the kit then builds one page per section it has (src/lib/site.ts defaultPages).
+  pages: z.array(z.object({
+    path: z.string().regex(/^\/[a-z0-9/_-]*$/), from: z.string().default(''), label: t,
+    kind: z.enum(['home', 'about', 'services', 'service', 'process', 'gallery', 'clients', 'team', 'news', 'careers', 'products', 'blog', 'contact', 'faq', 'page']),
+    ref: z.string().optional(),
+    // Their text and photos on this page that the template above does not show: an extra page shown below it.
+    more: z.string().optional(),
+  })).default([]),
+  // Their main menu as on their site: labels in their words, pointing at concept pages (by path).
+  menu: z.array(z.object({ label: t, path: z.string().nullable().default(null), children: z.array(z.object({ label: t, path: z.string() })).default([]) })).default([]),
   // Page names the business itself uses, e.g. { "gallery": "Portfolio" }.
   labels: z.record(z.string(), t).default({}),
   footer: z.object({ about: z.string().default(''), services: z.array(t).default([]) }).default({}),
   images: z.array(z.object({ id, src: z.string(), w: z.number(), h: z.number(), alt: z.string() })).min(1),
 });
 
+const R = CAT.recipe as Record<string, Record<string, unknown>>;
+const SLOTS = Object.keys(R);
 const hex = z.string().regex(/^#[0-9a-f]{6}$/i);
 export const SpecSchema = z.object({
   palette: z.object({
@@ -57,7 +82,7 @@ export const SpecSchema = z.object({
     paper: hex, paperInk: hex, paperMuted: hex, paperAccent: hex,
   }),
   fonts: z.object({ display: t, body: t, css: t, weight: z.number().int().min(300).max(800).default(500) }),
-  motion: z.enum(['calm', 'editorial', 'lively']).default('calm'),
+  motion: z.enum(Object.keys(CAT.motion.presets) as [string, ...string[]]).default('calm'),
   radius: z.enum(['sharp', 'soft', 'round']).default('sharp'),
   pageImages: z.record(z.string(), id).default({}),
   // Legacy preset; a recipe (below) overrides it slot by slot. src/design/catalog.json describes every option.
@@ -73,21 +98,16 @@ export const SpecSchema = z.object({
   texture: z.enum(['none', 'grain']).default('none'),
   // Measured by pipeline/build.mjs: a 'light' logo vanishes on light grounds, a 'dark' one on dark grounds.
   logoTone: z.enum(['light', 'dark', 'mixed']).default('mixed'),
-  // Which variant of each section the site uses (src/sections/<Type><Variant>.astro).
-  recipe: z.object({
-    hero: z.enum(['fullbleed', 'split', 'editorial', 'arch', 'mosaic']).optional(),
-    about: z.enum(['badge', 'stack', 'statement']).optional(),
-    services: z.enum(['cards', 'list', 'rail', 'bento']).optional(),
-    highlights: z.enum(['icons', 'cards', 'statement']).optional(),
-    projects: z.enum(['grid', 'mosaic', 'masonry', 'rail']).optional(),
-    stats: z.enum(['band', 'inline']).optional(),
-    process: z.enum(['rail', 'steps']).optional(),
-    reviews: z.enum(['carousel', 'spotlight']).optional(),
-    logos: z.enum(['wall', 'marquee']).optional(),
-    cta: z.enum(['band', 'split', 'accent']).optional(),
-    pageHero: z.enum(['photo', 'split', 'type']).optional(),
-    footer: z.enum(['columns', 'wordmark']).optional(),
-  }).default({}),
+  // Which variant of each section the site uses (src/sections/<Type><Variant>.astro); options per slot in catalog.json.
+  recipe: z.object(Object.fromEntries(SLOTS.map(s => [s, z.enum(Object.keys(R[s]) as [string, ...string[]]).optional()]))).default({}),
+  // Parameters per slot ({ hero: { flip: 'yes', ratio: 'tall' } }) and for motion ({ motion: { reveal: 'fade' } }).
+  // A parameter the chosen variant does not list in catalog.json is ignored.
+  params: z.record(z.string(), z.record(z.string(), z.string())).default({}).superRefine((p, ctx) => {
+    for (const [slot, vals] of Object.entries(p)) for (const [k, v] of Object.entries(vals)) {
+      const opts = slot === 'motion' ? (CAT.motion.params as Record<string, Record<string, string>>)[k] : (CAT.params as Record<string, Record<string, string>>)[k];
+      if (!opts || !(v in opts)) ctx.addIssue({ code: 'custom', path: [slot, k], message: `unknown parameter value ${k}=${v}` });
+    }
+  }),
 });
 
 export type Site = z.infer<typeof SiteSchema>;

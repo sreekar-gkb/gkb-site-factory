@@ -1,0 +1,38 @@
+---
+// About "quote": their opening paragraph set large like a pull-quote beside a round photo with a thin ring
+// around it; the other paragraphs follow quietly. Personal, founder-led.
+import Img from '../components/Img.astro';
+import Icon from '../components/Icon.astro';
+import Orn from '../components/Orn.astro';
+import { site, links } from '../lib/site';
+import { P } from '../lib/recipe';
+const { tone = 't-alt' } = Astro.props as { tone?: string };
+const i = site.intro!;
+---
+<section class:list={['section', tone]} id="intro" {...P('about')}>
+  <Orn />
+  <div class="wrap aq p-flip">
+    <div class="aq__text p-text">
+      <span class="eyebrow">{i.eyebrow}</span>
+      <h2 class="aq__h" data-reveal="words">{i.heading}</h2>
+      <blockquote class="aq__quote" data-reveal>{i.paragraphs[0]}</blockquote>
+      {i.paragraphs.slice(1).map(p => <p class="muted" data-reveal>{p}</p>)}
+      {i.link && links.about && <a class="link-arrow" href={links.about}>{i.link} <Icon name="arrow" size={16} /></a>}
+    </div>
+    <div class="aq__media" data-reveal>
+      <span class="aq__ring" aria-hidden="true"></span>
+      <div class="photo aq__photo p-ratio"><Img id={i.image} sizes="(max-width: 900px) 80vw, 36vw" /></div>
+    </div>
+  </div>
+</section>
+<style>
+  .aq { display: grid; grid-template-columns: 1.4fr 1fr; gap: clamp(40px, 7vw, 110px); align-items: center; }
+  .aq__h { font-size: clamp(1.2rem, .8vw + 1rem, 1.7rem); margin-bottom: 1.1em; color: var(--muted); }
+  .aq__quote { position: relative; margin: 0 0 1.2em; padding: 0; font: var(--display-weight) clamp(1.2rem, 1vw + 1rem, 1.75rem)/1.5 var(--font-display); letter-spacing: -0.005em; }
+  .aq__media { position: relative; width: min(100%, 460px); margin-inline: auto; }
+  .aq__ring { position: absolute; inset: -5%; border: 1px solid var(--accent-text); border-radius: 50%; opacity: .55; transform: rotate(-12deg) scaleX(1.04); }
+  .aq__photo { aspect-ratio: 1; border-radius: 50%; }
+  .aq__photo :global(img) { width: 100%; height: 100%; object-fit: cover; }
+  :global([data-align="center"]) .aq__quote { margin-inline: auto; max-width: 30ch; }
+  @media (max-width: 900px) { .aq { grid-template-columns: 1fr; } .aq__media { width: min(80%, 380px); } }
+</style>

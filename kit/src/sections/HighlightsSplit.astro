@@ -1,0 +1,47 @@
+---
+// Highlights "split": their heading pinned on the left while the points run down the right as ruled rows on a
+// raised panel. Structured, corporate. A single point reads as one centred statement.
+import SectionHead from '../components/SectionHead.astro';
+import Orn from '../components/Orn.astro';
+import { site } from '../lib/site';
+import { P } from '../lib/recipe';
+const { tone = 't-alt' } = Astro.props as { tone?: string };
+const h = site.highlights!;
+---
+<section class:list={['section', tone]} {...P('highlights')}>
+  <Orn />
+  <div class="wrap">
+    {h.items.length === 1 ? <>
+      <SectionHead eyebrow={site.business.name.replace(/[™®]/g, '')} title={h.heading} align="center" />
+      <p class="statement-one" data-reveal>{h.items[0].text || h.items[0].title}</p>
+    </> : (
+      <div class="hs p-flip">
+        <div class="hs__head p-text">
+          <span class="eyebrow">{site.business.name.replace(/[™®]/g, '')}</span>
+          <h2 data-reveal="words">{h.heading}</h2>
+        </div>
+        <ol class="hs__panel card p-plane" data-reveal="stagger">
+          {h.items.map(x => (
+            <li class="hs__row p-text">
+              <h3>{x.title}</h3>
+              {x.text && <p class="muted">{x.text}</p>}
+            </li>
+          ))}
+        </ol>
+      </div>
+    )}
+  </div>
+</section>
+<style>
+  .hs { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(32px, 6vw, 96px); align-items: start; }
+  .hs__head { position: sticky; top: 150px; }
+  .hs__head h2 { margin: 0; }
+  .hs__panel { list-style: none; margin: 0; padding: clamp(8px, 1.4vw, 20px) clamp(24px, 3.4vw, 48px); background: var(--raised); }
+  .hs__row { padding: clamp(22px, 2.4vw, 32px) 0; border-top: 1px solid var(--line); }
+  .hs__row:first-child { border-top: 0; }
+  .hs__row h3 { margin: 0 0 .35em; font-size: clamp(1.2rem, .8vw + 1rem, 1.6rem); }
+  .hs__row p { margin: 0; font-size: .96rem; }
+  :global([data-align="center"]) .hs { grid-template-columns: 1fr; }
+  :global([data-align="center"]) .hs__head { position: static; }
+  @media (max-width: 900px) { .hs { grid-template-columns: 1fr; } .hs__head { position: static; } }
+</style>

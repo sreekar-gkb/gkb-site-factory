@@ -1,0 +1,31 @@
+---
+// Logos "cards": each client logo on its own small raised card that tilts toward the pointer (premium).
+import Img from '../components/Img.astro';
+import Icon from '../components/Icon.astro';
+import Orn from '../components/Orn.astro';
+import SectionHead from '../components/SectionHead.astro';
+import { site, label, links } from '../lib/site';
+import { P } from '../lib/recipe';
+const { tone = 't-light' } = Astro.props as { tone?: string };
+const c = site.clients!;
+---
+{c.logos.length > 0 && (
+  <section class:list={['section--tight', 'lc', tone]} {...P('logos')}>
+    <Orn />
+    <div class="wrap">
+      <SectionHead title={c.heading} intro={c.intro} align="left" />
+      <ul class="lc__row" data-reveal="stagger">{c.logos.map(id => <li><div class="card lc__card" data-tilt><Img id={id} sizes="200px" /></div></li>)}</ul>
+      {c.names.length > 0 && links.clients && <p class="lc__more p-text"><a class="link-arrow" href={links.clients}>{label('clientsMore', 'All clients')} <Icon name="arrow" size={16} /></a></p>}
+    </div>
+  </section>
+)}
+<style>
+  .lc { overflow-x: clip; }
+  .lc__row { list-style: none; margin: 0; padding: 0 14px 14px 0; display: flex; flex-wrap: wrap; gap: clamp(16px, 2vw, 26px); }
+  :global([data-align="center"]) .lc__row { justify-content: center; }
+  .lc__row li { width: clamp(150px, 15vw, 200px); }
+  .lc__card { display: grid; place-items: center; aspect-ratio: 3 / 2; padding: 20px; border: 1px solid var(--line); background: var(--raised); }
+  .lc__card :global(img) { max-height: 100%; width: auto; max-width: 100%; object-fit: contain; mix-blend-mode: multiply; }
+  .lc__more { margin: 24px 0 0; }
+  @media (max-width: 560px) { .lc__row { gap: 12px; } .lc__row li { width: calc(50% - 12px); } }
+</style>

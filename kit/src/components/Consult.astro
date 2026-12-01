@@ -1,8 +1,10 @@
 ---
-// Closing call to action on every page, in the variant this site's recipe chose (src/sections/Cta*.astro).
-import CtaBand from '../sections/CtaBand.astro';
-import CtaSplit from '../sections/CtaSplit.astro';
-import CtaAccent from '../sections/CtaAccent.astro';
+// Closing call to action on every page, in the variant this site's recipe chose (spec.recipe.cta):
+// src/sections/Cta<Variant>.astro, described in src/design/catalog.json.
 import { recipe } from '../lib/recipe';
+const mods = import.meta.glob('../sections/Cta*.astro', { eager: true }) as Record<string, { default: any }>;
+const v = recipe.cta;
+const V = mods[`../sections/Cta${v[0].toUpperCase()}${v.slice(1)}.astro`]?.default;
+if (!V) throw new Error(`recipe.cta = "${v}" has no src/sections/Cta${v[0].toUpperCase()}${v.slice(1)}.astro`);
 ---
-{recipe.cta === 'split' ? <CtaSplit /> : recipe.cta === 'accent' ? <CtaAccent /> : <CtaBand />}
+<V />

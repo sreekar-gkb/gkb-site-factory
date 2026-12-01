@@ -3,13 +3,16 @@
 // uncovered as you scroll; lightbox on click.
 import PhotoLink from '../components/PhotoLink.astro';
 import SectionHead from '../components/SectionHead.astro';
-import { site, label } from '../lib/site';
+import Orn from '../components/Orn.astro';
+import { site, label, links } from '../lib/site';
+import { P } from '../lib/recipe';
 const { tone = 't-base' } = Astro.props as { tone?: string };
 const f = site.featured!;
 ---
-<section class:list={['section', tone]}>
+<section class:list={['section', tone]} {...P('projects')}>
+  <Orn />
   <div class="wrap">
-    <SectionHead eyebrow={label('projects', 'Projects')} title={f.heading} link={site.gallery ? { href: '/gallery', text: label('galleryMore', 'View gallery') } : undefined} />
+    <SectionHead eyebrow={label('projects', 'Projects')} title={f.heading} link={links.gallery ? { href: links.gallery, text: label('galleryMore', 'View gallery') } : undefined} />
     <div class="ms">
       {f.images.map((id, i) => <div class="ms__i" data-reveal="clip" style={`transition-delay:${(i % 3) * 110}ms`}><PhotoLink id={id} group="featured" sizes="(max-width: 700px) 50vw, 33vw" class="ms__p shape" tilt={false} /></div>)}
     </div>
@@ -18,6 +21,8 @@ const f = site.featured!;
 <style>
   .ms { columns: 3 260px; column-gap: 14px; }
   .ms__i { break-inside: avoid; margin-bottom: 14px; }
+  :global([data-plane="layered"]) .ms { column-gap: 28px; }
+  :global([data-plane="layered"]) .ms__i { margin-bottom: 28px; padding-right: 14px; }
   .ms__i :global(.ms__p) { display: block; }
   .ms__i :global(.ms__p img) { height: auto; }
 </style>

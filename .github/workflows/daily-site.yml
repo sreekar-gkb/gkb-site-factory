@@ -111,7 +111,7 @@ jobs:
         run: |
           git config user.name "gkb-site-factory[bot]"
           git config user.email "sreekar-gkb@users.noreply.github.com"
-          git add data/build_attempts.json data/redesigned.json registry/kit-sites.json registry/looks/ sites/ 2>/dev/null || true
+          git add data/build_attempts.json data/redesigned.json registry/kit-sites.json registry/looks/ kit/LIBRARY.md sites/ 2>/dev/null || true
           git commit -m "Daily site run ${{ github.run_number }}: $(node -e "const s=require('./out/build/status.json');console.log((s.target?.project||'none')+' '+s.outcome)" 2>/dev/null)" || echo "no change"
           for i in 1 2 3 4 5; do git pull --rebase --autostash && git push && break; echo "push failed (another run pushed at the same time?), retrying"; sleep $((i * 10)); done
       - name: Report as an Issue

@@ -11,6 +11,7 @@ import path from 'node:path';
 import { execSync } from 'node:child_process';
 import sharp from 'sharp';
 import { fixLight } from './lib/color.mjs';
+import * as L from './lib/layouts.mjs';
 
 const T = JSON.parse(fs.readFileSync('out/build/target.json', 'utf8'));
 const site = JSON.parse(fs.readFileSync('out/build/content.json', 'utf8'));
@@ -29,6 +30,21 @@ catch (e) {
   for (const f of fs.readdirSync(DIR)) fs.rmSync(path.join(DIR, f), { recursive: true, force: true, maxRetries: 5, retryDelay: 400 });
 }
 fs.cpSync(KIT, DIR, { recursive: true, filter: s => !/[\\/](node_modules|dist|\.astro)([\\/]|$)/.test(path.relative(KIT, s) ? '/' + path.relative(KIT, s) : '') });
+// Only the section variants this site uses (its choice per slot and that variant's fallbacks, catalog.json): the
+// pages find variants by file name, and Astro bundles the styles of every variant file it finds into every page
+// (the whole library added ~150 KB of CSS before the first paint).
+{
+  const slotFile = (slot, v) => `${slot[0].toUpperCase()}${slot.slice(1)}${v[0].toUpperCase()}${v.slice(1)}.astro`;
+  const keep = new Set();
+  for (const slot of L.SLOTS) {
+    let v = spec.recipe?.[slot];
+    if (!v || !L.CAT.recipe[slot][v]) { L.variants(slot).forEach(x => keep.add(slotFile(slot, x))); continue; } // legacy preset: keep the slot whole
+    for (let k = 0; v && k < 8; k++, v = L.CAT.recipe[slot][v].fallback) keep.add(slotFile(slot, v));
+  }
+  if (keep.has('FooterWordmark.astro')) keep.add('FooterColumns.astro');
+  const dir = `${DIR}/src/sections`;
+  for (const f of fs.readdirSync(dir)) if (!keep.has(f)) fs.rmSync(`${dir}/${f}`);
+}
 // src/content and src/design are empty in the kit (git does not keep empty folders): create them.
 for (const d of ['src/content', 'src/design']) fs.mkdirSync(`${DIR}/${d}`, { recursive: true });
 fs.writeFileSync(`${DIR}/src/content/site.json`, JSON.stringify(site, null, 1));

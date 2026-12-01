@@ -2,23 +2,26 @@
 // About "badge": their photo in an offset frame with a floating stat (years / projects) on it, their text beside.
 import Img from '../components/Img.astro';
 import Icon from '../components/Icon.astro';
-import { site } from '../lib/site';
+import Orn from '../components/Orn.astro';
+import { site, links } from '../lib/site';
+import { P } from '../lib/recipe';
 const { tone = 't-alt' } = Astro.props as { tone?: string };
 const { intro, stats } = site;
 const i = intro!;
 const badge = stats?.items.find(s => /project|year|since|client/i.test(s.label)) ?? stats?.items[0];
 ---
-<section class:list={['section', tone]} id="intro">
-  <div class="wrap ab">
+<section class:list={['section', tone]} id="intro" {...P('about')}>
+  <Orn />
+  <div class="wrap ab p-flip">
     <div class="ab__media frame" data-reveal>
-      <div class="photo shape ab__photo"><Img id={i.image} sizes="(max-width: 900px) 100vw, 42vw" /></div>
+      <div class="photo shape ab__photo p-ratio"><Img id={i.image} sizes="(max-width: 900px) 100vw, 42vw" /></div>
       {badge && <div class="ab__badge t-dark"><strong data-count>{badge.value}</strong><span>{badge.label}</span></div>}
     </div>
     <div>
       <span class="eyebrow">{i.eyebrow}</span>
       <h2 data-reveal="words">{i.heading}</h2>
       {i.paragraphs.map((p, k) => <p class={k ? 'muted' : 'lead'} data-reveal>{p}</p>)}
-      {i.link && site.aboutPage && <a class="link-arrow" href="/about">{i.link} <Icon name="arrow" size={16} /></a>}
+      {i.link && links.about && <a class="link-arrow" href={links.about}>{i.link} <Icon name="arrow" size={16} /></a>}
     </div>
   </div>
 </section>

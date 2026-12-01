@@ -1,22 +1,18 @@
-// Which variant of each section this site uses. spec.recipe picks slot by slot; anything it leaves out comes
-// from the legacy preset in spec.home. All variants live in src/sections/ and are described for the design
-// step in src/design/catalog.json.
+// Which variant of each section this site uses, and with which parameters. spec.recipe picks slot by slot;
+// anything it leaves out comes from the legacy preset in spec.home. Every variant lives in src/sections/ (or
+// components/PageHero, Footer, Consult) and is described, with the parameters it honours and the least content it
+// needs, in src/design/catalog.json. pipeline/spec-ai.mjs applies the same content-fit rules (count/fit below).
+import CAT from '../design/catalog.json';
 import { site, spec } from './site';
 
-const PRESETS = {
+type Variant = { d: string; params: string[]; min: number; stats?: boolean; fallback?: string; place?: string; kind?: string };
+export const CATALOG = CAT.recipe as unknown as Record<string, Record<string, Variant>>;
+export const SLOTS = Object.keys(CATALOG);
+
+const PRESETS: Record<string, Record<string, string>> = {
   showcase: { hero: 'fullbleed', about: 'badge', services: 'cards', highlights: 'icons', projects: 'grid', stats: 'band', process: 'steps', reviews: 'carousel', logos: 'wall', cta: 'band', pageHero: 'photo', footer: 'columns' },
   practice: { hero: 'split', about: 'stack', services: 'list', highlights: 'cards', projects: 'mosaic', stats: 'inline', process: 'rail', reviews: 'spotlight', logos: 'marquee', cta: 'band', pageHero: 'photo', footer: 'columns' },
-} as const;
-
-export const recipe = { ...PRESETS[spec.home], ...spec.recipe } as {
-  hero: 'fullbleed' | 'split' | 'editorial' | 'arch' | 'mosaic'; about: 'badge' | 'stack' | 'statement';
-  services: 'cards' | 'list' | 'rail' | 'bento'; highlights: 'icons' | 'cards' | 'statement'; projects: 'grid' | 'mosaic' | 'masonry' | 'rail';
-  stats: 'band' | 'inline'; process: 'rail' | 'steps'; reviews: 'carousel' | 'spotlight'; logos: 'wall' | 'marquee';
-  cta: 'band' | 'split' | 'accent'; pageHero: 'photo' | 'split' | 'type'; footer: 'columns' | 'wordmark';
 };
-
-/** Heroes that put the navigation over their photo. */
-export const overlayHero = recipe.hero === 'fullbleed' || recipe.hero === 'editorial';
 
 /** Their photos in a sensible order for layered layouts (no logos, no repeats), excluding `skip`. */
 export function photoPool(skip: string[] = []) {
@@ -27,6 +23,51 @@ export function photoPool(skip: string[] = []) {
   for (const id of order) if (id && !logos.has(id) && !skip.includes(id) && !out.includes(id)) out.push(id);
   return out;
 }
+
+/** How much content a slot has, the measure catalog.json "min" is compared with. */
+export function count(slot: string, kind = 'either'): number {
+  const c = site.clients;
+  switch (slot) {
+    case 'about': return site.intro ? new Set([site.intro.image, ...(site.aboutPage?.images || [])]).size : 0;
+    case 'services': return site.services.items.length;
+    case 'highlights': return site.highlights?.items.length ?? 0;
+    case 'projects': return site.featured?.images.length ?? 0;
+    case 'stats': return site.stats?.items.length ?? 0;
+    case 'process': return site.process?.steps.length ?? 0;
+    case 'reviews': return site.testimonials?.items.length ?? 0;
+    case 'logos': return !c ? 0 : kind === 'logos' ? c.logos.length : Math.max(c.names.length, c.logos.length);
+    default: return photoPool().length; // hero, cta, pageHero, footer
+  }
+}
+
+/** The variant actually shown: the chosen one if their content suits it, else its fallback (catalog.json), in a chain. */
+export function fit(slot: string, v: string): string {
+  const opts = CATALOG[slot];
+  let cur = Object.prototype.hasOwnProperty.call(opts, v) ? v : Object.keys(opts)[0];
+  for (let k = 0; k < 8; k++) {
+    const o = opts[cur];
+    const ok = count(slot, o.kind) >= o.min && (!o.stats || !!site.stats);
+    if (ok || !o.fallback) return cur;
+    cur = o.fallback;
+  }
+  return Object.keys(opts)[0];
+}
+
+const chosen = { ...PRESETS[spec.home], ...(spec.recipe as Record<string, string>) };
+export const recipe = Object.fromEntries(SLOTS.map(s => [s, fit(s, chosen[s])])) as Record<string, string>;
+
+/** Parameters of a slot that its variant honours (catalog.json "params"), defaults left out. */
+export function params(slot: string): Record<string, string> {
+  const allowed = CATALOG[slot][recipe[slot]]?.params ?? [];
+  const P = CAT.params as Record<string, Record<string, string>>;
+  const mine = (spec.params as Record<string, Record<string, string>>)[slot] ?? {};
+  return Object.fromEntries(allowed.filter(k => mine[k] && mine[k] !== Object.keys(P[k])[0]).map(k => [k, mine[k]]));
+}
+/** Data attributes for a section's root element: data-flip, data-ratio, data-orn, data-align, data-plane (global.css). */
+export const P = (slot: string) => Object.fromEntries(Object.entries(params(slot)).map(([k, v]) => [`data-${k}`, v]));
+
+/** Heroes that put the navigation over their photo. */
+export const overlayHero = recipe.hero === 'fullbleed' || recipe.hero === 'editorial';
 
 /** A year ("1987") is shown as is; other numbers count up when they come into view. */
 export const isYear = (v: string) => /^(19|20)[0-9][0-9]$/.test(v);

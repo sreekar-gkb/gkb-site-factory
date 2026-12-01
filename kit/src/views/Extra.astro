@@ -1,0 +1,108 @@
+---
+// Any other page of their site (site.extraPages): "Join as a professional", "Vision & Mission", "Careers" with a
+// form, an FAQ... rebuilt from their own blocks in their order: each heading with its text, lists and photos.
+// Questions and answers (faq) show as an accordion: native <details>, so it works with keyboard, screen readers
+// and without JavaScript. Every photo is shown (the last one widens to fill its row).
+import Icon from '../components/Icon.astro';
+import PhotoLink from '../components/PhotoLink.astro';
+import Img from '../components/Img.astro';
+import DemoForm from '../components/DemoForm.astro';
+import { site, links, label } from '../lib/site';
+import { lastSpan } from '../lib/recipe';
+const { id } = Astro.props as { id: string };
+const x = site.extraPages!.find(p => p.id === id)!;
+const cols = (n: number) => (n >= 3 ? 3 : n);
+---
+{x.intro.length > 0 && (
+  <section class="section--tight on-paper">
+    <div class="wrap xp__intro">{x.intro.map((p, i) => <p class={i ? 'muted' : 'lead'} data-reveal>{p}</p>)}</div>
+  </section>
+)}
+{x.sections.map((s, k) => (
+  <section class:list={['section', { 'on-paper': k % 2 === 1 }]}>
+    <div class:list={['wrap', 'xp', { 'xp--text': !s.images.length, 'xp--tiles': s.tiles.length > 0 }]}>
+      {(s.heading || s.paragraphs.length > 0 || s.list.length > 0) && (
+        <div class="xp__text">
+          {s.heading && <h2 data-reveal="words">{s.heading}</h2>}
+          {s.paragraphs.map((p, i) => <p class={i || !s.heading ? 'muted' : 'lead'} data-reveal>{p}</p>)}
+          {s.list.length > 0 && <ul class="xp__list" data-reveal="stagger">{s.list.map(li => <li><Icon name="check" size={18} /><span>{li}</span></li>)}</ul>}
+        </div>
+      )}
+      {s.tiles.length > 0 && (
+        <ul class="xp__tiles" data-reveal="stagger">
+          {s.tiles.map(t => <li class="card xp__tile" data-glow><div class="photo xp__tph"><Img id={t.image} sizes="(max-width: 700px) 45vw, 220px" /></div><h3>{t.title}</h3></li>)}
+        </ul>
+      )}
+      {s.images.length > 0 && (
+        <div class="xp__grid" data-reveal="stagger" style={`--c:${cols(s.images.length)}`}>
+          {s.images.map((im, i) => <PhotoLink id={im} group={`${x.id}-${k}`} sizes="(max-width: 700px) 50vw, 30vw" class="xp__ph"
+            style={i === s.images.length - 1 ? `--span:${lastSpan(s.images.length, cols(s.images.length))};--spanm:${lastSpan(s.images.length, 2)}` : undefined} />)}
+        </div>
+      )}
+    </div>
+  </section>
+))}
+{x.form && (
+  <section class="section on-surface">
+    <div class="wrap xp__form" data-reveal><DemoForm /></div>
+  </section>
+)}
+{x.faq.length > 0 && (
+  <section class="section">
+    <div class="wrap faq">
+      <div class="faq__head">
+        <h2 data-reveal="words">{x.title}</h2>
+        <a class="link-arrow" href={links.contact}>{label('contact', 'Contact')} <Icon name="arrow" size={16} /></a>
+      </div>
+      <div class="faq__list" data-reveal="stagger">
+        {x.faq.map((f, i) => (
+          <details class="faq__item" open={i === 0}>
+            <summary><span>{f.q}</span><span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__a">{f.a.map(p => <p class="muted">{p}</p>)}</div>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+)}
+<style>
+  .xp__intro { columns: 2 340px; column-gap: 56px; }
+  .xp__intro p { break-inside: avoid; }
+  .xp { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: clamp(32px, 5vw, 80px); align-items: start; }
+  .xp--text { grid-template-columns: minmax(0, 1fr); max-width: 880px; }
+  .xp__text { position: sticky; top: 140px; }
+  .xp--text .xp__text { position: static; }
+  .xp__list { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 12px; }
+  .xp__list li { display: grid; grid-template-columns: 18px 1fr; gap: 12px; align-items: start; color: var(--muted); }
+  .xp__list :global(svg) { color: var(--accent-text); margin-top: 5px; }
+  .xp__grid { display: grid; grid-template-columns: repeat(var(--c), 1fr); gap: 12px; perspective: 1200px; }
+  .xp__grid > :global(.xp__ph) { aspect-ratio: 4 / 5; }
+  .xp__grid > :global(.xp__ph:last-child) { grid-column: span var(--span, 1); aspect-ratio: auto; min-height: 200px; }
+  .xp__text:only-child { position: static; }
+  .xp--tiles { grid-template-columns: minmax(0, 1fr); }
+  .xp--tiles .xp__text { position: static; max-width: 760px; }
+  .xp__tiles { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(190px, 100%), 1fr)); gap: 16px; perspective: 1200px; }
+  .xp__tile { padding: 12px 12px 18px; text-align: center; }
+  .xp__tph { aspect-ratio: 1; margin-bottom: 14px; border-radius: var(--r); }
+  .xp__tile h3 { font-size: 1.05rem; margin: 0; }
+  .xp__form { max-width: 760px; padding: clamp(28px, 4vw, 48px); background: var(--bg); border-radius: var(--r-lg); border-top: 1px solid var(--accent); }
+  .faq { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: clamp(32px, 5vw, 80px); align-items: start; }
+  .faq__head { position: sticky; top: 140px; }
+  .faq__list { border-top: 1px solid var(--line); }
+  .faq__item { border-bottom: 1px solid var(--line); }
+  .faq__item summary { display: flex; justify-content: space-between; gap: 24px; align-items: center; padding: 24px 4px; cursor: pointer; list-style: none;
+    font: var(--display-weight) clamp(1.08rem, .5vw + 1rem, 1.35rem)/1.35 var(--font-display); transition: color .3s; }
+  .faq__item summary::-webkit-details-marker { display: none; }
+  .faq__item summary:hover { color: var(--accent-text); }
+  .faq__icon { position: relative; flex: none; width: 36px; height: 36px; border-radius: 999px; border: 1px solid var(--line); transition: transform .35s cubic-bezier(.2,.7,.2,1), background-color .3s; }
+  .faq__icon::before, .faq__icon::after { content: ''; position: absolute; left: 50%; top: 50%; width: 12px; height: 1.5px; background: currentColor; transform: translate(-50%, -50%); }
+  .faq__icon::after { transform: translate(-50%, -50%) rotate(90deg); transition: transform .35s; }
+  .faq__item[open] .faq__icon { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+  .faq__item[open] .faq__icon::after { transform: translate(-50%, -50%) rotate(0deg); }
+  .faq__a { padding: 0 4px 22px; animation: gkbRise .45s cubic-bezier(.2,.7,.2,1) both; }
+  .faq__a p:last-child { margin-bottom: 0; }
+  @media (max-width: 900px) {
+    .xp, .faq { grid-template-columns: minmax(0, 1fr); } .xp__text, .faq__head { position: static; }
+    .xp__grid { grid-template-columns: 1fr 1fr; } .xp__grid > :global(.xp__ph:last-child) { grid-column: span var(--spanm, 1); }
+  }
+</style>

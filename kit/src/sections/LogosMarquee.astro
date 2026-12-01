@@ -1,6 +1,8 @@
 ---
 // Logos "marquee": an endless, slow strip of their client names (or logos) right under the hero; pauses on hover.
 import Img from '../components/Img.astro';
+import Orn from '../components/Orn.astro';
+import { P } from '../lib/recipe';
 import { site } from '../lib/site';
 const { tone = 't-alt' } = Astro.props as { tone?: string };
 const c = site.clients!;
@@ -8,7 +10,8 @@ const useNames = c.names.length >= 4;
 const items = useNames ? c.names : c.logos;
 ---
 {items.length > 0 && (
-  <section class:list={['mq', tone]} aria-label={c.heading}>
+  <section class:list={['mq', tone]} aria-label={c.heading} {...P('logos')}>
+    <Orn />
     <p class="mq__label">{c.heading}</p>
     <div class="mq__viewport">
       <ul class="mq__track" style={`--dur:${Math.max(30, items.length * 3.2)}s`}>

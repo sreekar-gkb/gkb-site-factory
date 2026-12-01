@@ -1,0 +1,41 @@
+---
+// Reviews "featured": the first review set large in a calm centred column, the others smaller on cards beneath.
+import Orn from '../components/Orn.astro';
+import { site } from '../lib/site';
+import { P } from '../lib/recipe';
+const { tone = 't-alt' } = Astro.props as { tone?: string };
+const t = site.testimonials!;
+const [first, ...rest] = t.items;
+---
+<section class:list={['section', tone]} {...P('reviews')}>
+  <Orn />
+  <div class="wrap">
+    <div class="rf__main p-text" data-reveal>
+      <span class="eyebrow">{t.heading}</span>
+      {t.intro && <p class="muted">{t.intro}</p>}
+      <span class="rf__mark" aria-hidden="true">&ldquo;</span>
+      <blockquote>{first.quote}</blockquote>
+      <p class="rf__who"><strong>{first.name}</strong>{first.role && <span class="muted"> · {first.role}</span>}</p>
+    </div>
+    <ul class="rf__rest" data-reveal="stagger" style={`--cols:${Math.min(rest.length, 3)}`}>
+      {rest.map(r => (
+        <li class="card rf__card p-text">
+          <blockquote>{r.quote}</blockquote>
+          <p class="rf__who"><strong>{r.name}</strong>{r.role && <span class="muted"> · {r.role}</span>}</p>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>
+<style>
+  .rf__main { max-width: 52rem; margin: 0 auto clamp(44px, 6vw, 80px); }
+  .rf__main > p.muted { margin: 12px 0 0; max-width: 46ch; }
+  :global([data-align="center"]) .rf__main > p.muted { margin-inline: auto; }
+  .rf__mark { display: block; height: 52px; margin-top: 28px; color: var(--accent-text); font: 500 7rem/1 var(--font-display); }
+  .rf__main blockquote { margin: 0 0 24px; font: var(--display-weight) clamp(1.5rem, 1.8vw + 1rem, 2.5rem)/1.35 var(--font-display); }
+  .rf__rest { list-style: none; margin: 0; padding: 0 16px 16px 0; display: grid; grid-template-columns: repeat(var(--cols), 1fr); gap: 22px; }
+  .rf__card { padding: 28px 26px; }
+  .rf__card blockquote { margin: 0 0 16px; font: 400 .98rem/1.6 var(--font-body); }
+  .rf__who { margin: 0; font-size: .9rem; }
+  @media (max-width: 900px) { .rf__rest { grid-template-columns: 1fr; } }
+</style>

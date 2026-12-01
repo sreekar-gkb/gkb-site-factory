@@ -1,0 +1,49 @@
+---
+// Call to action "card": one of their photos full width, with a contact card floating over its lower corner
+// (phone, email, address, buttons). Flip moves the card to the other side; align centres its text.
+import Img from '../components/Img.astro';
+import Icon from '../components/Icon.astro';
+import Orn from '../components/Orn.astro';
+import { site, tel, phone, email, links } from '../lib/site';
+import { photoPool, P } from '../lib/recipe';
+const heading = site.hero.ctas[1] ?? site.hero.ctas[0] ?? 'Get in touch';
+const photo = photoPool([site.hero.image]).at(-1) ?? site.hero.image;
+const b = site.business;
+---
+<section class="cc t-base" {...P('cta')}>
+  <Orn />
+  <div class="cc__photo" data-reveal="clip"><Img id={photo} sizes="100vw" alt="" /></div>
+  <div class="wrap cc__row p-flip">
+    <span aria-hidden="true"></span>
+    <div class="card cc__card p-plane p-text" data-reveal>
+      <span class="eyebrow">{b.name}</span>
+      <h2>{heading}</h2>
+      {site.contact?.intro && <p class="muted">{site.contact.intro}</p>}
+      <ul class="cc__facts">
+        {phone && <li><Icon name="phone" size={18} /><a href={tel}>{phone}</a></li>}
+        {email && <li><Icon name="mail" size={18} /><a href={`mailto:${email}`}>{email}</a></li>}
+        {b.address && <li><Icon name="pin" size={18} /><span>{b.address}</span></li>}
+      </ul>
+      <div class="btns">
+        {phone && <a class="btn" href={tel} data-magnetic>{site.hero.ctas[0] ?? 'Call Now'}</a>}
+        <a class="btn btn--ghost" href={links.contact}>Enquiry form</a>
+      </div>
+    </div>
+  </div>
+</section>
+<style>
+  .cc { padding-block: clamp(40px, 5vw, 72px) clamp(56px, 7vw, 100px); overflow-x: clip; }
+  .cc__photo { height: clamp(320px, 46vw, 640px); overflow: hidden; background: var(--raised); }
+  .cc__photo :global(img) { width: 100%; height: 100%; object-fit: cover; }
+  .cc__row { display: grid; grid-template-columns: 1fr minmax(0, 480px); margin-top: calc(-1 * clamp(150px, 23vw, 330px)); position: relative; }
+  .cc__card { padding: clamp(28px, 3.4vw, 48px); background: var(--raised); border: 1px solid var(--line); box-shadow: var(--shadow); }
+  .cc h2 { font-size: clamp(1.9rem, 2.2vw + 1rem, 3rem); margin-bottom: .4em; }
+  .cc__facts { list-style: none; margin: 0 0 26px; padding: 0; display: grid; gap: 10px; }
+  .cc__facts li { display: grid; grid-template-columns: 18px 1fr; gap: 12px; color: var(--muted); text-align: left; }
+  .cc__facts :global(svg) { color: var(--accent-text); margin-top: 4px; }
+  .cc__facts a { text-decoration: none; }
+  :global([data-align="center"]) .cc__row { grid-template-columns: minmax(0, 520px); justify-content: center; }
+  :global([data-align="center"]) .cc__row > span { display: none; }
+  :global([data-align="center"]) .cc__facts { justify-content: center; justify-items: center; }
+  @media (max-width: 760px) { .cc__row { grid-template-columns: 1fr !important; } .cc__row > span { display: none; } }
+</style>

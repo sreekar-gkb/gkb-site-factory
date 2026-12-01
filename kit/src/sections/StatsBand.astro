@@ -2,11 +2,11 @@
 // Stats "band": their numbers counting up over one of their photos that moves slower than the page (parallax).
 import Img from '../components/Img.astro';
 import { site } from '../lib/site';
-import { isYear, photoPool } from '../lib/recipe';
+import { isYear, photoPool, P } from '../lib/recipe';
 const s = site.stats!;
 const photo = s.image ?? photoPool([site.hero.image])[1] ?? site.hero.image;
 ---
-<section class="sb t-dark">
+<section class="sb t-dark" {...P('stats')}>
   <div class="sb__img" data-parallax="0.25"><Img id={photo} sizes="100vw" alt="" /></div>
   <dl class="wrap sb__grid" data-reveal="stagger" style={`--cols:${Math.min(s.items.length, 4)}`}>
     {s.items.map(x => <div><dt data-count={isYear(x.value) ? undefined : ''}>{x.value}</dt><dd>{x.label}</dd></div>)}
@@ -21,5 +21,8 @@ const photo = s.image ?? photoPool([site.hero.image])[1] ?? site.hero.image;
   .sb__grid > div + div { border-left: 1px solid color-mix(in srgb, var(--accent-text) 30%, transparent); }
   .sb dt { font: var(--display-weight) clamp(3rem, 5.6vw, 5.2rem)/1 var(--font-display); color: var(--accent-text); }
   .sb dd { margin: 12px 0 0; font: 500 .78rem/1.4 var(--font-body); letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
+  /* align=center: the figures gather in a centred group instead of filling the full width */
+  :global([data-align="center"]) .sb__grid { display: flex; flex-wrap: wrap; justify-content: center; max-width: 1100px; }
+  :global([data-align="center"]) .sb__grid > div { flex: 0 1 320px; padding-inline: 28px; }
   @media (max-width: 700px) { .sb__grid { grid-template-columns: 1fr 1fr; row-gap: 44px; } .sb__grid > div:nth-child(odd) { border-left: 0; } }
 </style>

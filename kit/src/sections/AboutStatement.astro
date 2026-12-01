@@ -3,8 +3,9 @@
 // columns, then a strip of three of their photos uncovered one by one as you scroll.
 import Img from '../components/Img.astro';
 import Icon from '../components/Icon.astro';
-import { site } from '../lib/site';
-import { photoPool } from '../lib/recipe';
+import { site, links } from '../lib/site';
+import Orn from '../components/Orn.astro';
+import { photoPool, P } from '../lib/recipe';
 const { tone = 't-alt' } = Astro.props as { tone?: string };
 const i = site.intro!;
 // The large statement is their opening sentence(s), up to ~180 characters; the rest of that paragraph and the
@@ -15,7 +16,8 @@ const lead = first.slice(0, cut).trim();
 const rest = [first.slice(cut).trim(), ...i.paragraphs.slice(1)].filter(Boolean);
 const strip = [i.image, ...photoPool([site.hero.image, i.image])].slice(0, 3);
 ---
-<section class:list={['section', tone]} id="intro">
+<section class:list={['section', tone]} id="intro" {...P('about')}>
+  <Orn />
   <div class="wrap sm">
     <div class="sm__top">
       <span class="eyebrow">{i.eyebrow}</span>
@@ -23,7 +25,7 @@ const strip = [i.image, ...photoPool([site.hero.image, i.image])].slice(0, 3);
     </div>
     <p class="sm__lead" data-reveal>{lead}</p>
     {rest.length > 0 && <div class="sm__cols">{rest.map(p => <p class="muted" data-reveal>{p}</p>)}</div>}
-    {i.link && site.aboutPage && <a class="link-arrow" href="/about">{i.link} <Icon name="arrow" size={16} /></a>}
+    {i.link && links.about && <a class="link-arrow" href={links.about}>{i.link} <Icon name="arrow" size={16} /></a>}
   </div>
   <div class="wrap sm__strip">
     {strip.map((id, k) => <div class={`photo shape sm__p sm__p--${k}`} data-reveal="clip" style={`transition-delay:${k * 120}ms`}><Img id={id} sizes="(max-width: 700px) 100vw, 33vw" /></div>)}

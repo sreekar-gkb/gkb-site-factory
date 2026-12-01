@@ -122,9 +122,10 @@ Keys (all optional except hero and services):
  "video": {"title": "...", "youtube": "<11-char id from a youtube embed on their site>"},
  "contact": {"heading": text pointer, "intro": text pointer},
  "labels": {"gallery": "Portfolio", ...their own nav words, ONLY for pages this map includes: about, services, process, gallery, clients, team, news, contact},
+ "pages": {"/their-page-path": "faq" | "page" | "about" | "services" | "process" | "gallery" | "clients" | "team" | "news" | "careers" | "products" | "blog" | "contact"}  OPTIONAL: every page of their site automatically becomes a page of the new site at the same path (by the sections that point into it, else rebuilt from its own blocks: headings, text, lists, photos; questions and answers become an FAQ). Use this only to correct which template shows a page.,
  "footer": {"about": text pointer, "services": [up to 6 service title pointers]}
 }
-Rules: mirror THEIR site: every real section they have should appear (services, projects, about, process, testimonials, clients, team...). Skip navigation/footer boilerplate, cookie text, "read more" links, copyright lines. Headings must point to headings or short texts, paragraphs to paragraphs. Put every substantial paragraph of theirs somewhere (about page, service pages, intro).`;
+Rules: mirror THEIR site: every page of theirs gets a page (code does it; you do not list pages); every real section they have should appear (services, projects, about, process, testimonials, clients, team...). Skip navigation/footer boilerplate, cookie text, "read more" links, copyright lines. Headings must point to headings or short texts, paragraphs to paragraphs. Put every substantial paragraph of theirs somewhere (about page, service pages, intro).`;
 
 const EXAMPLE = JSON.parse(fs.readFileSync('pipeline/fixtures/bnb-map.json', 'utf8'));
 delete EXAMPLE.note;
@@ -254,6 +255,9 @@ console.log(`Photo roles (${roles.source}): hero ${roles.hero}, ${roles.featured
 const { M, applied } = await writeMap(roles);
 fs.writeFileSync('out/build/map.json', JSON.stringify(M, null, 1));
 fs.writeFileSync('out/build/content.json', JSON.stringify(applied.site, null, 1));
-log.result = { dropped: applied.dropped, photos: `${applied.usedPhotos}/${applied.allPhotos}`, sections: Object.keys(applied.site).filter(k => !['business', 'logo', 'images', 'labels', 'footer'].includes(k)), unused: applied.unused.length };
+log.result = { dropped: applied.dropped, photos: `${applied.usedPhotos}/${applied.allPhotos}`, sections: Object.keys(applied.site).filter(k => !['business', 'logo', 'images', 'labels', 'footer', 'pages', 'menu', 'extraPages'].includes(k)), unused: applied.unused.length,
+  // Every page of their site and the concept page that shows it (same path; kind = template).
+  pages: applied.site.pages.map(p => `${p.from}${p.path !== p.from ? ` -> ${p.path}` : ''} (${p.kind}${p.more ? ' + more' : ''})`), pageNotes: applied.pageNotes };
 save();
 console.log(`Content map OK: ${applied.usedPhotos}/${applied.allPhotos} photos, sections ${log.result.sections.join(', ')}; ${applied.unused.length} longer text blocks left out`);
+console.log(`Pages (${applied.site.pages.length}, same as their site): ${log.result.pages.join(', ')}`);

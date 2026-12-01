@@ -1,0 +1,37 @@
+---
+// Call to action "photo": their call to action over a darkened photo that moves slower than the page.
+// ratio sets the band shape (tall and square narrow it so it stays on screen); text is left-aligned, align=center centres it.
+import Img from '../components/Img.astro';
+import { site, tel, phone, email, links } from '../lib/site';
+import { photoPool, P } from '../lib/recipe';
+const heading = site.hero.ctas[1] ?? site.hero.ctas[0] ?? 'Get in touch';
+const photo = photoPool([site.hero.image]).at(-1) ?? site.hero.image;
+---
+<section class="cp t-dark" {...P('cta')}>
+  <div class="cp__frame p-ratio">
+    <Img id={photo} sizes="100vw" alt="" data-parallax="0.18" />
+    <div class="wrap cp__in p-text">
+      <span class="eyebrow">{site.business.name}</span>
+      <h2 class="h-xl" data-reveal="words">{heading}</h2>
+      {site.contact?.intro && <p>{site.contact.intro}</p>}
+      <div class="btns">
+        {phone && <a class="btn" href={tel} data-magnetic>{site.hero.ctas[0] ?? 'Call'} &middot; {phone}</a>}
+        {email && <a class="btn btn--ghost" href={`mailto:${email}`}>Email us</a>}
+        <a class="btn btn--ghost" href={links.contact}>Enquiry form</a>
+      </div>
+    </div>
+  </div>
+</section>
+<style>
+  .cp { overflow: hidden; background: var(--bg); }
+  .cp__frame { position: relative; overflow: hidden; min-height: clamp(460px, 56vw, 700px); max-height: 100vh; margin-inline: auto; display: grid; align-items: center; isolation: isolate; }
+  :global([data-ratio="tall"]) .cp__frame { width: min(100%, 720px); }
+  :global([data-ratio="square"]) .cp__frame { width: min(100%, 960px); }
+  .cp__frame :global(img) { position: absolute; inset: -9% 0; width: 100%; height: 118%; object-fit: cover; z-index: -2; }
+  .cp__frame::before { content: ''; position: absolute; inset: 0; z-index: -1; background: color-mix(in srgb, var(--bg) 72%, transparent); }
+  .cp__in { padding-block: 56px; }
+
+  .cp h2 { max-width: 16ch; }
+  .cp p { max-width: 52ch; margin: 0 0 28px; color: var(--muted); }
+
+</style>

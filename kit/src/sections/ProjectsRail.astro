@@ -1,22 +1,25 @@
 ---
-// Projects "rail": large photos in a sideways rail you drag or swipe (Embla), numbered, with arrows and a
+// Projects "rail": large photos in a sideways rail you drag or swipe (Embla), with arrows and a
 // progress line; click opens the lightbox. Gallery-first studios.
 import PhotoLink from '../components/PhotoLink.astro';
 import Icon from '../components/Icon.astro';
 import SectionHead from '../components/SectionHead.astro';
-import { site, label } from '../lib/site';
+import Orn from '../components/Orn.astro';
+import { site, label, links } from '../lib/site';
+import { P } from '../lib/recipe';
 const { tone = 't-base' } = Astro.props as { tone?: string };
 const f = site.featured!;
 ---
-<section class:list={['section', tone]}>
-  <div class="wrap"><SectionHead eyebrow={label('projects', 'Projects')} title={f.heading} link={site.gallery ? { href: '/gallery', text: label('galleryMore', 'View gallery') } : undefined} /></div>
+<section class:list={['section', tone]} {...P('projects')}>
+  <Orn />
+  <div class="wrap"><SectionHead eyebrow={label('projects', 'Projects')} title={f.heading} link={links.gallery ? { href: links.gallery, text: label('galleryMore', 'View gallery') } : undefined} /></div>
   <div class="rail" data-rail>
     <div class="rail__viewport" data-rail-viewport>
       <ul class="rail__track">
         {f.images.map((id, i) => (
           <li class="rail__slide pr2__slide">
-            <PhotoLink id={id} group="featured" sizes="(max-width: 700px) 85vw, 45vw" class="pr2__p shape" tilt={false} />
-            <span class="pr2__n num">{String(i + 1).padStart(2, '0')} / {String(f.images.length).padStart(2, '0')}</span>
+            <PhotoLink id={id} group="featured" sizes="(max-width: 700px) 85vw, 45vw" class="pr2__p p-ratio shape" tilt={false} />
+            <span class="pr2__n num">{i + 1} / {f.images.length}</span>
           </li>
         ))}
       </ul>
@@ -32,5 +35,6 @@ const f = site.featured!;
   .pr2__slide { flex: 0 0 min(46vw, 640px) !important; }
   .pr2__slide :global(.pr2__p) { aspect-ratio: 4 / 3; }
   .pr2__n { display: block; margin-top: 12px; font-size: .85rem; }
+  :global([data-plane="layered"]) .pr2__slide { padding: 0 16px 16px 0; }
   @media (max-width: 700px) { .pr2__slide { flex-basis: 84vw !important; } }
 </style>

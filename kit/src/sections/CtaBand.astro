@@ -1,13 +1,16 @@
 ---
 // Call to action "band": their own call-to-action words as a large heading with call, WhatsApp, email and
 // enquiry buttons, on a tinted band with a soft accent glow.
-import { site, tel, phone, email, wa } from '../lib/site';
+import Orn from '../components/Orn.astro';
+import { P } from '../lib/recipe';
+import { site, tel, phone, email, wa, links } from '../lib/site';
 const heading = site.hero.ctas[1] ?? site.hero.ctas[0] ?? 'Get in touch';
 const text = site.contact?.intro ?? '';
 ---
-<section class="cb t-dark">
+<section class="cb t-dark" {...P('cta')}>
+  <Orn />
   <div class="wrap cb__in" data-reveal>
-    <div>
+    <div class="p-text">
       <span class="eyebrow">{site.business.name}</span>
       <h2>{heading}</h2>
       {text && <p class="muted">{text}</p>}
@@ -16,7 +19,7 @@ const text = site.contact?.intro ?? '';
       {phone && <a class="btn" href={tel} data-magnetic>{site.hero.ctas[0] ?? 'Call'} &middot; {phone}</a>}
       {wa && <a class="btn btn--ghost" href={wa} target="_blank" rel="noopener">WhatsApp</a>}
       {email && <a class="btn btn--ghost" href={`mailto:${email}`}>Email us</a>}
-      <a class="btn btn--ghost" href="/contact">Enquiry form</a>
+      <a class="btn btn--ghost" href={links.contact}>Enquiry form</a>
     </div>
   </div>
 </section>
@@ -26,5 +29,7 @@ const text = site.contact?.intro ?? '';
   .cb__in { display: grid; grid-template-columns: 1.2fr 1fr; gap: 40px; align-items: center; }
   .cb h2 { font-size: clamp(2.3rem, 4vw + 1rem, 4.4rem); margin-bottom: .3em; }
   .cb__btns { justify-content: flex-end; }
+  :global([data-align="center"]) .cb__in { grid-template-columns: 1fr; justify-items: center; }
+  :global([data-align="center"]) .cb__btns { justify-content: center; }
   @media (max-width: 900px) { .cb__in { grid-template-columns: 1fr; } .cb__btns { justify-content: flex-start; } }
 </style>

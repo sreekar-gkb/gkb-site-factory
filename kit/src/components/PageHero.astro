@@ -1,63 +1,10 @@
 ---
 // Banner at the top of every inner page, in the variant this site's recipe chose (spec.recipe.pageHero):
-//   photo  their photo darkened full width, title and breadcrumb over it (parallax)
-//   split  title and breadcrumb on the site's ground, their photo beside it in the signature shape
-//   type   a very large title on the ground, a thin rule, and a narrow strip of their photo below
-import Img from './Img.astro';
+// src/sections/PageHero<Variant>.astro, described in src/design/catalog.json. Props: title, image (photo id), crumb.
 import { recipe } from '../lib/recipe';
-const { title, image, crumb } = Astro.props as { title: string; image: string; crumb?: string };
+const mods = import.meta.glob('../sections/PageHero*.astro', { eager: true }) as Record<string, { default: any }>;
 const v = recipe.pageHero;
+const V = mods[`../sections/PageHero${v[0].toUpperCase()}${v.slice(1)}.astro`]?.default;
+if (!V) throw new Error(`recipe.pageHero = "${v}" has no src/sections/PageHero${v[0].toUpperCase()}${v.slice(1)}.astro`);
 ---
-{v === 'split' ? (
-  <section class="phs t-base">
-    <div class="wrap phs__grid">
-      <div>
-        <p class="ph__crumb intro"><a href="/">Home</a> <span aria-hidden="true">/</span> {crumb ?? title}</p>
-        <h1 class="intro">{title}</h1>
-        <span class="ph__rule intro" aria-hidden="true"></span>
-      </div>
-      <div class="phs__photo photo shape intro"><Img id={image} eager sizes="(max-width: 800px) 100vw, 40vw" alt="" /></div>
-    </div>
-  </section>
-) : v === 'type' ? (
-  <section class="pht t-base">
-    <div class="wrap">
-      <p class="ph__crumb intro"><a href="/">Home</a> <span aria-hidden="true">/</span> {crumb ?? title}</p>
-      <h1 class="h-xl intro">{title}</h1>
-    </div>
-    <div class="pht__strip" data-parallax="0.12"><Img id={image} eager sizes="100vw" alt="" /></div>
-  </section>
-) : (
-  <section class="ph t-dark">
-    <div class="ph__img" data-parallax="0.12"><Img id={image} eager sizes="100vw" alt="" /></div>
-    <div class="wrap ph__text">
-      <p class="ph__crumb intro"><a href="/">Home</a> <span aria-hidden="true">/</span> {crumb ?? title}</p>
-      <h1 class="intro">{title}</h1>
-      <span class="ph__rule intro" aria-hidden="true"></span>
-    </div>
-  </section>
-)}
-<style>
-  .ph__crumb { font: 500 .78rem/1 var(--font-body); letter-spacing: .24em; text-transform: uppercase; color: var(--muted); margin-bottom: 18px; }
-  .ph__crumb a { text-decoration: none; }
-  .ph__crumb a:hover { color: var(--accent-text); }
-  .ph__rule { display: block; width: 72px; height: 1px; background: var(--accent); margin-top: 26px; }
-  .ph h1, .phs h1 { margin: 0; }
-  .ph h1 { color: var(--accent-text); }
-
-  .ph { position: relative; min-height: clamp(300px, 46vh, 460px); display: grid; align-items: end; overflow: hidden; isolation: isolate; }
-  .ph__img { position: absolute; inset: -12% 0; z-index: -2; }
-  .ph__img :global(img) { width: 100%; height: 100%; object-fit: cover; }
-  .ph::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(to top, color-mix(in srgb, var(--bg) 92%, transparent), color-mix(in srgb, var(--bg) 55%, transparent)); }
-  .ph__text { padding-block: 64px 56px; }
-
-  .phs__grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 80px); align-items: center; padding-block: clamp(40px, 6vw, 80px); }
-  .phs__photo { aspect-ratio: 5 / 4; }
-  .phs__photo :global(img) { width: 100%; height: 100%; object-fit: cover; }
-  @media (max-width: 800px) { .phs__grid { grid-template-columns: minmax(0, 1fr); } .phs__photo { aspect-ratio: 16 / 9; } }
-
-  .pht { padding-top: clamp(48px, 7vw, 96px); overflow: hidden; }
-  .pht h1 { margin-bottom: clamp(28px, 4vw, 48px); border-bottom: 1px solid var(--line); padding-bottom: 24px; }
-  .pht__strip { height: clamp(180px, 26vh, 300px); overflow: hidden; }
-  .pht__strip :global(img) { width: 100%; height: 130%; object-fit: cover; }
-</style>
+<V {...Astro.props} />

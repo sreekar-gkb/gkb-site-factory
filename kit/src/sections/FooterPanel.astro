@@ -1,0 +1,68 @@
+---
+// Footer "panel": the footer content on a raised, rounded panel floating over a deeper ground (layered, premium):
+// brand and links across the top, then about, services and contact beneath a hairline. Always dark.
+import { site, navLinks, tel, phone, email, serviceHref } from '../lib/site';
+import { footerAbout, footerServices as services } from '../lib/footer';
+import Icon from '../components/Icon.astro';
+import Orn from '../components/Orn.astro';
+import { P } from '../lib/recipe';
+const b = site.business;
+---
+<footer class="fp t-dark" {...P('footer')}>
+  <Orn />
+  <div class="wrap">
+    <div class="fp__panel card p-plane p-text">
+      <div class="fp__top">
+        <div class="ft__brand">{site.logo ? <img src={site.logo} alt={b.name} width="72" height="72" loading="lazy" /> : <strong>{b.name}</strong>}</div>
+        <nav aria-label="Footer"><h2 class="fp__h visually-hidden">Links</h2><ul class="fp__inline">{navLinks.map(l => <li><a href={l.href}>{l.label}</a></li>)}</ul></nav>
+      </div>
+      <div class="fp__cols">
+        <div>
+          {footerAbout && <p class="muted fp__about">{footerAbout}</p>}
+          {Object.keys(b.socials).length > 0 && (
+            <ul class="fp__social">{Object.entries(b.socials).map(([k, u]) => <li><a href={u} rel="noopener" target="_blank" aria-label={k}><Icon name={k} size={18} /></a></li>)}</ul>
+          )}
+        </div>
+        <div><h2 class="fp__h">Services</h2><ul class="fp__list">{services.map(s => <li><a href={serviceHref(s)}>{s}</a></li>)}</ul></div>
+        <div>
+          <h2 class="fp__h">Contact</h2>
+          <ul class="fp__facts">
+            {b.address && <li><Icon name="pin" size={18} /><span>{b.address}</span></li>}
+            {phone && <li><Icon name="phone" size={18} /><a href={tel}>{phone}</a></li>}
+            {email && <li><Icon name="mail" size={18} /><a href={`mailto:${email}`}>{email}</a></li>}
+            {b.hours && <li><Icon name="clock" size={18} /><span>{b.hours}</span></li>}
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+<style>
+  .fp { background: color-mix(in srgb, var(--bg) 55%, #000); padding-block: clamp(48px, 6vw, 88px); font-size: .92rem; overflow-x: clip; }
+  .fp__panel { padding: clamp(28px, 4vw, 60px); background: var(--surface); border: 1px solid var(--line); border-radius: calc(var(--r-lg) + 8px); box-shadow: var(--shadow); margin: 0 14px 14px 0; }
+  .fp__top { display: flex; justify-content: space-between; align-items: center; gap: 24px 48px; flex-wrap: wrap; padding-bottom: 32px; border-bottom: 1px solid var(--line); text-align: left; }
+  .ft__brand img { height: 64px; width: auto; display: block; }
+  .ft__brand strong { font: var(--display-weight) 1.5rem/1.2 var(--font-display); }
+  .fp__h { font: 500 .78rem/1 var(--font-body); letter-spacing: .22em; text-transform: uppercase; color: var(--accent-text); margin: 0 0 16px; }
+  .fp__inline, .fp__list, .fp__facts, .fp__social { list-style: none; margin: 0; padding: 0; }
+  .fp__inline { display: flex; flex-wrap: wrap; gap: 10px 30px; }
+  .fp__cols { display: grid; grid-template-columns: 1.3fr 1fr 1.2fr; gap: 40px; padding-top: 32px; text-align: left; }
+  .fp__about { margin: 0; }
+  .fp__list { display: grid; gap: 10px; }
+  .fp a { text-decoration: none; }
+  .fp__inline a, .fp__list a { color: var(--muted); transition: color .3s; }
+  .fp__inline a:hover, .fp__list a:hover, .fp__facts a:hover { color: var(--accent-text); }
+  .fp__facts { display: grid; gap: 14px; }
+  .fp__facts li { display: grid; grid-template-columns: 18px 1fr; gap: 12px; color: var(--muted); }
+  .fp__facts :global(svg) { flex: none; }
+  .fp__facts :global(svg) { color: var(--accent-text); margin-top: 4px; }
+  .fp__facts a { overflow-wrap: anywhere; }
+  .fp__social { display: flex; gap: 10px; margin-top: 20px; }
+  .fp__social a { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent); border-radius: 999px; color: var(--accent-text); transition: background-color .3s, color .3s; }
+  .fp__social a:hover { background: var(--accent); color: var(--accent-ink); }
+  :global([data-align="center"]) .fp__top { justify-content: center; text-align: center; }
+  :global([data-align="center"]) .fp__cols { text-align: center; }
+  :global([data-align="center"]) .fp__inline, :global([data-align="center"]) .fp__social { justify-content: center; }
+  :global([data-align="center"]) .fp__facts li { justify-content: center; display: flex; text-align: left; }
+  @media (max-width: 860px) { .fp__cols { grid-template-columns: 1fr; gap: 32px; } .fp__top { flex-direction: column; align-items: flex-start; } }
+</style>

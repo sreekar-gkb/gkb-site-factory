@@ -13,7 +13,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
 
-const LOOKS = 'registry/looks';
+const LOOKS = process.env.KIT_LOOKS || 'registry/looks'; // KIT_LOOKS: another folder (tests)
 // Both above = too alike. Calibrated 2026-12-01 on photo-free shots: the three real sites score structure 0.33-0.58,
 // colour 0.64-0.82 against each other; one business's content in another site's exact design scored 0.94 / 0.97.
 // (Identical design choices are already stopped at the design step: spec-ai requires 9 of 17 to differ.)

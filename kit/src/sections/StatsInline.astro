@@ -1,13 +1,15 @@
 ---
 // Stats "inline": their numbers large on the site's ground, separated by thin lines; no photo.
 import { site } from '../lib/site';
-import { isYear } from '../lib/recipe';
+import Orn from '../components/Orn.astro';
+import { isYear, P } from '../lib/recipe';
 const { tone = 't-base' } = Astro.props as { tone?: string };
 const s = site.stats!;
 ---
-<section class:list={['section--tight si', tone]}>
+<section class:list={['section--tight si', tone]} {...P('stats')}>
+  <Orn />
   <dl class="wrap si__row" data-reveal="stagger">
-    {s.items.map(x => <div><dt data-count={isYear(x.value) ? undefined : ''}>{x.value}</dt><dd>{x.label}</dd></div>)}
+    {s.items.map(x => <div class="p-text"><dt data-count={isYear(x.value) ? undefined : ''}>{x.value}</dt><dd>{x.label}</dd></div>)}
   </dl>
 </section>
 <style>

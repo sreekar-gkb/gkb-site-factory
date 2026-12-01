@@ -88,8 +88,12 @@ function record(T) {
     fs.writeFileSync('data/redesigned.json', JSON.stringify(red, null, 1));
     const reg = read('registry/kit-sites.json', []).filter(r => r.project !== T.project);
     reg.push({ project: T.project, slug: T.slug, name: T.name, url: status.live, fontPair: spec.fontPair, ground: spec.ground, accent: spec.palette.accent,
-      mode: spec.mode, shape: spec.shape, cards: spec.cards, buttons: spec.buttons, heads: spec.heads, eyebrow: spec.eyebrow, texture: spec.texture, recipe: spec.recipe, built: a.last });
+      mode: spec.mode, shape: spec.shape, cards: spec.cards, buttons: spec.buttons, heads: spec.heads, eyebrow: spec.eyebrow, texture: spec.texture, recipe: spec.recipe,
+      // Every slot's full layout (variant + parameters; null = not shown) and motion: spec-ai.mjs never gives a later site the same one.
+      motion: spec.motion, params: spec.params, layout: spec.layout, built: a.last });
     fs.writeFileSync('registry/kit-sites.json', JSON.stringify(reg, null, 1));
+    // kit/LIBRARY.md shows what each slot has left: regenerated with this site counted.
+    spawnSync(process.execPath, ['pipeline/library.mjs'], { stdio: 'inherit' });
   }
 }
 
@@ -188,6 +192,11 @@ ${looks.passed ? 'PASS' : '**TOO ALIKE**'}: compared with ${looks.compared} earl
 if (verify?.results) lines.push('\n### Checks\n' + verify.results.map(r => `- ${r.pass ? 'PASS' : '**FAIL**'} ${r.check}${r.details ? `: ${String(r.details).slice(0, 160)}` : ''}`).join('\n'));
 if (review) lines.push(`\n### Design review (${review.model || 'no model'}): ${review.verdict}\n${review.summary || review.reason || ''}` +
   (review.pages || []).map(p => `\n- ${p.page}: ${p.verdict}${(p.missing || []).length ? `; missing: ${p.missing.join('; ')}` : ''}${(p.broken || []).length ? `; broken: ${p.broken.join('; ')}` : ''}`).join(''));
+// Library capacity (spec-ai.json): a slot with fewer than 10 layouts no site has used needs new variants soon.
+const sai = read('out/build/spec-ai.json');
+const lowSlots = Object.entries(sai?.capacity || {}).filter(([, v]) => v.unusedLayouts < 10);
+if (lowSlots.length) lines.push(`\n**WARNING: the kit is running out of layouts:** ${lowSlots.map(([k, v]) => `${k} has ${v.unusedLayouts} unused layouts left (${v.unusedVariants} unused variants)`).join('; ')}. Add variants or parameters for these slots (kit/LIBRARY.md).`);
+if (sai?.warnings?.length) lines.push(`\n**Design warnings:** ${sai.warnings.join('; ')}`);
 if (spec) lines.push(`\n### Design\nAccent ${spec.palette.accent} on ${spec.ground} ground, ${spec.fonts.display} + ${spec.fonts.body}, ${spec.mode || ''} mode, hero ${spec.recipe?.hero || spec.home || ''}. ${spec.note || ''}`);
 if (cai?.result) lines.push(`\n### Content\n${cai.result.photos} photos used; sections: ${cai.result.sections.join(', ')}; photo roles by ${cai.photos?.source}; map rounds: ${cai.rounds.length}${cai.result.dropped?.length ? `\nDropped as empty: ${cai.result.dropped.join('; ')}` : ''}`);
 if (usage) lines.push(`\n### Models\n${usage.requests} requests: ${Object.entries(usage.by_model || {}).map(([m, n]) => `${m} x${n}`).join(', ')}${usage.rate_limited ? `; rate-limited ${usage.rate_limited}x` : ''}`);

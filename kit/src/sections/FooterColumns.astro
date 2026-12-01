@@ -1,0 +1,67 @@
+---
+// Footer "columns": the same four columns as the business's own site: about, links, services, contact. Always dark.
+// With wordmark (variant "wordmark", FooterWordmark.astro) their name follows in huge outlined letters.
+import { site, navLinks, tel, phone, email, serviceHref } from '../lib/site';
+import { footerAbout, footerServices as services } from '../lib/footer';
+import Icon from '../components/Icon.astro';
+import Orn from '../components/Orn.astro';
+import { P } from '../lib/recipe';
+const { wordmark = false } = Astro.props as { wordmark?: boolean };
+const b = site.business;
+---
+<footer class="ft t-dark" {...P('footer')}>
+  <Orn />
+  <div class="wrap ft__grid p-text">
+    <div class="ft__brand">
+      {site.logo ? <img src={site.logo} alt={b.name} width="72" height="72" loading="lazy" /> : <strong>{b.name}</strong>}
+      {footerAbout && <p class="muted">{footerAbout}</p>}
+      {Object.keys(b.socials).length > 0 && (
+        <ul class="ft__social">{Object.entries(b.socials).map(([k, u]) => <li><a href={u} rel="noopener" target="_blank" aria-label={k}><Icon name={k} size={18} /></a></li>)}</ul>
+      )}
+    </div>
+    <div>
+      <h2 class="ft__h">Links</h2>
+      <ul class="ft__list">{navLinks.map(l => <li><a href={l.href}>{l.label}</a></li>)}</ul>
+    </div>
+    <div>
+      <h2 class="ft__h">Services</h2>
+      <ul class="ft__list">{services.map(s => <li><a href={serviceHref(s)}>{s}</a></li>)}</ul>
+    </div>
+    <div>
+      <h2 class="ft__h">Contact</h2>
+      <ul class="ft__contact">
+        {b.address && <li><Icon name="pin" size={18} /><span>{b.address}</span></li>}
+        {phone && <li><Icon name="phone" size={18} /><a href={tel}>{phone}</a></li>}
+        {email && <li><Icon name="mail" size={18} /><a href={`mailto:${email}`}>{email}</a></li>}
+        {b.hours && <li><Icon name="clock" size={18} /><span>{b.hours}</span></li>}
+      </ul>
+    </div>
+  </div>
+  {wordmark && <p class="ft__word" aria-hidden="true" style={`--wl:${b.name.replace(/[™®]/g, '').length}`}>{b.name.replace(/[™®]/g, '')}</p>}
+</footer>
+<style>
+  .ft { background: color-mix(in srgb, var(--bg) 70%, #000); padding-block: 84px 56px; border-top: 1px solid color-mix(in srgb, var(--accent) 22%, transparent); font-size: .92rem; }
+  .ft__grid { display: grid; gap: 48px; grid-template-columns: 1.4fr 1fr 1.1fr 1.3fr; }
+  .ft__brand img { height: 72px; width: auto; margin-bottom: 20px; }
+  .ft__h { font: 500 1rem/1 var(--font-body); letter-spacing: .2em; text-transform: uppercase; color: var(--accent-text); margin-bottom: 22px; }
+  .ft__list, .ft__contact, .ft__social { list-style: none; margin: 0; padding: 0; }
+  .ft__list { display: grid; gap: 10px; }
+  .ft__list a { text-decoration: none; color: var(--muted); transition: color .3s, padding .3s; }
+  .ft__list a:hover { color: var(--accent-text); padding-left: 6px; }
+  .ft__contact { display: grid; gap: 16px; }
+  .ft__contact li { display: grid; grid-template-columns: 18px 1fr; gap: 12px; color: var(--muted); }
+  .ft__contact :global(svg) { color: var(--accent-text); margin-top: 4px; }
+  .ft__contact a { text-decoration: none; overflow-wrap: anywhere; }
+  .ft__contact a:hover { color: var(--accent-text); }
+  .ft__social { display: flex; gap: 10px; margin-top: 22px; }
+  .ft__social a { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent); border-radius: 999px; color: var(--accent-text); transition: background-color .3s, color .3s; }
+  .ft__social a:hover { background: var(--accent); color: var(--accent-ink); }
+  :global([data-align="center"]) .ft__brand img { margin-inline: auto; display: block; }
+  :global([data-align="center"]) .ft__social { justify-content: center; }
+  :global([data-align="center"]) .ft__contact li { display: flex; justify-content: center; text-align: left; }
+  :global([data-align="center"]) .ft__contact :global(svg) { flex: none; }
+  @media (max-width: 960px) { .ft__grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 560px) { .ft__grid { grid-template-columns: 1fr; gap: 36px; } }
+  .ft__word { margin: clamp(40px, 6vw, 80px) 0 0; padding-inline: 2vw; font: var(--display-weight) min(12rem, calc(165vw / var(--wl))) /.9 var(--font-display); letter-spacing: -0.03em; white-space: nowrap; overflow: hidden; text-overflow: clip; text-align: center;
+    color: transparent; -webkit-text-stroke: 1px color-mix(in srgb, var(--accent-text) 55%, transparent); }
+</style>

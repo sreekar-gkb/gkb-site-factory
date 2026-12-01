@@ -1,0 +1,35 @@
+---
+// Stats "ticker": their numbers gliding past in a slow band on the brand colour; pauses under the pointer and
+// stands still (all figures wrapped, copies hidden) when motion is reduced. Copies are aria-hidden.
+import Orn from '../components/Orn.astro';
+import { site } from '../lib/site';
+import { P } from '../lib/recipe';
+const s = site.stats!;
+const groups = 2 * Math.ceil(6 / s.items.length); // an even number of groups, group 0 is the real one
+---
+<section class="st t-accent" {...P('stats')} aria-label="Key figures">
+  <Orn />
+  <div class="st__track">
+    {Array.from({ length: groups }, (_, g) => (
+      <dl class="st__group" aria-hidden={g ? 'true' : undefined}>
+        {s.items.map(x => <div><dt>{x.value}</dt><dd>{x.label}</dd></div>)}
+      </dl>
+    ))}
+  </div>
+</section>
+<style>
+  .st { overflow: hidden; padding-block: clamp(34px, 4vw, 56px); }
+  .st__track { display: flex; width: max-content; animation: stTick 70s linear infinite; }
+  :global([data-flip="yes"]) .st__track { animation-direction: reverse; }
+  .st:hover .st__track { animation-play-state: paused; }
+  .st__group { display: flex; flex: none; margin: 0; }
+  .st__group > div { display: flex; align-items: baseline; gap: 16px; padding-inline: clamp(28px, 4vw, 64px); white-space: nowrap; border-right: 1px solid color-mix(in srgb, var(--accent-ink) 30%, transparent); }
+  .st dt { font: var(--display-weight) clamp(2.6rem, 3.4vw + 1rem, 4.6rem)/1 var(--font-display); }
+  .st dd { margin: 0; font: 500 .78rem/1.3 var(--font-body); letter-spacing: .18em; text-transform: uppercase; max-width: 14ch; white-space: normal; }
+  @keyframes stTick { to { transform: translateX(-50%); } }
+  @media (prefers-reduced-motion: reduce) {
+    .st__track { animation: none; width: auto; }
+    .st__group[aria-hidden] { display: none; }
+    .st__group { flex-wrap: wrap; justify-content: center; row-gap: 24px; width: 100%; }
+  }
+</style>

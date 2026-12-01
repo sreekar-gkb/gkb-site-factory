@@ -1,0 +1,42 @@
+---
+// About "layers": two or three of their photos fanned on CSS 3D layers that spread apart when the mouse is over
+// them (static fan on touch screens), their text beside.
+import Img from '../components/Img.astro';
+import Icon from '../components/Icon.astro';
+import Orn from '../components/Orn.astro';
+import { site, links } from '../lib/site';
+import { photoPool, P } from '../lib/recipe';
+const { tone = 't-alt' } = Astro.props as { tone?: string };
+const i = site.intro!;
+const shots = [...new Set([i.image, ...(site.aboutPage?.images ?? []), ...photoPool([site.hero.image])])].slice(0, 3);
+---
+<section class:list={['section', tone]} id="intro" {...P('about')}>
+  <Orn />
+  <div class="wrap al p-flip">
+    <div class="al__stage" data-n={shots.length}>
+      {shots.map((id, k) => <div class={`al__l al__l--${k} photo shape p-ratio`}><Img id={id} sizes="(max-width: 900px) 70vw, 28vw" /></div>)}
+    </div>
+    <div>
+      <span class="eyebrow">{i.eyebrow}</span>
+      <h2 data-reveal="words">{i.heading}</h2>
+      {i.paragraphs.map((p, k) => <p class={k ? 'muted' : 'lead'} data-reveal>{p}</p>)}
+      {i.link && links.about && <a class="link-arrow" href={links.about}>{i.link} <Icon name="arrow" size={16} /></a>}
+    </div>
+  </div>
+</section>
+<style>
+  .al { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(48px, 8vw, 120px); align-items: center; }
+  .al__stage { position: relative; aspect-ratio: 1 / 1.1; perspective: 1300px; }
+  .al__l { position: absolute; width: 58%; aspect-ratio: 4 / 5; box-shadow: var(--shadow); transition: transform .8s cubic-bezier(.2,.7,.2,1); }
+  .al__l :global(img) { width: 100%; height: 100%; object-fit: cover; }
+  .al__l--0 { left: 0; top: 14%; z-index: 3; transform: rotateY(14deg) rotateZ(-3deg) translateZ(40px); }
+  .al__l--1 { left: 22%; top: 0; z-index: 2; transform: rotateY(14deg) rotateZ(2deg); }
+  .al__l--2 { left: 42%; top: 22%; z-index: 1; transform: rotateY(14deg) rotateZ(6deg) translateZ(-40px); }
+  .al__stage[data-n="2"] .al__l--1 { left: 38%; top: 8%; }
+  @media (hover: hover) {
+    .al__stage:hover .al__l--0 { transform: rotateY(8deg) rotateZ(-5deg) translate3d(-12%, 2%, 70px); }
+    .al__stage:hover .al__l--1 { transform: rotateY(8deg) rotateZ(2deg) translate3d(2%, -4%, 10px); }
+    .al__stage:hover .al__l--2 { transform: rotateY(8deg) rotateZ(8deg) translate3d(12%, 4%, -50px); }
+  }
+  @media (max-width: 900px) { .al { grid-template-columns: 1fr; } .al__stage { width: min(100%, 460px); margin-inline: auto; } .al__l { transform: none !important; } .al__l--0 { transform: rotateZ(-3deg) !important; } .al__l--2 { transform: rotateZ(5deg) !important; } }
+</style>

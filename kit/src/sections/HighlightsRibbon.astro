@@ -1,0 +1,38 @@
+---
+// Highlights "ribbon": a compact band on the brand colour; their points sit side by side divided by fine rules.
+// Bold and short. A single point reads as one centred statement.
+import SectionHead from '../components/SectionHead.astro';
+import Orn from '../components/Orn.astro';
+import { site } from '../lib/site';
+import { P, lastSpan } from '../lib/recipe';
+const h = site.highlights!;
+const n = h.items.length;
+const cols = n <= 4 ? n : n % 3 === 0 || n === 5 ? 3 : 4;
+---
+<section class="section t-accent" {...P('highlights')}>
+  <Orn />
+  <div class="wrap">
+    <SectionHead eyebrow={site.business.name.replace(/[™®]/g, '')} title={h.heading} align={n === 1 ? 'center' : 'left'} />
+    {n === 1 ? <p class="statement-one" data-reveal>{h.items[0].text || h.items[0].title}</p> : (
+      <ul class="hr p-plane" data-reveal="stagger" style={`--cols:${cols}`}>
+        {h.items.map((x, i) => (
+          <li class:list={['p-text', { 'hr--first': i % cols === 0, 'hr--row2': i >= cols }]} style={i === n - 1 && n > cols ? `--span:${lastSpan(n, cols)}` : undefined}>
+            <h3>{x.title}</h3>
+            {x.text && <p>{x.text}</p>}
+          </li>
+        ))}
+      </ul>
+    )}
+  </div>
+</section>
+<style>
+  .hr { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); border-radius: var(--r-lg); }
+  .hr li { grid-column: span var(--span, 1); padding: 8px clamp(18px, 2.4vw, 36px) 12px; border-left: 1px solid var(--line); }
+  .hr .hr--first { border-left: 0; padding-left: 0; }
+  .hr .hr--row2 { margin-top: 20px; padding-top: 24px; border-top: 1px solid var(--line); }
+  .hr h3 { font-size: clamp(1.15rem, .6vw + 1rem, 1.5rem); }
+  .hr p { margin: 0; font-size: .93rem; color: var(--ink); opacity: .86; }
+  :global([data-plane="layered"]) .hr { background: var(--surface); border: 1px solid var(--line); padding: clamp(18px, 2.4vw, 32px); }
+  :global([data-plane="layered"]) .hr .hr--first { padding-left: clamp(18px, 2.4vw, 36px); }
+  @media (max-width: 900px) { .hr { grid-template-columns: 1fr; } .hr li, .hr .hr--first { grid-column: auto; margin: 0; border-left: 0; padding: 18px 0; border-top: 1px solid var(--line); } .hr li:first-child { border-top: 0; } }
+</style>

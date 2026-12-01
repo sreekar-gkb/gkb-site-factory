@@ -3,19 +3,21 @@
 // speeds while scrolling, with a thin accent outline behind them.
 import Img from '../components/Img.astro';
 import Icon from '../components/Icon.astro';
-import { site } from '../lib/site';
-import { photoPool } from '../lib/recipe';
+import { site, links } from '../lib/site';
+import Orn from '../components/Orn.astro';
+import { photoPool, P } from '../lib/recipe';
 const { tone = 't-alt' } = Astro.props as { tone?: string };
 const i = site.intro!;
 const second = photoPool([site.hero.image, i.image])[0];
 ---
-<section class:list={['section', tone]} id="intro">
-  <div class="wrap st2">
+<section class:list={['section', tone]} id="intro" {...P('about')}>
+  <Orn />
+  <div class="wrap st2 p-flip">
     <div class="st2__text">
       <span class="eyebrow">{i.eyebrow}</span>
       <h2 data-reveal="words">{i.heading}</h2>
       {i.paragraphs.map((p, k) => <p class={k ? 'muted' : 'lead'} data-reveal>{p}</p>)}
-      {i.link && site.aboutPage && <a class="link-arrow" href="/about">{i.link} <Icon name="arrow" size={16} /></a>}
+      {i.link && links.about && <a class="link-arrow" href={links.about}>{i.link} <Icon name="arrow" size={16} /></a>}
     </div>
     <div class="st2__media">
       <span class="st2__outline shape" aria-hidden="true"></span>

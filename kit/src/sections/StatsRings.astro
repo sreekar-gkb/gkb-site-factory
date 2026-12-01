@@ -1,0 +1,36 @@
+---
+// Stats "rings": each of their numbers inside a thin ring that draws itself when the section comes into view.
+import Orn from '../components/Orn.astro';
+import { site } from '../lib/site';
+import { isYear, P } from '../lib/recipe';
+const { tone = 't-base' } = Astro.props as { tone?: string };
+const s = site.stats!;
+---
+<section class:list={['section', tone]} {...P('stats')}>
+  <Orn />
+  <dl class="wrap sr" data-reveal>
+    {s.items.map(x => (
+      <div class="sr__item p-text">
+        <div class="sr__ring p-plane">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><circle class="sr__track" cx="50" cy="50" r="46" /><circle class="sr__arc" cx="50" cy="50" r="46" pathLength="100" /></svg>
+          <dt data-count={isYear(x.value) ? undefined : ''}>{x.value}</dt>
+        </div>
+        <dd>{x.label}</dd>
+      </div>
+    ))}
+  </dl>
+</section>
+<style>
+  .sr { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 40px 24px; margin-block: 0; justify-items: start; }
+  :global([data-align="center"]) .sr { justify-items: center; }
+  .sr__ring { position: relative; width: 210px; max-width: 100%; aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center; background: var(--surface); }
+  .sr__ring svg { position: absolute; inset: 0; width: 100%; height: 100%; transform: rotate(-90deg); }
+  .sr__ring circle { fill: none; stroke-width: 1.4; }
+  .sr__track { stroke: var(--line); }
+  .sr__arc { stroke: var(--accent-text); stroke-linecap: round; stroke-dasharray: 100; stroke-dashoffset: 0; transition: stroke-dashoffset 1.8s cubic-bezier(.3,.7,.2,1); }
+  :global(html.js-motion) .sr:not(.is-in) .sr__arc { stroke-dashoffset: 100; }
+  .sr dt { font: var(--display-weight) clamp(2rem, 1.6vw + 1.4rem, 3rem)/1 var(--font-display); text-align: center; padding-inline: 12px; }
+  .sr dd { margin: 18px 0 0; color: var(--muted); font-size: .92rem; max-width: 22ch; }
+  @media (prefers-reduced-motion: reduce) { .sr__arc { transition: none; } :global(html.js-motion) .sr:not(.is-in) .sr__arc { stroke-dashoffset: 0; } }
+  @media (max-width: 700px) { .sr { grid-template-columns: 1fr 1fr; gap: 32px 16px; } }
+</style>

@@ -1,0 +1,35 @@
+---
+// About "panel": one wide photo with their text on a raised panel that overlaps its lower corner (layers, calm).
+import Img from '../components/Img.astro';
+import Icon from '../components/Icon.astro';
+import Orn from '../components/Orn.astro';
+import { site, links } from '../lib/site';
+import { P } from '../lib/recipe';
+const { tone = 't-alt' } = Astro.props as { tone?: string };
+const i = site.intro!;
+---
+<section class:list={['section', tone]} id="intro" {...P('about')}>
+  <Orn />
+  <div class="wrap ap p-flip">
+    <div class="photo shape ap__photo p-ratio" data-reveal="clip"><Img id={i.image} sizes="(max-width: 900px) 100vw, 70vw" /></div>
+    <div class="ap__panel card p-plane" data-reveal>
+      <span class="eyebrow">{i.eyebrow}</span>
+      <h2>{i.heading}</h2>
+      {i.paragraphs.map((p, k) => <p class={k ? 'muted' : 'lead'}>{p}</p>)}
+      {i.link && links.about && <a class="link-arrow" href={links.about}>{i.link} <Icon name="arrow" size={16} /></a>}
+    </div>
+  </div>
+</section>
+<style>
+  .ap { display: grid; grid-template-columns: repeat(12, 1fr); align-items: end; }
+  .ap__photo { grid-column: 1 / 9; grid-row: 1; aspect-ratio: 4 / 3; align-self: start; }
+  .ap__photo :global(img) { width: 100%; height: 100%; object-fit: cover; }
+  .ap__panel { grid-column: 7 / 13; grid-row: 1; z-index: 2; padding: clamp(28px, 3.4vw, 52px); margin-bottom: clamp(-72px, -4vw, -28px); background: var(--raised); box-shadow: var(--shadow); }
+  .ap__panel h2 { font-size: clamp(1.7rem, 1.8vw + 1rem, 2.6rem); }
+  .ap__panel p:last-of-type { margin-bottom: 1.4em; }
+  @media (max-width: 900px) {
+    .ap { grid-template-columns: 1fr; }
+    .ap__photo, .ap__panel { grid-column: 1; grid-row: auto; }
+    .ap__panel { margin: -56px 14px 0; }
+  }
+</style>

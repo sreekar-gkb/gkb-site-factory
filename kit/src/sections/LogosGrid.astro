@@ -1,0 +1,45 @@
+---
+// Logos "grid": their client logos in ruled cells like a directory (corporate); the heading sits on the left above.
+import Img from '../components/Img.astro';
+import Icon from '../components/Icon.astro';
+import Orn from '../components/Orn.astro';
+import SectionHead from '../components/SectionHead.astro';
+import { site, label, links } from '../lib/site';
+import { P } from '../lib/recipe';
+const { tone = 't-light' } = Astro.props as { tone?: string };
+const c = site.clients!;
+---
+{c.logos.length > 0 && (
+  <section class:list={['section--tight', 'lg', tone]} {...P('logos')}>
+    <Orn />
+    <div class="wrap">
+      <SectionHead title={c.heading} intro={c.intro} align="left" />
+      <ul class="lg__grid p-plane" data-reveal="stagger">{c.logos.map(id => <li><Img id={id} sizes="200px" /></li>)}</ul>
+      {c.names.length > 0 && links.clients && <p class="lg__more p-text"><a class="link-arrow" href={links.clients}>{label('clientsMore', 'All clients')} <Icon name="arrow" size={16} /></a></p>}
+    </div>
+  </section>
+)}
+<style>
+  .lg__grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); border-left: 1px solid var(--line); background: var(--bg); }
+  .lg__grid li { display: grid; place-items: center; min-height: 128px; padding: 22px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); transition: background-color .4s; }
+  .lg__grid li:hover { background: var(--surface); }
+  .lg__grid :global(img) { height: 64px; width: auto; max-width: 100%; object-fit: contain; filter: grayscale(1); opacity: .8; mix-blend-mode: multiply; transition: filter .4s, opacity .4s; }
+  .lg__grid li:hover :global(img) { filter: none; opacity: 1; }
+  /* the last cell stretches so the final row has no hole */
+  .lg__grid li:last-child:nth-child(4n+3) { grid-column: span 2; }
+  .lg__grid li:last-child:nth-child(4n+2) { grid-column: span 3; }
+  .lg__grid li:last-child:nth-child(4n+1) { grid-column: span 4; }
+  .lg__more { margin: 28px 0 0; }
+  @media (max-width: 900px) {
+    .lg__grid { grid-template-columns: repeat(3, 1fr); }
+    .lg__grid li:last-child { grid-column: auto !important; }
+    .lg__grid li:last-child:nth-child(3n+2) { grid-column: span 2 !important; }
+    .lg__grid li:last-child:nth-child(3n+1) { grid-column: span 3 !important; }
+  }
+  @media (max-width: 520px) {
+    .lg__grid { grid-template-columns: repeat(2, 1fr); }
+    .lg__grid li { min-height: 104px; padding: 16px; }
+    .lg__grid li:last-child { grid-column: auto !important; }
+    .lg__grid li:last-child:nth-child(2n+1) { grid-column: span 2 !important; }
+  }
+</style>

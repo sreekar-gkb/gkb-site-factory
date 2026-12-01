@@ -1,0 +1,45 @@
+---
+// Contact: their details and the demo form side by side, then their location on a map (like their own site).
+import Icon from '../components/Icon.astro';
+import DemoForm from '../components/DemoForm.astro';
+import { site, wa } from '../lib/site';
+const c = site.contact;
+const b = site.business;
+const map = b.address ? `https://maps.google.com/maps?q=${encodeURIComponent(`${b.address}, ${b.city}`)}&z=15&output=embed` : '';
+---
+  <section class="section">
+    <div class="wrap ct">
+      <div>
+        <span class="eyebrow">Contact</span>
+        <h2 data-reveal>{c?.heading ?? `Contact ${b.name}`}</h2>
+        {c?.intro && <p class="muted" data-reveal>{c.intro}</p>}
+        <ul class="ct__facts" data-reveal="stagger">
+          {site.business.phones.length > 0 && <li><span class="ct__icon"><Icon name="phone" size={22} /></span><div><small>Phone</small>{site.business.phones.map(p => <a href={'tel:' + p.replace(/[^0-9+]/g, '')}>{p}</a>)}</div></li>}
+          {site.business.emails.length > 0 && <li><span class="ct__icon"><Icon name="mail" size={22} /></span><div><small>Email</small>{site.business.emails.map(e => <a href={`mailto:${e}`}>{e}</a>)}</div></li>}
+          {wa && <li><span class="ct__icon"><Icon name="whatsapp" size={22} /></span><div><small>WhatsApp</small><a href={wa} target="_blank" rel="noopener">Message us</a></div></li>}
+          {b.address && <li><span class="ct__icon"><Icon name="pin" size={22} /></span><div><small>Address</small><span>{b.address}</span></div></li>}
+          {b.hours && <li><span class="ct__icon"><Icon name="clock" size={22} /></span><div><small>Opening hours</small><span>{b.hours}</span></div></li>}
+        </ul>
+      </div>
+      <div class="ct__form" data-reveal><DemoForm /></div>
+    </div>
+  </section>
+  {map && (
+    <section class="ct__map">
+      <iframe src={map} title={`Map: ${b.address}`} loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+  )}
+<style>
+  .ct { display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(40px, 6vw, 96px); align-items: start; }
+  .ct__facts { list-style: none; margin: 40px 0 0; padding: 0; display: grid; gap: 26px; }
+  .ct__facts li { display: grid; grid-template-columns: 58px 1fr; gap: 18px; align-items: center; }
+  .ct__icon { display: grid; place-items: center; width: 58px; height: 58px; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--accent) 50%, transparent); color: var(--accent-text); }
+  .ct__facts div > a { display: block; }
+  .ct__facts small { display: block; font: 500 .72rem/1 var(--font-body); letter-spacing: .22em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
+  .ct__facts a, .ct__facts span { font-size: 1.1rem; text-decoration: none; overflow-wrap: anywhere; }
+  .ct__facts a:hover { color: var(--accent-text); }
+  .ct__form { padding: clamp(28px, 4vw, 48px); background: var(--surface); border-radius: var(--r-lg); border-top: 1px solid var(--accent); }
+  .ct__map { line-height: 0; border-top: 1px solid color-mix(in srgb, var(--accent) 25%, transparent); }
+  .ct__map iframe { width: 100%; height: 440px; border: 0; filter: grayscale(.55) contrast(1.05); }
+  @media (max-width: 900px) { .ct { grid-template-columns: 1fr; } }
+</style>

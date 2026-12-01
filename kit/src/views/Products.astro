@@ -1,15 +1,8 @@
 ---
-import Base from '../layouts/Base.astro';
-import PageHero from '../components/PageHero.astro';
 import PhotoLink from '../components/PhotoLink.astro';
-import Consult from '../components/Consult.astro';
-import { site, pageImage } from '../lib/site';
-// Built only if the business's site has this section; otherwise the page sends visitors home.
-if (!site.products) return Astro.redirect('/');
+import { site } from '../lib/site';
 const pr = site.products!;
 ---
-<Base title="Products" description={pr.intro[0]}>
-  <PageHero title={pr.heading} crumb="Products" image={pageImage('products')} />
   {pr.intro.length > 0 && (
     <section class="section--tight on-paper">
       <div class="wrap pintro">{pr.intro.map((p, i) => <p class={i ? 'muted' : 'lead'} data-reveal>{p}</p>)}</div>
@@ -19,7 +12,7 @@ const pr = site.products!;
     <section class:list={['section', { 'on-surface': i % 2 === 1 }]}>
       <div class="wrap">
         <div class="pg__head">
-          <span class="pg__n">{String(i + 1).padStart(2, '0')}</span>
+          <span class="pg__n" aria-hidden="true"></span>
           <div>
             <h2 data-reveal>{g.title}</h2>
             {g.paragraphs.map(p => <p class="muted" data-reveal>{p}</p>)}
@@ -31,13 +24,11 @@ const pr = site.products!;
       </div>
     </section>
   ))}
-  <Consult />
-</Base>
 <style>
   .pintro { columns: 2 340px; column-gap: 56px; }
   .pintro p { break-inside: avoid; }
   .pg__head { display: grid; grid-template-columns: 120px 1fr; gap: 24px; margin-bottom: 44px; }
-  .pg__n { font: 500 4.4rem/1 var(--font-display); color: transparent; -webkit-text-stroke: 1px var(--accent); }
+  .pg__n { display: block; width: 72px; height: 72px; border: 1px solid var(--accent-text); border-radius: 999px; margin-top: 8px; }
   .pg__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; perspective: 1200px; }
   .pg__grid > :global(.pg__item) { aspect-ratio: 1; }
   @media (max-width: 800px) { .pg__head { grid-template-columns: 1fr; gap: 0; } .pg__grid { grid-template-columns: 1fr 1fr; } }

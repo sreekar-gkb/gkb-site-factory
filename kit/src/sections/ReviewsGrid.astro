@@ -1,0 +1,31 @@
+---
+// Reviews "grid": every client review on its own card, in staggered columns (CSS columns, nothing hidden).
+import Orn from '../components/Orn.astro';
+import SectionHead from '../components/SectionHead.astro';
+import { site, label } from '../lib/site';
+import { P } from '../lib/recipe';
+const { tone = 't-alt' } = Astro.props as { tone?: string };
+const t = site.testimonials!;
+---
+<section class:list={['section', tone]} {...P('reviews')}>
+  <Orn />
+  <div class="wrap">
+    <SectionHead eyebrow={label('reviews', 'Reviews')} title={t.heading} intro={t.intro || undefined} />
+    <ul class="rg" data-reveal="stagger">
+      {t.items.map(r => (
+        <li class="card rg__card p-text">
+          <span class="rg__mark" aria-hidden="true">&ldquo;</span>
+          <blockquote>{r.quote}</blockquote>
+          <p class="rg__who"><strong>{r.name}</strong>{r.role && <span class="muted"> · {r.role}</span>}</p>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>
+<style>
+  .rg { list-style: none; margin: 0; padding: 0 16px 16px 0; columns: 3 290px; column-gap: 22px; }
+  .rg__card { break-inside: avoid; margin-bottom: 22px; padding: 32px 28px 28px; }
+  .rg__mark { display: block; height: 34px; color: var(--accent-text); font: 500 4.4rem/.8 var(--font-display); }
+  .rg blockquote { margin: 0 0 20px; font: var(--display-weight) 1.12rem/1.55 var(--font-display); }
+  .rg__who { margin: 0; font-size: .9rem; }
+</style>

@@ -1,0 +1,28 @@
+---
+// Stats "split": one of their photos on one side, their numbers stacked on the other, each between thin lines.
+import Img from '../components/Img.astro';
+import Orn from '../components/Orn.astro';
+import { site } from '../lib/site';
+import { isYear, photoPool, P } from '../lib/recipe';
+const { tone = 't-base' } = Astro.props as { tone?: string };
+const s = site.stats!;
+const photo = s.image ?? photoPool([site.hero.image])[1] ?? site.hero.image;
+---
+<section class:list={['section', tone]} {...P('stats')}>
+  <Orn />
+  <div class="wrap ss p-flip">
+    <div class="ss__photo photo shape p-ratio" data-reveal="clip"><Img id={photo} sizes="(max-width: 900px) 100vw, 45vw" alt="" /></div>
+    <dl class="ss__list" data-reveal="stagger">
+      {s.items.map(x => <div><dt data-count={isYear(x.value) ? undefined : ''}>{x.value}</dt><dd>{x.label}</dd></div>)}
+    </dl>
+  </div>
+</section>
+<style>
+  .ss { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 96px); align-items: center; }
+  .ss__photo { aspect-ratio: 4 / 5; }
+  .ss__list { margin: 0; border-top: 1px solid var(--line); }
+  .ss__list > div { display: flex; align-items: baseline; justify-content: space-between; gap: 20px; padding: 26px 0; border-bottom: 1px solid var(--line); }
+  .ss dt { font: var(--display-weight) clamp(2.6rem, 3vw + 1.2rem, 4.4rem)/1 var(--font-display); letter-spacing: -0.02em; }
+  .ss dd { margin: 0; color: var(--muted); font-size: .95rem; text-align: right; max-width: 14ch; }
+  @media (max-width: 900px) { .ss { grid-template-columns: 1fr; } .ss__photo { aspect-ratio: 4 / 3; } }
+</style>

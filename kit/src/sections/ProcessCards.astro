@@ -1,0 +1,41 @@
+---
+// Process "cards": their steps as a row of cards, each marked by a short accent rule and joined to the next by
+// an arrow (arrows only where a card has a neighbour to its right; hidden when the row wraps on small screens).
+import Icon from '../components/Icon.astro';
+import Orn from '../components/Orn.astro';
+import SectionHead from '../components/SectionHead.astro';
+import { site, label, links } from '../lib/site';
+import { P } from '../lib/recipe';
+const { tone = 't-alt' } = Astro.props as { tone?: string };
+const p = site.process!;
+const n = p.steps.length;
+const cols = n <= 4 ? n : n === 5 ? 5 : n % 3 === 0 ? 3 : n % 4 === 0 ? 4 : 3;
+---
+<section class:list={['section', tone]} {...P('process')}>
+  <Orn />
+  <div class="wrap">
+    <SectionHead eyebrow={label('process', 'Our Process')} title={p.heading} intro={p.intro || undefined} link={links.process ? { href: links.process, text: label('processMore', 'How we work') } : undefined} />
+    <ol class="pcd" data-reveal="stagger" style={`--cols:${cols}`}>
+      {p.steps.map((s, i) => (
+        <li class="card pcd__card p-text">
+          <span class="pcd__rule" aria-hidden="true"></span>
+          <h3>{s.title}</h3>
+          <p class="muted">{s.text}</p>
+          {(i + 1) % cols !== 0 && i < n - 1 && <span class="pcd__arr" aria-hidden="true"><Icon name="arrow" size={18} /></span>}
+        </li>
+      ))}
+    </ol>
+  </div>
+</section>
+<style>
+  .pcd { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(var(--cols), 1fr); gap: 22px 34px; }
+  .pcd__card { padding: 30px 26px 28px; }
+  .pcd__rule { display: block; width: 34px; height: 2px; background: var(--accent-text); margin-bottom: 22px; }
+  :global([data-align="center"]) .pcd__rule { margin-inline: auto; }
+  .pcd__card h3 { font-size: 1.15rem; margin-bottom: .4em; }
+  .pcd__card p { margin: 0; font-size: .93rem; }
+  .pcd__arr { position: absolute; right: -34px; top: 38px; width: 34px; display: grid; place-items: center; color: var(--accent-text); transition: transform .35s; }
+  .pcd__card:hover .pcd__arr { transform: translateX(4px); }
+  @media (max-width: 1000px) { .pcd { grid-template-columns: 1fr 1fr; } .pcd__arr { display: none; } }
+  @media (max-width: 600px) { .pcd { grid-template-columns: 1fr; } }
+</style>
