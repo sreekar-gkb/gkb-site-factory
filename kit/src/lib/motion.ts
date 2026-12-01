@@ -95,6 +95,9 @@ function scrollMotion(gsap: GSAP, parallax: number) {
       const m = (el.textContent || '').match(/^(\D*)(\d+)(.*)$/s);
       if (!m) return;
       const obj = { v: 0 }, end = parseInt(m[2], 10);
+      // The real figure stays on the element while it counts: screen readers announce it (not 0, 1, 2...), and
+      // verify.mjs reads it (a check that ran mid-count saw "39-60 days" for "45-60 days").
+      el.dataset.value = el.textContent || ''; el.setAttribute('aria-label', el.dataset.value);
       gsap.to(obj, {
         v: end, duration: 1.4, ease: 'power2.out', scrollTrigger: { trigger: el, start: 'top 90%', once: true },
         onUpdate: () => { el.textContent = `${m[1]}${Math.round(obj.v)}${m[3]}`; },

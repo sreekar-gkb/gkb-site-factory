@@ -38,7 +38,7 @@
    "At Home-Swarga Interiors, our mission is to transform your living spaces into sanctuaries of comfort, beauty, and functionality. We believe that a well-designed home not only enhances your lifestyle but also enriches your well-being. Our commitment is to deliver unparalleled interior design solutions that reflect your unique taste and aspirations, all while adhering to the highest standards of quality and craftsmanship.",
    "To be the most trusted and sought-after interior design firm, known for our dedication to excellence, innovation, and customer delight. We envision a world where every home is a true reflection of its owner’s personality and where Home-Swarga Interiors is synonymous with exceptional quality and design."
   ],
-  "image": "m020",
+  "image": "m048",
   "link": "Read more"
  },
  "services": {
@@ -215,7 +215,6 @@
    }
   ],
   "images": [
-   "m020",
    "m021",
    "m022",
    "m023",
@@ -426,7 +425,7 @@
  },
  "contact": {
   "heading": "Contact Us",
-  "intro": "Address"
+  "intro": ""
  },
  "labels": {
   "about": "About Us",
@@ -511,67 +510,60 @@
    "alt": "Types of Kitchens by Home Swarga, photo 2"
   },
   {
-   "id": "m020",
-   "src": "/media/m020.webp",
-   "w": 996,
-   "h": 664,
-   "alt": "Interior by Home Swarga, photo 10"
-  },
-  {
    "id": "m021",
    "src": "/media/m021.webp",
    "w": 600,
    "h": 400,
-   "alt": "Interior by Home Swarga, photo 11"
+   "alt": "Interior by Home Swarga, photo 10"
   },
   {
    "id": "m022",
    "src": "/media/m022.webp",
    "w": 600,
    "h": 449,
-   "alt": "Interior by Home Swarga, photo 12"
+   "alt": "Interior by Home Swarga, photo 11"
   },
   {
    "id": "m023",
    "src": "/media/m023.webp",
    "w": 996,
    "h": 664,
-   "alt": "Interior by Home Swarga, photo 13"
+   "alt": "Interior by Home Swarga, photo 12"
   },
   {
    "id": "m024",
    "src": "/media/m024.webp",
    "w": 996,
    "h": 664,
-   "alt": "Interior by Home Swarga, photo 14"
+   "alt": "Interior by Home Swarga, photo 13"
   },
   {
    "id": "m025",
    "src": "/media/m025.webp",
    "w": 996,
    "h": 663,
-   "alt": "Interior by Home Swarga, photo 15"
+   "alt": "Interior by Home Swarga, photo 14"
   },
   {
    "id": "m026",
    "src": "/media/m026.webp",
    "w": 996,
    "h": 664,
-   "alt": "Interior by Home Swarga, photo 16"
+   "alt": "Interior by Home Swarga, photo 15"
   },
   {
    "id": "m027",
    "src": "/media/m027.webp",
    "w": 1380,
    "h": 776,
-   "alt": "Interior by Home Swarga, photo 17"
+   "alt": "Interior by Home Swarga, photo 16"
   },
   {
    "id": "m028",
    "src": "/media/m028.webp",
    "w": 1380,
    "h": 776,
-   "alt": "Interior by Home Swarga, photo 18"
+   "alt": "Interior by Home Swarga, photo 17"
   },
   {
    "id": "m029",
@@ -691,6 +683,13 @@
    "w": 1920,
    "h": 1280,
    "alt": "Types of Kitchens by Home Swarga, photo 10"
+  },
+  {
+   "id": "m048",
+   "src": "/media/m048.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Interior by Home Swarga, photo 35"
   }
  ]
 }

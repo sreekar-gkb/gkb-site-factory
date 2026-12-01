@@ -1,14 +1,14 @@
 {
  "passed": true,
- "at": "2026-12-01T06:28:51.912Z",
+ "at": "2026-12-01T06:44:27.060Z",
  "lighthouse": {
-  "perf": 99,
+  "perf": 71,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 1.5,
-  "cls": 0.054,
-  "tbt_ms": 62,
-  "weight_kb": 273,
+  "lcp_s": 3.2,
+  "cls": 0.02,
+  "tbt_ms": 355,
+  "weight_kb": 261,
   "url": "https://home-swarga-concept.pages.dev"
  },
  "results": [
@@ -28,7 +28,7 @@
    "details": "missing 0 ; broken 0 "
   },
   {
-   "check": "all 141 text blocks and contact facts present",
+   "check": "all 140 text blocks and contact facts present",
    "pass": true,
    "details": ""
   },
@@ -70,7 +70,7 @@
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 0.59 s, 378 KB loaded before scrolling (156 KB JS)"
+   "details": "LCP 1.21 s, 388 KB loaded before scrolling (156 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
@@ -85,21 +85,21 @@
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "327 frames, 95th percentile 16.8 ms, 0 over 50 ms"
+   "details": "478 frames, 95th percentile 16.8 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":93,\"a11y\":100,\"bp\":100,\"lcp_s\":2.7,\"cls\":0.051,\"tbt_ms\":75,\"weight_kb\":459}"
+   "details": "{\"perf\":93,\"a11y\":100,\"bp\":100,\"lcp_s\":2.8,\"cls\":0.02,\"tbt_ms\":59,\"weight_kb\":492}"
   }
  ],
  "lighthouse_local": {
   "perf": 93,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 2.7,
-  "cls": 0.051,
-  "tbt_ms": 75,
-  "weight_kb": 459
+  "lcp_s": 2.8,
+  "cls": 0.02,
+  "tbt_ms": 59,
+  "weight_kb": 492
  }
 }

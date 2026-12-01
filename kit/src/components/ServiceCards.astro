@@ -9,7 +9,7 @@ import { site, serviceHref } from '../lib/site';
     <a class="sc__card" href={serviceHref(s.title)}>
       {s.image && <div class="sc__img"><Img id={s.image} sizes="(max-width: 860px) 100vw, 33vw" /></div>}
       <div class="sc__body">
-        <span class="sc__icon">{s.icon ? <Icon name={s.icon} size={30} /> : String(i + 1).padStart(2, '0')}</span>
+        {s.icon && <span class="sc__icon"><Icon name={s.icon} size={30} /></span>}
         <h3>{s.title}</h3>
         {s.text && <p>{s.text}</p>}
         <span class="sc__more">View service <Icon name="arrow" size={16} /></span>

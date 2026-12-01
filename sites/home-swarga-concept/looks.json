@@ -9,36 +9,36 @@
   {
    "site": "nestova-interiors-concept",
    "desktop": {
-    "structure": 0.578,
-    "colour": 0.81
+    "structure": 0.573,
+    "colour": 0.809
    },
    "phone": {
-    "structure": 0.56,
-    "colour": 0.502
+    "structure": 0.566,
+    "colour": 0.511
    },
    "tooAlike": false
   },
   {
    "site": "green-oak-interio-concept",
    "desktop": {
-    "structure": 0.518,
+    "structure": 0.514,
     "colour": 0.673
    },
    "phone": {
-    "structure": 0.615,
-    "colour": 0.642
+    "structure": 0.616,
+    "colour": 0.651
    },
    "tooAlike": false
   },
   {
    "site": "bnb-associates-concept",
    "desktop": {
-    "structure": 0.363,
+    "structure": 0.365,
     "colour": 0.471
    },
    "phone": {
-    "structure": 0.438,
-    "colour": 0.176
+    "structure": 0.446,
+    "colour": 0.185
    },
    "tooAlike": false
   }

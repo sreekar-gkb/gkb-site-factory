@@ -165,7 +165,9 @@ export function applyMap(H, T, M0) {
     }).filter(g => g.images.length) })),
     blog: opt('blog', m => ({ intro: (m.intro || []).map(tx), posts: m.posts.map(([im, t, x]) => ({ image: Array.isArray(im) ? ok(imgs(im[0], im[1])[0]) : typeof im === 'string' ? ok(im) : ok(imgs('/blog', im)[0]), title: tx(at('/blog', t)), text: tx(at('/blog', x)) })) })),
     video: opt('video', m => ({ title: tx(m.title), youtube: m.youtube })),
-    contact: opt('contact', m => ({ heading: title(tx(m.heading)) || 'Contact Us', intro: tx(m.intro) })),
+    // The intro must be a sentence: a field label from their contact page ("Address", "Phone", "Get in touch")
+    // showed as a lone word in the contact band (Home Swarga); such labels are dropped.
+    contact: opt('contact', m => { const intro = tx(m.intro); return { heading: title(tx(m.heading)) || 'Contact Us', intro: /^(address|phone|e-?mail|mobile|call|location|contact( us| info| details)?|get in touch|reach us|write to us|office|timings?|hours)[:.]?$/i.test(intro.trim()) || intro.trim().split(/\s+/).length < 4 ? '' : intro }; }),
     labels: M.labels || {},
     footer: { about: tx(M.footer?.about) || '', services: (M.footer?.services || []).map(s => title(tx(s))) },
     images: [],

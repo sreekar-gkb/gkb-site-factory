@@ -95,7 +95,8 @@ for (const p of paths) {
       strip: vis(q('[data-gkb="strip"]')) && /Unofficial redesign concept by GKB Labs/.test(q('[data-gkb="strip"]').textContent),
       wm: q('[data-gkb="watermark"]')?.getAttribute('href') === 'tel:+917595022726',
       credit: vis(q('[data-gkb="credit"]')) && /\+91 75950 22726/.test(q('[data-gkb="credit"]').textContent) && /Talk to our expert/.test(q('[data-gkb="credit"]').textContent),
-      text: document.body.innerText + ' ' + document.body.textContent, // textContent includes inactive tabs and carousel slides
+      // textContent includes inactive tabs and carousel slides; data-value is a counting number's real figure (motion.ts)
+      text: document.body.innerText + ' ' + document.body.textContent + ' ' + [...document.querySelectorAll('[data-value]')].map(e => e.dataset.value).join(' '),
       imgs: [...document.images].filter(i => i.currentSrc || i.getAttribute("src")).map(i => ({ src: new URL(i.currentSrc || i.src).pathname.replace(/-(480|960)\.webp$/, '.webp'), ok: i.naturalWidth > 0 })),
       links: [...document.querySelectorAll('a[href^="/"]')].map(a => a.getAttribute('href')),
       ld: !!q('script[type="application/ld+json"]'),
