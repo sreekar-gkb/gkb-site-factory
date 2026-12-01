@@ -11,12 +11,15 @@ queue = load(P('data', 'queue.json'), {}).get('queue', [])
 done = {dom(r.get('domain') and 'http://' + r['domain'] or r.get('website', '')) for r in load(P('data', 'redesigned.json'), [])}
 attempts = load(P('data', 'build_attempts.json'), {})
 want = (sys.argv[1] if len(sys.argv) > 1 else '').strip()
+# Businesses that already failed earlier in this same run (daily.mjs sets this) are not picked again today.
+exclude = set(filter(None, os.environ.get('PICK_EXCLUDE', '').split(',')))
 pick = None
 # Worst site first: the lowest audit score (slowest, least premium, most broken) among sites that passed the
 # content gate; ties go to the lower online reach. Sites already built are skipped (data/redesigned.json).
 queue = sorted(queue, key=lambda r: (r.get('score', 100), r.get('reach', 100)))
 for r in queue:
     if want and r['slug'] != want: continue
+    if not want and r['slug'] in exclude: continue
     if not want and (dom(r['website']) in done or attempts.get(r['slug'], {}).get('failed', 0) >= 2): continue
     pick = r; break
 if not pick:

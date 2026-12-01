@@ -5,22 +5,23 @@
 //   data-draw="x" | "y"    a line that draws itself across (x) or down (y) as its parent scrolls through view
 // The preset (calm | editorial | lively) comes from <html data-motion>. Everything is skipped for
 // people who ask their device to reduce motion. Re-runs after every page transition.
-import { gsap } from 'gsap';
-import { ScrollTrigger } from 'gsap/ScrollTrigger';
+// Speed: GSAP (about 70 KB) is only downloaded on pages that use parallax, counters or drawn lines; smooth
+// scrolling (Lenis) runs on requestAnimationFrame. Content already on screen at load is shown at once (no fade).
 import Lenis from 'lenis';
-
-gsap.registerPlugin(ScrollTrigger);
+type GSAP = typeof import('gsap').gsap;
 
 const PRESETS = {
-  calm: { dur: 0.9, y: 24, stagger: 0.08, parallax: 0.7 },
-  editorial: { dur: 0.7, y: 40, stagger: 0.12, parallax: 1 },
-  lively: { dur: 0.55, y: 60, stagger: 0.07, parallax: 1.4 },
+  calm: { dur: 0.6, y: 20, stagger: 0.06, parallax: 0.7 },
+  editorial: { dur: 0.55, y: 32, stagger: 0.08, parallax: 1 },
+  lively: { dur: 0.45, y: 44, stagger: 0.05, parallax: 1.4 },
 } as const;
 
 const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 let lenis: Lenis | null = null;
-let ctx: gsap.Context | null = null;
-let tick: ((t: number) => void) | null = null;
+let ctx: { revert(): void } | null = null;
+let raf = 0;
+let run = 0; // bumps on every page change, so a late GSAP download never animates a page that is gone
+let ST: { update(): void; getAll(): { kill(): void }[] } | null = null;
 
 let io: IntersectionObserver | null = null;
 
@@ -29,13 +30,16 @@ function start() {
   if (reduced()) { root.classList.remove('js-motion'); return; }
   const p = PRESETS[(root.dataset.motion as keyof typeof PRESETS) || 'calm'] ?? PRESETS.calm;
   root.style.setProperty('--rv-y', `${p.y}px`); root.style.setProperty('--rv-d', `${p.dur}s`); root.style.setProperty('--rv-s', `${p.stagger * 1000}ms`);
+  const me = ++run;
+  // Anything already on screen is shown as it is: a fade on first paint only makes the page look slow.
+  const fold = innerHeight * 0.9;
+  document.querySelectorAll<HTMLElement>('[data-reveal]').forEach(el => { if (el.getBoundingClientRect().top < fold) el.classList.add('is-in', 'rv-done'); });
   root.classList.add('js-motion');
 
   lenis = new Lenis({ duration: 1.1, smoothWheel: true });
-  lenis.on('scroll', ScrollTrigger.update);
-  tick = (t: number) => lenis?.raf(t * 1000);
-  gsap.ticker.add(tick);
-  gsap.ticker.lagSmoothing(0);
+  lenis.on('scroll', () => ST?.update());
+  const loop = (t: number) => { lenis?.raf(t); raf = requestAnimationFrame(loop); };
+  raf = requestAnimationFrame(loop);
 
   // Reveals: one IntersectionObserver + CSS transitions (global.css), not one GSAP ScrollTrigger per element:
   // a long page has 50+ of them and each trigger measures layout, which blocked phones at load.
@@ -54,14 +58,27 @@ function start() {
     words.forEach((w, i) => { const o = document.createElement('span'); o.className = 'w'; const n = document.createElement('span'); n.style.setProperty('--i', String(i)); n.textContent = w; o.append(n); el.append(o, document.createTextNode(i < words.length - 1 ? ' ' : '')); });
     el.dataset.split = 'true';
   });
-  document.querySelectorAll<HTMLElement>('[data-reveal]').forEach(el => {
+  document.querySelectorAll<HTMLElement>('[data-reveal]:not(.rv-done)').forEach(el => {
     if (el.dataset.reveal === 'stagger') [...el.children].forEach((c, i) => (c as HTMLElement).style.setProperty('--i', String(Math.min(i, 12))));
     io!.observe(el);
   });
 
-  ctx = gsap.context(() => {
+  // GSAP waits until the page has loaded and the browser is idle, so it never competes with the hero photo.
+  if (document.querySelector('[data-parallax], [data-draw], [data-count]')) {
+    const go = () => Promise.all([import('gsap'), import('gsap/ScrollTrigger')]).then(([{ gsap }, { ScrollTrigger }]) => {
+      if (me !== run) return;
+      gsap.registerPlugin(ScrollTrigger); ST = ScrollTrigger;
+      ctx = scrollMotion(gsap, p.parallax);
+    });
+    const idle = () => ('requestIdleCallback' in window ? requestIdleCallback(() => go(), { timeout: 1500 }) : setTimeout(go, 200));
+    if (document.readyState === 'complete') idle(); else addEventListener('load', idle, { once: true });
+  }
+}
+
+function scrollMotion(gsap: GSAP, parallax: number) {
+  return gsap.context(() => {
     gsap.utils.toArray<HTMLElement>('[data-parallax]').forEach(el => {
-      const speed = parseFloat(el.dataset.parallax || '0.15') * p.parallax;
+      const speed = parseFloat(el.dataset.parallax || '0.15') * parallax;
       gsap.fromTo(el, { yPercent: -speed * 50 }, {
         yPercent: speed * 50, ease: 'none',
         scrollTrigger: { trigger: el.parentElement || el, start: 'top bottom', end: 'bottom top', scrub: true },
@@ -87,11 +104,12 @@ function start() {
 }
 
 function stop() {
+  run++;
   io?.disconnect(); io = null;
   ctx?.revert(); ctx = null;
-  if (tick) gsap.ticker.remove(tick);
-  lenis?.destroy(); lenis = null; tick = null;
-  ScrollTrigger.getAll().forEach(t => t.kill());
+  cancelAnimationFrame(raf);
+  lenis?.destroy(); lenis = null;
+  ST?.getAll().forEach(t => t.kill());
 }
 
 document.addEventListener('astro:page-load', start);

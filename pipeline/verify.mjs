@@ -313,7 +313,8 @@ ${se}`.slice(0, 600))) : ok(so)));
       lcp_s: +(lh.audits['largest-contentful-paint'].numericValue / 1000).toFixed(1), cls: +lh.audits['cumulative-layout-shift'].numericValue.toFixed(3),
       tbt_ms: Math.round(lh.audits['total-blocking-time'].numericValue), weight_kb: Math.round(lh.audits['total-byte-weight'].numericValue / 1024) };
   };
-  lighthouse = await once();
+  // Lighthouse itself sometimes crashes (Chrome start-up or temp-folder clean-up on a busy machine): one more try.
+  lighthouse = await once().catch(e => { console.log(`Lighthouse crashed (${String(e.message).split('\n').pop().slice(0, 120)}): running it once more`); return once(); });
   // Lighthouse scores move several points between runs on a busy machine: a miss is measured once more and the
   // better run counts (both are recorded).
   if (lighthouse.perf < 80) { const again = await once(); if (again.perf > lighthouse.perf) { again.first_run_perf = lighthouse.perf; lighthouse = again; } else lighthouse.second_run_perf = again.perf; }

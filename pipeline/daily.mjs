@@ -14,7 +14,7 @@ import { spawnSync } from 'node:child_process';
 const slug = process.argv[2] || '';
 const canDeploy = process.env.DEPLOY !== '0';
 const STEPS = ['pick', 'harvest', 'original', 'content', 'spec', 'build', 'verify', 'compare', 'review', 'deploy'];
-const from = process.env.FROM_STEP || '';
+let from = process.env.FROM_STEP || '';
 if (from && !STEPS.includes(from)) { console.error(`FROM_STEP must be one of ${STEPS.join(', ')}`); process.exit(2); }
 // Runs from before the resume feature kept no harvest: then the site is harvested again (about 2 minutes,
 // no model calls) and everything else of the earlier run (map, design, screenshots) is reused.
@@ -45,43 +45,28 @@ function step(name, cmd, args, { timeoutMin = 60, allowFail = false, key = '' } 
   return s.ok;
 }
 
-let outcome = 'failed', why = '';
-try {
-  step('Pick the next business', 'python3', ['build/pick.py', slug].filter(Boolean), { timeoutMin: 2, key: 'pick' });
-  status.target = read('out/build/target.json');
-  step('Harvest their website (slow, polite)', 'node', ['build/harvest.mjs'], { timeoutMin: 60, key: 'harvest' });
-  step('Screenshot their current site', 'node', ['pipeline/original.mjs'], { timeoutMin: 30, allowFail: true, key: 'original' });
-  if (skip('content')) step('Content from the earlier map', 'node', ['pipeline/map-apply.mjs', 'out/build/map.json'], { timeoutMin: 2 });
-  else step('AI content map', 'node', ['pipeline/content-ai.mjs'], { timeoutMin: 30 });
-  step('AI design spec', 'node', ['pipeline/spec-ai.mjs'], { timeoutMin: 10, key: 'spec' });
-  // The built site is not kept between runs, so it is always rebuilt (16 s) from the map and spec.
-  step('Build the site', 'node', ['pipeline/build.mjs'], { timeoutMin: 20 });
-  const verified = skip('verify') ? read('out/build/verify.json', {}).passed === true : step('Verify (16 checks)', 'node', ['pipeline/verify.mjs'], { timeoutMin: 30, allowFail: true });
-  step('Side-by-side comparison', 'node', ['pipeline/compare.mjs'], { timeoutMin: 20, allowFail: true, key: 'compare' });
-  if (!verified) throw Object.assign(new Error('verification failed'), { step: 'verify' });
-  step('AI design review', 'node', ['pipeline/review-ai.mjs'], { timeoutMin: 10, allowFail: true, key: 'review' });
-  const review = read('out/build/review.json', {});
-  // Resuming after the review means a person has looked at it and chose to continue: the old verdict is not applied.
-  if (review.verdict === 'hold' && !skip('review')) throw Object.assign(new Error(`design review says hold: ${review.summary || ''}`), { step: 'review' });
-  if (!canDeploy) { outcome = 'built, not deployed (DEPLOY=0)'; }
-  else {
-    step('Deploy to Cloudflare Pages', 'node', ['pipeline/deploy.mjs'], { timeoutMin: 20 });
-    status.live = read('out/build/deploy.json')?.live;
-    step('Draft the email (not sent)', 'node', ['pipeline/email.mjs'], { timeoutMin: 2, allowFail: true });
-    outcome = 'live';
-  }
-} catch (e) {
-  why = e.message;
-  console.log(`\nSTOPPED: ${why}`);
-}
-status.outcome = outcome; status.why = why; status.finished = new Date().toISOString(); save();
+// One business at a time. A business that fails for reasons of its own (site will not open, harvest finds too
+// little, the model cannot map it, checks or review fail) is recorded and the next-worst business is built
+// instead, so one bad website never costs the day. Limits keep credits safe: at most MAX_BUSINESSES per run,
+// and no new business is started after BUDGET_MIN minutes. Infrastructure failures (deploy, nothing left to
+// build) stop at once: trying another business would fail the same way.
+const MAX_BUSINESSES = slug || from ? 1 : 3, BUDGET_MIN = 60, runStart = Date.now();
+const tried = []; // slugs that failed in this run: pick.py skips them (PICK_EXCLUDE)
+status.attempts = [];
+let outcome = 'failed', why = '', stopAll = false;
 
-// ---------- record ----------
-const T = read('out/build/target.json');
-if (T) {
+// Steps that can fail on timing or the network get one more go before they count as failed.
+function retry(name, cmd, args, opts) {
+  if (step(name, cmd, args, { ...opts, allowFail: true })) return true;
+  if (opts.key && skip(opts.key)) return true;
+  console.log(`${name}: trying once more`);
+  return step(`${name} (second try)`, cmd, args, opts);
+}
+
+function record(T) {
   const attempts = read('data/build_attempts.json', {});
   const a = attempts[T.slug] || { failed: 0, passed: 0 };
-  if (outcome === 'live') a.passed++; else if (canDeploy) a.failed++;
+  if (outcome === 'live') a.passed = (a.passed || 0) + 1; else if (canDeploy && !a.unreachable) a.failed = (a.failed || 0) + 1;
   a.last = new Date().toISOString().slice(0, 10); a.lastOutcome = outcome === 'live' ? 'live' : why.slice(0, 160);
   attempts[T.slug] = a; fs.writeFileSync('data/build_attempts.json', JSON.stringify(attempts, null, 1));
   // Reviewable inputs of every run, kept in the repo (the built site itself is rebuilt from these).
@@ -101,17 +86,85 @@ if (T) {
   }
 }
 
+for (let n = 1; n <= MAX_BUSINESSES && !stopAll; n++) {
+  if (n > 1) {
+    const mins = (Date.now() - runStart) / 60000;
+    if (mins > BUDGET_MIN) { console.log(`\n${Math.round(mins)} minutes used: not starting another business today`); break; }
+    console.log(`\n######## Business ${n} of at most ${MAX_BUSINESSES}: the last one failed (${why}), building the next-worst instead`);
+    fs.rmSync('out/build', { recursive: true, force: true }); fs.mkdirSync('out/build', { recursive: true });
+    status.steps = []; delete status.live; outcome = 'failed'; why = '';
+  }
+  process.env.PICK_EXCLUDE = tried.join(',');
+  try {
+    // Pick, then check their site opens before the slow harvest. A site that does not open (broken SSL, dead
+    // domain, server down) is marked in data/build_attempts.json and the next-worst business is picked instead.
+    for (let tries = 1; ; tries++) {
+      try { step('Pick the next business', 'python3', ['build/pick.py', slug].filter(Boolean), { timeoutMin: 2, key: 'pick' }); }
+      catch (e) { stopAll = true; throw e; } // nothing left to build
+      status.target = read('out/build/target.json');
+      if (skip('harvest')) break;
+      const r = spawnSync('node', ['build/reach.mjs', status.target.website], { encoding: 'utf8', timeout: 120000, shell: process.platform === 'win32' });
+      const reach = (() => { try { return JSON.parse(r.stdout.trim().split(/\r?\n/).pop()); } catch { return { ok: false, why: (r.stderr || 'reach check crashed').slice(0, 200) }; } })();
+      if (reach.ok) {
+        if (reach.url !== status.target.website) { console.log(`Their site opens only at ${reach.url}: using that`); status.target.website = reach.url; fs.writeFileSync('out/build/target.json', JSON.stringify(status.target, null, 1)); }
+        break;
+      }
+      console.log(`Their site does not open (${reach.why}): skipping ${status.target.name}`);
+      (status.skipped ??= []).push({ name: status.target.name, website: status.target.website, why: reach.why });
+      const attempts = read('data/build_attempts.json', {});
+      attempts[status.target.slug] = { ...(attempts[status.target.slug] || { passed: 0 }), failed: 2, unreachable: reach.why, at: new Date().toISOString() };
+      fs.writeFileSync('data/build_attempts.json', JSON.stringify(attempts, null, 1)); save();
+      if (slug || tries >= 5) { stopAll = true; throw Object.assign(new Error(`site does not open: ${reach.why}`), { step: 'pick' }); }
+    }
+    step('Harvest their website (slow, polite)', 'node', ['build/harvest.mjs'], { timeoutMin: 60, key: 'harvest' });
+    step('Screenshot their current site', 'node', ['pipeline/original.mjs'], { timeoutMin: 30, allowFail: true, key: 'original' });
+    if (skip('content')) step('Content from the earlier map', 'node', ['pipeline/map-apply.mjs', 'out/build/map.json'], { timeoutMin: 2 });
+    else step('AI content map', 'node', ['pipeline/content-ai.mjs'], { timeoutMin: 30 });
+    step('AI design spec', 'node', ['pipeline/spec-ai.mjs'], { timeoutMin: 10, key: 'spec' });
+    // The built site is not kept between runs, so it is always rebuilt (16 s) from the map and spec.
+    step('Build the site', 'node', ['pipeline/build.mjs'], { timeoutMin: 20 });
+    // A check can trip on timing on a busy runner: one more full pass before it counts (no model calls, ~4 min).
+    const verified = skip('verify') ? read('out/build/verify.json', {}).passed === true : retry('Verify (16 checks)', 'node', ['pipeline/verify.mjs'], { timeoutMin: 30, allowFail: true });
+    step('Side-by-side comparison', 'node', ['pipeline/compare.mjs'], { timeoutMin: 20, allowFail: true, key: 'compare' });
+    if (!verified) throw Object.assign(new Error('verification failed'), { step: 'verify' });
+    step('AI design review', 'node', ['pipeline/review-ai.mjs'], { timeoutMin: 10, allowFail: true, key: 'review' });
+    const review = read('out/build/review.json', {});
+    // Resuming after the review means a person has looked at it and chose to continue: the old verdict is not applied.
+    if (review.verdict === 'hold' && !skip('review')) throw Object.assign(new Error(`design review says hold: ${review.summary || ''}`), { step: 'review' });
+    if (!canDeploy) { outcome = 'built, not deployed (DEPLOY=0)'; }
+    else {
+      try { retry('Deploy to Cloudflare Pages', 'node', ['pipeline/deploy.mjs'], { timeoutMin: 20 }); }
+      catch (e) { stopAll = true; throw e; } // Cloudflare/token trouble: another business would fail the same way
+      status.live = read('out/build/deploy.json')?.live;
+      step('Draft the email (not sent)', 'node', ['pipeline/email.mjs'], { timeoutMin: 2, allowFail: true });
+      outcome = 'live';
+    }
+  } catch (e) {
+    why = e.message;
+    console.log(`\nSTOPPED: ${why}`);
+  }
+  const T = read('out/build/target.json');
+  status.attempts.push({ name: T?.name, website: T?.website, outcome, why, minutes: Math.round((Date.now() - runStart) / 60000) });
+  status.outcome = outcome; status.why = why; status.finished = new Date().toISOString(); save();
+  if (T) { record(T); tried.push(T.slug); }
+  if (outcome === 'live' || outcome.startsWith('built')) break;
+  from = ''; // later businesses always start fresh
+}
+const T = read('out/build/target.json');
+
 // ---------- summary (Issue body) ----------
 const verify = read('out/build/verify.json'), review = read('out/build/review.json'), spec = read('out/build/spec.json'), cai = read('out/build/content-ai.json'), usage = read('out/build/llm-usage.json');
 const lines = [];
 lines.push(`## ${T ? `${T.name}: ${outcome === 'live' ? 'live' : outcome}` : 'No business picked'}`);
 if (T) lines.push(`Their site: ${T.website} (audit score ${T.score}/100)${status.live ? `  \n**Concept: ${status.live}**` : ''}`);
 if (why) lines.push(`\n**Stopped at:** ${why}`);
+if (status.attempts.length > 1) lines.push(`\n**Tried today:** ${status.attempts.map(x => `${x.name}: ${x.outcome}${x.why ? ` (${x.why.slice(0, 120)})` : ''}`).join('; ')}`);
+if (status.skipped?.length) lines.push(`\n**Skipped (their site does not open):** ${status.skipped.map(x => `${x.name} (${x.website}): ${x.why}`).join('; ')}`);
 lines.push('\n### Steps\n| Step | Result | Time |\n|---|---|---|', ...status.steps.map(s => `| ${s.name} | ${s.ok ? 'ok' : `failed (${s.exit})`} | ${s.seconds} s |`));
 if (verify?.results) lines.push('\n### Checks\n' + verify.results.map(r => `- ${r.pass ? 'PASS' : '**FAIL**'} ${r.check}${r.details ? `: ${String(r.details).slice(0, 160)}` : ''}`).join('\n'));
 if (review) lines.push(`\n### Design review (${review.model || 'no model'}): ${review.verdict}\n${review.summary || review.reason || ''}` +
   (review.pages || []).map(p => `\n- ${p.page}: ${p.verdict}${(p.missing || []).length ? `; missing: ${p.missing.join('; ')}` : ''}${(p.broken || []).length ? `; broken: ${p.broken.join('; ')}` : ''}`).join(''));
-if (spec) lines.push(`\n### Design\nAccent ${spec.palette.accent} on ${spec.ground} ground, ${spec.fonts.display} + ${spec.fonts.body}, ${spec.home} home. ${spec.note || ''}`);
+if (spec) lines.push(`\n### Design\nAccent ${spec.palette.accent} on ${spec.ground} ground, ${spec.fonts.display} + ${spec.fonts.body}, ${spec.mode || ''} mode, hero ${spec.recipe?.hero || spec.home || ''}. ${spec.note || ''}`);
 if (cai?.result) lines.push(`\n### Content\n${cai.result.photos} photos used; sections: ${cai.result.sections.join(', ')}; photo roles by ${cai.photos?.source}; map rounds: ${cai.rounds.length}${cai.result.dropped?.length ? `\nDropped as empty: ${cai.result.dropped.join('; ')}` : ''}`);
 if (usage) lines.push(`\n### Models\n${usage.requests} requests: ${Object.entries(usage.by_model || {}).map(([m, n]) => `${m} x${n}`).join(', ')}${usage.rate_limited ? `; rate-limited ${usage.rate_limited}x` : ''}`);
 if (fs.existsSync('out/build/email.md')) lines.push('\n### Email draft (NOT sent: approve and send it yourself)\n' + fs.readFileSync('out/build/email.md', 'utf8'));
