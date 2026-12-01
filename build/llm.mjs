@@ -1,10 +1,16 @@
-// Free-model client for the build stage. Chain for long design files: Gemini Pro -> Gemini Flash ->
-// OpenRouter free models -> Groq; short judgment calls start with Groq. Waits on rate limits, falls through on errors, and counts every request in
+// Free-model client for the build stage. Chain for long design files: Gemini Flash -> Cloudflare Workers AI ->
+// Groq -> Gemini Pro -> OpenRouter free models; short judgment calls start with Groq. Waits on rate limits, falls through on errors, and counts every request in
 // out/build/llm-usage.json so each Issue reports exactly which models did the work.
 import fs from 'node:fs';
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const OR = process.env.OPENROUTER_API_KEY, GQ = process.env.GROQ_API_KEY, GM = process.env.GEMINI_API_KEY;
+// Cloudflare Workers AI (free plan: 10,000 Neurons a day, reset 00:00 UTC; ~400k input tokens on Llama 4 Scout).
+// Token: CLOUDFLARE_AI_TOKEN (Workers AI Read + Edit), separate from the Pages deploy token.
+const CF = process.env.CLOUDFLARE_AI_TOKEN, CF_ACCT = process.env.CLOUDFLARE_ACCOUNT_ID;
+const CF_URL = CF_ACCT && `https://api.cloudflare.com/client/v4/accounts/${CF_ACCT}/ai/v1/chat/completions`;
+// Free-plan models with long context (2026-12): paid-only and withdrawn ones are left out (they answer 403/410).
+const CF_MODELS = [{ id: '@cf/meta/llama-4-scout-17b-16e-instruct', vision: true }, { id: '@cf/google/gemma-4-26b-a4b-it', vision: true }, { id: '@cf/openai/gpt-oss-120b', vision: false }];
 const GM_URL = 'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions';
 const tooBig = new Set(); // task|model pairs that answered 413 (request too large)
 const exhausted = new Set(); // daily cap used up: OpenRouter/Groq per provider, Gemini per model
@@ -42,11 +48,12 @@ async function getChain() {
     // Flash first: its free tier allows far more requests per day than Pro (Pro's free quota runs out after a few calls).
     ...gFlash.map(gm),
     ...gPro.map(gm),
+    ...(CF && CF_URL ? CF_MODELS.map(m => ({ provider: 'cloudflare', model: m.id, url: CF_URL, key: CF, vision: m.vision })) : []),
     ...(OR ? orList.map(model => ({ provider: 'openrouter', model, url: 'https://openrouter.ai/api/v1/chat/completions', key: OR, vision: VISION.has(model) })) : []),
     ...(OR ? [...VISION].filter(m => !orList.includes(m)).slice(0, 3).map(model => ({ provider: 'openrouter', model, url: 'https://openrouter.ai/api/v1/chat/completions', key: OR, vision: true })) : []),
     ...(GQ ? GROQ.map(model => ({ provider: 'groq', model, url: 'https://api.groq.com/openai/v1/chat/completions', key: GQ })) : []),
   ];
-  if (!chain.length) throw new Error('No model keys (GEMINI_API_KEY / OPENROUTER_API_KEY / GROQ_API_KEY)');
+  if (!chain.length) throw new Error('No model keys (GEMINI_API_KEY / OPENROUTER_API_KEY / GROQ_API_KEY / CLOUDFLARE_AI_TOKEN)');
   console.log('Model chain:', chain.map(p => `${p.provider}:${p.model}`).join(' -> '));
   return chain;
 }
@@ -58,9 +65,10 @@ export async function ask({ system, user, maxTokens = 8000, json = false, label 
   const all = await getChain();
   // Short judgment calls go to Groq first (fast, generous daily limit); long files to OpenRouter (large context).
   const flash = all.filter(p => p.provider === 'gemini' && /flash/.test(p.model)), pro = all.filter(p => p.provider === 'gemini' && !/flash/.test(p.model));
-  const groq = all.filter(p => p.provider === 'groq'), or = all.filter(p => p.provider === 'openrouter');
+  const groq = all.filter(p => p.provider === 'groq'), or = all.filter(p => p.provider === 'openrouter'), cf = all.filter(p => p.provider === 'cloudflare');
   // groq: short judgment calls; fast: long tasks that must not crawl (a 550B free model takes 3-4 min per answer).
-  let order = prefer === 'groq' ? [...groq, ...flash, ...or, ...pro] : prefer === 'fast' ? [...flash, ...groq, ...pro, ...or] : all;
+  // Cloudflare comes before Groq on long tasks: Groq refuses big requests (413), Cloudflare's models take 128-256k tokens.
+  let order = prefer === 'groq' ? [...groq, ...flash, ...cf, ...or, ...pro] : prefer === 'fast' ? [...flash, ...cf, ...groq, ...pro, ...or] : [...flash, ...cf, ...pro, ...or, ...groq];
   if (images.length) order = order.filter(p => p.vision);
   if (!order.length) throw new Error(`No vision-capable model available for ${label}`);
   const content = images.length ? [{ type: 'text', text: user }, ...images.map(url => ({ type: 'image_url', image_url: { url } }))] : user;
@@ -80,7 +88,7 @@ export async function ask({ system, user, maxTokens = 8000, json = false, label 
         const msg = j.error?.message || (Array.isArray(j) ? j[0]?.error?.message : '') || '';
         const hint = Number((msg.match(/retry in ([\d.]+)s/i) || [])[1]);
         const wait = Math.min(Number(r.headers.get('retry-after')) || (hint ? Math.ceil(hint) + 2 : 40), 90);
-        const daily = /per[- _]?day|daily|free-models-per-day|PerDay/i.test(msg);
+        const daily = /per[- _]?day|daily|free-models-per-day|PerDay|neurons?|free allocation/i.test(msg);
         if (daily) exhausted.add(p.provider === 'gemini' ? p.model : p.provider);
         console.log(`  [${label}] ${p.model} rate-limited${daily ? ' (daily cap)' : ''}, ${daily ? 'skipping' : `waiting ${wait}s`}`);
         if (daily) break;
@@ -93,6 +101,13 @@ export async function ask({ system, user, maxTokens = 8000, json = false, label 
       // 404: the model was withdrawn (gemini-2.5-pro, 2026-12); 413: this task is too big for it. Either way it is
       // not asked again for this task (404: for the rest of this step).
       if (r.status === 404) exhausted.add(p.provider === 'gemini' ? p.model : `${p.provider}:${p.model}`);
+      if (p.provider === 'cloudflare' && !r.ok) {
+        const msg = JSON.stringify(j).slice(0, 400);
+        // Daily Neuron allowance used up (whatever the status): no Cloudflare model is asked again in this step.
+        if (/neuron|free allocation|4006/i.test(msg)) exhausted.add('cloudflare');
+        // 403 (5035: needs the paid plan) or 410 (5028: withdrawn): this model only.
+        if (r.status === 403 || r.status === 410) exhausted.add(`cloudflare:${p.model}`);
+      }
       if (r.status === 413) tooBig.add(`${label.replace(/\s*\d+$/, '')}|${p.model}`);
       if (!r.ok) { errs.push(`${p.model}: ${r.status} ${(j.error?.message || (Array.isArray(j) ? j[0]?.error?.message : '') || '').slice(0, 160)}`); console.log(`  [${label}] ${p.model}: HTTP ${r.status}, next model`); break; }
       const text = j.choices?.[0]?.message?.content || '';
