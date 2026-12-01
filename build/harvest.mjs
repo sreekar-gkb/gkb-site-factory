@@ -169,6 +169,8 @@ function extract() {
     logo: logoEl ? { url: bestSrc(logoEl), alt: logoEl.alt } : null,
     text: document.body.innerText,
     tel: [...document.querySelectorAll('a[href^="tel:"]')].map(a => a.getAttribute('href').slice(4)),
+    // Their own Google Maps embed (often their exact listing, e.g. /maps/embed?pb=...!2sTheir+Name).
+    maps: [...document.querySelectorAll('iframe[src]')].map(f => f.src).filter(u => /^https:\/\/(www\.|maps\.)?google\.[a-z.]+\/maps/.test(u)),
     mail: [...document.querySelectorAll('a[href^="mailto:"]')].map(a => a.getAttribute('href').slice(7).split('?')[0]),
     wa: [...document.querySelectorAll('a[href*="wa.me"], a[href*="whatsapp.com"]')].map(a => a.href),
     social: [...document.querySelectorAll('a[href]')].map(a => a.href).filter(h => /instagram\.com|facebook\.com|linkedin\.com|youtube\.com|pinterest\.|twitter\.com|x\.com\//i.test(h)),
@@ -362,6 +364,8 @@ const site = {
   business: {
     name: T.name.replace(/\s+/g, ' ').trim(), tagline: clip(home0.metaDesc || '', 160), description: clip(home0.metaDesc || firstP, 400),
     website: T.website, phones: phonesOut.slice(0, 4), emails: emails.slice(0, 3), whatsapp: wa, address: addrLine.slice(0, 220), hours: hours.slice(0, 120), socials,
+    // A map of their exact place: an embed that names a place ("!1s0x..." place id or "!2s<name>") wins over a plain area search.
+    map: (() => { const all = [...new Set(pages.flatMap(p => p.maps || []))]; return all.find(u => /!1s0x|!2s/.test(u)) || ''; })(),
   },
   logo, menu, pages: sitePages.map(({ source_url, ...p }) => p), footer, images: images.map(({ orig, ...i }) => i),
 };

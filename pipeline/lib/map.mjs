@@ -116,6 +116,8 @@ export function applyMap(H, T, M0) {
       phones: (M.business?.phones ?? H.business.phones).map(fmtPhone),
       emails: M.business?.emails ?? H.business.emails,
       address: (() => { const a = M.business?.address ? tx(M.business.address) : ''; return looksLikeAddress(a) ? a : H.business.address; })(),
+      // Their own map embed: kept only when it is a Google Maps URL (the kit shows it as is).
+      map: /^https:\/\/(www\.|maps\.)?google\.[a-z.]+\/maps/.test(H.business.map || '') ? H.business.map : '',
       socials: Object.fromEntries(Object.entries(H.business.socials).filter(([, u]) => { try { return new URL(u).pathname.replace(/\/$/, '').length > 1; } catch { return false; } })),
       description: tx(M.description ?? M.hero?.sub),
     }), { ...H.business }),
