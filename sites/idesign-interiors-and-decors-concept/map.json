@@ -1,0 +1,354 @@
+{
+ "decorative": [],
+ "business": {
+  "phones": [
+   "9985199861"
+  ],
+  "emails": [
+   "venu@idesign-interior.com"
+  ],
+  "address": [
+   "/contact",
+   3
+  ]
+ },
+ "description": [
+  "/",
+  3
+ ],
+ "hero": {
+  "heading": [
+   "/",
+   3
+  ],
+  "sub": [
+   "/",
+   7
+  ],
+  "image": "m005",
+  "ctas": [
+   "Call Now",
+   "View More"
+  ]
+ },
+ "stats": {
+  "items": [
+   [
+    "15+",
+    [
+     "/",
+     15
+    ]
+   ],
+   [
+    "50",
+    [
+     "/about",
+     9
+    ]
+   ],
+   [
+    "60",
+    [
+     "/about",
+     11
+    ]
+   ],
+   [
+    "40",
+    [
+     "/about",
+     12
+    ]
+   ]
+  ]
+ },
+ "intro": {
+  "eyebrow": "About",
+  "heading": [
+   "/",
+   1
+  ],
+  "paragraphs": [
+   [
+    "/about",
+    3
+   ]
+  ],
+  "image": "m008",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": [
+   "/services",
+   1
+  ],
+  "items": [
+   {
+    "title": [
+     "/services",
+     2
+    ],
+    "text": [
+     "/services",
+     4
+    ]
+   },
+   {
+    "title": [
+     "/services",
+     5
+    ],
+    "text": [
+     "/services",
+     7
+    ]
+   },
+   {
+    "title": [
+     "/services",
+     8
+    ],
+    "text": [
+     "/services",
+     10
+    ]
+   },
+   {
+    "title": [
+     "/services",
+     11
+    ],
+    "text": [
+     "/services",
+     13
+    ]
+   },
+   {
+    "title": [
+     "/services",
+     14
+    ],
+    "text": [
+     "/services",
+     16
+    ]
+   },
+   {
+    "title": [
+     "/services",
+     17
+    ],
+    "text": [
+     "/services",
+     19
+    ]
+   },
+   {
+    "title": [
+     "/services",
+     20
+    ],
+    "image": "m010"
+   },
+   {
+    "title": [
+     "/services",
+     22
+    ],
+    "image": "m011"
+   },
+   {
+    "title": [
+     "/services",
+     24
+    ],
+    "image": "m012"
+   },
+   {
+    "title": [
+     "/services",
+     26
+    ],
+    "image": "m013"
+   }
+  ]
+ },
+ "highlights": {
+  "heading": [
+   "/",
+   14
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     15
+    ]
+   },
+   {
+    "title": [
+     "/",
+     16
+    ]
+   },
+   {
+    "title": [
+     "/",
+     17
+    ]
+   },
+   {
+    "title": [
+     "/",
+     18
+    ]
+   }
+  ]
+ },
+ "featured": {
+  "heading": [
+   "/",
+   19
+  ],
+  "images": [
+   "m005",
+   "m006",
+   "m007"
+  ]
+ },
+ "aboutPage": {
+  "heading": [
+   "/about",
+   1
+  ],
+  "intro": [
+   [
+    "/about",
+    3
+   ],
+   [
+    "/about",
+    4
+   ],
+   [
+    "/about",
+    5
+   ]
+  ],
+  "sections": [
+   {
+    "heading": [
+     "/about",
+     2
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      3
+     ],
+     [
+      "/about",
+      4
+     ],
+     [
+      "/about",
+      5
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about",
+     15
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      16
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about",
+     17
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      18
+     ]
+    ]
+   }
+  ],
+  "images": [
+   "m008",
+   "m009"
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": [
+     "/projects",
+     1
+    ],
+    "images": [
+     [
+      "/projects",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ "contact": {
+  "heading": [
+   "/contact",
+   1
+  ],
+  "intro": [
+   "/contact",
+   3
+  ]
+ },
+ "labels": {
+  "about": "About Us",
+  "services": "Our Services",
+  "gallery": "Portfolio",
+  "contact": "Contact Us"
+ },
+ "footer": {
+  "about": [
+   "/",
+   3
+  ],
+  "services": [
+   [
+    "/services",
+    2
+   ],
+   [
+    "/services",
+    5
+   ],
+   [
+    "/services",
+    8
+   ],
+   [
+    "/services",
+    11
+   ],
+   [
+    "/services",
+    14
+   ],
+   [
+    "/services",
+    17
+   ]
+  ]
+ }
+}

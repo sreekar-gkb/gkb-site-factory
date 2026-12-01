@@ -1,5 +1,5 @@
 {
- "started": "2026-11-30T12:05:56.735Z",
+ "started": "2026-12-01T04:28:17.470Z",
  "steps": [
   {
    "name": "Pick the next business",
@@ -10,14 +10,23 @@
   {
    "name": "Harvest their website (slow, polite)",
    "ok": false,
-   "seconds": 1,
-   "exit": 1
+   "seconds": 6,
+   "exit": 2
+  }
+ ],
+ "attempts": [
+  {
+   "name": "My House Interiors, Renovations & Constructions",
+   "website": "http://myhousehyd.com/",
+   "outcome": "failed",
+   "why": "Harvest their website (slow, polite) failed (exit 2)",
+   "minutes": 0
   }
  ],
  "target": {
   "slug": "091-my-house-interiors--renova",
   "name": "My House Interiors, Renovations & Constructions",
-  "website": "https://myhousehyd.com/",
+  "website": "http://myhousehyd.com/",
   "score": 49.7,
   "reach": 67.9,
   "rank": 35,
@@ -29,6 +38,6 @@
   }
  },
  "outcome": "failed",
- "why": "Harvest their website (slow, polite) failed (exit 1)",
- "finished": "2026-11-30T12:05:58.029Z"
+ "why": "Harvest their website (slow, polite) failed (exit 2)",
+ "finished": "2026-12-01T04:28:25.324Z"
 }

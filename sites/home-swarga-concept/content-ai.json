@@ -1,0 +1,65 @@
+{
+ "photos": {
+  "source": "size rules (no vision model)",
+  "hero": "m040",
+  "intro": "m041",
+  "featured": [
+   "m001",
+   "m017",
+   "m045",
+   "m009",
+   "m019",
+   "m037",
+   "m047",
+   "m048"
+  ],
+  "logos": [
+   "m022",
+   "m059"
+  ],
+  "people": [],
+  "decorative": []
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "problems": [
+    "only 26 of their 61 project photos are used: put their photo groups into gallery.groups / servicePages / featured: [\"/\", 9] (3 photos)"
+   ],
+   "unused": 89,
+   "bigUnused": 32,
+   "dropped": []
+  },
+  {
+   "round": 2,
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "problems": [
+    "gallery: [\"/full-home-services\",0] is a photo group, not text"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 3,
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "problems": [
+    "gallery: [\"/full-home-services\",0] is a photo group, not text"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 4,
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "problems": [
+    "gallery: [\"/full-home-services\",8] is a photo group, not text"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  }
+ ]
+}

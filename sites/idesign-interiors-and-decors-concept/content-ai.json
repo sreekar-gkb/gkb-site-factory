@@ -1,0 +1,59 @@
+{
+ "photos": {
+  "source": "particle-ai/particle-1:free",
+  "hero": "m005",
+  "intro": "m013",
+  "featured": [
+   "m006",
+   "m007",
+   "m008",
+   "m010",
+   "m011",
+   "m014",
+   "m016"
+  ],
+  "logos": [],
+  "people": [],
+  "decorative": [],
+  "notes": "Most photos are sharp and well-lit, though the smaller thumbnails (m001–m004, m009) are lower resolution."
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "model": "openai/gpt-oss-120b",
+   "problems": [
+    "the about text has only 14 words while their site has paragraphs of 84 words: point intro.paragraphs / aboutPage.intro to their full about paragraphs",
+    "section featured: fewer than 3 photos: point to the right blocks, or leave the section out"
+   ],
+   "unused": 7,
+   "bigUnused": 5,
+   "dropped": [
+    "featured: fewer than 3 photos"
+   ]
+  },
+  {
+   "round": 2,
+   "model": "qwen/qwen3.8-27b",
+   "problems": [],
+   "unused": 2,
+   "bigUnused": 0,
+   "dropped": []
+  }
+ ],
+ "result": {
+  "dropped": [],
+  "photos": "13/17",
+  "sections": [
+   "hero",
+   "intro",
+   "services",
+   "highlights",
+   "featured",
+   "stats",
+   "aboutPage",
+   "gallery",
+   "contact"
+  ],
+  "unused": 2
+ }
+}

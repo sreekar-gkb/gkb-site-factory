@@ -1,0 +1,150 @@
+{
+ "brandColours": [
+  "#c03048",
+  "#d89090",
+  "#c03030",
+  "#007bff"
+ ],
+ "round1": {
+  "choice": {
+   "accent": "#c03048",
+   "ground": "espresso",
+   "fontPair": "bodoni-figtree",
+   "motion": "calm",
+   "radius": "sharp",
+   "mode": "dark",
+   "shape": "rect",
+   "cards": "solid",
+   "buttons": "square",
+   "heads": "caps",
+   "eyebrow": "line",
+   "texture": "grain",
+   "recipe": {
+    "hero": "mosaic",
+    "about": "stack",
+    "services": "bento",
+    "highlights": "statement",
+    "projects": "grid",
+    "stats": "band",
+    "process": "steps",
+    "reviews": "spotlight",
+    "logos": "marquee",
+    "cta": "band",
+    "pageHero": "split",
+    "footer": "columns"
+   },
+   "why": "The combination of Bodoni Moda's high-fashion elegance and the deep espresso ground with rich crimson accents elevates their modular and luxury interior services into a premium, sophisticated brand experience.",
+   "model": "qwen/qwen3.8-27b"
+  },
+  "problems": []
+ },
+ "spec": {
+  "palette": {
+   "bg": "#18120e",
+   "surface": "#241a14",
+   "raised": "#31231c",
+   "ink": "#f2ece9",
+   "muted": "#afa6a1",
+   "accent": "#c03048",
+   "accentInk": "#ffffff",
+   "accentText": "#da6c7f",
+   "paper": "#f8f0f1",
+   "paperInk": "#211812",
+   "paperMuted": "#6a625e",
+   "paperAccent": "#b82e45"
+  },
+  "fonts": {
+   "display": "Bodoni Moda",
+   "body": "Figtree",
+   "css": "https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@600&family=Figtree:wght@400;600&display=swap",
+   "weight": 600
+  },
+  "motion": "calm",
+  "radius": "sharp",
+  "home": "showcase",
+  "pageImages": {
+   "about": "m006",
+   "products": "m007",
+   "services": "m008",
+   "process": "m010",
+   "careers": "m011",
+   "gallery": "m014",
+   "clients": "m016",
+   "team": "m012",
+   "news": "m013",
+   "blog": "m015",
+   "contact": "m017"
+  },
+  "fontPair": "bodoni-figtree",
+  "ground": "espresso",
+  "brandAccent": "#c03048",
+  "mode": "dark",
+  "shape": "rect",
+  "cards": "solid",
+  "buttons": "square",
+  "heads": "caps",
+  "eyebrow": "line",
+  "texture": "grain",
+  "recipe": {
+   "hero": "mosaic",
+   "about": "stack",
+   "services": "bento",
+   "highlights": "statement",
+   "projects": "grid",
+   "stats": "band",
+   "process": "steps",
+   "reviews": "spotlight",
+   "logos": "marquee",
+   "cta": "band",
+   "pageHero": "split",
+   "footer": "columns"
+  },
+  "note": "The combination of Bodoni Moda's high-fashion elegance and the deep espresso ground with rich crimson accents elevates their modular and luxury interior services into a premium, sophisticated brand experience. (chosen by qwen/qwen3.8-27b; brand colours #c03048, #d89090, #c03030, #007bff)"
+ },
+ "contrast": [
+  {
+   "pair": "ink on bg",
+   "ratio": 15.86
+  },
+  {
+   "pair": "muted on bg",
+   "ratio": 7.77
+  },
+  {
+   "pair": "muted on surface",
+   "ratio": 7.13
+  },
+  {
+   "pair": "accentText on bg",
+   "ratio": 5.68
+  },
+  {
+   "pair": "accentText on surface",
+   "ratio": 5.22
+  },
+  {
+   "pair": "accentInk on accent",
+   "ratio": 5.59
+  },
+  {
+   "pair": "paperInk on paper",
+   "ratio": 15.55
+  },
+  {
+   "pair": "paperMuted on paper",
+   "ratio": 5.32
+  },
+  {
+   "pair": "paperAccent on paper",
+   "ratio": 5.33
+  },
+  {
+   "pair": "paperMuted on paperSurface",
+   "ratio": 4.63
+  },
+  {
+   "pair": "paperAccent on paperSurface",
+   "ratio": 4.64
+  }
+ ]
+}

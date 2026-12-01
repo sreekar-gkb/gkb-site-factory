@@ -1,0 +1,18 @@
+{
+ "source": "particle-ai/particle-1:free",
+ "hero": "m005",
+ "intro": "m013",
+ "featured": [
+  "m006",
+  "m007",
+  "m008",
+  "m010",
+  "m011",
+  "m014",
+  "m016"
+ ],
+ "logos": [],
+ "people": [],
+ "decorative": [],
+ "notes": "Most photos are sharp and well-lit, though the smaller thumbnails (m001–m004, m009) are lower resolution."
+}

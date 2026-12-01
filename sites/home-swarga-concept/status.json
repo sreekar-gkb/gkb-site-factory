@@ -1,0 +1,69 @@
+{
+ "started": "2026-12-01T04:28:17.470Z",
+ "steps": [
+  {
+   "name": "Pick the next business",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Harvest their website (slow, polite)",
+   "ok": true,
+   "seconds": 186,
+   "exit": 0
+  },
+  {
+   "name": "Screenshot their current site",
+   "ok": true,
+   "seconds": 1153,
+   "exit": 0
+  },
+  {
+   "name": "AI content map",
+   "ok": false,
+   "seconds": 421,
+   "exit": 1
+  }
+ ],
+ "attempts": [
+  {
+   "name": "My House Interiors, Renovations & Constructions",
+   "website": "http://myhousehyd.com/",
+   "outcome": "failed",
+   "why": "Harvest their website (slow, polite) failed (exit 2)",
+   "minutes": 0
+  },
+  {
+   "name": "IDesign Interiors and decors",
+   "website": "https://idesign-interior.com/",
+   "outcome": "failed",
+   "why": "verification failed",
+   "minutes": 23
+  },
+  {
+   "name": "Home Swarga",
+   "website": "https://homeswarga.com/",
+   "outcome": "failed",
+   "why": "AI content map failed (exit 1)",
+   "minutes": 53
+  }
+ ],
+ "target": {
+  "slug": "043-home-swarga",
+  "name": "Home Swarga",
+  "website": "https://homeswarga.com/",
+  "score": 55.2,
+  "reach": 61,
+  "rank": 27,
+  "project": "home-swarga-concept",
+  "gate": {
+   "pages": 7,
+   "words": 2483,
+   "photos": 59
+  }
+ },
+ "outcome": "failed",
+ "why": "AI content map failed (exit 1)",
+ "finished": "2026-12-01T05:21:07.130Z"
+}
