@@ -124,7 +124,18 @@ for (let n = 1; n <= MAX_BUSINESSES && !stopAll; n++) {
     // The built site is not kept between runs, so it is always rebuilt (16 s) from the map and spec.
     step('Build the site', 'node', ['pipeline/build.mjs'], { timeoutMin: 20 });
     // A check can trip on timing on a busy runner: one more full pass before it counts (no model calls, ~4 min).
-    const verified = skip('verify') ? read('out/build/verify.json', {}).passed === true : retry('Verify (16 checks)', 'node', ['pipeline/verify.mjs'], { timeoutMin: 30, allowFail: true });
+    let verified = skip('verify') ? read('out/build/verify.json', {}).passed === true : retry('Verify (16 checks)', 'node', ['pipeline/verify.mjs'], { timeoutMin: 30, allowFail: true });
+    // Looks different: the finished home page is compared with every earlier site's look (pipeline/looks.mjs, no
+    // model calls). Too alike: the design is moved away from those sites once (spec-ai LOOKS_AVOID), rebuilt, re-checked.
+    if (verified && !step('Looks different from earlier sites', 'node', ['pipeline/looks.mjs', 'check'], { timeoutMin: 5, allowFail: true })) {
+      process.env.LOOKS_AVOID = (read('out/build/looks.json', {}).alike || []).join(',');
+      step('AI design spec, moved away from look-alikes', 'node', ['pipeline/spec-ai.mjs'], { timeoutMin: 10 });
+      step('Build the site again', 'node', ['pipeline/build.mjs'], { timeoutMin: 20 });
+      verified = retry('Verify (16 checks)', 'node', ['pipeline/verify.mjs'], { timeoutMin: 30, allowFail: true });
+      const different = verified && step('Looks different from earlier sites (second try)', 'node', ['pipeline/looks.mjs', 'check'], { timeoutMin: 5, allowFail: true });
+      delete process.env.LOOKS_AVOID;
+      if (verified && !different) throw Object.assign(new Error(`still looks like ${(read('out/build/looks.json', {}).alike || []).join(', ')}`), { step: 'looks' });
+    }
     step('Side-by-side comparison', 'node', ['pipeline/compare.mjs'], { timeoutMin: 20, allowFail: true, key: 'compare' });
     if (!verified) throw Object.assign(new Error('verification failed'), { step: 'verify' });
     step('AI design review', 'node', ['pipeline/review-ai.mjs'], { timeoutMin: 10, allowFail: true, key: 'review' });
@@ -137,6 +148,7 @@ for (let n = 1; n <= MAX_BUSINESSES && !stopAll; n++) {
       catch (e) { stopAll = true; throw e; } // Cloudflare/token trouble: another business would fail the same way
       status.live = read('out/build/deploy.json')?.live;
       step('Draft the email (not sent)', 'node', ['pipeline/email.mjs'], { timeoutMin: 2, allowFail: true });
+      step('Save its look for future comparisons', 'node', ['pipeline/looks.mjs', 'save'], { timeoutMin: 2, allowFail: true });
       outcome = 'live';
     }
   } catch (e) {
@@ -161,6 +173,10 @@ if (why) lines.push(`\n**Stopped at:** ${why}`);
 if (status.attempts.length > 1) lines.push(`\n**Tried today:** ${status.attempts.map(x => `${x.name}: ${x.outcome}${x.why ? ` (${x.why.slice(0, 120)})` : ''}`).join('; ')}`);
 if (status.skipped?.length) lines.push(`\n**Skipped (their site does not open):** ${status.skipped.map(x => `${x.name} (${x.website}): ${x.why}`).join('; ')}`);
 lines.push('\n### Steps\n| Step | Result | Time |\n|---|---|---|', ...status.steps.map(s => `| ${s.name} | ${s.ok ? 'ok' : `failed (${s.exit})`} | ${s.seconds} s |`));
+const looks = read('out/build/looks.json');
+if (looks) lines.push(`
+### Looks different
+${looks.passed ? 'PASS' : '**TOO ALIKE**'}: compared with ${looks.compared} earlier sites; closest: ${(looks.closest || []).map(r => `${r.site} (layout ${r.desktop.structure}, colour ${r.desktop.colour})`).join(', ') || 'none'} (limit: both over ${looks.limit?.structure})`);
 if (verify?.results) lines.push('\n### Checks\n' + verify.results.map(r => `- ${r.pass ? 'PASS' : '**FAIL**'} ${r.check}${r.details ? `: ${String(r.details).slice(0, 160)}` : ''}`).join('\n'));
 if (review) lines.push(`\n### Design review (${review.model || 'no model'}): ${review.verdict}\n${review.summary || review.reason || ''}` +
   (review.pages || []).map(p => `\n- ${p.page}: ${p.verdict}${(p.missing || []).length ? `; missing: ${p.missing.join('; ')}` : ''}${(p.broken || []).length ? `; broken: ${p.broken.join('; ')}` : ''}`).join(''));

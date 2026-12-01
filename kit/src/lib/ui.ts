@@ -11,8 +11,21 @@
 //   [data-filter]           gallery filter chips
 //   [data-preview]          list whose items (data-img) swap a shared preview photo on hover/focus (mouse only)
 //   form[data-demo-form]    demo enquiry: shows a note, sends and stores nothing
+//   img[loading=lazy]       start downloading about two screens ahead (native lazy loading starts too late inside
+//                           CSS columns and sideways rails, so photos landed after they were already on screen)
 //   GKB watermark + chat    hide while the footer credit band is on screen (an open chat stays)
+let ahead: IntersectionObserver | null = null;
+function loadAhead() {
+  ahead?.disconnect();
+  // Photos inside a sideways rail are clipped by it, so the rail is watched and all its photos load together.
+  const eager = (el: Element) => (el.tagName === 'IMG' ? [el] : [...el.querySelectorAll('img[loading="lazy"]')]).forEach(i => { (i as HTMLImageElement).loading = 'eager'; });
+  ahead = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; eager(e.target); ahead?.unobserve(e.target); }),
+    { rootMargin: '200% 0px 200% 0px' });
+  document.querySelectorAll('[data-rail], [data-carousel]').forEach(r => ahead!.observe(r));
+  document.querySelectorAll<HTMLImageElement>('img[loading="lazy"]').forEach(i => { if (!i.closest('[data-rail], [data-carousel]')) ahead!.observe(i); });
+}
 function setup() {
+  loadAhead();
   const ac = new AbortController();
   const on = (t: EventTarget, e: string, f: EventListener, o: AddEventListenerOptions = {}) => t.addEventListener(e, f, { ...o, signal: ac.signal });
   const fine = matchMedia('(pointer: fine)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches;

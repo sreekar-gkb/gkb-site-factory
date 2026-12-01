@@ -36,7 +36,7 @@ function start() {
   document.querySelectorAll<HTMLElement>('[data-reveal]').forEach(el => { if (el.getBoundingClientRect().top < fold) el.classList.add('is-in', 'rv-done'); });
   root.classList.add('js-motion');
 
-  lenis = new Lenis({ duration: 1.1, smoothWheel: true });
+  lenis = new Lenis({ lerp: 0.14, smoothWheel: true }); // follows the wheel closely: content arrives when the user expects it
   lenis.on('scroll', () => ST?.update());
   const loop = (t: number) => { lenis?.raf(t); raf = requestAnimationFrame(loop); };
   raf = requestAnimationFrame(loop);
@@ -49,7 +49,7 @@ function start() {
     const el = e.target; el.classList.add('is-in'); io?.unobserve(el);
     setTimeout(() => el.classList.add('rv-done'), settle);
   }),
-    { rootMargin: '0px 0px -12% 0px' });
+    { rootMargin: '0px 0px 8% 0px' }); // starts just before the block reaches the screen, so nothing waits in view
   // data-reveal="words": wrap each word (text-only headings) so the words can rise one by one.
   document.querySelectorAll<HTMLElement>('[data-reveal="words"]').forEach(el => {
     if (el.dataset.split || el.children.length) return;

@@ -96,7 +96,11 @@ function check(c) {
 }
 
 let c = null, problems = [];
-for (let round = 1; round <= 3; round++) {
+// On the look-alike second pass the model's first answer is reused (no model calls); code then moves the design.
+const AVOID = new Set((process.env.LOOKS_AVOID || '').split(',').filter(Boolean));
+const earlier = AVOID.size ? (() => { try { const l = JSON.parse(fs.readFileSync('out/build/spec-ai.json', 'utf8')); return Object.keys(l).filter(k => /^round\d$/.test(k)).map(k => l[k].choice).filter(Boolean).pop(); } catch { return null; } })() : null;
+if (earlier) { c = earlier; problems = check(c); log.reusedChoice = true; }
+else for (let round = 1; round <= 3; round++) {
   try {
     c = await choose(problems.length ? `YOUR LAST CHOICE BROKE THESE RULES, FIX THEM: ${problems.join('; ')}` : '');
     problems = check(c);
@@ -123,9 +127,12 @@ for (const k of TOKENS) if (!(c[k] in CAT.tokens[k])) c[k] = least(k, Object.key
 c.recipe = c.recipe || {};
 for (const k of SLOTS) if (!(c.recipe[k] in CAT.recipe[k])) c.recipe[k] = least(k, Object.keys(CAT.recipe[k]));
 // Content fit: rails, bento and masonry need 4+ items; a split hero wants numbers to show.
-if (site.services.items.length < 4 && ['rail', 'bento'].includes(c.recipe.services)) c.recipe.services = site.services.items.length > 2 ? 'cards' : 'list';
-if ((site.featured?.images.length ?? 0) < 4 && ['rail', 'masonry'].includes(c.recipe.projects)) c.recipe.projects = 'grid';
-if (!site.stats && c.recipe.hero === 'split') c.recipe.hero = 'mosaic';
+const fit = () => {
+  if (site.services.items.length < 4 && ['rail', 'bento'].includes(c.recipe.services)) c.recipe.services = site.services.items.length > 2 ? 'cards' : 'list';
+  if ((site.featured?.images.length ?? 0) < 4 && ['rail', 'masonry'].includes(c.recipe.projects)) c.recipe.projects = 'grid';
+  if (!site.stats && c.recipe.hero === 'split') c.recipe.hero = 'mosaic';
+};
+fit();
 for (let guard = 0; guard < 40; guard++) {
   const mine = flat(c);
   const close = designed.map(d => ({ d, same: DIMS.filter(k => mine[k] === d[k]) })).filter(x => DIMS.length - x.same.length < MIN_DIFF).sort((a, b) => b.same.length - a.same.length)[0];
@@ -137,6 +144,24 @@ for (let guard = 0; guard < 40; guard++) {
   if (TOKENS.includes(k)) c[k] = pick; else c.recipe[k] = pick;
   (log.uniqueness ||= []).push(`${k}: ${mine[k]} -> ${pick} (was too close to ${close.d.name})`);
 }
+// Second try after pipeline/looks.mjs found the built site LOOKS like earlier ones (LOOKS_AVOID=project,...):
+// move away from each of them on the choices that change the look most (light/dark, ground tone, hero) and on
+// four more choices than the usual minimum.
+for (const d of designed.filter(d => AVOID.has(d.project))) {
+  const heroes = Object.keys(CAT.recipe.hero).filter(o => o !== d.hero && (site.stats || o !== 'split'));
+  if (c.mode === d.mode) c.mode = Object.keys(CAT.tokens.mode).find(o => o !== d.mode);
+  if (c.ground === (d.ground || 'neutral')) c.ground = Object.keys(GROUNDS).filter(g => g !== (d.ground || 'neutral')).sort((a, b) => usage('ground', a) - usage('ground', b))[0];
+  if (c.recipe.hero === d.hero) c.recipe.hero = least('hero', heroes);
+  for (let guard = 0; guard < 20; guard++) {
+    const mine = flat(c), same = DIMS.filter(k => mine[k] === d[k] && k !== 'fontPair' && k !== 'ground');
+    if (DIMS.length - DIMS.filter(k => mine[k] === d[k]).length >= MIN_DIFF + 4 || !same.length) break;
+    const k = same[0], opts = Object.keys(TOKENS.includes(k) ? CAT.tokens[k] : CAT.recipe[k]).filter(o => o !== mine[k]);
+    if (TOKENS.includes(k)) c[k] = least(k, opts); else c.recipe[k] = least(k, opts);
+  }
+  (log.uniqueness ||= []).push(`looked too much like ${d.name}: now ${c.mode} mode, ${c.ground} ground, ${c.recipe.hero} hero, ${DIMS.length - DIMS.filter(k => flat(c)[k] === d[k]).length} of ${DIMS.length} choices differ`);
+}
+
+if (AVOID.size) fit(); // the moves above must still suit their content
 
 const pair = FONTS.find(f => f.id === c.fontPair);
 const fam = (name, axes) => `family=${name.replace(/ /g, '+')}${axes ? ':' + axes : ''}`;

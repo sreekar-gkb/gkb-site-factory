@@ -211,7 +211,8 @@ html.js-motion [data-reveal]:not([data-reveal="stagger"]):not([data-reveal="clip
   transition: opacity var(--rv-d, .6s) cubic-bezier(.2,.7,.2,1), transform var(--rv-d, .6s) cubic-bezier(.2,.7,.2,1);
 }
 html.js-motion [data-reveal="stagger"]:not(.rv-done) > * { transition-delay: calc(var(--i, 0) * var(--rv-s, 80ms)); }
-html.js-motion [data-reveal].is-in:not([data-reveal="stagger"]):not(.rv-done), html.js-motion [data-reveal="stagger"].is-in:not(.rv-done) > * { opacity: 1; transform: none; }
+/* Same selector weight as the hiding rule above, plus .is-in: otherwise the hiding rule wins and a block stays invisible until .rv-done. */
+html.js-motion [data-reveal].is-in:not([data-reveal="stagger"]):not([data-reveal="clip"]):not([data-reveal="words"]):not(.rv-done), html.js-motion [data-reveal="stagger"].is-in:not(.rv-done) > * { opacity: 1; transform: none; }
 html.js-motion [data-reveal="clip"]:not(.rv-done) { clip-path: inset(100% 0 0 0); transition: clip-path .8s cubic-bezier(.7,0,.2,1); }
 html.js-motion [data-reveal="clip"].is-in:not(.rv-done) { clip-path: inset(0 0 0 0); }
 html.js-motion [data-reveal="words"] .w { display: inline-block; overflow: hidden; vertical-align: bottom; padding-bottom: .08em; margin-bottom: -.08em; }

@@ -149,7 +149,16 @@ for (const w of [360, 390, 768, 1024, 1440, 1920]) {
     let o = await measure();
     if (o.scroll) { await pg.waitForTimeout(1200); o = await measure(); } // a reading taken mid-animation settles; a real overflow stays
     if (o.scroll) overflow.push(`${w}px ${p}: ${o.el.join(', ')}`);
-    if (p === '/' && (w === 390 || w === 1440)) await pg.screenshot({ path: `${SHOTS}/home-${w}.png`, fullPage: true });
+    // Full-page shots show every section as a visitor sees it once scrolled to (a full-page capture does not scroll,
+    // so reveals are finished first); looks.mjs compares these with earlier sites.
+    if (p === '/' && (w === 390 || w === 1440)) {
+      await pg.evaluate(() => document.querySelectorAll('[data-reveal]').forEach(e => e.classList.add('is-in', 'rv-done')));
+      await pg.waitForTimeout(300);
+      await pg.screenshot({ path: `${SHOTS}/home-${w}.png`, fullPage: true });
+      // The same page with every photo hidden: the design alone (grounds, bands, type, shapes), for looks.mjs.
+      await pg.addStyleTag({ content: 'img,video,canvas,iframe{opacity:0!important}' }); await pg.waitForTimeout(200);
+      await pg.screenshot({ path: `${SHOTS}/home-${w}-plain.png`, fullPage: true });
+    }
   }
   await c.close();
 }
