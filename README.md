@@ -4,7 +4,7 @@ Finds interior-design businesses with weak websites, rebuilds one site a day fro
 photos, checks it, deploys it to Cloudflare Pages (hidden from search engines) and drafts an outreach email
 for a person to approve. Everything runs in GitHub Actions; no PC needs to be on.
 
-## The daily run (`Daily site`, 08:00 IST)
+## The daily run (`Daily site`, 06:00 IST)
 `pipeline/daily.mjs`, one business per day:
 
 | Step | Script | Who decides |

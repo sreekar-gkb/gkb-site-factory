@@ -5,7 +5,7 @@ name: Daily site (one business, queue to live link)
 # When fewer than 7 businesses are left in the queue, it starts a refill (discover -> audit -> content gate).
 on:
   schedule:
-    - cron: '30 2 * * *'   # 08:00 IST
+    - cron: '30 0 * * *'   # 06:00 IST (off-peak: GitHub starts busy-hour schedules late)
   workflow_dispatch:
     inputs:
       slug:
@@ -44,7 +44,7 @@ jobs:
           cache-dependency-path: |
             package-lock.json
             kit/package-lock.json
-      # One site a day: GitHub sometimes starts the 02:30 UTC schedule hours late, after a manual run already put
+      # One site a day: GitHub sometimes starts the 00:30 UTC schedule late, after a manual run already put
       # today's site live. Then the scheduled run does nothing (no model calls, no Issue).
       - name: Skip if a site already went live today
         id: guard
