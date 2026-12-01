@@ -44,8 +44,19 @@ jobs:
           cache-dependency-path: |
             package-lock.json
             kit/package-lock.json
+      # One site a day: GitHub sometimes starts the 02:30 UTC schedule hours late, after a manual run already put
+      # today's site live. Then the scheduled run does nothing (no model calls, no Issue).
+      - name: Skip if a site already went live today
+        id: guard
+        if: github.event_name == 'schedule'
+        run: |
+          if node -e "const d=new Date().toISOString().slice(0,10);process.exit(require('./data/redesigned.json').some(r=>r.built===d)?0:1)"; then
+            echo "A site already went live today: nothing to do"; echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
       - run: npm ci
+        if: steps.guard.outputs.skip != 'true'
       - run: npx playwright install --with-deps chromium
+        if: steps.guard.outputs.skip != 'true'
       - name: Download the earlier run's files (resume)
         if: inputs.resume_run != ''
         env:
@@ -58,6 +69,7 @@ jobs:
           gh run download "$ID" -n "harvest-${{ inputs.resume_run }}" -D out/build/site || echo "No saved harvest for that run: the site will be harvested again (no model calls)"
           ls out/build
       - name: Build one site, queue to live link
+        if: steps.guard.outputs.skip != 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
@@ -69,7 +81,7 @@ jobs:
           FROM_STEP: ${{ inputs.resume_run != '' && inputs.from_step || '' }}
         run: node pipeline/daily.mjs "${{ inputs.slug }}"
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: always() && steps.guard.outputs.skip != 'true'
         with:
           name: site-${{ github.run_number }}
           path: |
@@ -83,14 +95,14 @@ jobs:
           retention-days: 30
       # Their harvested pages and photos, kept a week so a failed run can be resumed without harvesting again.
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: always() && steps.guard.outputs.skip != 'true'
         with:
           name: harvest-${{ github.run_number }}
           path: out/build/site/
           retention-days: 7
           if-no-files-found: ignore
       - name: Save records
-        if: always()
+        if: always() && steps.guard.outputs.skip != 'true'
         run: |
           git config user.name "gkb-site-factory[bot]"
           git config user.email "sreekar-gkb@users.noreply.github.com"
@@ -98,7 +110,7 @@ jobs:
           git commit -m "Daily site run ${{ github.run_number }}: $(node -e "const s=require('./out/build/status.json');console.log((s.target?.project||'none')+' '+s.outcome)" 2>/dev/null)" || echo "no change"
           git pull --rebase --autostash && git push
       - name: Report as an Issue
-        if: always()
+        if: always() && steps.guard.outputs.skip != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -107,7 +119,7 @@ jobs:
           { cat out/build/summary.md 2>/dev/null || echo "No summary (the run stopped early)."; echo; echo "Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"; } > /tmp/body.md
           gh issue create --title "Site of the day $(date -u +%F): $T" --label daily-site --body-file /tmp/body.md
       - name: Refill the queue when it runs low
-        if: always()
+        if: always() && steps.guard.outputs.skip != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
