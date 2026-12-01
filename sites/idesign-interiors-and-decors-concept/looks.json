@@ -1,0 +1,47 @@
+{
+ "passed": true,
+ "limit": {
+  "structure": 0.85,
+  "colour": 0.9
+ },
+ "compared": 4,
+ "closest": [
+  {
+   "site": "nestova-interiors-concept",
+   "desktop": {
+    "structure": 0.881,
+    "colour": 0.851
+   },
+   "phone": {
+    "structure": 0.669,
+    "colour": 0.744
+   },
+   "tooAlike": false
+  },
+  {
+   "site": "home-swarga-concept",
+   "desktop": {
+    "structure": 0.652,
+    "colour": 0.689
+   },
+   "phone": {
+    "structure": 0.372,
+    "colour": 0.651
+   },
+   "tooAlike": false
+  },
+  {
+   "site": "bnb-associates-concept",
+   "desktop": {
+    "structure": 0.654,
+    "colour": 0.678
+   },
+   "phone": {
+    "structure": 0.307,
+    "colour": 0.43
+   },
+   "tooAlike": false
+  }
+ ],
+ "alike": []
+}

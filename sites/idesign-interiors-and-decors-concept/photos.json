@@ -1,18 +1,27 @@
 {
- "source": "particle-ai/particle-1:free",
+ "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
  "hero": "m005",
- "intro": "m013",
+ "intro": "m006",
  "featured": [
-  "m006",
+  "m011",
+  "m012",
+  "m013",
   "m007",
   "m008",
-  "m010",
-  "m011",
-  "m014",
-  "m016"
+  "m010"
  ],
  "logos": [],
  "people": [],
- "decorative": [],
- "notes": "Most photos are sharp and well-lit, though the smaller thumbnails (m001–m004, m009) are lower resolution."
+ "decorative": [
+  "m001",
+  "m002",
+  "m003",
+  "m004",
+  "m009",
+  "m014",
+  "m015",
+  "m016",
+  "m017"
+ ],
+ "notes": "Photos are generally sharp and clear, but some have text overlays or watermarks."
 }

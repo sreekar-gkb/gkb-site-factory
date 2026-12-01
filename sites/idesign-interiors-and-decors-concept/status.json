@@ -1,5 +1,5 @@
 {
- "started": "2026-12-01T04:28:17.470Z",
+ "started": "2026-12-01T10:32:20.393Z",
  "steps": [
   {
    "name": "Pick the next business",
@@ -10,66 +10,65 @@
   {
    "name": "Harvest their website (slow, polite)",
    "ok": true,
-   "seconds": 95,
+   "seconds": 93,
    "exit": 0
   },
   {
    "name": "Screenshot their current site",
    "ok": true,
-   "seconds": 643,
+   "seconds": 640,
    "exit": 0
   },
   {
    "name": "AI content map",
    "ok": true,
-   "seconds": 316,
+   "seconds": 24,
    "exit": 0
   },
   {
    "name": "AI design spec",
    "ok": true,
-   "seconds": 11,
+   "seconds": 5,
    "exit": 0
   },
   {
    "name": "Build the site",
    "ok": true,
-   "seconds": 23,
+   "seconds": 21,
    "exit": 0
   },
   {
    "name": "Verify (16 checks)",
-   "ok": false,
-   "seconds": 129,
-   "exit": 1
+   "ok": true,
+   "seconds": 120,
+   "exit": 0
   },
   {
-   "name": "Verify (16 checks) (second try)",
-   "ok": false,
-   "seconds": 122,
-   "exit": 1
+   "name": "Looks different from earlier sites",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
   },
   {
    "name": "Side-by-side comparison",
    "ok": true,
-   "seconds": 59,
+   "seconds": 48,
+   "exit": 0
+  },
+  {
+   "name": "AI design review",
+   "ok": true,
+   "seconds": 39,
    "exit": 0
   }
  ],
  "attempts": [
   {
-   "name": "My House Interiors, Renovations & Constructions",
-   "website": "http://myhousehyd.com/",
-   "outcome": "failed",
-   "why": "Harvest their website (slow, polite) failed (exit 2)",
-   "minutes": 0
-  },
-  {
    "name": "IDesign Interiors and decors",
    "website": "https://idesign-interior.com/",
-   "outcome": "failed",
-   "why": "verification failed",
-   "minutes": 23
+   "outcome": "built, not deployed (DEPLOY=0)",
+   "why": "",
+   "minutes": 17
   }
  ],
  "target": {
@@ -86,7 +85,7 @@
    "photos": 21
   }
  },
- "outcome": "failed",
- "why": "verification failed",
- "finished": "2026-12-01T04:51:43.274Z"
+ "outcome": "built, not deployed (DEPLOY=0)",
+ "why": "",
+ "finished": "2026-12-01T10:48:54.113Z"
 }

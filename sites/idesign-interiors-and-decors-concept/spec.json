@@ -5,59 +5,187 @@
   "raised": "#31231c",
   "ink": "#f2ece9",
   "muted": "#afa6a1",
-  "accent": "#c03048",
+  "accent": "#c03030",
   "accentInk": "#ffffff",
-  "accentText": "#da6c7f",
-  "paper": "#f8f0f1",
+  "accentText": "#db7070",
+  "paper": "#f8f0f0",
   "paperInk": "#211812",
   "paperMuted": "#6a625e",
-  "paperAccent": "#b82e45"
+  "paperAccent": "#b82e2e"
  },
  "fonts": {
-  "display": "Bodoni Moda",
-  "body": "Figtree",
-  "css": "https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@600&family=Figtree:wght@400;600&display=swap",
-  "weight": 600
+  "display": "DM Serif Display",
+  "body": "DM Sans",
+  "css": "https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;600&display=swap",
+  "weight": 400
  },
- "motion": "calm",
- "radius": "sharp",
+ "motion": "drift",
+ "radius": "round",
  "home": "showcase",
  "pageImages": {
-  "about": "m006",
-  "products": "m007",
-  "services": "m008",
-  "process": "m010",
-  "careers": "m011",
-  "gallery": "m014",
-  "clients": "m016",
-  "team": "m012",
-  "news": "m013",
-  "blog": "m015",
-  "contact": "m017"
+  "about": "m011",
+  "products": "m012",
+  "services": "m013",
+  "process": "m008",
+  "careers": "m010",
+  "gallery": "m011",
+  "clients": "m012",
+  "team": "m013",
+  "news": "m008",
+  "blog": "m010",
+  "contact": "m011"
  },
- "fontPair": "bodoni-figtree",
+ "fontPair": "dmserif-dmsans",
  "ground": "espresso",
- "brandAccent": "#c03048",
+ "brandAccent": "#c03030",
  "mode": "dark",
- "shape": "rect",
+ "shape": "pill",
  "cards": "solid",
- "buttons": "square",
+ "buttons": "soft",
  "heads": "caps",
- "eyebrow": "line",
- "texture": "grain",
+ "eyebrow": "dot",
+ "texture": "none",
  "recipe": {
   "hero": "mosaic",
-  "about": "stack",
-  "services": "bento",
+  "about": "quote",
+  "services": "rail",
   "highlights": "statement",
   "projects": "grid",
-  "stats": "band",
-  "process": "steps",
-  "reviews": "spotlight",
-  "logos": "marquee",
-  "cta": "band",
-  "pageHero": "split",
-  "footer": "columns"
+  "stats": "ticker",
+  "process": "zigzag",
+  "reviews": "carousel",
+  "logos": "grid",
+  "cta": "card",
+  "pageHero": "framed",
+  "footer": "panel"
  },
- "note": "The combination of Bodoni Moda's high-fashion elegance and the deep espresso ground with rich crimson accents elevates their modular and luxury interior services into a premium, sophisticated brand experience. (chosen by qwen/qwen3.8-27b; brand colours #c03048, #d89090, #c03030, #007bff)"
+ "params": {
+  "hero": {
+   "flip": "no",
+   "orn": "line",
+   "plane": "layered"
+  },
+  "about": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "align": "start"
+  },
+  "services": {
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "highlights": {
+   "orn": "line",
+   "align": "center"
+  },
+  "projects": {
+   "ratio": "wide",
+   "orn": "none",
+   "plane": "layered"
+  },
+  "stats": {
+   "flip": "no",
+   "orn": "none"
+  },
+  "process": {
+   "flip": "no",
+   "orn": "line",
+   "plane": "flat"
+  },
+  "reviews": {
+   "orn": "none",
+   "plane": "flat"
+  },
+  "logos": {
+   "orn": "line",
+   "align": "start",
+   "plane": "flat"
+  },
+  "cta": {
+   "flip": "no",
+   "orn": "none",
+   "align": "center",
+   "plane": "layered"
+  },
+  "pageHero": {
+   "flip": "no",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "footer": {
+   "orn": "line",
+   "align": "start",
+   "plane": "layered"
+  },
+  "motion": {
+   "reveal": "rise",
+   "pace": "even"
+  }
+ },
+ "layout": {
+  "hero": {
+   "variant": "mosaic",
+   "params": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "layered"
+   }
+  },
+  "about": null,
+  "services": {
+   "variant": "rail",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "highlights": null,
+  "projects": null,
+  "stats": {
+   "variant": "ticker",
+   "params": {
+    "flip": "no",
+    "orn": "none"
+   }
+  },
+  "process": null,
+  "reviews": null,
+  "logos": null,
+  "cta": {
+   "variant": "card",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   }
+  },
+  "pageHero": {
+   "variant": "framed",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "footer": {
+   "variant": "panel",
+   "params": {
+    "orn": "line",
+    "align": "start",
+    "plane": "layered"
+   }
+  },
+  "motion": {
+   "variant": "drift",
+   "params": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  }
+ },
+ "note": "The design uses a deep red accent, espresso ground and warm DM Serif/DMSans typography to convey premium, residential elegance that matches IDesign Interiors' brand and services. (chosen by openai/gpt-oss-120b; brand colours #c03048, #d89090, #c03030, #007bff)"
 }

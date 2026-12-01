@@ -1,59 +1,62 @@
 {
  "photos": {
-  "source": "particle-ai/particle-1:free",
+  "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
   "hero": "m005",
-  "intro": "m013",
+  "intro": "m006",
   "featured": [
-   "m006",
+   "m011",
+   "m012",
+   "m013",
    "m007",
    "m008",
-   "m010",
-   "m011",
-   "m014",
-   "m016"
+   "m010"
   ],
   "logos": [],
   "people": [],
-  "decorative": [],
-  "notes": "Most photos are sharp and well-lit, though the smaller thumbnails (m001–m004, m009) are lower resolution."
+  "decorative": [
+   "m001",
+   "m002",
+   "m003",
+   "m004",
+   "m009",
+   "m014",
+   "m015",
+   "m016",
+   "m017"
+  ],
+  "notes": "Photos are generally sharp and clear, but some have text overlays or watermarks."
  },
  "rounds": [
   {
    "round": 1,
-   "model": "openai/gpt-oss-120b",
-   "problems": [
-    "the about text has only 14 words while their site has paragraphs of 84 words: point intro.paragraphs / aboutPage.intro to their full about paragraphs",
-    "section featured: fewer than 3 photos: point to the right blocks, or leave the section out"
-   ],
-   "unused": 7,
-   "bigUnused": 5,
-   "dropped": [
-    "featured: fewer than 3 photos"
-   ]
-  },
-  {
-   "round": 2,
-   "model": "qwen/qwen3.8-27b",
+   "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
    "problems": [],
-   "unused": 2,
+   "unused": 3,
    "bigUnused": 0,
    "dropped": []
   }
  ],
  "result": {
   "dropped": [],
-  "photos": "13/17",
+  "photos": "7/17",
   "sections": [
    "hero",
-   "intro",
    "services",
-   "highlights",
-   "featured",
    "stats",
    "aboutPage",
-   "gallery",
    "contact"
   ],
-  "unused": 2
+  "unused": 3,
+  "pages": [
+   "/ (home)",
+   "/about (about + more)",
+   "/services (services + more)",
+   "/projects (page)",
+   "/contact (contact + more)"
+  ],
+  "pageNotes": [
+   "pages: \"gallery\" does not fit /projects (ignored)",
+   "pages: /projects has headings only on their site"
+  ]
  }
 }
