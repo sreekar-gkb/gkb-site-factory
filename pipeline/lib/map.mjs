@@ -46,6 +46,20 @@ export function normalizeMap(H, M0) {
       .map(([p, k]) => { const kk = k.trim().toLowerCase(); return ['/' + p.trim().replace(/^\/+|\/+$/g, ''), SYN[kk] || kk]; }).map(([p, k]) => [p === '/' ? '/' : p, k]));
   }
   const listAt = p => { const b = H.pages.find(x => x.path === p[0])?.blocks[p[1]]; return b?.t === 'list' ? b : null; };
+  // A page named as their gallery ({"pages": {"/projects": "gallery"}}) with no gallery section: its own photo groups
+  // become the gallery (each under the heading above it), and those photos are their work even if the photo step
+  // called them decorative (IDesign: its four project photos were marked decorative, leaving /projects empty).
+  if (M.pages && !M.gallery) for (const [path, kind] of Object.entries(M.pages)) {
+    const pg = kind === 'gallery' && H.pages.find(p => p.path === path); if (!pg) continue;
+    const groups = [];
+    pg.blocks.forEach((b, i) => {
+      if (b.t !== 'img' || (i === 0 && b.ids.length === 1)) return; // a single opening photo is the page banner
+      const h = pg.blocks.slice(0, i).map((x, k) => [x, k]).filter(([x]) => x.t === 'h').pop();
+      groups.push({ title: h ? [path, h[1]] : (pg.title || 'Projects'), images: [[path, i]] });
+      if (M.decorative) M.decorative = M.decorative.filter(id => !b.ids.includes(id));
+    });
+    if (groups.length) { M.gallery = { groups }; break; }
+  }
   for (const key of ['services', 'highlights']) {
     const sec = M[key];
     if (!sec) continue;
