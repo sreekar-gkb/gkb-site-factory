@@ -1,0 +1,696 @@
+{
+ "business": {
+  "name": "Home Swarga",
+  "tagline": "",
+  "description": "Quality interiors without the hefty price tag – Affordable Comfort, priceless satisfaction.",
+  "website": "https://homeswarga.com/",
+  "phones": [
+   "+91 90636 66369"
+  ],
+  "emails": [
+   "hello@homeswarga.com"
+  ],
+  "whatsapp": "",
+  "address": "DSL ABACUS, IT PARK, Ground Floor, Awfis, Survey Colony, Industrial Development Area, Uppal - 39.",
+  "hours": "",
+  "socials": {
+   "x": "https://x.com/homeswarga",
+   "facebook": "https://www.facebook.com/homeswarga",
+   "instagram": "https://www.instagram.com/homeswarga/",
+   "linkedin": "https://www.linkedin.com/company/home-swarga369/"
+  },
+  "city": "Hyderabad"
+ },
+ "logo": "/media/logo.webp",
+ "hero": {
+  "heading": "ELEVATE YOUR SPACE WITH OUR CURATED INTERIOR PACKAGES.",
+  "sub": "Quality interiors without the hefty price tag – Affordable Comfort, priceless satisfaction.",
+  "image": "m001",
+  "ctas": [
+   "Get Package Offers",
+   "Contact Us"
+  ]
+ },
+ "intro": {
+  "eyebrow": "About",
+  "heading": "Who We Are",
+  "paragraphs": [
+   "At Home-Swarga Interiors, our mission is to transform your living spaces into sanctuaries of comfort, beauty, and functionality. We believe that a well-designed home not only enhances your lifestyle but also enriches your well-being. Our commitment is to deliver unparalleled interior design solutions that reflect your unique taste and aspirations, all while adhering to the highest standards of quality and craftsmanship.",
+   "To be the most trusted and sought-after interior design firm, known for our dedication to excellence, innovation, and customer delight. We envision a world where every home is a true reflection of its owner’s personality and where Home-Swarga Interiors is synonymous with exceptional quality and design."
+  ],
+  "image": "m020",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": "Our Services",
+  "items": [
+   {
+    "title": "Painting",
+    "text": "Painting & Electrical",
+    "image": "m011"
+   },
+   {
+    "title": "Wardrobe & Furniture",
+    "text": "Introducing WARDROBE – your ultimate solution to stylish and organized spaces! Our wardrobe designs are crafted to elevate your storage game while adding a touch of elegance to your room.",
+    "image": "m012"
+   },
+   {
+    "title": "False Ceiling",
+    "text": "Transform your space with elegance and sophistication using our False Ceiling design. Elevate your surroundings with a touch of luxury and modernity.",
+    "image": "m013"
+   },
+   {
+    "title": "Painting & Lighting",
+    "text": "Transform your home with the perfect balance of painting and lighting. Discover how the right hues can breathe life into your space, while strategic lighting choices can create ambiance.",
+    "image": "m014"
+   },
+   {
+    "title": "Office Furniture",
+    "text": "Step into a world where your office space reflects your professionalism and style as much as your home does.",
+    "image": "m015"
+   },
+   {
+    "title": "3D Design Services",
+    "text": "Transform your space with 3D DESIGN, you’ll save time, money, and headaches by ensuring your vision comes to life exactly as you imagined.",
+    "image": "m016"
+   },
+   {
+    "title": "Modular Kitchen",
+    "text": "Elevate your home interior to the next level with a modular kitchen! Say goodbye to cluttered spaces and hello to organized, functional, and stylish living.",
+    "image": "m017"
+   },
+   {
+    "title": "Semi-Moduler Kitchen",
+    "text": "A semi-modular kitchen combines the efficiency of modular systems with the flexibility of custom design, providing practical storage solutions and adaptable layouts for a stylish and functional cooking space.",
+    "image": "m018"
+   }
+  ]
+ },
+ "highlights": {
+  "heading": "Why Clients Keep Choosing Home Swarga",
+  "items": [
+   {
+    "title": "Budget Friendly",
+    "text": "Elevate your space with stunning designs that fit your budget seamlessly."
+   },
+   {
+    "title": "Space Management",
+    "text": "We go deeply into your brand's demand or concern to determine the particular need or pain-point."
+   },
+   {
+    "title": "Vastu Tips",
+    "text": "Enhance your home's harmony and prosperity with essential Vastu tips."
+   },
+   {
+    "title": "Experts and Design Trends",
+    "text": "At Homeswarga, our experts stay ahead of design trends to create stunning, functional spaces that reflect your style. Trust our team to bring the latest innovations and timeless aesthetics to your home."
+   },
+   {
+    "title": "One Site Supervision",
+    "text": "At Homeswarga, we ensure seamless project execution with our on-site supervision services, overseeing every detail to deliver your vision with precision and quality"
+   },
+   {
+    "title": "Easy Payments",
+    "text": "Experience hassle-free transactions with Homeswarga's easy payment options, designed to make your home improvement journey smooth and convenient."
+   }
+  ]
+ },
+ "stats": {
+  "items": [
+   {
+    "value": "45-60 days",
+    "label": "Typical project timeline"
+   },
+   {
+    "value": "8 years",
+    "label": "Warranty on Century Sinik 710 BWP Ply"
+   },
+   {
+    "value": "21 years",
+    "label": "Warranty on Century Bond 710 BWP Ply"
+   }
+  ]
+ },
+ "testimonials": {
+  "heading": "Our Happy Clients!",
+  "intro": "",
+  "items": [
+   {
+    "quote": "We were a little hesitant at the beginning but later after talking to them we were sure that these people can do good work and they did!! They were very skilled and professional. They did an outstanding job! Pradeep sir and team were amazing. Would Totally recommend to my friends and family!",
+    "name": "Sudhakar Avula",
+    "role": ""
+   },
+   {
+    "quote": "We went with Home swarga for our interiors in Vasavi srinilayam, lb nagar. Intially we were little hesitant but after couple of discussions we were confident that these people can do good work. Skilled workers,very professional and responsive. They plan according to our budget and deliver in reasonable time.",
+    "name": "Anil Malayanur",
+    "role": ""
+   },
+   {
+    "quote": "For whomsoever a concern of good reliable construction work for ur Dream house 🏘 this company is one stop place for ur search. I have personally gave them work to build my 1st floor but they r visionary & gave me suggestions to build. 2nd floor as store which has worked for me. Thanks 👍",
+    "name": "Immortal Wisdom",
+    "role": ""
+   },
+   {
+    "quote": "I wish Home Swarga all the best And great Success,very recently they have started their office near to LB Nager... I had wonderful experience with them as I was their old client And recommended to one my of close friend.they do Known for best service in terms of value for money, material And skilled workers.",
+    "name": "Madhu Dubbaka",
+    "role": ""
+   },
+   {
+    "quote": "Best service with affordable prices and no compromise on the quality . They provide construction , best interior and home automation . I recommend to visit the office once , before u start constructing your own house. Pradeep sir and team were amazing. Would Totally recommend to my friends and family!",
+    "name": "Srinivas Reddy Telukuntla",
+    "role": ""
+   },
+   {
+    "quote": "Well received, explained well about the projects and models they use. Feels like a one stop solution for dream House 🏡. Happy to visit Home Swarga 👍 Skilled workers,very professional and responsive. They plan according to our budget and deliver in reasonable time.",
+    "name": "Narsimha Reddy Kodipalli",
+    "role": ""
+   },
+   {
+    "quote": "All services under one roof.. Really impressed with the unique concept....i personally know you guys are very professional and responsive...All the best👍💯 I have personally gave them work to build my 1st floor but they r visionary & gave me suggestions to build. 2nd floor as store which has worked for me. Thanks 👍",
+    "name": "Prasad A SCD",
+    "role": ""
+   },
+   {
+    "quote": "They are just awesome. I was totally impressed by their work and the way they received me. I like the interior work of the office. I had wonderful experience with them as I was their old client And recommended to one my of close friend.they do Known for best service in terms of value for money, material And skilled workers.",
+    "name": "Thirandas Brothers",
+    "role": ""
+   },
+   {
+    "quote": "One of the best service providers I surely recommend you to visit home swarga before you construct your house. They plan according to our budget and deliver in reasonable time. Pradeep sir and team were amazing. Would Totally recommend to my friends and family!",
+    "name": "Banala Pavan Reddy",
+    "role": ""
+   }
+  ]
+ },
+ "aboutPage": {
+  "heading": "Who We Are",
+  "intro": [
+   "At Home-Swarga Interiors, our mission is to transform your living spaces into sanctuaries of comfort, beauty, and functionality. We believe that a well-designed home not only enhances your lifestyle but also enriches your well-being. Our commitment is to deliver unparalleled interior design solutions that reflect your unique taste and aspirations, all while adhering to the highest standards of quality and craftsmanship.",
+   "To be the most trusted and sought-after interior design firm, known for our dedication to excellence, innovation, and customer delight. We envision a world where every home is a true reflection of its owner’s personality and where Home-Swarga Interiors is synonymous with exceptional quality and design."
+  ],
+  "sections": [
+   {
+    "heading": "Our Mission",
+    "paragraphs": [
+     "At Home-Swarga Interiors, our mission is to transform your living spaces into sanctuaries of comfort, beauty, and functionality. We believe that a well-designed home not only enhances your lifestyle but also enriches your well-being. Our commitment is to deliver unparalleled interior design solutions that reflect your unique taste and aspirations, all while adhering to the highest standards of quality and craftsmanship."
+    ]
+   },
+   {
+    "heading": "Our Vision",
+    "paragraphs": [
+     "To be the most trusted and sought-after interior design firm, known for our dedication to excellence, innovation, and customer delight. We envision a world where every home is a true reflection of its owner’s personality and where Home-Swarga Interiors is synonymous with exceptional quality and design."
+    ]
+   },
+   {
+    "heading": "Why Clients Keep Choosing Home Swarga",
+    "paragraphs": [
+     "\"Your Vision, Our Expertise, Perfect Harmony.\"",
+     "Elevate your space with stunning designs that fit your budget seamlessly.",
+     "We go deeply into your brand's demand or concern to determine the particular need or pain-point.",
+     "Enhance your home's harmony and prosperity with essential Vastu tips.",
+     "At Homeswarga, our experts stay ahead of design trends to create stunning, functional spaces that reflect your style. Trust our team to bring the latest innovations and timeless aesthetics to your home.",
+     "At Homeswarga, we ensure seamless project execution with our on-site supervision services, overseeing every detail to deliver your vision with precision and quality",
+     "Experience hassle-free transactions with Homeswarga's easy payment options, designed to make your home improvement journey smooth and convenient."
+    ]
+   }
+  ],
+  "images": [
+   "m020",
+   "m021",
+   "m022",
+   "m023",
+   "m024",
+   "m025",
+   "m026",
+   "m027",
+   "m028"
+  ]
+ },
+ "servicePages": [
+  {
+   "slug": "full-home-services",
+   "title": "Full Home Services",
+   "paragraphs": [
+    "\"Crafting Dreams into Reality with Precision and Passion.\"",
+    "Discover the perfect blend of aesthetics and functionality with our expert false ceiling services. Whether you're looking to enhance the beauty of your home, office, or commercial space, our team delivers tailored solutions that meet your unique needs.",
+    "Enhance the beauty and functionality of your home or business with our top-notch painting and electrical services. Our team of skilled professionals is dedicated to delivering superior results that exceed your expectations.",
+    "Our expert woodwork services bring elegance, functionality, and timeless beauty to your home or business. From custom furniture to intricate cabinetry, our skilled artisans deliver unparalleled quality and attention to detail in every project.",
+    "Experience the elegance and uniqueness of custom furniture, designed to perfectly complement your space and style. Our expert craftsmen transform your ideas into beautiful, functional pieces that reflect your personal taste and meet your specific needs.",
+    "Elevate the look and feel of your home or office with our premium wallpaper services. From bold patterns to subtle textures, our extensive range of wallpapers can dramatically enhance any room, adding character and style.",
+    "Capture the essence of your space with a bespoke mural design that transcends walls into narratives. Our artistic vision blends imagination with precision, crafting vibrant scenes that resonate with your unique story. Elevate your environment with a captivating masterpiece that sparks conversation and inspiration.",
+    "Builder-friendly projects are designed for seamless integration and efficiency, ensuring that construction processes are streamlined, costs are minimized, and quality is maximized for a hassle-free building experience."
+   ],
+   "list": [
+    "2BHK Packages",
+    "3BHK Packages",
+    "Villa/Home Packages"
+   ],
+   "images": [
+    "m030",
+    "m013",
+    "m031",
+    "m032",
+    "m033",
+    "m034",
+    "m035",
+    "m036"
+   ]
+  },
+  {
+   "slug": "types-of-kitchens",
+   "title": "Types of Kitchens",
+   "paragraphs": [
+    "\"Discover the perfect kitchen type for your home, from sleek modern designs to charming rustic styles.\"",
+    "Transform your cooking space with a modular kitchen, offering smart storage solutions and sleek, customizable designs for a modern lifestyle.",
+    "A semi-modular kitchen combines the efficiency of modular systems with the flexibility of custom design, providing practical storage solutions and adaptable layouts for a stylish and functional cooking space.",
+    "An L-shaped kitchen is a versatile and efficient layout that suits various home designs. It optimizes space and enhances workflow, making it a popular choice for modern homes.",
+    "A U-shaped kitchen is a classic layout that offers maximum efficiency, ample storage, and a well-defined work area. Ideal for both small and large spaces, this design wraps around three walls, providing an abundance of counter space and cabinetry.",
+    "A gallery kitchen, also known as a corridor kitchen, is characterized by two parallel walls of cabinets and appliances facing each other, creating a narrow passage between them. This layout optimizes space efficiency in smaller homes or apartments. It offers a streamlined workflow from prep to cooking to cleanup, emphasizing functionality over spaciousness.",
+    "A single-wall kitchen is a compact layout where all kitchen functions are aligned along one wall. It's ideal for small spaces or open-plan areas, maximizing efficiency by placing appliances, cabinets, and countertops in a linear fashion. This design fosters easy movement and workflow, making it popular in urban apartments or studio setups where space is limited.",
+    "An island kitchen is a versatile and stylish addition to any home, offering extra counter space for meal preparation and serving. It serves as a focal point, facilitating interaction between cooks and guests during gatherings. With added storage and often integrated appliances, it optimizes efficiency while enhancing the overall aesthetic and functionality of the kitchen space",
+    "a peninsula kitchen offers a blend of practicality and aesthetics, making it a popular choice for homeowners seeking a functional yet stylish kitchen layout. Its ability to enhance social interaction, provide additional counter space, and increase storage options makes it a versatile solution for modern living spaces.",
+    "A G-shape kitchen is an evolution of the U-shape kitchen, featuring an additional peninsula or partial fourth wall, which forms a \"G\" layout. This design is ideal for homeowners who want to maximize storage and counter space without sacrificing openness or flow. It is particularly well-suited for larger kitchens or open-plan living areas",
+    "An open plan kitchen seamlessly blends the cooking area with the living or dining space, creating a unified, multi-functional environment. This contemporary design approach is increasingly popular for its ability to foster interaction and maximize the sense of space."
+   ],
+   "list": [],
+   "images": [
+    "m017",
+    "m018",
+    "m038",
+    "m039",
+    "m040",
+    "m041",
+    "m042",
+    "m043",
+    "m044",
+    "m045"
+   ]
+  }
+ ],
+ "process": {
+  "heading": "How It Works",
+  "intro": "",
+  "steps": [
+   {
+    "title": "Initial Meeting",
+    "text": "Where we're dedicated to crafting spaces that inspire and delight. I'm thrilled to be your guide on this journey of transforming your space into something truly special. Our initial meeting is all about understanding your unique vision, needs, and desires for your space. From the moment we sit down together, your dreams become our mission."
+   },
+   {
+    "title": "Package Briefing",
+    "text": "At Home Swarga, we specialize in bespoke interior design packages, crafted to cater uniquely to each client. Our priority is to understand your vision and preferences through personalized consultations. Whether it's a living room makeover, kitchen transformation, or a complete home redesign, we're dedicated to realizing your ideas with creativity and expertise."
+   },
+   {
+    "title": "On Site Discussion With Designer",
+    "text": "We start by visiting your space to understand its layout and unique elements. Tailoring our approach to your vision and specific requirements, we provide expert guidance and maintain close collaboration throughout the design process. Our goal is to ensure your interior dreams are realized seamlessly."
+   },
+   {
+    "title": "Design Execution",
+    "text": "The design execution phase turns concepts into reality with meticulous implementation. Our skilled team ensures precision in material sourcing, furniture acquisition, and construction. We install cabinetry, fixtures, flooring, and lighting according to the design plan, prioritizing"
+   },
+   {
+    "title": "Work Begin",
+    "text": "At Home Swarga, every project starts with inspiration and a commitment to excellence. As we begin, our dedicated team brings expertise and passion to transform your vision into reality. With meticulous planning and attention to detail, we aim to exceed your expectations from start to finish. We're excited to bring your dream space to life."
+   },
+   {
+    "title": "Project Handover",
+    "text": "At Home Swarga, our collaborative journey concludes with the project handover, symbolizing the transformation of your space. Every detail, from furnishings to decor placement, is meticulously executed to exceed expectations. We take pride in delivering excellence, ensuring your newly transformed"
+   }
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": "Our Services",
+    "images": [
+     "m029",
+     "m037"
+    ]
+   },
+   {
+    "title": "Painting",
+    "images": [
+     "m011"
+    ]
+   },
+   {
+    "title": "Wardrobe & Furniture",
+    "images": [
+     "m012"
+    ]
+   },
+   {
+    "title": "False Ceiling",
+    "images": [
+     "m013"
+    ]
+   },
+   {
+    "title": "Painting & Lighting",
+    "images": [
+     "m014"
+    ]
+   },
+   {
+    "title": "Office Furniture",
+    "images": [
+     "m015"
+    ]
+   },
+   {
+    "title": "3D Design Services",
+    "images": [
+     "m016"
+    ]
+   },
+   {
+    "title": "Modular Kitchen",
+    "images": [
+     "m017"
+    ]
+   },
+   {
+    "title": "Semi-Moduler Kitchen",
+    "images": [
+     "m018"
+    ]
+   },
+   {
+    "title": "Creating the Perfect L-Shape Kitchen",
+    "images": [
+     "m038"
+    ]
+   },
+   {
+    "title": "Designing the Ultimate U-Shape Kitchen",
+    "images": [
+     "m039"
+    ]
+   },
+   {
+    "title": "Galley Kitchen",
+    "images": [
+     "m040"
+    ]
+   },
+   {
+    "title": "Single-Wall Kitchen",
+    "images": [
+     "m041"
+    ]
+   },
+   {
+    "title": "Island Kitchen",
+    "images": [
+     "m042"
+    ]
+   },
+   {
+    "title": "Peninsula Kitchen",
+    "images": [
+     "m043"
+    ]
+   },
+   {
+    "title": "G-Shaped Kitchen",
+    "images": [
+     "m044"
+    ]
+   },
+   {
+    "title": "Open Plan Kitchen",
+    "images": [
+     "m045"
+    ]
+   }
+  ]
+ },
+ "contact": {
+  "heading": "Contact Us",
+  "intro": "Address"
+ },
+ "labels": {
+  "about": "About Us",
+  "services": "Our Services",
+  "process": "How It Works",
+  "gallery": "Portfolio",
+  "contact": "Contact Us"
+ },
+ "footer": {
+  "about": "Quality interiors without the hefty price tag – Affordable Comfort, priceless satisfaction.",
+  "services": [
+   "Painting",
+   "Wardrobe & Furniture",
+   "False Ceiling",
+   "Painting & Lighting",
+   "Office Furniture",
+   "3D Design Services"
+  ]
+ },
+ "images": [
+  {
+   "id": "m001",
+   "src": "/media/m001.webp",
+   "w": 1920,
+   "h": 1280,
+   "alt": "Interior by Home Swarga, photo 1"
+  },
+  {
+   "id": "m011",
+   "src": "/media/m011.webp",
+   "w": 1200,
+   "h": 960,
+   "alt": "Painting by Home Swarga, photo 1"
+  },
+  {
+   "id": "m012",
+   "src": "/media/m012.webp",
+   "w": 1024,
+   "h": 768,
+   "alt": "Wardrobe & Furniture by Home Swarga, photo 1"
+  },
+  {
+   "id": "m013",
+   "src": "/media/m013.webp",
+   "w": 474,
+   "h": 273,
+   "alt": "Full Home Services by Home Swarga, photo 2"
+  },
+  {
+   "id": "m014",
+   "src": "/media/m014.webp",
+   "w": 1536,
+   "h": 1107,
+   "alt": "Painting & Lighting by Home Swarga, photo 1"
+  },
+  {
+   "id": "m015",
+   "src": "/media/m015.webp",
+   "w": 1024,
+   "h": 768,
+   "alt": "Office Furniture by Home Swarga, photo 1"
+  },
+  {
+   "id": "m016",
+   "src": "/media/m016.webp",
+   "w": 1024,
+   "h": 768,
+   "alt": "3D Design Services by Home Swarga, photo 1"
+  },
+  {
+   "id": "m017",
+   "src": "/media/m017.webp",
+   "w": 1920,
+   "h": 1280,
+   "alt": "Types of Kitchens by Home Swarga, photo 1"
+  },
+  {
+   "id": "m018",
+   "src": "/media/m018.webp",
+   "w": 1536,
+   "h": 861,
+   "alt": "Types of Kitchens by Home Swarga, photo 2"
+  },
+  {
+   "id": "m020",
+   "src": "/media/m020.webp",
+   "w": 996,
+   "h": 664,
+   "alt": "Interior by Home Swarga, photo 10"
+  },
+  {
+   "id": "m021",
+   "src": "/media/m021.webp",
+   "w": 600,
+   "h": 400,
+   "alt": "Interior by Home Swarga, photo 11"
+  },
+  {
+   "id": "m022",
+   "src": "/media/m022.webp",
+   "w": 600,
+   "h": 449,
+   "alt": "Interior by Home Swarga, photo 12"
+  },
+  {
+   "id": "m023",
+   "src": "/media/m023.webp",
+   "w": 996,
+   "h": 664,
+   "alt": "Interior by Home Swarga, photo 13"
+  },
+  {
+   "id": "m024",
+   "src": "/media/m024.webp",
+   "w": 996,
+   "h": 664,
+   "alt": "Interior by Home Swarga, photo 14"
+  },
+  {
+   "id": "m025",
+   "src": "/media/m025.webp",
+   "w": 996,
+   "h": 663,
+   "alt": "Interior by Home Swarga, photo 15"
+  },
+  {
+   "id": "m026",
+   "src": "/media/m026.webp",
+   "w": 996,
+   "h": 664,
+   "alt": "Interior by Home Swarga, photo 16"
+  },
+  {
+   "id": "m027",
+   "src": "/media/m027.webp",
+   "w": 1380,
+   "h": 776,
+   "alt": "Interior by Home Swarga, photo 17"
+  },
+  {
+   "id": "m028",
+   "src": "/media/m028.webp",
+   "w": 1380,
+   "h": 776,
+   "alt": "Interior by Home Swarga, photo 18"
+  },
+  {
+   "id": "m029",
+   "src": "/media/m029.webp",
+   "w": 1700,
+   "h": 1000,
+   "alt": "Our Services by Home Swarga, photo 1"
+  },
+  {
+   "id": "m030",
+   "src": "/media/m030.webp",
+   "w": 563,
+   "h": 648,
+   "alt": "Full Home Services by Home Swarga, photo 1"
+  },
+  {
+   "id": "m031",
+   "src": "/media/m031.webp",
+   "w": 720,
+   "h": 480,
+   "alt": "Full Home Services by Home Swarga, photo 3"
+  },
+  {
+   "id": "m032",
+   "src": "/media/m032.webp",
+   "w": 1200,
+   "h": 800,
+   "alt": "Full Home Services by Home Swarga, photo 4"
+  },
+  {
+   "id": "m033",
+   "src": "/media/m033.webp",
+   "w": 800,
+   "h": 800,
+   "alt": "Full Home Services by Home Swarga, photo 5"
+  },
+  {
+   "id": "m034",
+   "src": "/media/m034.webp",
+   "w": 500,
+   "h": 435,
+   "alt": "Full Home Services by Home Swarga, photo 6"
+  },
+  {
+   "id": "m035",
+   "src": "/media/m035.webp",
+   "w": 1060,
+   "h": 667,
+   "alt": "Full Home Services by Home Swarga, photo 7"
+  },
+  {
+   "id": "m036",
+   "src": "/media/m036.webp",
+   "w": 996,
+   "h": 664,
+   "alt": "Full Home Services by Home Swarga, photo 8"
+  },
+  {
+   "id": "m037",
+   "src": "/media/m037.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Our Services by Home Swarga, photo 2"
+  },
+  {
+   "id": "m038",
+   "src": "/media/m038.webp",
+   "w": 1200,
+   "h": 800,
+   "alt": "Types of Kitchens by Home Swarga, photo 3"
+  },
+  {
+   "id": "m039",
+   "src": "/media/m039.webp",
+   "w": 1125,
+   "h": 750,
+   "alt": "Types of Kitchens by Home Swarga, photo 4"
+  },
+  {
+   "id": "m040",
+   "src": "/media/m040.webp",
+   "w": 1920,
+   "h": 1439,
+   "alt": "Types of Kitchens by Home Swarga, photo 5"
+  },
+  {
+   "id": "m041",
+   "src": "/media/m041.webp",
+   "w": 1920,
+   "h": 1439,
+   "alt": "Types of Kitchens by Home Swarga, photo 6"
+  },
+  {
+   "id": "m042",
+   "src": "/media/m042.webp",
+   "w": 1000,
+   "h": 667,
+   "alt": "Types of Kitchens by Home Swarga, photo 7"
+  },
+  {
+   "id": "m043",
+   "src": "/media/m043.webp",
+   "w": 1200,
+   "h": 779,
+   "alt": "Types of Kitchens by Home Swarga, photo 8"
+  },
+  {
+   "id": "m044",
+   "src": "/media/m044.webp",
+   "w": 1000,
+   "h": 583,
+   "alt": "Types of Kitchens by Home Swarga, photo 9"
+  },
+  {
+   "id": "m045",
+   "src": "/media/m045.webp",
+   "w": 1920,
+   "h": 1280,
+   "alt": "Types of Kitchens by Home Swarga, photo 10"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "palette": {
+  "bg": "#0c101a",
+  "surface": "#111827",
+  "raised": "#182035",
+  "ink": "#e9ebf2",
+  "muted": "#a1a6af",
+  "accent": "#014aee",
+  "accentInk": "#ffffff",
+  "accentText": "#4d83fe",
+  "paper": "#f0f2f8",
+  "paperInk": "#101623",
+  "paperMuted": "#60646d",
+  "paperAccent": "#014aee"
+ },
+ "fonts": {
+  "display": "Bodoni Moda",
+  "body": "Figtree",
+  "css": "https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@600&family=Figtree:wght@400;600&display=swap",
+  "weight": 600
+ },
+ "motion": "calm",
+ "radius": "soft",
+ "home": "practice",
+ "pageImages": {
+  "about": "m001",
+  "products": "m017",
+  "services": "m045",
+  "process": "m037",
+  "careers": "m040",
+  "gallery": "m041",
+  "clients": "m029",
+  "team": "m014",
+  "news": "m018",
+  "blog": "m027",
+  "contact": "m028"
+ },
+ "fontPair": "bodoni-figtree",
+ "ground": "navy",
+ "brandAccent": "#014aee",
+ "mode": "light",
+ "shape": "angled",
+ "cards": "solid",
+ "buttons": "soft",
+ "heads": "normal",
+ "eyebrow": "line",
+ "texture": "none",
+ "recipe": {
+  "hero": "fullbleed",
+  "about": "badge",
+  "services": "cards",
+  "highlights": "cards",
+  "projects": "grid",
+  "stats": "band",
+  "process": "steps",
+  "reviews": "spotlight",
+  "logos": "marquee",
+  "cta": "band",
+  "pageHero": "split",
+  "footer": "columns"
+ },
+ "note": "The navy‑ground, dark‑mode layout with angled geometry and solid blue accents draws from Home Swarga’s brand blues, while the premium Bodoni‑FigTree pairing and soft rounded UI give a high‑end, comfortable feel that matches their promise of affordable luxury interiors. (chosen by openai/gpt-oss-120b; brand colours #0078f0, #0060f0, #3090f0, #014aee, #afffff, #007bff)"
+}

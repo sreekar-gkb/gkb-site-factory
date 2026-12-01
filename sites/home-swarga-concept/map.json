@@ -1,0 +1,832 @@
+{
+ "decorative": [
+  "m063"
+ ],
+ "business": {
+  "phones": [
+   "9063666369"
+  ],
+  "emails": [
+   "hello@homeswarga.com"
+  ],
+  "address": [
+   "/full-home-services",
+   123
+  ]
+ },
+ "description": [
+  "/",
+  2
+ ],
+ "hero": {
+  "heading": [
+   "/",
+   4
+  ],
+  "sub": [
+   "/",
+   2
+  ],
+  "image": "m001",
+  "ctas": [
+   "Get Package Offers",
+   "Contact Us"
+  ]
+ },
+ "stats": {
+  "items": [
+   [
+    "45-60 days",
+    "Typical project timeline"
+   ],
+   [
+    "8 years",
+    "Warranty on Century Sinik 710 BWP Ply"
+   ],
+   [
+    "21 years",
+    "Warranty on Century Bond 710 BWP Ply"
+   ]
+  ]
+ },
+ "intro": {
+  "eyebrow": "About",
+  "heading": [
+   "/about",
+   3
+  ],
+  "paragraphs": [
+   [
+    "/about",
+    6
+   ],
+   [
+    "/about",
+    9
+   ]
+  ],
+  "image": "m020",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": [
+   "/",
+   39
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     40
+    ],
+    "text": [
+     "/full-home-services",
+     9
+    ],
+    "image": "m011"
+   },
+   {
+    "title": [
+     "/",
+     42
+    ],
+    "text": [
+     "/",
+     43
+    ],
+    "image": "m012"
+   },
+   {
+    "title": [
+     "/",
+     46
+    ],
+    "text": [
+     "/",
+     47
+    ],
+    "image": "m013"
+   },
+   {
+    "title": [
+     "/",
+     49
+    ],
+    "text": [
+     "/",
+     50
+    ],
+    "image": "m014"
+   },
+   {
+    "title": [
+     "/",
+     52
+    ],
+    "text": [
+     "/",
+     53
+    ],
+    "image": "m015"
+   },
+   {
+    "title": [
+     "/",
+     55
+    ],
+    "text": [
+     "/",
+     56
+    ],
+    "image": "m016"
+   },
+   {
+    "title": [
+     "/",
+     58
+    ],
+    "text": [
+     "/",
+     59
+    ],
+    "image": "m017"
+   },
+   {
+    "title": [
+     "/",
+     66
+    ],
+    "text": [
+     "/",
+     67
+    ],
+    "image": "m018"
+   }
+  ]
+ },
+ "servicePages": [
+  {
+   "title": [
+    "/full-home-services",
+    3
+   ],
+   "paragraphs": [
+    [
+     "/full-home-services",
+     4
+    ],
+    [
+     "/full-home-services",
+     7
+    ],
+    [
+     "/full-home-services",
+     10
+    ],
+    [
+     "/full-home-services",
+     13
+    ],
+    [
+     "/full-home-services",
+     16
+    ],
+    [
+     "/full-home-services",
+     19
+    ],
+    [
+     "/full-home-services",
+     22
+    ],
+    [
+     "/full-home-services",
+     25
+    ]
+   ],
+   "list": [
+    "/full-home-services",
+    29
+   ],
+   "images": [
+    "m030",
+    "m013",
+    "m031",
+    "m032",
+    "m033",
+    "m034",
+    "m035",
+    "m036"
+   ]
+  },
+  {
+   "title": [
+    "/kitchens",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/kitchens",
+     3
+    ],
+    [
+     "/kitchens",
+     6
+    ],
+    [
+     "/kitchens",
+     9
+    ],
+    [
+     "/kitchens",
+     15
+    ],
+    [
+     "/kitchens",
+     18
+    ],
+    [
+     "/kitchens",
+     21
+    ],
+    [
+     "/kitchens",
+     24
+    ],
+    [
+     "/kitchens",
+     27
+    ],
+    [
+     "/kitchens",
+     30
+    ],
+    [
+     "/kitchens",
+     33
+    ],
+    [
+     "/kitchens",
+     36
+    ]
+   ],
+   "images": [
+    "m017",
+    "m018",
+    "m038",
+    "m039",
+    "m040",
+    "m041",
+    "m042",
+    "m043",
+    "m044",
+    "m045"
+   ]
+  }
+ ],
+ "highlights": {
+  "heading": [
+   "/about",
+   11
+  ],
+  "items": [
+   {
+    "title": [
+     "/about",
+     14
+    ],
+    "text": [
+     "/about",
+     15
+    ]
+   },
+   {
+    "title": [
+     "/about",
+     17
+    ],
+    "text": [
+     "/about",
+     18
+    ]
+   },
+   {
+    "title": [
+     "/about",
+     20
+    ],
+    "text": [
+     "/about",
+     21
+    ]
+   },
+   {
+    "title": [
+     "/about",
+     23
+    ],
+    "text": [
+     "/about",
+     24
+    ]
+   },
+   {
+    "title": [
+     "/about",
+     26
+    ],
+    "text": [
+     "/about",
+     27
+    ]
+   },
+   {
+    "title": [
+     "/about",
+     29
+    ],
+    "text": [
+     "/about",
+     30
+    ]
+   }
+  ]
+ },
+ "testimonials": {
+  "heading": [
+   "/",
+   69
+  ],
+  "items": [
+   [
+    [
+     "/",
+     73
+    ],
+    [
+     "/",
+     71
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     75
+    ],
+    [
+     "/",
+     74
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     77
+    ],
+    [
+     "/",
+     76
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     79
+    ],
+    [
+     "/",
+     78
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     81
+    ],
+    [
+     "/",
+     80
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     83
+    ],
+    [
+     "/",
+     82
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     85
+    ],
+    [
+     "/",
+     84
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     87
+    ],
+    [
+     "/",
+     86
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     89
+    ],
+    [
+     "/",
+     88
+    ],
+    null
+   ]
+  ]
+ },
+ "process": {
+  "heading": [
+   "/",
+   12
+  ],
+  "steps": [
+   [
+    [
+     "/",
+     14
+    ],
+    [
+     "/",
+     15
+    ]
+   ],
+   [
+    [
+     "/",
+     17
+    ],
+    [
+     "/",
+     18
+    ]
+   ],
+   [
+    [
+     "/",
+     20
+    ],
+    [
+     "/",
+     21
+    ]
+   ],
+   [
+    [
+     "/",
+     23
+    ],
+    [
+     "/",
+     24
+    ]
+   ],
+   [
+    [
+     "/",
+     27
+    ],
+    [
+     "/",
+     28
+    ]
+   ],
+   [
+    [
+     "/",
+     30
+    ],
+    [
+     "/",
+     31
+    ]
+   ]
+  ]
+ },
+ "aboutPage": {
+  "heading": [
+   "/about",
+   3
+  ],
+  "intro": [
+   [
+    "/about",
+    6
+   ],
+   [
+    "/about",
+    9
+   ]
+  ],
+  "sections": [
+   {
+    "heading": [
+     "/about",
+     5
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      6
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about",
+     8
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      9
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about",
+     11
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      12
+     ],
+     [
+      "/about",
+      15
+     ],
+     [
+      "/about",
+      18
+     ],
+     [
+      "/about",
+      21
+     ],
+     [
+      "/about",
+      24
+     ],
+     [
+      "/about",
+      27
+     ],
+     [
+      "/about",
+      30
+     ]
+    ]
+   }
+  ],
+  "images": [
+   "m020",
+   "m021",
+   "m022",
+   "m023",
+   "m024",
+   "m025",
+   "m026",
+   "m027",
+   "m028"
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": [
+     "/",
+     39
+    ],
+    "images": [
+     [
+      "/full-home-services",
+      0
+     ],
+     [
+      "/kitchens",
+      0
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/",
+     40
+    ],
+    "images": [
+     "m011"
+    ]
+   },
+   {
+    "title": [
+     "/",
+     42
+    ],
+    "images": [
+     "m012"
+    ]
+   },
+   {
+    "title": [
+     "/",
+     46
+    ],
+    "images": [
+     "m013"
+    ]
+   },
+   {
+    "title": [
+     "/",
+     49
+    ],
+    "images": [
+     "m014"
+    ]
+   },
+   {
+    "title": [
+     "/",
+     52
+    ],
+    "images": [
+     "m015"
+    ]
+   },
+   {
+    "title": [
+     "/",
+     55
+    ],
+    "images": [
+     "m016"
+    ]
+   },
+   {
+    "title": [
+     "/",
+     58
+    ],
+    "images": [
+     "m017"
+    ]
+   },
+   {
+    "title": [
+     "/",
+     66
+    ],
+    "images": [
+     "m018"
+    ]
+   },
+   {
+    "title": [
+     "/kitchens",
+     14
+    ],
+    "images": [
+     "m038"
+    ]
+   },
+   {
+    "title": [
+     "/kitchens",
+     17
+    ],
+    "images": [
+     "m039"
+    ]
+   },
+   {
+    "title": [
+     "/kitchens",
+     20
+    ],
+    "images": [
+     "m040"
+    ]
+   },
+   {
+    "title": [
+     "/kitchens",
+     23
+    ],
+    "images": [
+     "m041"
+    ]
+   },
+   {
+    "title": [
+     "/kitchens",
+     26
+    ],
+    "images": [
+     "m042"
+    ]
+   },
+   {
+    "title": [
+     "/kitchens",
+     29
+    ],
+    "images": [
+     "m043"
+    ]
+   },
+   {
+    "title": [
+     "/kitchens",
+     32
+    ],
+    "images": [
+     "m044"
+    ]
+   },
+   {
+    "title": [
+     "/kitchens",
+     35
+    ],
+    "images": [
+     "m045"
+    ]
+   }
+  ]
+ },
+ "contact": {
+  "heading": [
+   "/contact",
+   1
+  ],
+  "intro": [
+   "/full-home-services",
+   122
+  ]
+ },
+ "labels": {
+  "about": "About Us",
+  "services": "Our Services",
+  "process": "How It Works",
+  "gallery": "Portfolio",
+  "contact": "Contact Us"
+ },
+ "footer": {
+  "about": [
+   "/",
+   2
+  ],
+  "services": [
+   [
+    "/",
+    40
+   ],
+   [
+    "/",
+    42
+   ],
+   [
+    "/",
+    46
+   ],
+   [
+    "/",
+    49
+   ],
+   [
+    "/",
+    52
+   ],
+   [
+    "/",
+    55
+   ]
+  ]
+ }
+}

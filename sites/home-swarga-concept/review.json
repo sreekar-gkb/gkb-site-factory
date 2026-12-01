@@ -1,0 +1,63 @@
+{
+ "pages": [
+  {
+   "page": "home-desktop",
+   "verdict": "better",
+   "missing": [
+    "Cannot verify original content parity: the BEFORE side is blank in the supplied screenshots"
+   ],
+   "broken": []
+  },
+  {
+   "page": "home-phone",
+   "verdict": "better",
+   "missing": [
+    "Cannot verify original content parity: the BEFORE side is blank in the supplied screenshots"
+   ],
+   "broken": []
+  },
+  {
+   "page": "about-desktop",
+   "verdict": "better",
+   "missing": [
+    "Cannot verify original content parity: the BEFORE side is blank in the supplied screenshots"
+   ],
+   "broken": [
+    "Large empty card areas under Our Mission/Our Vision create giant blank panels"
+   ]
+  },
+  {
+   "page": "services-desktop",
+   "verdict": "better",
+   "missing": [
+    "Cannot verify original content parity: the BEFORE side is blank in the supplied screenshots"
+   ],
+   "broken": []
+  },
+  {
+   "page": "gallery-desktop",
+   "verdict": "similar",
+   "missing": [
+    "Cannot verify original content parity: the BEFORE side is blank in the supplied screenshots"
+   ],
+   "broken": [
+    "Gallery 'Our Services' tile uses a non-interior logo/collage graphic",
+    "Single-photo category sections leave large empty areas and feel unfinished"
+   ]
+  }
+ ],
+ "verdict": "publish",
+ "summary": "The concept is visually premium and consistent, but the BEFORE screenshots are blank so we cannot confirm that all original content has been retained. Before publishing, fix the empty card panels on About and the odd, sparse gallery tiles.",
+ "model": "particle-ai/particle-1:free",
+ "images": 12,
+ "notes": [
+  "home-desktop missing: Cannot verify original content parity: the BEFORE side is blank in the supplied screenshots",
+  "home-phone missing: Cannot verify original content parity: the BEFORE side is blank in the supplied screenshots",
+  "about-desktop missing: Cannot verify original content parity: the BEFORE side is blank in the supplied screenshots",
+  "about-desktop: Large empty card areas under Our Mission/Our Vision create giant blank panels",
+  "services-desktop missing: Cannot verify original content parity: the BEFORE side is blank in the supplied screenshots",
+  "gallery-desktop missing: Cannot verify original content parity: the BEFORE side is blank in the supplied screenshots",
+  "gallery-desktop: Gallery 'Our Services' tile uses a non-interior logo/collage graphic",
+  "gallery-desktop: Single-photo category sections leave large empty areas and feel unfinished"
+ ]
+}
