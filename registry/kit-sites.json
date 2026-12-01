@@ -701,5 +701,165 @@
    }
   },
   "built": "2026-12-01"
+ },
+ {
+  "project": "idesign-interiors-and-decors-concept",
+  "slug": "049-idesign-interiors-and-deco",
+  "name": "IDesign Interiors and decors",
+  "url": "https://idesign-interiors-and-decors-concept.pages.dev",
+  "fontPair": "dmserif-dmsans",
+  "ground": "espresso",
+  "accent": "#c03030",
+  "mode": "dark",
+  "shape": "pill",
+  "cards": "solid",
+  "buttons": "soft",
+  "heads": "caps",
+  "eyebrow": "dot",
+  "texture": "none",
+  "recipe": {
+   "hero": "mosaic",
+   "about": "quote",
+   "services": "rail",
+   "highlights": "statement",
+   "projects": "grid",
+   "stats": "ticker",
+   "process": "zigzag",
+   "reviews": "carousel",
+   "logos": "grid",
+   "cta": "card",
+   "pageHero": "framed",
+   "footer": "panel"
+  },
+  "motion": "drift",
+  "params": {
+   "hero": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "layered"
+   },
+   "about": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start"
+   },
+   "services": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "highlights": {
+    "orn": "line",
+    "align": "center"
+   },
+   "projects": {
+    "ratio": "wide",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "stats": {
+    "flip": "no",
+    "orn": "none"
+   },
+   "process": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "flat"
+   },
+   "reviews": {
+    "orn": "none",
+    "plane": "flat"
+   },
+   "logos": {
+    "orn": "line",
+    "align": "start",
+    "plane": "flat"
+   },
+   "cta": {
+    "flip": "no",
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   },
+   "pageHero": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "footer": {
+    "orn": "line",
+    "align": "start",
+    "plane": "layered"
+   },
+   "motion": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "mosaic",
+    "params": {
+     "flip": "no",
+     "orn": "line",
+     "plane": "layered"
+    }
+   },
+   "about": null,
+   "services": {
+    "variant": "rail",
+    "params": {
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "highlights": null,
+   "projects": null,
+   "stats": {
+    "variant": "ticker",
+    "params": {
+     "flip": "no",
+     "orn": "none"
+    }
+   },
+   "process": null,
+   "reviews": null,
+   "logos": null,
+   "cta": {
+    "variant": "card",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "align": "center",
+     "plane": "layered"
+    }
+   },
+   "pageHero": {
+    "variant": "framed",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "footer": {
+    "variant": "panel",
+    "params": {
+     "orn": "line",
+     "align": "start",
+     "plane": "layered"
+    }
+   },
+   "motion": {
+    "variant": "drift",
+    "params": {
+     "reveal": "rise",
+     "pace": "even"
+    }
+   }
+  },
+  "built": "2026-12-01"
  }
 ]

@@ -1,0 +1,331 @@
+{
+ "business": {
+  "name": "IDesign Interiors and decors",
+  "tagline": "I Design Interiors is an innovative design studio established in october 2005. I Design Interiors specializes in high quality designs for all range and type of",
+  "description": "I DESIGN INTERIORS Committed to creating and delivering the best design to every client.",
+  "website": "https://idesign-interior.com/",
+  "phones": [
+   "+91 99851 99861"
+  ],
+  "emails": [
+   "venu@idesign-interior.com"
+  ],
+  "whatsapp": "",
+  "address": "Beside kgn xerox, Sri Laxmi Nagar Colony, Manikonda, Hyderabad, Telangana 500089",
+  "hours": "Monday – Friday : 9am - 6pm",
+  "socials": {
+   "facebook": "https://www.facebook.com/I-design-interiors-1583836878495225/?ti=as",
+   "x": "https://twitter.com/idesigncompany",
+   "youtube": "https://www.youtube.com/channel/UCpVZlYsb5_BJ93GinIeLstw",
+   "instagram": "https://www.instagram.com/idesigninteriorscompany/",
+   "pinterest": "https://in.pinterest.com/idesigninteriorcompany/"
+  },
+  "city": "Hyderabad"
+ },
+ "logo": "/media/logo.webp",
+ "hero": {
+  "heading": "INTERIOR ARCHITECTURE FURNITURE Read More",
+  "sub": "I DESIGN INTERIORS Committed to creating and delivering the best design to every client.",
+  "image": "m005",
+  "ctas": [
+   "Call Now",
+   "Get in Touch"
+  ]
+ },
+ "services": {
+  "heading": "Our Services",
+  "items": [
+   {
+    "title": "Modular Kitchen",
+    "text": "",
+    "image": "m010"
+   },
+   {
+    "title": "Bedrooms",
+    "text": "",
+    "image": "m011"
+   },
+   {
+    "title": "4",
+    "text": "",
+    "image": "m012"
+   },
+   {
+    "title": "We transform your exisiting spaces to a beautiful spaces with design aesthetics.",
+    "text": "",
+    "image": "m013"
+   },
+   {
+    "title": "False Ceiling",
+    "text": "",
+    "image": "m014"
+   }
+  ]
+ },
+ "stats": {
+  "items": [
+   {
+    "value": "50",
+    "label": "50"
+   },
+   {
+    "value": "60",
+    "label": "60"
+   },
+   {
+    "value": "40",
+    "label": "40"
+   }
+  ]
+ },
+ "aboutPage": {
+  "heading": "About Us",
+  "intro": [
+   "The I Design Interiors is an innovative design studio established in october 2005. I Design Interiors specializes in high quality designs for all range and type of projects. Its distinctive interior design serves range from design ideas, feasibility studies and through to completion of projects. We Combines all aspects of a project from producing concepts, design managements, execution which embraces functionality to aesthetics, project economics, maximizing space, light and form being in harmony with property's natural surroundings and professionally manages each project through completion."
+  ],
+  "sections": [
+   {
+    "heading": "Future of Interiors",
+    "paragraphs": [
+     "I Design Interiors committed to creating and delivering the very best design solutions to every client. By Working closely with clients, we constantly strive to develop customised solutions, The resultant is always an elegant and functional design solution that result in lasting enjoyment and satisfaction to every individual client."
+    ]
+   },
+   {
+    "heading": "History Of Us",
+    "paragraphs": [
+     "I DESIGN INTERIORS reached many milestones upgrading itself with the trending updates in the market & with a vision of elegance. With this inspiration we are into the infra developers. With strongdesign ideas & vision of elegance adds aesthetics to the super structure & inner glory of building."
+    ]
+   }
+  ],
+  "images": [
+   "m008"
+  ]
+ },
+ "contact": {
+  "heading": "Contact Us",
+  "intro": ""
+ },
+ "labels": {
+  "about": "About Us",
+  "services": "Our Services",
+  "gallery": "Gallery",
+  "contact": "Contact Us"
+ },
+ "footer": {
+  "about": "",
+  "services": []
+ },
+ "images": [
+  {
+   "id": "m005",
+   "src": "/media/m005.webp",
+   "w": 1600,
+   "h": 914,
+   "alt": "Interior by IDesign Interiors and decors, photo 1"
+  },
+  {
+   "id": "m008",
+   "src": "/media/m008.webp",
+   "w": 1600,
+   "h": 914,
+   "alt": "Projects by IDesign Interiors and decors"
+  },
+  {
+   "id": "m010",
+   "src": "/media/m010.webp",
+   "w": 1600,
+   "h": 914,
+   "alt": "Interior by IDesign Interiors and decors, photo 3"
+  },
+  {
+   "id": "m011",
+   "src": "/media/m011.webp",
+   "w": 1600,
+   "h": 914,
+   "alt": "Interior by IDesign Interiors and decors, photo 4"
+  },
+  {
+   "id": "m012",
+   "src": "/media/m012.webp",
+   "w": 1600,
+   "h": 914,
+   "alt": "Interior by IDesign Interiors and decors, photo 5"
+  },
+  {
+   "id": "m013",
+   "src": "/media/m013.webp",
+   "w": 1600,
+   "h": 914,
+   "alt": "Interior by IDesign Interiors and decors, photo 6"
+  },
+  {
+   "id": "m014",
+   "src": "/media/m014.webp",
+   "w": 1000,
+   "h": 800,
+   "alt": "Interior by IDesign Interiors and decors, photo 7"
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "from": "/",
+   "label": "Home",
+   "kind": "home"
+  },
+  {
+   "path": "/about",
+   "from": "/about",
+   "label": "About",
+   "kind": "about",
+   "more": "about-more"
+  },
+  {
+   "path": "/services",
+   "from": "/services",
+   "label": "Services",
+   "kind": "services",
+   "more": "services-more"
+  },
+  {
+   "path": "/projects",
+   "from": "/projects",
+   "label": "Projects",
+   "kind": "page",
+   "ref": "projects"
+  },
+  {
+   "path": "/contact",
+   "from": "/contact",
+   "label": "Contact",
+   "kind": "contact",
+   "more": "contact-more"
+  }
+ ],
+ "menu": [
+  {
+   "label": "Home",
+   "path": "/",
+   "children": []
+  },
+  {
+   "label": "About",
+   "path": "/about",
+   "children": []
+  },
+  {
+   "label": "Services",
+   "path": "/services",
+   "children": []
+  },
+  {
+   "label": "Projects",
+   "path": "/projects",
+   "children": []
+  },
+  {
+   "label": "Contact",
+   "path": "/contact",
+   "children": []
+  }
+ ],
+ "extraPages": [
+  {
+   "id": "about-more",
+   "title": "About",
+   "intro": [
+    "I Design Interiors services includes all activities as per commitment & core values. There are many projects been delivered for well reknowned developers like My Home Group, Meenakshi, Lanco Hills, Aditya Groups, Ramky, Fortune Homes, Moksha, Western Group, Lahari Builders, N.C.C, Lansum, Ashoka Builders, Lodha, Jayaberi, Aparna Group etc are few groups where we delivered projects."
+   ],
+   "sections": [
+    {
+     "heading": "Idesign",
+     "paragraphs": [
+      "We Visualize you the spaces to be designed with specific materials currently trending materials which can prevent excess wastage of materials & save money and time. The output we present you will be splendid one where every corner is under the supervision & done with skilled workers."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "services-more",
+   "title": "Services",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "1",
+     "paragraphs": [
+      "We recommend you the best design solution with the knowledge of technicalities."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "2",
+     "paragraphs": [
+      "we visualize you the spaces to be designed with specific trending materials."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "3",
+     "paragraphs": [
+      "work quality can be analised with the progressive updates, during the work commitment."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Italian Marble Flooring",
+     "paragraphs": [
+      "concepts of visual presentation with respect to the clients budget choice."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "6",
+     "paragraphs": [
+      "we will provide you the best glass designing service according to your budget."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "projects",
+   "title": "Projects",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Gallery",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": [],
+   "image": "m008"
+  },
+  {
+   "id": "contact-more",
+   "title": "Contact",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Opening Hours",
+     "paragraphs": [
+      "Saturday and Sunday : 10am - 4pm"
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  }
+ ]
+}

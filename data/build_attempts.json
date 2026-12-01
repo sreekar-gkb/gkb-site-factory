@@ -19,9 +19,9 @@
  },
  "049-idesign-interiors-and-deco": {
   "failed": 1,
-  "passed": 0,
+  "passed": 1,
   "last": "2026-12-01",
-  "lastOutcome": "verification failed"
+  "lastOutcome": "live"
  },
  "043-home-swarga": {
   "failed": 1,
