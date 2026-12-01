@@ -73,7 +73,7 @@ Return JSON:
  "featured": 6-8 ids of their best project photos (varied rooms, sharp, no text overlays, no duplicates of hero/intro),
  "logos": ids that are logos of their CLIENTS or partners (company marks), empty if none,
  "people": ids that are portraits or photos of people/events,
- "decorative": ids that are NOT real project photos: icons, numbers, arrows, gradients, banners with text, stock illustrations, maps, the business's own logo, blank or broken images,
+ "decorative": ids that are NOT real project photos: icons, numbers, arrows, gradients, banners with text, stock illustrations, cartoons and clip-art, maps, the business's own logo, blank or broken images, and photos stamped with ANOTHER company's name or watermark (e.g. "Livspace" in a corner: not their work),
  "notes": one short sentence on photo quality}`,
     });
     const r = jsonOf(text);
@@ -173,13 +173,14 @@ NUMBERED HARVEST (page, then "blockIndex type text"; img blocks list photo ids w
 ${HARVEST}
 
 Write the map for THIS business.`;
-  let best = null;
+  let best = null; const maps = []; // every map the model returned, newest last (for the salvage below)
   for (let round = 1; round <= 4; round++) {
     const r = { round };
     try {
       const { text, model } = await ask({ label: `content map ${round}`, system, user, maxTokens: 12000, json: true, prefer: 'fast' });
       r.model = model;
       const M = jsonOf(text);
+      maps.push(M);
       M.decorative = [...new Set([...(M.decorative || []), ...roles.decorative])].filter(id => id !== M.hero?.image);
       const problems = lint(M, roles);
       let applied = null;
@@ -223,7 +224,27 @@ Write the map for THIS business.`;
     }
   }
   if (best) return best;
-  throw new Error('No valid content map after 4 rounds (see out/build/content-ai.json)');
+  // Salvage instead of failing the business: the newest map that works once the optional sections it kept getting
+  // wrong are left out (gallery, clients, process...). Only business, hero and services are required. Quality nudges
+  // (photo coverage, about length) are reported in the Issue but do not stop the site.
+  const REQUIRED = new Set(['business', 'hero', 'services']);
+  for (const M0 of [...maps].reverse()) {
+    const M = structuredClone(M0), left = [];
+    for (let i = 0; i < 8; i++) {
+      try {
+        const applied = applyMap(H, T, M);
+        log.salvaged = { left, note: 'no clean map after 4 rounds: the newest map was used without these optional sections' };
+        console.log(`  salvaged the model's map without: ${left.join(', ') || '(nothing: only quality notes were open)'}`);
+        return { M, applied };
+      } catch (e) {
+        const keys = [...new Set(e.message.split(' | ').map(x => x.split(':')[0].split('.')[0].trim()))];
+        const optional = keys.filter(k => !REQUIRED.has(k) && k in M);
+        if (!optional.length || keys.some(k => REQUIRED.has(k))) break; // a required part is wrong: try an older map
+        optional.forEach(k => { delete M[k]; left.push(k); });
+      }
+    }
+  }
+  throw new Error('No usable content map after 4 rounds: business, hero or services never pointed to real content (see out/build/content-ai.json)');
 }
 
 const roles = await photoRoles();

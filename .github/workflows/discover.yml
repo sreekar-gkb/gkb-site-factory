@@ -41,7 +41,7 @@ jobs:
           git config user.email "sreekar-gkb@users.noreply.github.com"
           for f in data/discovered.json data/discovery_queries.json data/osm_last_run.txt; do [ -f "$f" ] && git add "$f"; done
           git commit -m "Discovery run ${{ github.run_number }}" || echo "no change"
-          git pull --rebase --autostash && git push
+          for i in 1 2 3 4 5; do git pull --rebase --autostash && git push && break; echo "push failed (another run pushed at the same time?), retrying"; sleep $((i * 10)); done
       - name: Report as an Issue
         env:
           GH_TOKEN: ${{ github.token }}

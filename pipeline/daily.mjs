@@ -34,8 +34,15 @@ else {
 const save = () => fs.writeFileSync('out/build/status.json', JSON.stringify(status, null, 1));
 const read = (f, d = null) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return d; } };
 
+// The workflow step is stopped by GitHub at 135 minutes (daily-site.yml); this run keeps its own clock so it always
+// ends cleanly before that: no step starts with under 4 minutes left, and each step's limit is cut to the time left.
+// A run that runs out of time is recorded like any failure and can be resumed from where it stopped.
+const RUN_START = Date.now(), DEADLINE_MIN = Number(process.env.DEADLINE_MIN || 125);
+const minutesLeft = () => DEADLINE_MIN - (Date.now() - RUN_START) / 60000;
 function step(name, cmd, args, { timeoutMin = 60, allowFail = false, key = '' } = {}) {
   if (key && skip(key)) { console.log(`\n=== ${name}: reused from the earlier run`); status.steps.push({ name, ok: true, seconds: 0, reused: true }); save(); return true; }
+  if (minutesLeft() < 4) throw Object.assign(new Error(`out of time before "${name}" (${DEADLINE_MIN}-minute limit): resume this run from here`), { step: name, outOfTime: true });
+  timeoutMin = Math.min(timeoutMin, Math.floor(minutesLeft()));
   const t0 = Date.now();
   console.log(`\n=== ${name}`);
   const r = spawnSync(cmd, args, { stdio: 'inherit', timeout: timeoutMin * 60000, env: process.env, shell: process.platform === 'win32' });
@@ -66,7 +73,7 @@ function retry(name, cmd, args, opts) {
 function record(T) {
   const attempts = read('data/build_attempts.json', {});
   const a = attempts[T.slug] || { failed: 0, passed: 0 };
-  if (outcome === 'live') a.passed = (a.passed || 0) + 1; else if (canDeploy && !a.unreachable) a.failed = (a.failed || 0) + 1;
+  if (outcome === 'live') a.passed = (a.passed || 0) + 1; else if (canDeploy && !a.unreachable && !status.outOfTime) a.failed = (a.failed || 0) + 1;
   a.last = new Date().toISOString().slice(0, 10); a.lastOutcome = outcome === 'live' ? 'live' : why.slice(0, 160);
   attempts[T.slug] = a; fs.writeFileSync('data/build_attempts.json', JSON.stringify(attempts, null, 1));
   // Reviewable inputs of every run, kept in the repo (the built site itself is rebuilt from these).
@@ -147,12 +154,13 @@ for (let n = 1; n <= MAX_BUSINESSES && !stopAll; n++) {
       try { retry('Deploy to Cloudflare Pages', 'node', ['pipeline/deploy.mjs'], { timeoutMin: 20 }); }
       catch (e) { stopAll = true; throw e; } // Cloudflare/token trouble: another business would fail the same way
       status.live = read('out/build/deploy.json')?.live;
-      step('Draft the email (not sent)', 'node', ['pipeline/email.mjs'], { timeoutMin: 2, allowFail: true });
-      step('Save its look for future comparisons', 'node', ['pipeline/looks.mjs', 'save'], { timeoutMin: 2, allowFail: true });
-      outcome = 'live';
+      outcome = 'live'; // live from here on: the two steps below can fail (or run out of time) without undoing that
+      try { step('Draft the email (not sent)', 'node', ['pipeline/email.mjs'], { timeoutMin: 2, allowFail: true }); } catch (e) { console.log(`Email draft skipped: ${e.message}`); }
+      try { step('Save its look for future comparisons', 'node', ['pipeline/looks.mjs', 'save'], { timeoutMin: 2, allowFail: true }); } catch (e) { console.log(`Look not saved: ${e.message}`); }
     }
   } catch (e) {
     why = e.message;
+    if (e.outOfTime) { stopAll = true; status.outOfTime = true; } // no new business; not held against this one
     console.log(`\nSTOPPED: ${why}`);
   }
   const T = read('out/build/target.json');
