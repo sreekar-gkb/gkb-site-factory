@@ -5,7 +5,11 @@ import DemoForm from '../components/DemoForm.astro';
 import { site, wa } from '../lib/site';
 const c = site.contact;
 const b = site.business;
-const map = b.address ? `https://maps.google.com/maps?q=${encodeURIComponent(`${b.address}, ${b.city}`)}&z=15&output=embed` : '';
+// Their own embed when their site has one (it usually pins their exact listing); otherwise a search for their name
+// with the address, so Google pins their listing when it knows them, and the address when it does not.
+const inAddress = b.address.toLowerCase().includes(b.name.replace(/[™®]/g, '').toLowerCase().split(/\s+/)[0]);
+const query = [inAddress ? '' : b.name.replace(/[™®]/g, ''), b.address, /hyderabad/i.test(b.address) ? '' : b.city].filter(Boolean).join(', ');
+const map = b.map || (b.address ? `https://maps.google.com/maps?q=${encodeURIComponent(query)}&z=16&output=embed` : '');
 ---
   <section class="section">
     <div class="wrap ct">
@@ -26,7 +30,7 @@ const map = b.address ? `https://maps.google.com/maps?q=${encodeURIComponent(`${
   </section>
   {map && (
     <section class="ct__map">
-      <iframe src={map} title={`Map: ${b.address}`} loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <iframe src={map} title={`Map: ${b.name}, ${b.address}`} loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
     </section>
   )}
 <style>

@@ -15,7 +15,9 @@ export const SiteSchema = z.object({
   business: z.object({
     name: t, description: z.string().default(''), website: z.string().url(), city: z.string().default('Hyderabad'),
     phones: z.array(z.string()).default([]), emails: z.array(z.string()).default([]), whatsapp: z.string().default(''),
-    address: z.string().default(''), hours: z.string().default(''), socials: z.record(z.string(), z.string().url()).default({}),
+    address: z.string().default(''), hours: z.string().default(''),
+    // Their own Google Maps embed URL (harvested); else the map searches their name and address.
+    map: z.string().regex(/^(https:\/\/(www\.|maps\.)?google\.[a-z.]+\/maps\S*)?$/, 'a Google Maps embed URL').default(''), socials: z.record(z.string(), z.string().url()).default({}),
   }).passthrough(),
   logo: z.string().nullable().default(null),
   hero: z.object({ heading: t, sub: z.string().default(''), image: id, ctas: z.array(t).max(2).default([]) }),
