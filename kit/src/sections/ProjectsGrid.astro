@@ -2,8 +2,9 @@
 // Projects "grid": their project photos edge to edge, 4 across, whole rows only; 3D tilt and lightbox.
 import PhotoLink from '../components/PhotoLink.astro';
 import SectionHead from '../components/SectionHead.astro';
-import { site, label } from '../lib/site';
-import { lastSpan } from '../lib/recipe';
+import { site, label, links } from '../lib/site';
+import Orn from '../components/Orn.astro';
+import { lastSpan, P } from '../lib/recipe';
 const { tone = 't-base' } = Astro.props as { tone?: string };
 const f = site.featured!;
 // Every photo is shown; the last one widens to fill its row, so no row ends with an empty cell.
@@ -11,10 +12,11 @@ const imgs = f.images;
 const cols = Math.min(imgs.length, 4);
 const span = lastSpan(imgs.length, cols), spanM = lastSpan(imgs.length, Math.min(cols, 2));
 ---
-<section class:list={['section pg', tone]}>
-  <div class="wrap"><SectionHead eyebrow={label('projects', 'Projects')} title={f.heading} link={site.gallery ? { href: '/gallery', text: label('galleryMore', 'View gallery') } : undefined} /></div>
+<section class:list={['section pg', tone]} {...P('projects')}>
+  <Orn />
+  <div class="wrap"><SectionHead eyebrow={label('projects', 'Projects')} title={f.heading} link={links.gallery ? { href: links.gallery, text: label('galleryMore', 'View gallery') } : undefined} /></div>
   <div class="pg__grid" data-reveal="stagger" style={`--cols:${cols}`}>
-    {imgs.map((id, i) => <PhotoLink id={id} group="featured" sizes="(max-width: 700px) 50vw, 25vw" class:list={['pg__item', { 'pg__last': i === imgs.length - 1 }]} style={i === imgs.length - 1 ? `--span:${span};--spanm:${spanM}` : undefined} />)}
+    {imgs.map((id, i) => <PhotoLink id={id} group="featured" sizes="(max-width: 700px) 50vw, 25vw" class:list={['pg__item', { 'pg__last': i === imgs.length - 1, 'p-ratio': !(i === imgs.length - 1 && span > 1) }]} style={i === imgs.length - 1 ? `--span:${span};--spanm:${spanM}` : undefined} />)}
   </div>
 </section>
 <style>
@@ -22,5 +24,6 @@ const span = lastSpan(imgs.length, cols), spanM = lastSpan(imgs.length, Math.min
   .pg__grid { display: grid; grid-template-columns: repeat(var(--cols), 1fr); gap: 6px; padding-inline: 6px; perspective: 1200px; }
   .pg__grid > :global(.pg__item) { aspect-ratio: 3 / 4; border-radius: 0; }
   .pg__grid > :global(.pg__last) { grid-column: span var(--span, 1); aspect-ratio: auto; }
+  :global([data-plane="layered"]) .pg__grid { gap: 18px; padding-inline: 18px; padding-bottom: 18px; }
   @media (max-width: 700px) { .pg__grid { grid-template-columns: 1fr 1fr; } .pg__grid > :global(.pg__last) { grid-column: span var(--spanm, 1); } }
 </style>

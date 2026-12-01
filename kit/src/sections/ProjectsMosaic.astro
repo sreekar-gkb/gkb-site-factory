@@ -3,17 +3,19 @@
 // four small (5), so every row is full; 3D tilt and lightbox.
 import PhotoLink from '../components/PhotoLink.astro';
 import SectionHead from '../components/SectionHead.astro';
-import { site, label } from '../lib/site';
-import { lastSpan } from '../lib/recipe';
+import { site, label, links } from '../lib/site';
+import Orn from '../components/Orn.astro';
+import { lastSpan, P } from '../lib/recipe';
 const { tone = 't-base' } = Astro.props as { tone?: string };
 const f = site.featured!;
 const head = f.images.length >= 7 ? 7 : f.images.length >= 5 ? 5 : f.images.length;
 const imgs = f.images.slice(0, head), more = f.images.slice(head);
 const span = lastSpan(more.length, 4), spanM = lastSpan(more.length, 2);
 ---
-<section class:list={['section', tone]}>
+<section class:list={['section', tone]} {...P('projects')}>
+  <Orn />
   <div class="wrap">
-    <SectionHead eyebrow={label('projects', 'Projects')} title={f.heading} link={site.gallery ? { href: '/gallery', text: label('galleryMore', 'View portfolio') } : undefined} />
+    <SectionHead eyebrow={label('projects', 'Projects')} title={f.heading} link={links.gallery ? { href: links.gallery, text: label('galleryMore', 'View portfolio') } : undefined} />
     <div class="mo" data-reveal="stagger">
       {imgs.map((id, i) => <PhotoLink id={id} group="featured" sizes={i === 0 ? '(max-width: 700px) 100vw, 50vw' : '(max-width: 700px) 50vw, 25vw'} class={`mo__i mo__i--${i}`} />)}
       {more.map((id, i) => <PhotoLink id={id} group="featured" sizes="(max-width: 700px) 50vw, 25vw" class:list={['mo__i', { 'mo__last': i === more.length - 1 }]} style={i === more.length - 1 ? `--span:${span};--spanm:${spanM}` : undefined} />)}
@@ -25,5 +27,6 @@ const span = lastSpan(more.length, 4), spanM = lastSpan(more.length, 2);
   .mo > :global(.mo__i--0) { grid-column: span 2; grid-row: span 2; }
   .mo > :global(.mo__i--5), .mo > :global(.mo__i--6) { grid-column: span 2; }
   .mo > :global(.mo__last) { grid-column: span var(--span, 1); }
+  :global([data-plane="layered"]) .mo { gap: 22px; padding: 0 14px 14px 0; }
   @media (max-width: 700px) { .mo { grid-template-columns: 1fr 1fr; grid-auto-rows: 150px; } .mo > :global(.mo__last) { grid-column: span var(--spanm, 1); } }
 </style>

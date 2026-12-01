@@ -37,6 +37,14 @@ export function normalizeMap(H, M0) {
   };
   walk(M);
   const isPtr = x => Array.isArray(x) && typeof x[0] === 'string' && Number.isInteger(x[1]);
+  // pages: {"/faq": "faq"} is the format; models also send [["/faq", "faq"]], [{"path": "/faq", "kind": "faq"}] or
+  // their own words for a template ("questions", "generic", "portfolio").
+  if (M.pages) {
+    const SYN = { questions: 'faq', 'q&a': 'faq', faqs: 'faq', generic: 'page', other: 'page', text: 'page', portfolio: 'gallery', projects: 'gallery', work: 'gallery', 'about us': 'about', 'contact us': 'contact', service: 'services' };
+    const list = Array.isArray(M.pages) ? M.pages.map(x => (Array.isArray(x) ? [x[0], x[1]] : [x?.path, x?.kind ?? x?.template])) : Object.entries(M.pages);
+    M.pages = Object.fromEntries(list.filter(([p, k]) => typeof p === 'string' && typeof k === 'string')
+      .map(([p, k]) => { const kk = k.trim().toLowerCase(); return ['/' + p.trim().replace(/^\/+|\/+$/g, ''), SYN[kk] || kk]; }).map(([p, k]) => [p === '/' ? '/' : p, k]));
+  }
   const listAt = p => { const b = H.pages.find(x => x.path === p[0])?.blocks[p[1]]; return b?.t === 'list' ? b : null; };
   for (const key of ['services', 'highlights']) {
     const sec = M[key];
@@ -225,6 +233,10 @@ export function applyMap(H, T, M0) {
   keepIf('contact', s => filled(s.heading), 'no heading');
   if (errors.length) throw new Error(errors.join(' | '));
   for (const k of Object.keys(site)) if (site[k] === undefined) delete site[k];
+  // Every page of their site gets its concept page (same path), their menu is mirrored, and pages the sections
+  // above do not cover are rebuilt from their own blocks (planPages below).
+  const plan = planPages(H, M, site, { tx, ok, title, split, fix, touched, used, decorative, slugify });
+  const pageNotes = plan.notes; // informational (where a section without a page of its own is shown), kept apart from errors
 
   // Only photos the site shows; alt text says what each one is.
   const bare = site.business.name.replace(/[™®]/g, '').trim(), where = new Map();
@@ -235,6 +247,10 @@ export function applyMap(H, T, M0) {
   site.news?.items.forEach(n => where.has(n.image) || where.set(n.image, n.title));
   site.team?.members.forEach(m => m.image && !where.has(m.image) && where.set(m.image, `${m.name}${m.role ? ', ' + m.role : ''}`));
   site.clients?.logos.forEach((id, k) => where.has(id) || where.set(id, `Client logo ${k + 1}`));
+  site.extraPages?.forEach(x => {
+    if (x.image && !where.has(x.image)) where.set(x.image, `${x.title} by ${bare}`);
+    x.sections.forEach(sec => { tag(sec.images, sec.heading || x.title); sec.tiles?.forEach(t => where.has(t.image) || where.set(t.image, t.title)); });
+  });
   site.images = H.images.filter(i => used.has(i.id)).map((i, k) => ({ ...i, alt: (M.alt?.[i.id]) || where.get(i.id) || `Interior by ${bare}, photo ${k + 1}` }));
 
   // Coverage: substantial harvested text the map did not use (a model is asked to place it or say why not).
@@ -249,5 +265,238 @@ export function applyMap(H, T, M0) {
     unused.push({ ptr: [p.path, i], t: b.t, words, text: t.slice(0, 140) });
   });
   const usedPhotos = used.size, allPhotos = H.images.length;
-  return { site, unused, usedPhotos, allPhotos, dropped };
+  return { site, unused, usedPhotos, allPhotos, dropped, pageNotes };
+}
+
+// ---------- pages: one concept page per page of their site ----------
+/** Error pages of their site (404, 500, "Server Error in '/'") get no concept page. */
+export const isErrorPage = p => /^\/(404|500|505)(-\d+)?$/.test(p.path) || /^(404|500|505)\b|server error|page not found|^not found$/i.test(p.title || '');
+/** The concept site's path for a harvested path: the same, minus CMS folders (/default/pages/contact -> /contact),
+ *  never one of the kit's own files. */
+export function conceptPath(path, taken = new Set()) {
+  let p = path.replace(/^\/(default|site)\/pages(?=\/|$)/i, '') || '/';
+  if (/^\/(media|fonts|gkb|_astro|404|llms\.txt|gkb-chat\.json)(\/|$)/.test(p)) p = `${p}-page`;
+  let out = p, k = 2; while (taken.has(out)) out = `${p}-${k++}`;
+  return out;
+}
+const PAGE_KINDS = ['about', 'services', 'process', 'gallery', 'clients', 'team', 'news', 'careers', 'products', 'blog', 'contact', 'faq', 'page'];
+// Section of the content map -> the kit page template that shows it as a page of its own.
+const KIND_OF = { aboutPage: 'about', serviceDetails: 'services', services: 'services', process: 'process', clients: 'clients', team: 'team', news: 'news', careers: 'careers', products: 'products', blog: 'blog', contact: 'contact' };
+const CONTENT_OF = { about: 'aboutPage', process: 'process', clients: 'clients', team: 'team', news: 'news', careers: 'careers', products: 'products', blog: 'blog', gallery: 'gallery' };
+// A page their map does not point into is still recognised by its name.
+const NAME_HINTS = [['contact', /contact|reach-us|get-in-touch/], ['about', /about|who-we|why-we|profile|our-story/], ['process', /process|how-we-work|how-it-works/],
+  ['gallery', /gallery|portfolio|projects|our-work/], ['clients', /clients|customers/], ['team', /team|people/], ['news', /news|events/],
+  ['careers', /careers?|jobs|vacanc/], ['products', /products?/], ['blog', /blog|articles/], ['services', /^\/(our-)?services?$/]];
+
+/** Pointer paths of any part of a map (["/page", n], careers {page}, photo ids -> the page that shows them), counted. */
+function pathsOf(H, v, out = new Map()) {
+  const add = p => out.set(p, (out.get(p) || 0) + 1);
+  if (typeof v === 'string') {
+    if (/^m\d{3}$/.test(v)) { const pg = H.pages.find(p => p.blocks.some(b => b.t === 'img' && b.ids.includes(v))); if (pg) add(pg.path); }
+    else if (/^\/[^\s,]*$/.test(v) && H.pages.some(p => p.path === v)) add(v);
+  } else if (Array.isArray(v)) {
+    if (typeof v[0] === 'string' && v[0].startsWith('/') && Number.isInteger(v[1])) add(v[0]);
+    else v.forEach(x => pathsOf(H, x, out));
+  } else if (v && typeof v === 'object') Object.values(v).forEach(x => pathsOf(H, x, out));
+  return out;
+}
+const best = (counts, skip) => [...counts.entries()].filter(([p]) => p !== '/' && !skip.has(p)).sort((a, b) => b[1] - a[1])[0]?.[0];
+
+/** Decides the page list (site.pages), the menu (site.menu) and the pages rebuilt from their blocks (site.extraPages).
+ *  C = applyMap's helpers (tx, ok, title, split, fix, touched, used, decorative, slugify). */
+function planPages(H, M, site, C) {
+  const notes = [];
+  const live = H.pages.filter(p => !isErrorPage(p));
+  const plan = new Map(); // harvested path -> { kind, ref }
+  const kindTaken = new Set();
+  const norm = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  const has = kind => kind === 'contact' || kind === 'services' || kind === 'faq' || kind === 'page' || !!site[CONTENT_OF[kind]];
+
+  // 0. The map may name a page's template outright: {"pages": {"/faq": "faq"}}. Checked: unknown pages, kinds
+  //    without content, and a second page of a one-page kind are ignored (and reported).
+  for (const [path, kind] of Object.entries(M.pages && typeof M.pages === 'object' && !Array.isArray(M.pages) ? M.pages : {})) {
+    if (path === '/' || !live.some(p => p.path === path)) { notes.push(`pages: ${path} is not one of their pages (ignored)`); continue; }
+    if (!PAGE_KINDS.includes(kind) || !has(kind)) { notes.push(`pages: "${kind}" does not fit ${path} (ignored)`); continue; }
+    if (!['page', 'faq', 'gallery'].includes(kind)) { if (kindTaken.has(kind)) continue; kindTaken.add(kind); }
+    plan.set(path, { kind: kind === 'faq' ? 'page' : kind });
+  }
+  // 1. One page per service: the page most of that service's pointers come from.
+  for (const s of M.servicePages || []) {
+    let t; try { t = C.title(C.tx(s.title)); } catch { continue; }
+    const sp = site.servicePages?.find(x => x.title === t); if (!sp) continue;
+    const p = best(pathsOf(H, s), new Set(plan.keys()));
+    if (p) plan.set(p, { kind: 'service', ref: sp.slug });
+  }
+  // 2. Gallery groups: the page each group comes from. A page with every group is THE gallery; otherwise each page
+  //    shows its own groups (ref) and a page named gallery/portfolio, if any, shows them all (step 4).
+  if (site.gallery && M.gallery?.groups) {
+    const byPage = new Map(), seen = new Set();
+    for (const g of M.gallery.groups) {
+      const p = best(pathsOf(H, g), new Set([...plan.keys()].filter(k => plan.get(k).kind !== 'gallery')));
+      let t = null; try { t = C.title(C.tx(Array.isArray(g) ? [g[0], g[1]] : g.title)); } catch { /* title from the page */ }
+      // The same title can repeat: the first group with that title not matched yet.
+      const i = site.gallery.groups.findIndex((x, k) => !seen.has(k) && (t == null || x.title === t));
+      if (i < 0 || !p) continue; seen.add(i);
+      byPage.set(p, [...(byPage.get(p) || []), i]);
+    }
+    const all = site.gallery.groups.length;
+    for (const [p, idx] of byPage) if (!plan.has(p)) plan.set(p, idx.length === all ? { kind: 'gallery' } : { kind: 'gallery', ref: idx.join(',') });
+    if ([...plan.values()].some(v => v.kind === 'gallery' && !v.ref)) kindTaken.add('gallery');
+  }
+  // 3. Every other section with a page of its own: the page most of its pointers come from (strongest first).
+  const cands = [];
+  const named = (kind, path) => { const pg = H.pages.find(x => x.path === path); const re = NAME_HINTS.find(([k]) => k === kind)?.[1]; return !!re && re.test(kind === 'services' ? path : `${path} ${norm(pg?.label || '')} ${norm(pg?.title || '')}`); };
+  for (const [key, kind] of Object.entries(KIND_OF)) if (site[key] && M[key]) for (const [p, n] of pathsOf(H, M[key])) if (p !== '/') cands.push({ kind, p, n: n + (named(kind, p) ? 1000 : 0) });
+  // A page named after the section ("/about" for the about text) wins over one with a few more pointers.
+  cands.sort((a, b) => b.n - a.n);
+  for (const c of cands) if (!plan.has(c.p) && !kindTaken.has(c.kind) && live.some(x => x.path === c.p)) { plan.set(c.p, { kind: c.kind }); kindTaken.add(c.kind); }
+  // 4. Pages the map does not point into: recognised by name when the kit has that content.
+  for (const p of live) {
+    if (p.path === '/' || plan.has(p.path)) continue;
+    const name = `${p.path} ${norm(p.label)} ${norm(p.title)}`;
+    const hit = NAME_HINTS.find(([k, re]) => has(k) && !kindTaken.has(k) && re.test(k === 'services' ? p.path : name));
+    if (hit) { plan.set(p.path, { kind: hit[0] }); kindTaken.add(hit[0]); }
+  }
+
+  // 5. Pages still without a template are rebuilt from their own blocks (FAQ when mostly questions and answers);
+  //    kit pages get the same for text and photos of theirs the map did not use ("more", shown below the template).
+  const siteText = new Set();
+  (function walk(v) { if (typeof v === 'string') siteText.add(norm(v)); else if (Array.isArray(v)) v.forEach(walk); else if (v && typeof v === 'object') Object.values(v).forEach(walk); })(site);
+  const known = s => siteText.has(norm(s));
+  const logos = new Set(site.clients?.logos || []);
+  const imgOf = id => H.images.find(i => i.id === id);
+  const realPhoto = id => !C.decorative.has(id) && !logos.has(id) && (imgOf(id)?.w || 0) >= 120;
+  const words = s => s.split(/\s+/).length;
+  const ids = new Set();
+  const pageId = path => { const b = C.slugify(path.replace(/^\//, '').replace(/\//g, '-')) || 'page'; let id = b, k = 2; while (ids.has(id)) id = `${b}-${k++}`; ids.add(id); return id; };
+  function build(p, leftovers) {
+    const blocks = p.blocks.map((b, i) => ({ ...b, i })).filter(b => b.t === 'img' || !leftovers || !C.touched.has(`${p.path}#${b.i}`));
+    const pageTitle = norm(p.title), seen = new Set();
+    const x = { intro: [], sections: [], faq: [] };
+    // A wide photo opening the page is its banner.
+    const b0 = p.blocks[0];
+    if (!leftovers && b0?.t === 'img' && b0.ids.length === 1 && realPhoto(b0.ids[0]) && imgOf(b0.ids[0]).w >= 900) x.image = C.ok(b0.ids[0]);
+    const isQ = b => (b.t === 'p' || b.t === 'h') && /\?\s*$/.test(b.text) && words(b.text) >= 3 && words(b.text) <= 30;
+    const qa = blocks.filter(isQ).length >= 3;
+    let cur = null, pending = [];
+    const sec = () => { if (!cur) { cur = { heading: '', paragraphs: [], list: [], images: [], tiles: [] }; x.sections.push(cur); } return cur; };
+    for (let k = 0; k < blocks.length; k++) {
+      const b = blocks[k];
+      if (b.t === 'img') {
+        if (k === 0 && b.i === 0 && x.image) continue;
+        const okIds = b.ids.filter(id => realPhoto(id) && !(leftovers && C.used.has(id)));
+        if (!okIds.length) continue;
+        // Captioned tiles: photo, short heading, photo, short heading ... (their trades, kitchen types).
+        const run = [];
+        for (let j = k; j + 1 < blocks.length && blocks[j].t === 'img' && blocks[j].ids.length === 1 && blocks[j + 1].t === 'h' && words(blocks[j + 1].text) <= 5 && !['p', 'list'].includes(blocks[j + 2]?.t); j += 2) run.push(j);
+        if (run.length >= 3) {
+          cur = null; const t = sec();
+          for (const j of run) { const id = blocks[j].ids[0]; C.touched.add(`${p.path}#${blocks[j + 1].i}`); if (realPhoto(id)) t.tiles.push({ image: C.ok(id), title: C.title(C.fix(blocks[j + 1].text)) }); }
+          k = run[run.length - 1] + 1; cur = null; continue;
+        }
+        // A photo right before a heading belongs to that heading's section.
+        if (blocks[k + 1]?.t === 'h') pending.push(...okIds); else sec().images.push(...okIds.map(C.ok));
+        continue;
+      }
+      if (b.t === 'list') {
+        const items = b.items.map(C.fix).filter(t => t && norm(t) !== pageTitle && !(leftovers && known(t)));
+        C.touched.add(`${p.path}#${b.i}`);
+        if (!items.length || (b.items.length === 1 && words(items[0]) <= 4)) continue; // a lone label ("Careers") over the banner
+        if (pending.length) { sec().images.push(...pending.map(C.ok)); pending = []; }
+        sec().list.push(...items); continue;
+      }
+      const text = C.fix(b.text);
+      // Their sites often set a line as text and then again as a capitalised heading: under a titled section the
+      // line becomes the heading of a new section (in an untitled opening it stays as text).
+      if (b.t === 'h' && text && seen.has(norm(text)) && cur?.heading && norm(cur.paragraphs.at(-1) || '') === norm(text)) {
+        cur.paragraphs.pop(); C.touched.add(`${p.path}#${b.i}`);
+        cur = { heading: C.title(text), paragraphs: [], list: [], images: pending.map(C.ok), tiles: [] }; pending = []; x.sections.push(cur); continue;
+      }
+      if (!text || seen.has(norm(text)) || norm(text) === pageTitle || (leftovers && known(text))) continue;
+      seen.add(norm(text)); C.touched.add(`${p.path}#${b.i}`);
+      if (qa && isQ(b)) {
+        const a = [];
+        while (blocks[k + 1] && !['img', 'h'].includes(blocks[k + 1].t) && !isQ(blocks[k + 1])) { k++; C.touched.add(`${p.path}#${blocks[k].i}`); a.push(...(blocks[k].t === 'list' ? blocks[k].items.map(C.fix) : C.split(C.fix(blocks[k].text)))); }
+        if (a.length) { x.faq.push({ q: text, a }); continue; }
+      }
+      if (b.t === 'h') { cur = { heading: C.title(text), paragraphs: [], list: [], images: pending.map(C.ok), tiles: [] }; pending = []; x.sections.push(cur); continue; }
+      if (leftovers && words(text) < 6) continue;
+      if (pending.length) { sec().images.push(...pending.map(C.ok)); pending = []; }
+      sec().paragraphs.push(...C.split(text));
+    }
+    if (pending.length) sec().images.push(...pending.map(C.ok));
+    // A heading with nothing under it leads the next untitled section; on a page of headings only (a contact page)
+    // each stays as a line; in leftovers a lone heading is dropped.
+    const out = [];
+    x.sections.forEach((s, i) => {
+      const empty = !s.paragraphs.length && !s.list.length && !s.images.length && !s.tiles.length;
+      const nxt = x.sections[i + 1];
+      if (empty && nxt && !nxt.heading) { nxt.heading = s.heading; return; }
+      if (empty && (leftovers || x.faq.length || !s.heading)) return; // an FAQ's "You may ask" label adds nothing
+      if (empty && i === 0 && norm(p.title).includes(norm(s.heading))) return; // the page title again ("VISION & MISSION")
+      out.push(s);
+    });
+    x.sections = out.map(s => ({ heading: s.heading, paragraphs: s.paragraphs, list: s.list, images: s.images, ...(s.tiles.length ? { tiles: s.tiles } : {}) }));
+    // Text before the first heading introduces the page.
+    const s0 = x.sections[0];
+    if (s0 && !s0.heading && !s0.images.length && !s0.tiles && !s0.list.length && s0.paragraphs.length) x.intro = x.sections.shift().paragraphs;
+    return x.intro.length || x.faq.length || x.sections.length || x.image ? x : null;
+  }
+
+  const menuLabel = new Map();
+  (function walk(items) { for (const m of items || []) { if (m.path && !(m.children?.length && m.path === '/') && !menuLabel.has(m.path)) menuLabel.set(m.path, m.label); walk(m.children); } })(H.menu);
+  const kindLabel = { about: 'About', services: 'Services', process: 'Our Process', gallery: 'Gallery', clients: 'Clients', team: 'Our Team', news: 'News', careers: 'Careers', products: 'Products', blog: 'Blog', contact: 'Contact' };
+  const nice = s => { const t = C.title(C.fix(String(s || ''))); return t.length > 44 ? t.slice(0, t.lastIndexOf(' ', 44) > 8 ? t.lastIndexOf(' ', 44) : 44) : t; };
+  const routes = new Set(['/']), pages = [], extraPages = [];
+  for (const p of live) {
+    const route = p.path === '/' ? '/' : conceptPath(p.path, routes); routes.add(route);
+    const { kind, ref } = p.path === '/' ? { kind: 'home' } : plan.get(p.path) || { kind: 'page' };
+    const own = kind === 'service' ? site.servicePages.find(s => s.slug === ref)?.title : kind === 'gallery' && ref && !ref.includes(',') ? site.gallery.groups[+ref]?.title : '';
+    // The harvest's label is their menu word, or else their page title cut short: only the menu word counts here.
+    const navWord = p.label && !String(p.title || '').startsWith(p.label) ? p.label : '';
+    const label = nice(menuLabel.get(p.path) || navWord || own || site.labels?.[kind] || (/^page \d+$/i.test(p.title) ? '' : p.title) || kindLabel[kind] || route.slice(1).replace(/-/g, ' ')) || 'Page';
+    const entry = { path: route, from: p.path, label, kind, ...(ref ? { ref } : {}) };
+    if (kind === 'page') {
+      const x = build(p, false) || { intro: [], sections: [{ heading: nice(p.title) || label, paragraphs: [], list: [], images: [] }], faq: [] };
+      if (!x.intro.length && !x.faq.length && x.sections.every(s => !s.paragraphs.length && !s.list.length && !s.images.length && !s.tiles)) notes.push(`pages: ${p.path} has headings only on their site`);
+      const id = pageId(route);
+      // Their page asks visitors to send something (a resume, a registration, an enquiry): the demo form goes there too.
+      const form = /submit|resume|apply|register|join|enquir|get a quote/i.test([p.title, label, ...x.sections.map(s => s.heading)].join(' '));
+      extraPages.push({ id, title: label, ...x, ...(form ? { form: true } : {}) });
+      entry.ref = id; if (x.faq.length >= 3) entry.kind = 'faq';
+    } else if (kind !== 'home') {
+      const more = build(p, true);
+      if (more && (more.intro.length || more.faq.length || more.sections.length)) { delete more.image; const id = pageId(`${route}-more`); extraPages.push({ id, title: label, ...more }); entry.more = id; }
+    }
+    pages.push(entry);
+  }
+  for (const [key, kind] of Object.entries(KIND_OF)) if (key !== 'services' && site[key] && !pages.some(p => p.kind === kind)) notes.push(`${key}: their site has no page for it, so it is shown on the home page`);
+
+  // Their menu at concept paths. Entries for pages not harvested are left out; harvested pages the menu does not
+  // list are added where they sit in their site's order, except service and gallery pages (reached from their parent).
+  const toRoute = path => pages.find(p => p.from === path)?.path;
+  const menu = (H.menu || []).map(m => {
+    const children = (m.children || []).map(c => ({ label: nice(c.label), path: toRoute(c.path) })).filter(c => c.path && c.label);
+    // A dropdown parent pointing at the home page ("Services" -> #) is a label, not a link.
+    const path = m.path && !(children.length && m.path === '/' && !/^home$/i.test(m.label)) ? toRoute(m.path) ?? null : null;
+    return { label: nice(m.label), path, children };
+  }).filter(m => m.label && (m.path || m.children.length));
+  if (menu.length) {
+    const listed = () => new Set(menu.flatMap(m => [m.path, ...m.children.map(c => c.path)]).filter(Boolean));
+    let at = 0;
+    for (const p of pages) {
+      const i = menu.findIndex(m => m.path === p.path || m.children.some(c => c.path === p.path));
+      if (i >= 0) { at = i + 1; continue; }
+      if (listed().has(p.path)) continue;
+      // Their menu stays theirs: a service or gallery page it does not list is reached from its parent page (cards,
+      // group titles); any other page it misses (a harvest that could not read a link) is added where it sits.
+      if (p.kind === 'service' || (p.kind === 'gallery' && p.ref)) continue;
+      menu.splice(at, 0, { label: p.label, path: p.path, children: [] }); at++;
+    }
+    if (!menu.some(m => m.path === '/')) menu.unshift({ label: 'Home', path: '/', children: [] });
+  }
+  site.pages = pages;
+  site.menu = menu;
+  if (extraPages.length) site.extraPages = extraPages;
+  return { notes };
 }

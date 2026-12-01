@@ -4,12 +4,15 @@
 import Img from '../components/Img.astro';
 import Icon from '../components/Icon.astro';
 import SectionHead from '../components/SectionHead.astro';
-import { site, serviceHref, label } from '../lib/site';
+import Orn from '../components/Orn.astro';
+import { P } from '../lib/recipe';
+import { site, serviceHref, label, links } from '../lib/site';
 const { tone = 't-base' } = Astro.props as { tone?: string };
 ---
-<section class:list={['section', tone]}>
+<section class:list={['section', tone]} {...P('services')}>
+  <Orn />
   <div class="wrap">
-    <SectionHead eyebrow={label('services', 'Services')} title={site.services.heading} link={{ href: '/services', text: label('allServices', 'All services') }} />
+    <SectionHead eyebrow={label('services', 'Services')} title={site.services.heading} link={links.services ? { href: links.services, text: label('allServices', 'All services') } : undefined} />
   </div>
   <div class="rail" data-rail>
     <div class="rail__viewport" data-rail-viewport>
@@ -17,7 +20,7 @@ const { tone = 't-base' } = Astro.props as { tone?: string };
         {site.services.items.map((s, i) => (
           <li class="rail__slide">
             <a class="sr__card card" href={serviceHref(s.title)} data-glow>
-              <div class="sr__img photo">{s.image ? <Img id={s.image} sizes="(max-width: 700px) 80vw, 30vw" /> : <span class="sr__icon"><Icon name={s.icon ?? 'sofa'} size={56} /></span>}</div>
+              <div class="sr__img photo p-ratio">{s.image ? <Img id={s.image} sizes="(max-width: 700px) 80vw, 30vw" /> : <span class="sr__icon"><Icon name={s.icon ?? 'sofa'} size={56} /></span>}</div>
               <div class="sr__body"><h3>{s.title}</h3>{s.text && <p class="muted">{s.text}</p>}</div>
             </a>
           </li>
@@ -39,5 +42,6 @@ const { tone = 't-base' } = Astro.props as { tone?: string };
   .sr__body { padding: 22px 24px 26px; }
   .sr__body h3 { margin: 8px 0 6px; font-size: clamp(1.15rem, .5vw + 1rem, 1.4rem); }
   .sr__body p { font-size: .92rem; margin: 0; }
+  :global([data-plane="layered"]) .rail__track { padding-bottom: 28px; padding-right: 28px; gap: 26px; }
   .sr__card:hover :global(img) { transform: scale(1.06); }
 </style>

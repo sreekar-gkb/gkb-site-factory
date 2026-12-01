@@ -1,6 +1,8 @@
 ---
 // Reviews "carousel": their client reviews, three across with arrows, dots and gentle autoplay.
+import Orn from '../components/Orn.astro';
 import Testimonials from '../components/Testimonials.astro';
+import { P } from '../lib/recipe';
 const { tone = 't-alt' } = Astro.props as { tone?: string };
 ---
-<section class:list={['section', tone]}><div class="wrap"><Testimonials /></div></section>
+<section class:list={['section', tone]} {...P('reviews')}><Orn /><div class="wrap"><Testimonials /></div></section>

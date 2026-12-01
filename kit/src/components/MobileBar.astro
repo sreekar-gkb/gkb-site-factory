@@ -1,12 +1,12 @@
 ---
 // Phones only: a fixed bottom bar with Call and Enquiry, like the business's own site has.
-import { tel, phone } from '../lib/site';
+import { tel, phone, links } from '../lib/site';
 import Icon from './Icon.astro';
 ---
 {phone && (
   <nav class="mbar" aria-label="Quick contact">
     <a href={tel}><Icon name="phone" size={18} /> Call</a>
-    <a href="/contact"><Icon name="mail" size={18} /> Enquiry</a>
+    <a href={links.contact}><Icon name="mail" size={18} /> Enquiry</a>
   </nav>
 )}
 <style>

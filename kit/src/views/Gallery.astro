@@ -1,36 +1,34 @@
 ---
 // Gallery grouped by room, like the business's own gallery, with filter chips and the lightbox.
-import Base from '../layouts/Base.astro';
-import PageHero from '../components/PageHero.astro';
 import PhotoLink from '../components/PhotoLink.astro';
-import Consult from '../components/Consult.astro';
-import { site, pageImage, plainName } from '../lib/site';
-// Built only if the business's site has this section; otherwise the page sends visitors home.
-if (!site.gallery) return Astro.redirect('/');
-const groups = site.gallery!.groups;
+import { site, pages } from '../lib/site';
+import { lastSpan } from '../lib/recipe';
+// ref = which of their gallery groups this page shows ("2" or "0,3": their own gallery pages per category);
+// without one, every group, with filter chips and a link to each group's own page where their site has one.
+const { ref } = Astro.props as { ref?: string };
+const all = site.gallery!.groups;
+const pick = ref ? ref.split(',').map(Number).filter(n => all[n]) : [];
+const groups = pick.length ? pick.map(n => all[n]) : all;
+const pageOf = (k: number) => pages.find(p => p.kind === 'gallery' && p.ref && p.ref.split(',').map(Number).includes(k) && p.ref !== ref)?.path;
 const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-');
 const total = groups.reduce((n, g) => n + g.images.length, 0);
 ---
-<Base title="Gallery" description={`${total} photos of interiors by ${plainName}: ${groups.map(g => g.title).join(', ')}.`}>
-  <PageHero title="Gallery" image={pageImage('gallery')} />
   <section class="section">
     <div class="wrap">
-      <div class="gf" data-filter role="group" aria-label="Show photos of">
+      {groups.length > 1 && <div class="gf" data-filter role="group" aria-label="Show photos of">
         <button type="button" data-filter-value="all" aria-pressed="true">All <span>{total}</span></button>
         {groups.map(g => <button type="button" data-filter-value={slug(g.title)} aria-pressed="false">{g.title} <span>{g.images.length}</span></button>)}
-      </div>
+      </div>}
       {groups.map(g => (
         <div class="gg" data-filter-item={slug(g.title)}>
-          <h2 class="gg__title"><span class="eyebrow">{g.images.length} photos</span>{g.title}</h2>
+          <h2 class="gg__title"><span class="eyebrow">{g.images.length} photos</span>{pageOf(all.indexOf(g)) ? <a href={pageOf(all.indexOf(g))}>{g.title}</a> : g.title}</h2>
           <div class="gg__grid" data-reveal="stagger">
-            {g.images.map(id => <PhotoLink id={id} group={slug(g.title)} sizes="(max-width: 700px) 50vw, 25vw" class="gg__item" />)}
+            {g.images.map((id, n) => <PhotoLink id={id} group={slug(g.title)} sizes="(max-width: 700px) 50vw, 25vw" class="gg__item" style={n === g.images.length - 1 ? `--span:${lastSpan(g.images.length, 4)};--spanm:${lastSpan(g.images.length, 2)}` : undefined} />)}
           </div>
         </div>
       ))}
     </div>
   </section>
-  <Consult />
-</Base>
 <style>
   .gf { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 56px; }
   .gf button { display: inline-flex; gap: 10px; align-items: center; min-height: 46px; padding: 0 22px; border-radius: 999px; cursor: pointer;
@@ -42,7 +40,9 @@ const total = groups.reduce((n, g) => n + g.images.length, 0);
   .gg + .gg { margin-top: 72px; }
   .gg__title { display: grid; gap: 0; font-size: clamp(1.8rem, 2vw + 1rem, 2.8rem); margin-bottom: 28px; }
   .gg__title .eyebrow { margin-bottom: 10px; }
+  .gg__title a { text-decoration: none; } .gg__title a:hover { color: var(--accent-text); }
   .gg__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; perspective: 1200px; }
   .gg__grid > :global(.gg__item) { aspect-ratio: 1; }
-  @media (max-width: 800px) { .gg__grid { grid-template-columns: 1fr 1fr; } }
+  .gg__grid > :global(.gg__item:last-child) { grid-column: span var(--span, 1); aspect-ratio: auto; min-height: 160px; }
+  @media (max-width: 800px) { .gg__grid { grid-template-columns: 1fr 1fr; } .gg__grid > :global(.gg__item:last-child) { grid-column: span var(--spanm, 1); } }
 </style>

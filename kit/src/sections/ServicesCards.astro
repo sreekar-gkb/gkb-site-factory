@@ -1,13 +1,16 @@
 ---
 // Services "cards": tall photo cards; title over the photo, their text and a link slide up on hover.
 import SectionHead from '../components/SectionHead.astro';
+import Orn from '../components/Orn.astro';
 import ServiceCards from '../components/ServiceCards.astro';
-import { site, label } from '../lib/site';
+import { site, label, links } from '../lib/site';
+import { P } from '../lib/recipe';
 const { tone = 't-base' } = Astro.props as { tone?: string };
 ---
-<section class:list={['section', tone]}>
+<section class:list={['section', tone]} {...P('services')}>
+  <Orn />
   <div class="wrap">
-    <SectionHead eyebrow={label('services', 'Services')} title={site.services.heading} link={{ href: '/services', text: label('allServices', 'All services') }} />
+    <SectionHead eyebrow={label('services', 'Services')} title={site.services.heading} link={links.services ? { href: links.services, text: label('allServices', 'All services') } : undefined} />
     <ServiceCards />
   </div>
 </section>

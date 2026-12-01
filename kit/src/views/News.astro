@@ -1,0 +1,22 @@
+---
+// News and events exactly as the business published them: each photo with its caption.
+import PhotoLink from '../components/PhotoLink.astro';
+import { site } from '../lib/site';
+const n = site.news!;
+---
+  <section class="section on-paper">
+    <div class="wrap nw" data-reveal="stagger">
+      {n.items.map(it => (
+        <figure class="nw__card">
+          <PhotoLink id={it.image} group="news" sizes="(max-width: 700px) 100vw, 33vw" class="nw__img" />
+          <figcaption>{it.title}</figcaption>
+        </figure>
+      ))}
+    </div>
+  </section>
+<style>
+  .nw { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr)); gap: clamp(20px, 3vw, 36px); perspective: 1200px; }
+  .nw__card { margin: 0; display: grid; gap: 16px; align-content: start; }
+  .nw__card > :global(.nw__img) { aspect-ratio: 4 / 3; }
+  .nw__card figcaption { font: 500 1.12rem/1.4 var(--font-display); padding-left: 16px; border-left: 2px solid var(--accent-text); }
+</style>

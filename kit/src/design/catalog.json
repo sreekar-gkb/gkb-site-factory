@@ -1,5 +1,5 @@
 {
- "about": "Every design option of the kit, in plain words. pipeline/spec-ai.mjs shows this to the design model, which picks one option per key; code then enforces contrast and uniqueness (each new site differs from every earlier one on most keys). Components: src/sections/<Type><Variant>.astro and src/styles/global.css.",
+ "about": "Every design option of the kit, in plain words. pipeline/spec-ai.mjs shows this to the design model, which picks one option per key; code then enforces contrast and uniqueness: for every section slot and for motion, a new site's LAYOUT (variant + its parameters) never equals that slot's layout on any earlier site. Components: src/sections/<Type><Variant>.astro, src/components/PageHero.astro, Footer.astro, Consult.astro and src/styles/global.css. Each recipe variant lists the parameters it honours ('params'), the least content it needs ('min' items, counted per slot as in src/lib/recipe.ts count()) and the variant used instead when the content is too thin ('fallback'). The first option of every parameter is the variant's own default look.",
  "tokens": {
   "mode": {
    "dark": "dark main ground with light bands between: dramatic, luxury, night",
@@ -39,65 +39,854 @@
    "grain": "faint film grain over the page: warm, crafted, luxury"
   }
  },
+ "params": {
+  "flip": {
+   "no": "as designed",
+   "yes": "mirrored: photo and text swap sides (or the strip runs the other way)"
+  },
+  "ratio": {
+   "auto": "the variant's own photo shape",
+   "tall": "portrait photos (4:5)",
+   "square": "square photos",
+   "wide": "landscape photos (16:10)"
+  },
+  "orn": {
+   "none": "no ornament",
+   "line": "fine architectural hairlines behind the section",
+   "grid": "a faint drafting grid behind the section",
+   "ring": "one large outlined circle behind the section"
+  },
+  "align": {
+   "start": "text aligned left",
+   "center": "text centred"
+  },
+  "plane": {
+   "flat": "photos and cards sit flat",
+   "layered": "an offset accent plane and soft shadow behind photos and cards (depth)"
+  }
+ },
+ "motion": {
+  "presets": {
+   "calm": "gentle fades and small rises: residential, quiet",
+   "editorial": "measured rises, normal parallax: magazine-like",
+   "lively": "quick, larger moves and stronger parallax: young, bold",
+   "drift": "slow, floating moves with deep parallax: luxury, spa-like",
+   "crisp": "very short, precise moves and little parallax: corporate, technical",
+   "cinematic": "long, dramatic reveals with photos uncovered: bold studios, hospitality"
+  },
+  "params": {
+   "reveal": {
+    "rise": "blocks rise into place",
+    "fade": "blocks fade in where they stand",
+    "scale": "blocks grow slightly into place",
+    "slide": "blocks slide in from the side"
+   },
+   "pace": {
+    "even": "the preset's own speed",
+    "brisk": "a quarter faster"
+   }
+  }
+ },
  "recipe": {
   "hero": {
-   "fullbleed": "full-screen photo, centred tinted headline (luxury homes)",
-   "split": "headline and key numbers left, framed photo right (established firms with facts)",
-   "editorial": "full-screen photo, huge headline bottom-left, floating contact card (bold studios)",
-   "arch": "headline left, photo in a tall arch with a layered second photo and rotating badge (residential, elegant)",
-   "mosaic": "headline left, three photos layered at different depths (portfolio-rich studios)"
+   "fullbleed": {
+    "d": "full-screen photo, centred tinted headline (luxury homes)",
+    "params": [
+     "align"
+    ],
+    "min": 1
+   },
+   "split": {
+    "d": "headline and key numbers left, framed photo right (established firms with facts)",
+    "params": [
+     "flip",
+     "ratio",
+     "orn",
+     "plane"
+    ],
+    "min": 1,
+    "stats": true,
+    "fallback": "mosaic"
+   },
+   "editorial": {
+    "d": "full-screen photo, huge headline bottom-left, floating contact card (bold studios)",
+    "params": [
+     "align"
+    ],
+    "min": 1
+   },
+   "arch": {
+    "d": "headline left, photo in a tall arch with a layered second photo and rotating badge (residential, elegant)",
+    "params": [
+     "flip",
+     "orn",
+     "plane"
+    ],
+    "min": 1
+   },
+   "mosaic": {
+    "d": "headline left, three photos layered at different depths (portfolio-rich studios)",
+    "params": [
+     "flip",
+     "orn",
+     "plane"
+    ],
+    "min": 1
+   },
+   "stack": {
+    "d": "headline and buttons above three of their photos fanned in 3D like prints on a table (warm, crafted)",
+    "params": [
+     "ratio",
+     "orn",
+     "align",
+     "plane"
+    ],
+    "min": 3,
+    "fallback": "fullbleed"
+   },
+   "panorama": {
+    "d": "large two-line headline with the buttons beside it, then a wide letterbox photo band that leans in 3D (calm, architectural)",
+    "params": [
+     "flip",
+     "ratio",
+     "orn",
+     "align"
+    ],
+    "min": 1
+   },
+   "frame": {
+    "d": "photo inside a deep passe-partout frame with the headline card overlapping its edge (gallery-like, luxury)",
+    "params": [
+     "flip",
+     "orn",
+     "align",
+     "plane"
+    ],
+    "min": 1
+   },
+   "columns": {
+    "d": "headline beside three tall photo columns moving at different speeds (portfolio-rich, dynamic)",
+    "params": [
+     "flip",
+     "ratio",
+     "orn",
+     "plane"
+    ],
+    "min": 3,
+    "fallback": "split"
+   }
   },
   "about": {
-   "badge": "photo in an offset frame with a floating number",
-   "stack": "text beside two overlapping photos",
-   "statement": "opening sentence set large, rest in columns, strip of three photos"
+   "badge": {
+    "d": "photo in an offset frame with a floating number",
+    "params": [
+     "flip",
+     "ratio",
+     "orn"
+    ],
+    "min": 1
+   },
+   "stack": {
+    "d": "text beside two overlapping photos",
+    "params": [
+     "flip",
+     "orn",
+     "plane"
+    ],
+    "min": 1
+   },
+   "statement": {
+    "d": "opening sentence set large, rest in columns, strip of three photos",
+    "params": [
+     "orn",
+     "plane"
+    ],
+    "min": 1
+   },
+   "quote": {
+    "d": "their opening paragraph set large as a pull-quote beside a round photo (personal, founder-led)",
+    "params": [
+     "flip",
+     "ratio",
+     "orn",
+     "align"
+    ],
+    "min": 1
+   },
+   "panel": {
+    "d": "wide photo with a floating text panel overlapping it (layered, hospitality)",
+    "params": [
+     "flip",
+     "ratio",
+     "orn",
+     "plane"
+    ],
+    "min": 1
+   },
+   "columns": {
+    "d": "heading pinned left, their paragraphs in newspaper columns, photo band below (editorial, text-rich)",
+    "params": [
+     "ratio",
+     "orn",
+     "align",
+     "plane"
+    ],
+    "min": 1
+   },
+   "layers": {
+    "d": "two or three of their photos fanned on 3D layers that spread on hover, text beside (crafted, warm)",
+    "params": [
+     "flip",
+     "ratio",
+     "orn",
+     "plane"
+    ],
+    "min": 2,
+    "fallback": "badge"
+   }
   },
   "services": {
-   "cards": "tall photo cards with hover reveal (3-6 services)",
-   "list": "numbered list with photo preview on hover (many services, commercial)",
-   "rail": "draggable sideways rail of photo cards (4+ services)",
-   "bento": "mixed-size tile grid (4+ services with photos)"
+   "cards": {
+    "d": "tall photo cards with hover reveal (3-6 services)",
+    "params": [
+     "orn",
+     "align",
+     "plane"
+    ],
+    "min": 1
+   },
+   "list": {
+    "d": "numbered list with photo preview on hover (many services, commercial)",
+    "params": [
+     "flip",
+     "ratio",
+     "orn"
+    ],
+    "min": 1
+   },
+   "rail": {
+    "d": "draggable sideways rail of photo cards (4+ services)",
+    "params": [
+     "ratio",
+     "orn",
+     "plane"
+    ],
+    "min": 4,
+    "fallback": "cards"
+   },
+   "bento": {
+    "d": "mixed-size tile grid (4+ services with photos)",
+    "params": [
+     "orn",
+     "align",
+     "plane"
+    ],
+    "min": 4,
+    "fallback": "cards"
+   },
+   "accordion": {
+    "d": "rows that open to show each service's photo and text (many services, calm)",
+    "params": [
+     "flip",
+     "ratio",
+     "orn",
+     "align"
+    ],
+    "min": 2,
+    "fallback": "list"
+   },
+   "stack": {
+    "d": "photo cards that pile up on each other as you scroll (bold, modern)",
+    "params": [
+     "flip",
+     "ratio",
+     "orn",
+     "plane"
+    ],
+    "min": 3,
+    "fallback": "cards"
+   },
+   "index": {
+    "d": "their services as a large typographic index in two columns, a small photo slides in on hover (editorial)",
+    "params": [
+     "ratio",
+     "orn",
+     "align",
+     "plane"
+    ],
+    "min": 3,
+    "fallback": "list"
+   },
+   "tiles": {
+    "d": "photo tiles that turn over in 3D on hover to show the text (playful, residential)",
+    "params": [
+     "ratio",
+     "orn",
+     "align",
+     "plane"
+    ],
+    "min": 2,
+    "fallback": "cards"
+   }
   },
   "highlights": {
-   "icons": "columns with round line icons",
-   "cards": "numbered cards with a glow that follows the mouse",
-   "statement": "full-width rows with large titles"
+   "icons": {
+    "d": "columns with round line icons",
+    "params": [
+     "orn"
+    ],
+    "min": 1
+   },
+   "cards": {
+    "d": "cards with a glow that follows the mouse",
+    "params": [
+     "orn",
+     "align",
+     "plane"
+    ],
+    "min": 1
+   },
+   "statement": {
+    "d": "full-width rows with large titles",
+    "params": [
+     "orn",
+     "align"
+    ],
+    "min": 1
+   },
+   "split": {
+    "d": "heading pinned left, their points as ruled rows on the right (structured, corporate)",
+    "params": [
+     "flip",
+     "orn",
+     "align",
+     "plane"
+    ],
+    "min": 2,
+    "fallback": "icons"
+   },
+   "tiles": {
+    "d": "raised tiles with large icons that tilt toward the pointer (friendly)",
+    "params": [
+     "orn",
+     "align",
+     "plane"
+    ],
+    "min": 2,
+    "fallback": "icons"
+   },
+   "ribbon": {
+    "d": "their points in one band on the brand colour, divided by fine rules (bold, compact)",
+    "params": [
+     "orn",
+     "align",
+     "plane"
+    ],
+    "min": 2,
+    "fallback": "statement"
+   },
+   "photo": {
+    "d": "one of their photos with their points on cards overlapping its edge (layered, residential)",
+    "params": [
+     "flip",
+     "ratio",
+     "orn",
+     "plane"
+    ],
+    "min": 2,
+    "fallback": "cards"
+   }
   },
   "projects": {
-   "grid": "edge-to-edge 4-column grid",
-   "mosaic": "bento of one large and smaller photos",
-   "masonry": "staggered columns, photos uncropped (4+ photos)",
-   "rail": "large draggable sideways rail (4+ photos)"
+   "grid": {
+    "d": "edge-to-edge 4-column grid",
+    "params": [
+     "ratio",
+     "orn",
+     "plane"
+    ],
+    "min": 3
+   },
+   "mosaic": {
+    "d": "bento of one large and smaller photos",
+    "params": [
+     "orn",
+     "align",
+     "plane"
+    ],
+    "min": 3
+   },
+   "masonry": {
+    "d": "staggered columns, photos uncropped (4+ photos)",
+    "params": [
+     "orn",
+     "align",
+     "plane"
+    ],
+    "min": 4,
+    "fallback": "grid"
+   },
+   "rail": {
+    "d": "large draggable sideways rail (4+ photos)",
+    "params": [
+     "ratio",
+     "orn",
+     "plane"
+    ],
+    "min": 4,
+    "fallback": "grid"
+   },
+   "collage": {
+    "d": "photos overlapping at slight angles like a designer's pin board (crafted, residential)",
+    "params": [
+     "ratio",
+     "orn",
+     "align",
+     "plane"
+    ],
+    "min": 3,
+    "fallback": "grid"
+   },
+   "columns": {
+    "d": "three columns of photos drifting at different speeds as you scroll (dynamic, portfolio-rich)",
+    "params": [
+     "flip",
+     "ratio",
+     "orn",
+     "plane"
+    ],
+    "min": 4,
+    "fallback": "grid"
+   },
+   "feature": {
+    "d": "one large photo beside a grid of the rest (clear, commercial)",
+    "params": [
+     "flip",
+     "ratio",
+     "orn",
+     "plane"
+    ],
+    "min": 3,
+    "fallback": "grid"
+   },
+   "wall": {
+    "d": "justified rows of uncropped photos like a gallery wall (photo-rich studios)",
+    "params": [
+     "ratio",
+     "orn",
+     "align",
+     "plane"
+    ],
+    "min": 4,
+    "fallback": "grid"
+   }
   },
   "stats": {
-   "band": "numbers over a parallax photo",
-   "inline": "large numbers on the ground with dividers"
+   "band": {
+    "d": "numbers over a parallax photo",
+    "params": [
+     "align"
+    ],
+    "min": 1
+   },
+   "inline": {
+    "d": "large numbers on the ground with dividers",
+    "params": [
+     "orn",
+     "align"
+    ],
+    "min": 1
+   },
+   "cards": {
+    "d": "each number on its own raised card (clear, corporate)",
+    "params": [
+     "orn",
+     "align",
+     "plane"
+    ],
+    "min": 1
+   },
+   "split": {
+    "d": "numbers stacked beside one of their photos (established firms)",
+    "params": [
+     "flip",
+     "ratio",
+     "orn",
+     "plane"
+    ],
+    "min": 1
+   },
+   "ticker": {
+    "d": "numbers gliding past in a slow band on the brand colour (bold)",
+    "params": [
+     "flip",
+     "orn"
+    ],
+    "min": 2,
+    "fallback": "inline"
+   },
+   "rings": {
+    "d": "each number inside a ring that draws itself (refined)",
+    "params": [
+     "orn",
+     "align",
+     "plane"
+    ],
+    "min": 1
+   }
   },
   "process": {
-   "rail": "numbered dots joined by a line that draws itself",
-   "steps": "pinned heading with step cards scrolling beside it"
+   "rail": {
+    "d": "dots joined by a line that draws itself",
+    "params": [
+     "orn",
+     "align"
+    ],
+    "min": 2
+   },
+   "steps": {
+    "d": "pinned heading with step cards scrolling beside it",
+    "params": [
+     "flip",
+     "orn",
+     "plane"
+    ],
+    "min": 2
+   },
+   "zigzag": {
+    "d": "steps alternating left and right of a centre line that draws itself (clear, residential)",
+    "params": [
+     "flip",
+     "orn",
+     "plane"
+    ],
+    "min": 2
+   },
+   "cards": {
+    "d": "steps as a row of cards joined by arrows (simple, friendly)",
+    "params": [
+     "orn",
+     "align",
+     "plane"
+    ],
+    "min": 2
+   },
+   "accordion": {
+    "d": "steps as rows that open to show the detail (compact, many steps)",
+    "params": [
+     "flip",
+     "orn",
+     "align"
+    ],
+    "min": 2
+   },
+   "ladder": {
+    "d": "steps set as a staircase, each one further in (architectural)",
+    "params": [
+     "flip",
+     "orn",
+     "plane"
+    ],
+    "min": 2,
+    "fallback": "zigzag"
+   }
   },
   "reviews": {
-   "carousel": "three reviews across with arrows",
-   "spotlight": "one large review at a time"
+   "carousel": {
+    "d": "three reviews across with arrows",
+    "params": [
+     "orn",
+     "plane"
+    ],
+    "min": 1
+   },
+   "spotlight": {
+    "d": "one large review at a time",
+    "params": [
+     "orn",
+     "align"
+    ],
+    "min": 1
+   },
+   "grid": {
+    "d": "every review on a card in staggered columns (many reviews)",
+    "params": [
+     "orn",
+     "align",
+     "plane"
+    ],
+    "min": 2,
+    "fallback": "spotlight"
+   },
+   "marquee": {
+    "d": "reviews gliding past slowly, pausing under the pointer (lively)",
+    "params": [
+     "flip",
+     "orn",
+     "plane"
+    ],
+    "min": 3,
+    "fallback": "carousel"
+   },
+   "split": {
+    "d": "one of their photos beside the reviews (personal)",
+    "params": [
+     "flip",
+     "ratio",
+     "orn",
+     "plane"
+    ],
+    "min": 1
+   },
+   "featured": {
+    "d": "first review set large, the others smaller beneath (calm)",
+    "params": [
+     "orn",
+     "align",
+     "plane"
+    ],
+    "min": 2,
+    "fallback": "spotlight"
+   }
   },
   "logos": {
-   "wall": "calm grid of client/brand logos",
-   "marquee": "endless strip of client names or logos under the hero"
+   "wall": {
+    "d": "calm grid of client/brand logos",
+    "params": [
+     "orn"
+    ],
+    "min": 1,
+    "place": "end",
+    "kind": "logos"
+   },
+   "marquee": {
+    "d": "endless strip of client names or logos under the hero",
+    "params": [
+     "orn"
+    ],
+    "min": 4,
+    "place": "top",
+    "kind": "either"
+   },
+   "grid": {
+    "d": "logos in ruled cells like a directory (corporate)",
+    "params": [
+     "orn",
+     "align",
+     "plane"
+    ],
+    "min": 1,
+    "place": "end",
+    "kind": "logos"
+   },
+   "rows": {
+    "d": "two strips of names or logos gliding in opposite directions under the hero (busy, well-connected)",
+    "params": [
+     "flip",
+     "orn"
+    ],
+    "min": 4,
+    "place": "top",
+    "kind": "either",
+    "fallback": "marquee"
+   },
+   "band": {
+    "d": "heading on the left and logos in a line on the right, on a quiet band (compact)",
+    "params": [
+     "flip",
+     "orn",
+     "align"
+    ],
+    "min": 1,
+    "place": "end",
+    "kind": "logos"
+   },
+   "cards": {
+    "d": "each logo on a small raised card that tilts toward the pointer (premium)",
+    "params": [
+     "orn",
+     "align",
+     "plane"
+    ],
+    "min": 1,
+    "place": "end",
+    "kind": "logos"
+   }
   },
   "cta": {
-   "band": "large heading and buttons on a tinted dark band",
-   "split": "photo half and contact details half",
-   "accent": "brand colour as the ground with a rotating badge (bold)"
+   "band": {
+    "d": "large heading and buttons on a tinted dark band",
+    "params": [
+     "orn",
+     "align"
+    ],
+    "min": 0
+   },
+   "split": {
+    "d": "photo half and contact details half",
+    "params": [
+     "flip",
+     "orn"
+    ],
+    "min": 1
+   },
+   "accent": {
+    "d": "brand colour as the ground with a rotating badge (bold)",
+    "params": [
+     "orn",
+     "align"
+    ],
+    "min": 0
+   },
+   "card": {
+    "d": "their photo full width with a contact card floating over it (hospitality, luxury)",
+    "params": [
+     "flip",
+     "orn",
+     "align",
+     "plane"
+    ],
+    "min": 1
+   },
+   "minimal": {
+    "d": "one huge call-to-action line with an arrow, facts beneath (quiet, confident)",
+    "params": [
+     "orn",
+     "align"
+    ],
+    "min": 0
+   },
+   "photo": {
+    "d": "call to action over a darkened photo that moves slower than the page (dramatic)",
+    "params": [
+     "ratio",
+     "align"
+    ],
+    "min": 1
+   },
+   "columns": {
+    "d": "cards to call, write, visit and send an enquiry, each with its action (practical, corporate)",
+    "params": [
+     "orn",
+     "align",
+     "plane"
+    ],
+    "min": 0
+   }
   },
   "pageHero": {
-   "photo": "inner pages open with a darkened full-width photo",
-   "split": "title beside a photo in the signature shape",
-   "type": "very large title and a thin photo strip"
+   "photo": {
+    "d": "inner pages open with a darkened full-width photo",
+    "params": [
+     "align"
+    ],
+    "min": 0
+   },
+   "split": {
+    "d": "title beside a photo in the signature shape",
+    "params": [
+     "flip",
+     "ratio",
+     "orn",
+     "plane"
+    ],
+    "min": 0
+   },
+   "type": {
+    "d": "very large title and a thin photo strip",
+    "params": [
+     "orn",
+     "align"
+    ],
+    "min": 0
+   },
+   "centered": {
+    "d": "centred title above a wide rounded photo band that leans in 3D (calm)",
+    "params": [
+     "ratio",
+     "orn",
+     "plane"
+    ],
+    "min": 0
+   },
+   "framed": {
+    "d": "photo inside a deep frame with the title card overlapping its lower edge (gallery-like)",
+    "params": [
+     "flip",
+     "orn",
+     "plane"
+    ],
+    "min": 0
+   },
+   "mosaic": {
+    "d": "title beside two of their photos layered at different depths (portfolio-rich)",
+    "params": [
+     "flip",
+     "orn",
+     "plane"
+    ],
+    "min": 0
+   },
+   "minimal": {
+    "d": "title only, very large, with a small round photo and a fine rule (quiet, typographic)",
+    "params": [
+     "flip",
+     "orn",
+     "align"
+    ],
+    "min": 0
+   }
   },
   "footer": {
-   "columns": "four columns",
-   "wordmark": "four columns plus their name in huge outlined letters"
+   "columns": {
+    "d": "four columns",
+    "params": [
+     "orn",
+     "align"
+    ],
+    "min": 0
+   },
+   "wordmark": {
+    "d": "four columns plus their name in huge outlined letters",
+    "params": [
+     "orn",
+     "align"
+    ],
+    "min": 0
+   },
+   "centered": {
+    "d": "logo, links and contact centred in rows (calm, residential)",
+    "params": [
+     "orn",
+     "plane"
+    ],
+    "min": 0
+   },
+   "split": {
+    "d": "their phone and email set large on one side, links on the other (direct)",
+    "params": [
+     "flip",
+     "orn"
+    ],
+    "min": 0
+   },
+   "stacked": {
+    "d": "brand, links, services and contact as ruled rows (structured)",
+    "params": [
+     "orn",
+     "align"
+    ],
+    "min": 0
+   },
+   "panel": {
+    "d": "the footer on a raised rounded panel floating over a deeper ground (layered, premium)",
+    "params": [
+     "orn",
+     "align",
+     "plane"
+    ],
+    "min": 0
+   }
   }
  }
 }

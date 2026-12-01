@@ -1,0 +1,23 @@
+---
+// Stats "cards": each of their numbers on its own raised card with a short accent rule; counts up in view.
+import Orn from '../components/Orn.astro';
+import { site } from '../lib/site';
+import { isYear, P } from '../lib/recipe';
+const { tone = 't-base' } = Astro.props as { tone?: string };
+const s = site.stats!;
+---
+<section class:list={['section--tight sc', tone]} {...P('stats')}>
+  <Orn />
+  <dl class="wrap sc__row" data-reveal="stagger">
+    {s.items.map(x => <div class="card sc__card p-text" data-glow><dt data-count={isYear(x.value) ? undefined : ''}>{x.value}</dt><dd>{x.label}</dd></div>)}
+  </dl>
+</section>
+<style>
+  .sc__row { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 20px; margin-block: 0; }
+  .sc__card { padding: 38px 30px 34px; margin: 0; }
+  .sc__card::before { content: ''; display: block; width: 34px; height: 2px; background: var(--accent-text); margin-bottom: 26px; }
+  :global([data-align="center"]) .sc__card::before { margin-inline: auto; }
+  .sc dt { font: var(--display-weight) clamp(2.4rem, 2.4vw + 1.4rem, 3.8rem)/1 var(--font-display); letter-spacing: -0.02em; }
+  .sc dd { margin: 12px 0 0; color: var(--muted); font-size: .92rem; }
+  @media (max-width: 700px) { .sc__row { grid-template-columns: 1fr 1fr; gap: 14px; } .sc__card { padding: 28px 20px 24px; } }
+</style>

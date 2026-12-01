@@ -1,17 +1,20 @@
 ---
-// Process "rail": their steps in a row of numbered dots joined by a line that draws itself while scrolling.
+// Process "rail": their steps in a row of dots joined by a line that draws itself while scrolling.
 import SectionHead from '../components/SectionHead.astro';
-import { site, label } from '../lib/site';
+import Orn from '../components/Orn.astro';
+import { site, label, links } from '../lib/site';
+import { P } from '../lib/recipe';
 const { tone = 't-alt' } = Astro.props as { tone?: string };
 const p = site.process!;
 ---
-<section class:list={['section', tone]}>
+<section class:list={['section', tone]} {...P('process')}>
+  <Orn />
   <div class="wrap">
-    <SectionHead eyebrow={label('process', 'Our Process')} title={p.heading} link={{ href: '/process', text: label('processMore', 'How we work') }} />
+    <SectionHead eyebrow={label('process', 'Our Process')} title={p.heading} link={links.process ? { href: links.process, text: label('processMore', 'How we work') } : undefined} />
     <div class="prr">
       <div class="prr__rail" aria-hidden="true"><span data-draw="x"></span></div>
       <ol class="prr__steps" data-reveal="stagger" style={`--n:${p.steps.length}`}>
-        {p.steps.map((s, i) => <li><span class="prr__dot">{String(i + 1).padStart(2, '0')}</span><h3>{s.title}</h3></li>)}
+        {p.steps.map(s => <li class="p-text"><span class="prr__dot" aria-hidden="true"></span><h3>{s.title}</h3></li>)}
       </ol>
     </div>
   </div>
@@ -20,11 +23,12 @@ const p = site.process!;
   .prr { position: relative; }
   .prr__steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(var(--n), 1fr); gap: 20px; position: relative; z-index: 1; }
   .prr__steps li { display: grid; gap: 18px; align-content: start; }
-  .prr__dot { display: grid; place-items: center; width: 64px; height: 64px; border-radius: 999px; background: var(--bg); border: 1px solid var(--accent-text);
-    font: var(--display-weight) 1rem/1 var(--font-display); color: var(--accent-text); transition: background-color .35s, color .35s, transform .35s; }
-  .prr__steps li:hover .prr__dot { background: var(--accent); color: var(--accent-ink); transform: scale(1.08); }
+  .prr__dot { display: block; width: 18px; height: 18px; margin-block: 23px; border-radius: 999px; background: var(--bg); border: 1px solid var(--accent-text); transition: background-color .35s, transform .35s; }
+  .prr__steps li:hover .prr__dot { background: var(--accent); transform: scale(1.3); }
+  :global([data-align="center"]) .prr__dot { margin-inline: auto; }
   .prr__steps h3 { font-size: clamp(1.02rem, .4vw + .95rem, 1.2rem); line-height: 1.3; margin: 0; }
-  .prr__rail { position: absolute; left: 32px; right: 0; top: 32px; height: 1px; background: var(--line); }
+  .prr__rail { position: absolute; left: 9px; right: 0; top: 32px; height: 1px; background: var(--line); }
   .prr__rail span { position: absolute; inset: 0; background: var(--accent-text); transform-origin: left center; }
+  :global([data-align="center"]) .prr__rail { left: calc(50% / var(--n)); right: calc(50% / var(--n)); }
   @media (max-width: 900px) { .prr__steps { grid-template-columns: 1fr 1fr; row-gap: 36px; } .prr__rail { display: none; } }
 </style>

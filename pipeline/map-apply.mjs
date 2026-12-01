@@ -14,8 +14,9 @@ if (process.argv[2] === '--blocks') {
 }
 const T = JSON.parse(fs.readFileSync('out/build/target.json', 'utf8'));
 const M = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
-const { site, unused, usedPhotos, allPhotos, dropped } = applyMap(H, T, M);
+const { site, unused, usedPhotos, allPhotos, dropped, pageNotes } = applyMap(H, T, M);
 if (dropped.length) console.log(`Dropped empty sections: ${dropped.join('; ')}`);
+console.log(`Pages (${site.pages.length}, as on their site): ${site.pages.map(p => `${p.path} (${p.kind})`).join(", ")}${pageNotes.length ? `; ${pageNotes.join("; ")}` : ""}`);
 fs.writeFileSync('out/build/content.json', JSON.stringify(site, null, 1));
 const words = JSON.stringify(site).split(/\s+/).length;
 console.log(`Content: ${usedPhotos}/${allPhotos} photos, ${['servicePages', 'process', 'clients', 'team', 'news', 'gallery', 'aboutPage', 'products', 'serviceDetails', 'careers', 'blog', 'video'].filter(k => site[k]).join(', ')}, ~${words} words; ${unused.length} longer text blocks not used`);

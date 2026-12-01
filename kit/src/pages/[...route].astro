@@ -1,0 +1,64 @@
+---
+// Every inner page, one per page of the business's own site, at the same path (site.pages; src/lib/site.ts).
+// A page their site does not have is never built (no stubs, no redirects). Each page: the banner in this site's
+// pageHero variant, the body template for its kind (src/views/), then the closing call to action.
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Consult from '../components/Consult.astro';
+import About from '../views/About.astro';
+import Blog from '../views/Blog.astro';
+import Careers from '../views/Careers.astro';
+import Clients from '../views/Clients.astro';
+import Contact from '../views/Contact.astro';
+import Extra from '../views/Extra.astro';
+import Gallery from '../views/Gallery.astro';
+import News from '../views/News.astro';
+import Process from '../views/Process.astro';
+import Products from '../views/Products.astro';
+import Service from '../views/Service.astro';
+import Services from '../views/Services.astro';
+import Team from '../views/Team.astro';
+import { site, spec, pages, label, plainName, type PageEntry } from '../lib/site';
+
+export function getStaticPaths() {
+  return pages.filter(p => p.kind !== 'home').map(p => ({ params: { route: p.path.replace(/^\//, '') }, props: { page: p } }));
+}
+const { page } = Astro.props as { page: PageEntry };
+const k = page.kind;
+const first = (...xs: (string | undefined)[]) => xs.find(Boolean) ?? site.hero.image;
+const svc = k === 'service' ? site.servicePages?.find(s => s.slug === page.ref) : undefined;
+const gal = k === 'gallery' && page.ref ? page.ref.split(',').map(Number).map(n => site.gallery!.groups[n]).filter(Boolean) : [];
+const extra = k === 'page' || k === 'faq' ? site.extraPages?.find(x => x.id === page.ref) : undefined;
+const extraImgs = extra?.sections.flatMap(s => s.images) ?? [];
+const img = first(spec.pageImages[k === 'service' ? 'services' : k === 'page' || k === 'faq' ? 'about' : k],
+  svc?.images[0], gal[0]?.images[0], extraImgs[0]);
+const banner = k === 'service' ? first(svc?.images[0], spec.pageImages.services) : k === 'page' || k === 'faq' ? first(extra?.image, extraImgs[0], img) : gal.length ? first(gal[0].images[0]) : img;
+const desc: Record<string, string | undefined> = {
+  about: site.aboutPage?.intro[0], services: site.serviceDetails?.intro[0] ?? site.services.items.map(s => s.title).join(', '),
+  service: svc?.paragraphs[0] ?? `${svc?.title} by ${plainName}`, process: site.process?.steps.map(s => s.title).join(', '),
+  gallery: `Photos of interiors by ${plainName}: ${(gal.length ? gal : site.gallery?.groups ?? []).map(g => g.title).join(', ')}.`,
+  clients: site.clients?.names.slice(0, 6).join(', '), team: site.team?.members.map(m => m.name).join(', '),
+  news: site.news?.items.map(i => i.title).slice(0, 4).join('. '), careers: site.careers?.sections[0]?.paragraphs[0],
+  products: site.products?.intro[0], blog: site.blog?.intro[0], contact: site.contact?.intro,
+  page: extra?.intro[0] ?? extra?.sections.find(s => s.paragraphs.length)?.paragraphs[0], faq: extra?.faq[0]?.q,
+};
+const parent = k === 'service' ? label('services', 'Services') : undefined;
+---
+<Base title={page.label} description={(desc[k] || site.business.description || page.label).slice(0, 160)}>
+  <PageHero title={k === 'service' ? svc?.title ?? page.label : page.label} image={banner} crumb={parent ? `${parent} / ${page.label}` : page.label} />
+  {k === 'about' && <About />}
+  {k === 'services' && <Services />}
+  {k === 'service' && <Service slug={page.ref!} />}
+  {k === 'process' && <Process />}
+  {k === 'gallery' && <Gallery ref={page.ref} />}
+  {k === 'clients' && <Clients />}
+  {k === 'team' && <Team />}
+  {k === 'news' && <News />}
+  {k === 'careers' && <Careers />}
+  {k === 'products' && <Products />}
+  {k === 'blog' && <Blog />}
+  {(k === 'page' || k === 'faq') && <Extra id={page.ref!} />}
+  {k === 'contact' && <Contact />}
+  {page.more && <Extra id={page.more} />}
+  {k !== 'contact' && <Consult />}
+</Base>

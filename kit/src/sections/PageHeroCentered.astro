@@ -1,0 +1,39 @@
+---
+// Page banner "centered": centred breadcrumb and title on the ground, then a wide rounded photo band below that
+// leans back in 3D and settles flat as the pointer moves over it.
+import Img from '../components/Img.astro';
+import Orn from '../components/Orn.astro';
+import { P } from '../lib/recipe';
+const { title, image, crumb } = Astro.props as { title: string; image: string; crumb?: string };
+---
+<section class="phc t-base" {...P('pageHero')}>
+  <Orn />
+  <div class="wrap">
+    <div class="phc__text">
+      <p class="ph__crumb intro"><a href="/">Home</a> <span aria-hidden="true">/</span> {crumb ?? title}</p>
+      <h1 class="intro">{title}</h1>
+      <span class="ph__rule intro" aria-hidden="true"></span>
+    </div>
+    <div class="phc__lean intro">
+      <div class="phc__band photo p-ratio" data-depth>
+        <div class="depth" data-depth-layer><Img id={image} eager sizes="(max-width: 1240px) 92vw, 1200px" alt="" /></div>
+      </div>
+    </div>
+  </div>
+</section>
+<style>
+  .ph__crumb { font: 500 .78rem/1 var(--font-body); letter-spacing: .24em; text-transform: uppercase; color: var(--muted); margin-bottom: 18px; }
+  .ph__crumb a { text-decoration: none; }
+  .ph__crumb a:hover { color: var(--accent-text); }
+  .ph__rule { display: block; width: 72px; height: 1px; background: var(--accent); margin: 26px auto 0; }
+  .phc { overflow-x: clip; padding-block: clamp(40px, 6vw, 80px) clamp(48px, 6vw, 88px); }
+  .phc__text .ph__crumb { margin-inline: auto; }
+  .phc__text { text-align: center; margin-bottom: clamp(28px, 4vw, 52px); }
+  .phc h1 { margin: 0 auto; max-width: 20ch; text-wrap: balance; }
+  .phc__lean { perspective: 1600px; }
+  .phc__band { margin-inline: auto; aspect-ratio: 21 / 7; max-height: 70svh; box-shadow: var(--shadow); transform: rotateX(6deg) scale(.97); transform-origin: 50% 0; transition: transform .9s cubic-bezier(.2,.7,.2,1); }
+  .phc__lean:hover .phc__band { transform: rotateX(0) scale(1); }
+  .phc__band :global(img) { position: absolute; inset: 0; }
+  @media (max-width: 800px) { .phc__band { aspect-ratio: 16 / 9; } }
+  @media (prefers-reduced-motion: reduce) { .phc__band { transition: none; } }
+</style>

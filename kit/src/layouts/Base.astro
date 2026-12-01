@@ -40,7 +40,7 @@ const hero = img(site.hero.image);
 const heroSet = [480, 960].filter(w => hero.w > w * 1.15).map(w => `${hero.src.replace(/\.webp$/, `-${w}.webp`)} ${w}w`).concat(`${hero.src} ${hero.w}w`).join(', ');
 ---
 <!doctype html>
-<html lang="en" data-motion={spec.motion} data-radius={spec.radius} data-mode={spec.mode} data-shape={spec.shape} data-cards={spec.cards}
+<html lang="en" data-motion={spec.motion} data-reveal-style={spec.params.motion?.reveal ?? 'rise'} data-pace={spec.params.motion?.pace ?? 'even'} data-radius={spec.radius} data-mode={spec.mode} data-shape={spec.shape} data-cards={spec.cards}
   data-buttons={spec.buttons} data-heads={spec.heads} data-eyebrow={spec.eyebrow} data-texture={spec.texture} data-logo={spec.logoTone} style={vars}>
 <head>
   <meta charset="utf-8" />

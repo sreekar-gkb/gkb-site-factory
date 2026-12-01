@@ -39,6 +39,143 @@
    "pageHero": "photo",
    "footer": "wordmark"
   },
+  "motion": "calm",
+  "params": {
+   "hero": {
+    "align": "start"
+   },
+   "about": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none"
+   },
+   "services": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "highlights": {
+    "orn": "none",
+    "align": "start"
+   },
+   "projects": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "stats": {
+    "align": "start"
+   },
+   "process": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "reviews": {
+    "orn": "none",
+    "align": "start"
+   },
+   "logos": {
+    "orn": "none",
+    "align": "start"
+   },
+   "cta": {
+    "orn": "none",
+    "align": "start"
+   },
+   "pageHero": {
+    "align": "start"
+   },
+   "footer": {
+    "orn": "none",
+    "align": "start"
+   },
+   "motion": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "editorial",
+    "params": {
+     "align": "start"
+    }
+   },
+   "about": {
+    "variant": "badge",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none"
+    }
+   },
+   "services": {
+    "variant": "cards",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "highlights": {
+    "variant": "icons",
+    "params": {
+     "orn": "none",
+     "align": "start"
+    }
+   },
+   "projects": {
+    "variant": "masonry",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "stats": {
+    "variant": "band",
+    "params": {
+     "align": "start"
+    }
+   },
+   "process": null,
+   "reviews": {
+    "variant": "spotlight",
+    "params": {
+     "orn": "none",
+     "align": "start"
+    }
+   },
+   "logos": null,
+   "cta": {
+    "variant": "accent",
+    "params": {
+     "orn": "none",
+     "align": "start"
+    }
+   },
+   "pageHero": {
+    "variant": "photo",
+    "params": {
+     "align": "start"
+    }
+   },
+   "footer": {
+    "variant": "wordmark",
+    "params": {
+     "orn": "none",
+     "align": "start"
+    }
+   },
+   "motion": {
+    "variant": "calm",
+    "params": {
+     "reveal": "rise",
+     "pace": "even"
+    }
+   }
+  },
   "built": "2026-11-30"
  },
  {
@@ -69,6 +206,154 @@
    "cta": "split",
    "pageHero": "split",
    "footer": "columns"
+  },
+  "motion": "editorial",
+  "params": {
+   "hero": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "about": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "services": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none"
+   },
+   "highlights": {
+    "orn": "none",
+    "align": "start"
+   },
+   "projects": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "stats": {
+    "orn": "none",
+    "align": "start"
+   },
+   "process": {
+    "orn": "none",
+    "align": "start"
+   },
+   "reviews": {
+    "orn": "none",
+    "plane": "flat"
+   },
+   "logos": {
+    "orn": "none"
+   },
+   "cta": {
+    "flip": "no",
+    "orn": "none"
+   },
+   "pageHero": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "footer": {
+    "orn": "none",
+    "align": "start"
+   },
+   "motion": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "split",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "about": {
+    "variant": "stack",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "services": {
+    "variant": "list",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none"
+    }
+   },
+   "highlights": {
+    "variant": "statement",
+    "params": {
+     "orn": "none",
+     "align": "start"
+    }
+   },
+   "projects": {
+    "variant": "mosaic",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "stats": null,
+   "process": {
+    "variant": "rail",
+    "params": {
+     "orn": "none",
+     "align": "start"
+    }
+   },
+   "reviews": null,
+   "logos": {
+    "variant": "marquee",
+    "params": {
+     "orn": "none"
+    }
+   },
+   "cta": {
+    "variant": "split",
+    "params": {
+     "flip": "no",
+     "orn": "none"
+    }
+   },
+   "pageHero": {
+    "variant": "split",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "footer": {
+    "variant": "columns",
+    "params": {
+     "orn": "none",
+     "align": "start"
+    }
+   },
+   "motion": {
+    "variant": "editorial",
+    "params": {
+     "reveal": "rise",
+     "pace": "even"
+    }
+   }
   },
   "built": "2026-11-30"
  },
@@ -101,6 +386,145 @@
    "pageHero": "type",
    "footer": "columns"
   },
+  "motion": "calm",
+  "params": {
+   "hero": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "about": {
+    "orn": "none",
+    "plane": "flat"
+   },
+   "services": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "highlights": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "projects": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "stats": {
+    "orn": "none",
+    "align": "start"
+   },
+   "process": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "reviews": {
+    "orn": "none",
+    "align": "start"
+   },
+   "logos": {
+    "orn": "none",
+    "align": "start"
+   },
+   "cta": {
+    "orn": "none",
+    "align": "start"
+   },
+   "pageHero": {
+    "orn": "none",
+    "align": "start"
+   },
+   "footer": {
+    "orn": "none",
+    "align": "start"
+   },
+   "motion": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "arch",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "about": {
+    "variant": "statement",
+    "params": {
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "services": {
+    "variant": "bento",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "highlights": {
+    "variant": "cards",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "projects": {
+    "variant": "rail",
+    "params": {
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "stats": null,
+   "process": null,
+   "reviews": null,
+   "logos": {
+    "variant": "wall",
+    "params": {
+     "orn": "none",
+     "align": "start"
+    }
+   },
+   "cta": {
+    "variant": "band",
+    "params": {
+     "orn": "none",
+     "align": "start"
+    }
+   },
+   "pageHero": {
+    "variant": "type",
+    "params": {
+     "orn": "none",
+     "align": "start"
+    }
+   },
+   "footer": {
+    "variant": "columns",
+    "params": {
+     "orn": "none",
+     "align": "start"
+    }
+   },
+   "motion": {
+    "variant": "calm",
+    "params": {
+     "reveal": "rise",
+     "pace": "even"
+    }
+   }
+  },
   "built": "2026-11-30"
  },
  {
@@ -131,6 +555,150 @@
    "cta": "band",
    "pageHero": "split",
    "footer": "columns"
+  },
+  "motion": "calm",
+  "params": {
+   "hero": {
+    "align": "start"
+   },
+   "about": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none"
+   },
+   "services": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "highlights": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "projects": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "stats": {
+    "align": "start"
+   },
+   "process": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "reviews": {
+    "orn": "none",
+    "align": "start"
+   },
+   "logos": {
+    "orn": "none"
+   },
+   "cta": {
+    "orn": "none",
+    "align": "start"
+   },
+   "pageHero": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "footer": {
+    "orn": "none",
+    "align": "start"
+   },
+   "motion": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "fullbleed",
+    "params": {
+     "align": "start"
+    }
+   },
+   "about": {
+    "variant": "badge",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none"
+    }
+   },
+   "services": {
+    "variant": "cards",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "highlights": {
+    "variant": "cards",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "projects": null,
+   "stats": {
+    "variant": "band",
+    "params": {
+     "align": "start"
+    }
+   },
+   "process": {
+    "variant": "steps",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "reviews": {
+    "variant": "spotlight",
+    "params": {
+     "orn": "none",
+     "align": "start"
+    }
+   },
+   "logos": null,
+   "cta": {
+    "variant": "band",
+    "params": {
+     "orn": "none",
+     "align": "start"
+    }
+   },
+   "pageHero": {
+    "variant": "split",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "footer": {
+    "variant": "columns",
+    "params": {
+     "orn": "none",
+     "align": "start"
+    }
+   },
+   "motion": {
+    "variant": "calm",
+    "params": {
+     "reveal": "rise",
+     "pace": "even"
+    }
+   }
   },
   "built": "2026-12-01"
  }

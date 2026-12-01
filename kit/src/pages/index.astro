@@ -3,67 +3,80 @@
 // Order follows a typical interior studio's own home page: hero -> clients strip -> about -> services ->
 // highlights -> projects -> numbers -> process -> reviews -> video -> logos -> call to action.
 // Section tones alternate (t-alt, t-base, ...) so the page has a rhythm of light and dark bands in either mode.
+// Content whose page their site does NOT have (e.g. an about text that only lives on their home page) is shown here,
+// after the recipe sections, with the same templates as the inner pages (src/views/, embedded): nothing is dropped.
 import Base from '../layouts/Base.astro';
 import Video from '../components/Video.astro';
 import Consult from '../components/Consult.astro';
-import HeroFullbleed from '../sections/HeroFullbleed.astro';
-import HeroSplit from '../sections/HeroSplit.astro';
-import HeroEditorial from '../sections/HeroEditorial.astro';
-import HeroArch from '../sections/HeroArch.astro';
-import HeroMosaic from '../sections/HeroMosaic.astro';
-import AboutBadge from '../sections/AboutBadge.astro';
-import AboutStack from '../sections/AboutStack.astro';
-import AboutStatement from '../sections/AboutStatement.astro';
-import ServicesCards from '../sections/ServicesCards.astro';
-import ServicesList from '../sections/ServicesList.astro';
-import ServicesRail from '../sections/ServicesRail.astro';
-import ServicesBento from '../sections/ServicesBento.astro';
-import HighlightsIcons from '../sections/HighlightsIcons.astro';
-import HighlightsCards from '../sections/HighlightsCards.astro';
-import HighlightsStatement from '../sections/HighlightsStatement.astro';
-import ProjectsGrid from '../sections/ProjectsGrid.astro';
-import ProjectsMosaic from '../sections/ProjectsMosaic.astro';
-import ProjectsMasonry from '../sections/ProjectsMasonry.astro';
-import ProjectsRail from '../sections/ProjectsRail.astro';
-import StatsBand from '../sections/StatsBand.astro';
-import StatsInline from '../sections/StatsInline.astro';
-import ProcessRail from '../sections/ProcessRail.astro';
-import ProcessSteps from '../sections/ProcessSteps.astro';
-import ReviewsCarousel from '../sections/ReviewsCarousel.astro';
-import ReviewsSpotlight from '../sections/ReviewsSpotlight.astro';
-import LogosWall from '../sections/LogosWall.astro';
-import LogosMarquee from '../sections/LogosMarquee.astro';
-import { site } from '../lib/site';
-import { recipe as r, overlayHero } from '../lib/recipe';
+import About from '../views/About.astro';
+import Blog from '../views/Blog.astro';
+import Careers from '../views/Careers.astro';
+import Clients from '../views/Clients.astro';
+import Contact from '../views/Contact.astro';
+import Gallery from '../views/Gallery.astro';
+import News from '../views/News.astro';
+import Process from '../views/Process.astro';
+import Products from '../views/Products.astro';
+import Service from '../views/Service.astro';
+import Services from '../views/Services.astro';
+import Team from '../views/Team.astro';
+import { site, hasPage, route } from '../lib/site';
+import { recipe as r, overlayHero, CATALOG, count } from '../lib/recipe';
 
-const HERO = { fullbleed: HeroFullbleed, split: HeroSplit, editorial: HeroEditorial, arch: HeroArch, mosaic: HeroMosaic }[r.hero];
-const ABOUT = { badge: AboutBadge, stack: AboutStack, statement: AboutStatement }[r.about];
-// Rails and bento need at least 4 items to look intentional; with fewer, the cards / grid variant is used.
-const nSvc = site.services.items.length, nPrj = site.featured?.images.length ?? 0;
-const SERVICES = { cards: ServicesCards, list: ServicesList, rail: ServicesRail, bento: ServicesBento }[(r.services === 'rail' || r.services === 'bento') && nSvc < 4 ? 'cards' : r.services];
-const HIGHLIGHTS = { icons: HighlightsIcons, cards: HighlightsCards, statement: HighlightsStatement }[r.highlights];
-const PROJECTS = { grid: ProjectsGrid, mosaic: ProjectsMosaic, masonry: ProjectsMasonry, rail: ProjectsRail }[(r.projects === 'rail' || r.projects === 'masonry') && nPrj < 4 ? 'grid' : r.projects];
-const PROCESS = { rail: ProcessRail, steps: ProcessSteps }[r.process];
-const REVIEWS = { carousel: ReviewsCarousel, spotlight: ReviewsSpotlight }[r.reviews];
+// Every variant file, by name: src/sections/<Slot><Variant>.astro (variants are listed in src/design/catalog.json).
+const mods = import.meta.glob('../sections/*.astro', { eager: true }) as Record<string, { default: any }>;
+const cap = (s: string) => s[0].toUpperCase() + s.slice(1);
+const pick = (slot: string) => {
+  const m = mods[`../sections/${cap(slot)}${cap(r[slot])}.astro`];
+  if (!m) throw new Error(`recipe.${slot} = "${r[slot]}" has no src/sections/${cap(slot)}${cap(r[slot])}.astro`);
+  return m.default;
+};
+const HERO = pick('hero'), ABOUT = pick('about'), SERVICES = pick('services'), HIGHLIGHTS = pick('highlights');
+const PROJECTS = pick('projects'), STATS = pick('stats'), PROCESS = pick('process'), REVIEWS = pick('reviews');
+// The logos variant only when their client list suits it (recipe.ts already applied the catalog's fallbacks).
+const LOGOS = site.clients && count('logos', CATALOG.logos[r.logos].kind) >= CATALOG.logos[r.logos].min ? pick('logos') : null;
+const logoTop = LOGOS && CATALOG.logos[r.logos].place === 'top';
+// Name strips ("either" variants) show their client names when they have 4+, otherwise their logos.
 const c = site.clients;
-const marquee = r.logos === 'marquee' && c && (c.names.length >= 4 || c.logos.length >= 4);
-const wall = c && c.logos.length > 0 && !(marquee && c.names.length < 4);
+const showsNames = !!LOGOS && CATALOG.logos[r.logos].kind === 'either' && (c?.names.length ?? 0) >= 4;
+const showsLogos = !!LOGOS && !showsNames;
 // The split hero already shows the numbers; other heroes get a numbers section.
 const showStats = site.stats && r.hero !== 'split';
 // Alternate tones for sections in order of appearance.
 let k = 0; const tone = () => (k++ % 2 === 0 ? 't-alt' : 't-base');
+// Content of pages their site does not have (see the comment at the top).
+const svcLeft = (site.servicePages ?? []).filter(s => !route('service', s.slug));
+const left = {
+  about: !!site.aboutPage && !hasPage('about'), services: !!site.serviceDetails && !hasPage('services'),
+  process: !!site.process && !hasPage('process') && r.process === 'rail', // the rail shows step titles only
+  clients: !!c && !hasPage('clients') && ((c.names.length > 0 && !showsNames) || (c.logos.length > 0 && !showsLogos)), team: !!site.team && !hasPage('team'),
+  news: !!site.news && !hasPage('news'), products: !!site.products && !hasPage('products'), careers: !!site.careers && !hasPage('careers'),
+  gallery: !!site.gallery && !hasPage('gallery'), blog: !!site.blog && !hasPage('blog'), contact: !!site.contact && !hasPage('contact'),
+};
 ---
 <Base title="Home" overlayNav={overlayHero} preloadHero>
   <HERO />
-  {marquee && <LogosMarquee tone={c!.names.length >= 4 ? tone() : 't-light'} />}
+  {LOGOS && logoTop && <LOGOS tone={tone()} />}
   {site.intro && <ABOUT tone={tone()} />}
   <SERVICES tone={tone()} />
   {site.highlights && <HIGHLIGHTS tone={tone()} />}
   {site.featured && <PROJECTS tone={tone()} />}
-  {showStats && (r.stats === 'band' ? <StatsBand /> : <StatsInline tone={tone()} />)}
+  {showStats && <STATS tone={tone()} />}
   {site.process && <PROCESS tone={tone()} />}
   {site.testimonials && <REVIEWS tone={tone()} />}
   {site.video && <section class:list={['section--tight', tone()]}><div class="wrap" style="max-width:1040px"><Video /></div></section>}
-  {wall && <LogosWall />}
+  {left.about && <About embedded />}
+  {left.process && <Process />}
+  {svcLeft.map(s => <Service slug={s.slug} />)}
+  {left.products && <Products />}
+  {left.gallery && <Gallery />}
+  {left.team && <Team />}
+  {left.news && <News />}
+  {left.blog && <Blog />}
+  {left.careers && <Careers />}
+  {left.services && <Services />}
+  {left.clients && <Clients namesOnly={showsLogos} logosOnly={showsNames} />}
+  {LOGOS && !logoTop && <LOGOS tone="t-light" />}
+  {left.contact && <Contact />}
   <Consult />
 </Base>

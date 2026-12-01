@@ -1,0 +1,50 @@
+---
+// Services "accordion": one row per service; opening a row (native <details>, one open at a time) shows its photo,
+// their text and a link. The first row starts open. No JavaScript.
+import Img from '../components/Img.astro';
+import Icon from '../components/Icon.astro';
+import SectionHead from '../components/SectionHead.astro';
+import Orn from '../components/Orn.astro';
+import { site, serviceHref, label, links } from '../lib/site';
+import { P } from '../lib/recipe';
+const { tone = 't-base' } = Astro.props as { tone?: string };
+---
+<section class:list={['section', tone]} {...P('services')}>
+  <Orn />
+  <div class="wrap">
+    <SectionHead eyebrow={label('services', 'Services')} title={site.services.heading} link={links.services ? { href: links.services, text: label('allServices', 'All services') } : undefined} />
+    <div class="sa" data-reveal>
+      {site.services.items.map((s, k) => (
+        <details class="sa__row" name="services" open={k === 0}>
+          <summary class="p-text"><h3>{s.title}</h3><span class="sa__plus" aria-hidden="true"><Icon name="plus" size={22} /></span></summary>
+          <div class:list={['sa__body', 'p-flip', { 'sa__body--solo': !s.image }]}>
+            {s.image && <div class="photo shape sa__photo p-ratio"><Img id={s.image} sizes="(max-width: 800px) 100vw, 40vw" /></div>}
+            <div class="p-text">
+              {s.text && <p class="muted">{s.text}</p>}
+              <a class="link-arrow" href={serviceHref(s.title)}>{label('viewService', 'View service')} <Icon name="arrow" size={16} /></a>
+            </div>
+          </div>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>
+<style>
+  .sa { border-top: 1px solid var(--line); }
+  .sa__row { border-bottom: 1px solid var(--line); }
+  .sa__row summary { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 26px 4px; cursor: pointer; list-style: none; transition: color .3s; }
+  .sa__row summary::-webkit-details-marker { display: none; }
+  .sa__row summary h3 { margin: 0; font-size: clamp(1.3rem, 1.2vw + 1rem, 2rem); }
+  .sa__row summary:hover { color: var(--accent-text); }
+  .sa__plus { display: grid; place-items: center; flex: none; width: 46px; height: 46px; border: 1px solid var(--line); border-radius: 50%; color: var(--accent-text); transition: transform .4s cubic-bezier(.2,.7,.2,1), background-color .3s, color .3s; }
+  .sa__row[open] .sa__plus { transform: rotate(45deg); background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+  .sa__body { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(24px, 4vw, 64px); align-items: center; padding: 4px 4px 34px; animation: saIn .5s cubic-bezier(.2,.7,.2,1); }
+  .sa__body--solo { grid-template-columns: 1fr; }
+  .sa__photo { aspect-ratio: 16 / 10; }
+  .sa__photo :global(img) { width: 100%; height: 100%; object-fit: cover; }
+  .sa__body p { max-width: 52ch; }
+  :global([data-align="center"]) .sa__row summary { justify-content: center; position: relative; }
+  :global([data-align="center"]) .sa__plus { position: absolute; right: 4px; }
+  @keyframes saIn { from { opacity: 0; transform: translateY(10px); } }
+  @media (max-width: 800px) { .sa__body { grid-template-columns: 1fr; } }
+</style>

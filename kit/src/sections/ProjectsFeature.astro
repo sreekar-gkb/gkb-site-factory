@@ -1,0 +1,32 @@
+---
+// Projects "feature": one large project photo beside a grid of the rest, every one opening the lightbox.
+import PhotoLink from '../components/PhotoLink.astro';
+import SectionHead from '../components/SectionHead.astro';
+import Orn from '../components/Orn.astro';
+import { site, label, links } from '../lib/site';
+import { lastSpan, P } from '../lib/recipe';
+const { tone = 't-base' } = Astro.props as { tone?: string };
+const f = site.featured!;
+const [first, ...rest] = f.images;
+const cols = rest.length >= 6 ? 3 : 2;
+const span = lastSpan(rest.length, cols);
+---
+<section class:list={['section', tone]} {...P('projects')}>
+  <Orn />
+  <div class="wrap">
+    <SectionHead eyebrow={label('projects', 'Projects')} title={f.heading} link={links.gallery ? { href: links.gallery, text: label('galleryMore', 'View gallery') } : undefined} />
+    <div class="pf p-flip">
+      <PhotoLink id={first} group="featured" sizes="(max-width: 900px) 100vw, 50vw" class="pf__big p-ratio shape" />
+      <div class="pf__grid" data-reveal="stagger" style={`--cols:${cols}`}>
+        {rest.map((id, i) => <PhotoLink id={id} group="featured" sizes="(max-width: 700px) 50vw, 20vw" class="pf__i" style={i === rest.length - 1 ? `grid-column: span ${span}; aspect-ratio: auto; min-height: 0` : undefined} />)}
+      </div>
+    </div>
+  </div>
+</section>
+<style>
+  .pf { display: grid; grid-template-columns: 1.15fr 1fr; gap: clamp(14px, 2.4vw, 30px); align-items: stretch; }
+  .pf > :global(.pf__big) { min-height: 360px; align-self: stretch; }
+  .pf__grid { display: grid; grid-template-columns: repeat(var(--cols), 1fr); gap: clamp(10px, 1.6vw, 20px); align-content: start; }
+  .pf__grid > :global(.pf__i) { aspect-ratio: 1; }
+  @media (max-width: 900px) { .pf { grid-template-columns: 1fr; } .pf > :global(.pf__big) { min-height: 0; aspect-ratio: 4 / 3; } }
+</style>

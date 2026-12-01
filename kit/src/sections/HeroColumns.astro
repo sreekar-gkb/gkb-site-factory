@@ -1,0 +1,43 @@
+---
+// Hero "columns": headline, sub-line and buttons beside three tall photo columns that sit at different heights and
+// move at different speeds as you scroll; the first column (the hero photo) carries the depth layer. Needs 3 photos.
+import Img from '../components/Img.astro';
+import Orn from '../components/Orn.astro';
+import { site, tel, phone, links } from '../lib/site';
+import { photoPool, P } from '../lib/recipe';
+const { hero } = site;
+const [p2, p3] = photoPool([hero.image]);
+---
+<section class="hc t-base" {...P('hero')}>
+  <Orn />
+  <div class="wrap hc__grid p-flip">
+    <div class="hc__text">
+      <span class="eyebrow intro">{site.business.name}</span>
+      <h1 class:list={['intro', { 'hc__h--long': hero.heading.length > 44 }]}>{hero.heading}</h1>
+      {hero.sub && <p class="intro">{hero.sub}</p>}
+      <div class="btns intro">
+        {phone && <a class="btn" href={tel} data-magnetic>{hero.ctas[0] ?? 'Call Now'}</a>}
+        <a class="btn btn--ghost" href={links.contact} data-magnetic>{hero.ctas[1] ?? 'Contact us'}</a>
+      </div>
+    </div>
+    <div class="hc__cols intro">
+      <div class="hc__col" data-parallax="-0.1"><div class="hc__f photo shape p-ratio" data-depth><div class="depth" data-depth-layer><Img id={hero.image} eager sizes="(max-width: 900px) 30vw, 17vw" alt="" /></div></div></div>
+      <div class="hc__col hc__col--2" data-parallax="0.16"><div class="hc__f photo shape p-ratio"><Img id={p2} sizes="(max-width: 900px) 30vw, 17vw" alt="" /></div></div>
+      <div class="hc__col hc__col--3" data-parallax="-0.2"><div class="hc__f photo shape p-ratio"><Img id={p3} sizes="(max-width: 900px) 30vw, 17vw" alt="" /></div></div>
+    </div>
+  </div>
+</section>
+<style>
+  .hc { overflow-x: clip; }
+  .hc__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: clamp(32px, 5vw, 88px); align-items: center; min-height: min(calc(100svh - 130px), 880px); padding-block: clamp(48px, 6vw, 96px); }
+  .hc h1 { font-size: clamp(2.5rem, 3.6vw + 1rem, 4.9rem); line-height: 1.03; max-width: 13ch; }
+  .hc h1.hc__h--long { font-size: clamp(2.1rem, 2.3vw + 1rem, 3.6rem); max-width: 19ch; line-height: 1.1; }
+  .hc__text p { color: var(--muted); font-size: clamp(1rem, .4vw + .95rem, 1.2rem); max-width: 44ch; margin-bottom: 2em; }
+  .hc__cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(10px, 1.6vw, 24px); align-items: start; }
+  .hc__col--2 { margin-top: 14%; }
+  .hc__col--3 { margin-top: 4%; }
+  .hc__f { aspect-ratio: 2 / 4.2; max-height: 76svh; box-shadow: var(--shadow); }
+  .hc__f :global(img) { width: 100%; height: 100%; object-fit: cover; }
+  .hc__f .depth { position: absolute; inset: 0; }
+  @media (max-width: 900px) { .hc__grid { grid-template-columns: minmax(0, 1fr); min-height: 0; } .hc__f { aspect-ratio: 2 / 3.4; } }
+</style>

@@ -1,0 +1,44 @@
+---
+// About "columns": editorial. Their heading pinned on the left, their paragraphs flowing in newspaper columns
+// with a drop cap, and one wide photo band below.
+import Img from '../components/Img.astro';
+import Icon from '../components/Icon.astro';
+import Orn from '../components/Orn.astro';
+import { site, links } from '../lib/site';
+import { P } from '../lib/recipe';
+const { tone = 't-alt' } = Astro.props as { tone?: string };
+const i = site.intro!;
+---
+<section class:list={['section', tone]} id="intro" {...P('about')}>
+  <Orn />
+  <div class="wrap ac">
+    <div class="ac__head p-text">
+      <span class="eyebrow">{i.eyebrow}</span>
+      <h2 data-reveal="words">{i.heading}</h2>
+    </div>
+    <div class="ac__body">
+      <div class="ac__cols">{i.paragraphs.map((p, k) => <p class={k ? 'muted' : 'ac__first'} data-reveal>{p}</p>)}</div>
+      {i.link && links.about && <a class="link-arrow" href={links.about}>{i.link} <Icon name="arrow" size={16} /></a>}
+    </div>
+  </div>
+  <div class="wrap ac__band">
+    <div class="photo shape ac__photo p-ratio" data-reveal="clip"><Img id={i.image} sizes="(max-width: 900px) 100vw, 90vw" /></div>
+  </div>
+</section>
+<style>
+  .ac { display: grid; grid-template-columns: 4fr 8fr; gap: clamp(32px, 6vw, 96px); align-items: start; }
+  .ac__head { position: sticky; top: 150px; }
+  .ac__head h2 { margin: 0; }
+  .ac__cols { columns: 2 300px; column-gap: clamp(32px, 4vw, 64px); margin-bottom: 18px; }
+  .ac__cols p { break-inside: avoid-column; }
+  .ac__first { font-size: 1.08rem; }
+  .ac__first::first-letter { float: left; margin: .06em .12em 0 0; font: var(--display-weight) 3.6em/.8 var(--font-display); color: var(--accent-text); }
+  .ac__band { margin-top: clamp(44px, 6vw, 88px); }
+  .ac__photo { aspect-ratio: 21 / 9; }
+  .ac__photo :global(img) { width: 100%; height: 100%; object-fit: cover; }
+  :global([data-ratio="tall"]) .ac__photo { width: min(100%, 560px); margin-inline: auto; }
+  :global([data-ratio="square"]) .ac__photo { width: min(100%, 760px); margin-inline: auto; }
+  :global([data-align="center"]) .ac { grid-template-columns: 1fr; }
+  :global([data-align="center"]) .ac__head { position: static; }
+  @media (max-width: 900px) { .ac { grid-template-columns: 1fr; } .ac__head { position: static; } .ac__photo { aspect-ratio: 4 / 3; } }
+</style>

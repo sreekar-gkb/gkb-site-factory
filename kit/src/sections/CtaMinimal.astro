@@ -1,0 +1,39 @@
+---
+// Call to action "minimal": one huge call-to-action line that is itself the link (with a long arrow), their
+// phone, email and address set quietly beneath between hairlines. No photo, no box.
+import Icon from '../components/Icon.astro';
+import Orn from '../components/Orn.astro';
+import { site, tel, phone, email, wa, links } from '../lib/site';
+import { P } from '../lib/recipe';
+const heading = site.hero.ctas[1] ?? site.hero.ctas[0] ?? 'Get in touch';
+const b = site.business;
+---
+<section class="cm section t-base" {...P('cta')}>
+  <Orn />
+  <div class="wrap p-text">
+    <span class="eyebrow">{b.name}</span>
+    <h2 class="cm__line"><a href={links.contact} data-reveal="words"><span>{heading}</span> <Icon name="arrow" size={64} /></a></h2>
+    {site.contact?.intro && <p class="muted cm__intro">{site.contact.intro}</p>}
+    <ul class="cm__facts" data-reveal>
+      {phone && <li><span class="eyebrow">Call</span><a href={tel}>{phone}</a></li>}
+      {wa && <li><span class="eyebrow">WhatsApp</span><a href={wa} target="_blank" rel="noopener">{phone || 'Message us'}</a></li>}
+      {email && <li><span class="eyebrow">Write</span><a href={`mailto:${email}`}>{email}</a></li>}
+      {b.address && <li><span class="eyebrow">Visit</span><span>{b.address}</span></li>}
+    </ul>
+  </div>
+</section>
+<style>
+  .cm__line { font: var(--display-weight) clamp(2.8rem, 7vw + 1rem, 8rem)/.98 var(--font-display); letter-spacing: -0.03em; margin: .1em 0 .3em; }
+  .cm__line a { display: inline-flex; align-items: center; gap: .25em; text-decoration: none; transition: color .4s; }
+  .cm__line a:hover { color: var(--accent-text); }
+  .cm__line :global(svg) { flex: none; width: .7em; height: .7em; color: var(--accent-text); transition: transform .5s cubic-bezier(.2,.7,.2,1); }
+  .cm__line a:hover :global(svg) { transform: translateX(14px); }
+  .cm__intro { max-width: 52ch; margin: 0 0 8px; }
+  .cm__facts { list-style: none; margin: 48px 0 0; padding: 28px 0 0; border-top: 1px solid var(--line); display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 24px 40px; }
+  .cm__facts .eyebrow { display: flex; margin-bottom: 8px; }
+  .cm__facts a, .cm__facts span:not(.eyebrow) { font-size: 1.05rem; text-decoration: none; overflow-wrap: anywhere; }
+  .cm__facts a:hover { color: var(--accent-text); }
+  :global([data-align="center"]) .cm__line a { justify-content: center; }
+  :global([data-align="center"]) .cm__facts { text-align: center; }
+  @media (max-width: 700px) { .cm__line :global(svg) { display: none; } }
+</style>

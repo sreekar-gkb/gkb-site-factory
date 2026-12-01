@@ -1,0 +1,67 @@
+---
+// Footer "split": on one side their phone and email set large (the direct way in), with address, hours and
+// socials; on the other the links and services. Flip swaps the sides. Always dark.
+import { site, navLinks, tel, phone, email, serviceHref } from '../lib/site';
+import { footerAbout, footerServices as services } from '../lib/footer';
+import Icon from '../components/Icon.astro';
+import Orn from '../components/Orn.astro';
+import { P } from '../lib/recipe';
+const b = site.business;
+---
+<footer class="fs t-dark" {...P('footer')}>
+  <Orn />
+  <div class="wrap fs__grid p-flip">
+    <div class="fs__main">
+      <div class="ft__brand">
+        {site.logo ? <img src={site.logo} alt={b.name} width="72" height="72" loading="lazy" /> : <strong>{b.name}</strong>}
+        {footerAbout && <p class="muted">{footerAbout}</p>}
+      </div>
+      <h2 class="fs__h">Contact</h2>
+      {phone && <a class="fs__big" href={tel}>{phone}</a>}
+      {email && <a class="fs__big fs__big--mail" href={`mailto:${email}`}>{email}</a>}
+      <ul class="fs__facts">
+        {b.address && <li><Icon name="pin" size={18} /><span>{b.address}</span></li>}
+        {b.hours && <li><Icon name="clock" size={18} /><span>{b.hours}</span></li>}
+      </ul>
+      {Object.keys(b.socials).length > 0 && (
+        <ul class="fs__social">{Object.entries(b.socials).map(([k, u]) => <li><a href={u} rel="noopener" target="_blank" aria-label={k}><Icon name={k} size={18} /></a></li>)}</ul>
+      )}
+    </div>
+    <div class="fs__side">
+      <div>
+        <h2 class="fs__h">Links</h2>
+        <ul class="fs__list">{navLinks.map(l => <li><a href={l.href}>{l.label}</a></li>)}</ul>
+      </div>
+      <div>
+        <h2 class="fs__h">Services</h2>
+        <ul class="fs__list">{services.map(s => <li><a href={serviceHref(s)}>{s}</a></li>)}</ul>
+      </div>
+    </div>
+  </div>
+</footer>
+<style>
+  .fs { background: color-mix(in srgb, var(--bg) 70%, #000); padding-block: 84px 60px; border-top: 1px solid color-mix(in srgb, var(--accent) 22%, transparent); font-size: .92rem; overflow-x: clip; }
+  .fs__grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: clamp(40px, 7vw, 120px); }
+  .fs__main { display: grid; gap: 4px; align-content: start; }
+  .ft__brand { margin-bottom: 36px; }
+  .ft__brand img { height: 72px; width: auto; margin-bottom: 18px; }
+  .ft__brand strong { font: var(--display-weight) 1.5rem/1.2 var(--font-display); }
+  .ft__brand p { max-width: 46ch; margin: 12px 0 0; }
+  .fs__h { font: 500 .8rem/1 var(--font-body); letter-spacing: .22em; text-transform: uppercase; color: var(--accent-text); margin: 0 0 18px; }
+  .fs__big { font: var(--display-weight) clamp(1.8rem, 2.6vw + .8rem, 3.4rem)/1.15 var(--font-display); letter-spacing: -.01em; text-decoration: none; overflow-wrap: anywhere; transition: color .3s; }
+  .fs__big--mail { font-size: clamp(1.15rem, 1.4vw + .7rem, 2rem); color: var(--muted); }
+  .fs__big:hover { color: var(--accent-text); }
+  .fs__facts, .fs__list, .fs__social { list-style: none; margin: 0; padding: 0; }
+  .fs__facts { margin-top: 22px; display: grid; gap: 12px; }
+  .fs__facts li { display: grid; grid-template-columns: 18px 1fr; gap: 12px; color: var(--muted); }
+  .fs__facts :global(svg) { color: var(--accent-text); margin-top: 4px; }
+  .fs__social { display: flex; gap: 10px; margin-top: 24px; }
+  .fs__social a { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent); border-radius: 999px; color: var(--accent-text); transition: background-color .3s, color .3s; }
+  .fs__social a:hover { background: var(--accent); color: var(--accent-ink); }
+  .fs__side { display: grid; grid-template-columns: 1fr 1.2fr; gap: 32px; align-content: start; padding-top: 6px; }
+  .fs__list { display: grid; gap: 10px; }
+  .fs__list a { text-decoration: none; color: var(--muted); transition: color .3s, padding .3s; }
+  .fs__list a:hover { color: var(--accent-text); padding-left: 6px; }
+  @media (max-width: 900px) { .fs__grid { grid-template-columns: 1fr; } }
+  @media (max-width: 480px) { .fs__side { grid-template-columns: 1fr; } }
+</style>

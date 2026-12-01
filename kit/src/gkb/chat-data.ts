@@ -1,7 +1,7 @@
 // Answers for the GKB demo chat assistant, built at build time ONLY from the business's own published
 // content (src/content/site.json). It never invents prices, timelines or availability. Served as
 // /gkb-chat.json and fetched the first time someone opens the chat (src/gkb/chat.ts).
-import { site, navLinks, serviceHref, label, plainName } from '../lib/site';
+import { site, serviceHref, label, plainName, route } from '../lib/site';
 import { GKB } from './index';
 
 export interface Link { text: string; href: string }
@@ -16,14 +16,15 @@ const contactLine = [
   b.emails.length ? `email ${b.emails[0]}` : '',
 ].filter(Boolean).join(', ');
 const firstSentence = (s: string, n = 260) => { const m = s.match(/^.{40,}?[.!?](\s|$)/); const t = (m ? m[0] : s).trim(); return t.length > n ? t.slice(0, t.lastIndexOf(' ', n)) + '…' : t; };
-const has = (href: string) => navLinks.some(l => l.href === href || l.children?.some(c => c.href === href));
-const page = (href: string, text: string): Link[] => (has(href) ? [{ text, href }] : []);
+// A link only to a page their site has (src/lib/site.ts route), at its own path.
+type Kind = Parameters<typeof route>[0];
+const page = (kind: Kind, text: string): Link[] => { const href = route(kind); return href ? [{ text, href }] : []; };
 // Words that identify a service in a question ("ceiling", "blinds", "kitchen"); generic words are dropped.
 const STOP = new Set(['and', 'the', 'for', 'with', 'works', 'work', 'services', 'service', 'design', 'designs', 'interior', 'interiors', 'false', 'systems', 'system', 'ward']);
 const keysOf = (t: string) => t.toLowerCase().split(/[^a-z]+/).filter(w => w.length > 3 && !STOP.has(w));
 
 const CHIPS = ['What do you do?', 'See projects', 'Where are you?', 'Phone number'];
-const contact: Link[] = page('/contact', label('contact', 'Contact'));
+const contact: Link[] = page('contact', label('contact', 'Contact'));
 
 const intents: Intent[] = [
   { keys: ['call me', 'callback', 'call back', 'book', 'appointment', 'consult', 'site visit', 'meet', 'contact me', 'quote me'],
@@ -43,7 +44,7 @@ const intents: Intent[] = [
     chips: ['Where are you?', 'Phone number'] },
   { keys: ['what do you do', 'services', 'service', 'offer', 'speciali', 'provide', 'do you do'],
     reply: `${name} offers ${site.services.items.length} services: ${site.services.items.map(s => s.title).join(', ')}.`,
-    links: page('/services', `All ${label('services', 'services').toLowerCase()}`), chips: ['See projects', 'How do you work?'] },
+    links: page('services', `All ${label('services', 'services').toLowerCase()}`), chips: ['See projects', 'How do you work?'] },
   // One intent per service, answered from that service's own page when it has one.
   ...site.services.items.map(s => {
     const p = site.servicePages?.find(x => x.title === s.title);
@@ -56,20 +57,20 @@ const intents: Intent[] = [
   { keys: ['project', 'portfolio', 'previous', 'example', 'gallery', 'photos', 'pictures', 'done before'],
     reply: site.gallery ? `The ${label('gallery', 'gallery').toLowerCase()} has ${site.gallery.groups.reduce((n, g) => n + g.images.length, 0)} photos of ${name}'s own work: ${site.gallery.groups.map(g => g.title).slice(0, 8).join(', ')}.`
       : `The photos on this site are ${name}'s own work.`,
-    links: page('/gallery', label('gallery', 'Gallery')), chips: ['What do you do?', 'Book a visit'] },
+    links: page('gallery', label('gallery', 'Gallery')), chips: ['What do you do?', 'Book a visit'] },
   ...(site.process ? [{ keys: ['process', 'how do you work', 'steps', 'procedure', 'stages', 'timeline'],
     reply: `${site.process.heading}: ${site.process.steps.map((s, i) => `${i + 1}. ${s.title}`).join(', ')}.`,
-    links: page('/process', label('process', 'Our Process')), chips: ['Book a visit', 'See projects'] }] : []),
+    links: page('process', label('process', 'Our Process')), chips: ['Book a visit', 'See projects'] }] : []),
   ...(site.clients ? [{ keys: ['client', 'clients', 'customers', 'worked with', 'companies', 'who have you'],
     reply: site.clients.names.length ? `${name} lists ${site.clients.names.length} clients, including ${site.clients.names.slice(0, 8).join(', ')}.`
       : `${name} shows ${site.clients.logos.length} client logos on its website.`,
-    links: page('/clients', label('clients', 'Clients')), chips: ['See projects', 'What do you do?'] }] : []),
+    links: page('clients', label('clients', 'Clients')), chips: ['See projects', 'What do you do?'] }] : []),
   ...(site.team ? [{ keys: ['team', 'founder', 'owner', 'architect', 'engineer', 'people', 'staff'],
     reply: site.team.members.map(m => `${m.name}${m.role ? ` (${m.role})` : ''}`).join(', ') + '.',
-    links: page('/team', label('team', 'Our Team')), chips: ['How long in business?', 'What do you do?'] }] : []),
+    links: page('team', label('team', 'Our Team')), chips: ['How long in business?', 'What do you do?'] }] : []),
   { keys: ['who are you', 'about', 'experience', 'years', 'company', 'since', 'how long', 'history'],
     reply: firstSentence(site.aboutPage?.intro[0] ?? site.intro?.paragraphs[0] ?? b.description, 320),
-    links: page('/about', label('about', 'About')), chips: ['What do you do?', 'See projects'] },
+    links: page('about', label('about', 'About')), chips: ['What do you do?', 'See projects'] },
   { keys: ['instagram', 'facebook', 'linkedin', 'youtube', 'social', 'follow'],
     reply: Object.keys(b.socials).length ? `Find ${name} on ${Object.keys(b.socials).map(k => k[0].toUpperCase() + k.slice(1)).join(', ')}. The links are at the bottom of every page.` : 'The website does not list social media accounts.',
     chips: ['See projects'] },

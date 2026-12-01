@@ -1,0 +1,33 @@
+---
+// Every client the business lists on its own site, as published, plus their client logos.
+import Img from '../components/Img.astro';
+import { site, label } from '../lib/site';
+// namesOnly / logosOnly: on the home page, when a logo strip there already shows the other half.
+const { namesOnly = false, logosOnly = false } = Astro.props as { namesOnly?: boolean; logosOnly?: boolean };
+const c = site.clients!;
+---
+  {c.logos.length > 0 && !namesOnly && (
+    <section class="section--tight t-light">
+      <ul class="wrap cl__logos" data-reveal="stagger">{c.logos.map(id => <li><Img id={id} sizes="200px" /></li>)}</ul>
+    </section>
+  )}
+  {c.names.length > 0 && !logosOnly && <section class="section">
+    <div class="wrap">
+      <div class="head head--split">
+        <div><span class="eyebrow">{c.names.length} {label('clients', 'Clients').toLowerCase()}</span><h2 data-reveal>{c.heading}</h2></div>
+        {c.intro && <p class="muted">{c.intro}</p>}
+      </div>
+      <ol class="cl__list" data-reveal="stagger">
+        {c.names.map(n => <li><span aria-hidden="true"></span>{n}</li>)}
+      </ol>
+    </div>
+  </section>}
+<style>
+  .cl__logos { list-style: none; margin-block: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: clamp(28px, 5vw, 72px); }
+  .cl__logos :global(img) { height: 64px; width: auto; max-width: 180px; object-fit: contain; }
+  .cl__list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 0 32px; }
+  .cl__list li { display: grid; grid-template-columns: 26px 1fr; gap: 10px; align-items: baseline; padding: 16px 0; border-bottom: 1px solid color-mix(in srgb, var(--ink) 12%, transparent);
+    font: 500 1rem/1.4 var(--font-display); transition: color .3s, padding .3s; }
+  .cl__list li span { width: 14px; height: 1px; background: var(--accent-text); align-self: center; }
+  .cl__list li:hover { color: var(--accent-text); padding-left: 6px; }
+</style>

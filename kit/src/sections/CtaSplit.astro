@@ -3,13 +3,17 @@
 // with phone, email, address and buttons on the other.
 import Img from '../components/Img.astro';
 import Icon from '../components/Icon.astro';
-import { site, tel, phone, email } from '../lib/site';
+import Orn from '../components/Orn.astro';
+import { P } from '../lib/recipe';
+import { site, tel, phone, email, links } from '../lib/site';
 import { photoPool } from '../lib/recipe';
 const heading = site.hero.ctas[1] ?? site.hero.ctas[0] ?? 'Get in touch';
 const photo = photoPool([site.hero.image]).at(-1) ?? site.hero.image;
 const b = site.business;
 ---
-<section class="cx t-alt">
+<section class="t-alt" {...P('cta')}>
+  <Orn />
+  <div class="cx p-flip">
   <div class="cx__media" data-reveal="clip"><Img id={photo} sizes="(max-width: 900px) 100vw, 50vw" alt="" /></div>
   <div class="cx__text">
     <span class="eyebrow">{b.name}</span>
@@ -22,8 +26,9 @@ const b = site.business;
     </ul>
     <div class="btns">
       {phone && <a class="btn" href={tel} data-magnetic>{site.hero.ctas[0] ?? 'Call Now'}</a>}
-      <a class="btn btn--ghost" href="/contact">Enquiry form</a>
+      <a class="btn btn--ghost" href={links.contact}>Enquiry form</a>
     </div>
+  </div>
   </div>
 </section>
 <style>

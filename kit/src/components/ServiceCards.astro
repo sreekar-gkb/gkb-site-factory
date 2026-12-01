@@ -6,9 +6,9 @@ import { site, serviceHref } from '../lib/site';
 ---
 <div class="sc" data-reveal="stagger">
   {site.services.items.map((s, i) => (
-    <a class="sc__card" href={serviceHref(s.title)}>
+    <a class="sc__card p-plane" href={serviceHref(s.title)}>
       {s.image && <div class="sc__img"><Img id={s.image} sizes="(max-width: 860px) 100vw, 33vw" /></div>}
-      <div class="sc__body">
+      <div class="sc__body p-text">
         {s.icon && <span class="sc__icon"><Icon name={s.icon} size={30} /></span>}
         <h3>{s.title}</h3>
         {s.text && <p>{s.text}</p>}
@@ -31,5 +31,7 @@ import { site, serviceHref } from '../lib/site';
   .sc__card:hover .sc__img :global(img), .sc__card:focus-visible .sc__img :global(img) { transform: scale(1.07); }
   .sc__card:hover .sc__body, .sc__card:focus-visible .sc__body { transform: none; }
   .sc__card:hover .sc__more, .sc__card:focus-visible .sc__more { opacity: 1; }
+  :global([data-align="center"]) .sc__icon { margin-inline: auto; }
+  :global([data-plane="layered"]) .sc { gap: 28px; }
   @media (hover: none) { .sc__body { transform: none; } .sc__more { opacity: 1; } .sc__card { min-height: 480px; } }
 </style>

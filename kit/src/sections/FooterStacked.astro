@@ -1,0 +1,64 @@
+---
+// Footer "stacked": brand, links, services and contact as ruled rows, each with its small label in a narrow
+// left column (structured). align=center sets the label above and centres each row. Always dark.
+import { site, navLinks, tel, phone, email, serviceHref } from '../lib/site';
+import { footerAbout, footerServices as services } from '../lib/footer';
+import Icon from '../components/Icon.astro';
+import Orn from '../components/Orn.astro';
+import { P } from '../lib/recipe';
+const b = site.business;
+---
+<footer class="fk t-dark" {...P('footer')}>
+  <Orn />
+  <div class="wrap p-text">
+    <div class="fk__row">
+      <div class="ft__brand">
+        {site.logo ? <img src={site.logo} alt={b.name} width="72" height="72" loading="lazy" /> : <strong>{b.name}</strong>}
+      </div>
+      <div>
+        {footerAbout && <p class="muted fk__about">{footerAbout}</p>}
+        {Object.keys(b.socials).length > 0 && (
+          <ul class="fk__social">{Object.entries(b.socials).map(([k, u]) => <li><a href={u} rel="noopener" target="_blank" aria-label={k}><Icon name={k} size={18} /></a></li>)}</ul>
+        )}
+      </div>
+    </div>
+    <div class="fk__row">
+      <h2 class="fk__h">Links</h2>
+      <ul class="fk__inline">{navLinks.map(l => <li><a href={l.href}>{l.label}</a></li>)}</ul>
+    </div>
+    <div class="fk__row">
+      <h2 class="fk__h">Services</h2>
+      <ul class="fk__inline">{services.map(s => <li><a href={serviceHref(s)}>{s}</a></li>)}</ul>
+    </div>
+    <div class="fk__row">
+      <h2 class="fk__h">Contact</h2>
+      <ul class="fk__inline fk__facts">
+        {b.address && <li><Icon name="pin" size={18} /><span>{b.address}</span></li>}
+        {phone && <li><Icon name="phone" size={18} /><a href={tel}>{phone}</a></li>}
+        {email && <li><Icon name="mail" size={18} /><a href={`mailto:${email}`}>{email}</a></li>}
+        {b.hours && <li><Icon name="clock" size={18} /><span>{b.hours}</span></li>}
+      </ul>
+    </div>
+  </div>
+</footer>
+<style>
+  .fk { background: color-mix(in srgb, var(--bg) 70%, #000); padding-block: 56px 48px; border-top: 1px solid color-mix(in srgb, var(--accent) 22%, transparent); font-size: .92rem; overflow-x: clip; }
+  .fk__row { display: grid; grid-template-columns: 180px 1fr; gap: 24px 48px; padding-block: 28px; border-bottom: 1px solid var(--line); align-items: start; text-align: left; }
+  .fk__row:first-child { padding-top: 0; }
+  .fk__row:last-child { border-bottom: 0; padding-bottom: 0; }
+  .ft__brand img { height: 64px; width: auto; display: block; }
+  .ft__brand strong { font: var(--display-weight) 1.4rem/1.2 var(--font-display); }
+  .fk__about { max-width: 64ch; margin: 0; }
+  .fk__h { font: 500 .8rem/1.4 var(--font-body); letter-spacing: .22em; text-transform: uppercase; color: var(--accent-text); margin: 0; }
+  .fk__inline, .fk__social { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px 32px; }
+  .fk__inline a { text-decoration: none; color: var(--muted); transition: color .3s; overflow-wrap: anywhere; }
+  .fk__inline a:hover { color: var(--accent-text); }
+  .fk__facts li { display: flex; gap: 10px; align-items: flex-start; color: var(--muted); }
+  .fk__facts :global(svg) { color: var(--accent-text); margin-top: 3px; flex: none; }
+  .fk__social { gap: 10px; margin-top: 18px; }
+  .fk__social a { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent); border-radius: 999px; color: var(--accent-text); transition: background-color .3s, color .3s; }
+  .fk__social a:hover { background: var(--accent); color: var(--accent-ink); }
+  :global([data-align="center"]) .fk__row { grid-template-columns: 1fr; justify-items: center; text-align: center; }
+  :global([data-align="center"]) .fk__inline, :global([data-align="center"]) .fk__social { justify-content: center; }
+  @media (max-width: 700px) { .fk__row { grid-template-columns: 1fr; gap: 14px; } }
+</style>

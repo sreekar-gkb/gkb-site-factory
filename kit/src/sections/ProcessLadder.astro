@@ -1,0 +1,32 @@
+---
+// Process "ladder": their steps set as a staircase, each card one tread further in than the one above;
+// flip mirrors the staircase so it climbs from the right.
+import Orn from '../components/Orn.astro';
+import SectionHead from '../components/SectionHead.astro';
+import { site, label, links } from '../lib/site';
+import { P, params } from '../lib/recipe';
+const { tone = 't-alt' } = Astro.props as { tone?: string };
+const p = site.process!;
+const flip = params('process').flip === 'yes';
+---
+<section class:list={['section', tone]} {...P('process')}>
+  <Orn />
+  <div class="wrap">
+    <SectionHead eyebrow={label('process', 'Our Process')} title={p.heading} intro={p.intro || undefined} link={links.process ? { href: links.process, text: label('processMore', 'How we work') } : undefined} />
+    <ol class:list={['pl', { 'pl--r': flip }]} style={`--m:${p.steps.length - 1}`}>
+      {p.steps.map((s, i) => (
+        <li class="card pl__step" data-reveal style={`--i:${i}`}>
+          <h3>{s.title}</h3><p class="muted">{s.text}</p>
+        </li>
+      ))}
+    </ol>
+  </div>
+</section>
+<style>
+  .pl { list-style: none; margin: 0; padding: 0; display: grid; gap: 18px; --w: min(520px, 100%); overflow-x: clip; padding-right: 16px; }
+  .pl__step { width: var(--w); padding: 24px 30px; border-left: 2px solid var(--accent-text); margin-left: calc(var(--i) * ((100% - var(--w)) / max(var(--m), 1))); }
+  .pl--r .pl__step { margin-left: auto; margin-right: calc(var(--i) * ((100% - var(--w)) / max(var(--m), 1))); border-left: 0; border-right: 2px solid var(--accent-text); }
+  .pl__step h3 { font-size: 1.15rem; margin-bottom: .3em; }
+  .pl__step p { margin: 0; font-size: .95rem; }
+  @media (max-width: 700px) { .pl { --w: calc(100% - var(--m) * 8px); } .pl__step { margin-left: calc(var(--i) * 8px); padding: 20px 22px; } .pl--r .pl__step { margin-left: 0; margin-right: calc(var(--i) * 8px); } }
+</style>

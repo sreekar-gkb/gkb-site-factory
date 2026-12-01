@@ -4,7 +4,9 @@
 import Img from '../components/Img.astro';
 import Icon from '../components/Icon.astro';
 import SectionHead from '../components/SectionHead.astro';
-import { site, serviceHref, label } from '../lib/site';
+import Orn from '../components/Orn.astro';
+import { P } from '../lib/recipe';
+import { site, serviceHref, label, links } from '../lib/site';
 const { tone = 't-base' } = Astro.props as { tone?: string };
 const items = site.services.items;
 // The last tile stretches to fill its row, so no row ends with an empty cell (4 across; 2 on phones).
@@ -12,13 +14,14 @@ const cells = items.length + (items.length > 1 ? 4 : 3);
 const lastDesk = items.length > 2 ? 1 + ((4 - (cells % 4)) % 4) : 1;
 const lastPhone = items.length > 2 && (items.length % 2 === 1) ? 2 : 1;
 ---
-<section class:list={['section', tone]}>
+<section class:list={['section', tone]} {...P('services')}>
+  <Orn />
   <div class="wrap">
-    <SectionHead eyebrow={label('services', 'Services')} title={site.services.heading} link={{ href: '/services', text: label('allServices', 'All services') }} />
+    <SectionHead eyebrow={label('services', 'Services')} title={site.services.heading} link={links.services ? { href: links.services, text: label('allServices', 'All services') } : undefined} />
     <ul class="bt" data-reveal="stagger" style={`--n:${items.length}`}>
       {items.map((s, i) => (
         <li class:list={['bt__i', `bt__i--${i}`, { 'bt__i--last': i === items.length - 1 && i > 1 }]} style={i === items.length - 1 && i > 1 ? `--span:${lastDesk};--spanm:${lastPhone}` : undefined}>
-          <a class="bt__tile" href={serviceHref(s.title)} data-tilt>
+          <a class="bt__tile p-plane" href={serviceHref(s.title)} data-tilt>
             {s.image ? <span class="bt__img"><Img id={s.image} sizes={i === 0 ? '(max-width: 700px) 100vw, 50vw' : '(max-width: 700px) 50vw, 25vw'} alt="" /></span>
               : <span class="bt__icon"><Icon name={s.icon ?? 'sofa'} size={44} /></span>}
             <span class="bt__label"><strong>{s.title}</strong></span>
@@ -44,5 +47,7 @@ const lastPhone = items.length > 2 && (items.length % 2 === 1) ? 2 : 1;
   .bt__tile:has(.bt__img) .num { color: #fff; opacity: .8; }
   .bt__label strong { font: var(--display-weight) clamp(1rem, .5vw + .9rem, 1.3rem)/1.25 var(--font-display); }
   .bt__i--0 .bt__label strong { font-size: clamp(1.4rem, 1vw + 1.1rem, 2rem); }
+  :global([data-align="center"]) .bt__label { text-align: center; }
+  :global([data-plane="layered"]) .bt { gap: 24px; }
   @media (max-width: 700px) { .bt { grid-template-columns: 1fr 1fr; grid-auto-rows: 160px; } .bt__i--0 { grid-row: span 2; } .bt__i--last { grid-column: span var(--spanm, 1); } }
 </style>

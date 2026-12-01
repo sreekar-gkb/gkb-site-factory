@@ -1,0 +1,35 @@
+---
+// Call to action "columns": their heading, then up to three cards: call, write, visit (each only if they have it),
+// every card with its own action; the enquiry card is always there.
+import Icon from '../components/Icon.astro';
+import Orn from '../components/Orn.astro';
+import { site, label, tel, phone, email, wa, links } from '../lib/site';
+import { P } from '../lib/recipe';
+const heading = site.hero.ctas[1] ?? site.hero.ctas[0] ?? 'Get in touch';
+const b = site.business;
+const map = b.address ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(b.address)}` : '';
+---
+<section class="co section t-alt" {...P('cta')}>
+  <Orn />
+  <div class="wrap">
+    <div class="head p-text">
+      <span class="eyebrow">{b.name}</span>
+      <h2 data-reveal="words">{heading}</h2>
+      {site.contact?.intro && <p class="muted">{site.contact.intro}</p>}
+    </div>
+    <div class="co__grid" data-reveal="stagger">
+      {phone && <div class="card co__c"><Icon name="phone" size={26} /><h3>Call</h3><p>{phone}</p><a class="btn" href={tel}>{site.hero.ctas[0] ?? 'Call Now'}</a></div>}
+      {(email || wa) && <div class="card co__c"><Icon name="mail" size={26} /><h3>Write</h3><p>{email || phone}</p>{email && <a class="btn btn--ghost" href={`mailto:${email}`}>Email us</a>}{wa && <a class="link-arrow" href={wa} target="_blank" rel="noopener">WhatsApp</a>}</div>}
+      {b.address && <div class="card co__c"><Icon name="pin" size={26} /><h3>Visit</h3><p>{b.address}</p><a class="btn btn--ghost" href={map} target="_blank" rel="noopener">Directions</a></div>}
+      <div class="card co__c co__c--form"><Icon name="arrow" size={26} /><h3>{label("contact", "Contact")}</h3><p aria-hidden="true"></p><a class="btn btn--ghost" href={links.contact}>Enquiry form</a></div>
+    </div>
+  </div>
+</section>
+<style>
+  .co__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: clamp(16px, 2vw, 28px); margin-top: clamp(32px, 4vw, 56px); padding: 0 14px 14px 0; }
+  .co__c { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; padding: clamp(24px, 2.6vw, 36px); }
+  .co__c :global(svg) { color: var(--accent-text); }
+  .co__c h3 { margin: 8px 0 0; font-size: 1.35rem; }
+  .co__c p { margin: 0 0 14px; color: var(--muted); overflow-wrap: anywhere; flex: 1; }
+  :global([data-align="center"]) .co__c { align-items: center; text-align: center; }
+</style>

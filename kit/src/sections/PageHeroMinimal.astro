@@ -1,0 +1,38 @@
+---
+// Page banner "minimal": only the title, very large, with a small round photo beside it and a fine rule beneath.
+// Quiet, typographic. Mirrors with flip; centres (photo above the title) with align.
+import Img from '../components/Img.astro';
+import Orn from '../components/Orn.astro';
+import { P } from '../lib/recipe';
+const { title, image, crumb } = Astro.props as { title: string; image: string; crumb?: string };
+---
+<section class="phn t-base" {...P('pageHero')}>
+  <Orn />
+  <div class="wrap">
+    <div class="phn__row p-flip">
+      <div class="p-text">
+        <p class="ph__crumb intro"><a href="/">Home</a> <span aria-hidden="true">/</span> {crumb ?? title}</p>
+        <h1 class="h-xl intro">{title}</h1>
+      </div>
+      <div class="phn__dot intro" data-depth><div class="depth" data-depth-layer><Img id={image} eager sizes="160px" alt="" /></div></div>
+    </div>
+    <span class="phn__rule" aria-hidden="true"></span>
+  </div>
+</section>
+<style>
+  .ph__crumb { font: 500 .78rem/1 var(--font-body); letter-spacing: .24em; text-transform: uppercase; color: var(--muted); margin-bottom: 18px; }
+  .ph__crumb a { text-decoration: none; }
+  .ph__crumb a:hover { color: var(--accent-text); }
+  .phn { overflow-x: clip; padding-block: clamp(48px, 7vw, 96px) clamp(36px, 5vw, 64px); }
+  .phn h1 { margin: 0; text-wrap: balance; }
+  .phn__row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: clamp(24px, 4vw, 64px); align-items: end; }
+  .phn__dot { position: relative; width: clamp(96px, 11vw, 168px); aspect-ratio: 1; border-radius: 50%; overflow: hidden; background: var(--raised); border: 1px solid var(--line); }
+  .phn__dot :global(img) { width: 100%; height: 100%; object-fit: cover; }
+  .phn__dot .depth { position: absolute; inset: 0; }
+  .phn__rule { display: block; height: 1px; background: var(--line); margin-top: clamp(28px, 4vw, 48px); position: relative; }
+  .phn__rule::after { content: ''; position: absolute; left: 0; top: -1px; width: 72px; height: 3px; background: var(--accent); }
+  .phn[data-align="center"] .phn__row { grid-template-columns: minmax(0, 1fr); justify-items: center; }
+  .phn[data-align="center"] .phn__dot { order: -1; }
+  .phn[data-align="center"] .phn__rule::after { left: calc(50% - 36px); }
+  @media (max-width: 600px) { .phn__row { grid-template-columns: minmax(0, 1fr); } .phn__dot { order: -1; width: 88px; } }
+</style>

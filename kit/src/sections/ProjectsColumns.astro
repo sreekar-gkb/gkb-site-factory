@@ -1,0 +1,33 @@
+---
+// Projects "columns": their photos dealt into three columns that drift at different speeds while you scroll
+// (data-parallax); the middle column sits lower. Lightbox on click.
+import PhotoLink from '../components/PhotoLink.astro';
+import SectionHead from '../components/SectionHead.astro';
+import Orn from '../components/Orn.astro';
+import { site, label, links } from '../lib/site';
+import { P } from '../lib/recipe';
+const { tone = 't-base' } = Astro.props as { tone?: string };
+const f = site.featured!;
+const cols = [0, 1, 2].map(c => f.images.filter((_, i) => i % 3 === c));
+const speed = ['0.08', '0.32', '0.18'];
+---
+<section class:list={['section', tone]} {...P('projects')}>
+  <Orn />
+  <div class="wrap">
+    <SectionHead eyebrow={label('projects', 'Projects')} title={f.heading} link={links.gallery ? { href: links.gallery, text: label('galleryMore', 'View gallery') } : undefined} />
+    <div class="pco p-flip">
+      {cols.map((ids, c) => (
+        <div class={`pco__col pco__col--${c}`} data-parallax={speed[c]}>
+          {ids.map((id, i) => <PhotoLink id={id} group="featured" sizes="(max-width: 700px) 33vw, 30vw" class="pco__i p-ratio" style={`--ar:${[4 / 5, 1, 3 / 4][(i + c) % 3]}`} />)}
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+<style>
+  .pco { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(8px, 2vw, 24px); align-items: start; padding-block: 40px; overflow-x: clip; }
+  .pco__col { display: grid; gap: clamp(8px, 2vw, 24px); }
+  .pco__col--1 { margin-top: clamp(40px, 8vw, 120px); }
+  .pco__col :global(.pco__i) { aspect-ratio: var(--ar, 4 / 5); }
+  @media (max-width: 700px) { .pco { padding-bottom: 60px; } }
+</style>

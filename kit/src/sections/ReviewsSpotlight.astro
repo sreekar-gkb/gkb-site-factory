@@ -2,11 +2,14 @@
 // Reviews "spotlight": one review at a time, set large like a pull-quote, sliding with arrows and dots
 // (same carousel behaviour as the three-across version, one per view).
 import Icon from '../components/Icon.astro';
+import Orn from '../components/Orn.astro';
 import { site } from '../lib/site';
+import { P } from '../lib/recipe';
 const { tone = 't-alt' } = Astro.props as { tone?: string };
 const t = site.testimonials!;
 ---
-<section class:list={['section', tone]}>
+<section class:list={['section', tone]} {...P('reviews')}>
+  <Orn />
   <div class="wrap rs" data-carousel>
     <div class="rs__top">
       <div><span class="eyebrow">{t.heading}</span>{t.intro && <p class="muted rs__intro">{t.intro}</p>}</div>
@@ -17,7 +20,7 @@ const t = site.testimonials!;
     </div>
     <ul class="rs__track" data-car-track tabindex="0" aria-label="Client reviews">
       {t.items.map(r => (
-        <li class="rs__item">
+        <li class="rs__item p-text">
           <span class="rs__mark" aria-hidden="true">&ldquo;</span>
           <blockquote>{r.quote}</blockquote>
           <p class="rs__who"><strong>{r.name}</strong>{r.role && <span class="muted"> · {r.role}</span>}</p>
@@ -39,6 +42,9 @@ const t = site.testimonials!;
   .rs__mark { display: block; height: 60px; color: var(--accent-text); font: 500 8rem/1 var(--font-display); }
   .rs blockquote { margin: 0 0 28px; max-width: 34ch; font: var(--display-weight) clamp(1.5rem, 1.6vw + 1rem, 2.6rem)/1.35 var(--font-display); }
   .rs__who { margin: 0; }
+  :global([data-align="center"]) .rs__top, :global([data-align="center"]) .rs__dots { justify-content: center; }
+  :global([data-align="center"]) .rs__top { flex-direction: column; }
+  :global([data-align="center"]) .rs blockquote { margin-inline: auto; }
   .rs__dots { display: flex; gap: 10px; margin-top: 30px; }
   .rs__dots :global(button) { width: 28px; height: 28px; border: 0; background: none; cursor: pointer; padding: 0; display: grid; place-items: center; }
   .rs__dots :global(button)::before { content: ''; width: 8px; height: 8px; border-radius: 999px; background: var(--line); transition: width .3s, background-color .3s; }

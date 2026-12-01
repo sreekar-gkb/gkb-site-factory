@@ -2,16 +2,19 @@
 // Logos "wall": their client / brand logos in a calm grid, greyed until hovered; their own heading.
 import Img from '../components/Img.astro';
 import Icon from '../components/Icon.astro';
-import { site, label } from '../lib/site';
+import Orn from '../components/Orn.astro';
+import { P } from '../lib/recipe';
+import { site, label, links } from '../lib/site';
 const { tone = 't-light' } = Astro.props as { tone?: string };
 const c = site.clients!;
 ---
 {c.logos.length > 0 && (
-  <section class:list={['section--tight', tone]}>
+  <section class:list={['section--tight', tone]} {...P('logos')}>
+    <Orn />
     <div class="wrap">
       <p class="eyebrow lw__h">{c.heading}</p>
       <ul class="lw" data-reveal="stagger">{c.logos.slice(0, 12).map(id => <li><Img id={id} sizes="200px" /></li>)}</ul>
-      {(c.names.length > 0) && <p class="lw__more"><a class="link-arrow" href="/clients">{label('clientsMore', 'All clients')} <Icon name="arrow" size={16} /></a></p>}
+      {c.names.length > 0 && links.clients && <p class="lw__more"><a class="link-arrow" href={links.clients}>{label('clientsMore', 'All clients')} <Icon name="arrow" size={16} /></a></p>}
     </div>
   </section>
 )}

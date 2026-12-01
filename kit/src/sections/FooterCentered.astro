@@ -1,0 +1,61 @@
+---
+// Footer "centered": logo (or name) and their about line on the centre axis, then links, services and contact
+// as centred rows (calm, residential). Always dark. plane lifts the contact row onto an offset plane.
+import { site, navLinks, tel, phone, email, serviceHref } from '../lib/site';
+import { footerAbout, footerServices as services } from '../lib/footer';
+import Icon from '../components/Icon.astro';
+import Orn from '../components/Orn.astro';
+import { P } from '../lib/recipe';
+const b = site.business;
+---
+<footer class="fc t-dark" {...P('footer')}>
+  <Orn />
+  <div class="wrap fc__in">
+    <div class="ft__brand fc__brand">
+      {site.logo ? <img src={site.logo} alt={b.name} width="72" height="72" loading="lazy" /> : <strong>{b.name}</strong>}
+      {footerAbout && <p class="muted">{footerAbout}</p>}
+    </div>
+    <nav aria-label="Footer">
+      <h2 class="fc__h">Links</h2>
+      <ul class="fc__row">{navLinks.map(l => <li><a href={l.href}>{l.label}</a></li>)}</ul>
+    </nav>
+    <div>
+      <h2 class="fc__h">Services</h2>
+      <ul class="fc__row fc__row--sm">{services.map(s => <li><a href={serviceHref(s)}>{s}</a></li>)}</ul>
+    </div>
+    <div class="fc__contact card p-plane">
+      <h2 class="fc__h">Contact</h2>
+      <ul class="fc__facts">
+        {b.address && <li><Icon name="pin" size={18} /><span>{b.address}</span></li>}
+        {phone && <li><Icon name="phone" size={18} /><a href={tel}>{phone}</a></li>}
+        {email && <li><Icon name="mail" size={18} /><a href={`mailto:${email}`}>{email}</a></li>}
+        {b.hours && <li><Icon name="clock" size={18} /><span>{b.hours}</span></li>}
+      </ul>
+      {Object.keys(b.socials).length > 0 && (
+        <ul class="fc__social">{Object.entries(b.socials).map(([k, u]) => <li><a href={u} rel="noopener" target="_blank" aria-label={k}><Icon name={k} size={18} /></a></li>)}</ul>
+      )}
+    </div>
+  </div>
+</footer>
+<style>
+  .fc { background: color-mix(in srgb, var(--bg) 70%, #000); padding-block: 80px 64px; border-top: 1px solid color-mix(in srgb, var(--accent) 22%, transparent); font-size: .92rem; text-align: center; overflow-x: clip; }
+  .fc__in { display: grid; gap: 40px; justify-items: center; }
+  .fc__brand { max-width: 56ch; }
+  .fc__brand img { height: 72px; width: auto; margin: 0 auto 18px; display: block; }
+  .fc__brand strong { font: var(--display-weight) 1.6rem/1.2 var(--font-display); display: block; margin-bottom: 12px; }
+  .fc__brand p { margin: 0; }
+  .fc__h { font: 500 .8rem/1 var(--font-body); letter-spacing: .22em; text-transform: uppercase; color: var(--accent-text); margin: 0 0 18px; }
+  .fc__row, .fc__facts, .fc__social { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; }
+  .fc__row { gap: 10px 32px; }
+  .fc__row--sm { gap: 8px 22px; font-size: .86rem; }
+  .fc__row a { text-decoration: none; color: var(--muted); transition: color .3s; }
+  .fc__row a:hover, .fc__facts a:hover { color: var(--accent-text); }
+  .fc__contact { padding: clamp(24px, 3vw, 36px) clamp(22px, 4vw, 56px); border: 1px solid var(--line); background: var(--surface); max-width: 100%; }
+  .fc__facts { gap: 12px 36px; }
+  .fc__facts li { display: flex; align-items: center; gap: 10px; color: var(--muted); text-align: left; }
+  .fc__facts :global(svg) { color: var(--accent-text); flex: none; }
+  .fc__facts a { text-decoration: none; overflow-wrap: anywhere; }
+  .fc__social { gap: 10px; margin-top: 22px; }
+  .fc__social a { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent); border-radius: 999px; color: var(--accent-text); transition: background-color .3s, color .3s; }
+  .fc__social a:hover { background: var(--accent); color: var(--accent-ink); }
+</style>

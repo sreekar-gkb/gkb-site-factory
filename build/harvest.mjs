@@ -138,6 +138,26 @@ function extract() {
   const footer = footEl ? walk(footEl, false) : [];
   const headerEl = document.querySelector('header, [role="banner"]') || document.body;
   const logoEl = [...headerEl.querySelectorAll('img')].find(i => /logo/i.test(i.src + i.alt + i.className + (i.parentElement?.className || ''))) || headerEl.querySelector('img');
+  // The main menu as the visitor sees it: the header/nav block with the most links, top-level items in order,
+  // sub-menu links (nested lists) as children. Hidden dropdowns count (they open on hover).
+  const menu = (() => {
+    const boxes = [...document.querySelectorAll('header nav, nav, header, [role="navigation"]')].filter(b => b.querySelectorAll('a[href]').length >= 3);
+    // Older sites build the menu from plain lists: the list near the top of the page with the most links.
+    if (!boxes.length) boxes.push(...[...document.querySelectorAll('ul')].filter(u => u.getBoundingClientRect().top + scrollY < 400 && [...u.children].filter(li => li.querySelector('a[href]')).length >= 3 && !u.parentElement.closest('ul')));
+    const box = boxes.sort((a, b) => b.querySelectorAll('a[href]').length - a.querySelectorAll('a[href]').length)[0];
+    if (!box) return [];
+    const item = a => ({ href: abs(a.getAttribute('href')), text: clean(a.textContent).slice(0, 40) });
+    // The box's top-level list with the most linked items (headers often hold a logo list and a contact list too).
+    const linked = u => [...u.children].filter(li => li.tagName === 'LI' && li.querySelector('a[href]')).length;
+    const list = box.matches('ul, ol') ? box : [...box.querySelectorAll('ul, ol')].filter(u => !u.parentElement.closest('ul, ol') || !box.contains(u.parentElement.closest('ul, ol')))
+      .sort((a, b) => linked(b) - linked(a))[0];
+    if (!list) return [...box.querySelectorAll('a[href]')].map(item);
+    return [...list.children].filter(li => li.tagName === 'LI').map(li => {
+      const a = li.querySelector('a'), sub = li.querySelector('ul, ol');
+      const head = a && (!sub || !sub.contains(a)) ? item(a) : { href: null, text: clean((li.firstElementChild || li).textContent).slice(0, 40) };
+      return { ...head, children: sub ? [...sub.querySelectorAll('a[href]')].map(item) : [] };
+    }).filter(m => m.text);
+  })();
   const links = [...document.querySelectorAll('a[href]')].map(a => ({ href: abs(a.getAttribute('href')), text: clean(a.innerText).slice(0, 40), nav: !!a.closest('header, nav, [role="navigation"]') }));
   const colorCount = {};
   const addC = c => { const m = c && c.match(/rgba?\((\d+),\s*(\d+),\s*(\d+)(?:,\s*([\d.]+))?/); if (!m || (m[4] !== undefined && +m[4] < 0.5)) return; const [r, g, b] = [+m[1], +m[2], +m[3]]; if (Math.max(r, g, b) - Math.min(r, g, b) < 18) return; const hex = '#' + [r, g, b].map(x => x.toString(16).padStart(2, '0')).join(''); colorCount[hex] = (colorCount[hex] || 0) + 1; };
@@ -145,7 +165,7 @@ function extract() {
   const h1 = document.querySelector('h1, h2');
   return {
     title: document.title, metaDesc: document.querySelector('meta[name="description"]')?.content || '',
-    body, footer, links,
+    body, footer, links, menu,
     logo: logoEl ? { url: bestSrc(logoEl), alt: logoEl.alt } : null,
     text: document.body.innerText,
     tel: [...document.querySelectorAll('a[href^="tel:"]')].map(a => a.getAttribute('href').slice(4)),
@@ -302,6 +322,13 @@ const sitePages = pages.map((p, i) => {
   const label = i === 0 ? 'Home' : clip(navLabel.get(p.url) || title, 24);
   return { path: sitePath(p.url, i), title, label, source_url: p.url, blocks: toBlocks(body) };
 });
+// Their main menu (home page), pointing at harvested pages by path; links to pages not harvested are left out.
+const pathOf = new Map(pages.map((p, i) => [key(p.url), sitePages[i].path]));
+const toPath = u => (u ? pathOf.get(key(norm(u) || '')) : undefined);
+const menu = (pages[0]?.menu || []).map(m => ({ label: clip(m.text, 30), path: toPath(m.href) || null,
+  children: (m.children || []).map(c => ({ label: clip(c.text, 30), path: toPath(c.href) })).filter(c => c.path && c.label) }))
+  // A menu link that leads back home under another name ("brochure" -> #) is not a page of theirs.
+  .filter((m, i) => m.label && (m.path || m.children.length) && !(m.path === '/' && i > 0 && !m.children.length && !/home/i.test(m.label)));
 // Footer of the home page (texts already in a page body are not repeated).
 const bodyTexts = new Set(sitePages.flatMap(p => p.blocks.map(b => JSON.stringify(b))));
 const footer = toBlocks((pages[0]?.footer || []).filter(b => b.t === 'imgurl' || !bodyTexts.has(JSON.stringify(b))));
@@ -336,7 +363,7 @@ const site = {
     name: T.name.replace(/\s+/g, ' ').trim(), tagline: clip(home0.metaDesc || '', 160), description: clip(home0.metaDesc || firstP, 400),
     website: T.website, phones: phonesOut.slice(0, 4), emails: emails.slice(0, 3), whatsapp: wa, address: addrLine.slice(0, 220), hours: hours.slice(0, 120), socials,
   },
-  logo, pages: sitePages.map(({ source_url, ...p }) => p), footer, images: images.map(({ orig, ...i }) => i),
+  logo, menu, pages: sitePages.map(({ source_url, ...p }) => p), footer, images: images.map(({ orig, ...i }) => i),
 };
 fs.writeFileSync(`${OUT}/site.json`, JSON.stringify(site, null, 1));
 fs.writeFileSync('out/build/brand.json', JSON.stringify({ colors: home0.colors, fonts: home0.fonts, title: home0.title, metaDesc: home0.metaDesc }, null, 1));

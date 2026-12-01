@@ -3,7 +3,7 @@
 //   pages load without errors · noindex · GKB strip, watermark and credit · every photo renders ·
 //   every text block and contact fact is present · links resolve · no sideways scrolling at 6 widths ·
 //   3D moment draws (or falls back) · accessibility (axe: no serious/critical issues) · page transitions ·
-//   home page weight and LCP · llms.txt and structured data.
+//   home page weight and LCP · llms.txt and structured data · every page of their site has a page here (and no others).
 // Writes out/build/verify.json and screenshots in out/build/shots/. Exit 0 only if every check passes.
 // Usage: node pipeline/verify.mjs
 import fs from 'node:fs';
@@ -11,6 +11,7 @@ import path from 'node:path';
 import http from 'node:http';
 import { createRequire } from 'node:module';
 import { chromium } from 'playwright';
+import { isErrorPage } from './lib/map.mjs';
 
 const require = createRequire(import.meta.url);
 const AXE = fs.readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
@@ -118,7 +119,7 @@ const missingImg = need.filter(s => !imgSeen.has(s)), brokenImg = need.filter(s 
 add(`all ${need.length} photos appear and load`, !missingImg.length && !brokenImg.length, `missing ${missingImg.length} ${missingImg.slice(0, 6).join(' ')}; broken ${brokenImg.length} ${brokenImg.slice(0, 6).join(' ')}`);
 
 // Every piece of text in the content file must appear on some page (photo ids, links and icon names excluded).
-const SKIP = new Set(['src', 'alt', 'id', 'slug', 'logos', 'youtube', 'labels', 'about', 'description', 'image', 'images', 'icon', 'website', 'socials', 'city', 'logo', 'ctas', 'eyebrow', 'link', 'whatsapp']);
+const SKIP = new Set(['pages', 'menu', 'src', 'alt', 'id', 'slug', 'logos', 'youtube', 'labels', 'about', 'description', 'image', 'images', 'icon', 'website', 'socials', 'city', 'logo', 'ctas', 'eyebrow', 'link', 'whatsapp']);
 const texts = [];
 (function walk(v, k) {
   if (SKIP.has(k)) return;
@@ -129,6 +130,21 @@ const texts = [];
 const NT = norm(allText);
 const missingText = texts.filter(t => !NT.includes(norm(t)));
 add(`all ${texts.length} text blocks and contact facts present`, !missingText.length, missingText.slice(0, 5).map(t => `"${t.slice(0, 60)}"`).join('; '));
+
+// Page parity: every page of their site (out/build/site/site.json, except error pages) has its concept page at the path
+// the content file gives it (site.pages), and the concept site has no page their site does not have.
+{
+  const H = fs.existsSync('out/build/site/site.json') ? JSON.parse(fs.readFileSync('out/build/site/site.json', 'utf8')) : null;
+  const theirs = H ? H.pages.filter(p => !isErrorPage(p)) : [];
+  const plan = site.pages || [];
+  const built = new Set(paths);
+  const missing = theirs.filter(p => { const e = plan.find(x => x.from === p.path); return !e || !built.has(e.path); }).map(p => p.path);
+  const routes = new Set(plan.map(e => e.path));
+  const extra = paths.filter(p => !routes.has(p));
+  const ok = !!H && plan.length > 0 && !missing.length && !extra.length;
+  add(`every page of their site has a page here (${theirs.length} pages)`, ok,
+    !H ? 'no harvest (out/build/site/site.json)' : !plan.length ? 'content.json has no page list (site.pages)' : `${missing.length ? `missing: ${missing.join(', ')}` : ''}${missing.length && extra.length ? '; ' : ''}${extra.length ? `not on their site: ${extra.join(', ')}` : ''}` || theirs.map(p => { const e = plan.find(x => x.from === p.path); return e.path === p.path ? p.path : `${p.path} -> ${e.path}`; }).join(', '));
+}
 
 const exists = l => { const f = path.join(DIST, l); return fs.existsSync(f) || fs.existsSync(path.join(f, 'index.html')) || fs.existsSync(f + '.html'); };
 const badLinks = [...links].filter(l => !exists(l));

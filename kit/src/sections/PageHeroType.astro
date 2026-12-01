@@ -1,0 +1,26 @@
+---
+// Page banner "type": a very large title on the ground, a thin rule, and a narrow strip of their photo below.
+import Img from '../components/Img.astro';
+import Orn from '../components/Orn.astro';
+import { P } from '../lib/recipe';
+const { title, image, crumb } = Astro.props as { title: string; image: string; crumb?: string };
+---
+<section class="pht t-base" {...P('pageHero')}>
+  <Orn />
+  <div class="wrap p-text">
+    <p class="ph__crumb intro"><a href="/">Home</a> <span aria-hidden="true">/</span> {crumb ?? title}</p>
+    <h1 class="h-xl intro">{title}</h1>
+  </div>
+  <div class="pht__strip" data-parallax="0.12"><Img id={image} eager sizes="100vw" alt="" /></div>
+</section>
+<style>
+  .ph__crumb { font: 500 .78rem/1 var(--font-body); letter-spacing: .24em; text-transform: uppercase; color: var(--muted); margin-bottom: 18px; }
+  .ph__crumb a { text-decoration: none; }
+  .ph__crumb a:hover { color: var(--accent-text); }
+  .ph__rule { display: block; width: 72px; height: 1px; background: var(--accent); margin-top: 26px; }
+  [data-align="center"] .ph__rule { margin-inline: auto; }
+  .pht { padding-top: clamp(48px, 7vw, 96px); overflow: hidden; }
+  .pht h1 { margin-bottom: clamp(28px, 4vw, 48px); border-bottom: 1px solid var(--line); padding-bottom: 24px; }
+  .pht__strip { height: clamp(180px, 26vh, 300px); overflow: hidden; }
+  .pht__strip :global(img) { width: 100%; height: 130%; object-fit: cover; }
+</style>

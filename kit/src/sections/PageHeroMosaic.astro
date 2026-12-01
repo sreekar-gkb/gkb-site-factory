@@ -1,0 +1,38 @@
+---
+// Page banner "mosaic": title and breadcrumb on the ground, beside two of their photos layered at different depths
+// (the banner photo big, a second one overlapping it).
+import Img from '../components/Img.astro';
+import Orn from '../components/Orn.astro';
+import { P, photoPool } from '../lib/recipe';
+const { title, image, crumb } = Astro.props as { title: string; image: string; crumb?: string };
+const [second] = photoPool([image]);
+---
+<section class="phm t-base" {...P('pageHero')}>
+  <Orn />
+  <div class="wrap phm__grid p-flip">
+    <div>
+      <p class="ph__crumb intro"><a href="/">Home</a> <span aria-hidden="true">/</span> {crumb ?? title}</p>
+      <h1 class="intro">{title}</h1>
+      <span class="ph__rule intro" aria-hidden="true"></span>
+    </div>
+    <div class="phm__stack intro">
+      <div class="phm__a photo shape" data-depth><div class="depth" data-depth-layer><Img id={image} eager sizes="(max-width: 800px) 70vw, 32vw" alt="" /></div></div>
+      {second && <div class="phm__b photo shape" data-parallax="-0.2"><Img id={second} sizes="(max-width: 800px) 36vw, 16vw" alt="" /></div>}
+    </div>
+  </div>
+</section>
+<style>
+  .ph__crumb { font: 500 .78rem/1 var(--font-body); letter-spacing: .24em; text-transform: uppercase; color: var(--muted); margin-bottom: 18px; }
+  .ph__crumb a { text-decoration: none; }
+  .ph__crumb a:hover { color: var(--accent-text); }
+  .ph__rule { display: block; width: 72px; height: 1px; background: var(--accent); margin-top: 26px; }
+  .phm { overflow-x: clip; }
+  .phm h1 { margin: 0; }
+  .phm__grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 80px); align-items: center; padding-block: clamp(40px, 6vw, 80px); }
+  .phm__stack { position: relative; aspect-ratio: 5 / 4; margin-right: 8%; }
+  .phm__a { position: absolute; inset: 0 12% 0 0; box-shadow: var(--shadow); }
+  .phm__b { position: absolute; right: -8%; bottom: -12%; width: 38%; aspect-ratio: 4 / 5; border: 6px solid var(--bg); box-shadow: var(--shadow); z-index: 2; }
+  .phm__a .depth { position: absolute; inset: 0; }
+  .phm__a :global(img), .phm__b :global(img) { width: 100%; height: 100%; object-fit: cover; }
+  @media (max-width: 800px) { .phm__grid { grid-template-columns: minmax(0, 1fr); } .phm__stack { aspect-ratio: 16 / 10; margin: 0 8% 8% 0; } }
+</style>

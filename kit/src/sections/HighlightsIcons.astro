@@ -3,12 +3,15 @@
 // icon that fills on hover. A single point reads as one centred statement.
 import Icon from '../components/Icon.astro';
 import SectionHead from '../components/SectionHead.astro';
+import Orn from '../components/Orn.astro';
 import { site } from '../lib/site';
+import { P } from '../lib/recipe';
 const { tone = 't-alt' } = Astro.props as { tone?: string };
 const h = site.highlights!;
 const ICONS = ['award', 'palette', 'factory', 'shield-check', 'ruler', 'sparkles', 'hammer', 'heart-handshake'];
 ---
-<section class:list={['section', tone]}>
+<section class:list={['section', tone]} {...P('highlights')}>
+  <Orn />
   <div class="wrap">
     <SectionHead eyebrow={site.business.name.replace(/[™®]/g, '')} title={h.heading} align="center" />
     {h.items.length === 1 ? <p class="statement-one" data-reveal>{h.items[0].text || h.items[0].title}</p> : (

@@ -1,0 +1,33 @@
+---
+// Logos "band": a quiet, compact band with their heading on one side and every client logo in a line on the other.
+import Img from '../components/Img.astro';
+import Icon from '../components/Icon.astro';
+import Orn from '../components/Orn.astro';
+import { site, label, links } from '../lib/site';
+import { P } from '../lib/recipe';
+const { tone = 't-light' } = Astro.props as { tone?: string };
+const c = site.clients!;
+---
+{c.logos.length > 0 && (
+  <section class:list={['lb', tone]} {...P('logos')}>
+    <Orn />
+    <div class="wrap lb__in p-flip">
+      <div class="lb__head p-text">
+        <h2 class="lb__h">{c.heading}</h2>
+        {c.intro && <p class="muted">{c.intro}</p>}
+        {c.names.length > 0 && links.clients && <a class="link-arrow" href={links.clients}>{label('clientsMore', 'All clients')} <Icon name="arrow" size={16} /></a>}
+      </div>
+      <ul class="lb__logos" data-reveal="stagger">{c.logos.map(id => <li><Img id={id} sizes="140px" /></li>)}</ul>
+    </div>
+  </section>
+)}
+<style>
+  .lb { padding-block: clamp(36px, 5vw, 64px); border-block: 1px solid var(--line); overflow-x: clip; }
+  .lb__in { display: grid; grid-template-columns: minmax(200px, 3fr) 9fr; gap: clamp(24px, 4vw, 64px); align-items: center; }
+  .lb__h { font: 600 .74rem/1.4 var(--font-body); letter-spacing: .22em; text-transform: uppercase; color: var(--accent-text); margin: 0 0 10px; }
+  .lb__head p { margin: 0 0 12px; font-size: .95rem; }
+  .lb__logos { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 22px clamp(22px, 3vw, 44px); }
+  .lb__logos :global(img) { height: 44px; width: auto; max-width: 130px; object-fit: contain; filter: grayscale(1); opacity: .75; mix-blend-mode: multiply; transition: filter .4s, opacity .4s; }
+  .lb__logos li:hover :global(img) { filter: none; opacity: 1; }
+  @media (max-width: 800px) { .lb__in { grid-template-columns: 1fr; } }
+</style>

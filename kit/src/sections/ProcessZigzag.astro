@@ -1,0 +1,45 @@
+---
+// Process "zigzag": their steps alternate left and right of a centre line that draws itself while scrolling,
+// each on a card tied to the line by a dot. On phones the line moves to the left edge.
+import Orn from '../components/Orn.astro';
+import SectionHead from '../components/SectionHead.astro';
+import { site, label, links } from '../lib/site';
+import { P } from '../lib/recipe';
+const { tone = 't-alt' } = Astro.props as { tone?: string };
+const p = site.process!;
+---
+<section class:list={['section', tone]} {...P('process')}>
+  <Orn />
+  <div class="wrap">
+    <SectionHead eyebrow={label('process', 'Our Process')} title={p.heading} intro={p.intro || undefined} link={links.process ? { href: links.process, text: label('processMore', 'How we work') } : undefined} />
+    <div class="pz">
+      <div class="pz__line" aria-hidden="true"><span data-draw="y"></span></div>
+      <ol class="pz__list">
+        {p.steps.map(s => (
+          <li class="pz__step p-flip" data-reveal>
+            <div class="card pz__card" data-glow><h3>{s.title}</h3><p class="muted">{s.text}</p></div>
+            <span class="pz__dot" aria-hidden="true"></span>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </div>
+</section>
+<style>
+  .pz { position: relative; overflow-x: clip; padding-right: 16px; }
+  .pz__line { position: absolute; left: 50%; top: 8px; bottom: 8px; width: 1px; background: var(--line); }
+  .pz__line span { position: absolute; inset: 0; background: var(--accent-text); transform-origin: center top; }
+  .pz__list { list-style: none; margin: 0; padding: 0; display: grid; gap: clamp(20px, 3vw, 40px); }
+  .pz__step { display: grid; grid-template-columns: 1fr 40px 1fr; align-items: center; }
+  .pz__step:nth-child(even) .pz__card { grid-column: 3; }
+  .pz__card { grid-row: 1; grid-column: 1; padding: 26px 30px; }
+  .pz__card h3 { font-size: 1.2rem; margin-bottom: .35em; }
+  .pz__card p { margin: 0; font-size: .95rem; }
+  .pz__dot { grid-row: 1; grid-column: 2; justify-self: center; width: 13px; height: 13px; border-radius: 50%; background: var(--bg); border: 2px solid var(--accent-text); position: relative; z-index: 1; }
+  @media (max-width: 760px) {
+    .pz__line { left: 6px; }
+    .pz__step { grid-template-columns: 14px 1fr; column-gap: 18px; }
+    .pz__step .pz__card, .pz__step:nth-child(even) .pz__card { grid-column: 2; }
+    .pz__dot { grid-column: 1; }
+  }
+</style>

@@ -1,0 +1,49 @@
+---
+// Hero "panorama": a two-line headline across the page with the sub-line and buttons beside it, then a wide
+// letterbox photo band below that leans back in 3D (and follows the pointer). Calm, architectural.
+import Img from '../components/Img.astro';
+import Orn from '../components/Orn.astro';
+import { site, tel, phone, links } from '../lib/site';
+import { P } from '../lib/recipe';
+const { hero } = site;
+---
+<section class="hp t-base" {...P('hero')}>
+  <Orn />
+  <div class="wrap hp__in">
+    <div class="hp__top p-flip">
+      <div class="p-text">
+        <span class="eyebrow intro">{site.business.name}</span>
+        <h1 class:list={['intro', { 'hp__h--long': hero.heading.length > 44 }]}>{hero.heading}</h1>
+      </div>
+      <div class="hp__aside p-text">
+        {hero.sub && <p class="intro">{hero.sub}</p>}
+        <div class="btns intro">
+          {phone && <a class="btn" href={tel} data-magnetic>{hero.ctas[0] ?? 'Call Now'}</a>}
+          <a class="btn btn--ghost" href={links.contact} data-magnetic>{hero.ctas[1] ?? 'Contact us'}</a>
+        </div>
+      </div>
+    </div>
+    <div class="hp__lean intro">
+      <div class="hp__band shape p-ratio" data-depth>
+        <div class="depth" data-depth-layer><Img id={hero.image} eager sizes="(max-width: 1240px) 92vw, 1200px" alt="" /></div>
+        <span class="depth-sweep" aria-hidden="true"></span>
+      </div>
+    </div>
+  </div>
+</section>
+<style>
+  .hp { overflow-x: clip; }
+  .hp__in { padding-block: clamp(40px, 6vw, 88px) clamp(56px, 7vw, 100px); }
+  .hp__top { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: clamp(24px, 5vw, 80px); align-items: end; margin-bottom: clamp(32px, 4.5vw, 60px); }
+  .hp h1 { font-size: clamp(2.4rem, 4.4vw + 1rem, 5.6rem); line-height: 1.02; letter-spacing: -0.02em; max-width: 16ch; margin: 0; text-wrap: balance; }
+  .hp h1.hp__h--long { font-size: clamp(2.1rem, 2.6vw + 1rem, 3.8rem); max-width: 24ch; line-height: 1.08; }
+  .hp__aside p { color: var(--muted); font-size: clamp(1rem, .4vw + .95rem, 1.18rem); max-width: 42ch; margin-bottom: 1.8em; }
+  .hp[data-align="center"] .hp__top { grid-template-columns: minmax(0, 1fr); justify-items: center; }
+  .hp[data-align="center"] h1 { max-width: 20ch; margin-inline: auto; }
+  .hp__lean { perspective: 1800px; }
+  .hp__band { position: relative; margin-inline: auto; aspect-ratio: 21 / 8; max-height: 78svh; overflow: hidden; background: var(--raised); box-shadow: var(--shadow); transform: rotateX(7deg) scale(.97); transform-origin: 50% 0; transition: transform .9s cubic-bezier(.2,.7,.2,1); }
+  .hp__lean:hover .hp__band { transform: rotateX(0) scale(1); }
+  .hp__band :global(img) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  @media (max-width: 860px) { .hp__top { grid-template-columns: minmax(0, 1fr); } .hp__band { aspect-ratio: 4 / 3; transform: rotateX(4deg); } }
+  @media (prefers-reduced-motion: reduce) { .hp__band { transition: none; } }
+</style>

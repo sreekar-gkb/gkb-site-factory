@@ -1,0 +1,42 @@
+---
+// Highlights "tiles": raised tiles, each with a large icon in a soft square, that tilt toward the pointer
+// (data-tilt, mouse only). A single point reads as one centred statement.
+import Icon from '../components/Icon.astro';
+import SectionHead from '../components/SectionHead.astro';
+import Orn from '../components/Orn.astro';
+import { site } from '../lib/site';
+import { P, lastSpan } from '../lib/recipe';
+const { tone = 't-alt' } = Astro.props as { tone?: string };
+const h = site.highlights!;
+const n = h.items.length;
+const cols = n <= 3 ? n : n === 4 ? 2 : n % 4 === 0 ? 4 : 3;
+const ICONS = ['award', 'palette', 'ruler', 'shield-check', 'sparkles', 'hammer', 'heart-handshake', 'factory'];
+---
+<section class:list={['section', tone]} {...P('highlights')}>
+  <Orn />
+  <div class="wrap">
+    <SectionHead eyebrow={site.business.name.replace(/[™®]/g, '')} title={h.heading} align={n === 1 ? 'center' : 'split'} />
+    {n === 1 ? <p class="statement-one" data-reveal>{h.items[0].text || h.items[0].title}</p> : (
+      <ul class="ht" data-reveal="stagger" style={`--cols:${cols}`}>
+        {h.items.map((x, i) => (
+          <li class="ht__tile card p-text" data-tilt style={i === n - 1 && n > cols ? `--span:${lastSpan(n, cols)}` : undefined}>
+            <span class="ht__icon"><Icon name={x.icon ?? ICONS[i % ICONS.length]} size={40} /></span>
+            <h3>{x.title}</h3>
+            {x.text && <p class="muted">{x.text}</p>}
+          </li>
+        ))}
+      </ul>
+    )}
+  </div>
+</section>
+<style>
+  .ht { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); gap: 22px; }
+  .ht__tile { grid-column: span var(--span, 1); padding: clamp(26px, 2.6vw, 40px); background: var(--raised); box-shadow: var(--shadow); }
+  .ht__icon { display: grid; place-items: center; width: 84px; height: 84px; margin-bottom: 24px; border-radius: var(--r-lg); background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent-text); transition: background-color .4s, color .4s; }
+  .ht__tile:hover .ht__icon { background: var(--accent); color: var(--accent-ink); }
+  .ht h3 { font-size: 1.3rem; }
+  .ht p { margin: 0; font-size: .95rem; }
+  :global([data-align="center"]) .ht__icon { margin-inline: auto; }
+  :global([data-plane="layered"]) .ht { gap: 30px; }
+  @media (max-width: 900px) { .ht { grid-template-columns: 1fr; } .ht__tile { grid-column: auto; } }
+</style>

@@ -1,23 +1,26 @@
 ---
-// Process "steps": heading pinned on the left while their steps scroll by on the right, each with a large
-// number and their own description.
+// Process "steps": heading pinned on the left while their steps scroll by on the right, each marked with a short
+// accent rule and their own description.
 import Icon from '../components/Icon.astro';
-import { site, label } from '../lib/site';
+import Orn from '../components/Orn.astro';
+import { site, label, links } from '../lib/site';
+import { P } from '../lib/recipe';
 const { tone = 't-alt' } = Astro.props as { tone?: string };
 const p = site.process!;
 ---
-<section class:list={['section', tone]}>
-  <div class="wrap ps">
+<section class:list={['section', tone]} {...P('process')}>
+  <Orn />
+  <div class="wrap ps p-flip">
     <div class="ps__head">
       <span class="eyebrow">{label('process', 'Our Process')}</span>
       <h2 data-reveal="words">{p.heading}</h2>
       {p.intro && <p class="muted">{p.intro}</p>}
-      <a class="link-arrow" href="/process">{label('processMore', 'How we work')} <Icon name="arrow" size={16} /></a>
+      {links.process && <a class="link-arrow" href={links.process}>{label('processMore', 'How we work')} <Icon name="arrow" size={16} /></a>}
     </div>
     <ol class="ps__list">
-      {p.steps.map((s, i) => (
+      {p.steps.map(s => (
         <li class="card ps__step" data-reveal data-glow>
-          <span class="ps__n">{String(i + 1).padStart(2, '0')}</span>
+          <span class="ps__n" aria-hidden="true"></span>
           <div><h3>{s.title}</h3><p class="muted">{s.text}</p></div>
         </li>
       ))}
@@ -28,9 +31,9 @@ const p = site.process!;
   .ps { display: grid; grid-template-columns: 1fr 1.4fr; gap: clamp(40px, 6vw, 96px); align-items: start; }
   .ps__head { position: sticky; top: 150px; }
   .ps__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
-  .ps__step { display: grid; grid-template-columns: 84px 1fr; gap: 20px; padding: 28px 30px; overflow: hidden; }
-  .ps__n { font: var(--display-weight) clamp(2.2rem, 2vw + 1.4rem, 3.2rem)/1 var(--font-display); color: var(--accent-text); }
+  .ps__step { display: grid; gap: 14px; padding: 28px 30px; overflow: hidden; }
+  .ps__n { display: block; width: 36px; height: 2px; background: var(--accent-text); margin-top: 12px; }
   .ps__step h3 { font-size: 1.25rem; margin-bottom: .3em; }
   .ps__step p { margin: 0; font-size: .95rem; }
-  @media (max-width: 900px) { .ps { grid-template-columns: 1fr; } .ps__head { position: static; } .ps__step { grid-template-columns: 56px 1fr; } }
+  @media (max-width: 900px) { .ps { grid-template-columns: 1fr; } .ps__head { position: static; } }
 </style>
