@@ -1,0 +1,104 @@
+{
+ "photos": {
+  "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
+  "hero": "m010",
+  "intro": "m013",
+  "featured": [
+   "m014",
+   "m015",
+   "m036",
+   "m037",
+   "m111",
+   "m112",
+   "m113"
+  ],
+  "logos": [
+   "m001"
+  ],
+  "people": [
+   "m042",
+   "m043",
+   "m044",
+   "m045",
+   "m054",
+   "m055",
+   "m059",
+   "m199"
+  ],
+  "decorative": [
+   "m002",
+   "m006",
+   "m031",
+   "m033",
+   "m047",
+   "m048",
+   "m049",
+   "m052",
+   "m057",
+   "m058",
+   "m062",
+   "m072",
+   "m088",
+   "m089",
+   "m172",
+   "m174",
+   "m176",
+   "m186",
+   "m190"
+  ],
+  "notes": "Most photos are well-lit and in focus, but some have low resolution or are obstructed."
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+   "problems": [
+    "services: [\"/services\",7] is a photo group, not text",
+    "highlights: [\"/about\",10] is a photo group, not text",
+    "clients: [\"/page-21\",0] is a photo group, not text",
+    "team: [\"/about\",23] is a photo group, not text"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 2,
+   "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+   "problems": [
+    "services: [\"/services\",7] is a photo group, not text",
+    "highlights: [\"/about\",10,0] is a photo group, not text",
+    "clients: no harvested page \"\" (pages: /, /about, /services, /house-renovation, /construction, /kitchen-renovation, /bathroom-renovation, /false-ceilings, /electricals, /plumbing, /carpentry, /dismantling-work, /civil-works, /partitioning, /flooring, /-f0-9f-92-a6-waterproofing, /painting, /earthworks, /projects, /media-gallery, /contact, /page-21, /page-22, /-wprmegamenu-wpr-mega-menu-item-14, /attachment-category/commercial, /waterproofing, /wp-content/uploads/2023/03/use-of-equipment-jpg, /projects-2)",
+    "team: [\"/about\",23] is a photo group, not text"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 3,
+   "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+   "problems": [
+    "services: [\"/services\",7,0] is a photo group, not text",
+    "highlights: [\"/about\",10,1] is a photo group, not text",
+    "clients: no harvested page \"\" (pages: /, /about, /services, /house-renovation, /construction, /kitchen-renovation, /bathroom-renovation, /false-ceilings, /electricals, /plumbing, /carpentry, /dismantling-work, /civil-works, /partitioning, /flooring, /-f0-9f-92-a6-waterproofing, /painting, /earthworks, /projects, /media-gallery, /contact, /page-21, /page-22, /-wprmegamenu-wpr-mega-menu-item-14, /attachment-category/commercial, /waterproofing, /wp-content/uploads/2023/03/use-of-equipment-jpg, /projects-2)",
+    "team: [\"/about\",23,0] is a photo group, not text"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 4,
+   "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+   "problems": [
+    "services: [\"/services\",7] is a photo group, not text",
+    "highlights: [\"/about\",10] is a photo group, not text",
+    "team: [\"/about\",23] is a photo group, not text"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  }
+ ]
+}

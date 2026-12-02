@@ -1,0 +1,169 @@
+{
+ "photos": {
+  "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
+  "hero": "m001",
+  "intro": "m021",
+  "featured": [
+   "m007",
+   "m020",
+   "m022",
+   "m024",
+   "m026",
+   "m030",
+   "m032",
+   "m034"
+  ],
+  "logos": [
+   "m016",
+   "m017",
+   "m018",
+   "m019"
+  ],
+  "people": [],
+  "decorative": [
+   "m015",
+   "m031",
+   "m033",
+   "m035",
+   "m037",
+   "m038",
+   "m039"
+  ],
+  "notes": "Photos are generally sharp and of good quality, but some have text overlays or watermarks."
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+   "problems": [
+    "highlights: Cannot read properties of undefined (reading 'map')",
+    "stats: Cannot read properties of undefined (reading 'map')",
+    "testimonials: Cannot read properties of undefined (reading 'map')",
+    "aboutPage: no block /about#4 (that page has 4 blocks)",
+    "products: Cannot read properties of undefined (reading 'map')",
+    "process: Cannot read properties of undefined (reading 'map')",
+    "team: Cannot read properties of undefined (reading 'map')",
+    "news: Cannot read properties of undefined (reading 'map')",
+    "blog: Cannot read properties of undefined (reading 'map')"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 2,
+   "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+   "problems": [
+    "the about text has only 36 words while their site has paragraphs of 325 words: point intro.paragraphs / aboutPage.intro to their full about paragraphs",
+    "section highlights: no items: point to the right blocks, or leave the section out",
+    "section stats: no numbers: point to the right blocks, or leave the section out",
+    "section testimonials: no reviews: point to the right blocks, or leave the section out",
+    "section products: no groups: point to the right blocks, or leave the section out",
+    "section blog: no posts: point to the right blocks, or leave the section out",
+    "section process: fewer than 2 steps: point to the right blocks, or leave the section out",
+    "section clients: no names or logos: point to the right blocks, or leave the section out",
+    "section team: no members: point to the right blocks, or leave the section out",
+    "section news: no items: point to the right blocks, or leave the section out"
+   ],
+   "unused": 9,
+   "bigUnused": 1,
+   "dropped": [
+    "highlights: no items",
+    "stats: no numbers",
+    "testimonials: no reviews",
+    "products: no groups",
+    "blog: no posts",
+    "process: fewer than 2 steps",
+    "clients: no names or logos",
+    "team: no members",
+    "news: no items"
+   ]
+  },
+  {
+   "round": 3,
+   "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+   "problems": [
+    "stats: Cannot read properties of undefined (reading 'map')",
+    "testimonials: Cannot read properties of undefined (reading 'map')",
+    "products: Cannot read properties of undefined (reading 'map')",
+    "process: [\"/\",0] is a list: add an item index",
+    "team: Cannot read properties of undefined (reading 'map')",
+    "news: Cannot read properties of undefined (reading 'map')",
+    "blog: Cannot read properties of undefined (reading 'map')"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 4,
+   "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+   "problems": [
+    "stats: no block /services#45 (that page has 37 blocks)",
+    "aboutPage: unknown photo \"m133\"",
+    "process: [\"/services\",27] is a photo group, not text",
+    "news: unknown photo \"36\"",
+    "stats value \"25+\" does not appear in their text: remove it",
+    "stats value \"15+\" does not appear in their text: remove it"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  }
+ ],
+ "salvaged": {
+  "left": [
+   "stats",
+   "aboutPage",
+   "process",
+   "news"
+  ],
+  "note": "no clean map after 4 rounds: the newest map was used without these optional sections"
+ },
+ "result": {
+  "dropped": [
+   "testimonials: no reviews",
+   "products: no groups",
+   "blog: no posts"
+  ],
+  "photos": "32/39",
+  "sections": [
+   "hero",
+   "intro",
+   "services",
+   "highlights",
+   "featured",
+   "servicePages",
+   "clients",
+   "team",
+   "careers",
+   "gallery",
+   "video",
+   "contact"
+  ],
+  "unused": 8,
+  "pages": [
+   "/ (home)",
+   "/about (page)",
+   "/services (services + more)",
+   "/gallery (gallery + more)",
+   "/carrier (careers)",
+   "/mail (contact + more)",
+   "/interiorsolutions (page)",
+   "/ecomaterials-interior-design-hyderabad (page)",
+   "/interior-design-hyderabad (page)",
+   "/residential-interior-design-hyderabad (service)",
+   "/commercial-interior-design-hyderabad (service)",
+   "/restaurant-interior-design-hyderabad (service)",
+   "/industrial-interior-design-hyderabad (service)",
+   "/estimates-interior-design-hyderabad (page)",
+   "/landscape-interior-design-hyderabad (page)"
+  ],
+  "pageNotes": [
+   "pages: \"about\" does not fit /about (ignored)",
+   "pages: /contact is not one of their pages (ignored)",
+   "clients: their site has no page for it, so it is shown on the home page",
+   "team: their site has no page for it, so it is shown on the home page"
+  ]
+ }
+}

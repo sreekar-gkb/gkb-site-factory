@@ -1,0 +1,100 @@
+{
+ "passed": false,
+ "at": "2026-12-02T22:12:26.092Z",
+ "lighthouse": {
+  "perf": 89,
+  "a11y": 100,
+  "bp": 100,
+  "lcp_s": 3.2,
+  "cls": 0.036,
+  "tbt_ms": 17,
+  "weight_kb": 377
+ },
+ "results": [
+  {
+   "check": "all 15 pages load",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "noindex, GKB strip, watermark and credit band on every page",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "all 32 photos appear and load",
+   "pass": true,
+   "details": "missing 0 ; broken 0 "
+  },
+  {
+   "check": "all 132 text blocks and contact facts present",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "every page of their site has a page here (15 pages)",
+   "pass": true,
+   "details": "/, /about, /services, /gallery, /carrier, /mail, /interiorsolutions, /ecomaterials-interior-design-hyderabad, /interior-design-hyderabad, /residential-interior-design-hyderabad, /commercial-interior-design-hyderabad, /restaurant-interior-design-hyderabad, /industrial-interior-design-hyderabad, /estimates-interior-design-hyderabad, /landscape-interior-design-hyderabad"
+  },
+  {
+   "check": "no broken internal links",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "no sideways scrolling at 360-1920 px",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "3D moment loads and responds",
+   "pass": true,
+   "details": "CSS depth layer follows the pointer"
+  },
+  {
+   "check": "every section appears when scrolled to",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "accessibility: no serious/critical axe issues",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "demo chat assistant opens and answers from site facts",
+   "pass": true,
+   "details": "ok"
+  },
+  {
+   "check": "page transition (nav click) works",
+   "pass": true,
+   "details": "ok (/about)"
+  },
+  {
+   "check": "home: LCP under 2.5 s on a throttled phone",
+   "pass": true,
+   "details": "LCP 0.97 s, 335 KB loaded before scrolling (45 KB JS)"
+  },
+  {
+   "check": "llms.txt describes the business",
+   "pass": true,
+   "details": "1223 chars"
+  },
+  {
+   "check": "no console or network errors",
+   "pass": false,
+   "details": "desktop: Failed to load resource: the server responded with a status of 404 () | 360px: Failed to load resource: the server responded with a status of 404 () | 390px: Failed to load resource: the server responded with a status of 404 () | 768px: Failed to load resource: the server responded with a status of 404 () | 1024px: Failed to load resource: the server responded with a status of 404 () | 1440px: Failed to load resource: the server responded with a status of 404 ()"
+  },
+  {
+   "check": "smooth scrolling (home page, mouse wheel)",
+   "pass": true,
+   "details": "306 frames, 95th percentile 16.8 ms, 0 over 50 ms"
+  },
+  {
+   "check": "Lighthouse mobile: performance 80+, accessibility 90+",
+   "pass": true,
+   "details": "{\"perf\":89,\"a11y\":100,\"bp\":100,\"lcp_s\":3.2,\"cls\":0.036,\"tbt_ms\":17,\"weight_kb\":377}"
+  }
+ ]
+}

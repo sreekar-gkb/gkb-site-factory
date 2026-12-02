@@ -1,0 +1,85 @@
+{
+ "started": "2026-12-02T21:47:19.378Z",
+ "steps": [
+  {
+   "name": "Pick the next business",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Harvest their website (slow, polite)",
+   "ok": true,
+   "seconds": 131,
+   "exit": 0
+  },
+  {
+   "name": "Screenshot their current site",
+   "ok": true,
+   "seconds": 246,
+   "exit": 0
+  },
+  {
+   "name": "AI content map",
+   "ok": true,
+   "seconds": 620,
+   "exit": 0
+  },
+  {
+   "name": "AI design spec",
+   "ok": true,
+   "seconds": 23,
+   "exit": 0
+  },
+  {
+   "name": "Build the site",
+   "ok": true,
+   "seconds": 17,
+   "exit": 0
+  },
+  {
+   "name": "Verify (16 checks)",
+   "ok": false,
+   "seconds": 231,
+   "exit": 1
+  },
+  {
+   "name": "Verify (16 checks) (second try)",
+   "ok": false,
+   "seconds": 234,
+   "exit": 1
+  },
+  {
+   "name": "Side-by-side comparison",
+   "ok": true,
+   "seconds": 39,
+   "exit": 0
+  }
+ ],
+ "attempts": [
+  {
+   "name": "Tanmaya Interiors",
+   "website": "https://www.tanmayainteriors.com/",
+   "outcome": "failed",
+   "why": "verification failed",
+   "minutes": 26
+  }
+ ],
+ "target": {
+  "slug": "085-tanmaya-interiors",
+  "name": "Tanmaya Interiors",
+  "website": "https://www.tanmayainteriors.com/",
+  "score": 56.4,
+  "reach": 50.5,
+  "rank": 12,
+  "project": "tanmaya-interiors-concept",
+  "gate": {
+   "pages": 7,
+   "words": 501,
+   "photos": 34
+  }
+ },
+ "outcome": "failed",
+ "why": "verification failed",
+ "finished": "2026-12-02T22:13:04.692Z"
+}

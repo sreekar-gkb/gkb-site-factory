@@ -1,0 +1,342 @@
+{
+ "decorative": [
+  "m015",
+  "m031",
+  "m033",
+  "m035",
+  "m037",
+  "m038",
+  "m039"
+ ],
+ "business": {
+  "phones": [
+   "9640029764"
+  ],
+  "emails": [
+   "info@tanmayainteriors.com",
+   "tanmayainteriors@gmail.com"
+  ],
+  "address": [
+   "/",
+   48,
+   1
+  ]
+ },
+ "description": [
+  "/",
+  42
+ ],
+ "hero": {
+  "heading": [
+   "/",
+   2
+  ],
+  "sub": [
+   "/",
+   3
+  ],
+  "image": "m001",
+  "ctas": [
+   "Learn More",
+   "Call Now"
+  ]
+ },
+ "intro": {
+  "eyebrow": "About Us",
+  "heading": [
+   "/about",
+   0
+  ],
+  "paragraphs": [
+   [
+    "/about",
+    1
+   ],
+   [
+    "/about",
+    2
+   ],
+   [
+    "/",
+    6
+   ]
+  ],
+  "image": "m002",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": [
+   "/services",
+   3
+  ],
+  "items": [
+   {
+    "title": [
+     "/services",
+     5
+    ],
+    "image": "m009"
+   },
+   {
+    "title": [
+     "/services",
+     6
+    ],
+    "image": "m010"
+   },
+   {
+    "title": [
+     "/services",
+     7
+    ],
+    "image": "m011"
+   },
+   {
+    "title": [
+     "/services",
+     8
+    ],
+    "image": "m012"
+   },
+   {
+    "title": [
+     "/services",
+     9
+    ],
+    "image": "m013"
+   }
+  ]
+ },
+ "servicePages": [
+  {
+   "title": [
+    "/services",
+    5
+   ],
+   "paragraphs": [
+    [
+     "/residential-interior-design-hyderabad",
+     1
+    ]
+   ],
+   "images": [
+    [
+     "/gallery",
+     2
+    ]
+   ]
+  },
+  {
+   "title": [
+    "/services",
+    6
+   ],
+   "paragraphs": [
+    [
+     "/commercial-interior-design-hyderabad",
+     1
+    ]
+   ],
+   "images": [
+    [
+     "/gallery",
+     2
+    ]
+   ]
+  },
+  {
+   "title": [
+    "/services",
+    7
+   ],
+   "paragraphs": [
+    [
+     "/restaurant-interior-design-hyderabad",
+     1
+    ]
+   ],
+   "images": [
+    [
+     "/gallery",
+     2
+    ]
+   ]
+  },
+  {
+   "title": [
+    "/services",
+    8
+   ],
+   "paragraphs": [
+    [
+     "/industrial-interior-design-hyderabad",
+     1
+    ]
+   ],
+   "images": [
+    [
+     "/gallery",
+     2
+    ]
+   ]
+  }
+ ],
+ "highlights": {
+  "heading": [
+   "/interiorsolutions",
+   0
+  ],
+  "items": [
+   {
+    "title": [
+     "/interiorsolutions",
+     1
+    ],
+    "text": [
+     "/interiorsolutions",
+     2
+    ]
+   }
+  ]
+ },
+ "featured": {
+  "heading": [
+   "/",
+   20
+  ],
+  "images": [
+   "m007",
+   "m020",
+   "m022",
+   "m024",
+   "m026",
+   "m030",
+   "m032",
+   "m034"
+  ]
+ },
+ "testimonials": {
+  "heading": "",
+  "intro": "",
+  "items": []
+ },
+ "clients": {
+  "heading": [
+   "/services",
+   33
+  ],
+  "names": [],
+  "logos": [
+   "m016",
+   "m017",
+   "m018",
+   "m019"
+  ]
+ },
+ "team": {
+  "heading": [
+   "/carrier",
+   5
+  ],
+  "members": [
+   {
+    "name": [
+     "/carrier",
+     6
+    ],
+    "role": [
+     "/carrier",
+     7
+    ],
+    "paragraphs": [
+     [
+      "/carrier",
+      8
+     ]
+    ],
+    "image": "m014"
+   }
+  ]
+ },
+ "products": {
+  "heading": "",
+  "groups": []
+ },
+ "careers": {
+  "page": "/carrier"
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": [
+     "/gallery",
+     0
+    ],
+    "images": [
+     [
+      "/gallery",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ "blog": {
+  "posts": []
+ },
+ "video": {
+  "title": "Tanmaya Interiors",
+  "youtube": "9ZXfilXd1D0"
+ },
+ "contact": {
+  "heading": [
+   "/mail",
+   2
+  ],
+  "intro": [
+   "/mail",
+   3
+  ]
+ },
+ "labels": {
+  "gallery": "Portfolio",
+  "services": "Services",
+  "about": "About Us",
+  "contact": "Contact Us"
+ },
+ "pages": {
+  "/about": "about",
+  "/services": "services",
+  "/gallery": "gallery",
+  "/contact": "contact",
+  "/carrier": "careers"
+ },
+ "footer": {
+  "about": [
+   "/",
+   5
+  ],
+  "services": [
+   [
+    "/services",
+    5
+   ],
+   [
+    "/services",
+    6
+   ],
+   [
+    "/services",
+    7
+   ],
+   [
+    "/services",
+    8
+   ],
+   [
+    "/services",
+    9
+   ]
+  ]
+ }
+}

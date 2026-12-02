@@ -1,0 +1,32 @@
+{
+ "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
+ "hero": "m001",
+ "intro": "m021",
+ "featured": [
+  "m007",
+  "m020",
+  "m022",
+  "m024",
+  "m026",
+  "m030",
+  "m032",
+  "m034"
+ ],
+ "logos": [
+  "m016",
+  "m017",
+  "m018",
+  "m019"
+ ],
+ "people": [],
+ "decorative": [
+  "m015",
+  "m031",
+  "m033",
+  "m035",
+  "m037",
+  "m038",
+  "m039"
+ ],
+ "notes": "Photos are generally sharp and of good quality, but some have text overlays or watermarks."
+}

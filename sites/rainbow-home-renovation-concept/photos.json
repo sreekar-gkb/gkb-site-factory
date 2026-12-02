@@ -1,0 +1,49 @@
+{
+ "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
+ "hero": "m010",
+ "intro": "m013",
+ "featured": [
+  "m014",
+  "m015",
+  "m036",
+  "m037",
+  "m111",
+  "m112",
+  "m113"
+ ],
+ "logos": [
+  "m001"
+ ],
+ "people": [
+  "m042",
+  "m043",
+  "m044",
+  "m045",
+  "m054",
+  "m055",
+  "m059",
+  "m199"
+ ],
+ "decorative": [
+  "m002",
+  "m006",
+  "m031",
+  "m033",
+  "m047",
+  "m048",
+  "m049",
+  "m052",
+  "m057",
+  "m058",
+  "m062",
+  "m072",
+  "m088",
+  "m089",
+  "m172",
+  "m174",
+  "m176",
+  "m186",
+  "m190"
+ ],
+ "notes": "Most photos are well-lit and in focus, but some have low resolution or are obstructed."
+}

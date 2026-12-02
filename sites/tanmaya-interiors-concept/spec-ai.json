@@ -1,0 +1,557 @@
+{
+ "brandColours": [
+  "#c0a890",
+  "#604830",
+  "#a87848",
+  "#337ab7",
+  "#1abc9c",
+  "#ff4c4c"
+ ],
+ "round1": {
+  "choice": {
+   "accent": "#604830",
+   "ground": "warm",
+   "fontPair": "spectral-worksans",
+   "motion": "crisp",
+   "radius": "soft",
+   "mode": "dark",
+   "shape": "soft",
+   "cards": "outline",
+   "buttons": "pill",
+   "heads": "italic",
+   "eyebrow": "line",
+   "texture": "grain",
+   "recipe": {
+    "hero": "panorama",
+    "about": "panel",
+    "services": "accordion",
+    "highlights": "icons",
+    "projects": "collage",
+    "stats": "cards",
+    "process": "cards",
+    "reviews": "carousel",
+    "logos": "cards",
+    "cta": "minimal",
+    "pageHero": "centered",
+    "footer": "centered"
+   },
+   "params": {
+    "hero": {
+     "flip": "no",
+     "ratio": "wide",
+     "orn": "line",
+     "align": "center"
+    },
+    "about": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    },
+    "services": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "line",
+     "align": "start"
+    },
+    "highlights": {
+     "orn": "grid"
+    },
+    "projects": {
+     "ratio": "auto",
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    },
+    "stats": {
+     "orn": "line"
+    },
+    "process": {
+     "orn": "line"
+    },
+    "reviews": {
+     "orn": "none"
+    },
+    "logos": {
+     "orn": "grid",
+     "align": "start",
+     "plane": "flat"
+    },
+    "cta": {
+     "orn": "none",
+     "align": "start"
+    },
+    "pageHero": {
+     "ratio": "wide",
+     "orn": "line",
+     "plane": "flat"
+    },
+    "footer": {
+     "orn": "none",
+     "plane": "flat"
+    },
+    "motion": {
+     "reveal": "rise",
+     "pace": "even"
+    }
+   },
+   "why": "The design combines a sophisticated dark mode with a soft, modern aesthetic, perfectly suiting Tanmaya Interiors' advanced and sophisticated design approach.",
+   "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+  },
+  "problems": []
+ },
+ "layouts": {
+  "hero": {
+   "variant": "panorama",
+   "params": {
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "line",
+    "align": "center"
+   },
+   "why": "model"
+  },
+  "about": {
+   "variant": "panel",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "services": {
+   "variant": "accordion",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "line",
+    "align": "start"
+   },
+   "why": "model"
+  },
+  "highlights": {
+   "variant": "icons",
+   "params": {
+    "orn": "grid"
+   },
+   "why": "model"
+  },
+  "projects": {
+   "variant": "collage",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "stats": {
+   "variant": "cards",
+   "shown": false
+  },
+  "process": {
+   "variant": "cards",
+   "shown": false
+  },
+  "reviews": {
+   "variant": "carousel",
+   "shown": false
+  },
+  "logos": {
+   "variant": "cards",
+   "params": {
+    "orn": "grid",
+    "align": "start",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "cta": {
+   "variant": "minimal",
+   "params": {
+    "orn": "none",
+    "align": "start"
+   },
+   "why": "model"
+  },
+  "pageHero": {
+   "variant": "centered",
+   "params": {
+    "ratio": "wide",
+    "orn": "line",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "footer": {
+   "variant": "centered",
+   "params": {
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "motion": {
+   "variant": "crisp",
+   "params": {
+    "reveal": "rise",
+    "pace": "even"
+   },
+   "why": "editorial is used by bnb-associates-concept"
+  }
+ },
+ "capacity": {
+  "hero": {
+   "variants": 9,
+   "unusedVariants": 3,
+   "layouts": 324,
+   "usedLayouts": 6,
+   "unusedLayouts": 318
+  },
+  "about": {
+   "variants": 7,
+   "unusedVariants": 3,
+   "layouts": 312,
+   "usedLayouts": 4,
+   "unusedLayouts": 308
+  },
+  "services": {
+   "variants": 8,
+   "unusedVariants": 3,
+   "layouts": 352,
+   "usedLayouts": 5,
+   "unusedLayouts": 347
+  },
+  "highlights": {
+   "variants": 7,
+   "unusedVariants": 4,
+   "layouts": 156,
+   "usedLayouts": 4,
+   "unusedLayouts": 152
+  },
+  "projects": {
+   "variants": 8,
+   "unusedVariants": 4,
+   "layouts": 352,
+   "usedLayouts": 4,
+   "unusedLayouts": 348
+  },
+  "stats": {
+   "variants": 6,
+   "unusedVariants": 4,
+   "layouts": 114,
+   "usedLayouts": 2,
+   "unusedLayouts": 112
+  },
+  "process": {
+   "variants": 6,
+   "unusedVariants": 4,
+   "layouts": 88,
+   "usedLayouts": 2,
+   "unusedLayouts": 86
+  },
+  "reviews": {
+   "variants": 6,
+   "unusedVariants": 5,
+   "layouts": 128,
+   "usedLayouts": 1,
+   "unusedLayouts": 127
+  },
+  "logos": {
+   "variants": 6,
+   "unusedVariants": 3,
+   "layouts": 64,
+   "usedLayouts": 3,
+   "unusedLayouts": 61
+  },
+  "cta": {
+   "variants": 7,
+   "unusedVariants": 2,
+   "layouts": 88,
+   "usedLayouts": 5,
+   "unusedLayouts": 83
+  },
+  "pageHero": {
+   "variants": 7,
+   "unusedVariants": 2,
+   "layouts": 154,
+   "usedLayouts": 5,
+   "unusedLayouts": 149
+  },
+  "footer": {
+   "variants": 6,
+   "unusedVariants": 2,
+   "layouts": 56,
+   "usedLayouts": 4,
+   "unusedLayouts": 52
+  },
+  "motion": {
+   "variants": 6,
+   "unusedVariants": 2,
+   "layouts": 48,
+   "usedLayouts": 4,
+   "unusedLayouts": 44
+  }
+ },
+ "spec": {
+  "palette": {
+   "bg": "#161310",
+   "surface": "#211c18",
+   "raised": "#2c2620",
+   "ink": "#f2ede9",
+   "muted": "#afa8a1",
+   "accent": "#604830",
+   "accentInk": "#ffffff",
+   "accentText": "#b08860",
+   "paper": "#f7f4f0",
+   "paperInk": "#1e1915",
+   "paperMuted": "#6a635e",
+   "paperAccent": "#604830"
+  },
+  "fonts": {
+   "display": "Spectral",
+   "body": "Work Sans",
+   "css": "https://fonts.googleapis.com/css2?family=Spectral:wght@600&family=Work+Sans:wght@400;600&display=swap",
+   "weight": 600
+  },
+  "motion": "crisp",
+  "radius": "soft",
+  "home": "practice",
+  "pageImages": {
+   "about": "m007",
+   "products": "m020",
+   "services": "m022",
+   "process": "m024",
+   "careers": "m026",
+   "gallery": "m030",
+   "clients": "m032",
+   "team": "m034",
+   "news": "m021",
+   "blog": "m023",
+   "contact": "m025"
+  },
+  "fontPair": "spectral-worksans",
+  "ground": "warm",
+  "brandAccent": "#604830",
+  "mode": "dark",
+  "shape": "soft",
+  "cards": "outline",
+  "buttons": "pill",
+  "heads": "italic",
+  "eyebrow": "line",
+  "texture": "grain",
+  "recipe": {
+   "hero": "panorama",
+   "about": "panel",
+   "services": "accordion",
+   "highlights": "icons",
+   "projects": "collage",
+   "stats": "cards",
+   "process": "cards",
+   "reviews": "carousel",
+   "logos": "cards",
+   "cta": "minimal",
+   "pageHero": "centered",
+   "footer": "centered"
+  },
+  "params": {
+   "hero": {
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "line",
+    "align": "center"
+   },
+   "about": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "services": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "line",
+    "align": "start"
+   },
+   "highlights": {
+    "orn": "grid"
+   },
+   "projects": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "stats": {
+    "orn": "line",
+    "align": "start",
+    "plane": "flat"
+   },
+   "process": {
+    "orn": "line",
+    "align": "start",
+    "plane": "flat"
+   },
+   "reviews": {
+    "orn": "none",
+    "plane": "flat"
+   },
+   "logos": {
+    "orn": "grid",
+    "align": "start",
+    "plane": "flat"
+   },
+   "cta": {
+    "orn": "none",
+    "align": "start"
+   },
+   "pageHero": {
+    "ratio": "wide",
+    "orn": "line",
+    "plane": "flat"
+   },
+   "footer": {
+    "orn": "none",
+    "plane": "flat"
+   },
+   "motion": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "panorama",
+    "params": {
+     "flip": "no",
+     "ratio": "wide",
+     "orn": "line",
+     "align": "center"
+    }
+   },
+   "about": {
+    "variant": "panel",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "services": {
+    "variant": "accordion",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "line",
+     "align": "start"
+    }
+   },
+   "highlights": {
+    "variant": "icons",
+    "params": {
+     "orn": "grid"
+    }
+   },
+   "projects": {
+    "variant": "collage",
+    "params": {
+     "ratio": "auto",
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "stats": null,
+   "process": null,
+   "reviews": null,
+   "logos": {
+    "variant": "cards",
+    "params": {
+     "orn": "grid",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "cta": {
+    "variant": "minimal",
+    "params": {
+     "orn": "none",
+     "align": "start"
+    }
+   },
+   "pageHero": {
+    "variant": "centered",
+    "params": {
+     "ratio": "wide",
+     "orn": "line",
+     "plane": "flat"
+    }
+   },
+   "footer": {
+    "variant": "centered",
+    "params": {
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "motion": {
+    "variant": "crisp",
+    "params": {
+     "reveal": "rise",
+     "pace": "even"
+    }
+   }
+  },
+  "note": "The design combines a sophisticated dark mode with a soft, modern aesthetic, perfectly suiting Tanmaya Interiors' advanced and sophisticated design approach. (chosen by @cf/meta/llama-4-scout-17b-16e-instruct; brand colours #c0a890, #604830, #a87848, #337ab7, #1abc9c, #ff4c4c)"
+ },
+ "contrast": [
+  {
+   "pair": "ink on bg",
+   "ratio": 15.92
+  },
+  {
+   "pair": "muted on bg",
+   "ratio": 7.88
+  },
+  {
+   "pair": "muted on surface",
+   "ratio": 7.19
+  },
+  {
+   "pair": "accentText on bg",
+   "ratio": 5.76
+  },
+  {
+   "pair": "accentText on surface",
+   "ratio": 5.25
+  },
+  {
+   "pair": "accentInk on accent",
+   "ratio": 8.51
+  },
+  {
+   "pair": "paperInk on paper",
+   "ratio": 15.89
+  },
+  {
+   "pair": "paperMuted on paper",
+   "ratio": 5.38
+  },
+  {
+   "pair": "paperAccent on paper",
+   "ratio": 7.76
+  },
+  {
+   "pair": "paperMuted on paperSurface",
+   "ratio": 4.7
+  },
+  {
+   "pair": "paperAccent on paperSurface",
+   "ratio": 6.78
+  }
+ ]
+}
