@@ -66,9 +66,10 @@ const mobileLinks = navLinks.flatMap(l => l.children ? [...(l.children.some(c =>
   /* Under the bar (z-index 50), so the menu button stays on top and closes the menu (at 80 the open menu covered it). */
   /* "safe center": a long menu starts at the top and scrolls instead of being pushed up behind the bar (Tanmaya's
      Home and About were unreachable). The top padding clears the bar (lib/ui.ts sets it from the bar's height).
-     z-index 70: above the phone call bar (65), which covered the last links, and below the pinned top bar (85),
-     so the menu button stays on top and closes it. */
-  .mmenu { position: fixed; inset: 0; z-index: 70; display: none; flex-direction: column; justify-content: safe center; gap: 36px; padding: var(--mmenu-top, 150px) 28px 48px; background: var(--bg); overflow-y: auto; overscroll-behavior: contain; }
+     z-index 45, under the bar (50) inside the pinned top bar, so the menu button stays on top and closes it (at 70 the
+     menu covered its own button). The bottom padding lets the last links scroll clear of the fixed call bar, GKB
+     badge and chat button at the bottom of the screen (they covered Tanmaya's last link). */
+  .mmenu { position: fixed; inset: 0; z-index: 45; display: none; flex-direction: column; justify-content: safe center; gap: 36px; padding: var(--mmenu-top, 150px) 28px 170px; background: var(--bg); overflow-y: auto; overscroll-behavior: contain; }
   .mmenu[data-open] { display: flex; }
   .mmenu ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
   .mmenu li { animation: gkbRise .5s calc(var(--i) * 45ms) both; }

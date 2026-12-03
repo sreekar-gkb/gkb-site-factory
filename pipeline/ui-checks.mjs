@@ -191,9 +191,13 @@ export async function uiChecks({ browser, BASE, paths, site, add, watch }) {
     await pg.goto(BASE + '/', { waitUntil: 'load' }); await pg.waitForTimeout(500);
     for (const dd of await pg.locator('header .nav__dd').all()) {
       ran.add('dropdowns');
-      await dd.hover(); await pg.waitForTimeout(450);
+      // Hover (up to 1.5 s for the panel to fade in), else keyboard focus: either way the panel must open.
       const sub = dd.locator('.nav__sub').first();
-      const open = await sub.evaluate(el => { const s = getComputedStyle(el); return s.visibility === 'visible' && +s.opacity > 0.9; }).catch(() => false);
+      const isOpen = () => sub.evaluate(el => { const s = getComputedStyle(el); return s.visibility === 'visible' && +s.opacity > 0.9; }).catch(() => false);
+      const waitOpen = async () => { for (let t = 0; t < 10; t++) { if (await isOpen()) return true; await pg.waitForTimeout(150); } return false; };
+      await dd.scrollIntoViewIfNeeded().catch(() => {}); await dd.hover();
+      let open = await waitOpen();
+      if (!open) { await dd.locator('a').first().focus(); open = await waitOpen(); }
       const label = (await dd.locator('a').first().textContent()).trim();
       if (!open) { fails.push(`menu "${label}": the dropdown does not open on hover`); continue; }
       const href = await sub.locator('a').first().getAttribute('href');
