@@ -146,6 +146,17 @@ function lint(M, roles) {
     if (Array.isArray(v)) v.forEach((x, i) => walk(x, key, `${path}[${i}]`));
     else if (v && typeof v === 'object') for (const [k, x] of Object.entries(v)) walk(x, k, path ? `${path}.${k}` : k);
   })(M, '', '');
+  // Titles that are list numbers ("4") or whole sentences: wrong pointers the model can fix.
+  try {
+    const probe = applyMap(H, T, { hero: { heading: 'x', image: H.images[0]?.id }, services: { items: (M.services?.items || []).map(i => ({ title: i.title })) } }).site.services.items;
+    (M.services?.items || []).forEach((it, k) => { const t = (() => { try { return applyMap(H, T, { hero: { heading: 'x', image: H.images[0]?.id }, services: { items: [{ title: it.title }] } }).site.services.items[0]?.title || ''; } catch { return ''; } })();
+      if (/^[\d\s.)#-]+$/.test(t)) problems.push(`services.items[${k}].title points to "${t}", their list numbering: point to the service's heading`);
+      else if (t.length > 70 && /[.!?]/.test(t)) problems.push(`services.items[${k}].title points to a sentence ("${t.slice(0, 50)}..."): point to the service's heading and put the sentence in text`); });
+    void probe;
+  } catch { /* pointer errors are reported by applyMap */ }
+  for (const [label, k] of (M.stats?.items || []).map((x, i) => [x[1], i])) {
+    try { const v = applyMap(H, T, { hero: { heading: 'x', image: H.images[0]?.id }, services: { items: [{ title: 'x' }] }, stats: { items: [['1', label]] } }).site.stats; if (!v) problems.push(`stats.items[${k}] label is only a number: point the label to the words that say what the number counts`); } catch { /* reported elsewhere */ }
+  }
   for (const [value] of M.stats?.items || []) {
     const n = String(value).match(/\d+/)?.[0];
     if (n && !new RegExp(`\\b${n}\\b`).test(fullText)) problems.push(`stats value "${value}" does not appear in their text: remove it`);
