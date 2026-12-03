@@ -56,7 +56,8 @@ if (contentFail && !fs.existsSync(flag) && fs.existsSync('out/build/site/site.js
 }
 
 const log = read('out/build/fixes.json', []);
-log.push({ at: new Date().toISOString(), by: 'repair', failed: failed.map(r => r.check), changed: done });
+// Same shape as fix.mjs's entries (the Issue summaries in daily.mjs and restyle.mjs read failed/changed/notFixable).
+log.push({ at: new Date().toISOString(), by: 'repair', failed: failed.map(r => r.check), changed: done, notFixable: done.length ? [] : failed.map(r => r.check) });
 fs.writeFileSync('out/build/fixes.json', JSON.stringify(log, null, 1));
 console.log(done.length ? `Repaired: ${done.join('; ')}` : 'Nothing this step can repair');
 process.exit(done.length ? 0 : 3);
