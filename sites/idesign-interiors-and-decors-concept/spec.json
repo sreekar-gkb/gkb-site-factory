@@ -14,10 +14,10 @@
   "paperAccent": "#b82e2e"
  },
  "fonts": {
-  "display": "DM Serif Display",
-  "body": "DM Sans",
-  "css": "https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;600&display=swap",
-  "weight": 400
+  "display": "Carlito",
+  "body": "Carlito",
+  "css": "https://fonts.googleapis.com/css2?family=Carlito:wght@400;700&display=swap",
+  "weight": 700
  },
  "motion": "drift",
  "radius": "round",
@@ -35,10 +35,10 @@
   "blog": "m010",
   "contact": "m011"
  },
- "fontPair": "dmserif-dmsans",
+ "fontPair": "own-carlito",
  "ground": "espresso",
  "brandAccent": "#c03030",
- "mode": "dark",
+ "mode": "light",
  "shape": "pill",
  "cards": "solid",
  "buttons": "soft",
@@ -46,7 +46,7 @@
  "eyebrow": "dot",
  "texture": "none",
  "recipe": {
-  "hero": "mosaic",
+  "hero": "panorama",
   "about": "quote",
   "services": "rail",
   "highlights": "statement",
@@ -62,8 +62,9 @@
  "params": {
   "hero": {
    "flip": "no",
-   "orn": "line",
-   "plane": "layered"
+   "ratio": "auto",
+   "orn": "none",
+   "align": "start"
   },
   "about": {
    "flip": "no",
@@ -126,11 +127,12 @@
  },
  "layout": {
   "hero": {
-   "variant": "mosaic",
+   "variant": "panorama",
    "params": {
     "flip": "no",
-    "orn": "line",
-    "plane": "layered"
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start"
    }
   },
   "about": null,
@@ -187,5 +189,6 @@
    }
   }
  },
- "note": "The design uses a deep red accent, espresso ground and warm DM Serif/DMSans typography to convey premium, residential elegance that matches IDesign Interiors' brand and services. (chosen by openai/gpt-oss-120b; brand colours #c03048, #d89090, #c03030, #007bff)"
+ "note": "The design uses a deep red accent, espresso ground and warm DM Serif/DMSans typography to convey premium, residential elegance that matches IDesign Interiors' brand and services. (chosen by openai/gpt-oss-120b; brand colours #c03048, #d89090, #c03030, #007bff)",
+ "rhythm": "ground-first"
 }

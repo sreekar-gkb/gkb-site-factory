@@ -19,6 +19,7 @@
    "instagram": "https://www.instagram.com/homeswarga/",
    "linkedin": "https://www.linkedin.com/company/home-swarga369/"
   },
+  "map": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d15228.976847984206!2d78.554893!3d17.400064!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb98c9fc0b2dfb%3A0x3de29da73d0c7f7b!2sHome%20Swarga!5e0!3m2!1sen!2sus!4v1717049293378!5m2!1sen!2sus",
   "city": "Hyderabad"
  },
  "logo": "/media/logo.webp",
@@ -685,11 +686,779 @@
    "alt": "Types of Kitchens by Home Swarga, photo 10"
   },
   {
+   "id": "m046",
+   "src": "/media/m046.webp",
+   "w": 626,
+   "h": 418,
+   "alt": "Hospital by Home Swarga, photo 1"
+  },
+  {
+   "id": "m047",
+   "src": "/media/m047.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Hospital by Home Swarga, photo 2"
+  },
+  {
    "id": "m048",
    "src": "/media/m048.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Interior by Home Swarga, photo 35"
+   "alt": "Interior by Home Swarga, photo 37"
+  },
+  {
+   "id": "m049",
+   "src": "/media/m049.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Office by Home Swarga, photo 1"
+  },
+  {
+   "id": "m050",
+   "src": "/media/m050.webp",
+   "w": 1920,
+   "h": 923,
+   "alt": "Join As a Professional by Home Swarga"
+  },
+  {
+   "id": "m051",
+   "src": "/media/m051.webp",
+   "w": 310,
+   "h": 400,
+   "alt": "If you are an Architect then we believe in you by Home Swarga, photo 1"
+  },
+  {
+   "id": "m052",
+   "src": "/media/m052.webp",
+   "w": 310,
+   "h": 400,
+   "alt": "If you are an Designer then we believe in you by Home Swarga, photo 1"
+  },
+  {
+   "id": "m053",
+   "src": "/media/m053.webp",
+   "w": 300,
+   "h": 300,
+   "alt": "painter"
+  },
+  {
+   "id": "m054",
+   "src": "/media/m054.webp",
+   "w": 300,
+   "h": 300,
+   "alt": "Electrician"
+  },
+  {
+   "id": "m055",
+   "src": "/media/m055.webp",
+   "w": 300,
+   "h": 300,
+   "alt": "Carpenter"
+  },
+  {
+   "id": "m056",
+   "src": "/media/m056.webp",
+   "w": 300,
+   "h": 300,
+   "alt": "Plumber"
+  },
+  {
+   "id": "m057",
+   "src": "/media/m057.webp",
+   "w": 300,
+   "h": 300,
+   "alt": "Contractor"
+  },
+  {
+   "id": "m058",
+   "src": "/media/m058.webp",
+   "w": 300,
+   "h": 300,
+   "alt": "Granite Installer"
+  },
+  {
+   "id": "m059",
+   "src": "/media/m059.webp",
+   "w": 300,
+   "h": 300,
+   "alt": "Other profession"
+  },
+  {
+   "id": "m060",
+   "src": "/media/m060.webp",
+   "w": 300,
+   "h": 300,
+   "alt": "Material Supplier"
+  },
+  {
+   "id": "m061",
+   "src": "/media/m061.webp",
+   "w": 1792,
+   "h": 1024,
+   "alt": "Contact by Home Swarga, photo 1"
+  },
+  {
+   "id": "m062",
+   "src": "/media/m062.webp",
+   "w": 1792,
+   "h": 1024,
+   "alt": "Faq by Home Swarga"
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "from": "/",
+   "label": "Home",
+   "kind": "home"
+  },
+  {
+   "path": "/about",
+   "from": "/about",
+   "label": "Why We",
+   "kind": "about"
+  },
+  {
+   "path": "/full-home-services",
+   "from": "/full-home-services",
+   "label": "Full Home Services",
+   "kind": "service",
+   "ref": "full-home-services",
+   "more": "full-home-services-more"
+  },
+  {
+   "path": "/kitchens",
+   "from": "/kitchens",
+   "label": "Kitchen Types",
+   "kind": "service",
+   "ref": "types-of-kitchens",
+   "more": "kitchens-more"
+  },
+  {
+   "path": "/join-as-a-professional",
+   "from": "/join-as-a-professional",
+   "label": "Join As a Professional",
+   "kind": "page",
+   "ref": "join-as-a-professional"
+  },
+  {
+   "path": "/contact",
+   "from": "/contact",
+   "label": "Contact",
+   "kind": "contact",
+   "more": "contact-more"
+  },
+  {
+   "path": "/faq",
+   "from": "/faq",
+   "label": "Faq",
+   "kind": "faq",
+   "ref": "faq"
+  }
+ ],
+ "menu": [
+  {
+   "label": "Home",
+   "path": "/",
+   "children": []
+  },
+  {
+   "label": "Why We",
+   "path": "/about",
+   "children": []
+  },
+  {
+   "label": "Services",
+   "path": null,
+   "children": [
+    {
+     "label": "Full Home Services",
+     "path": "/full-home-services"
+    },
+    {
+     "label": "Kitchen Types",
+     "path": "/kitchens"
+    }
+   ]
+  },
+  {
+   "label": "Join As a Professional",
+   "path": "/join-as-a-professional",
+   "children": []
+  },
+  {
+   "label": "Contact",
+   "path": "/contact",
+   "children": []
+  },
+  {
+   "label": "Faq",
+   "path": "/faq",
+   "children": []
+  }
+ ],
+ "extraPages": [
+  {
+   "id": "full-home-services-more",
+   "title": "Full Home Services",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Explore Our Interior Packages",
+     "paragraphs": [
+      "Discover our range of interior packages designed for different types of homes."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "KITCHEN UP TO 7/9 \"ft\"",
+     "paragraphs": [
+      "High Glass Laminates With Multicolor Theme.",
+      "5 Tandem Baskets, 1 Bottle Pull Out.",
+      "Profile handles in Bottom,Wooden doors with glass will be provide as per select Design."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "TV Unit",
+     "paragraphs": [
+      "Upto 7 \"ft\" width,height upto lintel level wooden with glass doors."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Crockery",
+     "paragraphs": [
+      "Upto 4 \"ft\" width,height upto lintel level wooden with glass doors."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Pooja Room",
+     "paragraphs": [
+      "Upto 3/5 feet inside storage with CNC Design."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Shoe Rack",
+     "paragraphs": [
+      "Upto 4 \"ft\" width for storage, small storage for sitting."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Master Bedroom",
+     "paragraphs": [
+      "wardrobe and loft as per room based",
+      "Dressing unit width upto 3 \"ft\""
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "KITCHEN UP TO 8/10 \"ft\"",
+     "paragraphs": [
+      "Acrylic High Finish with multicolor Theme.",
+      "Profile handles in Bottom,profile & Wooden doors with glass will be provide as per select Design.",
+      "Upto 8 \"ft\" width,height upto ceiling, wooden with glass doors.",
+      "Upto 5 \"ft\" width,height upto lintel level wooden with glass doors.",
+      "Upto 3/5 feet inside storage with CNC Design,outside wooden door with cnc cutting"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Hall Partition",
+     "paragraphs": [
+      "Upto 4 \"ft\" width, height upto ceiling ."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Century Sinik 710 Bwp Ply",
+     "paragraphs": [
+      "Queen size bed with bottom storage and laminate headboard."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "PAINTING WITH PAINTER (only false ceiling)",
+     "paragraphs": [
+      "2 coat putty,1 coat primer,2 coat painting"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "KITCHEN UP TO 10/12 \"ft\"",
+     "paragraphs": [
+      "Acrylic Finish Thickness with multicolor Theme.",
+      "Profile handles in Bottom, profile doors will be provide as per select Design.",
+      "Upto 9 \"ft\" width,height upto ceiling with wooden and profile doors.",
+      "Upto 6 \"ft\" width,height upto lintel level wooden & profile doors.",
+      "inside storage with CNC Design and outside wooden glass door with cnc cutting as per design selection",
+      "Upto 5 \"ft\" width, height upto ceiling.",
+      "Upto 8 \"ft\" width,height upto ceiling with wooden doors.",
+      "inside storage with CNC Design and outside wooden door with cnc cutting.",
+      "Queen size bed with bottom storage,laminate headboard."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "KITCHEN UP TO 10/10 \"ft\"",
+     "paragraphs": [
+      "Upto 4-6 \"ft\" width,height upto lintel level wooden & profile doors."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "KITCHEN UP TO 12/14 \"ft\"",
+     "paragraphs": [
+      "Upto 10 \"ft\" width,height upto ceiling with wooden and profile doors.",
+      "Upto 6 \"ft\" width, height upto ceiling.",
+      "inside storage with CNC Design and outside 12mm toughened glass door",
+      "King size bed with bottom storage, cushion headboard",
+      "study unit width upto 3 \"ft\""
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "False Ceiling (G+1St)",
+     "paragraphs": [
+      "Upto 7 \"ft\" width,height upto ceiling with wooden doors."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Steps Below Unit",
+     "paragraphs": [
+      "Door frames with laminate and edge beading"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Century Sinik 710 Bwp Plyp",
+     "paragraphs": [
+      "1 pantry unit with complete set.",
+      "Upto 10 \"ft\" width,height upto ceiling with wooden doors.",
+      "Upto 6-8 \"ft\" width,height upto lintel level wooden & profile doors.",
+      "King-size bed with a cushioned headboard"
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "kitchens-more",
+   "title": "Kitchen Types",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Moduler Kitchen",
+     "paragraphs": [
+      "Discover our wide range of services"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Hospital",
+     "paragraphs": [
+      "Hospital interior design should prioritize functionality, cleanliness, and comfort with soothing colors and a smooth layout."
+     ],
+     "list": [],
+     "images": [
+      "m046",
+      "m047"
+     ]
+    },
+    {
+     "heading": "Hotel",
+     "paragraphs": [
+      "Our hotel interior design creates luxurious and inviting spaces. We blend modern aesthetics with comfort and functionality. Each design reflects your hotel's unique identity."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Office",
+     "paragraphs": [
+      "Elevate your workspace with our tailored office interior designs, enhancing both productivity and creativity."
+     ],
+     "list": [],
+     "images": [
+      "m049"
+     ]
+    },
+    {
+     "heading": "Explore Our Interior Packages",
+     "paragraphs": [
+      "Discover our range of interior packages designed for different types of homes."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "KITCHEN UP TO 7/9 \"ft\"",
+     "paragraphs": [
+      "High Glass Laminates With Multicolor Theme.",
+      "5 Tandem Baskets, 1 Bottle Pull Out.",
+      "Profile handles in Bottom,Wooden doors with glass will be provide as per select Design."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "TV Unit",
+     "paragraphs": [
+      "Upto 7 \"ft\" width,height upto lintel level wooden with glass doors."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Crockery",
+     "paragraphs": [
+      "Upto 4 \"ft\" width,height upto lintel level wooden with glass doors."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Pooja Room",
+     "paragraphs": [
+      "Upto 3/5 feet inside storage with CNC Design."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Shoe Rack",
+     "paragraphs": [
+      "Upto 4 \"ft\" width for storage, small storage for sitting."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Master Bedroom",
+     "paragraphs": [
+      "wardrobe and loft as per room based",
+      "Dressing unit width upto 3 \"ft\""
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "KITCHEN UP TO 8/10 \"ft\"",
+     "paragraphs": [
+      "Acrylic High Finish with multicolor Theme.",
+      "Profile handles in Bottom,profile & Wooden doors with glass will be provide as per select Design.",
+      "Upto 8 \"ft\" width,height upto ceiling, wooden with glass doors.",
+      "Upto 5 \"ft\" width,height upto lintel level wooden with glass doors.",
+      "Upto 3/5 feet inside storage with CNC Design,outside wooden door with cnc cutting"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Hall Partition",
+     "paragraphs": [
+      "Upto 4 \"ft\" width, height upto ceiling ."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Century Sinik 710 Bwp Ply",
+     "paragraphs": [
+      "Queen size bed with bottom storage and laminate headboard."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "PAINTING WITH PAINTER (only false ceiling)",
+     "paragraphs": [
+      "2 coat putty,1 coat primer,2 coat painting"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "KITCHEN UP TO 10/12 \"ft\"",
+     "paragraphs": [
+      "Acrylic Finish Thickness with multicolor Theme.",
+      "Profile handles in Bottom, profile doors will be provide as per select Design.",
+      "Upto 9 \"ft\" width,height upto ceiling with wooden and profile doors.",
+      "Upto 6 \"ft\" width,height upto lintel level wooden & profile doors.",
+      "inside storage with CNC Design and outside wooden glass door with cnc cutting as per design selection",
+      "Upto 5 \"ft\" width, height upto ceiling.",
+      "Upto 8 \"ft\" width,height upto ceiling with wooden doors.",
+      "inside storage with CNC Design and outside wooden door with cnc cutting.",
+      "Queen size bed with bottom storage,laminate headboard."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "KITCHEN UP TO 10/10 \"ft\"",
+     "paragraphs": [
+      "Upto 4-6 \"ft\" width,height upto lintel level wooden & profile doors."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "KITCHEN UP TO 12/14 \"ft\"",
+     "paragraphs": [
+      "Upto 10 \"ft\" width,height upto ceiling with wooden and profile doors.",
+      "Upto 6 \"ft\" width, height upto ceiling.",
+      "inside storage with CNC Design and outside 12mm toughened glass door",
+      "King size bed with bottom storage, cushion headboard",
+      "study unit width upto 3 \"ft\""
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "False Ceiling (G+1St)",
+     "paragraphs": [
+      "Upto 7 \"ft\" width,height upto ceiling with wooden doors."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Steps Below Unit",
+     "paragraphs": [
+      "Door frames with laminate and edge beading"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Century Sinik 710 Bwp Plyp",
+     "paragraphs": [
+      "1 pantry unit with complete set.",
+      "Upto 10 \"ft\" width,height upto ceiling with wooden doors.",
+      "Upto 6-8 \"ft\" width,height upto lintel level wooden & profile doors.",
+      "King-size bed with a cushioned headboard"
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "join-as-a-professional",
+   "title": "Join As a Professional",
+   "intro": [
+    "our are not only building a house but also laying a foundation for others dream."
+   ],
+   "sections": [
+    {
+     "heading": "If you are an Architect then we believe in you",
+     "paragraphs": [],
+     "list": [
+      "We strongly believe that your vision matches with ours.",
+      "We can turn dream to reality by working together.",
+      "Turning your vision into architectural masterpieces.",
+      "Good buildings come from good people.",
+      "Excellence in design, integrity in execution.",
+      "Designs that reflect your unique personality."
+     ],
+     "images": [
+      "m051"
+     ]
+    },
+    {
+     "heading": "If you are an Designer then we believe in you",
+     "paragraphs": [],
+     "list": [
+      "Designing spaces that tell stories. Turning dreams into structures.",
+      "Elevating everyday living through thoughtful design.",
+      "Let's build something incredible together.",
+      "Collaborating to build your perfect space."
+     ],
+     "images": [
+      "m052"
+     ]
+    },
+    {
+     "heading": "If You Are An Contractor Then We Believe in You",
+     "paragraphs": [
+      "Behind every great project are the unsung heroes – From laying the foundation to adding the finishing touches, every role contributes to creating extraordinary spaces that inspire"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [],
+     "images": [],
+     "tiles": [
+      {
+       "image": "m053",
+       "title": "painter"
+      },
+      {
+       "image": "m054",
+       "title": "Electrician"
+      },
+      {
+       "image": "m055",
+       "title": "Carpenter"
+      },
+      {
+       "image": "m056",
+       "title": "Plumber"
+      },
+      {
+       "image": "m057",
+       "title": "Contractor"
+      },
+      {
+       "image": "m058",
+       "title": "Granite Installer"
+      },
+      {
+       "image": "m059",
+       "title": "Other profession"
+      },
+      {
+       "image": "m060",
+       "title": "Material Supplier"
+      }
+     ]
+    }
+   ],
+   "faq": [],
+   "image": "m050",
+   "form": true
+  },
+  {
+   "id": "contact-more",
+   "title": "Contact",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m061"
+     ]
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "faq",
+   "title": "Faq",
+   "intro": [
+    "Frequently Asked Questions"
+   ],
+   "sections": [],
+   "faq": [
+    {
+     "q": "What services does Homeswarga Interiors offer?",
+     "a": [
+      "We offer a comprehensive range of interior design services including custom furniture, false ceilings, modular and semi-modular kitchens, painting and electrical work, woodwork, wallpaper installation, and commercial interior solutions."
+     ]
+    },
+    {
+     "q": "How do I get started with Homeswarga Interiors?",
+     "a": [
+      "Simply contact us via our website, email, or phone to schedule a consultation. Our team will guide you through the process from initial concept to project completion."
+     ]
+    },
+    {
+     "q": "What is a modular kitchen and how is it different from a semi-modular kitchen?",
+     "a": [
+      "A modular kitchen is a fully factory-made kitchen setup with pre-designed modules, whereas a semi-modular kitchen combines some factory-made units with on-site customization to better fit specific spaces and requirements."
+     ]
+    },
+    {
+     "q": "How do you ensure the project stays on schedule?",
+     "a": [
+      "We use detailed project management tools and regular updates to ensure the project stays on schedule. Our team is dedicated to timely delivery without compromising quality."
+     ]
+    },
+    {
+     "q": "What is the typical timeline for a residential interior project?",
+     "a": [
+      "The timeline varies depending on the project's scope and complexity, but most residential projects are completed within 45-60 days from the initial design phase to final installation."
+     ]
+    },
+    {
+     "q": "How do you handle budget and cost management?",
+     "a": [
+      "We work closely with our clients to create a detailed budget plan and provide transparent cost estimates. We strive to deliver high-quality work within the agreed budget."
+     ]
+    },
+    {
+     "q": "Can you help with both renovation and new construction projects?",
+     "a": [
+      "Absolutely! We handle both renovation projects and new construction, offering comprehensive design and execution services for each."
+     ]
+    },
+    {
+     "q": "Do you provide custom furniture design services?",
+     "a": [
+      "Yes, we offer custom furniture design services tailored to your specific needs and preferences. Our team works closely with you to create unique pieces that complement your interior design."
+     ]
+    },
+    {
+     "q": "What materials do you use for your projects?",
+     "a": [
+      "We use high-quality materials sourced from trusted suppliers to ensure durability and aesthetic appeal. The materials include premium woods BWP 710 grade material laminates, veneers, and other finishes suitable for various applications."
+     ]
+    },
+    {
+     "q": "How do you handle project changes or additional requests?",
+     "a": [
+      "We understand that changes or additional requests may arise during a project. Our team is flexible and works with you to accommodate any adjustments, ensuring that the final outcome meets your expectations."
+     ]
+    },
+    {
+     "q": "Do you offer any warranties on your work?",
+     "a": [
+      "Yes, we provide warranties on our workmanship and materials used. The warranty period and terms vary depending on the specific services and products provided. Please contact us for more details."
+     ]
+    },
+    {
+     "q": "How can I track the progress of my project?",
+     "a": [
+      "We keep you updated throughout the project with regular progress reports and on-site meetings. You can also contact your project manager at any time for updates and to discuss any concerns."
+     ]
+    },
+    {
+     "q": "What sets Homeswarga Interiors apart from other interior design firms?",
+     "a": [
+      "Our commitment to personalized service, attention to detail, innovative design solutions, and customer satisfaction sets us apart from the competition."
+     ]
+    }
+   ],
+   "image": "m062"
   }
  ]
 }

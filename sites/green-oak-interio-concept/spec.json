@@ -1,23 +1,23 @@
 {
  "palette": {
-  "bg": "#121314",
-  "surface": "#1b1d1d",
-  "raised": "#242728",
-  "ink": "#e9eff2",
-  "muted": "#a1abaf",
+  "bg": "#111315",
+  "surface": "#191c1f",
+  "raised": "#22262b",
+  "ink": "#e9edf2",
+  "muted": "#a1a8af",
   "accent": "#146b4a",
   "accentInk": "#ffffff",
   "accentText": "#1ea371",
   "paper": "#f0f8f4",
-  "paperInk": "#171a1c",
-  "paperMuted": "#656d72",
+  "paperInk": "#16191d",
+  "paperMuted": "#60666d",
   "paperAccent": "#146b4a"
  },
  "fonts": {
-  "display": "Rufina",
-  "body": "Figtree",
-  "css": "https://fonts.googleapis.com/css2?family=Rufina:wght@700&family=Figtree:wght@400;600&display=swap",
-  "weight": 700
+  "display": "Montserrat",
+  "body": "Open Sans",
+  "css": "https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Open+Sans:wght@400;600&display=swap",
+  "weight": 600
  },
  "motion": "calm",
  "radius": "soft",
@@ -35,8 +35,29 @@
   "blog": "m019",
   "contact": "m020"
  },
- "fontPair": "rufina-figtree",
- "ground": "charcoal",
+ "fontPair": "own-montserrat-open-sans",
+ "ground": "cool",
  "brandAccent": "#146b4a",
- "note": "A deep teal accent against a charcoal ground with the sculptural Rufina + Figtree pair gives a calm, premium feel that highlights Green Oak’s residential expertise. (chosen by openai/gpt-oss-120b; brand colours #78d830, #18c078, #90d818, #3fb58b)"
+ "note": "A deep teal accent against a charcoal ground with the sculptural Rufina + Figtree pair gives a calm, premium feel that highlights Green Oak’s residential expertise. (chosen by openai/gpt-oss-120b; brand colours #78d830, #18c078, #90d818, #3fb58b) Their own fonts and theme: Montserrat + Open Sans, light.",
+ "mode": "light",
+ "shape": "arch",
+ "cards": "glass",
+ "buttons": "pill",
+ "heads": "italic",
+ "eyebrow": "none",
+ "texture": "none",
+ "recipe": {
+  "hero": "arch",
+  "about": "statement",
+  "services": "bento",
+  "highlights": "cards",
+  "projects": "rail",
+  "stats": "inline",
+  "process": "steps",
+  "reviews": "spotlight",
+  "logos": "wall",
+  "cta": "band",
+  "pageHero": "type",
+  "footer": "columns"
+ }
 }
