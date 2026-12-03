@@ -1,22 +1,22 @@
 {
  "palette": {
-  "bg": "#161310",
-  "surface": "#211c18",
-  "raised": "#2c2620",
-  "ink": "#f2ede9",
-  "muted": "#afa8a1",
-  "accent": "#c09018",
-  "accentInk": "#161310",
-  "accentText": "#c09018",
+  "bg": "#121314",
+  "surface": "#1b1d1d",
+  "raised": "#242728",
+  "ink": "#e9eff2",
+  "muted": "#a1abaf",
+  "accent": "#b07a15",
+  "accentInk": "#121314",
+  "accentText": "#be8317",
   "paper": "#f8f5f0",
-  "paperInk": "#1e1915",
-  "paperMuted": "#6a635e",
-  "paperAccent": "#816010"
+  "paperInk": "#171a1c",
+  "paperMuted": "#5e656a",
+  "paperAccent": "#875e10"
  },
  "fonts": {
-  "display": "EB Garamond",
-  "body": "Jost",
-  "css": "https://fonts.googleapis.com/css2?family=EB+Garamond:wght@600&family=Jost:wght@400;600&display=swap",
+  "display": "Raleway",
+  "body": "Arimo",
+  "css": "https://fonts.googleapis.com/css2?family=Raleway:wght@600&family=Arimo:wght@400;600&display=swap",
   "weight": 600
  },
  "motion": "crisp",
@@ -35,93 +35,92 @@
   "blog": "m065",
   "contact": "m143"
  },
- "fontPair": "ebgaramond-jost",
- "ground": "warm",
- "brandAccent": "#c09018",
+ "fontPair": "own-raleway-arimo",
+ "ground": "charcoal",
+ "brandAccent": "#b07a15",
  "mode": "dark",
+ "rhythm": "ground-first",
  "shape": "soft",
  "cards": "lifted",
- "buttons": "soft",
- "heads": "normal",
+ "buttons": "pill",
+ "heads": "caps",
  "eyebrow": "line",
  "texture": "grain",
  "recipe": {
-  "hero": "panorama",
-  "about": "columns",
-  "services": "accordion",
+  "hero": "mosaic",
+  "about": "quote",
+  "services": "stack",
   "highlights": "ribbon",
   "projects": "collage",
-  "stats": "split",
+  "stats": "cards",
   "process": "ladder",
-  "reviews": "featured",
-  "logos": "band",
+  "reviews": "marquee",
+  "logos": "cards",
   "cta": "minimal",
   "pageHero": "centered",
-  "footer": "stacked"
+  "footer": "split"
  },
  "params": {
   "hero": {
    "flip": "no",
-   "ratio": "wide",
-   "orn": "line",
-   "align": "start"
+   "orn": "none",
+   "plane": "layered"
   },
   "about": {
-   "ratio": "tall",
-   "orn": "none",
-   "align": "start",
-   "plane": "layered"
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "line",
+   "align": "start"
   },
   "services": {
    "flip": "no",
    "ratio": "auto",
    "orn": "none",
-   "align": "start"
+   "plane": "flat"
   },
   "highlights": {
-   "orn": "none",
-   "align": "start",
-   "plane": "flat"
+   "orn": "line",
+   "align": "center",
+   "plane": "layered"
   },
   "projects": {
-   "ratio": "auto",
+   "ratio": "wide",
    "orn": "none",
    "align": "start",
-   "plane": "flat"
+   "plane": "layered"
   },
   "stats": {
-   "flip": "no",
-   "ratio": "tall",
    "orn": "none",
+   "align": "center",
    "plane": "flat"
   },
   "process": {
    "flip": "no",
-   "orn": "line",
-   "plane": "flat"
+   "orn": "none",
+   "plane": "layered"
   },
   "reviews": {
+   "flip": "no",
    "orn": "none",
-   "align": "start",
    "plane": "flat"
   },
   "logos": {
-   "flip": "no",
-   "orn": "none",
-   "align": "start"
+   "orn": "line",
+   "align": "start",
+   "plane": "layered"
   },
   "cta": {
    "orn": "none",
-   "align": "start"
+   "align": "center"
   },
   "pageHero": {
-   "ratio": "wide",
+   "ratio": "auto",
    "orn": "none",
    "plane": "flat"
   },
   "footer": {
-   "orn": "none",
-   "align": "start"
+   "flip": "no",
+   "orn": "none"
   },
   "motion": {
    "reveal": "rise",
@@ -130,55 +129,53 @@
  },
  "layout": {
   "hero": {
-   "variant": "panorama",
+   "variant": "mosaic",
    "params": {
     "flip": "no",
-    "ratio": "wide",
+    "orn": "none",
+    "plane": "layered"
+   }
+  },
+  "about": {
+   "variant": "quote",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
     "orn": "line",
     "align": "start"
    }
   },
-  "about": {
-   "variant": "columns",
-   "params": {
-    "ratio": "tall",
-    "orn": "none",
-    "align": "start",
-    "plane": "layered"
-   }
-  },
   "services": {
-   "variant": "accordion",
+   "variant": "stack",
    "params": {
     "flip": "no",
     "ratio": "auto",
     "orn": "none",
-    "align": "start"
+    "plane": "flat"
    }
   },
   "highlights": {
    "variant": "ribbon",
    "params": {
-    "orn": "none",
-    "align": "start",
-    "plane": "flat"
+    "orn": "line",
+    "align": "center",
+    "plane": "layered"
    }
   },
   "projects": {
    "variant": "collage",
    "params": {
-    "ratio": "auto",
+    "ratio": "wide",
     "orn": "none",
     "align": "start",
-    "plane": "flat"
+    "plane": "layered"
    }
   },
   "stats": {
-   "variant": "split",
+   "variant": "cards",
    "params": {
-    "flip": "no",
-    "ratio": "tall",
     "orn": "none",
+    "align": "center",
     "plane": "flat"
    }
   },
@@ -186,15 +183,15 @@
    "variant": "ladder",
    "params": {
     "flip": "no",
-    "orn": "line",
-    "plane": "flat"
+    "orn": "none",
+    "plane": "layered"
    }
   },
   "reviews": {
-   "variant": "featured",
+   "variant": "marquee",
    "params": {
+    "flip": "no",
     "orn": "none",
-    "align": "start",
     "plane": "flat"
    }
   },
@@ -203,22 +200,22 @@
    "variant": "minimal",
    "params": {
     "orn": "none",
-    "align": "start"
+    "align": "center"
    }
   },
   "pageHero": {
    "variant": "centered",
    "params": {
-    "ratio": "wide",
+    "ratio": "auto",
     "orn": "none",
     "plane": "flat"
    }
   },
   "footer": {
-   "variant": "stacked",
+   "variant": "split",
    "params": {
-    "orn": "none",
-    "align": "start"
+    "flip": "no",
+    "orn": "none"
    }
   },
   "motion": {
@@ -229,5 +226,5 @@
    }
   }
  },
- "note": "The warm, light mode with EB Garamond and Jost creates a timeless, crafted feel that perfectly suits a renovation company focused on 'breathing new life' into homes, while the gold accent and grain texture add a premium, residential touch. (chosen by qwen/qwen3.8-27b; brand colours #4890c0, #c09018, #d84860, #605be5, #ffba00, #007bff)"
+ "note": "A dark, charcoal‑grounded layout with soft rounded shapes, premium lifted cards and subtle grain texture highlights Rainbow Home Renovation’s modern, high‑end renovation expertise. (chosen by openai/gpt-oss-120b; brand colours #4890c0, #c09018, #d84860, #605be5, #ffba00, #007bff)"
 }

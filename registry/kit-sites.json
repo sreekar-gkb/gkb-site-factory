@@ -878,5 +878,204 @@
   "built": "2026-12-01",
   "rhythm": "ground-first",
   "restyled": "2026-12-03"
+ },
+ {
+  "project": "rainbow-home-renovation-concept",
+  "slug": "072-rainbow-home-renovation",
+  "name": "Rainbow Home Renovation",
+  "url": "https://rainbow-home-renovation-concept.pages.dev",
+  "fontPair": "own-raleway-arimo",
+  "ground": "charcoal",
+  "accent": "#b07a15",
+  "mode": "dark",
+  "shape": "soft",
+  "cards": "lifted",
+  "buttons": "pill",
+  "heads": "caps",
+  "eyebrow": "line",
+  "texture": "grain",
+  "rhythm": "ground-first",
+  "recipe": {
+   "hero": "mosaic",
+   "about": "quote",
+   "services": "stack",
+   "highlights": "ribbon",
+   "projects": "collage",
+   "stats": "cards",
+   "process": "ladder",
+   "reviews": "marquee",
+   "logos": "cards",
+   "cta": "minimal",
+   "pageHero": "centered",
+   "footer": "split"
+  },
+  "motion": "crisp",
+  "params": {
+   "hero": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "about": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "line",
+    "align": "start"
+   },
+   "services": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "highlights": {
+    "orn": "line",
+    "align": "center",
+    "plane": "layered"
+   },
+   "projects": {
+    "ratio": "wide",
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "stats": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "process": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "reviews": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "logos": {
+    "orn": "line",
+    "align": "start",
+    "plane": "layered"
+   },
+   "cta": {
+    "orn": "none",
+    "align": "center"
+   },
+   "pageHero": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "footer": {
+    "flip": "no",
+    "orn": "none"
+   },
+   "motion": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "mosaic",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "layered"
+    }
+   },
+   "about": {
+    "variant": "quote",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "line",
+     "align": "start"
+    }
+   },
+   "services": {
+    "variant": "stack",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "highlights": {
+    "variant": "ribbon",
+    "params": {
+     "orn": "line",
+     "align": "center",
+     "plane": "layered"
+    }
+   },
+   "projects": {
+    "variant": "collage",
+    "params": {
+     "ratio": "wide",
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    }
+   },
+   "stats": {
+    "variant": "cards",
+    "params": {
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    }
+   },
+   "process": {
+    "variant": "ladder",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "layered"
+    }
+   },
+   "reviews": {
+    "variant": "marquee",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "logos": null,
+   "cta": {
+    "variant": "minimal",
+    "params": {
+     "orn": "none",
+     "align": "center"
+    }
+   },
+   "pageHero": {
+    "variant": "centered",
+    "params": {
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "footer": {
+    "variant": "split",
+    "params": {
+     "flip": "no",
+     "orn": "none"
+    }
+   },
+   "motion": {
+    "variant": "crisp",
+    "params": {
+     "reveal": "rise",
+     "pace": "even"
+    }
+   }
+  },
+  "built": "2026-12-03"
  }
 ]
