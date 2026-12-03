@@ -103,6 +103,19 @@ jobs:
           # A scheduled resume that fails again goes on to the next businesses, so the day is not lost.
           AUTO_RESUME: ${{ steps.auto.outputs.run != '' && '1' || '' }}
         run: node pipeline/daily.mjs "${{ inputs.slug }}"
+      # A site that went live keeps its harvest (their pages and photos, as its content map points into them) in the
+      # private "harvests" release, so restyle-site.yml can rebuild or redesign it later. Run artifacts expire in days.
+      - name: Keep the harvest for later restyles
+        if: always() && steps.guard.outputs.skip != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if node -e "process.exit(require('./out/build/status.json').outcome==='live'?0:1)" 2>/dev/null; then
+            P=$(node -e "console.log(require('./out/build/target.json').project)")
+            gh release view harvests >/dev/null 2>&1 || gh release create harvests --prerelease --title "Kept harvests" --notes "Harvest of every live site (site/, brand.json, sources.json, photos.json), used by the Restyle a live site workflow."
+            FILES="site"; for f in brand.json sources.json photos.json; do [ -f "out/build/$f" ] && FILES="$FILES $f"; done
+            tar -czf "/tmp/$P.tar.gz" -C out/build $FILES && gh release upload harvests "/tmp/$P.tar.gz" --clobber
+          fi
       - uses: actions/upload-artifact@v4
         if: always() && steps.guard.outputs.skip != 'true'
         with:

@@ -1,0 +1,472 @@
+{
+ "about": "Reference content map for Nestova Interiors: what the AI content step must produce for this site. Values are [page path, block index] pointers into the harvest (out/build/site/site.json); text is always copied, never written. Used as the stand-in for the model while no API keys are available locally, and as a test case for the AI step later.",
+ "hero": {
+  "heading": [
+   "/",
+   1
+  ],
+  "sub": [
+   "/",
+   2
+  ],
+  "image": "m001",
+  "ctas": [
+   "Call Now",
+   "Get Free Consultation"
+  ]
+ },
+ "intro": {
+  "eyebrow": "About",
+  "heading": [
+   "/",
+   5
+  ],
+  "paragraphs": [
+   [
+    "/",
+    6
+   ],
+   [
+    "/",
+    7
+   ]
+  ],
+  "image": "m002",
+  "link": "Know More"
+ },
+ "services": {
+  "heading": [
+   "/",
+   9
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     11
+    ],
+    "text": [
+     "/",
+     12
+    ],
+    "image": "m033",
+    "icon": "home"
+   },
+   {
+    "title": [
+     "/",
+     14
+    ],
+    "text": [
+     "/",
+     15
+    ],
+    "image": "m021",
+    "icon": "kitchen"
+   },
+   {
+    "title": [
+     "/",
+     17
+    ],
+    "text": [
+     "/",
+     18
+    ],
+    "image": "m034",
+    "icon": "bed"
+   }
+  ]
+ },
+ "highlights": {
+  "heading": [
+   "/",
+   19
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     21
+    ],
+    "text": [
+     "/",
+     22
+    ],
+    "icon": "certificate"
+   },
+   {
+    "title": [
+     "/",
+     24
+    ],
+    "text": [
+     "/",
+     25
+    ],
+    "icon": "palette"
+   },
+   {
+    "title": [
+     "/",
+     27
+    ],
+    "text": [
+     "/",
+     28
+    ],
+    "icon": "factory"
+   },
+   {
+    "title": [
+     "/",
+     30
+    ],
+    "text": [
+     "/",
+     31
+    ],
+    "icon": "shield"
+   }
+  ]
+ },
+ "featured": {
+  "heading": [
+   "/",
+   32
+  ],
+  "images": [
+   "m004",
+   "m005",
+   "m006",
+   "m007",
+   "m008",
+   "m009",
+   "m010",
+   "m011"
+  ]
+ },
+ "stats": {
+  "image": "m012",
+  "items": [
+   [
+    "1",
+    "Years of Experienced"
+   ],
+   [
+    "15",
+    "Happy Clients"
+   ],
+   [
+    "15",
+    "Finished Projects"
+   ],
+   [
+    "93",
+    "Working Days"
+   ]
+  ],
+  "note": "Counters animate on the live site; the harvest caught them mid-count (13, 83). Final values read from the live site after the animation."
+ },
+ "testimonials": {
+  "heading": [
+   "/",
+   38
+  ],
+  "intro": [
+   "/",
+   39
+  ],
+  "items": [
+   [
+    40,
+    41,
+    null
+   ],
+   [
+    42,
+    43,
+    44
+   ],
+   [
+    45,
+    46,
+    47
+   ],
+   [
+    48,
+    49,
+    50
+   ],
+   [
+    51,
+    52,
+    53
+   ]
+  ]
+ },
+ "aboutPage": {
+  "heading": [
+   "/about-us",
+   1
+  ],
+  "intro": [
+   [
+    "/about-us",
+    2
+   ],
+   [
+    "/about-us",
+    3
+   ],
+   [
+    "/about-us",
+    4
+   ]
+  ],
+  "sections": [
+   {
+    "heading": [
+     "/about-us",
+     5
+    ],
+    "paragraphs": [
+     [
+      "/about-us",
+      6
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about-us",
+     7
+    ],
+    "paragraphs": [
+     [
+      "/about-us",
+      8
+     ],
+     [
+      "/about-us",
+      9
+     ]
+    ]
+   }
+  ],
+  "images": [
+   "m014",
+   "m015",
+   "m016",
+   "m017"
+  ],
+  "closing": {
+   "heading": [
+    "/about-us",
+    11
+   ],
+   "paragraphs": [
+    [
+     "/about-us",
+     12
+    ]
+   ]
+  }
+ },
+ "products": {
+  "heading": [
+   "/products",
+   0
+  ],
+  "intro": [
+   [
+    "/products",
+    1
+   ],
+   [
+    "/products",
+    2
+   ]
+  ],
+  "groups": [
+   {
+    "title": [
+     "/products",
+     3
+    ],
+    "paragraphs": [
+     [
+      "/products",
+      4
+     ],
+     [
+      "/products",
+      5
+     ]
+    ],
+    "images": [
+     "m015",
+     "m018",
+     "m019",
+     "m020",
+     "m021",
+     "m022",
+     "m023",
+     "m024"
+    ]
+   },
+   {
+    "title": [
+     "/products",
+     7
+    ],
+    "paragraphs": [
+     [
+      "/products",
+      8
+     ],
+     [
+      "/products",
+      9
+     ]
+    ],
+    "images": [
+     "m025",
+     "m026",
+     "m027",
+     "m028"
+    ]
+   },
+   {
+    "title": [
+     "/products",
+     11
+    ],
+    "paragraphs": [
+     [
+      "/products",
+      12
+     ]
+    ],
+    "images": [
+     "m016",
+     "m029",
+     "m030",
+     "m031"
+    ]
+   }
+  ]
+ },
+ "serviceDetails": {
+  "intro": [
+   [
+    "/services",
+    0
+   ],
+   [
+    "/services",
+    1
+   ]
+  ],
+  "tabTitles": [
+   2,
+   8
+  ],
+  "tabParagraphs": [
+   9,
+   22
+  ],
+  "perTab": 2,
+  "images": [
+   "m033",
+   "m012",
+   "m002",
+   "m001",
+   "m026",
+   "m016",
+   "m004"
+  ]
+ },
+ "careers": {
+  "page": "/careers"
+ },
+ "gallery": {
+  "groups": [
+   [
+    "/gallery",
+    0,
+    1
+   ],
+   [
+    "/gallery",
+    2,
+    3
+   ],
+   [
+    "/gallery",
+    4,
+    5
+   ]
+  ]
+ },
+ "blog": {
+  "intro": [
+   [
+    "/blog",
+    0
+   ],
+   [
+    "/blog",
+    1
+   ]
+  ],
+  "posts": [
+   [
+    2,
+    3,
+    4
+   ],
+   [
+    5,
+    6,
+    7
+   ],
+   [
+    8,
+    9,
+    10
+   ],
+   [
+    11,
+    12,
+    13
+   ]
+  ]
+ },
+ "contact": {
+  "heading": [
+   "/default/pages/contact",
+   0
+  ],
+  "intro": [
+   "/default/pages/contact",
+   1
+  ]
+ },
+ "footer": {
+  "about": "We create elegant and functional interior spaces that reflect your lifestyle and personality with modern design and premium quality materials.",
+  "services": [
+   "Interior Design",
+   "Modular Kitchen",
+   "Living Room Design",
+   "Bedroom Interiors",
+   "Home Renovation"
+  ],
+  "note": "Footer text and service list read from the original footer (the harvest clipped the first line)."
+ },
+ "decorative": [
+  "m003",
+  "m013",
+  "m032"
+ ]
+}

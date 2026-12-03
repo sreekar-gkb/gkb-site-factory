@@ -1,0 +1,207 @@
+{
+ "palette": {
+  "bg": "#141312",
+  "surface": "#1e1c1a",
+  "raised": "#292624",
+  "ink": "#f2ede9",
+  "muted": "#afa8a1",
+  "accent": "#d4af37",
+  "accentInk": "#141312",
+  "accentText": "#d4af37",
+  "paper": "#f8f6f0",
+  "paperInk": "#1c1917",
+  "paperMuted": "#6a635e",
+  "paperAccent": "#776119"
+ },
+ "fonts": {
+  "display": "Poppins",
+  "body": "Poppins",
+  "css": "https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap",
+  "weight": 600
+ },
+ "motion": "lively",
+ "radius": "sharp",
+ "home": "showcase",
+ "pageImages": {
+  "about": "m012",
+  "products": "m012",
+  "services": "m012",
+  "process": "m012",
+  "careers": "m012",
+  "gallery": "m012",
+  "clients": "m012",
+  "team": "m012",
+  "news": "m012",
+  "blog": "m012",
+  "contact": "m012"
+ },
+ "fontPair": "own-poppins",
+ "ground": "neutral",
+ "brandAccent": "#d4af37",
+ "mode": "light",
+ "shape": "rect",
+ "cards": "outline",
+ "buttons": "square",
+ "heads": "caps",
+ "eyebrow": "none",
+ "texture": "grain",
+ "recipe": {
+  "hero": "editorial",
+  "about": "layers",
+  "services": "accordion",
+  "highlights": "icons",
+  "projects": "masonry",
+  "stats": "ticker",
+  "process": "steps",
+  "reviews": "split",
+  "logos": "wall",
+  "cta": "accent",
+  "pageHero": "photo",
+  "footer": "wordmark"
+ },
+ "params": {
+  "hero": {
+   "align": "start"
+  },
+  "about": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "services": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "align": "start"
+  },
+  "highlights": {
+   "orn": "none"
+  },
+  "projects": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "stats": {
+   "flip": "no",
+   "orn": "none"
+  },
+  "process": {
+   "flip": "no",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "reviews": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "logos": {
+   "orn": "none"
+  },
+  "cta": {
+   "orn": "none",
+   "align": "start"
+  },
+  "pageHero": {
+   "align": "start"
+  },
+  "footer": {
+   "orn": "none",
+   "align": "start"
+  },
+  "motion": {
+   "reveal": "rise",
+   "pace": "even"
+  }
+ },
+ "layout": {
+  "hero": {
+   "variant": "editorial",
+   "params": {
+    "align": "start"
+   }
+  },
+  "about": {
+   "variant": "layers",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "services": {
+   "variant": "accordion",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start"
+   }
+  },
+  "highlights": {
+   "variant": "icons",
+   "params": {
+    "orn": "none"
+   }
+  },
+  "projects": {
+   "variant": "masonry",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "stats": {
+   "variant": "ticker",
+   "params": {
+    "flip": "no",
+    "orn": "none"
+   }
+  },
+  "process": null,
+  "reviews": {
+   "variant": "split",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "logos": null,
+  "cta": {
+   "variant": "accent",
+   "params": {
+    "orn": "none",
+    "align": "start"
+   }
+  },
+  "pageHero": {
+   "variant": "photo",
+   "params": {
+    "align": "start"
+   }
+  },
+  "footer": {
+   "variant": "wordmark",
+   "params": {
+    "orn": "none",
+    "align": "start"
+   }
+  },
+  "motion": {
+   "variant": "lively",
+   "params": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  }
+ },
+ "note": "Nestova brand: black + gold (#d4af37 / #eabf7b from their CSS), Poppins is their own font; Playfair Display added for headings (Cormorant was too thin, rejected 2026-11-27). (chosen by stored spec; brand colours #786030, #604818, #a87830, #eabf7b, #d4af37)",
+ "rhythm": "band-first"
+}
