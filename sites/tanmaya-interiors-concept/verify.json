@@ -1,14 +1,14 @@
 {
  "passed": true,
- "at": "2026-12-03T08:37:07.745Z",
+ "at": "2026-12-03T18:32:53.243Z",
  "lighthouse": {
   "perf": 99,
   "a11y": 100,
   "bp": 100,
   "lcp_s": 1.9,
   "cls": 0.002,
-  "tbt_ms": 5,
-  "weight_kb": 220,
+  "tbt_ms": 9,
+  "weight_kb": 272,
   "url": "https://tanmaya-interiors-concept.pages.dev"
  },
  "results": [
@@ -80,12 +80,52 @@
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 2.23 s, 247 KB loaded before scrolling (45 KB JS)"
+   "details": "LCP 1.64 s, 275 KB loaded before scrolling (46 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
    "pass": true,
    "details": "1188 chars"
+  },
+  {
+   "check": "every photo, frame and section has its content (phone and desktop, every page)",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "photos shown well: not stretched, not cropped away, not repeated, no overlapping sections",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "contact map pins the business (phone and desktop)",
+   "pass": true,
+   "details": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3807.9202436428386!2d78.5479938146133!3d17.367570407948236!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2"
+  },
+  {
+   "check": "phone: call bar, watermark and chat never cover each other or the footer",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "components work (dropdowns, lightbox, forms)",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "every call, email and WhatsApp link is theirs",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "page titles and the 404 page",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "every page on a phone: no layout shift, right-sized photos, light first load",
+   "pass": true,
+   "details": "heaviest: /mail 902 KB"
   },
   {
    "check": "no console or network errors",
@@ -95,21 +135,26 @@
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "319 frames, 95th percentile 16.8 ms, 0 over 50 ms"
+   "details": "314 frames, 95th percentile 16.8 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":96,\"a11y\":100,\"bp\":100,\"lcp_s\":2.4,\"cls\":0.002,\"tbt_ms\":1,\"weight_kb\":326}"
+   "details": "{\"perf\":96,\"a11y\":100,\"bp\":100,\"lcp_s\":2.5,\"cls\":0.002,\"tbt_ms\":26,\"weight_kb\":379,\"runs\":[95,96,96]}"
   }
  ],
  "lighthouse_local": {
   "perf": 96,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 2.4,
+  "lcp_s": 2.5,
   "cls": 0.002,
-  "tbt_ms": 1,
-  "weight_kb": 326
+  "tbt_ms": 26,
+  "weight_kb": 379,
+  "runs": [
+   95,
+   96,
+   96
+  ]
  }
 }

@@ -1,5 +1,5 @@
 {
- "started": "2026-12-03T08:33:10.263Z",
+ "started": "2026-12-03T18:12:59.044Z",
  "project": "tanmaya-interiors-concept",
  "change": "rebuild",
  "steps": [
@@ -11,22 +11,37 @@
   {
    "name": "Build",
    "ok": true,
-   "seconds": 22
+   "seconds": 27
   },
   {
    "name": "Verify",
-   "ok": true,
-   "seconds": 215
+   "ok": false,
+   "seconds": 376
   },
   {
-   "name": "Looks different from the other sites",
+   "name": "Verify (second pass)",
+   "ok": false,
+   "seconds": 388
+  },
+  {
+   "name": "Automatic fix 1",
    "ok": true,
    "seconds": 0
   },
   {
-   "name": "Deploy to Cloudflare Pages",
+   "name": "Build (fix 1)",
    "ok": true,
-   "seconds": 423
+   "seconds": 26
+  },
+  {
+   "name": "Verify",
+   "ok": true,
+   "seconds": 377
+  },
+  {
+   "name": "Deploy to Cloudflare Pages (checked there, repaired if needed)",
+   "ok": true,
+   "seconds": 703
   },
   {
    "name": "Save its look for future comparisons",

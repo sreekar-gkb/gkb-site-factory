@@ -21,7 +21,7 @@ The daily run's Issue warns when a slot has fewer than 10 unused layouts left.
 | process | 6 (3) | 88 | 3 | 85 |
 | reviews | 6 (3) | 128 | 3 | 125 |
 | logos | 6 (4) | 64 | 2 | 62 |
-| cta | 7 (1) | 88 | 6 | 82 |
+| cta | 7 (2) | 88 | 6 | 82 |
 | pageHero | 7 (1) | 154 | 6 | 148 |
 | footer | 6 (1) | 56 | 5 | 51 |
 | motion | 6 (0) | 48 | 6 | 42 |
@@ -77,7 +77,7 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 | accordion | rows that open to show each service's photo and text (many services, calm) | flip, ratio, orn, align | 2+ services, else list | 64 | nestova-interiors |
 | stack | photo cards that pile up on each other as you scroll (bold, modern) | flip, ratio, orn, plane | 3+ services, else cards | 64 | rainbow-home-renovation |
 | index | their services as a large typographic index in two columns, a small photo slides in on hover (editorial) | ratio, orn, align, plane | 3+ services, else list | 64 | - |
-| tiles | photo tiles that turn over in 3D on hover to show the text (playful, residential) | ratio, orn, align, plane | 2+ services, else cards | 64 | tanmaya-interiors (align=center, plane=layered) |
+| tiles | photo tiles that turn over in 3D on hover to show the text (playful, residential) | ratio, orn, align, plane | 2+ services, else cards | 64 | tanmaya-interiors (ratio=wide, align=center, plane=layered) |
 
 ## highlights
 
@@ -152,13 +152,13 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 
 | Variant | What it looks like | Parameters | Needs | Layouts | Used by |
 |---|---|---|---|---|---|
-| band | large heading and buttons on a tinted dark band | orn, align | - | 8 | home-swarga |
+| band | large heading and buttons on a tinted dark band | orn, align | - | 8 | home-swarga; tanmaya-interiors (align=center) |
 | split | photo half and contact details half | flip, orn | - | 8 | bnb-associates |
 | accent | brand colour as the ground with a rotating badge (bold) | orn, align | - | 8 | nestova-interiors |
 | card | their photo full width with a contact card floating over it (hospitality, luxury) | flip, orn, align, plane | - | 32 | idesign-interiors-and-decors (align=center, plane=layered) |
 | minimal | one huge call-to-action line with an arrow, facts beneath (quiet, confident) | orn, align | - | 8 | rainbow-home-renovation (align=center) |
 | photo | call to action over a darkened photo that moves slower than the page (dramatic) | ratio, align | - | 8 | - |
-| columns | cards to call, write, visit and send an enquiry, each with its action (practical, corporate) | orn, align, plane | - | 16 | tanmaya-interiors (align=center) |
+| columns | cards to call, write, visit and send an enquiry, each with its action (practical, corporate) | orn, align, plane | - | 16 | - |
 
 ## pageHero
 

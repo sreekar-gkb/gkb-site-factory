@@ -1109,7 +1109,7 @@
    "process": "cards",
    "reviews": "spotlight",
    "logos": "cards",
-   "cta": "columns",
+   "cta": "band",
    "pageHero": "mosaic",
    "footer": "centered"
   },
@@ -1128,7 +1128,7 @@
     "plane": "layered"
    },
    "services": {
-    "ratio": "auto",
+    "ratio": "wide",
     "orn": "none",
     "align": "center",
     "plane": "layered"
@@ -1163,8 +1163,7 @@
    },
    "cta": {
     "orn": "none",
-    "align": "center",
-    "plane": "flat"
+    "align": "center"
    },
    "pageHero": {
     "flip": "no",
@@ -1194,7 +1193,7 @@
    "services": {
     "variant": "tiles",
     "params": {
-     "ratio": "auto",
+     "ratio": "wide",
      "orn": "none",
      "align": "center",
      "plane": "layered"
@@ -1207,11 +1206,10 @@
    "reviews": null,
    "logos": null,
    "cta": {
-    "variant": "columns",
+    "variant": "band",
     "params": {
      "orn": "none",
-     "align": "center",
-     "plane": "flat"
+     "align": "center"
     }
    },
    "pageHero": {
