@@ -30,15 +30,46 @@ permissions:
   issues: write
   models: read   # GitHub Models (free, no key): build/llm.mjs calls it with the workflow token
   actions: write
-concurrency:
-  group: daily-site
-  cancel-in-progress: false
+# One run at a time with the Restyle workflow (both write the registry), first come first served: the "wait" job
+# (pipeline/wait-turn.mjs) waits for earlier runs of either workflow. Not GitHub's concurrency queue: that keeps
+# only one waiting run and cancels it when another arrives.
 jobs:
+  wait:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    outputs:
+      skip: ${{ steps.live.outputs.skip }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            pipeline/wait-turn.mjs
+            data/redesigned.json
+          sparse-checkout-cone-mode: false
+      # A scheduled run on a day a site already went live does nothing, without waiting its turn first.
+      - name: Skip if a site already went live today
+        id: live
+        if: github.event_name == 'schedule'
+        run: |
+          if node -e "const d=new Date().toISOString().slice(0,10);process.exit(require('./data/redesigned.json').some(r=>r.built===d)?0:1)"; then
+            echo "A site already went live today: nothing to do"; echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Wait for earlier Daily site and Restyle runs to finish
+        if: steps.live.outputs.skip != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node pipeline/wait-turn.mjs
   site:
+    needs: wait
+    if: needs.wait.outputs.skip != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 150
     steps:
+      # The latest commit of the branch, not the one this run was started on: a run that waited its turn must see the
+      # records (live sites, failed attempts) and code that earlier runs pushed meanwhile.
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
       - uses: actions/setup-node@v4
         with:
           node-version: 22

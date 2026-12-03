@@ -21,15 +21,36 @@ permissions:
   contents: write
   issues: write
   models: read   # GitHub Models (free, no key): build/llm.mjs calls it with the workflow token
-concurrency:
-  group: daily-site   # never at the same time as the daily run: both write the registry
-  cancel-in-progress: false
+  actions: read   # pipeline/wait-turn.mjs lists the runs ahead of this one
+# One run at a time with the Daily site workflow (both write the registry), first come first served: the "wait" job
+# (pipeline/wait-turn.mjs) waits for earlier runs of either workflow. Not GitHub's concurrency queue: that keeps
+# only one waiting run and cancels it when another arrives.
 jobs:
+  wait:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    outputs:
+      skip: ${{ steps.live.outputs.skip }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            pipeline/wait-turn.mjs
+            data/redesigned.json
+          sparse-checkout-cone-mode: false
+      - name: Wait for earlier Daily site and Restyle runs to finish
+        if: steps.live.outputs.skip != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node pipeline/wait-turn.mjs
   restyle:
+    needs: wait
     runs-on: ubuntu-latest
     timeout-minutes: 150
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4   # latest commit: a run that waited sees what earlier runs pushed
+        with:
+          ref: ${{ github.ref }}
       - uses: actions/setup-node@v4
         with:
           node-version: 22
