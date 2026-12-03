@@ -37,7 +37,26 @@ function setSlot(slot, variants, want = {}, why) {
   return false;
 }
 
+// Which sections a failed check names (pipeline/ui-checks.mjs puts the data-slot name first: "services: ...").
+const detailsOf = check => String((verify.results || []).find(r => r.check === check)?.details || '');
+const slotsIn = (text, re) => [...new Set([...text.matchAll(re)].map(m => m[1]).filter(s => spec.recipe?.[s]))];
+const otherVariant = (slot, why, want = {}) => setSlot(slot, L.variants(slot).filter(v => v !== spec.recipe[slot]), want, why);
 for (const check of failed) {
+  if (/every photo, frame and section has its content/.test(check)) {
+    // Empty photo frames (IDesign's service cards with no photos): that section moves to a variant whose content
+    // minimum (catalog "min", L.fits) the site meets, so it never draws a frame it cannot fill.
+    const d = detailsOf(check);
+    const slots = slotsIn(d, /(?:no photo: |, )(\w+)(?: \(\.|: \d+ tall cards)/g).concat(slotsIn(d, /empty sections: ([\w, ]+)/g));
+    let any = false; for (const s of slots) any = otherVariant(s, 'empty photo frames') || any;
+    if (!any) notMine.push(check);
+    continue;
+  }
+  if (/photos shown well/.test(check)) {
+    // Stretched or over-cropped photos (Tanmaya's landscape photos in portrait tiles): frames follow the photos' own
+    // shape (ratio auto), or the section moves to another variant.
+    for (const s of slotsIn(detailsOf(check), /(?:blurry|hard): (\w+):/g)) setSlot(s, [spec.recipe[s]], { ratio: 'auto' }, 'photos stretched or cropped') || otherVariant(s, 'photos stretched or cropped');
+    continue;
+  }
   if (/LCP|Lighthouse/.test(check)) {
     const cur = spec.recipe.hero;
     if (!lightHeroes.includes(cur)) setSlot('hero', lightHeroes, {}, 'slow first screen');

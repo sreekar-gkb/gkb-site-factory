@@ -1,0 +1,26 @@
+// Deploy with automatic repair (used by pipeline/daily.mjs and pipeline/restyle.mjs instead of calling deploy.mjs).
+// deploy.mjs checks the site on a Cloudflare preview and again on production (rolling back on a failure). When either
+// check fails, the failures are repaired like a failed local check (pipeline/repair.mjs: design, menu, content),
+// the site is rebuilt and checked locally, and it is deployed again. At most 2 repair rounds.
+// Usage: node pipeline/ship.mjs   exit 0 live · 1 Cloudflare/network trouble (retry as it is) · 2 failed checks it
+//                                 could not repair (production unchanged or rolled back)
+import fs from 'node:fs';
+import { spawnSync } from 'node:child_process';
+
+const node = (...args) => { console.log(`\n--- ${args.join(' ')}`); return spawnSync('node', args, { stdio: 'inherit', env: process.env, shell: process.platform === 'win32' }).status; };
+for (let round = 0; ; round++) {
+  const code = node('pipeline/deploy.mjs');
+  if (code === 0) process.exit(0);
+  if (code !== 3 && code !== 4) process.exit(1);
+  const where = code === 3 ? 'preview' : 'live';
+  if (round >= 2) { console.log(`Still failing on Cloudflare (${where}) after ${round} repair rounds`); process.exit(2); }
+  // The failed Cloudflare check becomes the result to repair from (repair.mjs and fix.mjs read verify.json).
+  fs.copyFileSync(`out/build/verify-${where}.json`, 'out/build/verify.json');
+  console.log(`\n=== Repair ${round + 1}: the ${where} check on Cloudflare failed`);
+  if (node('pipeline/repair.mjs') !== 0) { console.log('Nothing to repair automatically'); process.exit(2); }
+  if (node('pipeline/build.mjs') !== 0) process.exit(2);
+  // Local check (twice on a miss, like the pipeline's own verify) before uploading again.
+  if (node('pipeline/verify.mjs') !== 0 && node('pipeline/verify.mjs') !== 0) {
+    if (node('pipeline/repair.mjs') !== 0 || node('pipeline/build.mjs') !== 0 || node('pipeline/verify.mjs') !== 0) { console.log('The repaired site fails its local check'); process.exit(2); }
+  }
+}

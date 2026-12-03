@@ -9,7 +9,11 @@ const b = site.business;
 // with the address, so Google pins their listing when it knows them, and the address when it does not.
 const inAddress = b.address.toLowerCase().includes(b.name.replace(/[™®]/g, '').toLowerCase().split(/\s+/)[0]);
 const query = [inAddress ? '' : b.name.replace(/[™®]/g, ''), b.address, /hyderabad/i.test(b.address) ? '' : b.city].filter(Boolean).join(', ');
-const map = b.map || (b.address ? `https://maps.google.com/maps?q=${encodeURIComponent(query)}&z=16&output=embed` : '');
+// Order: their own embed (their listing) -> the coordinates of their address (always a pin) -> a text search (pins
+// only when Google knows them; kept as a last resort).
+const map = b.map
+  || (b.geo ? `https://maps.google.com/maps?q=${b.geo.lat},${b.geo.lng}&z=16&output=embed`
+  : b.address ? `https://maps.google.com/maps?q=${encodeURIComponent(query)}&z=16&output=embed` : '');
 ---
   <section class="section">
     <div class="wrap ct">

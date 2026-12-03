@@ -185,6 +185,10 @@ html[data-mode="light"][data-logo="light"] .nav--overlay[data-scrolled="true"] .
 html[data-logo="dark"][data-mode="dark"] .nav__brand img, html[data-logo="dark"] .nav--overlay .nav__brand img,
 html[data-logo="dark"] .ft__brand img { background: #fff; padding: 6px 10px; border-radius: var(--r); box-sizing: content-box; }
 
+/* A logo saved on its own background (spec.logoTone "plate"): a deliberate badge in that colour, padded and rounded,
+   so the image's edges never show as a box (Tanmaya's white JPG sat in a black chip). */
+html[data-logo="plate"] .nav__brand img, html[data-logo="plate"] .ft__brand img { background: var(--logo-plate, #fff); padding: 6px 12px; border-radius: var(--r); box-sizing: content-box; box-shadow: 0 1px 0 rgb(0 0 0 / .06), 0 6px 18px rgb(0 0 0 / .12); }
+
 /* Strip + nav pinned at the top (Base.astro). Above the phone menu (z 80) so its close button stays reachable. */
 .topbar { position: sticky; top: 0; z-index: 85; }
 

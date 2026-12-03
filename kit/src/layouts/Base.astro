@@ -22,6 +22,7 @@ const vars = Object.entries({
   'l-bg': p.paper, 'l-surface': `color-mix(in srgb, ${p.paper} 93%, ${p.paperInk})`, 'l-raised': `color-mix(in srgb, ${p.paper} 35%, #fff)`,
   'l-ink': p.paperInk, 'l-muted': p.paperMuted, 'l-accent-text': p.paperAccent,
   accent: p.accent, 'accent-ink': p.accentInk,
+  ...(spec.logoPlate ? { 'logo-plate': spec.logoPlate } : {}),
 }).map(([k, v]) => `--${k}:${v}`).join(';') + `;--font-display:'${spec.fonts.display}',Georgia,serif;--font-body:'${spec.fonts.body}',system-ui,sans-serif;--display-weight:${spec.fonts.weight}`;
 
 const ld = {

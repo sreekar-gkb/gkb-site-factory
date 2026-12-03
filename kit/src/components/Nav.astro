@@ -4,6 +4,7 @@
 import { site, navLinks, tel, phone } from '../lib/site';
 const { overlay = false } = Astro.props as { overlay?: boolean };
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+const mobileLinks = navLinks.flatMap(l => l.children ? [...(l.children.some(c => c.href === l.href) ? [] : [l]), ...l.children] : [l]);
 ---
 <header class:list={['nav', { 'nav--overlay': overlay }]} data-nav-bar transition:animate="none">
   <div class="nav__in">
@@ -22,8 +23,9 @@ const path = Astro.url.pathname.replace(/\/$/, '') || '/';
     <button type="button" class="nav__menu" data-menu-toggle aria-expanded="false" aria-controls="mobile-menu" aria-label="Menu"><span></span><span></span></button>
   </div>
 </header>
-<div class="mmenu" data-menu id="mobile-menu">
-  <ul>{navLinks.flatMap(l => l.children ?? [l]).map((l, i) => <li style={`--i:${i}`}><a href={l.href} aria-current={l.href === path ? 'page' : undefined}>{l.label}</a></li>)}</ul>
+<!-- Phones and tablets: every link of the bar, a dropdown's own page included (Rainbow's /services was missing). -->
+<div class:list={['mmenu', { 'mmenu--long': mobileLinks.length > 7 }]} data-menu id="mobile-menu">
+  <ul>{mobileLinks.map((l, i) => <li style={`--i:${i}`}><a href={l.href} aria-current={l.href === path ? 'page' : undefined}>{l.label}</a></li>)}</ul>
   {phone && <a class="btn" href={tel}>Call {phone}</a>}
 </div>
 <style>
@@ -38,7 +40,11 @@ const path = Astro.url.pathname.replace(/\/$/, '') || '/';
   .nav ul { display: flex; gap: 30px; list-style: none; margin: 0; padding: 0; }
   .nav ul a { position: relative; display: block; padding: 10px 0; text-decoration: none; color: color-mix(in srgb, var(--ink) 82%, transparent);
     font: 400 .9rem/1 var(--font-body); letter-spacing: .04em; transition: color .3s; white-space: nowrap; }
-  /* A menu too long for one row (lib/ui.ts sets data-compact): the menu button, as on phones. */
+  /* A long menu (lib/ui.ts): first tighter spacing (data-tight), then the menu button, as on phones (data-compact). */
+  .nav[data-tight] .nav__in, .nav[data-tight] nav > ul { gap: 18px; }
+  .nav[data-tight] ul a { letter-spacing: 0; font-size: .86rem; }
+  /* The last dropdown ("More") opens toward the page, not past the right edge of the screen. */
+  .nav__dd:last-child .nav__sub { left: auto; right: -18px; }
   .nav[data-compact] nav, .nav[data-compact] .nav__cta { display: none; }
   .nav[data-compact] .nav__menu { display: grid; }
   .nav ul a::after { content: ''; position: absolute; left: 0; right: 0; bottom: 2px; height: 1px; background: var(--accent); transform: scaleX(0); transition: transform .35s; }
@@ -57,11 +63,17 @@ const path = Astro.url.pathname.replace(/\/$/, '') || '/';
   .nav__menu span { display: block; width: 26px; height: 1.5px; background: currentColor; transition: transform .3s; }
   .nav__menu[aria-expanded="true"] span:first-child { transform: translateY(4.25px) rotate(45deg); }
   .nav__menu[aria-expanded="true"] span:last-child { transform: translateY(-4.25px) rotate(-45deg); }
-  .mmenu { position: fixed; inset: 0; z-index: 80; display: none; flex-direction: column; justify-content: center; gap: 36px; padding: 180px 28px 48px; background: var(--bg); overflow-y: auto; }
+  /* Under the bar (z-index 50), so the menu button stays on top and closes the menu (at 80 the open menu covered it). */
+  /* "safe center": a long menu starts at the top and scrolls instead of being pushed up behind the bar (Tanmaya's
+     Home and About were unreachable). The top padding clears the bar (lib/ui.ts sets it from the bar's height). */
+  .mmenu { position: fixed; inset: 0; z-index: 45; display: none; flex-direction: column; justify-content: safe center; gap: 36px; padding: var(--mmenu-top, 150px) 28px 48px; background: var(--bg); overflow-y: auto; overscroll-behavior: contain; }
   .mmenu[data-open] { display: flex; }
   .mmenu ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
   .mmenu li { animation: gkbRise .5s calc(var(--i) * 45ms) both; }
   .mmenu a:not(.btn) { font: 500 clamp(2rem, 9vw, 2.8rem)/1.3 var(--font-display); text-decoration: none; }
+  /* A long menu (more than 7 links): smaller type, so long page names fit a phone. */
+  .mmenu--long a:not(.btn) { font-size: clamp(1.3rem, 5.6vw, 1.75rem); line-height: 1.35; }
+  .mmenu--long ul { gap: 10px; }
   .mmenu a[aria-current="page"] { color: var(--accent-text); }
   @media (max-width: 1080px) { .nav nav, .nav__cta { display: none; } .nav__menu { display: grid; } .nav__in { min-height: 72px; } .nav__brand img { height: 46px; } .nav--overlay { margin-bottom: -72px; } }
 </style>

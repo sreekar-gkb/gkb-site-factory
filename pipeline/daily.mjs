@@ -34,10 +34,13 @@ else {
 const save = () => fs.writeFileSync('out/build/status.json', JSON.stringify(status, null, 1));
 const read = (f, d = null) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return d; } };
 
-// The workflow step is stopped by GitHub at 135 minutes (daily-site.yml); this run keeps its own clock so it always
+// The workflow step is stopped by GitHub at 175 minutes (daily-site.yml); this run keeps its own clock so it always
 // ends cleanly before that: no step starts with under 4 minutes left, and each step's limit is cut to the time left.
 // A run that runs out of time is recorded like any failure and can be resumed from where it stopped.
-const RUN_START = Date.now(), DEADLINE_MIN = Number(process.env.DEADLINE_MIN || 125);
+const RUN_START = Date.now(), DEADLINE_MIN = Number(process.env.DEADLINE_MIN || 165);
+// 165: one large business measured 77 min to its local checks (harvest 23, screenshots 12, content map 26 while
+// Gemini answered 503), plus about 15 min to deploy (Cloudflare preview check, production check, Lighthouse) and
+// up to two repair rounds; a second business is started only before BUDGET_MIN.
 const minutesLeft = () => DEADLINE_MIN - (Date.now() - RUN_START) / 60000;
 function step(name, cmd, args, { timeoutMin = 60, allowFail = false, key = '' } = {}) {
   if (key && skip(key)) { console.log(`\n=== ${name}: reused from the earlier run`); status.steps.push({ name, ok: true, seconds: 0, reused: true }); save(); return true; }
@@ -54,11 +57,12 @@ function step(name, cmd, args, { timeoutMin = 60, allowFail = false, key = '' } 
 
 // One business at a time. A business that fails for reasons of its own (site will not open, harvest finds too
 // little, the model cannot map it, checks or review fail) is recorded and the next-worst business is built
-// instead, so one bad website never costs the day. Limits keep credits safe: at most MAX_BUSINESSES per run,
-// and no new business is started after BUDGET_MIN minutes. Infrastructure failures (deploy, nothing left to
+// instead, so one bad website never costs the day. Limits keep the free models' daily quotas for retries and
+// repairs: at most MAX_BUSINESSES (2) fresh businesses per run (about 15-20 model requests each; Workers AI's
+// 10,000 daily Neurons cover only a handful of full content maps), and no new business after BUDGET_MIN minutes. Infrastructure failures (deploy, nothing left to
 // build) stop at once: trying another business would fail the same way.
 // A scheduled resume (AUTO_RESUME, daily-site.yml) that fails again goes on to fresh businesses like a normal run.
-const MAX_BUSINESSES = slug || (from && !process.env.AUTO_RESUME) ? 1 : 3, BUDGET_MIN = 60, runStart = Date.now();
+const MAX_BUSINESSES = slug || (from && !process.env.AUTO_RESUME) ? 1 : 2, BUDGET_MIN = 70, runStart = Date.now();
 const tried = []; // slugs that failed in this run: pick.py skips them (PICK_EXCLUDE)
 status.attempts = [];
 let outcome = 'failed', why = '', stopAll = false;
@@ -137,21 +141,28 @@ for (let n = 1; n <= MAX_BUSINESSES && !stopAll; n++) {
     step('Build the site', 'node', ['pipeline/build.mjs'], { timeoutMin: 20 });
     // A check can trip on timing on a busy runner: one more full pass before it counts (no model calls, ~4 min).
     let verified = skip('verify') ? read('out/build/verify.json', {}).passed === true : retry('Verify (16 checks)', 'node', ['pipeline/verify.mjs'], { timeoutMin: 30, allowFail: true });
-    // Automatic fixes (pipeline/fix.mjs): a failed design check is fixed in code (lighter hero, calmer motion...),
-    // rebuilt and verified again, at most twice. Content checks are not changed here: they stay failed.
+    // Automatic repair (pipeline/repair.mjs): design checks fixed in code (lighter hero, calmer motion...), a menu too
+    // long for one row shortened, content checks answered with a fresh content map (once); rebuilt and verified
+    // again, at most twice.
     for (let round = 1; !verified && round <= 2; round++) {
-      if (!step(`Automatic fix ${round}`, 'node', ['pipeline/fix.mjs'], { timeoutMin: 2, allowFail: true })) break;
+      if (!step(`Automatic fix ${round}`, 'node', ['pipeline/repair.mjs'], { timeoutMin: 30, allowFail: true })) break;
       step(`Build the site (fix ${round})`, 'node', ['pipeline/build.mjs'], { timeoutMin: 20 });
       verified = retry(`Verify after fix ${round}`, 'node', ['pipeline/verify.mjs'], { timeoutMin: 30, allowFail: true });
     }
     // Looks different: the finished home page is compared with every earlier site's look (pipeline/looks.mjs, no
-    // model calls). Too alike: the design is moved away from those sites once (spec-ai LOOKS_AVOID), rebuilt, re-checked.
+    // model calls). Too alike: the design is moved away from those sites (spec-ai LOOKS_AVOID, every look-alike so far),
+    // rebuilt and re-checked, up to twice (BnB needed more than one move away from Nestova).
     if (verified && !step('Looks different from earlier sites', 'node', ['pipeline/looks.mjs', 'check'], { timeoutMin: 5, allowFail: true })) {
-      process.env.LOOKS_AVOID = (read('out/build/looks.json', {}).alike || []).join(',');
-      step('AI design spec, moved away from look-alikes', 'node', ['pipeline/spec-ai.mjs'], { timeoutMin: 10 });
-      step('Build the site again', 'node', ['pipeline/build.mjs'], { timeoutMin: 20 });
-      verified = retry('Verify (16 checks)', 'node', ['pipeline/verify.mjs'], { timeoutMin: 30, allowFail: true });
-      const different = verified && step('Looks different from earlier sites (second try)', 'node', ['pipeline/looks.mjs', 'check'], { timeoutMin: 5, allowFail: true });
+      const avoid = new Set();
+      let different = false;
+      for (let t = 1; t <= 2 && verified && !different; t++) {
+        (read('out/build/looks.json', {}).alike || []).forEach(a => avoid.add(a));
+        process.env.LOOKS_AVOID = [...avoid].join(',');
+        step(`AI design spec, moved away from look-alikes (${t})`, 'node', ['pipeline/spec-ai.mjs'], { timeoutMin: 10 });
+        step(`Build the site again (${t})`, 'node', ['pipeline/build.mjs'], { timeoutMin: 20 });
+        verified = retry(`Verify (look-alike ${t})`, 'node', ['pipeline/verify.mjs'], { timeoutMin: 30, allowFail: true });
+        different = verified && step(`Looks different from earlier sites (try ${t + 1})`, 'node', ['pipeline/looks.mjs', 'check'], { timeoutMin: 5, allowFail: true });
+      }
       delete process.env.LOOKS_AVOID;
       if (verified && !different) throw Object.assign(new Error(`still looks like ${(read('out/build/looks.json', {}).alike || []).join(', ')}`), { step: 'looks' });
     }
@@ -163,8 +174,14 @@ for (let n = 1; n <= MAX_BUSINESSES && !stopAll; n++) {
     if (review.verdict === 'hold' && !skip('review')) throw Object.assign(new Error(`design review says hold: ${review.summary || ''}`), { step: 'review' });
     if (!canDeploy) { outcome = 'built, not deployed (DEPLOY=0)'; }
     else {
-      try { retry('Deploy to Cloudflare Pages', 'node', ['pipeline/deploy.mjs'], { timeoutMin: 20 }); }
-      catch (e) { stopAll = true; throw e; } // Cloudflare/token trouble: another business would fail the same way
+      // pipeline/ship.mjs: deploy.mjs checks the site on a Cloudflare preview and on production (rolling back on a
+      // failure) and a failed check there is repaired and deployed again (at most twice). Exit 1 = Cloudflare/token
+      // trouble: another business would fail the same way. Exit 2 = this site's checks could not be repaired.
+      if (!step('Deploy to Cloudflare Pages (checked there, repaired if needed)', 'node', ['pipeline/ship.mjs'], { timeoutMin: 60, allowFail: true })) {
+        const code = status.steps.at(-1).exit;
+        if (code !== 2) stopAll = true;
+        throw Object.assign(new Error(code === 2 ? 'failed its checks on Cloudflare and could not be repaired automatically' : `Deploy to Cloudflare Pages failed (exit ${code})`), { step: 'deploy' });
+      }
       status.live = read('out/build/deploy.json')?.live;
       outcome = 'live'; // live from here on: the two steps below can fail (or run out of time) without undoing that
       try { step('Draft the email (not sent)', 'node', ['pipeline/email.mjs'], { timeoutMin: 2, allowFail: true }); } catch (e) { console.log(`Email draft skipped: ${e.message}`); }

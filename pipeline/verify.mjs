@@ -18,6 +18,7 @@ import http from 'node:http';
 import { createRequire } from 'node:module';
 import { chromium } from 'playwright';
 import { isErrorPage, isTheirPage } from './lib/map.mjs';
+import { uiChecks } from './ui-checks.mjs';
 
 const require = createRequire(import.meta.url);
 const AXE = fs.readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
@@ -71,7 +72,9 @@ const paths = (!process.env.VERIFY_URL && fs.existsSync(DIST) ? walk(DIST)
   .map(p => p === '/' || p === '/.' ? '/' : p.replace(/\/$/, '')).filter(p => p !== '/404')
   : (site.pages || []).map(p => p.path))
   .sort((a, b) => (a === '/' ? -1 : b === '/' ? 1 : a.localeCompare(b)));
-const browser = await chromium.launch({ headless: true, args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
+// VERIFY_NO_GPU=1: a machine whose Chromium GPU process hangs (opening a page never returns) runs without it.
+const NO_GPU = process.env.VERIFY_NO_GPU === '1' ? ['--disable-gpu'] : [];
+const browser = await chromium.launch({ headless: true, args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', ...NO_GPU] });
 const errors = [];
 const watch = (pg, where) => {
   // Chrome's "Failed to load resource: ... 404" console line names no file, so HTTP errors are logged from the
@@ -326,6 +329,8 @@ add('page transition (nav click) works', transOk, transOk ? `ok (${target})` : t
     });
     if (!n) continue;
     const at = `${w}px`;
+    // On a desktop screen the menu itself shows; the menu button is for phones and tablets (and a squeezed laptop).
+    if (w >= 1280 && !n.shown) navFails.push(`${at}: the menu does not fit (only the menu button shows on a desktop screen)`);
     for (const t of n.shown ? n.top : []) {
       if (t.wraps) navFails.push(`${at}: "${t.label}" wraps onto more than one line`);
       if (t.hitsLogo || t.hitsCta) navFails.push(`${at}: "${t.label}" overlaps the ${t.hitsLogo ? 'logo' : 'call button'}`);
@@ -341,6 +346,44 @@ add('page transition (nav click) works', transOk, transOk ? `ok (${target})` : t
       const bad = [...new Set([...n.top.map(t => t.label).filter(l => l.length > 28), ...[...all, ...n.footer].filter(l => BAD.test(l) || l.length > 48)])];
       if (bad.length) navFails.push(`labels that are not words: ${bad.map(l => `"${l}"`).join(', ')}`);
     }
+  }
+  // Phones and tablets (as devices: touch, mobile viewport): the menu button shows, opens a menu with every page
+  // link visible, and closes again.
+  for (const [w, h] of [[390, 844], [768, 1024]]) {
+    const mp = await (await browser.newContext({ viewport: { width: w, height: h }, isMobile: w < 768, hasTouch: true })).newPage(); watch(mp, `${w}px`);
+    const dev = w < 768 ? 'phone' : 'tablet';
+    try {
+      await mp.goto(BASE + '/', { waitUntil: 'load' }); await mp.waitForTimeout(400);
+      const btn = mp.locator('[data-menu-toggle]').first();
+      if (!(await btn.isVisible().catch(() => false))) { navFails.push(`${w}px: no menu button on a ${dev}`); continue; }
+      if (await mp.locator('header nav[aria-label="Main"]').isVisible().catch(() => false)) navFails.push(`${w}px: the desktop menu shows on a ${dev}`);
+      // A real tap (it fails when something covers the button, as the open menu once did).
+      const tap = () => btn.tap({ timeout: 5000 });
+      await tap(); await mp.waitForTimeout(500);
+      // Every link is really usable: the first sits below the bar and is what a finger hits at its spot (not hidden
+      // behind the bar, as when a long centred menu pushed Home and About above the screen), and scrolling the menu
+      // reaches the last one the same way.
+      const open = await mp.evaluate(async () => {
+        const m = document.querySelector('[data-menu]'); const links = m ? [...m.querySelectorAll('a[href^="/"]')] : [];
+        const bar = document.querySelector('[data-nav-bar]')?.getBoundingClientRect().bottom || 0;
+        const hit = a => { const r = a.getBoundingClientRect(); const el = document.elementFromPoint(r.left + Math.min(r.width / 2, 20), r.top + r.height / 2); return r.top >= bar - 1 && r.bottom <= innerHeight + 1 && (el === a || a.contains(el)); };
+        if (!m?.hasAttribute('data-open') || !links.length) return { open: false };
+        m.scrollTop = 0; await new Promise(r => setTimeout(r, 100));
+        const first = hit(links[0]);
+        links.at(-1).scrollIntoView({ block: 'center' }); await new Promise(r => setTimeout(r, 150));
+        const last = hit(links.at(-1)); m.scrollTop = 0;
+        return { open: true, links: links.length, first, last, firstText: links[0].textContent.trim(), lastText: links.at(-1).textContent.trim() };
+      });
+      if (!open.open) navFails.push(`${w}px: the menu button does not open the menu on a ${dev}`);
+      else {
+        if (!open.first) navFails.push(`${w}px: the first menu link ("${open.firstText}") is hidden or behind the bar on a ${dev}`);
+        if (!open.last) navFails.push(`${w}px: the last menu link ("${open.lastText}") cannot be reached on a ${dev}`);
+      }
+      try { await tap(); } catch { navFails.push(`${w}px: the menu button cannot be tapped again to close the menu on a ${dev} (something covers it)`); }
+      await mp.waitForTimeout(300);
+      if (await mp.evaluate(() => document.querySelector('[data-menu]')?.hasAttribute('data-open'))) navFails.push(`${w}px: the menu does not close again on a ${dev}`);
+    } catch (e) { navFails.push(`${w}px: the ${dev} menu could not be used: ${String(e.message).split('\n')[0].slice(0, 120)}`); }
+    finally { await mp.context().close(); }
   }
   const uniq = [...new Set(navFails)];
   add('navigation reads well (one row, no overlaps, no repeats, real labels)', !uniq.length, uniq.slice(0, 8).join(' | '));
@@ -371,6 +414,9 @@ if (!REMOTE) add('home: LCP under 2.5 s on a throttled phone', lcp > 0 && lcp < 
 const llms = await (await fetch(BASE + '/llms.txt')).text().catch(() => '');
 add('llms.txt describes the business', llms.includes(site.business.name) && llms.includes('unofficial redesign concept'), `${llms.length} chars`);
 
+// Every component on every page, end to end (pipeline/ui-checks.mjs): frames and sections filled, map pin, phone layers,
+// dropdowns, carousels, rails, tabs, filters, accordions, lightbox, video, form, contact links, titles, 404, weight.
+await uiChecks({ browser, BASE, paths, site, add, watch });
 add('no console or network errors', !errors.length, errors.slice(0, 6).join(' | '));
 const chromePath = chromium.executablePath();
 await browser.close();
@@ -379,7 +425,7 @@ await browser.close();
 if (!REMOTE) {
   // Own browser with default (GPU-style) compositing: the main one runs software WebGL (swiftshader) for the 3D
   // check, which makes every composited frame slow and would make this measurement meaningless.
-  const sb = await chromium.launch({ headless: true });
+  const sb = await chromium.launch({ headless: true, args: NO_GPU });
   const sp = await (await sb.newContext({ viewport: { width: 1440, height: 900 } })).newPage();
   await sp.goto(BASE + '/', { waitUntil: 'load' }); await sp.waitForTimeout(2500);
   await sp.evaluate(() => { window.__f = []; let last = performance.now(); const loop = n => { window.__f.push(n - last); last = n; requestAnimationFrame(loop); }; requestAnimationFrame(loop); });
@@ -411,10 +457,11 @@ ${se}`.slice(0, 600))) : ok(so)));
       tbt_ms: Math.round(lh.audits['total-blocking-time'].numericValue), weight_kb: Math.round(lh.audits['total-byte-weight'].numericValue / 1024) };
   };
   // Lighthouse itself sometimes crashes (Chrome start-up or temp-folder clean-up on a busy machine): one more try.
-  lighthouse = await once().catch(e => { console.log(`Lighthouse crashed (${String(e.message).split('\n').pop().slice(0, 120)}): running it once more`); return once(); });
-  // Lighthouse scores move several points between runs on a busy machine: a miss is measured once more and the
-  // better run counts (both are recorded).
-  if (lighthouse.perf < 80) { const again = await once(); if (again.perf > lighthouse.perf) { again.first_run_perf = lighthouse.perf; lighthouse = again; } else lighthouse.second_run_perf = again.perf; }
+  const safe = () => once().catch(e => { console.log(`Lighthouse crashed (${String(e.message).split('\n').pop().slice(0, 120)}): running it once more`); return once(); });
+  // Scores move many points between runs on a busy machine (the same build: 61 and 89): three runs, and the run with
+  // the median performance counts (all three recorded). One noisy run neither fails nor passes a site.
+  const runs = [await safe(), await safe(), await safe()].sort((a, b) => a.perf - b.perf);
+  lighthouse = { ...runs[1], runs: runs.map(r => r.perf) };
   // (kept: out/build/lighthouse.json, for debugging)
   add('Lighthouse mobile: performance 80+, accessibility 90+', lighthouse.perf >= 80 && lighthouse.a11y >= 90, JSON.stringify(lighthouse));
 } catch (e) { add('Lighthouse mobile ran', false, String(e.message || e).slice(0, 300)); }

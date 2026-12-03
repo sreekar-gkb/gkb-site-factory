@@ -1,6 +1,10 @@
 // Restyle a LIVE site in GitHub Actions (.github/workflows/restyle-site.yml): rebuild it with the current kit, give
 // it their own fonts and theme, redesign it, or change one slot's layout; check everything; deploy only when every
 // check passes; record it. Nothing about a live site is changed on a PC.
+// Policy: a site's first design is final (unique when it is made: daily.mjs's look-alike gate and no layout reuse).
+// Nothing restyles a live site on a schedule. A restyle happens only to repair something broken or odd: the daily
+// live check (pipeline/live-repair.mjs) starts a "rebuild" (design kept) on day 1 and a "redesign" only if the
+// site still fails on day 2; a person can start one by hand for a site that looks wrong.
 //   out/build must hold the site's kept harvest (GitHub release "harvests": site/, brand.json, sources.json,
 //   photos.json) and its records from sites/<project>/ (target.json, map.json, spec.json); the workflow puts them there.
 // Usage: node pipeline/restyle.mjs <change>
@@ -22,7 +26,7 @@ const status = { started: new Date().toISOString(), project: T?.project, change,
 const save = () => fs.writeFileSync('out/build/status.json', JSON.stringify(status, null, 1));
 function step(name, cmd, args, { allowFail = false, env = {} } = {}) {
   const t0 = Date.now(); console.log(`\n=== ${name}`);
-  const r = spawnSync(cmd, args, { stdio: 'inherit', env: { ...process.env, ...env }, timeout: 40 * 60000 });
+  const r = spawnSync(cmd, args, { stdio: 'inherit', env: { ...process.env, ...env }, timeout: 75 * 60000 }); // 75: deploying with two repair rounds
   const s = { name, ok: r.status === 0, seconds: Math.round((Date.now() - t0) / 1000) };
   status.steps.push(s); save();
   if (!s.ok && !allowFail) throw new Error(`${name} failed`);
@@ -30,11 +34,12 @@ function step(name, cmd, args, { allowFail = false, env = {} } = {}) {
 }
 // Speed checks can trip on a busy runner: one more full pass before a failure counts.
 const verifyOnce = () => step('Verify', 'node', ['pipeline/verify.mjs'], { allowFail: true }) || step('Verify (second pass)', 'node', ['pipeline/verify.mjs'], { allowFail: true });
-// Automatic fixes (pipeline/fix.mjs) when a design check fails: fixed in code, rebuilt, verified again, at most twice.
+// Automatic repair (pipeline/repair.mjs: design, a menu too long for one row, content) when a check fails: repaired,
+// rebuilt, verified again, at most twice.
 const verify = () => {
   let ok = verifyOnce();
   for (let round = 1; !ok && round <= 2; round++) {
-    if (!step(`Automatic fix ${round}`, 'node', ['pipeline/fix.mjs'], { allowFail: true })) break;
+    if (!step(`Automatic fix ${round}`, 'node', ['pipeline/repair.mjs'], { allowFail: true })) break;
     step(`Build (fix ${round})`, 'node', ['pipeline/build.mjs']);
     ok = verifyOnce();
   }
@@ -46,6 +51,12 @@ try {
     throw new Error('out/build needs target.json, map.json, spec.json and the kept harvest (site/site.json)');
   // Content: their kept harvest through the current content code (page plan, repairs) with their reviewed map.
   step('Content from their map', 'node', ['pipeline/map-apply.mjs', 'out/build/map.json']);
+  // A repair started by the daily live check (pipeline/live-repair.mjs): the checks that failed on the live site
+  // are repaired first (a slow live first screen gets a lighter hero even when the local check would pass).
+  if (process.env.FIX_CHECKS) {
+    fs.writeFileSync('out/build/verify.json', JSON.stringify({ passed: false, from: 'live check', results: process.env.FIX_CHECKS.split('|').filter(Boolean).map(s => { const [check, ...d] = s.split('::'); return { check, pass: false, details: d.join('::') }; }) }, null, 1));
+    step('Repair what failed on the live site', 'node', ['pipeline/repair.mjs'], { allowFail: true });
+  }
   // Design.
   if (change === 'own-theme') step('Their own fonts and theme', 'node', ['pipeline/retheme.mjs']);
   else if (change === 'redesign') step('New design (no layout reuse)', 'node', ['pipeline/spec-ai.mjs']);
@@ -67,12 +78,20 @@ try {
   }
   step('Build', 'node', ['pipeline/build.mjs']);
   let ok = verify();
-  if (ok && !step('Looks different from the other sites', 'node', ['pipeline/looks.mjs', 'check'], { allowFail: true })) {
-    // Any change, a rebuild included (a newer kit can bring two sites closer: BnB rebuilt looked like Nestova): the
-    // design is moved away from the look-alikes automatically instead of stopping for a person to ask for a redesign.
-    step('Design moved away from look-alikes', 'node', ['pipeline/spec-ai.mjs'], { env: { LOOKS_AVOID: (read('out/build/looks.json', {}).alike || []).join(',') } });
-    step('Build again', 'node', ['pipeline/build.mjs']);
-    ok = verify() && step('Looks different (second try)', 'node', ['pipeline/looks.mjs', 'check'], { allowFail: true });
+  // A rebuild is a repair: the site keeps its design (it was unique when it went live and its look is recorded), so
+  // the look-alike gate does not apply and nothing is restyled. A change of design (redesign, own-theme, a slot) must
+  // still look different from every other site: moved away automatically, up to twice, avoiding every look-alike so far.
+  if (ok && change !== 'rebuild' && !step('Looks different from the other sites', 'node', ['pipeline/looks.mjs', 'check'], { allowFail: true })) {
+    const avoid = new Set(read('out/build/looks.json', {}).alike || []);
+    let different = false;
+    for (let t = 1; t <= 2 && ok && !different; t++) {
+      step(`Design moved away from look-alikes (${t})`, 'node', ['pipeline/spec-ai.mjs'], { env: { LOOKS_AVOID: [...avoid].join(',') } });
+      step(`Build again (${t})`, 'node', ['pipeline/build.mjs']);
+      ok = verify();
+      different = ok && step(`Looks different (try ${t + 1})`, 'node', ['pipeline/looks.mjs', 'check'], { allowFail: true });
+      (read('out/build/looks.json', {}).alike || []).forEach(a => avoid.add(a));
+    }
+    ok = ok && different;
   }
   if (!ok) throw new Error('checks failed: nothing deployed (see verify.json / looks.json)');
   // No section layout of another site (the design steps guarantee it; a rebuild or own-theme keeps the old one).
@@ -83,7 +102,9 @@ try {
     .map(s => `${s} ${spec.layout[s].variant} (as ${used[s].get(L.key(s, spec.layout[s].variant, spec.layout[s].params))})`);
   if (!canDeploy) status.outcome = 'checked, not deployed (DEPLOY=0)';
   else {
-    step('Deploy to Cloudflare Pages', 'node', ['pipeline/deploy.mjs']);
+    // Checked on a Cloudflare preview and on production (rolled back on a failure); a failed check there is repaired
+    // and deployed again, at most twice (pipeline/ship.mjs).
+    step('Deploy to Cloudflare Pages (checked there, repaired if needed)', 'node', ['pipeline/ship.mjs']);
     status.live = read('out/build/deploy.json')?.live; status.outcome = 'live';
     step('Save its look for future comparisons', 'node', ['pipeline/looks.mjs', 'save'], { allowFail: true });
     // Record: registry (so no later site reuses its layouts), the run records and the library's capacity.

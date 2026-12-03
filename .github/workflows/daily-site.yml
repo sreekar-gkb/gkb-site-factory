@@ -6,7 +6,7 @@ name: Daily site (one business, queue to live link)
 on:
   schedule:
     - cron: '30 0 * * *'          # 06:00 IST: the day's run (off-peak: GitHub starts busy-hour schedules late)
-    - cron: '30 6,12,18 * * *'    # retries: resume a failed run the same day (see "Decide what this run does")
+    - cron: '30 2-22/2 * * *'     # retries every 2 hours: resume a failed run the same day (see "Decide what this run does")
   workflow_dispatch:
     inputs:
       slug:
@@ -25,6 +25,19 @@ on:
         type: choice
         options: ['yes', 'no']
         default: 'yes'
+      as_schedule:
+        description: 'Dry run of the schedule: act as the 00:30 daily run or a retry run (nothing goes live, no records, no Issue)'
+        type: choice
+        options: ['off', 'daily', 'retry']
+        default: 'off'
+      retry_of:
+        description: 'Set automatically on an immediate retry after Cloudflare or network trouble (leave empty)'
+        default: ''
+env:
+  # What the schedule logic acts as: the 00:30 daily run, a retry run, or nothing (a manual run). A dry run
+  # (as_schedule) acts as the schedule but never deploys, saves records or opens an Issue.
+  AS_SCHEDULE: ${{ github.event_name == 'schedule' && (github.event.schedule == '30 0 * * *' && 'daily' || 'retry') || (inputs.as_schedule != 'off' && inputs.as_schedule || '') }}
+  DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.as_schedule != 'off' && '1' || '' }}
 permissions:
   contents: write
   issues: write
@@ -49,7 +62,7 @@ jobs:
       # A scheduled run on a day a site already went live does nothing, without waiting its turn first.
       - name: Skip if a site already went live today
         id: live
-        if: github.event_name == 'schedule'
+        if: env.AS_SCHEDULE != ''
         run: |
           if node -e "const d=new Date().toISOString().slice(0,10);process.exit(require('./data/redesigned.json').some(r=>r.built===d)?0:1)"; then
             echo "A site already went live today: nothing to do"; echo "skip=true" >> "$GITHUB_OUTPUT"
@@ -63,7 +76,9 @@ jobs:
     needs: wait
     if: needs.wait.outputs.skip != 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    # 190: daily.mjs winds down by 165 min (pipeline/daily.mjs DEADLINE_MIN), the step stops at 175, and the records,
+    # Issue and artifacts below still need a few minutes.
+    timeout-minutes: 190
     steps:
       # The latest commit of the branch, not the one this run was started on: a run that waited its turn must see the
       # records (live sites, failed attempts) and code that earlier runs pushed meanwhile.
@@ -83,14 +98,15 @@ jobs:
       #    design (pipeline/resume-step.mjs decides whether and from where: not when the business is live or has
       #    failed twice, or the run stopped at pick/harvest, or its files expired).
       #  - 00:30 UTC run: with nothing to resume, or when the resume fails again, it builds fresh businesses.
-      #  - Retry runs (06:30, 12:30, 18:30 UTC): only resume; with nothing to resume they stop at once (about a
+      #  - Retry runs (every 2 hours, 02:30-22:30 UTC): only resume; with nothing to resume they stop at once (about a
       #    minute), so a failure in the morning (a model outage, a bug fixed later in the day) is retried the same day.
+      #  - A dry run (Run workflow, "as_schedule") goes through the same decisions without deploying.
       - name: Decide what this run does
         id: guard
-        if: github.event_name == 'schedule'
+        if: env.AS_SCHEDULE != ''
         env:
           GH_TOKEN: ${{ github.token }}
-          RETRY_ONLY: ${{ github.event.schedule != '30 0 * * *' && '1' || '' }}
+          RETRY_ONLY: ${{ env.AS_SCHEDULE == 'retry' && '1' || '' }}
         run: |
           if node -e "const d=new Date().toISOString().slice(0,10);process.exit(require('./data/redesigned.json').some(r=>r.built===d)?0:1)"; then
             echo "A site already went live today: nothing to do"; echo "skip=true" >> "$GITHUB_OUTPUT"; exit 0
@@ -124,9 +140,9 @@ jobs:
           ls out/build
       - name: Build one site, queue to live link
         if: steps.guard.outputs.skip != 'true'
-        # Stopped at 135 min so the records, Issue and artifacts below always run (the job limit is 150);
-        # daily.mjs itself winds down by 125 min, so this is only a backstop.
-        timeout-minutes: 135
+        # Stopped at 175 min so the records, Issue and artifacts below always run (the job limit is 190);
+        # daily.mjs itself winds down by 165 min, so this is only a backstop.
+        timeout-minutes: 175
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
@@ -137,15 +153,15 @@ jobs:
           # Workers AI free models (optional: without it the chain simply has no Cloudflare models).
           CLOUDFLARE_AI_TOKEN: ${{ secrets.CLOUDFLARE_AI_TOKEN }}
           # Deploy only when asked and when the Cloudflare secrets exist.
-          DEPLOY: ${{ (inputs.deploy || 'yes') == 'yes' && secrets.CLOUDFLARE_API_TOKEN != '' && '1' || '0' }}
+          DEPLOY: ${{ env.DRY_RUN != '1' && (inputs.deploy || 'yes') == 'yes' && secrets.CLOUDFLARE_API_TOKEN != '' && '1' || '0' }}
           FROM_STEP: ${{ inputs.resume_run != '' && inputs.from_step || steps.guard.outputs.from_step || '' }}
           # A scheduled resume that fails again goes on to the next businesses, so the day is not lost.
-          AUTO_RESUME: ${{ steps.guard.outputs.run != '' && github.event.schedule == '30 0 * * *' && '1' || '' }}
+          AUTO_RESUME: ${{ steps.guard.outputs.run != '' && env.AS_SCHEDULE == 'daily' && '1' || '' }}
         run: node pipeline/daily.mjs "${{ inputs.slug }}"
       # A site that went live keeps its harvest (their pages and photos, as its content map points into them) in the
       # private "harvests" release, so restyle-site.yml can rebuild or redesign it later. Run artifacts expire in days.
       - name: Keep the harvest for later restyles
-        if: always() && steps.guard.outputs.skip != 'true'
+        if: always() && steps.guard.outputs.skip != 'true' && env.DRY_RUN != '1'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -158,7 +174,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always() && steps.guard.outputs.skip != 'true'
         with:
-          name: site-${{ github.run_number }}
+          name: ${{ env.DRY_RUN == '1' && 'dryrun-' || '' }}site-${{ github.run_number }}
           path: |
             out/build/compare/
             out/build/original/
@@ -172,19 +188,19 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always() && steps.guard.outputs.skip != 'true'
         with:
-          name: harvest-${{ github.run_number }}
+          name: ${{ env.DRY_RUN == '1' && 'dryrun-' || '' }}harvest-${{ github.run_number }}
           path: out/build/site/
           retention-days: 7
           if-no-files-found: ignore
       - name: Save records
-        if: always() && steps.guard.outputs.skip != 'true'
+        if: always() && steps.guard.outputs.skip != 'true' && env.DRY_RUN != '1'
         run: |
           git config user.name "gkb-site-factory[bot]"
           git config user.email "sreekar-gkb@users.noreply.github.com"
           # Only this run's changes, merged onto the latest main (a restyle run may have saved in between).
           node pipeline/save-records.mjs "Daily site run ${{ github.run_number }}: $(node -e "const s=require('./out/build/status.json');console.log((s.target?.project||'none')+' '+s.outcome)" 2>/dev/null)"
       - name: Report as an Issue
-        if: always() && steps.guard.outputs.skip != 'true'
+        if: always() && steps.guard.outputs.skip != 'true' && env.DRY_RUN != '1'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -192,8 +208,24 @@ jobs:
           T=$(node -e "const s=require('./out/build/status.json');console.log((s.target?.name||'no site')+': '+s.outcome)" 2>/dev/null || echo "run failed")
           { cat out/build/summary.md 2>/dev/null || echo "No summary (the run stopped early)."; echo; echo "Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"; } > /tmp/body.md
           gh issue create --title "Site of the day $(date -u +%F): $T" --label daily-site --body-file /tmp/body.md
+      # Cloudflare or network trouble (not a failed check: those are repaired in the run) is retried at once, from the
+      # deploy step, once; anything else waits for the next retry run (every 2 hours).
+      - name: Retry at once after Cloudflare or network trouble
+        if: always() && steps.guard.outputs.skip != 'true' && env.DRY_RUN != '1' && inputs.retry_of == ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if node -e "const s=require('./out/build/status.json');process.exit(s.outcome!=='live'&&/Deploy to Cloudflare Pages failed (exit 1)/.test(s.why||'')?0:1)" 2>/dev/null; then
+            gh workflow run daily-site.yml -f resume_run=${{ github.run_number }} -f from_step=deploy -f retry_of=${{ github.run_number }} && echo "Retry started"
+          else echo "No Cloudflare or network trouble to retry"; fi
+      # Open Issues kept tidy (pipeline/tidy-issues.mjs): finished reports closed, email approvals left open.
+      - name: Tidy the Issues
+        if: always() && steps.guard.outputs.skip != 'true' && env.DRY_RUN != '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node pipeline/tidy-issues.mjs
       - name: Refill the queue when it runs low
-        if: always() && steps.guard.outputs.skip != 'true'
+        if: always() && steps.guard.outputs.skip != 'true' && env.DRY_RUN != '1'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

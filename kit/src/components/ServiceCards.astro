@@ -1,15 +1,24 @@
 ---
-// The business's main services as tall photo cards: photo, gold icon, title and their description.
+// The business's main services as tall photo cards: photo, gold icon, title and their description. A service without
+// a photo of its own is a text card (light surface, an icon for its trade, readable text): never a dark empty panel
+// (IDesign's and Rainbow's /services showed grey-to-black boxes where photos would be).
 import Img from './Img.astro';
 import Icon from './Icon.astro';
 import { site, serviceHref } from '../lib/site';
+// An icon for the trade named in the title (their own icon wins).
+const TRADE: [RegExp, string][] = [[/kitchen/i, 'cooking-pot'], [/wardrobe|closet/i, 'shirt'], [/bed/i, 'bed-double'], [/bath|toilet/i, 'bath'],
+  [/marble|granite|stone/i, 'gem'], [/wood|carpent|furniture|joinery/i, 'armchair'], [/glass/i, 'glass-water'], [/ceiling/i, 'lamp-ceiling'],
+  [/light/i, 'lamp'], [/paint/i, 'paint-roller'], [/plumb/i, 'wrench'], [/electric/i, 'zap'], [/waterproof|leak/i, 'droplets'],
+  [/floor|tile/i, 'grid-3x3'], [/partition|wall/i, 'columns-3'], [/dismantl|demoli/i, 'hammer'], [/earth|excavat/i, 'shovel'],
+  [/civil|construct|build|structur/i, 'hard-hat'], [/office|commercial/i, 'building-2'], [/renovat|home|house|villa|apartment/i, 'house'], [/sofa|living/i, 'sofa']];
+const iconFor = (s: { title: string; icon?: string }) => s.icon || TRADE.find(([re]) => re.test(s.title))?.[1] || 'ruler';
 ---
 <div class="sc" data-reveal="stagger">
   {site.services.items.map((s, i) => (
-    <a class="sc__card p-plane" href={serviceHref(s.title)}>
+    <a class:list={['sc__card p-plane', { 'sc__card--text': !s.image }]} href={serviceHref(s.title)}>
       {s.image && <div class="sc__img"><Img id={s.image} sizes="(max-width: 860px) 100vw, 33vw" /></div>}
       <div class="sc__body p-text">
-        {s.icon && <span class="sc__icon"><Icon name={s.icon} size={30} /></span>}
+        {(s.icon || !s.image) && <span class="sc__icon"><Icon name={iconFor(s)} size={30} /></span>}
         <h3>{s.title}</h3>
         {s.text && <p>{s.text}</p>}
         <span class="sc__more">View service <Icon name="arrow" size={16} /></span>
@@ -31,6 +40,15 @@ import { site, serviceHref } from '../lib/site';
   .sc__card:hover .sc__img :global(img), .sc__card:focus-visible .sc__img :global(img) { transform: scale(1.03); }
   .sc__card:hover .sc__body, .sc__card:focus-visible .sc__body { transform: none; }
   .sc__card:hover .sc__more, .sc__card:focus-visible .sc__more { opacity: 1; }
+  /* Text card (no photo): content-height, a light accent-tinted surface, dark readable text, the link always shown. */
+  .sc__card--text { min-height: 0; background: linear-gradient(160deg, color-mix(in srgb, var(--accent) 12%, var(--surface)), var(--surface) 65%); border: 1px solid color-mix(in srgb, var(--accent) 22%, transparent); }
+  .sc__card--text::after { display: none; }
+  .sc__card--text .sc__body { margin-top: 0; transform: none; }
+  .sc__card--text .sc__icon { background: color-mix(in srgb, var(--accent) 10%, transparent); backdrop-filter: none; }
+  .sc .sc__card--text h3 { color: var(--ink); }
+  .sc .sc__card--text p { color: var(--muted); }
+  .sc__card--text .sc__more { opacity: 1; }
+  @media (hover: none) { .sc__card--text { min-height: 0; } }
   :global([data-align="center"]) .sc__icon { margin-inline: auto; }
   :global([data-plane="layered"]) .sc { gap: 28px; }
   @media (hover: none) { .sc__body { transform: none; } .sc__more { opacity: 1; } .sc__card { min-height: 480px; } }

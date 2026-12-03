@@ -1,9 +1,10 @@
 name: Check live sites
 # Every day, every live concept site on Cloudflare Pages gets the full check on its live address (pipeline/verify.mjs
-# with VERIFY_URL: pages, photos, text, links, headers, GKB elements, layout at every width, accessibility, chat,
-# navigation, console errors). A failing site is rebuilt automatically (Restyle a live site, "rebuild", which deploys
-# only when every check passes on the preview and on production) and gets an Issue; if it still fails the next day
-# the Issue is marked needs-person instead of rebuilding again (pipeline/live-repair.mjs). A pass closes the Issue.
+# with VERIFY_URL: pages, photos, text, links, headers, GKB elements, layout at every width, menus on phone, tablet
+# and desktop, accessibility, chat, console errors) and a speed check (pipeline/live-speed.mjs: Lighthouse mobile,
+# median of 3). A failing site is repaired automatically (pipeline/live-repair.mjs): day 1 a rebuild with the failed
+# checks repaired first, day 2 a full redesign, day 3 the Issue asks a person. Each deploys only when every check
+# passes on the Cloudflare preview and on production. A pass closes the Issue.
 on:
   schedule:
     - cron: '0 3 * * *'   # 08:30 IST, after the day's run
@@ -12,6 +13,11 @@ on:
       project:
         description: 'One project (empty = every live site)'
         default: ''
+      repair:
+        description: 'Repair failing sites (no = check and report only: no Issues, no rebuilds)'
+        type: choice
+        options: ['yes', 'no']
+        default: 'yes'
 permissions:
   contents: read
   issues: write
@@ -24,13 +30,17 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          sparse-checkout: registry/kit-sites.json
+          sparse-checkout: |
+            registry/kit-sites.json
+            sites/*/target.json
           sparse-checkout-cone-mode: false
+      # Factory-built sites only (they have records in sites/<project>/): a hand-built site such as InDesign has its own
+      # QA in its own repository.
       - id: l
         env:
           ONE: ${{ inputs.project }}
         run: |
-          echo "projects=$(node -e "const r=require('./registry/kit-sites.json').filter(x=>/\.pages\.dev/.test(x.url||'')&&(!process.env.ONE||x.project===process.env.ONE));console.log(JSON.stringify(r.map(x=>x.project)))")" >> "$GITHUB_OUTPUT"
+          echo "projects=$(node -e "const r=require('./registry/kit-sites.json').filter(x=>/\.pages\.dev/.test(x.url||'')&&require('fs').existsSync('sites/'+x.project+'/target.json')&&(!process.env.ONE||x.project===process.env.ONE));console.log(JSON.stringify(r.map(x=>x.project)))")" >> "$GITHUB_OUTPUT"
   check:
     needs: list
     if: needs.list.outputs.projects != '[]'
@@ -67,10 +77,13 @@ jobs:
         run: |
           VERIFY_URL="$LIVE_URL" VERIFY_OUT=out/build/verify-live.json node pipeline/verify.mjs \
             || { sleep 60; VERIFY_URL="$LIVE_URL" VERIFY_OUT=out/build/verify-live.json node pipeline/verify.mjs; } || true
+      - name: Speed of the live site (Lighthouse mobile, median of 3)
+        run: node pipeline/live-speed.mjs || true
       - name: Repair automatically, or ask a person
         if: always()
         env:
           GH_TOKEN: ${{ github.token }}
+          REPAIR: ${{ inputs.repair || 'yes' }}
         run: node pipeline/live-repair.mjs
       - uses: actions/upload-artifact@v4
         if: always()
@@ -81,3 +94,13 @@ jobs:
             out/build/shots/
           retention-days: 14
           if-no-files-found: ignore
+  tidy:
+    needs: check
+    if: always() && (inputs.repair || 'yes') == 'yes'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tidy the Issues
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node pipeline/tidy-issues.mjs

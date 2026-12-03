@@ -1,0 +1,62 @@
+// One automatic repair round for a site whose checks failed (out/build/verify.json), whatever checked it: the local
+// verify, the Cloudflare preview or production (pipeline/ship.mjs), or the daily live check (FIX_CHECKS in restyle).
+//   design checks (slow first screen, sideways scrolling, slow scrolling, sections not appearing)
+//                         -> pipeline/fix.mjs changes the design (never to a layout another site has)
+//   navigation does not fit one row on a desktop
+//                         -> the last plain menu entries move under "More" (content.json), at least 4 stay
+//   content checks (text, photos, pages, links, menu labels that are not words)
+//                         -> the content map is made again from their harvest (pipeline/content-ai.mjs), once per site
+// The caller rebuilds and checks again. Exit 0 = something changed, 3 = nothing this step can repair.
+// Usage: node pipeline/repair.mjs
+import fs from 'node:fs';
+import { spawnSync } from 'node:child_process';
+
+const read = (f, d = null) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return d; } };
+const verify = read('out/build/verify.json', {});
+const failed = (verify.results || []).filter(r => !r.pass);
+const run = (...args) => spawnSync('node', args, { stdio: 'inherit', env: process.env, shell: process.platform === 'win32' }).status;
+const done = [];
+console.log(`Failed checks: ${failed.map(r => r.check).join('; ') || 'none'}`);
+
+// 1. Design.
+if (failed.some(r => /LCP|Lighthouse|sideways|smooth scrolling|section appears|photo, frame and section|photos shown well/.test(r.check)) && run('pipeline/fix.mjs') === 0) done.push('design (fix.mjs)');
+
+// A map with no pin: the next build looks up their coordinates (pipeline/build.mjs), unless they are already there.
+if (failed.some(r => /contact map pins/.test(r.check))) {
+  const site = read('out/build/content.json');
+  if (site?.business && !site.business.map && !site.business.geo) done.push('map: coordinates are looked up on the rebuild');
+  else if (site?.business?.geo && /text search/.test(failed.find(r => /contact map/.test(r.check)).details || '')) { delete site.business.geo; fs.writeFileSync('out/build/content.json', JSON.stringify(site, null, 1)); done.push('map: coordinates looked up again'); }
+}
+
+// 2. A desktop menu that does not fit one row: fewer entries in the bar, the rest under "More".
+const nav = failed.find(r => /navigation reads well/.test(r.check));
+if (nav && /does not fit|wraps|overlaps|runs off|menu button at/.test(nav.details || '')) {
+  const site = read('out/build/content.json');
+  const menu = site?.menu || [];
+  // Home, dropdowns and the way to reach them (contact) stay in the bar.
+  const plain = i => menu[i] && !menu[i].children?.length && menu[i].path !== '/' && menu[i].label !== 'More' && !/contact|enquir|reach us|get in touch/i.test(menu[i].label);
+  let more = menu.find(m => m.label === 'More' && !m.path);
+  let moved = 0;
+  for (let i = menu.length - 1; i >= 0 && menu.length - (more ? 0 : 1) > 4 && moved < 2; i--) {
+    if (!plain(i)) continue;
+    const [m] = menu.splice(i, 1);
+    if (!more) { more = { label: 'More', path: null, children: [] }; menu.push(more); }
+    more.children.unshift({ label: m.label, path: m.path }); moved++;
+  }
+  if (moved) { fs.writeFileSync('out/build/content.json', JSON.stringify(site, null, 1)); done.push(`menu: ${moved} entries moved under "More"`); }
+}
+
+// 3. Content: a fresh content map, once per site (a second failure is not a mapping slip).
+const contentFail = failed.some(r => /text blocks|photos appear|page of their site|broken internal links|pages load|call, email and WhatsApp/.test(r.check))
+  || (nav && /not words|repeated/.test(nav.details || ''));
+const flag = 'out/build/.content-remapped';
+if (contentFail && !fs.existsSync(flag) && fs.existsSync('out/build/site/site.json')) {
+  fs.writeFileSync(flag, new Date().toISOString());
+  if (run('pipeline/content-ai.mjs') === 0) done.push('content map made again');
+}
+
+const log = read('out/build/fixes.json', []);
+log.push({ at: new Date().toISOString(), by: 'repair', failed: failed.map(r => r.check), changed: done });
+fs.writeFileSync('out/build/fixes.json', JSON.stringify(log, null, 1));
+console.log(done.length ? `Repaired: ${done.join('; ')}` : 'Nothing this step can repair');
+process.exit(done.length ? 0 : 3);
