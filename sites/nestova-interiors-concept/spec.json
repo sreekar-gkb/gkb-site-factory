@@ -51,7 +51,7 @@
   "services": "accordion",
   "highlights": "icons",
   "projects": "masonry",
-  "stats": "ticker",
+  "stats": "rings",
   "process": "steps",
   "reviews": "split",
   "logos": "wall",
@@ -84,8 +84,9 @@
    "plane": "flat"
   },
   "stats": {
-   "flip": "no",
-   "orn": "none"
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
   },
   "process": {
    "flip": "no",
@@ -157,10 +158,11 @@
    }
   },
   "stats": {
-   "variant": "ticker",
+   "variant": "rings",
    "params": {
-    "flip": "no",
-    "orn": "none"
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
    }
   },
   "process": null,

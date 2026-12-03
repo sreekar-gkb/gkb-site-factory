@@ -17,7 +17,7 @@ The daily run's Issue warns when a slot has fewer than 10 unused layouts left.
 | services | 8 (2) | 352 | 6 | 346 |
 | highlights | 7 (3) | 156 | 4 | 152 |
 | projects | 8 (4) | 352 | 4 | 348 |
-| stats | 6 (3) | 114 | 3 | 111 |
+| stats | 6 (2) | 114 | 4 | 110 |
 | process | 6 (3) | 88 | 3 | 85 |
 | reviews | 6 (3) | 128 | 3 | 125 |
 | logos | 6 (4) | 64 | 2 | 62 |
@@ -113,7 +113,7 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 | cards | each number on its own raised card (clear, corporate) | orn, align, plane | - | 16 | rainbow-home-renovation (align=center) |
 | split | numbers stacked beside one of their photos (established firms) | flip, ratio, orn, plane | - | 64 | - |
 | ticker | numbers gliding past in a slow band on the brand colour (bold) | flip, orn | 2+ numbers, else inline | 8 | idesign-interiors-and-decors |
-| rings | each number inside a ring that draws itself (refined) | orn, align, plane | - | 16 | - |
+| rings | each number inside a ring that draws itself (refined) | orn, align, plane | - | 16 | nestova-interiors |
 
 ## process
 
