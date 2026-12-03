@@ -57,16 +57,32 @@ jobs:
         if: steps.guard.outputs.skip != 'true'
       - run: npx playwright install --with-deps chromium
         if: steps.guard.outputs.skip != 'true'
-      - name: Download the earlier run's files (resume)
-        if: inputs.resume_run != ''
+      # A scheduled run first finishes the last failed run (from the step that stopped it, reusing its harvest,
+      # map and design) instead of starting a new business. pipeline/resume-step.mjs decides whether and from where;
+      # nothing worth resuming (business live or failed twice, stopped at pick/harvest, files expired) = a fresh run.
+      - name: Pick the last failed run to resume
+        id: auto
+        if: github.event_name == 'schedule' && steps.guard.outputs.skip != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          ID=$(gh run list --workflow=daily-site.yml --limit 100 --json databaseId,number --jq ".[] | select(.number == ${{ inputs.resume_run }}) | .databaseId")
-          [ -n "$ID" ] || { echo "No Daily site run number ${{ inputs.resume_run }}"; exit 1; }
+          read -r ID NUM <<< "$(gh run list --workflow=daily-site.yml --branch main --status failure --limit 1 --json databaseId,number --jq '.[] | "\(.databaseId) \(.number)"')"
+          [ -n "$NUM" ] || { echo "No failed run to resume: building the next business"; exit 0; }
+          gh run download "$ID" -n "site-$NUM" -D /tmp/last || { echo "Run $NUM kept no files (expired?): building the next business"; exit 0; }
+          FROM=$(node pipeline/resume-step.mjs /tmp/last/status.json)
+          if [ -n "$FROM" ]; then echo "run=$NUM" >> "$GITHUB_OUTPUT"; echo "from_step=$FROM" >> "$GITHUB_OUTPUT"; echo "::notice::Resuming Daily site run $NUM from $FROM"; fi
+      - name: Download the earlier run's files (resume)
+        if: inputs.resume_run != '' || steps.auto.outputs.run != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RESUME_RUN: ${{ inputs.resume_run || steps.auto.outputs.run }}
+        run: |
+          ID=$(gh run list --workflow=daily-site.yml --limit 100 --json databaseId,number --jq ".[] | select(.number == $RESUME_RUN) | .databaseId")
+          [ -n "$ID" ] || { echo "No Daily site run number $RESUME_RUN"; exit 1; }
           mkdir -p out/build/site
-          gh run download "$ID" -n "site-${{ inputs.resume_run }}" -D out/build
-          gh run download "$ID" -n "harvest-${{ inputs.resume_run }}" -D out/build/site || echo "No saved harvest for that run: the site will be harvested again (no model calls)"
+          # The pick step above already fetched this run's site files: reuse them instead of downloading again.
+          if [ "$RESUME_RUN" = "${{ steps.auto.outputs.run }}" ] && [ -d /tmp/last ]; then cp -r /tmp/last/. out/build/; else gh run download "$ID" -n "site-$RESUME_RUN" -D out/build; fi
+          gh run download "$ID" -n "harvest-$RESUME_RUN" -D out/build/site || echo "No saved harvest for that run: the site will be harvested again (no model calls)"
           ls out/build
       - name: Build one site, queue to live link
         if: steps.guard.outputs.skip != 'true'
@@ -83,7 +99,9 @@ jobs:
           CLOUDFLARE_AI_TOKEN: ${{ secrets.CLOUDFLARE_AI_TOKEN }}
           # Deploy only when asked and when the Cloudflare secrets exist.
           DEPLOY: ${{ (inputs.deploy || 'yes') == 'yes' && secrets.CLOUDFLARE_API_TOKEN != '' && '1' || '0' }}
-          FROM_STEP: ${{ inputs.resume_run != '' && inputs.from_step || '' }}
+          FROM_STEP: ${{ inputs.resume_run != '' && inputs.from_step || steps.auto.outputs.from_step || '' }}
+          # A scheduled resume that fails again goes on to the next businesses, so the day is not lost.
+          AUTO_RESUME: ${{ steps.auto.outputs.run != '' && '1' || '' }}
         run: node pipeline/daily.mjs "${{ inputs.slug }}"
       - uses: actions/upload-artifact@v4
         if: always() && steps.guard.outputs.skip != 'true'
