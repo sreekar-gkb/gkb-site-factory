@@ -57,7 +57,8 @@ function step(name, cmd, args, { timeoutMin = 60, allowFail = false, key = '' } 
 // instead, so one bad website never costs the day. Limits keep credits safe: at most MAX_BUSINESSES per run,
 // and no new business is started after BUDGET_MIN minutes. Infrastructure failures (deploy, nothing left to
 // build) stop at once: trying another business would fail the same way.
-const MAX_BUSINESSES = slug || from ? 1 : 3, BUDGET_MIN = 60, runStart = Date.now();
+// A scheduled resume (AUTO_RESUME, daily-site.yml) that fails again goes on to fresh businesses like a normal run.
+const MAX_BUSINESSES = slug || (from && !process.env.AUTO_RESUME) ? 1 : 3, BUDGET_MIN = 60, runStart = Date.now();
 const tried = []; // slugs that failed in this run: pick.py skips them (PICK_EXCLUDE)
 status.attempts = [];
 let outcome = 'failed', why = '', stopAll = false;
