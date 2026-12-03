@@ -102,6 +102,7 @@ status.finished = new Date().toISOString(); save();
 const v = read('out/build/verify.json'), lk = read('out/build/looks.json'), spec = read('out/build/spec.json');
 const lines = [`## Restyle ${T?.name || status.project}: ${status.outcome}`, `Change: \`${change}\`${status.live ? `  \n**Live: ${status.live}**` : ''}`];
 if (status.why) lines.push(`\n**Stopped:** ${status.why}`);
+{ const dj = read('out/build/deploy.json'); if (dj?.failed) lines.push(`\n**Check on Cloudflare (${dj.stage}) failed**${dj.rollback ? ` (${dj.rollback})` : ' (production unchanged)'}:\n${dj.failed.map(f => `- ${f}`).join('\n')}`); }
 lines.push('\n### Steps\n| Step | Result | Time |\n|---|---|---|', ...status.steps.map(s => `| ${s.name} | ${s.ok ? 'ok' : 'failed'} | ${s.seconds} s |`));
 if (spec) lines.push(`\n### Design\n${spec.fonts?.display} + ${spec.fonts?.body}, ${spec.mode} mode, ${spec.ground} ground, rhythm ${spec.rhythm || 'band-first'}; ${L.SLOTS.map(s => `${s} ${spec.recipe?.[s]}`).join(', ')}; motion ${spec.motion}`);
 if (status.sharedLayouts?.length) lines.push(`\nSection layouts it shares with an earlier site (kept from its earlier design): ${status.sharedLayouts.join('; ')}`);

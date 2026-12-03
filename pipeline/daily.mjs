@@ -190,6 +190,8 @@ const lines = [];
 lines.push(`## ${T ? `${T.name}: ${outcome === 'live' ? 'live' : outcome}` : 'No business picked'}`);
 if (T) lines.push(`Their site: ${T.website} (audit score ${T.score}/100)${status.live ? `  \n**Concept: ${status.live}**` : ''}`);
 if (why) lines.push(`\n**Stopped at:** ${why}`);
+// Deploy checks the site on Cloudflare (preview, then production): what failed there, and whether it was rolled back.
+{ const dj = read('out/build/deploy.json'); if (dj?.failed) lines.push(`\n**Check on Cloudflare (${dj.stage}) failed**${dj.rollback ? ` (${dj.rollback})` : ' (production unchanged)'}:\n${dj.failed.map(f => `- ${f}`).join('\n')}`); }
 if (status.attempts.length > 1) lines.push(`\n**Tried today:** ${status.attempts.map(x => `${x.name}: ${x.outcome}${x.why ? ` (${x.why.slice(0, 120)})` : ''}`).join('; ')}`);
 if (status.skipped?.length) lines.push(`\n**Skipped (their site does not open):** ${status.skipped.map(x => `${x.name} (${x.website}): ${x.why}`).join('; ')}`);
 lines.push('\n### Steps\n| Step | Result | Time |\n|---|---|---|', ...status.steps.map(s => `| ${s.name} | ${s.ok ? 'ok' : `failed (${s.exit})`} | ${s.seconds} s |`));
