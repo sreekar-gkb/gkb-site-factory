@@ -54,18 +54,38 @@ export async function uiChecks({ browser, BASE, paths, site, add, watch }) {
             if (!vis(f) || b.width < 80 || b.height < 80) continue;
             if (!filled(f)) out.empty.push(`${slotOf(f)} (.${String(f.className).split(' ')[0]}, ${Math.round(b.width)}x${Math.round(b.height)})`);
           }
+          // The largest empty band at the top of a card or between its parts (text lines, photos, icons, buttons): where a
+          // missing photo leaves a hole (IDesign: a blank frame above each service name). The space under the last line
+          // does not count: cards in a row stretch to the tallest one. A background photo fills the card.
+          const blank = k => {
+            if ([k, ...k.querySelectorAll('*')].some(x => /url\(/.test(getComputedStyle(x).backgroundImage))) return 0;
+            const kb = k.getBoundingClientRect(), ys = [];
+            const tw = document.createTreeWalker(k, NodeFilter.SHOW_TEXT);
+            for (let n; (n = tw.nextNode());) {
+              if (!n.textContent.trim() || !n.parentElement || !vis(n.parentElement)) continue;
+              const rg = document.createRange(); rg.selectNodeContents(n);
+              for (const b of rg.getClientRects()) if (b.height) ys.push([b.top, b.bottom]);
+            }
+            for (const e of k.querySelectorAll('img,svg,video,canvas,iframe,picture,button,input,textarea,select')) { const b = e.getBoundingClientRect(); if (b.height && vis(e)) ys.push([b.top, b.bottom]); }
+            ys.sort((a, c) => a[0] - c[0]);
+            let cur = kb.top + (parseFloat(getComputedStyle(k).paddingTop) || 0), gap = 0;
+            for (const [t, bm] of ys) { gap = Math.max(gap, t - cur); cur = Math.max(cur, bm); }
+            return ys.length ? gap : kb.height;
+          };
+          const holed = k => { const h = k.getBoundingClientRect().height; return blank(k) > Math.max(140, 0.45 * h); };
           // Cards (the IDesign case): a card with a photo-like area must have a photo; we flag cards taller than they are
-          // wide with no image at all inside a slot whose other cards have one.
+          // wide with no image at all and an empty band where the photo would be.
           for (const slot of document.querySelectorAll('[data-slot]')) {
             const cards = [...slot.querySelectorAll('li, article, [class*="card"]')].filter(c => vis(c) && c.getBoundingClientRect().height > 200);
             const withImg = cards.filter(c => c.querySelector('img'));
-            if (cards.length >= 2 && withImg.length === 0 && cards.every(c => c.getBoundingClientRect().height > 1.1 * c.getBoundingClientRect().width && c.innerText.trim().length < 260)) out.empty.push(`${slot.dataset.slot}: ${cards.length} tall cards with no photo`);
+            if (cards.length >= 2 && withImg.length === 0 && cards.every(c => c.getBoundingClientRect().height > 1.1 * c.getBoundingClientRect().width && c.innerText.trim().length < 260 && holed(c))) out.empty.push(`${slot.dataset.slot}: ${cards.length} tall cards with an empty band and no photo`);
             const b = slot.getBoundingClientRect();
             if (vis(slot) && b.height > 120 && slot.innerText.trim().length < 15 && !slot.querySelector('img,canvas,video,iframe')) out.emptySections.push(slot.dataset.slot);
           }
           // Sibling cards anywhere on the page (ServiceCards on /services sits outside any slot): in a group of 3+ tall
-          // cards of one class, every card shows a photo or a real icon (IDesign: 6 of 10 cards bare; Rainbow: 15 of 15).
-          const hasPhoto = k => [...k.querySelectorAll('img')].some(i => i.naturalWidth > 0 && i.getBoundingClientRect().width > 0.4 * k.getBoundingClientRect().width) || [k, ...k.querySelectorAll('*')].some(x => /url\(/.test(getComputedStyle(x).backgroundImage));
+          // cards of one class, every card shows a photo or a real icon, or is a text card with no hole in it (IDesign: 6 of
+          // 10 cards bare; Rainbow: 15 of 15). A lazy photo not loaded yet still counts (broken photos fail on their own).
+          const hasPhoto = k => [...k.querySelectorAll('img')].some(i => i.getBoundingClientRect().width > 0.4 * k.getBoundingClientRect().width) || [k, ...k.querySelectorAll('*')].some(x => /url\(/.test(getComputedStyle(x).backgroundImage));
           const hasIcon = k => [...k.querySelectorAll('svg')].some(s => s.getBoundingClientRect().width >= 24);
           const cls = k => String(k.className || '').split(' ')[0].split('--')[0];
           const groups = new Set();
@@ -77,8 +97,8 @@ export async function uiChecks({ browser, BASE, paths, site, add, watch }) {
             if (same.length < 3 || groups.has(same[0])) continue;
             groups.add(same[0]);
             const bare = same.filter(k => !hasPhoto(k) && !hasIcon(k));
-            const tall = bare.filter(k => k.getBoundingClientRect().height > 260);
-            if (tall.length) out.empty.push(`${slotOf(same[0])} cards (.${cls(same[0])}): ${tall.length} of ${same.length} tall cards with no photo or icon`);
+            const tall = bare.filter(k => k.getBoundingClientRect().height > 260 && holed(k));
+            if (tall.length) out.empty.push(`${slotOf(same[0])} cards (.${cls(same[0])}): ${tall.length} of ${same.length} cards with an empty band and no photo or icon`);
           }
           if (isHome) {
             const hero = document.querySelector('[data-slot="hero"]') || document.querySelector('main > *');
@@ -98,15 +118,19 @@ export async function uiChecks({ browser, BASE, paths, site, add, watch }) {
             if (!vis(i) || !i.naturalWidth || i.closest('nav,footer,[data-gkb],[data-menu],.pswp')) continue;
             const b = i.getBoundingClientRect(); if (b.width < 160) continue;
             const name = (i.currentSrc || i.src).split('/').pop().replace(/-(480|960)\.webp$/, '.webp');
-            // Blown up more than 1.75x is visibly soft.
-            if (i.naturalWidth < b.width * dpr / 1.75) out.stretched.push(`${slotOf(i)}: ${name} ${i.naturalWidth}px shown ${Math.round(b.width)}px wide`);
+            // Blown up more than 1.75x is visibly soft. With a srcset, naturalWidth is the width the browser planned for
+            // (the file's width over its density from sizes), so the file's real width comes from its srcset entry.
+            const file = (i.srcset || '').split(',').map(c => c.trim().split(/\s+/)).find(([u]) => u && i.currentSrc.endsWith(u));
+            const realW = file && /^\d+w$/.test(file[1] || '') ? parseInt(file[1], 10) : i.naturalWidth;
+            if (realW < b.width * dpr / 1.75) out.stretched.push(`${slotOf(i)}: ${name} ${realW}px shown ${Math.round(b.width)}px wide`);
             const fit = getComputedStyle(i).objectFit, slot = slotOf(i);
             if (fit === 'cover' && !/hero|pageHero|page/i.test(slot)) {
               const fr = b.width / b.height, nr = i.naturalWidth / i.naturalHeight, k = Math.max(fr, nr) / Math.min(fr, nr);
               if (k > 1.7) out.cropped.push(`${slot}: ${name} (${i.naturalWidth}x${i.naturalHeight} in a ${Math.round(b.width)}x${Math.round(b.height)} frame)`);
             }
-            // A banner reusing one of the page's photos is a design choice; a photo twice in the content is not.
-            if (!i.closest('[data-carousel],[data-rail],[data-slot="logos"],[data-slot="hero"],[data-slot="pageHero"],[class*="marquee"],[class*="ticker"],[class*="phero"],[class*="page-hero"]')) { seen.set(name, (seen.get(name) || 0) + 1); }
+            // A banner (hero, page banner, closing call to action) reusing one of the page's photos is a design choice; a photo
+            // twice in the content is not.
+            if (!i.closest('[data-carousel],[data-rail],[data-slot="logos"],[data-slot="hero"],[data-slot="pageHero"],[data-slot="cta"],[class*="marquee"],[class*="ticker"],[class*="phero"],[class*="page-hero"]')) { seen.set(name, (seen.get(name) || 0) + 1); }
           }
           for (const [n, c] of seen) if (c > 1) out.dupes.push(`${n} x${c}`);
           const secs = [...document.querySelectorAll('main [data-slot], body > main > section')].filter(vis).map(s => ({ s: s.getAttribute('data-slot') || 'section', b: s.getBoundingClientRect() }));
@@ -186,6 +210,8 @@ export async function uiChecks({ browser, BASE, paths, site, add, watch }) {
   {
     const fails = [], ran = new Set();
     const ctx = await browser.newContext({ ...desk, reducedMotion: 'no-preference' }); const pg = await ctx.newPage(); watch(pg, 'components');
+    pg.setDefaultTimeout(10000);
+    let step = '';
     const offsite = []; pg.on('request', r => { if (r.frame() === pg.mainFrame() && r.method() === 'POST' && !r.url().startsWith(BASE)) offsite.push(r.url()); });
     // Dropdowns: hover opens the panel, its first link leads to a page.
     await pg.goto(BASE + '/', { waitUntil: 'load' }); await pg.waitForTimeout(500);
@@ -205,12 +231,12 @@ export async function uiChecks({ browser, BASE, paths, site, add, watch }) {
       await pg.mouse.move(5, 600);
     }
     for (const p of paths) {
-      await pg.goto(BASE + p, { waitUntil: 'load' }).catch(() => {}); await settle(pg);
+      await pg.goto(BASE + p, { waitUntil: 'load' }).catch(() => {}); await settle(pg); step = '';
       const has = s => pg.locator(s).count();
       try {
         // Carousel: next moves it (dots or scroll position change).
-        for (const c of await pg.locator('[data-carousel]').all()) {
-          ran.add('carousels'); await c.scrollIntoViewIfNeeded(); await pg.waitForTimeout(300);
+        for (const c of await pg.locator('[data-carousel]:visible').all()) {
+          ran.add('carousels'); step = 'review carousel'; await c.scrollIntoViewIfNeeded(); await pg.waitForTimeout(300);
           const state = () => c.evaluate(el => `${el.querySelector('[data-car-track]')?.scrollLeft}|${[...el.querySelectorAll('[data-car-dots] [aria-current="true"]')].map(d => [...d.parentNode.children].indexOf(d)).join()}`);
           const before = await state(); const next = c.locator('[data-car-next]');
           const items = await c.locator('[data-car-track] > *').count();
@@ -218,15 +244,15 @@ export async function uiChecks({ browser, BASE, paths, site, add, watch }) {
           if (await next.isVisible()) { await next.click(); await pg.waitForTimeout(900); if ((await state()) === before) fails.push(`${p}: the review carousel does not move on "next"`); }
         }
         // Rail: Embla ready and "next" moves it.
-        for (const r of await pg.locator('[data-rail]').all()) {
-          ran.add('rails'); await r.scrollIntoViewIfNeeded(); await pg.waitForTimeout(1500);
+        for (const r of await pg.locator('[data-rail]:visible').all()) {
+          ran.add('rails'); step = 'sideways rail'; await r.scrollIntoViewIfNeeded(); await pg.waitForTimeout(1500);
           const pos = () => r.evaluate(el => { const c = el.querySelector('[data-rail-viewport] > *'); return c ? getComputedStyle(c).transform + el.querySelector('[data-rail-viewport]').scrollLeft : ''; });
           const before = await pos(); const next = r.locator('[data-rail-next]');
           if (await next.isVisible() && await next.isEnabled()) { await next.click(); await pg.waitForTimeout(900); if ((await pos()) === before) fails.push(`${p}: a sideways rail does not move on "next"`); }
         }
         // Tabs: each tab shows its own panel only.
-        for (const box of await pg.locator('[data-tabs]').all()) {
-          ran.add('tabs');
+        for (const box of await pg.locator('[data-tabs]:visible').all()) {
+          ran.add('tabs'); step = 'tabs';
           const tabs = await box.locator('[role="tab"]').all();
           for (let i = 0; i < tabs.length; i++) {
             await tabs[i].scrollIntoViewIfNeeded(); await tabs[i].click(); await pg.waitForTimeout(200);
@@ -235,26 +261,29 @@ export async function uiChecks({ browser, BASE, paths, site, add, watch }) {
           }
         }
         // Filters: each chip shows its items (and only those); "all" shows everything.
-        for (const box of await pg.locator('[data-filter]').all()) {
-          ran.add('filters');
+        for (const box of await pg.locator('[data-filter]:visible').all()) {
+          ran.add('filters'); step = 'gallery filters';
           for (const chip of await box.locator('[data-filter-value]').all()) {
             await chip.scrollIntoViewIfNeeded(); await chip.click(); await pg.waitForTimeout(250);
             const v = await chip.getAttribute('data-filter-value');
             const st = await pg.evaluate(v => { const it = [...document.querySelectorAll('[data-filter-item]')]; const shown = it.filter(x => !x.hidden); return { shown: shown.length, wrong: shown.filter(x => v !== 'all' && x.dataset.filterItem !== v).length, total: it.length }; }, v);
             if (!st.shown || st.wrong || (v === 'all' && st.shown !== st.total)) { fails.push(`${p}: gallery filter "${v}" shows ${st.shown} items (${st.wrong} of other groups)`); break; }
           }
+          // Back to everything, so the photos tested next are on show.
+          const all = box.locator('[data-filter-value="all"]');
+          if (await all.count()) { await all.first().click(); await pg.waitForTimeout(250); }
         }
         // Accordions and FAQs.
-        for (const d of (await pg.locator('main details').all()).slice(0, 4)) {
-          ran.add('accordions'); await d.scrollIntoViewIfNeeded();
+        for (const d of (await pg.locator('main details:visible').all()).slice(0, 4)) {
+          ran.add('accordions'); step = 'FAQ'; await d.scrollIntoViewIfNeeded();
           await d.locator('summary').click(); await pg.waitForTimeout(350);
           const ok = await d.evaluate(el => el.open && el.getBoundingClientRect().height > el.querySelector('summary').getBoundingClientRect().height + 15);
           if (!ok) { fails.push(`${p}: an FAQ or accordion item does not open`); break; }
         }
         // Lightbox: the first photo link opens a full photo, Escape closes it.
-        if (await has('[data-lightbox]') && !ran.has(`lightbox ${p}`)) {
+        if (await has('[data-lightbox]:visible') && !ran.has(`lightbox ${p}`)) {
           ran.add('lightbox'); ran.add(`lightbox ${p}`);
-          const a = pg.locator('[data-lightbox]').first(); await a.scrollIntoViewIfNeeded(); await a.click();
+          step = 'photo lightbox'; const a = pg.locator('[data-lightbox]:visible').first(); await a.scrollIntoViewIfNeeded(); await a.click();
           const ok = await pg.waitForFunction(() => { const i = document.querySelector('.pswp--open .pswp__img:not(.pswp__img--placeholder)') || document.querySelector('.pswp .pswp__img'); return i && i.complete && i.naturalWidth > 200; }, null, { timeout: 6000 }).then(() => true).catch(() => false);
           if (!ok) fails.push(`${p}: the photo lightbox does not open a full photo`);
           await pg.keyboard.press('Escape');
@@ -262,13 +291,13 @@ export async function uiChecks({ browser, BASE, paths, site, add, watch }) {
           if (!closed) fails.push(`${p}: the photo lightbox does not close with Escape`);
         }
         // Video: a click swaps in the player.
-        for (const v of (await pg.locator('[data-youtube]').all()).slice(0, 1)) {
-          ran.add('video'); await v.scrollIntoViewIfNeeded(); await v.click(); await pg.waitForTimeout(800);
+        for (const v of (await pg.locator('[data-youtube]:visible').all()).slice(0, 1)) {
+          ran.add('video'); step = 'video'; await v.scrollIntoViewIfNeeded(); await v.click(); await pg.waitForTimeout(800);
           if (!(await pg.locator('iframe[src*="youtube-nocookie.com/embed/"]').count())) fails.push(`${p}: the video does not start on click`);
         }
         // Demo form: filled and sent, it shows its note and sends nothing anywhere.
-        for (const f of (await pg.locator('form[data-demo-form]').all()).slice(0, 1)) {
-          ran.add('forms'); await f.scrollIntoViewIfNeeded();
+        for (const f of (await pg.locator('form[data-demo-form]:visible').all()).slice(0, 1)) {
+          ran.add('forms'); step = 'enquiry form'; await f.scrollIntoViewIfNeeded();
           for (const inp of await f.locator('input:not([type=hidden]):not([type=checkbox]):not([type=radio]), textarea').all()) {
             const t = (await inp.getAttribute('type')) || 'text';
             await inp.fill(t === 'email' ? 'test@example.com' : t === 'tel' ? '9876543210' : t === 'number' ? '3' : 'Automated check');
@@ -277,7 +306,7 @@ export async function uiChecks({ browser, BASE, paths, site, add, watch }) {
           await f.locator('[type=submit], button:not([type=button])').first().click(); await pg.waitForTimeout(600);
           if (!(await f.locator('[data-demo-note]').isVisible().catch(() => false))) fails.push(`${p}: the enquiry form shows no confirmation after sending`);
         }
-      } catch (e) { fails.push(`${p}: ${String(e.message).split('\n')[0].slice(0, 140)}`); }
+      } catch (e) { fails.push(`${p}: ${step ? `${step}: ` : ''}${String(e.message).split('\n')[0].slice(0, 140)}`); }
     }
     if (offsite.length) fails.push(`the demo form sent data to ${offsite[0]}`);
     await ctx.close();

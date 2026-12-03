@@ -46,7 +46,7 @@ for (const check of failed) {
     // Empty photo frames (IDesign's service cards with no photos): that section moves to a variant whose content
     // minimum (catalog "min", L.fits) the site meets, so it never draws a frame it cannot fill.
     const d = detailsOf(check);
-    const slots = slotsIn(d, /(?:no photo: |, )(\w+)(?: \(\.|: \d+ tall cards)/g).concat(slotsIn(d, /empty sections: ([\w, ]+)/g));
+    const slots = slotsIn(d, /(?:no photo: |, )(\w+)(?: \(\.|: \d+ tall cards| cards \(\.)/g).concat(slotsIn(d, /empty sections: ([\w, ]+)/g));
     let any = false; for (const s of slots) any = otherVariant(s, 'empty photo frames') || any;
     if (!any) notMine.push(check);
     continue;
