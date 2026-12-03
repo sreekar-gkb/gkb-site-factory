@@ -23,26 +23,42 @@ for (const f of pick) {
   }
 }
 
-let review;
-try {
-  const { text, model } = await ask({
-    label: 'design review', images, maxTokens: 2500, json: true,
+// Two independent free vision models review the same images. A page "worse" than theirs, or a broken or missing item on
+// a page that BOTH models flag, stops the deploy (one free model alone is too inconsistent to block on; it let Tanmaya's
+// stretched photos, white logo box and grey-on-grey cards through). With only one model available, only "worse" stops it.
+const reviewOnce = exclude => ask({
+    label: 'design review', images, maxTokens: 2500, json: true, exclude,
     system: 'You are a strict senior web designer reviewing a redesign before it is shown to a client. Each image shows the business\'s CURRENT site on the LEFT ("BEFORE") and our CONCEPT on the RIGHT ("AFTER"). Answer with JSON only.',
     user: `Images, in order: ${names.join('; ')}.
 For each page, judge the AFTER against the BEFORE:
 - Missing: any section, photo set, text block or feature of theirs that the AFTER lacks.
-- Broken: empty image boxes, overlapping or cut-off text, unreadable contrast, giant blank areas, layout errors, placeholder text.
+- Broken: empty image boxes or cards with no photo, photos stretched, pixelated or cropped so the subject is cut off, a logo
+  sitting in a white or mismatched box, overlapping or cut-off text, unreadable contrast (grey text on grey cards, text over
+  busy photos), giant blank areas, layout errors, placeholder text, a map with no pin, the same photo repeated.
 Ignore on purpose: the coloured strip at the top saying it is an unofficial concept, the "Talk to our expert" badge, the "Ask us" chat button and the phone call bar: they are required on every concept site. The BEFORE side may show a carousel as one slide: that is not missing content.
 - Quality: is the AFTER clearly more premium, attractive and easy to use than the BEFORE?
 Return {"pages": [{"page": "home-desktop", "verdict": "better|similar|worse", "missing": ["..."], "broken": ["..."]}],
  "verdict": "publish" (AFTER is clearly better and nothing is broken or missing) or "hold",
  "summary": "two sentences for the client"}`,
   });
-  review = { ...jsonOf(text), model, images: names.length };
-  // Only "worse than their current site" stops the deploy. Missing/broken notes are advisory: they go into the
-  // Issue for a person to judge (free vision models are inconsistent run to run on small details).
-  review.verdict = (review.pages || []).some(p => p.verdict === 'worse') ? 'hold' : 'publish';
-  review.notes = (review.pages || []).flatMap(p => [...(p.missing || []).map(m => `${p.page} missing: ${m}`), ...(p.broken || []).map(b => `${p.page}: ${b}`)]);
+let review;
+try {
+  const a = await reviewOnce([]);
+  review = { ...jsonOf(a.text), model: a.model, images: names.length };
+  const b = await reviewOnce([a.model]).then(r => ({ ...jsonOf(r.text), model: r.model })).catch(e => { console.log(`Second review model unavailable (${e.message.slice(0, 120)})`); return null; });
+  const issues = r => new Map((r?.pages || []).map(p => [p.page, [...(p.missing || []).map(m => `missing: ${m}`), ...(p.broken || []).map(x => `broken: ${x}`)]]));
+  const ia = issues(review), ib = issues(b);
+  // Agreed problems: pages where both models list something (their wording differs, so agreement is per page).
+  const agreed = b ? [...ia].filter(([pg, l]) => l.length && (ib.get(pg) || []).length).map(([pg, l]) => `${pg}: ${l.join('; ')} | second model: ${ib.get(pg).join('; ')}`) : [];
+  const worse = (review.pages || []).filter(p => p.verdict === 'worse').map(p => p.page);
+  const worseB = (b?.pages || []).filter(p => p.verdict === 'worse').map(p => p.page);
+  review.second = b ? { model: b.model, pages: b.pages } : null;
+  review.agreed = agreed;
+  review.verdict = worse.length || agreed.length ? 'hold' : 'publish';
+  review.summary = review.verdict === 'hold'
+    ? `${worse.length ? `Worse than their site: ${worse.join(', ')}${worseB.length ? ` (second model: ${worseB.join(', ') || 'none'})` : ''}. ` : ''}${agreed.length ? `Both reviewers flagged: ${agreed.map(x => x.split(':')[0]).join(', ')}.` : ''}`
+    : review.summary;
+  review.notes = (review.pages || []).flatMap(p => [...(p.missing || []).map(m => `${p.page} missing: ${m}`), ...(p.broken || []).map(x => `${p.page}: ${x}`)]);
 } catch (e) {
   review = { verdict: 'not reviewed', reason: e.message.slice(0, 200) };
 }

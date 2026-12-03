@@ -17,6 +17,9 @@ on:
         type: choice
         options: ['yes', 'no']
         default: 'yes'
+      fixes:
+        description: 'Checks that failed on the live site, repaired first (set by the daily live check; leave empty)'
+        default: ''
 permissions:
   contents: write
   issues: write
@@ -46,7 +49,7 @@ jobs:
   restyle:
     needs: wait
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 190   # a rebuild with look-alike moves, repairs and two Cloudflare checks per deploy
     steps:
       - uses: actions/checkout@v4   # latest commit: a run that waited sees what earlier runs pushed
         with:
@@ -73,6 +76,7 @@ jobs:
           DEPLOY: ${{ inputs.deploy == 'yes' && '1' || '0' }}
           PROJECT: ${{ inputs.project }}
           CHANGE: ${{ inputs.change }}
+          FIX_CHECKS: ${{ inputs.fixes }}
         run: |
           if [ "$PROJECT" = all ]; then
             LIST=$(node -e "console.log(require('./registry/kit-sites.json').filter(r=>r.layout&&r.url).map(r=>r.project).join(' '))")
@@ -111,3 +115,9 @@ jobs:
           gh label create restyle --color 0E8A16 --description "Restyle a live site" 2>/dev/null || true
           { cat out/restyle/*.md 2>/dev/null || echo "No summary (the run stopped early)."; echo; echo "Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"; } > /tmp/body.md
           gh issue create --title "Restyle $(date -u +%F): ${{ inputs.project }} (${{ inputs.change }})" --label restyle --body-file /tmp/body.md
+      # Open Issues kept tidy (pipeline/tidy-issues.mjs): finished reports closed, email approvals left open.
+      - name: Tidy the Issues
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: git pull -q --ff-only || true; node pipeline/tidy-issues.mjs

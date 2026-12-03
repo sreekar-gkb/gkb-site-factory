@@ -27,6 +27,34 @@ if (site.video) {
   else if (!String(site.video.title || '').trim()) site.video.title = T.name;
   fs.writeFileSync('out/build/content.json', JSON.stringify(site, null, 1));
 }
+// The contact map's pin: without an embed of their own, the coordinates of their address (OpenStreetMap Nominatim:
+// free, no key; a few requests per site, once: kept in content.json). A wrong pin is worse than none (a plain
+// "RTC Colony" matched one 10 km from Rainbow's), so every match must lie within 4 km of their PIN code's area; tried
+// as written, cleaned ("Pin:" and plot/unit prefixes removed), then each locality part with the PIN code, and at last
+// the PIN code's area itself. Rainbow's address alone gave Google nothing to pin.
+if (!site.business.map && !site.business.geo && site.business.address) {
+  const a = site.business.address, city = site.business.city || 'Hyderabad';
+  const geocode = async q => {
+    await new Promise(res => setTimeout(res, 1100)); // Nominatim: at most one request a second
+    const r = await fetch(`https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=in&q=${encodeURIComponent(q)}`,
+      { headers: { 'User-Agent': 'gkb-site-factory/1.0 (concept site builder)' }, signal: AbortSignal.timeout(15000) }).then(x => x.json()).catch(() => []);
+    return r[0] ? { lat: +(+r[0].lat).toFixed(6), lng: +(+r[0].lon).toFixed(6) } : null;
+  };
+  const km = (p, q) => { const R = 6371, d = x => x * Math.PI / 180; const dl = d(q.lat - p.lat), dn = d(q.lng - p.lng); return 2 * R * Math.asin(Math.sqrt(Math.sin(dl / 2) ** 2 + Math.cos(d(p.lat)) * Math.cos(d(q.lat)) * Math.sin(dn / 2) ** 2)); };
+  const clean = a.replace(/pin\s*(code)?\s*[:.-]?\s*/ig, '').replace(/\b(h\.?\s*no|plot|flat|door|d\.?\s*no|s\.s\.b)\.?\s*[:.-]?\s*[\w/-]*,?/ig, '').replace(/\s+,/g, ',').replace(/[.\s]+$/, '').trim();
+  const pin = (a.match(/\b5\d{5}\b/) || [])[0];
+  const area = pin ? await geocode(`${pin}, India`) : null;
+  const parts = clean.split(',').map(s => s.trim()).filter(s => s && !/^\d[\d\s/-]*$/.test(s) && !/^(hyderabad|telangana|india|\d{6})$/i.test(s));
+  const tries = [a, clean, ...parts.map(p => [p, city, pin].filter(Boolean).join(', '))];
+  for (const q of [...new Set(tries)]) {
+    const g = await geocode(q);
+    if (g && (!area || km(g, area) <= 4)) { site.business.geo = g; console.log(`Map pin: "${q}" -> ${g.lat},${g.lng}`); break; }
+    if (g && area) console.log(`Map pin: "${q}" is ${km(g, area).toFixed(1)} km from PIN ${pin}: not used`);
+  }
+  if (!site.business.geo && area) { site.business.geo = area; console.log(`Map pin: their PIN code area ${pin} -> ${area.lat},${area.lng}`); }
+  if (!site.business.geo) console.log('Map pin: their address could not be located; the map searches their name and address');
+  fs.writeFileSync('out/build/content.json', JSON.stringify(site, null, 1));
+}
 const spec = JSON.parse(fs.readFileSync('out/build/spec.json', 'utf8'));
 spec.palette = fixLight(spec.palette); // light-ground text must pass on the card ground too (older specs predate this)
 const DIR = path.resolve('out/sites', T.project);
@@ -95,6 +123,14 @@ if (site.logo) {
     for (let i = 0; i < data.length; i += info.channels) { if (data[i + 3] < 128) continue; const l = 0.2126 * data[i] + 0.7152 * data[i + 1] + 0.0722 * data[i + 2]; sum += l; n++; }
     const mean = n ? sum / n : 128;
     spec.logoTone = mean > 170 ? 'light' : mean < 80 ? 'dark' : 'mixed';
+    // A logo saved on its own opaque background (a JPG on white: Tanmaya's) is not a "light logo": the four corners are
+    // opaque and the same colour. It is shown as a badge on that colour (spec.logoPlate), never inside a dark chip,
+    // which drew a black frame around a white box.
+    const px = (x, y) => { const i = (y * info.width + x) * info.channels; return [data[i], data[i + 1], data[i + 2], data[i + 3]]; };
+    const c = [px(0, 0), px(info.width - 1, 0), px(0, info.height - 1), px(info.width - 1, info.height - 1)];
+    const same = c.every(p => p[3] > 240 && Math.abs(p[0] - c[0][0]) + Math.abs(p[1] - c[0][1]) + Math.abs(p[2] - c[0][2]) < 24);
+    if (same) { spec.logoTone = 'plate'; spec.logoPlate = '#' + c[0].slice(0, 3).map(v => v.toString(16).padStart(2, '0')).join(''); }
+    else delete spec.logoPlate;
   } catch { spec.logoTone = 'mixed'; }
 }
 fs.writeFileSync(`${DIR}/src/design/spec.json`, JSON.stringify(spec, null, 1));

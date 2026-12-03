@@ -17,7 +17,10 @@ export const SiteSchema = z.object({
     phones: z.array(z.string()).default([]), emails: z.array(z.string()).default([]), whatsapp: z.string().default(''),
     address: z.string().default(''), hours: z.string().default(''),
     // Their own Google Maps embed URL (harvested); else the map searches their name and address.
-    map: z.string().regex(/^(https:\/\/(www\.|maps\.)?google\.[a-z.]+\/maps\S*)?$/, 'a Google Maps embed URL').default(''), socials: z.record(z.string(), z.string().url()).default({}),
+    map: z.string().regex(/^(https:\/\/(www\.|maps\.)?google\.[a-z.]+\/maps\S*)?$/, 'a Google Maps embed URL').default(''),
+    // Coordinates of their address (pipeline/build.mjs looks them up once, OpenStreetMap): the map's pin when there
+    // is no embed of their own (Rainbow's address alone gave Google nothing to pin).
+    geo: z.object({ lat: z.number(), lng: z.number() }).optional(), socials: z.record(z.string(), z.string().url()).default({}),
   }).passthrough(),
   logo: z.string().nullable().default(null),
   hero: z.object({ heading: t, sub: z.string().default(''), image: id, ctas: z.array(t).max(2).default([]) }),
@@ -102,7 +105,9 @@ export const SpecSchema = z.object({
   // Section rhythm on the home page: a contrasting band right after the hero, or one section later.
   rhythm: z.enum(['band-first', 'ground-first']).default('band-first'),
   // Measured by pipeline/build.mjs: a 'light' logo vanishes on light grounds, a 'dark' one on dark grounds.
-  logoTone: z.enum(['light', 'dark', 'mixed']).default('mixed'),
+  logoTone: z.enum(['light', 'dark', 'mixed', 'plate']).default('mixed'),
+  // A logo on its own opaque background (corners one colour): shown as a badge on that colour (pipeline/build.mjs).
+  logoPlate: z.string().regex(/^#[0-9a-f]{6}$/i).optional(),
   // Which variant of each section the site uses (src/sections/<Type><Variant>.astro); options per slot in catalog.json.
   recipe: z.object(Object.fromEntries(SLOTS.map(s => [s, z.enum(Object.keys(R[s]) as [string, ...string[]]).optional()]))).default({}),
   // Parameters per slot ({ hero: { flip: 'yes', ratio: 'tall' } }) and for motion ({ motion: { reveal: 'fade' } }).

@@ -1,0 +1,341 @@
+// End-to-end checks of every component on every page, called by pipeline/verify.mjs (locally on each build, and on the
+// Cloudflare preview, production and the daily live check through VERIFY_URL). Each check is one named result, so
+// pipeline/repair.mjs can act on it. What each one does, in a real browser:
+//   content in every frame   phone 390 and desktop 1440, every page scrolled through: every visible photo loaded,
+//                            no photo frame or card left without its photo (IDesign's empty service cards), no section
+//                            that is empty, exactly one h1 per page, the home hero shows a real photo or scene
+//   map pins the business    the contact map is a Google embed that drops a pin (a place, or a search for their name
+//                            and address), at a usable size on phone and desktop
+//   phone layers             the call bar, GKB watermark and chat button never cover each other, nor the footer
+//   components work          menu dropdowns open and lead somewhere, carousels and rails move, tabs and filters
+//                            switch, accordions and FAQs open, the photo lightbox opens a full photo and closes, the
+//                            video plays, the demo form shows its note and sends nothing
+//   contact links            every tel: and mailto: is the business's own (or GKB's), none empty
+//   pages                    each page has a real title; a missing page answers 404 with the site's own 404 page
+//   page weight and shifts   phone, every page: layout shift (CLS) under 0.1, no photo far larger than shown,
+//                            under 1.6 MB loaded before scrolling
+import fs from 'node:fs';
+
+const GKB_PHONE = '7595022726';
+const digits = s => String(s || '').replace(/\D/g, '').slice(-10);
+
+export async function uiChecks({ browser, BASE, paths, site, add, watch }) {
+  const phone = { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, deviceScaleFactor: 2 };
+  const desk = { viewport: { width: 1440, height: 900 } };
+  const settle = async pg => {
+    await pg.evaluate(async () => {
+      document.querySelectorAll('img').forEach(i => { i.loading = 'eager'; });
+      for (let y = 0; y < document.documentElement.scrollHeight; y += 500) { scrollTo(0, y); await new Promise(r => setTimeout(r, 60)); }
+      await Promise.race([Promise.all([...document.images].map(i => i.complete ? 0 : new Promise(r => { i.onload = i.onerror = r; }))), new Promise(r => setTimeout(r, 8000))]);
+      scrollTo(0, 0);
+    });
+    await pg.waitForTimeout(600);
+  };
+
+  // ---------- 1. content in every frame, and photos shown well ----------
+  {
+    const fails = [], shown = [];
+    for (const [dev, opts] of [['phone', phone], ['desktop', desk]]) {
+      const ctx = await browser.newContext(opts); const pg = await ctx.newPage(); watch(pg, `content ${dev}`);
+      for (const p of paths) {
+        if (!(await pg.goto(BASE + p, { waitUntil: 'load' }).catch(() => null))) { fails.push(`${dev} ${p}: did not load`); continue; }
+        await settle(pg);
+        const r = await pg.evaluate(isHome => {
+          const vis = el => { const b = el.getBoundingClientRect(), s = getComputedStyle(el); return b.width > 0 && b.height > 0 && s.visibility !== 'hidden' && s.display !== 'none' && +s.opacity > 0.05; };
+          const slotOf = el => el.closest('[data-slot]')?.getAttribute('data-slot') || el.closest('section,header,footer')?.className?.toString().split(' ')[0] || 'page';
+          const out = { broken: [], empty: [], emptySections: [], h1: document.querySelectorAll('h1').length, hero: null };
+          for (const i of document.images) if (vis(i) && i.getBoundingClientRect().width >= 24 && !(i.complete && i.naturalWidth > 0)) out.broken.push(`${slotOf(i)}: ${(i.currentSrc || i.src).split('/').pop()}`);
+          // A frame meant for a photo (by its class) that holds no photo, video, scene, map or background image.
+          const frames = document.querySelectorAll('[class*="img"],[class*="photo"],[class*="media"],[class*="thumb"],[class*="pic"],[class*="__ph"],figure');
+          const filled = el => el.querySelector('img,video,canvas,iframe,picture') || [el, ...el.querySelectorAll('*')].some(x => /url\(/.test(getComputedStyle(x).backgroundImage));
+          for (const f of frames) {
+            if (/^(IMG|PICTURE|SVG|VIDEO|CANVAS|IFRAME|A|BUTTON|SPAN)$/i.test(f.tagName) || f.closest('nav,[data-menu],[data-gkb]')) continue;
+            const b = f.getBoundingClientRect();
+            if (!vis(f) || b.width < 80 || b.height < 80) continue;
+            if (!filled(f)) out.empty.push(`${slotOf(f)} (.${String(f.className).split(' ')[0]}, ${Math.round(b.width)}x${Math.round(b.height)})`);
+          }
+          // Cards (the IDesign case): a card with a photo-like area must have a photo; we flag cards taller than they are
+          // wide with no image at all inside a slot whose other cards have one.
+          for (const slot of document.querySelectorAll('[data-slot]')) {
+            const cards = [...slot.querySelectorAll('li, article, [class*="card"]')].filter(c => vis(c) && c.getBoundingClientRect().height > 200);
+            const withImg = cards.filter(c => c.querySelector('img'));
+            if (cards.length >= 2 && withImg.length === 0 && cards.every(c => c.getBoundingClientRect().height > 1.1 * c.getBoundingClientRect().width && c.innerText.trim().length < 260)) out.empty.push(`${slot.dataset.slot}: ${cards.length} tall cards with no photo`);
+            const b = slot.getBoundingClientRect();
+            if (vis(slot) && b.height > 120 && slot.innerText.trim().length < 15 && !slot.querySelector('img,canvas,video,iframe')) out.emptySections.push(slot.dataset.slot);
+          }
+          // Sibling cards anywhere on the page (ServiceCards on /services sits outside any slot): in a group of 3+ tall
+          // cards of one class, every card shows a photo or a real icon (IDesign: 6 of 10 cards bare; Rainbow: 15 of 15).
+          const hasPhoto = k => [...k.querySelectorAll('img')].some(i => i.naturalWidth > 0 && i.getBoundingClientRect().width > 0.4 * k.getBoundingClientRect().width) || [k, ...k.querySelectorAll('*')].some(x => /url\(/.test(getComputedStyle(x).backgroundImage));
+          const hasIcon = k => [...k.querySelectorAll('svg')].some(s => s.getBoundingClientRect().width >= 24);
+          const cls = k => String(k.className || '').split(' ')[0].split('--')[0];
+          const groups = new Set();
+          for (const parent of document.querySelectorAll('main ul, main ol, main div, main section')) {
+            const kids = [...parent.children].filter(vis).map(k => k.tagName === 'LI' && k.children.length === 1 ? k.children[0] : k)
+              .filter(k => k.getBoundingClientRect().height > 150 && k.getBoundingClientRect().width > 120 && cls(k));
+            if (kids.length < 3) continue;
+            const same = kids.filter(k => cls(k) === cls(kids[0]));
+            if (same.length < 3 || groups.has(same[0])) continue;
+            groups.add(same[0]);
+            const bare = same.filter(k => !hasPhoto(k) && !hasIcon(k));
+            const tall = bare.filter(k => k.getBoundingClientRect().height > 260);
+            if (tall.length) out.empty.push(`${slotOf(same[0])} cards (.${cls(same[0])}): ${tall.length} of ${same.length} tall cards with no photo or icon`);
+          }
+          if (isHome) {
+            const hero = document.querySelector('[data-slot="hero"]') || document.querySelector('main > *');
+            const area = innerWidth * innerHeight;
+            const big = hero && [...hero.querySelectorAll('img,canvas,video')].filter(vis).some(m => { const r = m.getBoundingClientRect(); return r.width * r.height >= 0.2 * area && (m.tagName !== 'IMG' || m.naturalWidth > 0); });
+            out.hero = !!big;
+          }
+          return out;
+        }, p === '/');
+        // Photos shown well (Tanmaya: 620x400 photos squeezed into portrait tiles, a 432 px photo stretched to 649 px).
+        const q = await pg.evaluate(() => {
+          const vis = el => { const b = el.getBoundingClientRect(), s = getComputedStyle(el); return b.width > 0 && b.height > 0 && s.visibility !== 'hidden' && s.display !== 'none'; };
+          const slotOf = el => el.closest('[data-slot]')?.getAttribute('data-slot') || 'page';
+          const dpr = 1, out = { stretched: [], cropped: [], dupes: [], overlap: [] };
+          const seen = new Map();
+          for (const i of document.images) {
+            if (!vis(i) || !i.naturalWidth || i.closest('nav,footer,[data-gkb],[data-menu],.pswp')) continue;
+            const b = i.getBoundingClientRect(); if (b.width < 160) continue;
+            const name = (i.currentSrc || i.src).split('/').pop().replace(/-(480|960)\.webp$/, '.webp');
+            // Blown up more than 1.75x is visibly soft.
+            if (i.naturalWidth < b.width * dpr / 1.75) out.stretched.push(`${slotOf(i)}: ${name} ${i.naturalWidth}px shown ${Math.round(b.width)}px wide`);
+            const fit = getComputedStyle(i).objectFit, slot = slotOf(i);
+            if (fit === 'cover' && !/hero|pageHero|page/i.test(slot)) {
+              const fr = b.width / b.height, nr = i.naturalWidth / i.naturalHeight, k = Math.max(fr, nr) / Math.min(fr, nr);
+              if (k > 1.7) out.cropped.push(`${slot}: ${name} (${i.naturalWidth}x${i.naturalHeight} in a ${Math.round(b.width)}x${Math.round(b.height)} frame)`);
+            }
+            // A banner reusing one of the page's photos is a design choice; a photo twice in the content is not.
+            if (!i.closest('[data-carousel],[data-rail],[data-slot="logos"],[data-slot="hero"],[data-slot="pageHero"],[class*="marquee"],[class*="ticker"],[class*="phero"],[class*="page-hero"]')) { seen.set(name, (seen.get(name) || 0) + 1); }
+          }
+          for (const [n, c] of seen) if (c > 1) out.dupes.push(`${n} x${c}`);
+          const secs = [...document.querySelectorAll('main [data-slot], body > main > section')].filter(vis).map(s => ({ s: s.getAttribute('data-slot') || 'section', b: s.getBoundingClientRect() }));
+          for (let k = 1; k < secs.length; k++) { const a = secs[k - 1], c = secs[k]; if (a.b.bottom - c.b.top > 120 && c.b.left < a.b.right && a.b.left < c.b.right) out.overlap.push(`${a.s} overlaps ${c.s} by ${Math.round(a.b.bottom - c.b.top)}px`); }
+          return out;
+        });
+        if (q.stretched.length) shown.push(`${dev} ${p}: stretched or blurry: ${q.stretched.slice(0, 2).join(', ')}`);
+        if (q.cropped.length) shown.push(`${dev} ${p}: cropped too hard: ${q.cropped.slice(0, 2).join(', ')}`);
+        if (q.dupes.length) shown.push(`${dev} ${p}: the same photo twice: ${q.dupes.slice(0, 3).join(', ')}`);
+        if (q.overlap.length) shown.push(`${dev} ${p}: sections overlap: ${q.overlap.slice(0, 2).join(', ')}`);
+        if (r.broken.length) fails.push(`${dev} ${p}: photos not loading: ${r.broken.slice(0, 3).join(', ')}`);
+        if (r.empty.length) fails.push(`${dev} ${p}: photo frames with no photo: ${[...new Set(r.empty)].slice(0, 4).join(', ')}`);
+        if (r.emptySections.length) fails.push(`${dev} ${p}: empty sections: ${r.emptySections.join(', ')}`);
+        if (r.h1 !== 1) fails.push(`${dev} ${p}: ${r.h1} h1 headings (want exactly one)`);
+        if (r.hero === false) fails.push(`${dev} /: the hero shows no photo or scene`);
+      }
+      await ctx.close();
+    }
+    add('every photo, frame and section has its content (phone and desktop, every page)', !fails.length, fails.slice(0, 8).join(' | '));
+    add('photos shown well: not stretched, not cropped away, not repeated, no overlapping sections', !shown.length, shown.slice(0, 8).join(' | '));
+  }
+
+  // ---------- 2. map pins the business ----------
+  {
+    const contact = (site.pages || []).find(p => p.kind === 'contact')?.path;
+    const wantMap = !!(site.business?.map || (site.business?.address || []).length);
+    let pass = true, details = 'no contact page or address: no map expected';
+    if (contact && wantMap) {
+      const fails = [];
+      for (const [dev, opts] of [['phone', phone], ['desktop', desk]]) {
+        const ctx = await browser.newContext(opts); const pg = await ctx.newPage();
+        await pg.goto(BASE + contact, { waitUntil: 'load' }).catch(() => {}); await settle(pg);
+        const m = await pg.evaluate(() => { const f = document.querySelector('iframe[src*="google"][src*="map"]'); if (!f) return null; const b = f.getBoundingClientRect(); return { src: f.src, w: Math.round(b.width), h: Math.round(b.height) }; });
+        await ctx.close();
+        if (!m) { fails.push(`${dev}: no map on ${contact}`); continue; }
+        if (m.w < 280 || m.h < 240) fails.push(`${dev}: map only ${m.w}x${m.h}`);
+        if (dev === 'desktop') details = m.src.slice(0, 160);
+        // A pin is certain only for their Google place (!1s0x... / !2s name / place id) or coordinates. A free-text
+        // search pins only when Google happens to know them (Rainbow's showed an empty map): that fails, and the
+        // repair rebuild looks up their coordinates (pipeline/build.mjs).
+        const u = new URL(m.src), q = u.searchParams.get('q') || '';
+        const place = /!1s0x[0-9a-f]+|place_id|!2s[^!]{3,}/i.test(m.src) || /\/maps\/embed\/v1\/place/.test(u.pathname);
+        const coords = /^-?\d{1,2}\.\d{3,},\s*-?\d{1,3}\.\d{3,}/.test(q);
+        if (!place && !coords) fails.push(`${dev}: the map is a text search with no place or coordinates, so it may show no pin (${m.src.slice(0, 110)})`);
+      }
+      pass = !fails.length; if (fails.length) details = fails.join(' | ');
+    }
+    add('contact map pins the business (phone and desktop)', pass, details);
+  }
+
+  // ---------- 3. phone layers ----------
+  {
+    const fails = [];
+    for (const vp of [{ width: 390, height: 844 }, { width: 360, height: 740 }]) {
+      const ctx = await browser.newContext({ ...phone, viewport: vp }); const pg = await ctx.newPage();
+      await pg.goto(BASE + '/', { waitUntil: 'load' }); await pg.waitForTimeout(800);
+      const at = async where => pg.evaluate(where => {
+        const box = s => { const el = document.querySelector(s); if (!el) return null; const b = el.getBoundingClientRect(), st = getComputedStyle(el); return b.width && b.height && st.visibility !== 'hidden' && st.display !== 'none' && +st.opacity > 0.05 && el.dataset.hidden !== 'true' ? { s, l: b.left, r: b.right, t: b.top, b: b.bottom } : null; };
+        const layers = ['.mbar', '[data-gkb="watermark"]', '[data-gkb="chatbot"] button'].map(box).filter(Boolean);
+        const hits = [];
+        for (let i = 0; i < layers.length; i++) for (let j = i + 1; j < layers.length; j++) { const a = layers[i], c = layers[j]; if (a.l < c.r - 2 && c.l < a.r - 2 && a.t < c.b - 2 && c.t < a.b - 2) hits.push(`${a.s} covers ${c.s} (${where})`); }
+        if (where === 'page end') {
+          const credit = document.querySelector('[data-gkb="credit"]');
+          if (credit) { const b = credit.getBoundingClientRect(); const top = Math.max(b.top, document.querySelector('[data-nav-bar]')?.getBoundingClientRect().bottom || 0) + 1, bot = Math.min(b.bottom, innerHeight) - 1; const el = bot > top ? document.elementFromPoint(b.left + b.width / 2, (top + bot) / 2) : credit; if (el && !credit.contains(el)) hits.push(`the GKB credit band is covered by ${el.className || el.tagName} at the page end`); }
+        }
+        return hits;
+      }, where);
+      fails.push(...(await at('top')).map(h => `${vp.width}px: ${h}`));
+      await pg.evaluate(() => scrollTo(0, document.documentElement.scrollHeight)); await pg.waitForTimeout(900);
+      fails.push(...(await at('page end')).map(h => `${vp.width}px: ${h}`));
+      await ctx.close();
+    }
+    add('phone: call bar, watermark and chat never cover each other or the footer', !fails.length, [...new Set(fails)].slice(0, 6).join(' | '));
+  }
+
+  // ---------- 4. components work ----------
+  {
+    const fails = [], ran = new Set();
+    const ctx = await browser.newContext({ ...desk, reducedMotion: 'no-preference' }); const pg = await ctx.newPage(); watch(pg, 'components');
+    const offsite = []; pg.on('request', r => { if (r.frame() === pg.mainFrame() && r.method() === 'POST' && !r.url().startsWith(BASE)) offsite.push(r.url()); });
+    // Dropdowns: hover opens the panel, its first link leads to a page.
+    await pg.goto(BASE + '/', { waitUntil: 'load' }); await pg.waitForTimeout(500);
+    for (const dd of await pg.locator('header .nav__dd').all()) {
+      ran.add('dropdowns');
+      // Hover (up to 1.5 s for the panel to fade in), else keyboard focus: either way the panel must open.
+      const sub = dd.locator('.nav__sub').first();
+      const isOpen = () => sub.evaluate(el => { const s = getComputedStyle(el); return s.visibility === 'visible' && +s.opacity > 0.9; }).catch(() => false);
+      const waitOpen = async () => { for (let t = 0; t < 10; t++) { if (await isOpen()) return true; await pg.waitForTimeout(150); } return false; };
+      await dd.scrollIntoViewIfNeeded().catch(() => {}); await dd.hover();
+      let open = await waitOpen();
+      if (!open) { await dd.locator('a').first().focus(); open = await waitOpen(); }
+      const label = (await dd.locator('a').first().textContent()).trim();
+      if (!open) { fails.push(`menu "${label}": the dropdown does not open on hover`); continue; }
+      const href = await sub.locator('a').first().getAttribute('href');
+      if (!href || !paths.includes(href.replace(/\/$/, '') || '/')) fails.push(`menu "${label}": first entry leads to ${href}, not a page of the site`);
+      await pg.mouse.move(5, 600);
+    }
+    for (const p of paths) {
+      await pg.goto(BASE + p, { waitUntil: 'load' }).catch(() => {}); await settle(pg);
+      const has = s => pg.locator(s).count();
+      try {
+        // Carousel: next moves it (dots or scroll position change).
+        for (const c of await pg.locator('[data-carousel]').all()) {
+          ran.add('carousels'); await c.scrollIntoViewIfNeeded(); await pg.waitForTimeout(300);
+          const state = () => c.evaluate(el => `${el.querySelector('[data-car-track]')?.scrollLeft}|${[...el.querySelectorAll('[data-car-dots] [aria-current="true"]')].map(d => [...d.parentNode.children].indexOf(d)).join()}`);
+          const before = await state(); const next = c.locator('[data-car-next]');
+          const items = await c.locator('[data-car-track] > *').count();
+          if (items < 2) continue;
+          if (await next.isVisible()) { await next.click(); await pg.waitForTimeout(900); if ((await state()) === before) fails.push(`${p}: the review carousel does not move on "next"`); }
+        }
+        // Rail: Embla ready and "next" moves it.
+        for (const r of await pg.locator('[data-rail]').all()) {
+          ran.add('rails'); await r.scrollIntoViewIfNeeded(); await pg.waitForTimeout(1500);
+          const pos = () => r.evaluate(el => { const c = el.querySelector('[data-rail-viewport] > *'); return c ? getComputedStyle(c).transform + el.querySelector('[data-rail-viewport]').scrollLeft : ''; });
+          const before = await pos(); const next = r.locator('[data-rail-next]');
+          if (await next.isVisible() && await next.isEnabled()) { await next.click(); await pg.waitForTimeout(900); if ((await pos()) === before) fails.push(`${p}: a sideways rail does not move on "next"`); }
+        }
+        // Tabs: each tab shows its own panel only.
+        for (const box of await pg.locator('[data-tabs]').all()) {
+          ran.add('tabs');
+          const tabs = await box.locator('[role="tab"]').all();
+          for (let i = 0; i < tabs.length; i++) {
+            await tabs[i].scrollIntoViewIfNeeded(); await tabs[i].click(); await pg.waitForTimeout(200);
+            const st = await box.evaluate((el, i) => { const ps = [...el.querySelectorAll('[role="tabpanel"]')]; return { shown: ps.map(x => !x.hidden), text: (ps[i]?.innerText || '').trim().length }; }, i);
+            if (!st.shown[i] || st.shown.filter(Boolean).length !== 1 || st.text < 5) { fails.push(`${p}: tab ${i + 1} does not show its own panel`); break; }
+          }
+        }
+        // Filters: each chip shows its items (and only those); "all" shows everything.
+        for (const box of await pg.locator('[data-filter]').all()) {
+          ran.add('filters');
+          for (const chip of await box.locator('[data-filter-value]').all()) {
+            await chip.scrollIntoViewIfNeeded(); await chip.click(); await pg.waitForTimeout(250);
+            const v = await chip.getAttribute('data-filter-value');
+            const st = await pg.evaluate(v => { const it = [...document.querySelectorAll('[data-filter-item]')]; const shown = it.filter(x => !x.hidden); return { shown: shown.length, wrong: shown.filter(x => v !== 'all' && x.dataset.filterItem !== v).length, total: it.length }; }, v);
+            if (!st.shown || st.wrong || (v === 'all' && st.shown !== st.total)) { fails.push(`${p}: gallery filter "${v}" shows ${st.shown} items (${st.wrong} of other groups)`); break; }
+          }
+        }
+        // Accordions and FAQs.
+        for (const d of (await pg.locator('main details').all()).slice(0, 4)) {
+          ran.add('accordions'); await d.scrollIntoViewIfNeeded();
+          await d.locator('summary').click(); await pg.waitForTimeout(350);
+          const ok = await d.evaluate(el => el.open && el.getBoundingClientRect().height > el.querySelector('summary').getBoundingClientRect().height + 15);
+          if (!ok) { fails.push(`${p}: an FAQ or accordion item does not open`); break; }
+        }
+        // Lightbox: the first photo link opens a full photo, Escape closes it.
+        if (await has('[data-lightbox]') && !ran.has(`lightbox ${p}`)) {
+          ran.add('lightbox'); ran.add(`lightbox ${p}`);
+          const a = pg.locator('[data-lightbox]').first(); await a.scrollIntoViewIfNeeded(); await a.click();
+          const ok = await pg.waitForFunction(() => { const i = document.querySelector('.pswp--open .pswp__img:not(.pswp__img--placeholder)') || document.querySelector('.pswp .pswp__img'); return i && i.complete && i.naturalWidth > 200; }, null, { timeout: 6000 }).then(() => true).catch(() => false);
+          if (!ok) fails.push(`${p}: the photo lightbox does not open a full photo`);
+          await pg.keyboard.press('Escape');
+          const closed = await pg.waitForFunction(() => !document.querySelector('.pswp--open'), null, { timeout: 3000 }).then(() => true).catch(() => false);
+          if (!closed) fails.push(`${p}: the photo lightbox does not close with Escape`);
+        }
+        // Video: a click swaps in the player.
+        for (const v of (await pg.locator('[data-youtube]').all()).slice(0, 1)) {
+          ran.add('video'); await v.scrollIntoViewIfNeeded(); await v.click(); await pg.waitForTimeout(800);
+          if (!(await pg.locator('iframe[src*="youtube-nocookie.com/embed/"]').count())) fails.push(`${p}: the video does not start on click`);
+        }
+        // Demo form: filled and sent, it shows its note and sends nothing anywhere.
+        for (const f of (await pg.locator('form[data-demo-form]').all()).slice(0, 1)) {
+          ran.add('forms'); await f.scrollIntoViewIfNeeded();
+          for (const inp of await f.locator('input:not([type=hidden]):not([type=checkbox]):not([type=radio]), textarea').all()) {
+            const t = (await inp.getAttribute('type')) || 'text';
+            await inp.fill(t === 'email' ? 'test@example.com' : t === 'tel' ? '9876543210' : t === 'number' ? '3' : 'Automated check');
+          }
+          for (const s of await f.locator('select').all()) { const o = await s.locator('option').nth(1).getAttribute('value').catch(() => null); if (o) await s.selectOption(o); }
+          await f.locator('[type=submit], button:not([type=button])').first().click(); await pg.waitForTimeout(600);
+          if (!(await f.locator('[data-demo-note]').isVisible().catch(() => false))) fails.push(`${p}: the enquiry form shows no confirmation after sending`);
+        }
+      } catch (e) { fails.push(`${p}: ${String(e.message).split('\n')[0].slice(0, 140)}`); }
+    }
+    if (offsite.length) fails.push(`the demo form sent data to ${offsite[0]}`);
+    await ctx.close();
+    add(`components work (${[...ran].filter(x => !x.startsWith('lightbox ')).join(', ') || 'none on this site'})`, !fails.length, fails.slice(0, 8).join(' | '));
+  }
+
+  // ---------- 5. contact links ----------
+  {
+    const phones = new Set([...(site.business?.phones || []), site.business?.whatsapp].filter(Boolean).map(digits)); phones.add(GKB_PHONE);
+    const emails = new Set((site.business?.emails || []).map(e => e.toLowerCase()));
+    const fails = [];
+    const ctx = await browser.newContext(desk); const pg = await ctx.newPage();
+    for (const p of paths) {
+      await pg.goto(BASE + p, { waitUntil: 'domcontentloaded' }).catch(() => {});
+      const links = await pg.evaluate(() => [...document.querySelectorAll('a[href^="tel:"],a[href^="mailto:"],a[href*="wa.me/"]')].map(a => a.getAttribute('href')));
+      for (const h of links) {
+        if (/^tel:/.test(h) && !phones.has(digits(h))) fails.push(`${p}: ${h} is not their number`);
+        else if (/^mailto:/.test(h) && !emails.has(h.slice(7).split('?')[0].toLowerCase())) fails.push(`${p}: ${h} is not their email`);
+        else if (/wa\.me\//.test(h) && !phones.has(digits(h.split('wa.me/')[1]))) fails.push(`${p}: WhatsApp ${h} is not their number`);
+      }
+    }
+    await ctx.close();
+    add('every call, email and WhatsApp link is theirs', !fails.length, [...new Set(fails)].slice(0, 6).join(' | '));
+  }
+
+  // ---------- 6. titles and the 404 page ----------
+  {
+    const fails = [];
+    const ctx = await browser.newContext(desk); const pg = await ctx.newPage();
+    for (const p of paths) {
+      await pg.goto(BASE + p, { waitUntil: 'domcontentloaded' }).catch(() => {});
+      const t = (await pg.title()).trim();
+      if (t.length < 8 || /^[a-z0-9-]+$/.test(t) || /\.(jpe?g|png|webp)|wpr-|undefined|null/i.test(t)) fails.push(`${p}: title "${t}"`);
+    }
+    const r = await pg.goto(BASE + '/no-such-page-' + Date.now(), { waitUntil: 'load' }).catch(() => null);
+    if (!r || r.status() !== 404) fails.push(`a missing page answers ${r ? r.status() : 'nothing'} (want 404)`);
+    else if (!(await pg.locator('h1').count()) || !(await pg.locator('[data-gkb="strip"]').count())) fails.push('the 404 page lacks its heading or the GKB strip');
+    await ctx.close();
+    add('page titles and the 404 page', !fails.length, fails.slice(0, 6).join(' | '));
+  }
+
+  // ---------- 7. page weight and layout shift on a phone, every page ----------
+  {
+    const fails = [], worst = [];
+    for (const p of paths) {
+      const ctx = await browser.newContext(phone); const pg = await ctx.newPage();
+      let bytes = 0; pg.on('response', async res => { const n = Number(res.headers()['content-length'] || 0) || (await res.body().catch(() => Buffer.alloc(0))).length; bytes += n; });
+      await pg.addInitScript(() => { window.__cls = 0; new PerformanceObserver(l => { for (const e of l.getEntries()) if (!e.hadRecentInput) window.__cls += e.value; }).observe({ type: 'layout-shift', buffered: true }); });
+      await pg.goto(BASE + p, { waitUntil: 'load' }).catch(() => {}); await pg.waitForTimeout(1500);
+      const before = bytes;
+      const r = await pg.evaluate(() => ({ cls: window.__cls, big: [...document.images].filter(i => { const w = i.getBoundingClientRect().width; return w > 0 && i.naturalWidth > 1200 && i.naturalWidth > 3 * w * devicePixelRatio; }).map(i => `${(i.currentSrc || i.src).split('/').pop()} ${i.naturalWidth}px shown at ${Math.round(i.getBoundingClientRect().width)}px`) }));
+      if (r.cls > 0.1) fails.push(`${p}: layout shift ${r.cls.toFixed(3)}`);
+      if (r.big.length) fails.push(`${p}: oversized photos: ${r.big.slice(0, 2).join(', ')}`);
+      if (before > 1.6e6) fails.push(`${p}: ${(before / 1048576).toFixed(1)} MB before scrolling`);
+      worst.push([before, p]);
+      await ctx.close();
+    }
+    worst.sort((a, b) => b[0] - a[0]);
+    add('every page on a phone: no layout shift, right-sized photos, light first load', !fails.length, fails.length ? fails.slice(0, 6).join(' | ') : `heaviest: ${worst[0] ? `${worst[0][1]} ${(worst[0][0] / 1024).toFixed(0)} KB` : '-'}`);
+  }
+}

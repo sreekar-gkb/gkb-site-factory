@@ -3,12 +3,14 @@
   "project": "indesign-studio-concept",
   "slug": "indesign",
   "name": "Indesign Studio (Jubilee Hills)",
-  "url": "https://indesign-studio-concept.vercel.app",
+  "url": "https://indesign-studio-concept.pages.dev",
   "fontPair": "fraunces-geist",
   "ground": "green",
   "accent": "#e7b25c",
   "home": "custom",
-  "note": "Hand-built before the kit."
+  "note": "Hand-built before the kit.",
+  "host": "cloudflare-pages",
+  "vercel": "https://indesign-studio-concept.vercel.app"
  },
  {
   "project": "nestova-interiors-concept",

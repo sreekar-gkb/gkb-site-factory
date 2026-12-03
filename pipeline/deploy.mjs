@@ -7,10 +7,11 @@
 //   2. go live, then the full check on production: a failure rolls production back to the version that was live
 //      before. Either way the run fails and the next scheduled retry resumes it from this step.
 // Then Lighthouse mobile on the live URL, so the email compares the live concept with the live original.
-// Usage: node pipeline/deploy.mjs
+// Usage: node pipeline/deploy.mjs   exit 0 live; 3 the preview failed a check; 4 production failed a check (rolled back);
+//                                   1 anything else (Cloudflare, network, sign-in): worth retrying as it is
 import fs from 'node:fs';
 import path from 'node:path';
-import { execFile } from 'node:child_process';
+import { execFile, spawnSync } from 'node:child_process';
 import { createRequire } from 'node:module';
 import { chromium } from 'playwright';
 
@@ -35,11 +36,19 @@ try { await run('npx', [...WRANGLER, 'pages', 'project', 'create', T.project, '-
 catch (e) { if (!/already exists|8000002/i.test(e.message)) throw e; }
 
 // The full check (pipeline/verify.mjs) on a deployed copy, once more on a miss (the network, a cold edge cache).
+// Its output goes to the log. A check that crashes (no result file) counts as a failure, so production is rolled back:
+// BnB's redesign stayed live unchecked when the production check crashed and the missing file stopped this script.
 const checkDeployed = async (url, out) => {
+  let crash = '';
   for (let i = 1; i <= 2; i++) {
-    try { await run(process.execPath, ['pipeline/verify.mjs'], { env: { ...process.env, VERIFY_URL: url, VERIFY_OUT: out }, shell: false, timeout: 1200000 }); return { ok: true }; }
-    catch { if (i === 1) console.log(`Check of ${url} failed: once more in 30 s`); await new Promise(r => setTimeout(r, 30000)); }
+    fs.rmSync(out, { force: true });
+    const r = spawnSync(process.execPath, ['pipeline/verify.mjs'], { env: { ...process.env, VERIFY_URL: url, VERIFY_OUT: out }, stdio: ['ignore', 'inherit', 'pipe'], encoding: 'utf8', timeout: 1200000 });
+    if (r.stderr) process.stderr.write(r.stderr);
+    if (r.status === 0) return { ok: true };
+    crash = fs.existsSync(out) ? '' : `the check crashed (exit ${r.status ?? r.signal}): ${String(r.stderr || r.error?.message || '').trim().split('\n').slice(-3).join(' ').slice(0, 300)}`;
+    if (i === 1) { console.log(`Check of ${url} failed: once more in 30 s`); await new Promise(res => setTimeout(res, 30000)); }
   }
+  if (crash) return { ok: false, failed: [crash] };
   const v = JSON.parse(fs.readFileSync(out, 'utf8'));
   return { ok: false, failed: v.results.filter(r => !r.pass).map(r => `${r.check}${r.details ? `: ${String(r.details).slice(0, 200)}` : ''}`) };
 };
@@ -62,7 +71,7 @@ const preCheck = await checkDeployed(previewUrl, 'out/build/verify-preview.json'
 if (!preCheck.ok) {
   record({ stage: 'preview', preview: previewUrl, failed: preCheck.failed });
   console.error(`The preview on Cloudflare failed the check; production is unchanged:\n- ${preCheck.failed.join('\n- ')}`);
-  process.exit(1);
+  process.exit(3); // a check failed (not Cloudflare trouble): pipeline/ship.mjs repairs and deploys again
 }
 console.log('Preview passed every check: going live');
 
@@ -99,7 +108,7 @@ if (!liveCheck.ok) {
   }
   record({ stage: 'production', live, preview, failed: liveCheck.failed, rollback: rolled });
   console.error(`Production failed the check after going live (${rolled}):\n- ${liveCheck.failed.join('\n- ')}`);
-  process.exit(1);
+  process.exit(4); // a check failed on production (rolled back): pipeline/ship.mjs repairs and deploys again
 }
 console.log('Production passed every check');
 

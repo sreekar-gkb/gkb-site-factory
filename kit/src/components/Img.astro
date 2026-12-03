@@ -8,5 +8,7 @@ const i = img(id);
 const smaller = [480, 960].filter(w => i.w > w * 1.15);
 const srcset = smaller.length ? [...smaller.map(w => `${i.src.replace(/\.webp$/, `-${w}.webp`)} ${w}w`), `${i.src} ${i.w}w`].join(', ') : undefined;
 ---
-<img src={i.src} srcset={srcset} sizes={srcset ? sizes : undefined} width={i.w} height={i.h} alt={alt ?? i.alt}
+<!-- Lazy photos: sizes="auto" lets the browser pick the copy for the width the photo is really shown at (a hint like
+     "33vw" made a two-column gallery tile load the 480 px copy and show it 927 px wide); the hint stays as fallback. -->
+<img src={i.src} srcset={srcset} sizes={srcset ? (eager ? sizes : `auto, ${sizes}`) : undefined} width={i.w} height={i.h} alt={alt ?? i.alt}
   loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : undefined} decoding={eager ? 'sync' : 'async'} class={cls} {...rest} />

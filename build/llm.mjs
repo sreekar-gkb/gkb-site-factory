@@ -78,7 +78,8 @@ async function getChain() {
 
 /** Ask the chain. Returns { text, model }. Throws only if every model fails. */
 /** images: optional data: or https URLs; then only models that can see images are asked. */
-export async function ask({ system, user, maxTokens = 8000, json = false, label = 'task', prefer = 'openrouter', images = [] }) {
+/** exclude: model ids not to ask (a second opinion from a different model, pipeline/review-ai.mjs). */
+export async function ask({ system, user, maxTokens = 8000, json = false, label = 'task', prefer = 'openrouter', images = [], exclude = [] }) {
   const errs = [];
   const all = await getChain();
   // Short judgment calls go to Groq first (fast, generous daily limit); long files to OpenRouter (large context).
@@ -88,6 +89,7 @@ export async function ask({ system, user, maxTokens = 8000, json = false, label 
   // Cloudflare comes before Groq on long tasks: Groq refuses big requests (413), Cloudflare's models take 128-256k tokens.
   let order = prefer === 'groq' ? [...groq, ...gh, ...flash, ...cf, ...or, ...pro] : prefer === 'fast' ? [...flash, ...cf, ...groq, ...gh, ...pro, ...or] : [...flash, ...gh, ...cf, ...pro, ...or, ...groq];
   if (images.length) order = order.filter(p => p.vision);
+  if (exclude.length) order = order.filter(p => !exclude.includes(p.model));
   // Models with a small input limit (GitHub Models' free tier) only get requests that fit.
   const size = (system || '').length + (user || '').length + images.length * 3000;
   order = order.filter(p => !p.maxChars || size <= p.maxChars);

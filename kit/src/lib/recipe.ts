@@ -64,7 +64,8 @@ export function params(slot: string): Record<string, string> {
   return Object.fromEntries(allowed.filter(k => mine[k] && mine[k] !== Object.keys(P[k])[0]).map(k => [k, mine[k]]));
 }
 /** Data attributes for a section's root element: data-flip, data-ratio, data-orn, data-align, data-plane (global.css). */
-export const P = (slot: string) => Object.fromEntries(Object.entries(params(slot)).map(([k, v]) => [`data-${k}`, v]));
+// data-slot names the section on the page, so a failed check (pipeline/ui-checks.mjs) can say which slot to repair.
+export const P = (slot: string) => ({ 'data-slot': slot, ...Object.fromEntries(Object.entries(params(slot)).map(([k, v]) => [`data-${k}`, v])) });
 
 /** Heroes that put the navigation over their photo. */
 export const overlayHero = recipe.hero === 'fullbleed' || recipe.hero === 'editorial';

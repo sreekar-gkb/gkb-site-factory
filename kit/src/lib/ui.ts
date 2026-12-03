@@ -35,7 +35,12 @@ function setup() {
   document.querySelectorAll<HTMLButtonElement>('[data-menu-toggle]').forEach(btn => on(btn, 'click', () => {
     const open = btn.getAttribute('aria-expanded') !== 'true';
     btn.setAttribute('aria-expanded', String(open));
-    document.querySelector('[data-menu]')?.toggleAttribute('data-open', open);
+    const menu = document.querySelector<HTMLElement>('[data-menu]');
+    // The menu starts below the bar (and the GKB strip above it), whatever their height on this device.
+    const barBottom = document.querySelector('[data-nav-bar]')?.getBoundingClientRect().bottom ?? 120;
+    menu?.style.setProperty('--mmenu-top', `${Math.round(Math.max(barBottom, 0) + 28)}px`);
+    if (menu) menu.scrollTop = 0;
+    menu?.toggleAttribute('data-open', open);
     document.body.style.overflow = open ? 'hidden' : '';
   }));
 
@@ -45,17 +50,24 @@ function setup() {
   onScroll(); on(window, 'scroll', onScroll, { passive: true });
   // Menu too long for one row (their menu, their words): the bar switches to the menu button, as on phones, instead
   // of letting labels wrap or run into the logo and the call button.
+  // Measured on the visible items only: a closed dropdown's panel (hidden, but laid out) must not count, or a menu
+  // ending in "More" looked too long and Tanmaya showed the menu button on a 1440 px screen. First the bar tightens
+  // its spacing (data-tight); only if that is not enough does it switch to the menu button (data-compact).
   const fit = () => {
     if (!bar) return;
-    bar.removeAttribute('data-compact');
+    bar.removeAttribute('data-compact'); bar.removeAttribute('data-tight');
     const ul = bar.querySelector<HTMLElement>('nav[aria-label="Main"] > ul'), cta = bar.querySelector<HTMLElement>('.nav__cta'), brand = bar.querySelector<HTMLElement>('.nav__brand');
-    if (!ul || !ul.offsetWidth) return;
-    const u = ul.getBoundingClientRect(), gap = 16, inner = bar.querySelector<HTMLElement>('.nav__in');
-    const tight = ul.scrollWidth > ul.clientWidth + 1 || u.right > innerWidth
-      || (inner && inner.scrollWidth > inner.clientWidth + 1) || (cta && cta.getBoundingClientRect().right > innerWidth)
-      || (cta && cta.offsetWidth && u.right + gap > cta.getBoundingClientRect().left)
-      || (brand && u.left < brand.getBoundingClientRect().right + gap);
-    if (tight) bar.setAttribute('data-compact', '');
+    if (!ul || !ul.offsetWidth || !ul.children.length) return;
+    const over = () => {
+      const items = [...ul.children].map(li => (li.firstElementChild as HTMLElement).getBoundingClientRect());
+      const first = items[0], last = items[items.length - 1], gap = 16, c = cta?.offsetWidth ? cta.getBoundingClientRect() : null;
+      const lh = parseFloat(getComputedStyle(ul.querySelector('a')!).fontSize) * 2.6; // one line plus its padding
+      return last.right > innerWidth - 8 || (c && (c.right > innerWidth - 8 || last.right + gap > c.left))
+        || (brand && first.left < brand.getBoundingClientRect().right + gap) || items.some(r => r.height > lh);
+    };
+    if (!over()) return;
+    bar.setAttribute('data-tight', '');
+    if (over()) bar.setAttribute('data-compact', '');
   };
   fit(); on(window, 'resize', fit, { passive: true }); document.fonts?.ready.then(fit);
 
