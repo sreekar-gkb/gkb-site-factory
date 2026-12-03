@@ -11,10 +11,11 @@ const s = site.stats!;
   <dl class="wrap sr" data-reveal>
     {s.items.map(x => (
       <div class="sr__item p-text">
-        <div class="sr__ring p-plane">
+        {/* The term itself is the ring (a <dl> takes only dt/dd inside its item divs: axe definition-list). */}
+        <dt class="sr__ring p-plane">
           <svg viewBox="0 0 100 100" aria-hidden="true"><circle class="sr__track" cx="50" cy="50" r="46" /><circle class="sr__arc" cx="50" cy="50" r="46" pathLength="100" /></svg>
-          <dt data-count={isYear(x.value) ? undefined : ''}>{x.value}</dt>
-        </div>
+          <span class="sr__num" data-count={isYear(x.value) ? undefined : ''}>{x.value}</span>
+        </dt>
         <dd>{x.label}</dd>
       </div>
     ))}
@@ -29,7 +30,7 @@ const s = site.stats!;
   .sr__track { stroke: var(--line); }
   .sr__arc { stroke: var(--accent-text); stroke-linecap: round; stroke-dasharray: 100; stroke-dashoffset: 0; transition: stroke-dashoffset 1.8s cubic-bezier(.3,.7,.2,1); }
   :global(html.js-motion) .sr:not(.is-in) .sr__arc { stroke-dashoffset: 100; }
-  .sr dt { font: var(--display-weight) clamp(2rem, 1.6vw + 1.4rem, 3rem)/1 var(--font-display); text-align: center; padding-inline: 12px; }
+  .sr__num { position: relative; font: var(--display-weight) clamp(2rem, 1.6vw + 1.4rem, 3rem)/1 var(--font-display); text-align: center; padding-inline: 12px; }
   .sr dd { margin: 18px 0 0; color: var(--muted); font-size: .92rem; max-width: 22ch; }
   @media (prefers-reduced-motion: reduce) { .sr__arc { transition: none; } :global(html.js-motion) .sr:not(.is-in) .sr__arc { stroke-dashoffset: 0; } }
   @media (max-width: 700px) { .sr { grid-template-columns: 1fr 1fr; gap: 32px 16px; } }
