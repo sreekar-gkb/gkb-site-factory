@@ -56,12 +56,18 @@ async function selfHostFonts() {
   const blocks = css.split(/(?=\/\* [\w-]+ \*\/)/).filter(b => /^\/\* latin \*\//.test(b.trim()));
   if (!blocks.length) throw new Error('no latin font faces in Google response');
   fs.mkdirSync(`${DIR}/public/fonts`, { recursive: true });
-  let out = '', k = 0;
+  let out = '', k = 0; const files = new Map();
   for (const b of blocks) {
     const url = (b.match(/url\((https:[^)]+\.woff2)\)/) || [])[1]; if (!url) continue;
-    const name = `f${++k}.woff2`;
-    fs.writeFileSync(`${DIR}/public/fonts/${name}`, Buffer.from(await (await fetch(url, { signal: AbortSignal.timeout(20000) })).arrayBuffer()));
+    // A variable font is one file for every weight: Google lists it once per weight, it is downloaded once.
+    const name = files.get(url) ?? `f${++k}.woff2`;
+    if (!files.has(url)) fs.writeFileSync(`${DIR}/public/fonts/${name}`, Buffer.from(await (await fetch(url, { signal: AbortSignal.timeout(20000) })).arrayBuffer()));
+    files.set(url, name);
     out += b.replace(url, `/fonts/${name}`);
+    // The heading font is preloaded (Base.astro): the hero heading is often the largest thing on the first screen, and
+    // a heading font arriving late repaints it, which phones count as the page appearing late.
+    const fam = (b.match(/font-family:\s*'([^']+)'/) || [])[1], wt = +((b.match(/font-weight:\s*(\d+)/) || [])[1] || 400);
+    if (fam === spec.fonts.display && wt === spec.fonts.weight) (spec.fonts.preload ||= []).push(`/fonts/${name}`);
   }
   fs.writeFileSync(`${DIR}/public/fonts/fonts.css`, out);
   return k;

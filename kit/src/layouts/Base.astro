@@ -53,6 +53,7 @@ const heroSet = [480, 960].filter(w => hero.w > w * 1.15).map(w => `${hero.src.r
   <link rel="alternate" type="text/plain" href="/llms.txt" title="Plain-text summary for AI assistants" />
   {preloadHero && <link rel="preload" as="image" href={hero.src} imagesrcset={heroSet} imagesizes={overlayNav ? '100vw' : '(max-width: 900px) 100vw, 50vw'} fetchpriority="high" />}
   {spec.fonts.css.startsWith('http') && <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />}
+  {spec.fonts.preload.map(f => <link rel="preload" as="font" type="font/woff2" href={f} crossorigin />)}
   {fontCss ? <style is:inline set:html={fontCss} /> : <link rel="stylesheet" href={spec.fonts.css} />}
   <script type="application/ld+json" set:html={JSON.stringify(ld)} />
   <ClientRouter />

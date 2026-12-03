@@ -196,6 +196,12 @@ for (const d of designed.filter(d => AVOID.has(d.project))) {
   const heroes = L.variants('hero').filter(o => o !== d.hero && L.fits(site, 'hero', o));
   if (!MODE && c.mode === d.mode) c.mode = Object.keys(CAT.tokens.mode).find(o => o !== d.mode);
   if (!GROUND && c.ground === (d.ground || 'neutral')) c.ground = Object.keys(GROUNDS).filter(g => g !== (d.ground || 'neutral')).sort((a, b) => usage('ground', a) - usage('ground', b))[0];
+  // Their own dark ground only fixes the tone when it has a colour: plain black/graphite (neutral) is no brand signal,
+  // so a look-alike moves it to a dark tone that goes with their accent (red brand -> plum/espresso bands).
+  else if (GROUND === 'neutral') {
+    const ah = hslOf(c.accent)[0], hd = h => { const x = Math.abs(h - ah) % 360; return Math.min(x, 360 - x); };
+    c.ground = Object.keys(GROUNDS).filter(g => g !== 'neutral' && g !== (d.ground || 'neutral') && GROUNDS[g][1] >= 0.12).sort((a, b) => hd(GROUNDS[a][0]) - hd(GROUNDS[b][0]))[0];
+  }
   if (c.recipe.hero === d.hero) c.recipe.hero = least('hero', heroes);
   for (let guard = 0; guard < 20; guard++) {
     const mine = flat(c), same = DIMS.filter(k => mine[k] === d[k] && !FIXED.has(k));
