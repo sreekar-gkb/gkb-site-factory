@@ -340,63 +340,63 @@
   {
    "path": "/interiorsolutions",
    "from": "/interiorsolutions",
-   "label": "Tanmaya Interiors",
+   "label": "Interiorsolutions",
    "kind": "page",
    "ref": "interiorsolutions"
   },
   {
    "path": "/ecomaterials-interior-design-hyderabad",
    "from": "/ecomaterials-interior-design-hyderabad",
-   "label": "Tanmaya Interiors",
+   "label": "Ecomaterials Interior Design Hyderabad",
    "kind": "page",
    "ref": "ecomaterials-interior-design-hyderabad"
   },
   {
    "path": "/interior-design-hyderabad",
    "from": "/interior-design-hyderabad",
-   "label": "Tanmaya Interiors",
+   "label": "Interior Design Hyderabad",
    "kind": "page",
    "ref": "interior-design-hyderabad"
   },
   {
    "path": "/residential-interior-design-hyderabad",
    "from": "/residential-interior-design-hyderabad",
-   "label": "Tanmaya Interiors",
+   "label": "Residential Interior Design Hyderabad",
    "kind": "page",
    "ref": "residential-interior-design-hyderabad"
   },
   {
    "path": "/commercial-interior-design-hyderabad",
    "from": "/commercial-interior-design-hyderabad",
-   "label": "Tanmaya Interiors",
+   "label": "Commercial Interior Design Hyderabad",
    "kind": "page",
    "ref": "commercial-interior-design-hyderabad"
   },
   {
    "path": "/restaurant-interior-design-hyderabad",
    "from": "/restaurant-interior-design-hyderabad",
-   "label": "Tanmaya Interiors",
+   "label": "Restaurant Interior Design Hyderabad",
    "kind": "page",
    "ref": "restaurant-interior-design-hyderabad"
   },
   {
    "path": "/industrial-interior-design-hyderabad",
    "from": "/industrial-interior-design-hyderabad",
-   "label": "Tanmaya Interiors",
+   "label": "Industrial Interior Design Hyderabad",
    "kind": "page",
    "ref": "industrial-interior-design-hyderabad"
   },
   {
    "path": "/estimates-interior-design-hyderabad",
    "from": "/estimates-interior-design-hyderabad",
-   "label": "Tanmaya Interiors",
+   "label": "Estimates Interior Design Hyderabad",
    "kind": "page",
    "ref": "estimates-interior-design-hyderabad"
   },
   {
    "path": "/landscape-interior-design-hyderabad",
    "from": "/landscape-interior-design-hyderabad",
-   "label": "Tanmaya Interiors",
+   "label": "Landscape Interior Design Hyderabad",
    "kind": "page",
    "ref": "landscape-interior-design-hyderabad"
   }
@@ -433,49 +433,46 @@
    "children": []
   },
   {
-   "label": "Tanmaya Interiors",
-   "path": "/interiorsolutions",
-   "children": []
-  },
-  {
-   "label": "Tanmaya Interiors",
-   "path": "/ecomaterials-interior-design-hyderabad",
-   "children": []
-  },
-  {
-   "label": "Tanmaya Interiors",
-   "path": "/interior-design-hyderabad",
-   "children": []
-  },
-  {
-   "label": "Tanmaya Interiors",
-   "path": "/residential-interior-design-hyderabad",
-   "children": []
-  },
-  {
-   "label": "Tanmaya Interiors",
-   "path": "/commercial-interior-design-hyderabad",
-   "children": []
-  },
-  {
-   "label": "Tanmaya Interiors",
-   "path": "/restaurant-interior-design-hyderabad",
-   "children": []
-  },
-  {
-   "label": "Tanmaya Interiors",
-   "path": "/industrial-interior-design-hyderabad",
-   "children": []
-  },
-  {
-   "label": "Tanmaya Interiors",
-   "path": "/estimates-interior-design-hyderabad",
-   "children": []
-  },
-  {
-   "label": "Tanmaya Interiors",
-   "path": "/landscape-interior-design-hyderabad",
-   "children": []
+   "label": "More",
+   "path": null,
+   "children": [
+    {
+     "label": "Interiorsolutions",
+     "path": "/interiorsolutions"
+    },
+    {
+     "label": "Ecomaterials Interior Design Hyderabad",
+     "path": "/ecomaterials-interior-design-hyderabad"
+    },
+    {
+     "label": "Interior Design Hyderabad",
+     "path": "/interior-design-hyderabad"
+    },
+    {
+     "label": "Residential Interior Design Hyderabad",
+     "path": "/residential-interior-design-hyderabad"
+    },
+    {
+     "label": "Commercial Interior Design Hyderabad",
+     "path": "/commercial-interior-design-hyderabad"
+    },
+    {
+     "label": "Restaurant Interior Design Hyderabad",
+     "path": "/restaurant-interior-design-hyderabad"
+    },
+    {
+     "label": "Industrial Interior Design Hyderabad",
+     "path": "/industrial-interior-design-hyderabad"
+    },
+    {
+     "label": "Estimates Interior Design Hyderabad",
+     "path": "/estimates-interior-design-hyderabad"
+    },
+    {
+     "label": "Landscape Interior Design Hyderabad",
+     "path": "/landscape-interior-design-hyderabad"
+    }
+   ]
   }
  ],
  "extraPages": [
@@ -632,7 +629,7 @@
   },
   {
    "id": "interiorsolutions",
-   "title": "Tanmaya Interiors",
+   "title": "Interiorsolutions",
    "intro": [],
    "sections": [
     {
@@ -656,7 +653,7 @@
   },
   {
    "id": "ecomaterials-interior-design-hyderabad",
-   "title": "Tanmaya Interiors",
+   "title": "Ecomaterials Interior Design Hyderabad",
    "intro": [],
    "sections": [
     {
@@ -676,7 +673,7 @@
   },
   {
    "id": "interior-design-hyderabad",
-   "title": "Tanmaya Interiors",
+   "title": "Interior Design Hyderabad",
    "intro": [],
    "sections": [
     {
@@ -695,7 +692,7 @@
   },
   {
    "id": "residential-interior-design-hyderabad",
-   "title": "Tanmaya Interiors",
+   "title": "Residential Interior Design Hyderabad",
    "intro": [],
    "sections": [
     {
@@ -714,7 +711,7 @@
   },
   {
    "id": "commercial-interior-design-hyderabad",
-   "title": "Tanmaya Interiors",
+   "title": "Commercial Interior Design Hyderabad",
    "intro": [],
    "sections": [
     {
@@ -733,7 +730,7 @@
   },
   {
    "id": "restaurant-interior-design-hyderabad",
-   "title": "Tanmaya Interiors",
+   "title": "Restaurant Interior Design Hyderabad",
    "intro": [],
    "sections": [
     {
@@ -753,7 +750,7 @@
   },
   {
    "id": "industrial-interior-design-hyderabad",
-   "title": "Tanmaya Interiors",
+   "title": "Industrial Interior Design Hyderabad",
    "intro": [],
    "sections": [
     {
@@ -772,7 +769,7 @@
   },
   {
    "id": "estimates-interior-design-hyderabad",
-   "title": "Tanmaya Interiors",
+   "title": "Estimates Interior Design Hyderabad",
    "intro": [],
    "sections": [
     {
@@ -792,7 +789,7 @@
   },
   {
    "id": "landscape-interior-design-hyderabad",
-   "title": "Tanmaya Interiors",
+   "title": "Landscape Interior Design Hyderabad",
    "intro": [],
    "sections": [
     {

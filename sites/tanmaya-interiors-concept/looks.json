@@ -9,8 +9,8 @@
   {
    "site": "idesign-interiors-and-decors-concept",
    "desktop": {
-    "structure": 0.87,
-    "colour": 0.886
+    "structure": 0.869,
+    "colour": 0.887
    },
    "phone": {
     "structure": 0.759,
@@ -21,11 +21,11 @@
   {
    "site": "rainbow-home-renovation-concept",
    "desktop": {
-    "structure": 0.655,
-    "colour": 0.868
+    "structure": 0.654,
+    "colour": 0.869
    },
    "phone": {
-    "structure": 0.533,
+    "structure": 0.532,
     "colour": 0.537
    },
    "tooAlike": false
@@ -33,8 +33,8 @@
   {
    "site": "bnb-associates-concept",
    "desktop": {
-    "structure": 0.699,
-    "colour": 0.719
+    "structure": 0.703,
+    "colour": 0.721
    },
    "phone": {
     "structure": 0.622,
