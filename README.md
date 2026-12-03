@@ -14,7 +14,7 @@ for a person to approve. Everything runs in GitHub Actions; no PC needs to be on
 | Screenshot their current site (desktop + phone) | `pipeline/original.mjs` | code |
 | Photo roles (hero, featured, logos, decorative) from contact sheets | `pipeline/content-ai.mjs` | free vision model, size rules as fallback |
 | Content map: pointers into their harvest, never written text; one concept page per page of theirs, their menu | `pipeline/content-ai.mjs` + `pipeline/lib/map.mjs` | free model; code checks every pointer and sends errors back (4 rounds); code plans the pages |
-| Design spec: accent from their brand, ground tone, font pair, section variants + parameters, motion | `pipeline/spec-ai.mjs` + `pipeline/lib/color.mjs` + `pipeline/lib/layouts.mjs` | free model for taste; code for contrast (WCAG AA), uniqueness and no layout reuse per slot |
+| Design spec: their brand colour, their fonts and light/dark theme, section variants + parameters, motion | `pipeline/spec-ai.mjs` + `pipeline/lib/color.mjs` + `pipeline/lib/brand-theme.mjs` + `pipeline/lib/layouts.mjs` | free model for taste; code for their fonts/theme, contrast (WCAG AA), uniqueness and no layout reuse per slot |
 | Build the static site from the kit | `pipeline/build.mjs` + `kit/` | code |
 | Verify: 17 checks (their pages = our pages, every photo/text, links, overflow, axe, chat, smoothness, LCP, Lighthouse) | `pipeline/verify.mjs` | code; any failure stops the run |
 | Side-by-side with their current site | `pipeline/compare.mjs` | code |

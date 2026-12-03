@@ -36,6 +36,10 @@ its own is a label). Without a stored menu: their pages in their order, service 
 Links between pages use `route(kind)` / `links.*` from `src/lib/site.ts`: a page they do not have is never linked.
 
 ## Design system (what makes each site different)
+- **Their own fonts and theme**: `spec.fonts` are the business's own heading and body fonts (the closest free Google
+  font when theirs is not free, e.g. Carlito for Calibri), self-hosted, only the weights used; `spec.mode` follows
+  their site (light when most of their grounds are light). Set by `pipeline/spec-ai.mjs` (`pipeline/lib/brand-theme.mjs`);
+  `pipeline/retheme.mjs` applies it to a site built before.
 - **Mode** `dark | light`: the main ground. Sections alternate tones (`t-base`, `t-alt`); `t-dark`, `t-light`, `t-accent` are fixed. Inside any tone use only `--bg --surface --raised --ink --muted --accent-text --line` (+ `--accent --accent-ink`).
 - **Style tokens** (data-* on `<html>`, `src/styles/global.css`): `shape` (rect/soft/arch/angled/pill, class `.shape`), `cards` (solid/outline/lifted/glass, class `.card`), `buttons` (square/soft/pill), `heads` (normal/caps/italic), `eyebrow` (line/dot/index), `texture` (none/grain).
 - **Recipe**: one variant per slot. Home sections are `src/sections/<Slot><Variant>.astro`; the call to action

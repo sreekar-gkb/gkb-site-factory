@@ -3,6 +3,9 @@
 // ground tone, the font pair, the section variants and their parameters, the motion. Code makes the RULE decisions:
 // it builds the 12-colour palette with every text colour pushed to WCAG AA, and enforces uniqueness against every
 // site already built (registry/kit-sites.json):
+//   - THEIR fonts and THEIR light/dark theme (lib/brand-theme.mjs, from the harvest): their heading and body fonts,
+//     or the closest free match; their mode; a dark ground close to their own. These are theirs, so they are exempt
+//     from the font and colour uniqueness rules (two businesses may both use Poppins);
 //   - a font pair is never reused; the accent is at least 30° of hue away from earlier sites on the same ground;
 //   - the design differs from each earlier site on at least MIN_DIFF of the DIMS choices;
 //   - NO LAYOUT REUSE: for every section slot and for motion, the layout (variant + parameter values, see
@@ -22,6 +25,7 @@ import sharp from 'sharp';
 import { ask, jsonOf } from '../build/llm.mjs';
 import { buildPalette, paletteReport, GROUNDS, hslOf, hueDistance } from './lib/color.mjs';
 import * as L from './lib/layouts.mjs';
+import { ownFonts, themeMode, groundFor } from './lib/brand-theme.mjs';
 
 const site = JSON.parse(fs.readFileSync('out/build/content.json', 'utf8'));
 const brand = fs.existsSync('out/build/brand.json') ? JSON.parse(fs.readFileSync('out/build/brand.json', 'utf8')) : { colors: [], fonts: {} };
@@ -33,6 +37,10 @@ const REG = fs.existsSync(REG_FILE) ? JSON.parse(fs.readFileSync(REG_FILE, 'utf8
 const others = REG.filter(r => r.project !== T.project);
 const usedFonts = new Set([...others.map(r => r.fontPair), ...FONTS.filter(f => f.usedBy && f.usedBy !== T.project).map(f => f.id)]);
 const log = {};
+// Their fonts and theme (null when the harvest did not record them: then the model and the catalog decide).
+const OWN = await ownFonts(brand);
+const MODE = themeMode(brand.theme), GROUND = MODE ? groundFor(brand.theme) : null;
+log.brandTheme = { fonts: OWN ? `${OWN.note} (theirs: ${JSON.stringify(brand.fonts)})` : 'not found: a catalog pair is used', mode: MODE || 'not measured', ground: GROUND || '(model)', measured: brand.theme || null };
 
 // Brand colours: from their CSS (harvest) and from their logo's strongest colours.
 async function logoColours() {
@@ -81,7 +89,8 @@ async function choose(feedback = '') {
 Services: ${site.services.items.map(s => s.title).slice(0, 12).join(', ')}
 Their brand colours (from their logo and CSS): ${candidates.join(', ') || 'none found'}
 Their current fonts: ${JSON.stringify(brand.fonts)}
-Font pairs you may use (id: display + body, mood): ${FONTS.filter(f => !usedFonts.has(f.id)).map(f => `${f.id}: ${f.display} + ${f.body} (${f.mood})`).join('; ')}
+${OWN ? `Fonts: THEIR OWN, fixed by code: ${OWN.note} (answer "fontPair": "${OWN.id}")` : `Font pairs you may use (id: display + body, mood): ${FONTS.filter(f => !usedFonts.has(f.id)).map(f => `${f.id}: ${f.display} + ${f.body} (${f.mood})`).join('; ')}`}
+${MODE ? `Their site is ${MODE}: "mode" is fixed to ${MODE}${GROUND ? `, "ground" to ${GROUND}` : ''} (their own theme).` : ''}
 Ground tones (dark base colour): ${Object.keys(GROUNDS).join(', ')}
 Sites already built (do not look like them): ${others.map(r => `${r.name}: accent ${r.accent}, ground ${r.ground || r.tone}, fonts ${r.fontPair}, home ${r.home || '-'}`).join('; ') || 'none'}
 Their content: ${site.services.items.length} services (${site.services.items.filter(s => s.image).length} with photos), ${site.featured?.images.length ?? 0} project photos, ${site.stats ? 'numbers: ' + site.stats.items.map(s => s.value).join(', ') : 'no numbers'}, ${site.process ? 'a process' : 'no process'}, ${site.testimonials ? 'reviews' : 'no reviews'}, ${site.clients ? 'clients/brands' : 'no client list'}.
@@ -103,14 +112,16 @@ function check(c) {
   const problems = [];
   if (!/^#[0-9a-f]{6}$/i.test(c.accent || '')) problems.push('accent must be a #rrggbb colour');
   if (!GROUNDS[c.ground]) problems.push(`ground must be one of ${Object.keys(GROUNDS).join(', ')}`);
-  if (!FONTS.some(f => f.id === c.fontPair)) problems.push('fontPair must be an id from the list');
+  if (OWN) c.fontPair = OWN.id; if (MODE) c.mode = MODE; if (GROUND) c.ground = GROUND; // theirs: not the model's to change
+  if (OWN) { /* their own fonts */ } else if (!FONTS.some(f => f.id === c.fontPair)) problems.push('fontPair must be an id from the list');
   else if (usedFonts.has(c.fontPair)) problems.push(`font pair ${c.fontPair} is already used by another site`);
   for (const k of TOKENS) if (!(c[k] in CAT.tokens[k])) problems.push(`${k} must be one of ${Object.keys(CAT.tokens[k]).join(', ')}`);
   for (const k of SLOTS) if (!(c.recipe?.[k] in CAT.recipe[k])) problems.push(`recipe.${k} must be one of ${L.variants(k).join(', ')}`);
   if (problems.length) return problems;
   const mine = flat({ ...c, recipe: c.recipe });
   for (const d of designed) { const n = diff(mine, d).length; if (n < MIN_DIFF) problems.push(`too similar to ${d.name}: differs on only ${n} of ${DIMS.length} (needs ${MIN_DIFF}); change some of: ${DIMS.filter(k => mine[k] === d[k]).join(', ')}`); }
-  for (const r of others) if (r.accent && (r.ground || 'neutral') === c.ground && hueDistance(r.accent, c.accent) < 30)
+  // Their own ground and brand colour are theirs even when another business shares them.
+  if (!GROUND) for (const r of others) if (r.accent && (r.ground || 'neutral') === c.ground && hueDistance(r.accent, c.accent) < 30)
     problems.push(`accent ${c.accent} with ground ${c.ground} is too close to ${r.name} (${r.accent}, same ground): pick a different brand colour or ground`);
   return problems;
 }
@@ -146,9 +157,9 @@ if (!c || problems.length) {
   // with a close hue.
   const accent = /^#[0-9a-f]{6}$/i.test(c?.accent || '') ? c.accent : candidates[0] || '#b0703c';
   const clash = g => others.some(r => (r.ground || 'neutral') === g && r.accent && hueDistance(r.accent, accent) < 30);
-  const ground = GROUNDS[c?.ground] && !clash(c.ground) ? c.ground : Object.keys(GROUNDS).find(g => !clash(g)) || 'neutral';
+  const ground = GROUND || (GROUNDS[c?.ground] && !clash(c.ground) ? c.ground : Object.keys(GROUNDS).find(g => !clash(g)) || 'neutral');
   const fontOk = c && FONTS.some(f => f.id === c.fontPair) && !usedFonts.has(c.fontPair);
-  c = { ...(c || {}), accent, ground, fontPair: fontOk ? c.fontPair : free[0].id, motion: c?.motion || 'calm', radius: c?.radius || 'soft',
+  c = { ...(c || {}), accent, ground, fontPair: OWN ? OWN.id : fontOk ? c.fontPair : free[0].id, ...(MODE ? { mode: MODE } : {}), motion: c?.motion || 'calm', radius: c?.radius || 'soft',
     why: (c?.why ? c.why + ' ' : '') + '(rules completed the design)', model: c?.model ? c.model + ' + rules' : 'rules' };
   log.fallback = true;
 }
@@ -164,12 +175,14 @@ c.params = c.params && typeof c.params === 'object' ? c.params : {};
 // Content fit: each variant's least content and fallback come from the catalog (same rules as the kit's recipe.ts).
 const fit = () => { for (const k of SLOTS) c.recipe[k] = L.shownVariant(site, k, c.recipe[k]); };
 fit();
+const FIXED = new Set(['fontPair', 'ground', ...(MODE ? ['mode'] : [])]);
 for (let guard = 0; guard < 40; guard++) {
   const mine = flat(c);
   const close = designed.map(d => ({ d, same: DIMS.filter(k => mine[k] === d[k]) })).filter(x => DIMS.length - x.same.length < MIN_DIFF).sort((a, b) => b.same.length - a.same.length)[0];
   if (!close) break;
   // Change the shared choice whose alternatives are least used across earlier sites (fontPair/ground are colour/type, left to the rules above).
-  const k = close.same.find(x => x !== 'fontPair' && x !== 'ground') ?? close.same[0];
+  // Their fonts, mode and ground are kept; other choices move.
+  const k = close.same.find(x => !FIXED.has(x)); if (!k) break;
   const opts = (TOKENS.includes(k) ? Object.keys(CAT.tokens[k]) : L.variants(k)).filter(o => o !== mine[k] && (TOKENS.includes(k) || L.fits(site, k, o)));
   if (!opts.length) break;
   const pick = least(k, opts);
@@ -181,11 +194,11 @@ for (let guard = 0; guard < 40; guard++) {
 // four more choices than the usual minimum.
 for (const d of designed.filter(d => AVOID.has(d.project))) {
   const heroes = L.variants('hero').filter(o => o !== d.hero && L.fits(site, 'hero', o));
-  if (c.mode === d.mode) c.mode = Object.keys(CAT.tokens.mode).find(o => o !== d.mode);
-  if (c.ground === (d.ground || 'neutral')) c.ground = Object.keys(GROUNDS).filter(g => g !== (d.ground || 'neutral')).sort((a, b) => usage('ground', a) - usage('ground', b))[0];
+  if (!MODE && c.mode === d.mode) c.mode = Object.keys(CAT.tokens.mode).find(o => o !== d.mode);
+  if (!GROUND && c.ground === (d.ground || 'neutral')) c.ground = Object.keys(GROUNDS).filter(g => g !== (d.ground || 'neutral')).sort((a, b) => usage('ground', a) - usage('ground', b))[0];
   if (c.recipe.hero === d.hero) c.recipe.hero = least('hero', heroes);
   for (let guard = 0; guard < 20; guard++) {
-    const mine = flat(c), same = DIMS.filter(k => mine[k] === d[k] && k !== 'fontPair' && k !== 'ground');
+    const mine = flat(c), same = DIMS.filter(k => mine[k] === d[k] && !FIXED.has(k));
     if (DIMS.length - DIMS.filter(k => mine[k] === d[k]).length >= MIN_DIFF + 4 || !same.length) break;
     const k = same[0], opts = (TOKENS.includes(k) ? Object.keys(CAT.tokens[k]) : L.variants(k)).filter(o => o !== mine[k] && (TOKENS.includes(k) || L.fits(site, k, o)));
     if (!opts.length) break;
@@ -230,7 +243,7 @@ for (const slot of L.LAYOUT_SLOTS) if (layout[slot] && usedLayouts[slot].has(L.k
   throw new Error(`internal: ${slot} layout ${L.key(slot, layout[slot].variant, layout[slot].params)} is used by ${usedLayouts[slot].get(L.key(slot, layout[slot].variant, layout[slot].params))}`);
 log.capacity = L.capacity(REG.filter(r => r.project !== T.project), [{ project: T.project, layout }]);
 
-const pair = FONTS.find(f => f.id === c.fontPair);
+const pair = OWN || FONTS.find(f => f.id === c.fontPair);
 const fam = (name, axes) => `family=${name.replace(/ /g, '+')}${axes ? ':' + axes : ''}`;
 const palette = buildPalette(c.accent, c.ground);
 const report = paletteReport(palette);
@@ -242,7 +255,7 @@ const pages = ['about', 'products', 'services', 'process', 'careers', 'gallery',
 const pageImages = Object.fromEntries(pages.map((p, i) => [p, pool[i % Math.max(pool.length, 1)]]).filter(([, id]) => id));
 
 const spec = {
-  palette, fonts: { display: pair.display, body: pair.body, css: `https://fonts.googleapis.com/css2?${fam(pair.display, pair.dAxes)}&${fam(pair.body, pair.bAxes)}&display=swap`, weight: pair.dWeight },
+  palette, fonts: { display: pair.display, body: pair.body, css: pair.css || `https://fonts.googleapis.com/css2?${fam(pair.display, pair.dAxes)}&${fam(pair.body, pair.bAxes)}&display=swap`, weight: pair.dWeight },
   motion: c.motion, radius: ['sharp', 'soft', 'round'].includes(c.radius) ? c.radius : 'soft',
   home: isCommercial ? 'practice' : 'showcase', pageImages, fontPair: pair.id, ground: c.ground, brandAccent: c.accent,
   ...Object.fromEntries(TOKENS.map(k => [k, c[k]])), recipe: c.recipe,
