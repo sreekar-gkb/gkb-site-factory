@@ -30,10 +30,11 @@
   "lastOutcome": "live"
  },
  "085-tanmaya-interiors": {
-  "failed": 2,
+  "failed": 0,
   "passed": 0,
   "last": "2026-12-03",
-  "lastOutcome": "Build the site failed (exit 1)"
+  "lastOutcome": "Build the site failed (exit 1)",
+  "note": "reset 2026-12-03: both failures were pipeline bugs (dead YouTube video; video with no id), fixed"
  },
  "072-rainbow-home-renovation": {
   "failed": 2,
