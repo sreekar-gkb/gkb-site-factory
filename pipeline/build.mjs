@@ -12,6 +12,7 @@ import { execSync } from 'node:child_process';
 import sharp from 'sharp';
 import { fixLight } from './lib/color.mjs';
 import * as L from './lib/layouts.mjs';
+import { uniquePhotos } from './unique-photos.mjs';
 
 const T = JSON.parse(fs.readFileSync('out/build/target.json', 'utf8'));
 const site = JSON.parse(fs.readFileSync('out/build/content.json', 'utf8'));
@@ -87,6 +88,12 @@ fs.cpSync(KIT, DIR, { recursive: true, filter: s => !/[\\/](node_modules|dist|\.
 }
 // src/content and src/design are empty in the kit (git does not keep empty folders): create them.
 for (const d of ['src/content', 'src/design']) fs.mkdirSync(`${DIR}/${d}`, { recursive: true });
+// A gallery lists each photo once (the "All" view showed a photo filed under two groups twice).
+if (site.gallery?.groups) {
+  const seenG = new Set();
+  for (const g of site.gallery.groups) g.images = g.images.filter(id => !seenG.has(id) && seenG.add(id));
+  site.gallery.groups = site.gallery.groups.filter(g => g.images.length);
+}
 fs.writeFileSync(`${DIR}/src/content/site.json`, JSON.stringify(site, null, 1));
 // Fonts are self-hosted: one less outside server for phones to reach, and the site never depends on Google.
 // Only the latin subsets are kept (Google serves one file per subset per weight).
@@ -182,5 +189,8 @@ catch (e) {
   process.exit(1);
 }
 fs.writeFileSync('out/build/build.log', out);
+// One photo once per page: a second showing outside banners and sliders gets another of their photos.
+const swapped = uniquePhotos(path.join(DIR, 'dist'), JSON.parse(fs.readFileSync(path.join(DIR, 'src/content/site.json'), 'utf8')));
+if (swapped) console.log(`Repeated photos replaced or left out: ${swapped}`);
 const files = execSync('find dist -type f | wc -l', { cwd: DIR, encoding: 'utf8', shell: process.platform === 'win32' ? 'bash' : '/bin/sh' }).trim();
 console.log(`Built ${T.project} in ${((Date.now() - t0) / 1000).toFixed(0)} s: ${files} files, ${site.images.length} photos (${smalls} phone copies), ${fontFiles} font files -> ${path.relative(process.cwd(), DIR)}/dist`);
