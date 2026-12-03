@@ -81,7 +81,9 @@ export function applyMap(H, T, M0) {
   const must = (key, f, fallback) => { try { return f(); } catch (e) { errors.push(`${key}: ${e.message}`); return fallback; } };
   const page = path => { const p = H.pages.find(x => x.path === path); if (!p) throw new Error(`no harvested page "${path}" (pages: ${H.pages.map(x => x.path).join(', ')})`); return p; };
   const block = (path, i) => { const b = page(path).blocks[i]; if (!b) throw new Error(`no block ${path}#${i} (that page has ${page(path).blocks.length} blocks)`); touched.add(`${path}#${i}`); return b; };
-  const fix = s => s.replace(/^[»›>\s]+/, '').replace(/\s*\.{2,}$/, '').replace(/([a-z])\.([A-Z])/g, '$1. $2').replace(/\s+/g, ' ').trim();
+  // Their button words glued to a line by the harvest ("INTERIOR ARCHITECTURE FURNITURE Read More") are not their text.
+  const fix = s => s.replace(/^[»›>\s]+/, '').replace(/\s*\.{2,}$/, '').replace(/([a-z])\.([A-Z])/g, '$1. $2').replace(/\s+/g, ' ').trim()
+    .replace(/\s+(read more|view more|learn more|know more|explore more|click here)\s*[.»›>]*$/i, '').trim();
   const tx = ptr => {
     if (!ptr) return '';
     if (typeof ptr === 'string') return ptr;
@@ -221,7 +223,10 @@ export function applyMap(H, T, M0) {
   const keepIf = (key, okay, why) => { if (site[key] && !okay(site[key])) { dropped.push(`${key}: ${why}`); delete site[key]; } };
   const filled = s => typeof s === 'string' && s.trim().length > 0;
   if (site.highlights) site.highlights.items = site.highlights.items.filter(i => filled(i.title));
-  if (site.stats) site.stats.items = site.stats.items.filter(i => filled(i.value) && filled(i.label));
+  // A label that is only a number (a pointer to the figure itself: "50 50") says nothing: that item is left out.
+  if (site.stats) site.stats.items = site.stats.items.filter(i => filled(i.value) && filled(i.label) && !/^[\d\s+%.,]+$/.test(i.label));
+  // A service "title" that is only a number is their list numbering, not a service.
+  if (site.services) site.services.items = site.services.items.filter(i => !/^[\d\s.)#-]+$/.test(i.title));
   if (site.testimonials) site.testimonials.items = site.testimonials.items.filter(i => filled(i.quote) && filled(i.name));
   if (site.aboutPage) site.aboutPage.sections = site.aboutPage.sections.filter(s => filled(s.heading) && s.paragraphs.length);
   if (site.aboutPage && !site.aboutPage.intro.length && site.aboutPage.sections.length) site.aboutPage.intro = site.aboutPage.sections.shift().paragraphs;

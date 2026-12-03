@@ -158,6 +158,28 @@ function extract() {
       return { ...head, children: sub ? [...sub.querySelectorAll('a[href]')].map(item) : [] };
     }).filter(m => m.text);
   })();
+  // Their look: the ground colour under a grid of points over the first screens (photos skipped), so the redesign
+  // can keep their light or dark theme: mode, the share of light grounds, their most used and darkest grounds.
+  const theme = (() => {
+    const rgb = c => { const m = (c || '').match(/rgba?\(([\d.]+),\s*([\d.]+),\s*([\d.]+)(?:,\s*([\d.]+))?/); return m && (m[4] === undefined || +m[4] > 0.6) ? [+m[1], +m[2], +m[3]] : null; };
+    const hex = c => '#' + c.map(v => Math.round(v).toString(16).padStart(2, '0')).join('');
+    const lum = ([r, g, b]) => (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255;
+    const ground = el => { for (let n = el; n && n !== document.documentElement.parentNode; n = n.parentElement) {
+      const s = getComputedStyle(n); if (s.backgroundImage && s.backgroundImage !== 'none' && /url\(/.test(s.backgroundImage)) return null; if (n.tagName === 'IMG' || n.tagName === 'VIDEO') return null;
+      const c = rgb(s.backgroundColor); if (c) return c; } return [255, 255, 255]; };
+    const H = Math.min(document.documentElement.scrollHeight, innerHeight * 4), seen = new Map(); let light = 0, n = 0;
+    for (let y = 0; y < H; y += innerHeight) {
+      scrollTo(0, y);
+      for (let py = 40; py < innerHeight; py += innerHeight / 6) for (let px = innerWidth * 0.08; px < innerWidth; px += innerWidth / 7) {
+        const c = ground(document.elementFromPoint(px, py)); if (!c) continue;
+        n++; if (lum(c) > 0.5) light++; const k = hex(c); seen.set(k, (seen.get(k) || 0) + 1);
+      }
+    }
+    scrollTo(0, 0);
+    const byUse = [...seen.entries()].sort((a, b) => b[1] - a[1]);
+    const dark = byUse.filter(([k]) => lum(rgb(`rgb(${parseInt(k.slice(1, 3), 16)},${parseInt(k.slice(3, 5), 16)},${parseInt(k.slice(5, 7), 16)})`)) < 0.3).sort((a, b) => b[1] - a[1])[0]?.[0] || '';
+    return n ? { mode: light / n >= 0.5 ? 'light' : 'dark', light: +(light / n).toFixed(2), main: byUse[0]?.[0] || '', dark } : null;
+  })();
   const links = [...document.querySelectorAll('a[href]')].map(a => ({ href: abs(a.getAttribute('href')), text: clean(a.innerText).slice(0, 40), nav: !!a.closest('header, nav, [role="navigation"]') }));
   const colorCount = {};
   const addC = c => { const m = c && c.match(/rgba?\((\d+),\s*(\d+),\s*(\d+)(?:,\s*([\d.]+))?/); if (!m || (m[4] !== undefined && +m[4] < 0.5)) return; const [r, g, b] = [+m[1], +m[2], +m[3]]; if (Math.max(r, g, b) - Math.min(r, g, b) < 18) return; const hex = '#' + [r, g, b].map(x => x.toString(16).padStart(2, '0')).join(''); colorCount[hex] = (colorCount[hex] || 0) + 1; };
@@ -165,7 +187,7 @@ function extract() {
   const h1 = document.querySelector('h1, h2');
   return {
     title: document.title, metaDesc: document.querySelector('meta[name="description"]')?.content || '',
-    body, footer, links, menu,
+    body, footer, links, menu, theme,
     logo: logoEl ? { url: bestSrc(logoEl), alt: logoEl.alt } : null,
     text: document.body.innerText,
     tel: [...document.querySelectorAll('a[href^="tel:"]')].map(a => a.getAttribute('href').slice(4)),
@@ -370,7 +392,7 @@ const site = {
   logo, menu, pages: sitePages.map(({ source_url, ...p }) => p), footer, images: images.map(({ orig, ...i }) => i),
 };
 fs.writeFileSync(`${OUT}/site.json`, JSON.stringify(site, null, 1));
-fs.writeFileSync('out/build/brand.json', JSON.stringify({ colors: home0.colors, fonts: home0.fonts, title: home0.title, metaDesc: home0.metaDesc }, null, 1));
+fs.writeFileSync('out/build/brand.json', JSON.stringify({ colors: home0.colors, fonts: home0.fonts, theme: home0.theme, title: home0.title, metaDesc: home0.metaDesc }, null, 1));
 fs.writeFileSync('out/build/sources.json', JSON.stringify({ pages: sitePages.map(p => ({ path: p.path, source_url: p.source_url })), images: images.map(i => ({ id: i.id, orig: i.orig })) }, null, 1));
 report.finished = new Date().toISOString();
 report.summary = { pages: sitePages.length, text_blocks: sitePages.reduce((n, p) => n + p.blocks.filter(b => b.t !== 'img').length, 0) + footer.length, images: images.length, logo: !!logo,

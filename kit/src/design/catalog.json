@@ -5,6 +5,10 @@
    "dark": "dark main ground with light bands between: dramatic, luxury, night",
    "light": "light main ground with dark bands between: airy, fresh, corporate, residential"
   },
+  "rhythm": {
+   "band-first": "the first section after the hero sits on a contrasting band, then the page alternates",
+   "ground-first": "the first section after the hero stays on the main ground; the contrasting bands start one section later"
+  },
   "shape": {
    "rect": "sharp rectangles: architectural, strict",
    "soft": "rounded corners: friendly, modern",

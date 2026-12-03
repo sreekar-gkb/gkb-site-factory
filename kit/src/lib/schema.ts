@@ -83,7 +83,8 @@ export const SpecSchema = z.object({
     bg: hex, surface: hex, raised: hex, ink: hex, muted: hex, accent: hex, accentInk: hex, accentText: hex,
     paper: hex, paperInk: hex, paperMuted: hex, paperAccent: hex,
   }),
-  fonts: z.object({ display: t, body: t, css: t, weight: z.number().int().min(300).max(800).default(500) }),
+  // preload: the self-hosted heading font file(s) (pipeline/build.mjs), requested before anything else.
+  fonts: z.object({ display: t, body: t, css: t, weight: z.number().int().min(300).max(800).default(500), preload: z.array(z.string()).default([]) }),
   motion: z.enum(Object.keys(CAT.motion.presets) as [string, ...string[]]).default('calm'),
   radius: z.enum(['sharp', 'soft', 'round']).default('sharp'),
   pageImages: z.record(z.string(), id).default({}),
@@ -98,6 +99,8 @@ export const SpecSchema = z.object({
   heads: z.enum(['normal', 'caps', 'italic']).default('normal'),
   eyebrow: z.enum(['none', 'line', 'dot', 'index']).default('none'),
   texture: z.enum(['none', 'grain']).default('none'),
+  // Section rhythm on the home page: a contrasting band right after the hero, or one section later.
+  rhythm: z.enum(['band-first', 'ground-first']).default('band-first'),
   // Measured by pipeline/build.mjs: a 'light' logo vanishes on light grounds, a 'dark' one on dark grounds.
   logoTone: z.enum(['light', 'dark', 'mixed']).default('mixed'),
   // Which variant of each section the site uses (src/sections/<Type><Variant>.astro); options per slot in catalog.json.
