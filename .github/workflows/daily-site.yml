@@ -5,7 +5,8 @@ name: Daily site (one business, queue to live link)
 # When fewer than 7 businesses are left in the queue, it starts a refill (discover -> audit -> content gate).
 on:
   schedule:
-    - cron: '30 0 * * *'   # 06:00 IST (off-peak: GitHub starts busy-hour schedules late)
+    - cron: '30 0 * * *'          # 06:00 IST: the day's run (off-peak: GitHub starts busy-hour schedules late)
+    - cron: '30 6,12,18 * * *'    # retries: resume a failed run the same day (see "Decide what this run does")
   workflow_dispatch:
     inputs:
       slug:
@@ -45,44 +46,49 @@ jobs:
           cache-dependency-path: |
             package-lock.json
             kit/package-lock.json
-      # One site a day: GitHub sometimes starts the 00:30 UTC schedule late, after a manual run already put
-      # today's site live. Then the scheduled run does nothing (no model calls, no Issue).
-      - name: Skip if a site already went live today
+      # Scheduled runs, all automatic (no one has to queue a retry):
+      #  - One site a day: if a site already went live today (a manual run, or an earlier scheduled one), do nothing.
+      #  - Otherwise first finish the last failed run, from the step that stopped it, reusing its harvest, map and
+      #    design (pipeline/resume-step.mjs decides whether and from where: not when the business is live or has
+      #    failed twice, or the run stopped at pick/harvest, or its files expired).
+      #  - 00:30 UTC run: with nothing to resume, or when the resume fails again, it builds fresh businesses.
+      #  - Retry runs (06:30, 12:30, 18:30 UTC): only resume; with nothing to resume they stop at once (about a
+      #    minute), so a failure in the morning (a model outage, a bug fixed later in the day) is retried the same day.
+      - name: Decide what this run does
         id: guard
         if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RETRY_ONLY: ${{ github.event.schedule != '30 0 * * *' && '1' || '' }}
         run: |
           if node -e "const d=new Date().toISOString().slice(0,10);process.exit(require('./data/redesigned.json').some(r=>r.built===d)?0:1)"; then
-            echo "A site already went live today: nothing to do"; echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "A site already went live today: nothing to do"; echo "skip=true" >> "$GITHUB_OUTPUT"; exit 0
           fi
+          FROM=""
+          read -r ID NUM <<< "$(gh run list --workflow=daily-site.yml --branch main --status failure --limit 1 --json databaseId,number --jq '.[] | "\(.databaseId) \(.number)"')"
+          if [ -z "$NUM" ]; then echo "No failed run to resume"
+          elif ! gh run download "$ID" -n "site-$NUM" -D /tmp/last; then echo "Run $NUM kept no files (expired?)"
+          else FROM=$(node pipeline/resume-step.mjs /tmp/last/status.json); fi
+          if [ -n "$FROM" ]; then
+            echo "run=$NUM" >> "$GITHUB_OUTPUT"; echo "from_step=$FROM" >> "$GITHUB_OUTPUT"; echo "::notice::Resuming Daily site run $NUM from $FROM"
+          elif [ -n "$RETRY_ONLY" ]; then
+            echo "Retry run with nothing to resume: nothing to do"; echo "skip=true" >> "$GITHUB_OUTPUT"
+          else echo "Building the next business"; fi
       - run: npm ci
         if: steps.guard.outputs.skip != 'true'
       - run: npx playwright install --with-deps chromium
         if: steps.guard.outputs.skip != 'true'
-      # A scheduled run first finishes the last failed run (from the step that stopped it, reusing its harvest,
-      # map and design) instead of starting a new business. pipeline/resume-step.mjs decides whether and from where;
-      # nothing worth resuming (business live or failed twice, stopped at pick/harvest, files expired) = a fresh run.
-      - name: Pick the last failed run to resume
-        id: auto
-        if: github.event_name == 'schedule' && steps.guard.outputs.skip != 'true'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          read -r ID NUM <<< "$(gh run list --workflow=daily-site.yml --branch main --status failure --limit 1 --json databaseId,number --jq '.[] | "\(.databaseId) \(.number)"')"
-          [ -n "$NUM" ] || { echo "No failed run to resume: building the next business"; exit 0; }
-          gh run download "$ID" -n "site-$NUM" -D /tmp/last || { echo "Run $NUM kept no files (expired?): building the next business"; exit 0; }
-          FROM=$(node pipeline/resume-step.mjs /tmp/last/status.json)
-          if [ -n "$FROM" ]; then echo "run=$NUM" >> "$GITHUB_OUTPUT"; echo "from_step=$FROM" >> "$GITHUB_OUTPUT"; echo "::notice::Resuming Daily site run $NUM from $FROM"; fi
       - name: Download the earlier run's files (resume)
-        if: inputs.resume_run != '' || steps.auto.outputs.run != ''
+        if: inputs.resume_run != '' || steps.guard.outputs.run != ''
         env:
           GH_TOKEN: ${{ github.token }}
-          RESUME_RUN: ${{ inputs.resume_run || steps.auto.outputs.run }}
+          RESUME_RUN: ${{ inputs.resume_run || steps.guard.outputs.run }}
         run: |
           ID=$(gh run list --workflow=daily-site.yml --limit 100 --json databaseId,number --jq ".[] | select(.number == $RESUME_RUN) | .databaseId")
           [ -n "$ID" ] || { echo "No Daily site run number $RESUME_RUN"; exit 1; }
           mkdir -p out/build/site
           # The pick step above already fetched this run's site files: reuse them instead of downloading again.
-          if [ "$RESUME_RUN" = "${{ steps.auto.outputs.run }}" ] && [ -d /tmp/last ]; then cp -r /tmp/last/. out/build/; else gh run download "$ID" -n "site-$RESUME_RUN" -D out/build; fi
+          if [ "$RESUME_RUN" = "${{ steps.guard.outputs.run }}" ] && [ -d /tmp/last ]; then cp -r /tmp/last/. out/build/; else gh run download "$ID" -n "site-$RESUME_RUN" -D out/build; fi
           gh run download "$ID" -n "harvest-$RESUME_RUN" -D out/build/site || echo "No saved harvest for that run: the site will be harvested again (no model calls)"
           ls out/build
       - name: Build one site, queue to live link
@@ -101,9 +107,9 @@ jobs:
           CLOUDFLARE_AI_TOKEN: ${{ secrets.CLOUDFLARE_AI_TOKEN }}
           # Deploy only when asked and when the Cloudflare secrets exist.
           DEPLOY: ${{ (inputs.deploy || 'yes') == 'yes' && secrets.CLOUDFLARE_API_TOKEN != '' && '1' || '0' }}
-          FROM_STEP: ${{ inputs.resume_run != '' && inputs.from_step || steps.auto.outputs.from_step || '' }}
+          FROM_STEP: ${{ inputs.resume_run != '' && inputs.from_step || steps.guard.outputs.from_step || '' }}
           # A scheduled resume that fails again goes on to the next businesses, so the day is not lost.
-          AUTO_RESUME: ${{ steps.auto.outputs.run != '' && '1' || '' }}
+          AUTO_RESUME: ${{ steps.guard.outputs.run != '' && github.event.schedule == '30 0 * * *' && '1' || '' }}
         run: node pipeline/daily.mjs "${{ inputs.slug }}"
       # A site that went live keeps its harvest (their pages and photos, as its content map points into them) in the
       # private "harvests" release, so restyle-site.yml can rebuild or redesign it later. Run artifacts expire in days.

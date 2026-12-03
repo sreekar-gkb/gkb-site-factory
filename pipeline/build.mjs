@@ -17,13 +17,15 @@ const T = JSON.parse(fs.readFileSync('out/build/target.json', 'utf8'));
 const site = JSON.parse(fs.readFileSync('out/build/content.json', 'utf8'));
 // Their YouTube video may since have been removed or made private: its still image then answers 404 and the page
 // shows a broken thumbnail (verify fails on it). Drop it only on a clear 404; a network hiccup keeps the video.
-if (site.video?.youtube) {
-  const r = await fetch(`https://i.ytimg.com/vi/${site.video.youtube}/hqdefault.jpg`, { method: 'HEAD', signal: AbortSignal.timeout(15000) }).catch(() => null);
-  if (r?.status === 404) {
-    console.log(`Video ${site.video.youtube} no longer exists on YouTube: left out`);
-    delete site.video;
-    fs.writeFileSync('out/build/content.json', JSON.stringify(site, null, 1));
-  }
+// A model can also return a video with no usable id or an empty title (Tanmaya, run 26): the kit's schema rejects
+// that and the whole build fails, so a video without an 11-character id is left out and an empty title gets their name.
+if (site.video) {
+  const id = String(site.video.youtube || '');
+  const gone = !/^[A-Za-z0-9_-]{11}$/.test(id) ? `has no usable YouTube id ("${id}")`
+    : (await fetch(`https://i.ytimg.com/vi/${id}/hqdefault.jpg`, { method: 'HEAD', signal: AbortSignal.timeout(15000) }).catch(() => null))?.status === 404 ? `${id} no longer exists on YouTube` : '';
+  if (gone) { console.log(`Video ${gone}: left out`); delete site.video; }
+  else if (!String(site.video.title || '').trim()) site.video.title = T.name;
+  fs.writeFileSync('out/build/content.json', JSON.stringify(site, null, 1));
 }
 const spec = JSON.parse(fs.readFileSync('out/build/spec.json', 'utf8'));
 spec.palette = fixLight(spec.palette); // light-ground text must pass on the card ground too (older specs predate this)
