@@ -23,7 +23,8 @@
    "m054",
    "m055",
    "m059",
-   "m199"
+   "m074",
+   "m075"
   ],
   "decorative": [
    "m002",
@@ -33,30 +34,29 @@
    "m047",
    "m048",
    "m049",
+   "m050",
    "m052",
    "m057",
    "m058",
    "m062",
    "m072",
-   "m088",
-   "m089",
+   "m090",
+   "m100",
    "m172",
    "m174",
    "m176",
-   "m186",
+   "m188",
+   "m189",
    "m190"
   ],
-  "notes": "Most photos are well-lit and in focus, but some have low resolution or are obstructed."
+  "notes": "Most photos are undated and of variable quality. Some have watermarks or overlaid text."
  },
  "rounds": [
   {
    "round": 1,
-   "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+   "model": "@cf/openai/gpt-oss-120b",
    "problems": [
-    "services: [\"/services\",7] is a photo group, not text",
-    "highlights: [\"/about\",10] is a photo group, not text",
-    "clients: [\"/page-21\",0] is a photo group, not text",
-    "team: [\"/about\",23] is a photo group, not text"
+    "[\"/\",2] is a photo group, not text"
    ],
    "unused": null,
    "bigUnused": 0,
@@ -66,10 +66,12 @@
    "round": 2,
    "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
    "problems": [
-    "services: [\"/services\",7] is a photo group, not text",
-    "highlights: [\"/about\",10,0] is a photo group, not text",
-    "clients: no harvested page \"\" (pages: /, /about, /services, /house-renovation, /construction, /kitchen-renovation, /bathroom-renovation, /false-ceilings, /electricals, /plumbing, /carpentry, /dismantling-work, /civil-works, /partitioning, /flooring, /-f0-9f-92-a6-waterproofing, /painting, /earthworks, /projects, /media-gallery, /contact, /page-21, /page-22, /-wprmegamenu-wpr-mega-menu-item-14, /attachment-category/commercial, /waterproofing, /wp-content/uploads/2023/03/use-of-equipment-jpg, /projects-2)",
-    "team: [\"/about\",23] is a photo group, not text"
+    "business: [\"/contact\",7] is a list: add an item index",
+    "highlights: [\"/about\",10] is a photo group, not text",
+    "servicePages: [\"/bathroom-renovation\",22] is a photo group, not text",
+    "process: [\"/about\",12,4]: list has 4 items",
+    "team: [\"/\",139] is a photo group, not text",
+    "gallery: /media-gallery#99 is not a photo group"
    ],
    "unused": null,
    "bigUnused": 0,
@@ -77,12 +79,11 @@
   },
   {
    "round": 3,
-   "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+   "model": "@cf/openai/gpt-oss-120b",
    "problems": [
-    "services: [\"/services\",7,0] is a photo group, not text",
-    "highlights: [\"/about\",10,1] is a photo group, not text",
-    "clients: no harvested page \"\" (pages: /, /about, /services, /house-renovation, /construction, /kitchen-renovation, /bathroom-renovation, /false-ceilings, /electricals, /plumbing, /carpentry, /dismantling-work, /civil-works, /partitioning, /flooring, /-f0-9f-92-a6-waterproofing, /painting, /earthworks, /projects, /media-gallery, /contact, /page-21, /page-22, /-wprmegamenu-wpr-mega-menu-item-14, /attachment-category/commercial, /waterproofing, /wp-content/uploads/2023/03/use-of-equipment-jpg, /projects-2)",
-    "team: [\"/about\",23,0] is a photo group, not text"
+    "servicePages: no block /kitchen-renovation#59 (that page has 29 blocks)",
+    "team: [\"/\",139] is a photo group, not text",
+    "gallery: /media-gallery#70 is not a photo group"
    ],
    "unused": null,
    "bigUnused": 0,
@@ -90,15 +91,71 @@
   },
   {
    "round": 4,
-   "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+   "model": "@cf/openai/gpt-oss-120b",
    "problems": [
-    "services: [\"/services\",7] is a photo group, not text",
-    "highlights: [\"/about\",10] is a photo group, not text",
-    "team: [\"/about\",23] is a photo group, not text"
+    "servicePages: no block /bathroom-renovation#31 (that page has 31 blocks)",
+    "team: [\"/\",141] is a photo group, not text"
    ],
    "unused": null,
    "bigUnused": 0,
    "dropped": []
   }
- ]
+ ],
+ "salvaged": {
+  "left": [
+   "servicePages",
+   "team"
+  ],
+  "note": "no clean map after 4 rounds: the newest map was used without these optional sections"
+ },
+ "result": {
+  "dropped": [],
+  "photos": "178/198",
+  "sections": [
+   "hero",
+   "intro",
+   "services",
+   "highlights",
+   "featured",
+   "stats",
+   "testimonials",
+   "process",
+   "gallery",
+   "contact"
+  ],
+  "unused": 27,
+  "pages": [
+   "/ (home)",
+   "/about (process + more)",
+   "/services (services + more)",
+   "/house-renovation (page)",
+   "/construction (page)",
+   "/kitchen-renovation (page)",
+   "/bathroom-renovation (page)",
+   "/false-ceilings (page)",
+   "/electricals (page)",
+   "/plumbing (page)",
+   "/carpentry (page)",
+   "/dismantling-work (page)",
+   "/civil-works (page)",
+   "/partitioning (page)",
+   "/flooring (page)",
+   "/-f0-9f-92-a6-waterproofing (page)",
+   "/painting (page)",
+   "/earthworks (page)",
+   "/projects (page)",
+   "/media-gallery (gallery + more)",
+   "/contact (contact + more)",
+   "/page-21 (page)",
+   "/page-22 (page)",
+   "/-wprmegamenu-wpr-mega-menu-item-14 (page)",
+   "/attachment-category/commercial (page)",
+   "/attachment-category/green-city (page)",
+   "/wp-content/uploads/2023/03/use-of-equipment-jpg (page)",
+   "/projects-2 (page)"
+  ],
+  "pageNotes": [
+   "pages: /wp-content/uploads/2023/03/use-of-equipment-jpg has headings only on their site"
+  ]
+ }
 }

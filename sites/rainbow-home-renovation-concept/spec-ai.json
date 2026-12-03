@@ -1,0 +1,604 @@
+{
+ "brandColours": [
+  "#4890c0",
+  "#c09018",
+  "#d84860",
+  "#605be5",
+  "#ffba00",
+  "#007bff"
+ ],
+ "reusedChoice": {
+  "from": "spec-ai.json",
+  "problems": []
+ },
+ "choice": {
+  "accent": "#c09018",
+  "ground": "warm",
+  "fontPair": "ebgaramond-jost",
+  "motion": "crisp",
+  "radius": "soft",
+  "mode": "light",
+  "shape": "soft",
+  "cards": "lifted",
+  "buttons": "soft",
+  "heads": "normal",
+  "eyebrow": "line",
+  "texture": "grain",
+  "recipe": {
+   "hero": "panorama",
+   "about": "columns",
+   "services": "accordion",
+   "highlights": "ribbon",
+   "projects": "collage",
+   "stats": "split",
+   "process": "ladder",
+   "reviews": "featured",
+   "logos": "band",
+   "cta": "minimal",
+   "pageHero": "centered",
+   "footer": "stacked"
+  },
+  "params": {
+   "hero": {
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "line",
+    "align": "start"
+   },
+   "about": {
+    "ratio": "tall",
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "services": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start"
+   },
+   "highlights": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "projects": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "stats": {
+    "flip": "no",
+    "ratio": "tall",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "process": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "flat"
+   },
+   "reviews": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "logos": {
+    "flip": "no",
+    "orn": "none",
+    "align": "start"
+   },
+   "cta": {
+    "orn": "none",
+    "align": "start"
+   },
+   "pageHero": {
+    "ratio": "wide",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "footer": {
+    "orn": "none",
+    "align": "start"
+   },
+   "motion": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  },
+  "why": "The warm, light mode with EB Garamond and Jost creates a timeless, crafted feel that perfectly suits a renovation company focused on 'breathing new life' into homes, while the gold accent and grain texture add a premium, residential touch.",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "uniqueness": [
+  "looked too much like Green Oak Interio: now dark mode, warm ground, panorama hero, 22 of 22 choices differ"
+ ],
+ "layouts": {
+  "hero": {
+   "variant": "panorama",
+   "params": {
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "line",
+    "align": "start"
+   },
+   "why": "model"
+  },
+  "about": {
+   "variant": "columns",
+   "params": {
+    "ratio": "tall",
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "services": {
+   "variant": "accordion",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start"
+   },
+   "why": "model"
+  },
+  "highlights": {
+   "variant": "ribbon",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "projects": {
+   "variant": "collage",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "stats": {
+   "variant": "split",
+   "params": {
+    "flip": "no",
+    "ratio": "tall",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "process": {
+   "variant": "ladder",
+   "params": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "reviews": {
+   "variant": "featured",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "logos": {
+   "variant": "band",
+   "shown": false
+  },
+  "cta": {
+   "variant": "minimal",
+   "params": {
+    "orn": "none",
+    "align": "start"
+   },
+   "why": "model"
+  },
+  "pageHero": {
+   "variant": "centered",
+   "params": {
+    "ratio": "wide",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "footer": {
+   "variant": "stacked",
+   "params": {
+    "orn": "none",
+    "align": "start"
+   },
+   "why": "model"
+  },
+  "motion": {
+   "variant": "crisp",
+   "params": {
+    "reveal": "rise",
+    "pace": "even"
+   },
+   "why": "model"
+  }
+ },
+ "capacity": {
+  "hero": {
+   "variants": 9,
+   "unusedVariants": 3,
+   "layouts": 324,
+   "usedLayouts": 6,
+   "unusedLayouts": 318
+  },
+  "about": {
+   "variants": 7,
+   "unusedVariants": 3,
+   "layouts": 312,
+   "usedLayouts": 4,
+   "unusedLayouts": 308
+  },
+  "services": {
+   "variants": 8,
+   "unusedVariants": 3,
+   "layouts": 352,
+   "usedLayouts": 5,
+   "unusedLayouts": 347
+  },
+  "highlights": {
+   "variants": 7,
+   "unusedVariants": 3,
+   "layouts": 156,
+   "usedLayouts": 4,
+   "unusedLayouts": 152
+  },
+  "projects": {
+   "variants": 8,
+   "unusedVariants": 4,
+   "layouts": 352,
+   "usedLayouts": 4,
+   "unusedLayouts": 348
+  },
+  "stats": {
+   "variants": 6,
+   "unusedVariants": 3,
+   "layouts": 114,
+   "usedLayouts": 3,
+   "unusedLayouts": 111
+  },
+  "process": {
+   "variants": 6,
+   "unusedVariants": 3,
+   "layouts": 88,
+   "usedLayouts": 3,
+   "unusedLayouts": 85
+  },
+  "reviews": {
+   "variants": 6,
+   "unusedVariants": 4,
+   "layouts": 128,
+   "usedLayouts": 2,
+   "unusedLayouts": 126
+  },
+  "logos": {
+   "variants": 6,
+   "unusedVariants": 4,
+   "layouts": 64,
+   "usedLayouts": 2,
+   "unusedLayouts": 62
+  },
+  "cta": {
+   "variants": 7,
+   "unusedVariants": 2,
+   "layouts": 88,
+   "usedLayouts": 5,
+   "unusedLayouts": 83
+  },
+  "pageHero": {
+   "variants": 7,
+   "unusedVariants": 2,
+   "layouts": 154,
+   "usedLayouts": 5,
+   "unusedLayouts": 149
+  },
+  "footer": {
+   "variants": 6,
+   "unusedVariants": 2,
+   "layouts": 56,
+   "usedLayouts": 4,
+   "unusedLayouts": 52
+  },
+  "motion": {
+   "variants": 6,
+   "unusedVariants": 2,
+   "layouts": 48,
+   "usedLayouts": 4,
+   "unusedLayouts": 44
+  }
+ },
+ "spec": {
+  "palette": {
+   "bg": "#161310",
+   "surface": "#211c18",
+   "raised": "#2c2620",
+   "ink": "#f2ede9",
+   "muted": "#afa8a1",
+   "accent": "#c09018",
+   "accentInk": "#161310",
+   "accentText": "#c09018",
+   "paper": "#f8f5f0",
+   "paperInk": "#1e1915",
+   "paperMuted": "#6a635e",
+   "paperAccent": "#816010"
+  },
+  "fonts": {
+   "display": "EB Garamond",
+   "body": "Jost",
+   "css": "https://fonts.googleapis.com/css2?family=EB+Garamond:wght@600&family=Jost:wght@400;600&display=swap",
+   "weight": 600
+  },
+  "motion": "crisp",
+  "radius": "soft",
+  "home": "practice",
+  "pageImages": {
+   "about": "m014",
+   "products": "m015",
+   "services": "m036",
+   "process": "m037",
+   "careers": "m111",
+   "gallery": "m112",
+   "clients": "m113",
+   "team": "m010",
+   "news": "m073",
+   "blog": "m065",
+   "contact": "m143"
+  },
+  "fontPair": "ebgaramond-jost",
+  "ground": "warm",
+  "brandAccent": "#c09018",
+  "mode": "dark",
+  "shape": "soft",
+  "cards": "lifted",
+  "buttons": "soft",
+  "heads": "normal",
+  "eyebrow": "line",
+  "texture": "grain",
+  "recipe": {
+   "hero": "panorama",
+   "about": "columns",
+   "services": "accordion",
+   "highlights": "ribbon",
+   "projects": "collage",
+   "stats": "split",
+   "process": "ladder",
+   "reviews": "featured",
+   "logos": "band",
+   "cta": "minimal",
+   "pageHero": "centered",
+   "footer": "stacked"
+  },
+  "params": {
+   "hero": {
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "line",
+    "align": "start"
+   },
+   "about": {
+    "ratio": "tall",
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "services": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start"
+   },
+   "highlights": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "projects": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "stats": {
+    "flip": "no",
+    "ratio": "tall",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "process": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "flat"
+   },
+   "reviews": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "logos": {
+    "flip": "no",
+    "orn": "none",
+    "align": "start"
+   },
+   "cta": {
+    "orn": "none",
+    "align": "start"
+   },
+   "pageHero": {
+    "ratio": "wide",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "footer": {
+    "orn": "none",
+    "align": "start"
+   },
+   "motion": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "panorama",
+    "params": {
+     "flip": "no",
+     "ratio": "wide",
+     "orn": "line",
+     "align": "start"
+    }
+   },
+   "about": {
+    "variant": "columns",
+    "params": {
+     "ratio": "tall",
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    }
+   },
+   "services": {
+    "variant": "accordion",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "align": "start"
+    }
+   },
+   "highlights": {
+    "variant": "ribbon",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "projects": {
+    "variant": "collage",
+    "params": {
+     "ratio": "auto",
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "stats": {
+    "variant": "split",
+    "params": {
+     "flip": "no",
+     "ratio": "tall",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "process": {
+    "variant": "ladder",
+    "params": {
+     "flip": "no",
+     "orn": "line",
+     "plane": "flat"
+    }
+   },
+   "reviews": {
+    "variant": "featured",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "logos": null,
+   "cta": {
+    "variant": "minimal",
+    "params": {
+     "orn": "none",
+     "align": "start"
+    }
+   },
+   "pageHero": {
+    "variant": "centered",
+    "params": {
+     "ratio": "wide",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "footer": {
+    "variant": "stacked",
+    "params": {
+     "orn": "none",
+     "align": "start"
+    }
+   },
+   "motion": {
+    "variant": "crisp",
+    "params": {
+     "reveal": "rise",
+     "pace": "even"
+    }
+   }
+  },
+  "note": "The warm, light mode with EB Garamond and Jost creates a timeless, crafted feel that perfectly suits a renovation company focused on 'breathing new life' into homes, while the gold accent and grain texture add a premium, residential touch. (chosen by qwen/qwen3.8-27b; brand colours #4890c0, #c09018, #d84860, #605be5, #ffba00, #007bff)"
+ },
+ "contrast": [
+  {
+   "pair": "ink on bg",
+   "ratio": 15.92
+  },
+  {
+   "pair": "muted on bg",
+   "ratio": 7.88
+  },
+  {
+   "pair": "muted on surface",
+   "ratio": 7.19
+  },
+  {
+   "pair": "accentText on bg",
+   "ratio": 6.38
+  },
+  {
+   "pair": "accentText on surface",
+   "ratio": 5.82
+  },
+  {
+   "pair": "accentInk on accent",
+   "ratio": 6.38
+  },
+  {
+   "pair": "paperInk on paper",
+   "ratio": 16.02
+  },
+  {
+   "pair": "paperMuted on paper",
+   "ratio": 5.43
+  },
+  {
+   "pair": "paperAccent on paper",
+   "ratio": 5.34
+  },
+  {
+   "pair": "paperMuted on paperSurface",
+   "ratio": 4.74
+  },
+  {
+   "pair": "paperAccent on paperSurface",
+   "ratio": 4.67
+  }
+ ]
+}

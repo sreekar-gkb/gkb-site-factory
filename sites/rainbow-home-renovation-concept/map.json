@@ -1,0 +1,557 @@
+{
+ "decorative": [
+  "m002",
+  "m006",
+  "m031",
+  "m033",
+  "m047",
+  "m048",
+  "m049",
+  "m050",
+  "m052",
+  "m057",
+  "m058",
+  "m062",
+  "m072",
+  "m090",
+  "m100",
+  "m172",
+  "m174",
+  "m176",
+  "m188",
+  "m189",
+  "m190"
+ ],
+ "business": {
+  "phones": [
+   "+91 97009 59512",
+   "+91 9989214521",
+   "+91 9700779391"
+  ],
+  "emails": [
+   "rainbowhomerenovation@gmail.com",
+   "builder@gmail.com",
+   "usoffice@gmil.com"
+  ],
+  "address": [
+   "/contact",
+   7,
+   0
+  ]
+ },
+ "description": [
+  "/",
+  11
+ ],
+ "hero": {
+  "heading": [
+   "/",
+   3
+  ],
+  "sub": [
+   "/",
+   4
+  ],
+  "image": "m001",
+  "ctas": [
+   "Call Now",
+   "Book Appointment"
+  ]
+ },
+ "stats": {
+  "items": [
+   [
+    "241 +",
+    [
+     "/",
+     129
+    ]
+   ],
+   [
+    "347 +",
+    [
+     "/",
+     133
+    ]
+   ],
+   [
+    "45 +",
+    [
+     "/",
+     135
+    ]
+   ]
+  ]
+ },
+ "intro": {
+  "eyebrow": "About",
+  "heading": [
+   "/",
+   20
+  ],
+  "paragraphs": [
+   [
+    "/",
+    22
+   ]
+  ],
+  "image": "m002",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": [
+   "/",
+   57
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     21
+    ]
+   },
+   {
+    "title": [
+     "/",
+     24
+    ]
+   },
+   {
+    "title": [
+     "/",
+     26
+    ]
+   },
+   {
+    "title": [
+     "/",
+     28
+    ]
+   },
+   {
+    "title": [
+     "/",
+     30
+    ]
+   },
+   {
+    "title": [
+     "/",
+     31
+    ]
+   },
+   {
+    "title": [
+     "/",
+     35
+    ]
+   },
+   {
+    "title": [
+     "/",
+     36
+    ]
+   },
+   {
+    "title": [
+     "/",
+     37
+    ]
+   },
+   {
+    "title": [
+     "/",
+     38
+    ]
+   },
+   {
+    "title": [
+     "/",
+     39
+    ]
+   },
+   {
+    "title": [
+     "/",
+     40
+    ]
+   },
+   {
+    "title": [
+     "/",
+     41
+    ]
+   },
+   {
+    "title": [
+     "/",
+     42
+    ]
+   }
+  ]
+ },
+ "process": {
+  "heading": [
+   "/about",
+   11
+  ],
+  "steps": [
+   [
+    [
+     "/about",
+     12,
+     0
+    ],
+    [
+     "/about",
+     12,
+     0
+    ]
+   ],
+   [
+    [
+     "/about",
+     12,
+     1
+    ],
+    [
+     "/about",
+     12,
+     1
+    ]
+   ],
+   [
+    [
+     "/about",
+     12,
+     2
+    ],
+    [
+     "/about",
+     12,
+     2
+    ]
+   ],
+   [
+    [
+     "/about",
+     12,
+     3
+    ],
+    [
+     "/about",
+     12,
+     3
+    ]
+   ]
+  ]
+ },
+ "highlights": {
+  "heading": [
+   "/about",
+   4
+  ],
+  "items": [
+   {
+    "title": [
+     "/about",
+     5
+    ],
+    "text": [
+     "/about",
+     5
+    ]
+   },
+   {
+    "title": [
+     "/about",
+     6
+    ],
+    "text": [
+     "/about",
+     6
+    ]
+   },
+   {
+    "title": [
+     "/about",
+     7
+    ],
+    "text": [
+     "/about",
+     7
+    ]
+   },
+   {
+    "title": [
+     "/about",
+     8
+    ],
+    "text": [
+     "/about",
+     8
+    ]
+   },
+   {
+    "title": [
+     "/about",
+     9
+    ],
+    "text": [
+     "/about",
+     9
+    ]
+   }
+  ]
+ },
+ "featured": {
+  "heading": [
+   "/",
+   127
+  ],
+  "images": [
+   "m001",
+   "m007",
+   "m008",
+   "m009",
+   "m010",
+   "m011",
+   "m012",
+   "m013"
+  ]
+ },
+ "testimonials": {
+  "heading": [
+   "/",
+   149
+  ],
+  "intro": [
+   "/",
+   170
+  ],
+  "items": [
+   [
+    [
+     "/",
+     174
+    ],
+    [
+     "/",
+     172
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     177
+    ],
+    [
+     "/",
+     176
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     180
+    ],
+    [
+     "/",
+     179
+    ],
+    null
+   ]
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": [
+     "/media-gallery",
+     3
+    ],
+    "images": [
+     "m076"
+    ]
+   },
+   {
+    "title": [
+     "/media-gallery",
+     6
+    ],
+    "images": [
+     "m081"
+    ]
+   },
+   {
+    "title": [
+     "/media-gallery",
+     12
+    ],
+    "images": [
+     "m085"
+    ]
+   },
+   {
+    "title": [
+     "/media-gallery",
+     31
+    ],
+    "images": [
+     "m097"
+    ]
+   },
+   {
+    "title": [
+     "/media-gallery",
+     52
+    ],
+    "images": [
+     "m107"
+    ]
+   },
+   {
+    "title": [
+     "/media-gallery",
+     71
+    ],
+    "images": [
+     "m117"
+    ]
+   },
+   {
+    "title": [
+     "/media-gallery",
+     77
+    ],
+    "images": [
+     "m121"
+    ]
+   },
+   {
+    "title": [
+     "/media-gallery",
+     98
+    ],
+    "images": [
+     "m189"
+    ]
+   },
+   {
+    "title": [
+     "/media-gallery",
+     117
+    ],
+    "images": [
+     "m132"
+    ]
+   },
+   {
+    "title": [
+     "/media-gallery",
+     122
+    ],
+    "images": [
+     "m135"
+    ]
+   },
+   {
+    "title": [
+     "/media-gallery",
+     129
+    ],
+    "images": [
+     "m003"
+    ]
+   },
+   {
+    "title": [
+     "/media-gallery",
+     132
+    ],
+    "images": [
+     "m149"
+    ]
+   },
+   {
+    "title": [
+     "/media-gallery",
+     153
+    ],
+    "images": [
+     "m159"
+    ]
+   },
+   {
+    "title": [
+     "/media-gallery",
+     172
+    ],
+    "images": [
+     "m168"
+    ]
+   },
+   {
+    "title": [
+     "/media-gallery",
+     196
+    ],
+    "images": [
+     "m178"
+    ]
+   }
+  ]
+ },
+ "contact": {
+  "heading": [
+   "/contact",
+   1
+  ],
+  "intro": [
+   "/contact",
+   2
+  ]
+ },
+ "labels": {
+  "about": "About Us",
+  "services": "Our Services",
+  "process": "Our Process",
+  "gallery": "Portfolio",
+  "team": "Our Team",
+  "contact": "Contact Us"
+ },
+ "footer": {
+  "about": [
+   "/about",
+   2
+  ],
+  "services": [
+   [
+    "/",
+    21
+   ],
+   [
+    "/",
+    24
+   ],
+   [
+    "/",
+    26
+   ],
+   [
+    "/",
+    28
+   ],
+   [
+    "/",
+    30
+   ],
+   [
+    "/",
+    31
+   ]
+  ]
+ }
+}

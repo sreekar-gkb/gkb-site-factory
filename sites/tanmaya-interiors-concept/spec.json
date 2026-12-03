@@ -5,21 +5,21 @@
   "raised": "#2c2620",
   "ink": "#f2ede9",
   "muted": "#afa8a1",
-  "accent": "#604830",
-  "accentInk": "#ffffff",
-  "accentText": "#b08860",
-  "paper": "#f7f4f0",
+  "accent": "#159a8b",
+  "accentInk": "#161310",
+  "accentText": "#16a393",
+  "paper": "#f0f8f7",
   "paperInk": "#1e1915",
   "paperMuted": "#6a635e",
-  "paperAccent": "#604830"
+  "paperAccent": "#107267"
  },
  "fonts": {
-  "display": "Spectral",
-  "body": "Work Sans",
-  "css": "https://fonts.googleapis.com/css2?family=Spectral:wght@600&family=Work+Sans:wght@400;600&display=swap",
+  "display": "Space Grotesk",
+  "body": "IBM Plex Sans",
+  "css": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600&family=IBM+Plex+Sans:wght@400;600&display=swap",
   "weight": 600
  },
- "motion": "crisp",
+ "motion": "cinematic",
  "radius": "soft",
  "home": "practice",
  "pageImages": {
@@ -35,22 +35,22 @@
   "blog": "m023",
   "contact": "m025"
  },
- "fontPair": "spectral-worksans",
+ "fontPair": "spacegrotesk-plex",
  "ground": "warm",
- "brandAccent": "#604830",
- "mode": "dark",
+ "brandAccent": "#159a8b",
+ "mode": "light",
  "shape": "soft",
- "cards": "outline",
+ "cards": "glass",
  "buttons": "pill",
- "heads": "italic",
+ "heads": "normal",
  "eyebrow": "line",
- "texture": "grain",
+ "texture": "none",
  "recipe": {
   "hero": "panorama",
-  "about": "panel",
+  "about": "quote",
   "services": "accordion",
-  "highlights": "icons",
-  "projects": "collage",
+  "highlights": "ribbon",
+  "projects": "grid",
   "stats": "cards",
   "process": "cards",
   "reviews": "carousel",
@@ -70,7 +70,7 @@
    "flip": "no",
    "ratio": "auto",
    "orn": "none",
-   "plane": "flat"
+   "align": "start"
   },
   "services": {
    "flip": "no",
@@ -79,21 +79,22 @@
    "align": "start"
   },
   "highlights": {
-   "orn": "grid"
+   "orn": "line",
+   "align": "center",
+   "plane": "flat"
   },
   "projects": {
    "ratio": "auto",
    "orn": "none",
-   "align": "start",
    "plane": "flat"
   },
   "stats": {
-   "orn": "line",
-   "align": "start",
+   "orn": "none",
+   "align": "center",
    "plane": "flat"
   },
   "process": {
-   "orn": "line",
+   "orn": "none",
    "align": "start",
    "plane": "flat"
   },
@@ -102,17 +103,17 @@
    "plane": "flat"
   },
   "logos": {
-   "orn": "grid",
-   "align": "start",
+   "orn": "none",
+   "align": "center",
    "plane": "flat"
   },
   "cta": {
    "orn": "none",
-   "align": "start"
+   "align": "center"
   },
   "pageHero": {
-   "ratio": "wide",
-   "orn": "line",
+   "ratio": "auto",
+   "orn": "none",
    "plane": "flat"
   },
   "footer": {
@@ -135,12 +136,12 @@
    }
   },
   "about": {
-   "variant": "panel",
+   "variant": "quote",
    "params": {
     "flip": "no",
     "ratio": "auto",
     "orn": "none",
-    "plane": "flat"
+    "align": "start"
    }
   },
   "services": {
@@ -153,43 +154,44 @@
    }
   },
   "highlights": {
-   "variant": "icons",
+   "variant": "ribbon",
    "params": {
-    "orn": "grid"
+    "orn": "line",
+    "align": "center",
+    "plane": "flat"
    }
   },
   "projects": {
-   "variant": "collage",
+   "variant": "grid",
    "params": {
     "ratio": "auto",
     "orn": "none",
-    "align": "start",
     "plane": "flat"
    }
   },
-  "stats": null,
-  "process": null,
-  "reviews": null,
-  "logos": {
+  "stats": {
    "variant": "cards",
    "params": {
-    "orn": "grid",
-    "align": "start",
+    "orn": "none",
+    "align": "center",
     "plane": "flat"
    }
   },
+  "process": null,
+  "reviews": null,
+  "logos": null,
   "cta": {
    "variant": "minimal",
    "params": {
     "orn": "none",
-    "align": "start"
+    "align": "center"
    }
   },
   "pageHero": {
    "variant": "centered",
    "params": {
-    "ratio": "wide",
-    "orn": "line",
+    "ratio": "auto",
+    "orn": "none",
     "plane": "flat"
    }
   },
@@ -201,12 +203,12 @@
    }
   },
   "motion": {
-   "variant": "crisp",
+   "variant": "cinematic",
    "params": {
     "reveal": "rise",
     "pace": "even"
    }
   }
  },
- "note": "The design combines a sophisticated dark mode with a soft, modern aesthetic, perfectly suiting Tanmaya Interiors' advanced and sophisticated design approach. (chosen by @cf/meta/llama-4-scout-17b-16e-instruct; brand colours #c0a890, #604830, #a87848, #337ab7, #1abc9c, #ff4c4c)"
+ "note": "The design uses a soft, glass‑card aesthetic with a calm teal accent and spacious light ground, highlighting Tanmaya’s premium, versatile interior expertise through modern typography and cinematic motion. (chosen by openai/gpt-oss-120b; brand colours #c0a890, #604830, #a87848, #337ab7, #1abc9c, #ff4c4c)"
 }

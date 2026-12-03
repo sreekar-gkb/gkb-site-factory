@@ -29,7 +29,7 @@
    "m038",
    "m039"
   ],
-  "notes": "Photos are generally sharp and of good quality, but some have text overlays or watermarks."
+  "notes": "Most photos are sharp and of good quality, but some have text overlays or low resolution."
  },
  "rounds": [
   {
@@ -39,7 +39,6 @@
     "highlights: Cannot read properties of undefined (reading 'map')",
     "stats: Cannot read properties of undefined (reading 'map')",
     "testimonials: Cannot read properties of undefined (reading 'map')",
-    "aboutPage: no block /about#4 (that page has 4 blocks)",
     "products: Cannot read properties of undefined (reading 'map')",
     "process: Cannot read properties of undefined (reading 'map')",
     "team: Cannot read properties of undefined (reading 'map')",
@@ -86,7 +85,7 @@
     "stats: Cannot read properties of undefined (reading 'map')",
     "testimonials: Cannot read properties of undefined (reading 'map')",
     "products: Cannot read properties of undefined (reading 'map')",
-    "process: [\"/\",0] is a list: add an item index",
+    "process: Cannot read properties of undefined (reading 'map')",
     "team: Cannot read properties of undefined (reading 'map')",
     "news: Cannot read properties of undefined (reading 'map')",
     "blog: Cannot read properties of undefined (reading 'map')"
@@ -99,43 +98,48 @@
    "round": 4,
    "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
    "problems": [
-    "stats: no block /services#45 (that page has 37 blocks)",
-    "aboutPage: unknown photo \"m133\"",
-    "process: [\"/services\",27] is a photo group, not text",
-    "news: unknown photo \"36\"",
-    "stats value \"25+\" does not appear in their text: remove it",
-    "stats value \"15+\" does not appear in their text: remove it"
+    "stats value \"1987\" does not appear in their text: remove it",
+    "stats value \"100+\" does not appear in their text: remove it",
+    "stats value \"4\" does not appear in their text: remove it",
+    "stats value \"13\" does not appear in their text: remove it"
    ],
-   "unused": null,
+   "unused": 8,
    "bigUnused": 0,
-   "dropped": []
+   "dropped": [
+    "testimonials: no reviews",
+    "products: no groups",
+    "blog: no posts",
+    "process: fewer than 2 steps",
+    "clients: no names or logos",
+    "team: no members",
+    "news: no items"
+   ]
   }
  ],
  "salvaged": {
-  "left": [
-   "stats",
-   "aboutPage",
-   "process",
-   "news"
-  ],
+  "left": [],
   "note": "no clean map after 4 rounds: the newest map was used without these optional sections"
  },
  "result": {
   "dropped": [
    "testimonials: no reviews",
    "products: no groups",
-   "blog: no posts"
+   "blog: no posts",
+   "process: fewer than 2 steps",
+   "clients: no names or logos",
+   "team: no members",
+   "news: no items"
   ],
-  "photos": "32/39",
+  "photos": "28/39",
   "sections": [
    "hero",
    "intro",
    "services",
    "highlights",
    "featured",
+   "stats",
+   "aboutPage",
    "servicePages",
-   "clients",
-   "team",
    "careers",
    "gallery",
    "video",
@@ -144,26 +148,21 @@
   "unused": 8,
   "pages": [
    "/ (home)",
-   "/about (page)",
-   "/services (services + more)",
+   "/about (about)",
+   "/services (service + more)",
    "/gallery (gallery + more)",
    "/carrier (careers)",
    "/mail (contact + more)",
    "/interiorsolutions (page)",
    "/ecomaterials-interior-design-hyderabad (page)",
    "/interior-design-hyderabad (page)",
-   "/residential-interior-design-hyderabad (service)",
+   "/residential-interior-design-hyderabad (page)",
    "/commercial-interior-design-hyderabad (service)",
    "/restaurant-interior-design-hyderabad (service)",
    "/industrial-interior-design-hyderabad (service)",
    "/estimates-interior-design-hyderabad (page)",
    "/landscape-interior-design-hyderabad (page)"
   ],
-  "pageNotes": [
-   "pages: \"about\" does not fit /about (ignored)",
-   "pages: /contact is not one of their pages (ignored)",
-   "clients: their site has no page for it, so it is shown on the home page",
-   "team: their site has no page for it, so it is shown on the home page"
-  ]
+  "pageNotes": []
  }
 }

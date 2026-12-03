@@ -1,0 +1,49 @@
+{
+ "passed": false,
+ "limit": {
+  "structure": 0.85,
+  "colour": 0.9
+ },
+ "compared": 5,
+ "closest": [
+  {
+   "site": "idesign-interiors-and-decors-concept",
+   "desktop": {
+    "structure": 0.877,
+    "colour": 0.914
+   },
+   "phone": {
+    "structure": 0.91,
+    "colour": 0.897
+   },
+   "tooAlike": true
+  },
+  {
+   "site": "nestova-interiors-concept",
+   "desktop": {
+    "structure": 0.884,
+    "colour": 0.873
+   },
+   "phone": {
+    "structure": 0.499,
+    "colour": 0.79
+   },
+   "tooAlike": false
+  },
+  {
+   "site": "home-swarga-concept",
+   "desktop": {
+    "structure": 0.842,
+    "colour": 0.7
+   },
+   "phone": {
+    "structure": 0.429,
+    "colour": 0.689
+   },
+   "tooAlike": false
+  }
+ ],
+ "alike": [
+  "idesign-interiors-and-decors-concept"
+ ]
+}

@@ -41,6 +41,26 @@
    "Call Now"
   ]
  },
+ "stats": {
+  "items": [
+   [
+    "1987",
+    "In business since"
+   ],
+   [
+    "100+",
+    "Clients and customers"
+   ],
+   [
+    "4",
+    "States served"
+   ],
+   [
+    "13",
+    "Interior and furnishing services"
+   ]
+  ]
+ },
  "intro": {
   "eyebrow": "About Us",
   "heading": [
@@ -104,6 +124,13 @@
      9
     ],
     "image": "m013"
+   },
+   {
+    "title": [
+     "/services",
+     10
+    ],
+    "image": "m014"
    }
   ]
  },
@@ -183,18 +210,38 @@
  ],
  "highlights": {
   "heading": [
-   "/interiorsolutions",
-   0
+   "/",
+   20
   ],
   "items": [
    {
     "title": [
-     "/interiorsolutions",
-     1
+     "/services",
+     14
     ],
     "text": [
-     "/interiorsolutions",
-     2
+     "/services",
+     15
+    ]
+   },
+   {
+    "title": [
+     "/services",
+     17
+    ],
+    "text": [
+     "/services",
+     18
+    ]
+   },
+   {
+    "title": [
+     "/services",
+     20
+    ],
+    "text": [
+     "/services",
+     21
     ]
    }
   ]
@@ -220,42 +267,45 @@
   "intro": "",
   "items": []
  },
+ "process": {
+  "heading": "",
+  "steps": []
+ },
  "clients": {
-  "heading": [
-   "/services",
-   33
-  ],
+  "heading": "",
   "names": [],
-  "logos": [
-   "m016",
-   "m017",
-   "m018",
-   "m019"
-  ]
+  "logos": []
  },
  "team": {
+  "heading": "",
+  "members": []
+ },
+ "news": {
+  "heading": "",
+  "items": []
+ },
+ "aboutPage": {
   "heading": [
-   "/carrier",
-   5
+   "/about",
+   0
   ],
-  "members": [
-   {
-    "name": [
-     "/carrier",
-     6
-    ],
-    "role": [
-     "/carrier",
-     7
-    ],
-    "paragraphs": [
-     [
-      "/carrier",
-      8
-     ]
-    ],
-    "image": "m014"
-   }
+  "intro": [
+   [
+    "/about",
+    1
+   ],
+   [
+    "/about",
+    2
+   ],
+   [
+    "/",
+    6
+   ]
+  ],
+  "sections": [],
+  "images": [
+   "m002"
   ]
  },
  "products": {
@@ -284,10 +334,7 @@
  "blog": {
   "posts": []
  },
- "video": {
-  "title": "Tanmaya Interiors",
-  "youtube": "9ZXfilXd1D0"
- },
+ "video": {},
  "contact": {
   "heading": [
    "/mail",
@@ -299,44 +346,7 @@
   ]
  },
  "labels": {
-  "gallery": "Portfolio",
-  "services": "Services",
-  "about": "About Us",
-  "contact": "Contact Us"
+  "gallery": "Portfolio"
  },
- "pages": {
-  "/about": "about",
-  "/services": "services",
-  "/gallery": "gallery",
-  "/contact": "contact",
-  "/carrier": "careers"
- },
- "footer": {
-  "about": [
-   "/",
-   5
-  ],
-  "services": [
-   [
-    "/services",
-    5
-   ],
-   [
-    "/services",
-    6
-   ],
-   [
-    "/services",
-    7
-   ],
-   [
-    "/services",
-    8
-   ],
-   [
-    "/services",
-    9
-   ]
-  ]
- }
+ "pages": {}
 }

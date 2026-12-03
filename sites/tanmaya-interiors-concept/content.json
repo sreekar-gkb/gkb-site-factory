@@ -66,15 +66,28 @@
     "title": "Eco Materials",
     "text": "",
     "image": "m013"
+   },
+   {
+    "title": "Interior Designs",
+    "text": "",
+    "image": "m014"
    }
   ]
  },
  "highlights": {
-  "heading": "Interior Solutions",
+  "heading": "Services We Do",
   "items": [
    {
-    "title": "Our consistent commitment to designing, developing and delivering premium quality, trendsetting Interiors and related products has made us synonymous with the highest quality, aesthetic appeal and reliability. We are justifiably proud of our trendsetting approach of Defining Spaces into Masterpieces, making each one of our projects, truly unique.",
-    "text": "With our experience in space planning and passion for creativity,we take pride in designing and planning environments that are ergonomic as well as welcoming to ensure that customers enjoy being in the space created. We create these spaces by applying decorating principals, analysis and integration of knowledge, whereby your needs and resources are met, in order to produce space which is attractive, and fulfill the project goals."
+    "title": "Space Planning",
+    "text": "01."
+   },
+   {
+    "title": "02.",
+    "text": "Modular Kitchen"
+   },
+   {
+    "title": "04.",
+    "text": "Modular Wardrobe & Storeage"
    }
   ]
  },
@@ -89,6 +102,38 @@
    "m030",
    "m032",
    "m034"
+  ]
+ },
+ "stats": {
+  "items": [
+   {
+    "value": "1987",
+    "label": "In business since"
+   },
+   {
+    "value": "100+",
+    "label": "Clients and customers"
+   },
+   {
+    "value": "4",
+    "label": "States served"
+   },
+   {
+    "value": "13",
+    "label": "Interior and furnishing services"
+   }
+  ]
+ },
+ "aboutPage": {
+  "heading": "About Us",
+  "intro": [
+   "Sanjay Reddy has tremendous experience in architecture and construction. This helped him develop special architectural designs with the support of advanced products, services and technology, in collaboration of ideas from a panel of engineers and contractors.",
+   "Sridhar possess an IT background and has vast knowledge in material management and designing. This quality generated an awesome combination with architecture and helped Tanmaya Interiors gain an extraordinary quality of unique, modern and fabulous designs for a quality interior.",
+   "Sanjay Reddy has tremendous experience in architecture and construction. This helped him develop special architectural designs with the support of advanced products, services and technology, in collaboration of ideas from a panel of engineers and contractors. Sridhar possess an IT background and has vast knowledge in material management and designing. This quality generated an awesome combination with architecture and helped Tanmaya Interiors gain an extraordinary quality of unique, modern and fabulous designs for a quality interior."
+  ],
+  "sections": [],
+  "images": [
+   "m002"
   ]
  },
  "servicePages": [
@@ -202,30 +247,6 @@
    ]
   }
  ],
- "clients": {
-  "heading": "Our Clients",
-  "intro": "",
-  "names": [],
-  "logos": [
-   "m016",
-   "m017",
-   "m018",
-   "m019"
-  ]
- },
- "team": {
-  "heading": "About Us",
-  "members": [
-   {
-    "name": "Links",
-    "role": "Services",
-    "paragraphs": [
-     "CONTACT US"
-    ],
-    "image": "m014"
-   }
-  ]
- },
  "careers": {
   "sections": [
    {
@@ -263,28 +284,18 @@
   ]
  },
  "video": {
-  "title": "Tanmaya Interiors",
-  "youtube": "9ZXfilXd1D0"
+  "title": ""
  },
  "contact": {
   "heading": "Contact Us",
   "intro": "How To Find Us"
  },
  "labels": {
-  "gallery": "Portfolio",
-  "services": "Services",
-  "about": "About Us",
-  "contact": "Contact Us"
+  "gallery": "Portfolio"
  },
  "footer": {
-  "about": "About Us",
-  "services": [
-   "Residential Design",
-   "Commercial Design",
-   "Restaurant Design",
-   "Industrial Design",
-   "Eco Materials"
-  ]
+  "about": "",
+  "services": []
  },
  "images": [
   {
@@ -383,35 +394,7 @@
    "src": "/media/m014.webp",
    "w": 620,
    "h": 420,
-   "alt": "Links, Services"
-  },
-  {
-   "id": "m016",
-   "src": "/media/m016.webp",
-   "w": 140,
-   "h": 80,
-   "alt": "Client logo 1"
-  },
-  {
-   "id": "m017",
-   "src": "/media/m017.webp",
-   "w": 245,
-   "h": 205,
-   "alt": "Client logo 2"
-  },
-  {
-   "id": "m018",
-   "src": "/media/m018.webp",
-   "w": 225,
-   "h": 225,
-   "alt": "Client logo 3"
-  },
-  {
-   "id": "m019",
-   "src": "/media/m019.webp",
-   "w": 351,
-   "h": 144,
-   "alt": "Client logo 4"
+   "alt": "Interior by Tanmaya Interiors, photo 14"
   },
   {
    "id": "m020",
@@ -523,14 +506,14 @@
    "path": "/about",
    "from": "/about",
    "label": "About",
-   "kind": "page",
-   "ref": "about"
+   "kind": "about"
   },
   {
    "path": "/services",
    "from": "/services",
    "label": "Services",
-   "kind": "services",
+   "kind": "service",
+   "ref": "residential-design",
    "more": "services-more"
   },
   {
@@ -577,9 +560,9 @@
   {
    "path": "/residential-interior-design-hyderabad",
    "from": "/residential-interior-design-hyderabad",
-   "label": "Residential Design",
-   "kind": "service",
-   "ref": "residential-design"
+   "label": "Tanmaya Interiors",
+   "kind": "page",
+   "ref": "residential-interior-design-hyderabad"
   },
   {
    "path": "/commercial-interior-design-hyderabad",
@@ -665,6 +648,11 @@
   },
   {
    "label": "Tanmaya Interiors",
+   "path": "/residential-interior-design-hyderabad",
+   "children": []
+  },
+  {
+   "label": "Tanmaya Interiors",
    "path": "/estimates-interior-design-hyderabad",
    "children": []
   },
@@ -675,23 +663,6 @@
   }
  ],
  "extraPages": [
-  {
-   "id": "about",
-   "title": "About",
-   "intro": [],
-   "sections": [
-    {
-     "heading": "About Us",
-     "paragraphs": [
-      "Sanjay Reddy has tremendous experience in architecture and construction. This helped him develop special architectural designs with the support of advanced products, services and technology, in collaboration of ideas from a panel of engineers and contractors.",
-      "Sridhar possess an IT background and has vast knowledge in material management and designing. This quality generated an awesome combination with architecture and helped Tanmaya Interiors gain an extraordinary quality of unique, modern and fabulous designs for a quality interior."
-     ],
-     "list": [],
-     "images": []
-    }
-   ],
-   "faq": []
-  },
   {
    "id": "services-more",
    "title": "Services",
@@ -714,7 +685,7 @@
      ]
     },
     {
-     "heading": "Maintenance",
+     "heading": "Our Clients",
      "paragraphs": [
       "Tanmaya Home recognizes the value of extraordinary service, thrives to maintain that, and shows professional concern for the quality of work performed.",
       "Their co-ordination, follow-ups and understanding the requirements were really good.",
@@ -851,6 +822,25 @@
       "We have great vision to create functional spaces within buildings and more emphasis on planning, functional design and the effective use of space. From selecting color pallets for wall to the type of furniture to the art and decorating pieces, our recommendations are personalized to you, taking into account your space planning. We have specialization in other areas which include amusement and museum design, event design, tablescape design, scenic design.",
       "We had a great range of styles from classic to modern to international concepts from more streamlined geometric forms and metallic color to art deco style influenced by all area of design opting instead to use more unusual material such as chrome, glass, stainless steel, shiny fabrics, mirror etc. The innovative combination of these materials created contrasts that are very popular and are regarded trendiest and our dedicated team with the help of its smart work create designs unique and with modernistic tinge and the use of Arab material on client demands further adds to the designing process.",
       "Bring your ideas to reality with the designs concept most suitable according to your personal space, because your home or working environment reflects your personality and taste."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "residential-interior-design-hyderabad",
+   "title": "Tanmaya Interiors",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Residential Design",
+     "paragraphs": [
+      "Residential designing or interiors of space in which people live, is one of the biggest arenas for designers. This includes houses, apartments and anywhere else where people reside. We have an integral team focused on creating interior spaces that make the building both functional and aesthetically appealing. Since you can create the greatest building but nobodys going to use it, if the inside is a mess.",
+      "Our designers primary focus in creating a livable space, as for a residential complex, it is very different from the interiors of a bank or a commercial centre. This means that residential designs need to be comfortable and usable. Our experts focus on the residential needs which tend to work on smaller group and more relaxed atmosphere and our designers ensure that the colors, lighting, furniture, appliances and general lay out meet these needs.",
+      "Our team is specialized in various areas of living the kitchen, the bedroom, and the dining, home offices. By understanding clients need and combining it with the architects plan, our designers envision a more open interior feel. They manage architectural features so as to ensure the appropriate balance of private versus public space. Our another specialization is the use of eco materials that provide less burden on the environment and thus helps In contributing towards green earth and also providing to you the healthy living interior environment.",
+      "We provide an interior choice that is wise for the future, ensuring your budget and using products and materials that enhances the beauty of a living space."
      ],
      "list": [],
      "images": []
