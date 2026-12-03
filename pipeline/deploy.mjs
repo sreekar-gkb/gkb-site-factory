@@ -1,8 +1,12 @@
 // Step 6 of the daily pipeline: publish the verified site to Cloudflare Pages, then check the live copy.
 // Runs only after verify.mjs passed. One Cloudflare Pages project per business: https://<project>.pages.dev
 // Needs CLOUDFLARE_API_TOKEN (permission: Account > Cloudflare Pages > Edit) and CLOUDFLARE_ACCOUNT_ID.
-// After deploying it re-checks the live URL (HTTP 200, noindex header, GKB strip) and runs Lighthouse mobile
-// on it, so the email compares the live concept with the live original, both measured over the internet.
+// Checked on the real host twice, all automatic:
+//   1. upload to a Cloudflare preview address and run the full check there (verify.mjs, VERIFY_URL): a failure
+//      stops here and production is unchanged;
+//   2. go live, then the full check on production: a failure rolls production back to the version that was live
+//      before. Either way the run fails and the next scheduled retry resumes it from this step.
+// Then Lighthouse mobile on the live URL, so the email compares the live concept with the live original.
 // Usage: node pipeline/deploy.mjs
 import fs from 'node:fs';
 import path from 'node:path';
@@ -30,15 +34,50 @@ const WRANGLER = ['--yes', 'wrangler@4'];
 try { await run('npx', [...WRANGLER, 'pages', 'project', 'create', T.project, '--production-branch', 'main', '--force']); console.log(`Created Pages project ${T.project}`); }
 catch (e) { if (!/already exists|8000002/i.test(e.message)) throw e; }
 
-// 2. Upload the built files (Cloudflare does not build anything, so no build minutes are used).
-const out = await run('npx', [...WRANGLER, 'pages', 'deploy', path.relative(process.cwd(), DIST), '--project-name', T.project, '--branch', 'main', '--commit-dirty=true']);
+// The full check (pipeline/verify.mjs) on a deployed copy, once more on a miss (the network, a cold edge cache).
+const checkDeployed = async (url, out) => {
+  for (let i = 1; i <= 2; i++) {
+    try { await run(process.execPath, ['pipeline/verify.mjs'], { env: { ...process.env, VERIFY_URL: url, VERIFY_OUT: out }, shell: false, timeout: 1200000 }); return { ok: true }; }
+    catch { if (i === 1) console.log(`Check of ${url} failed: once more in 30 s`); await new Promise(r => setTimeout(r, 30000)); }
+  }
+  const v = JSON.parse(fs.readFileSync(out, 'utf8'));
+  return { ok: false, failed: v.results.filter(r => !r.pass).map(r => `${r.check}${r.details ? `: ${String(r.details).slice(0, 200)}` : ''}`) };
+};
+const deployTo = branch => run('npx', [...WRANGLER, 'pages', 'deploy', path.relative(process.cwd(), DIST), '--project-name', T.project, '--branch', branch, '--commit-dirty=true']);
+const urlIn = out => (out.match(/https:\/\/[a-z0-9-]+\.[a-z0-9-]+\.pages\.dev/) || [])[0];
+const record = extra => fs.writeFileSync('out/build/deploy.json', JSON.stringify({ project: T.project, at: new Date().toISOString(), ...extra }, null, 1));
+
+// Cloudflare's API (deployments list and rollback); needs CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID.
+const CF = process.env.CLOUDFLARE_ACCOUNT_ID && process.env.CLOUDFLARE_API_TOKEN
+  ? async (p, method = 'GET') => { const r = await fetch(`https://api.cloudflare.com/client/v4/accounts/${process.env.CLOUDFLARE_ACCOUNT_ID}/pages/projects/${T.project}${p}`, { method, headers: { Authorization: `Bearer ${process.env.CLOUDFLARE_API_TOKEN}` } }); const j = await r.json(); if (!j.success) throw new Error(JSON.stringify(j.errors).slice(0, 300)); return j.result; }
+  : null;
+
+// 2. Preview first: the built files go to a preview address on Cloudflare (production untouched) and the full check
+//    runs there, on the real host (its headers, paths, redirects and file serving). Only a pass goes live.
+const pre = await deployTo('preview-check');
+const previewUrl = urlIn(pre);
+if (!previewUrl) { console.error(`No preview address in the upload output:\n${pre.slice(-600)}`); process.exit(1); }
+console.log(`\n=== Check of the Cloudflare preview: ${previewUrl}`);
+const preCheck = await checkDeployed(previewUrl, 'out/build/verify-preview.json');
+if (!preCheck.ok) {
+  record({ stage: 'preview', preview: previewUrl, failed: preCheck.failed });
+  console.error(`The preview on Cloudflare failed the check; production is unchanged:\n- ${preCheck.failed.join('\n- ')}`);
+  process.exit(1);
+}
+console.log('Preview passed every check: going live');
+
+// The production deployment live now, to roll back to if the new one fails its check.
+const before = CF ? await CF('/deployments?env=production').then(d => d?.[0]?.id).catch(e => { console.log(`Could not read the current deployment (${e.message}): no rollback possible`); return null; }) : null;
+
+// 3. Production (Cloudflare does not build anything, so no build minutes are used).
+const out = await deployTo('main');
 const preview = (out.match(/https:\/\/[a-z0-9-]+\.[a-z0-9-]+\.pages\.dev/) || [])[0];
 // The production address is the deployment address without its first label (Cloudflare adds a suffix
 // to the project's subdomain when <project>.pages.dev is already taken by someone else).
 const live = preview ? 'https://' + new URL(preview).hostname.split('.').slice(1).join('.') : `https://${T.project}.pages.dev`;
 console.log(`Deployed: ${live}${preview ? ` (this deployment: ${preview})` : ''}`);
 
-// 3. Live checks (the production alias can take a few seconds to switch).
+// 4. Live checks (the production alias can take a few seconds to switch).
 let ok = false, why = '';
 for (let i = 0; i < 12 && !ok; i++) {
   await new Promise(r => setTimeout(r, 5000));
@@ -49,9 +88,22 @@ for (let i = 0; i < 12 && !ok; i++) {
     why = `HTTP ${r.status}, x-robots-tag "${r.headers.get('x-robots-tag')}", strip ${html.includes('Unofficial redesign concept by GKB Labs')}`;
   } catch (e) { why = e.message; }
 }
-if (!ok) { console.error(`Live check failed: ${why}`); process.exit(1); }
+// The full check again, on production. A failure rolls production back to what was live before (when there was a
+// site before); the run is recorded as failed and the next scheduled retry resumes it from the deploy step.
+const liveCheck = ok ? await checkDeployed(live, 'out/build/verify-live.json') : { ok: false, failed: [`live address: ${why}`] };
+if (!liveCheck.ok) {
+  let rolled = 'no earlier version to roll back to';
+  if (before && CF) {
+    try { await CF(`/deployments/${before}/rollback`, 'POST'); rolled = `rolled back to deployment ${before}`; }
+    catch (e) { rolled = `rollback failed: ${e.message}`; }
+  }
+  record({ stage: 'production', live, preview, failed: liveCheck.failed, rollback: rolled });
+  console.error(`Production failed the check after going live (${rolled}):\n- ${liveCheck.failed.join('\n- ')}`);
+  process.exit(1);
+}
+console.log('Production passed every check');
 
-// 4. Lighthouse mobile on the live URL (replaces the local numbers in verify.json).
+// 5. Lighthouse mobile on the live URL (replaces the local numbers in verify.json).
 try {
   const outFile = 'out/build/lighthouse-live.json';
   await run(process.execPath, [require.resolve('lighthouse/cli/index.js'), live + '/', '--quiet', '--output=json', `--output-path=${outFile}`,
@@ -65,4 +117,4 @@ try {
   console.log('Lighthouse (live):', JSON.stringify(verify.lighthouse));
 } catch (e) { console.log(`Lighthouse on the live URL did not run (${e.message.slice(0, 200)}); the email uses the local numbers.`); }
 
-fs.writeFileSync('out/build/deploy.json', JSON.stringify({ project: T.project, live, preview, at: new Date().toISOString() }, null, 1));
+record({ live, preview, checked: { preview: previewUrl, production: live } });

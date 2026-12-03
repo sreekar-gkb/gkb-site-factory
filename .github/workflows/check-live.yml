@@ -1,0 +1,83 @@
+name: Check live sites
+# Every day, every live concept site on Cloudflare Pages gets the full check on its live address (pipeline/verify.mjs
+# with VERIFY_URL: pages, photos, text, links, headers, GKB elements, layout at every width, accessibility, chat,
+# navigation, console errors). A failing site is rebuilt automatically (Restyle a live site, "rebuild", which deploys
+# only when every check passes on the preview and on production) and gets an Issue; if it still fails the next day
+# the Issue is marked needs-person instead of rebuilding again (pipeline/live-repair.mjs). A pass closes the Issue.
+on:
+  schedule:
+    - cron: '0 3 * * *'   # 08:30 IST, after the day's run
+  workflow_dispatch:
+    inputs:
+      project:
+        description: 'One project (empty = every live site)'
+        default: ''
+permissions:
+  contents: read
+  issues: write
+  actions: write   # starts the rebuild (restyle-site.yml)
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs:
+      projects: ${{ steps.l.outputs.projects }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: registry/kit-sites.json
+          sparse-checkout-cone-mode: false
+      - id: l
+        env:
+          ONE: ${{ inputs.project }}
+        run: |
+          echo "projects=$(node -e "const r=require('./registry/kit-sites.json').filter(x=>/\.pages\.dev/.test(x.url||'')&&(!process.env.ONE||x.project===process.env.ONE));console.log(JSON.stringify(r.map(x=>x.project)))")" >> "$GITHUB_OUTPUT"
+  check:
+    needs: list
+    if: needs.list.outputs.projects != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        project: ${{ fromJson(needs.list.outputs.projects) }}
+    env:
+      PROJECT: ${{ matrix.project }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Its records and kept harvest
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p out/build
+          cp "sites/$PROJECT/target.json" out/build/
+          if gh release download harvests -p "$PROJECT.tar.gz" -D /tmp/h; then tar -xzf "/tmp/h/$PROJECT.tar.gz" -C out/build; else echo "No kept harvest for $PROJECT"; fi
+          # Sites built before content.json was kept: their content again from the kept harvest and map.
+          if [ -f "sites/$PROJECT/content.json" ]; then cp "sites/$PROJECT/content.json" out/build/
+          elif [ -f out/build/site/site.json ] && [ -f "sites/$PROJECT/map.json" ]; then node pipeline/map-apply.mjs "sites/$PROJECT/map.json"; fi
+          echo "LIVE_URL=$(node -e "console.log(require('./registry/kit-sites.json').find(x=>x.project===process.env.PROJECT).url)")" >> "$GITHUB_ENV"
+      - name: Full check of the live site
+        # One more try on a miss (the network, a cold edge cache) before it counts.
+        run: |
+          VERIFY_URL="$LIVE_URL" VERIFY_OUT=out/build/verify-live.json node pipeline/verify.mjs \
+            || { sleep 60; VERIFY_URL="$LIVE_URL" VERIFY_OUT=out/build/verify-live.json node pipeline/verify.mjs; } || true
+      - name: Repair automatically, or ask a person
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node pipeline/live-repair.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: live-check-${{ matrix.project }}-${{ github.run_number }}
+          path: |
+            out/build/verify-live.json
+            out/build/shots/
+          retention-days: 14
+          if-no-files-found: ignore

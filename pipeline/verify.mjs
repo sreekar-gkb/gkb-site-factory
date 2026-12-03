@@ -6,6 +6,12 @@
 //   home page weight and LCP · llms.txt and structured data · every page of their site has a page here (and no others).
 // Writes out/build/verify.json and screenshots in out/build/shots/. Exit 0 only if every check passes.
 // Usage: node pipeline/verify.mjs
+//   VERIFY_URL=https://...  check that deployed copy instead of a local server (Cloudflare preview before going
+//                           live, production after, the daily live check). Same checks except the timed ones
+//                           (LCP on a throttled phone, smooth scrolling, Lighthouse): over the internet they measure
+//                           the runner's network, and deploy.mjs measures the live URL with Lighthouse anyway.
+//                           Pages come from content.json's page list.
+//   VERIFY_OUT=file         write the result there instead of out/build/verify.json
 import fs from 'node:fs';
 import path from 'node:path';
 import http from 'node:http';
@@ -46,7 +52,9 @@ const server = http.createServer((req, res) => {
   fs.createReadStream(f).pipe(res);
 });
 await new Promise(r => server.listen(0, r));
-const BASE = `http://127.0.0.1:${server.address().port}`;
+const REMOTE = (process.env.VERIFY_URL || '').replace(/\/+$/, '');
+const BASE = REMOTE || `http://127.0.0.1:${server.address().port}`;
+if (REMOTE) console.log(`Checking the deployed copy at ${REMOTE}`);
 
 // ---------- checks ----------
 const results = [];
@@ -56,10 +64,12 @@ const norm = s => (s || '').toLowerCase().replace(/[‘’“”"'`]/g, '').repl
 // Every page the site builds (every dist/**/index.html), except the 404 page and redirect stubs of pages
 // the business does not have.
 const walk = d => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(path.join(d, e.name)) : e.name === 'index.html' ? [path.join(d, e.name)] : []);
-const paths = walk(DIST)
+// A deployed copy is checked against its own records (content.json), never against whatever build is on disk.
+const paths = (!process.env.VERIFY_URL && fs.existsSync(DIST) ? walk(DIST)
   .filter(f => !fs.readFileSync(f, 'utf8').includes('http-equiv="refresh"'))
   .map(f => '/' + path.relative(DIST, path.dirname(f)).split(path.sep).join('/'))
   .map(p => p === '/' || p === '/.' ? '/' : p.replace(/\/$/, '')).filter(p => p !== '/404')
+  : (site.pages || []).map(p => p.path))
   .sort((a, b) => (a === '/' ? -1 : b === '/' ? 1 : a.localeCompare(b)));
 const browser = await chromium.launch({ headless: true, args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
 const errors = [];
@@ -150,7 +160,11 @@ add(`all ${texts.length} text blocks and contact facts present`, !missingText.le
 }
 
 const exists = l => { const f = path.join(DIST, l); return fs.existsSync(f) || fs.existsSync(path.join(f, 'index.html')) || fs.existsSync(f + '.html'); };
-const badLinks = [...links].filter(l => !exists(l));
+// A deployed copy: each link is asked of the server (HEAD, 8 at a time).
+const remoteOk = async l => { for (const method of ['HEAD', 'GET']) { const r = await fetch(BASE + l, { method, redirect: 'follow', signal: AbortSignal.timeout(20000) }).catch(() => null); if (r?.ok) return true; if (r && r.status !== 405) return false; } return false; };
+const badLinks = [];
+if (REMOTE) { const all = [...links]; for (let i = 0; i < all.length; i += 8) { const ok = await Promise.all(all.slice(i, i + 8).map(remoteOk)); all.slice(i, i + 8).forEach((l, k) => { if (!ok[k]) badLinks.push(l); }); } }
+else badLinks.push(...[...links].filter(l => !exists(l)));
 add('no broken internal links', !badLinks.length, badLinks.join(', '));
 
 // Sideways scrolling: every page at phone and desktop widths, home at the rest.
@@ -269,14 +283,17 @@ add('accessibility: no serious/critical axe issues', !axeIssues.length, axeIssue
 await page.goto(BASE + '/', { waitUntil: 'load' });
 const before = errors.length;
 const target = (await page.locator('header nav a[href^="/"]').evaluateAll(as => as.map(a => a.getAttribute('href')))).find(h => h !== '/' && paths.includes(h.replace(/\/$/, '')));
-let transOk = false;
-if (target) {
-  await page.locator(`header nav a[href="${target}"]`).first().click();
+let transOk = false, transWhy = '';
+if (target) try {
+  // The bar may show the menu button instead of the links (a menu too long for one row): then through that menu.
+  const inBar = page.locator(`header nav a[href="${target}"]`).first();
+  if (await inBar.isVisible()) await inBar.click({ timeout: 10000 });
+  else { await page.locator('[data-menu-toggle]').first().click({ timeout: 10000 }); await page.locator(`[data-menu] a[href="${target}"]`).first().click({ timeout: 10000 }); }
   await page.waitForURL(u => new URL(u).pathname.replace(/\/$/, '') === target.replace(/\/$/, ''), { timeout: 10000 }).catch(() => {});
   await page.waitForTimeout(1200);
   transOk = new URL(page.url()).pathname.replace(/\/$/, '') === target.replace(/\/$/, '') && (await page.locator('h1').count()) > 0 && errors.length === before;
-}
-add('page transition (nav click) works', transOk, transOk ? `ok (${target})` : `url ${page.url()}, wanted ${target}`);
+} catch (e) { transWhy = `could not click it: ${String(e.message).split('\n')[0].slice(0, 120)}`; }
+add('page transition (nav click) works', transOk, transOk ? `ok (${target})` : transWhy || `url ${page.url()}, wanted ${target}`);
 
 // Navigation reads well (Rainbow went live with "wpr-mega-menu-item-14", "use-of-equipment.jpg (1024×683)", two
 // "Home" and two "Projects" links, and labels wrapping onto three lines): at every desktop width the bar shows,
@@ -349,7 +366,7 @@ if (!(lcp > 0 && lcp < 2500)) {
   await perfPage.goto(BASE + '/?again', { waitUntil: 'load' }); await perfPage.waitForTimeout(3000);
   const again = await readLcp(); if (again > 0 && (lcp === 0 || again < lcp)) lcp = again;
 }
-add('home: LCP under 2.5 s on a throttled phone', lcp > 0 && lcp < 2500, `LCP ${(lcp / 1000).toFixed(2)} s, ${(bytes / 1024).toFixed(0)} KB loaded before scrolling (${(js / 1024).toFixed(0)} KB JS)`);
+if (!REMOTE) add('home: LCP under 2.5 s on a throttled phone', lcp > 0 && lcp < 2500, `LCP ${(lcp / 1000).toFixed(2)} s, ${(bytes / 1024).toFixed(0)} KB loaded before scrolling (${(js / 1024).toFixed(0)} KB JS)`);
 
 const llms = await (await fetch(BASE + '/llms.txt')).text().catch(() => '');
 add('llms.txt describes the business', llms.includes(site.business.name) && llms.includes('unofficial redesign concept'), `${llms.length} chars`);
@@ -359,7 +376,7 @@ const chromePath = chromium.executablePath();
 await browser.close();
 
 // Smoothness (after the main browser has closed, so nothing else is animating): scroll the home page with the mouse wheel on desktop and time every frame.
-{
+if (!REMOTE) {
   // Own browser with default (GPU-style) compositing: the main one runs software WebGL (swiftshader) for the 3D
   // check, which makes every composited frame slow and would make this measurement meaningless.
   const sb = await chromium.launch({ headless: true });
@@ -378,7 +395,7 @@ await browser.close();
 // Lighthouse (mobile, same tool and settings as the audit of their current site), so the email can compare
 // like with like. SEO is not scored: concept sites are noindex on purpose.
 let lighthouse = null;
-try {
+if (!REMOTE) try {
   // Async on purpose: the local server runs in this process and must keep answering while Lighthouse loads pages.
   const { execFile } = await import('node:child_process');
   const run = (...a) => new Promise((ok, bad) => execFile(...a, (e, so, se) => e ? bad(new Error(`${e.message}
@@ -403,6 +420,6 @@ ${se}`.slice(0, 600))) : ok(so)));
 } catch (e) { add('Lighthouse mobile ran', false, String(e.message || e).slice(0, 300)); }
 server.close();
 const passed = results.every(r => r.pass);
-fs.writeFileSync('out/build/verify.json', JSON.stringify({ passed, at: new Date().toISOString(), lighthouse, results }, null, 1));
+fs.writeFileSync(process.env.VERIFY_OUT || 'out/build/verify.json', JSON.stringify({ passed, at: new Date().toISOString(), url: REMOTE || undefined, lighthouse, results }, null, 1));
 console.log(passed ? '\nALL CHECKS PASSED' : `\n${results.filter(r => !r.pass).length} CHECK(S) FAILED`);
 process.exit(passed ? 0 : 1);
