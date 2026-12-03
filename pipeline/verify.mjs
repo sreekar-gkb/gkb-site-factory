@@ -366,7 +366,8 @@ add('page transition (nav click) works', transOk, transOk ? `ok (${target})` : t
       const open = await mp.evaluate(async () => {
         const m = document.querySelector('[data-menu]'); const links = m ? [...m.querySelectorAll('a[href^="/"]')] : [];
         const bar = document.querySelector('[data-nav-bar]')?.getBoundingClientRect().bottom || 0;
-        const hit = a => { const r = a.getBoundingClientRect(); const el = document.elementFromPoint(r.left + Math.min(r.width / 2, 20), r.top + r.height / 2); return r.top >= bar - 1 && r.bottom <= innerHeight + 1 && (el === a || a.contains(el)); };
+        // The first line box of the link: a link wrapping onto two lines has a gap between its lines.
+        const hit = a => { const r = a.getClientRects()[0] || a.getBoundingClientRect(); const el = document.elementFromPoint(r.left + Math.min(r.width / 2, 20), r.top + r.height / 2); return r.top >= bar - 1 && r.bottom <= innerHeight + 1 && (el === a || a.contains(el)); };
         if (!m?.hasAttribute('data-open') || !links.length) return { open: false };
         m.scrollTop = 0; await new Promise(r => setTimeout(r, 100));
         const first = hit(links[0]);

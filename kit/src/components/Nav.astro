@@ -73,7 +73,8 @@ const mobileLinks = navLinks.flatMap(l => l.children ? [...(l.children.some(c =>
   .mmenu[data-open] { display: flex; }
   .mmenu ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
   .mmenu li { animation: gkbRise .5s calc(var(--i) * 45ms) both; }
-  .mmenu a:not(.btn) { font: 500 clamp(2rem, 9vw, 2.8rem)/1.3 var(--font-display); text-decoration: none; }
+  /* Full-width rows: a long page name wraps inside one tap target (as an inline link its two lines left a dead gap). */
+  .mmenu a:not(.btn) { display: block; font: 500 clamp(2rem, 9vw, 2.8rem)/1.3 var(--font-display); text-decoration: none; }
   /* A long menu (more than 7 links): smaller type, so long page names fit a phone. */
   .mmenu--long a:not(.btn) { font-size: clamp(1.3rem, 5.6vw, 1.75rem); line-height: 1.35; }
   .mmenu--long ul { gap: 10px; }
