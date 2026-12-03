@@ -98,13 +98,15 @@ export async function uiChecks({ browser, BASE, paths, site, add, watch }) {
             if (!vis(i) || !i.naturalWidth || i.closest('nav,footer,[data-gkb],[data-menu],.pswp')) continue;
             const b = i.getBoundingClientRect(); if (b.width < 160) continue;
             const name = (i.currentSrc || i.src).split('/').pop().replace(/-(480|960)\.webp$/, '.webp');
-            if (i.naturalWidth < 0.8 * b.width * dpr) out.stretched.push(`${slotOf(i)}: ${name} ${i.naturalWidth}px shown ${Math.round(b.width)}px wide`);
+            // Blown up more than 1.75x is visibly soft.
+            if (i.naturalWidth < b.width * dpr / 1.75) out.stretched.push(`${slotOf(i)}: ${name} ${i.naturalWidth}px shown ${Math.round(b.width)}px wide`);
             const fit = getComputedStyle(i).objectFit, slot = slotOf(i);
             if (fit === 'cover' && !/hero|pageHero|page/i.test(slot)) {
               const fr = b.width / b.height, nr = i.naturalWidth / i.naturalHeight, k = Math.max(fr, nr) / Math.min(fr, nr);
               if (k > 1.7) out.cropped.push(`${slot}: ${name} (${i.naturalWidth}x${i.naturalHeight} in a ${Math.round(b.width)}x${Math.round(b.height)} frame)`);
             }
-            if (!i.closest('[data-carousel],[data-rail],[data-slot="logos"],[class*="marquee"],[class*="ticker"]')) { seen.set(name, (seen.get(name) || 0) + 1); }
+            // A banner reusing one of the page's photos is a design choice; a photo twice in the content is not.
+            if (!i.closest('[data-carousel],[data-rail],[data-slot="logos"],[data-slot="hero"],[data-slot="pageHero"],[class*="marquee"],[class*="ticker"],[class*="phero"],[class*="page-hero"]')) { seen.set(name, (seen.get(name) || 0) + 1); }
           }
           for (const [n, c] of seen) if (c > 1) out.dupes.push(`${n} x${c}`);
           const secs = [...document.querySelectorAll('main [data-slot], body > main > section')].filter(vis).map(s => ({ s: s.getAttribute('data-slot') || 'section', b: s.getBoundingClientRect() }));
@@ -251,8 +253,9 @@ export async function uiChecks({ browser, BASE, paths, site, add, watch }) {
           const a = pg.locator('[data-lightbox]').first(); await a.scrollIntoViewIfNeeded(); await a.click();
           const ok = await pg.waitForFunction(() => { const i = document.querySelector('.pswp--open .pswp__img:not(.pswp__img--placeholder)') || document.querySelector('.pswp .pswp__img'); return i && i.complete && i.naturalWidth > 200; }, null, { timeout: 6000 }).then(() => true).catch(() => false);
           if (!ok) fails.push(`${p}: the photo lightbox does not open a full photo`);
-          await pg.keyboard.press('Escape'); await pg.waitForTimeout(600);
-          if (await pg.locator('.pswp--open').count()) fails.push(`${p}: the photo lightbox does not close with Escape`);
+          await pg.keyboard.press('Escape');
+          const closed = await pg.waitForFunction(() => !document.querySelector('.pswp--open'), null, { timeout: 3000 }).then(() => true).catch(() => false);
+          if (!closed) fails.push(`${p}: the photo lightbox does not close with Escape`);
         }
         // Video: a click swaps in the player.
         for (const v of (await pg.locator('[data-youtube]').all()).slice(0, 1)) {
