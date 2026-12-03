@@ -137,6 +137,13 @@ for (let n = 1; n <= MAX_BUSINESSES && !stopAll; n++) {
     step('Build the site', 'node', ['pipeline/build.mjs'], { timeoutMin: 20 });
     // A check can trip on timing on a busy runner: one more full pass before it counts (no model calls, ~4 min).
     let verified = skip('verify') ? read('out/build/verify.json', {}).passed === true : retry('Verify (16 checks)', 'node', ['pipeline/verify.mjs'], { timeoutMin: 30, allowFail: true });
+    // Automatic fixes (pipeline/fix.mjs): a failed design check is fixed in code (lighter hero, calmer motion...),
+    // rebuilt and verified again, at most twice. Content checks are not changed here: they stay failed.
+    for (let round = 1; !verified && round <= 2; round++) {
+      if (!step(`Automatic fix ${round}`, 'node', ['pipeline/fix.mjs'], { timeoutMin: 2, allowFail: true })) break;
+      step(`Build the site (fix ${round})`, 'node', ['pipeline/build.mjs'], { timeoutMin: 20 });
+      verified = retry(`Verify after fix ${round}`, 'node', ['pipeline/verify.mjs'], { timeoutMin: 30, allowFail: true });
+    }
     // Looks different: the finished home page is compared with every earlier site's look (pipeline/looks.mjs, no
     // model calls). Too alike: the design is moved away from those sites once (spec-ai LOOKS_AVOID), rebuilt, re-checked.
     if (verified && !step('Looks different from earlier sites', 'node', ['pipeline/looks.mjs', 'check'], { timeoutMin: 5, allowFail: true })) {
@@ -199,6 +206,8 @@ const lowSlots = Object.entries(sai?.capacity || {}).filter(([, v]) => v.unusedL
 if (lowSlots.length) lines.push(`\n**WARNING: the kit is running out of layouts:** ${lowSlots.map(([k, v]) => `${k} has ${v.unusedLayouts} unused layouts left (${v.unusedVariants} unused variants)`).join('; ')}. Add variants or parameters for these slots (kit/LIBRARY.md).`);
 if (sai?.warnings?.length) lines.push(`\n**Design warnings:** ${sai.warnings.join('; ')}`);
 if (spec) lines.push(`\n### Design\nAccent ${spec.palette.accent} on ${spec.ground} ground, ${spec.fonts.display} + ${spec.fonts.body}, ${spec.mode || ''} mode, hero ${spec.recipe?.hero || spec.home || ''}. ${spec.note || ''}`);
+const fixes = read('out/build/fixes.json');
+if (fixes?.length) lines.push(`\n### Automatic fixes\n${fixes.map((f, i) => `- Round ${i + 1}: failed ${f.failed.join(', ') || '-'}; changed ${f.changed.join('; ') || 'nothing'}${f.notFixable.length ? `; not a design problem: ${f.notFixable.join(', ')}` : ''}`).join('\n')}`);
 if (cai?.result) lines.push(`\n### Content\n${cai.result.photos} photos used; sections: ${cai.result.sections.join(', ')}; photo roles by ${cai.photos?.source}; map rounds: ${cai.rounds.length}${cai.result.dropped?.length ? `\nDropped as empty: ${cai.result.dropped.join('; ')}` : ''}`);
 if (usage) lines.push(`\n### Models\n${usage.requests} requests: ${Object.entries(usage.by_model || {}).map(([m, n]) => `${m} x${n}`).join(', ')}${usage.rate_limited ? `; rate-limited ${usage.rate_limited}x` : ''}`);
 if (fs.existsSync('out/build/email.md')) lines.push('\n### Email draft (NOT sent: approve and send it yourself)\n' + fs.readFileSync('out/build/email.md', 'utf8'));
