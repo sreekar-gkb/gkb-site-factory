@@ -292,6 +292,19 @@ export function applyMap(H, T, M0) {
 // ---------- pages: one concept page per page of their site ----------
 /** Error pages of their site (404, 500, "Server Error in '/'") get no concept page. */
 export const isErrorPage = p => /^\/(404|500|505)(-\d+)?$/.test(p.path) || /^(404|500|505)\b|server error|page not found|^not found$/i.test(p.title || '');
+/** CMS by-products the harvest can reach that are not pages of their site: WordPress attachment and media pages
+ *  ("use-of-equipment.jpg (1024×683)", /wp-content/uploads/...), tag/category/author archives, feeds, and the
+ *  internal posts of menu and page-builder plugins ("wpr-mega-menu-item-14"). They get no concept page and no menu
+ *  entry (Rainbow's menu showed all of these). */
+export const isJunkPage = p => {
+  const path = String(p.path || '').toLowerCase(), title = String(p.title || p.label || '').trim();
+  return /\/(wp-content|wp-json|wp-admin|attachment|attachment-category|media-category|tag|tags|category|author|feed|comments|product-tag)(\/|$)/.test(path)
+    || /mega-?menu|elementor|\.(jpe?g|png|webp|gif|svg|pdf)(\/|$)|-(jpe?g|png|webp|gif|pdf)$/.test(path)
+    || /\.(jpe?g|png|webp|gif|svg|pdf)\b|\(\s*\d+\s*[×x]\s*\d+\s*\)|^wpr-|mega-?menu/i.test(title)
+    || /^[a-z0-9]+(-[a-z0-9]+){2,}$/.test(title); // a slug, not a title ("wpr-mega-menu-item-14")
+};
+/** Pages of their site that get a concept page. */
+export const isTheirPage = p => !isErrorPage(p) && !isJunkPage(p);
 /** The concept site's path for a harvested path: the same, minus CMS folders (/default/pages/contact -> /contact),
  *  never one of the kit's own files. */
 export function conceptPath(path, taken = new Set()) {
@@ -327,7 +340,7 @@ const best = (counts, skip) => [...counts.entries()].filter(([p]) => p !== '/' &
  *  C = applyMap's helpers (tx, ok, title, split, fix, touched, used, decorative, slugify). */
 function planPages(H, M, site, C) {
   const notes = [];
-  const live = H.pages.filter(p => !isErrorPage(p));
+  const live = H.pages.filter(isTheirPage);
   const plan = new Map(); // harvested path -> { kind, ref }
   const kindTaken = new Set();
   const norm = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
@@ -475,7 +488,13 @@ function planPages(H, M, site, C) {
     const own = kind === 'service' ? site.servicePages.find(s => s.slug === ref)?.title : kind === 'gallery' && ref && !ref.includes(',') ? site.gallery.groups[+ref]?.title : '';
     // The harvest's label is their menu word, or else their page title cut short: only the menu word counts here.
     const navWord = p.label && !String(p.title || '').startsWith(p.label) ? p.label : '';
-    const label = nice(menuLabel.get(p.path) || navWord || own || site.labels?.[kind] || (/^page \d+$/i.test(p.title) ? '' : p.title) || kindLabel[kind] || route.slice(1).replace(/-/g, ' ')) || 'Page';
+    let label = nice(menuLabel.get(p.path) || navWord || own || site.labels?.[kind] || (/^page \d+$/i.test(p.title) ? '' : p.title) || kindLabel[kind] || route.slice(1).replace(/-/g, ' ')) || 'Page';
+    // A page whose only name is the business's own (Tanmaya: nine landing pages all titled "Tanmaya Interiors") is
+    // named after its path ("Residential Interior Design Hyderabad"), unless the path is no name either (/page-21).
+    if (p.path !== '/' && site.business?.name && norm(label) === norm(site.business.name)) {
+      const fromPath = route.split('/').filter(Boolean).pop()?.replace(/[-_]+/g, ' ').trim() || '';
+      if (fromPath && !/^page \d+$/i.test(fromPath) && /[a-z]{3}/i.test(fromPath)) label = nice(fromPath.toLowerCase().replace(/\b[a-z]/g, c => c.toUpperCase()));
+    }
     const entry = { path: route, from: p.path, label, kind, ...(ref ? { ref } : {}) };
     if (kind === 'page') {
       const x = build(p, false) || { intro: [], sections: [{ heading: nice(p.title) || label, paragraphs: [], list: [], images: [] }], faq: [] };
@@ -504,6 +523,8 @@ function planPages(H, M, site, C) {
   }).filter(m => m.label && (m.path || m.children.length));
   if (menu.length) {
     const listed = () => new Set(menu.flatMap(m => [m.path, ...m.children.map(c => c.path)]).filter(Boolean));
+    const labels = () => new Set([...menu.flatMap(m => [m.label, ...m.children.map(c => c.label)]), site.business?.name, 'Home'].filter(Boolean).map(norm));
+    const extra = [];
     let at = 0;
     for (const p of pages) {
       const i = menu.findIndex(m => m.path === p.path || m.children.some(c => c.path === p.path));
@@ -512,9 +533,50 @@ function planPages(H, M, site, C) {
       // Their menu stays theirs: a service or gallery page it does not list is reached from its parent page (cards,
       // group titles); any other page it misses (a harvest that could not read a link) is added where it sits.
       if (p.kind === 'service' || (p.kind === 'gallery' && p.ref)) continue;
-      menu.splice(at, 0, { label: p.label, path: p.path, children: [] }); at++;
+      // A second copy of a page their menu already has ("/page-22" titled Home, "/projects-2" titled Projects) or a
+      // page named after the business is not a menu entry: two "Home" links read as a bug. The page itself stays.
+      if (labels().has(norm(p.label)) || extra.some(x => norm(x.entry.label) === norm(p.label))) { notes.push(`menu: ${p.from} ("${p.label}") repeats a menu entry: left out of the menu`); continue; }
+      extra.push({ at, entry: { label: p.label, path: p.path, children: [] } });
     }
+    // At most 7 top-level entries fit one row next to the logo and the call button: pages beyond that go under
+    // "More" instead of squeezing the bar until the labels wrap.
+    const MAX_TOP = 7;
+    if (menu.length + extra.length <= MAX_TOP) [...extra].reverse().forEach(x => menu.splice(x.at, 0, x.entry));
+    else if (extra.length) menu.push({ label: 'More', path: null, children: extra.map(x => ({ label: x.entry.label, path: x.entry.path })) });
+    // Their "Home" can point at a copy of the home page (Rainbow: /page-22): Home is the home page.
+    for (const m of menu) if (/^home$/i.test(m.label) && !m.children.length) m.path = '/';
     if (!menu.some(m => m.path === '/')) menu.unshift({ label: 'Home', path: '/', children: [] });
+    // One entry per label: a second "Home" or "Projects" reads as a bug.
+    const seenLabel = new Set();
+    for (let i = 0; i < menu.length; i++) {
+      const k = norm(menu[i].label);
+      if (seenLabel.has(k) && !menu[i].children.length) { notes.push(`menu: a second "${menu[i].label}" entry left out`); menu.splice(i--, 1); } else seenLabel.add(k);
+    }
+  }
+  // Service names: a model can point service titles at their description sentences (Rainbow's footer and service
+  // cards showed "Reliable and efficient plumbing services to ensure ..." as a service name). When titles are
+  // sentences and their menu lists the services by name, the names come from their menu and each sentence becomes
+  // the text of the service it names (matched by word stem).
+  const svc = site.services?.items, long = s => String(s.title || '').split(/\s+/).length > 8;
+  const kids = menu.find(m => m.children.length >= 3 && /service|what we do/i.test(m.label))?.children;
+  if (svc?.some(long) && kids) {
+    const sentences = svc.filter(long), used = new Set();
+    site.services.items = kids.map(c => {
+      const own = svc.find(s => !long(s) && norm(s.title) === norm(c.label));
+      // Only the word that names the trade counts: "renovation", "work", "services" appear in every sentence.
+      const stems = norm(c.label).split(' ').filter(w => w.length > 3 && !/^(renov|servi|works?$|desig|inter|solut|house|home)/.test(w)).map(w => w.slice(0, 5));
+      const desc = sentences.find(s => !used.has(s) && norm(s.title).split(' ').some(w => stems.some(st => w.startsWith(st))));
+      if (desc) used.add(desc);
+      return { ...(own || {}), title: c.label, text: own?.text || desc?.title || '' };
+    });
+    notes.push(`services: titles were sentences; names taken from their "${menu.find(m => m.children === kids).label}" menu (${used.size} sentences kept as descriptions)`);
+  }
+  // Their footer's service list: names only (a sentence there is a description the map pointed at by mistake).
+  if (Array.isArray(site.footer?.services) && site.footer.services.some(s => String(s).split(/\s+/).length > 8)) {
+    // A sentence that is a service's description (matched above) becomes that service's name; others are left out.
+    const n0 = site.footer.services.length;
+    site.footer.services = [...new Set(site.footer.services.map(s => String(s).split(/\s+/).length <= 8 ? s : site.services?.items.find(i => norm(i.text) === norm(s))?.title).filter(Boolean))];
+    notes.push(`footer: service entries that were sentences replaced by their service names (${n0} -> ${site.footer.services.length})${site.footer.services.length ? '' : '; the footer lists every service instead'}`);
   }
   site.pages = pages;
   site.menu = menu;
