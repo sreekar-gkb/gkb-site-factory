@@ -2,7 +2,7 @@
  "business": {
   "name": "Tanmaya Interiors",
   "tagline": "",
-  "description": "We have tried to keep pace with the rapidly increasing modern world through our advanced and sophisticated designs. From residential to industrial to commercial to landscape to interior designing, Tanmaya Interiors have it all. We are specialized in our profession with a team of expertise architects, engineers and contractors.",
+  "description": "Sanjay Reddy has tremendous experience in architecture and construction. This helped him develop special architectural designs with the support of advanced products, services and technology, in collaboration of ideas from a panel of engineers and contractors. Sridhar possess an IT background and has vast knowledge in material management and designing. This quality generated an awesome combination with architecture and helped Tanmaya Interiors gain an extraordinary quality of unique, modern and fabulous designs for a quality interior.",
   "website": "https://www.tanmayainteriors.com/",
   "phones": [
    "+91 96400 29764"
@@ -24,20 +24,8 @@
   "sub": "Your Build",
   "image": "m001",
   "ctas": [
-   "Learn More",
-   "Call Now"
+   "LEARN MORE"
   ]
- },
- "intro": {
-  "eyebrow": "About Us",
-  "heading": "About Us",
-  "paragraphs": [
-   "Sanjay Reddy has tremendous experience in architecture and construction. This helped him develop special architectural designs with the support of advanced products, services and technology, in collaboration of ideas from a panel of engineers and contractors.",
-   "Sridhar possess an IT background and has vast knowledge in material management and designing. This quality generated an awesome combination with architecture and helped Tanmaya Interiors gain an extraordinary quality of unique, modern and fabulous designs for a quality interior.",
-   "Sanjay Reddy has tremendous experience in architecture and construction. This helped him develop special architectural designs with the support of advanced products, services and technology, in collaboration of ideas from a panel of engineers and contractors. Sridhar possess an IT background and has vast knowledge in material management and designing. This quality generated an awesome combination with architecture and helped Tanmaya Interiors gain an extraordinary quality of unique, modern and fabulous designs for a quality interior."
-  ],
-  "image": "m002",
-  "link": "Read more"
  },
  "services": {
   "heading": "Services",
@@ -66,61 +54,6 @@
     "title": "Eco Materials",
     "text": "",
     "image": "m013"
-   },
-   {
-    "title": "Interior Designs",
-    "text": "",
-    "image": "m014"
-   }
-  ]
- },
- "highlights": {
-  "heading": "Services We Do",
-  "items": [
-   {
-    "title": "Space Planning",
-    "text": "01."
-   },
-   {
-    "title": "02.",
-    "text": "Modular Kitchen"
-   },
-   {
-    "title": "04.",
-    "text": "Modular Wardrobe & Storeage"
-   }
-  ]
- },
- "featured": {
-  "heading": "Services We Do",
-  "images": [
-   "m007",
-   "m020",
-   "m022",
-   "m024",
-   "m026",
-   "m030",
-   "m032",
-   "m034"
-  ]
- },
- "stats": {
-  "items": [
-   {
-    "value": "1987",
-    "label": "In business since"
-   },
-   {
-    "value": "100+",
-    "label": "Clients and customers"
-   },
-   {
-    "value": "4",
-    "label": "States served"
-   },
-   {
-    "value": "13",
-    "label": "Interior and furnishing services"
    }
   ]
  },
@@ -128,136 +61,11 @@
   "heading": "About Us",
   "intro": [
    "Sanjay Reddy has tremendous experience in architecture and construction. This helped him develop special architectural designs with the support of advanced products, services and technology, in collaboration of ideas from a panel of engineers and contractors.",
-   "Sridhar possess an IT background and has vast knowledge in material management and designing. This quality generated an awesome combination with architecture and helped Tanmaya Interiors gain an extraordinary quality of unique, modern and fabulous designs for a quality interior.",
-   "Sanjay Reddy has tremendous experience in architecture and construction. This helped him develop special architectural designs with the support of advanced products, services and technology, in collaboration of ideas from a panel of engineers and contractors. Sridhar possess an IT background and has vast knowledge in material management and designing. This quality generated an awesome combination with architecture and helped Tanmaya Interiors gain an extraordinary quality of unique, modern and fabulous designs for a quality interior."
+   "Sridhar possess an IT background and has vast knowledge in material management and designing. This quality generated an awesome combination with architecture and helped Tanmaya Interiors gain an extraordinary quality of unique, modern and fabulous designs for a quality interior."
   ],
   "sections": [],
   "images": [
    "m002"
-  ]
- },
- "servicePages": [
-  {
-   "slug": "residential-design",
-   "title": "Residential Design",
-   "paragraphs": [
-    "Residential designing or interiors of space in which people live, is one of the biggest arenas for designers. This includes houses, apartments and anywhere else where people reside. We have an integral team focused on creating interior spaces that make the building both functional and aesthetically appealing. Since you can create the greatest building but nobodys going to use it, if the inside is a mess.",
-    "Our designers primary focus in creating a livable space, as for a residential complex, it is very different from the interiors of a bank or a commercial centre. This means that residential designs need to be comfortable and usable. Our experts focus on the residential needs which tend to work on smaller group and more relaxed atmosphere and our designers ensure that the colors, lighting, furniture, appliances and general lay out meet these needs.",
-    "Our team is specialized in various areas of living the kitchen, the bedroom, and the dining, home offices. By understanding clients need and combining it with the architects plan, our designers envision a more open interior feel. They manage architectural features so as to ensure the appropriate balance of private versus public space. Our another specialization is the use of eco materials that provide less burden on the environment and thus helps In contributing towards green earth and also providing to you the healthy living interior environment.",
-    "We provide an interior choice that is wise for the future, ensuring your budget and using products and materials that enhances the beauty of a living space."
-   ],
-   "list": [],
-   "images": [
-    "m020",
-    "m021",
-    "m022",
-    "m023",
-    "m024",
-    "m025",
-    "m026",
-    "m027",
-    "m028",
-    "m029",
-    "m030",
-    "m032",
-    "m034",
-    "m036"
-   ]
-  },
-  {
-   "slug": "commercial-design",
-   "title": "Commercial Design",
-   "paragraphs": [
-    "It has often been said that key to a successful business is location. We get it; location is important. But even with the location, a business can become functional with its interior. After all, the purpose of a building is really defined by its interior. Commercial structures have very different needs, they help businesses make money. It is based on the concept of usability.",
-    "Every design is based on different concept as warehouse have different usage concept than restaurant and it has further different concept than office and our expert utilize physical space to enhance the purpose of a commercial structure as the design of a commercial building is based on usability as space needs to be usable for both employees and customers in order to maximize profit.",
-    "This does have its challenges unlike the average residential structure; commercial buildings have unique infrastructural needs. So the use of organized interior space is necessary to increase the effectiveness of the structure. Our panelists are trained to prioritize functionality and safety without sacrificing style or aesthetics, as we well understand the space plan without surrendering design.",
-    "We choose styles that suit the needs of the business and then brings it to life with the right accessories and finishes. We have had great designers and experts who thrive on fast paced projects and can communicate on the needs and visions of various businesses and have ability to conceptualize large spaces that everyone from clients to guests to customers will love and thus helping the business flourish."
-   ],
-   "list": [],
-   "images": [
-    "m020",
-    "m021",
-    "m022",
-    "m023",
-    "m024",
-    "m025",
-    "m026",
-    "m027",
-    "m028",
-    "m029",
-    "m030",
-    "m032",
-    "m034",
-    "m036"
-   ]
-  },
-  {
-   "slug": "restaurant-design",
-   "title": "Restaurant Design",
-   "paragraphs": [
-    "A good interior can do as much for a restaurant, cafe as good food and drinks can. We offer some of the most comprehensive and exclusive restaurant design services. As there are different types of restaurants like freestanding or within an existing structure, independent or chain, theme or non-theme, ethnic or generic or combination which encompass segment classification such as quick service, coffee shop, family restaurants, corporate cafeteria and much more.",
-    "Identifying the demographic profiles of potential customers is a crucial for restaurant designing success and we well understand the concept as some have expensive tastes, they love going to high-designed restaurants where decibels levels are off and ambient light levels are low, whereas others prefer to have a simple yet stylish area for dining. We have designs need to suit diverse groups of customers for a successful restaurant.",
-    "We have an extreme range from a particular color palette and design theme to bold and conceptual theme for imposing an attractive statement and accommodating different tastes because flexibility is a crucial design factor for such establishments that serves wide range of customers. We offer the use of latest technology which will impact the customers.",
-    "Our wise design team with the help of its architectural elements or space planning would help establish a property to accommodate customers and would be ready for future competition as well. We specialize in managed restaurant services and planning of kitchen designs and cuisine with variety of experts recommended designs for bar, pub, lounge, five star dining, buffet restaurant etc.",
-    "We begin from strategy and location to concept and planning with the selection of various themes like Indian, international, concept themes according to the choice of client and recommended changes by panel as we follow the concept that the quality of the physical environment and food are the significant determinants of a restaurants image. We guarantee that our concepts and ideas will help you create an outstanding and highly profitable restaurant."
-   ],
-   "list": [],
-   "images": [
-    "m020",
-    "m021",
-    "m022",
-    "m023",
-    "m024",
-    "m025",
-    "m026",
-    "m027",
-    "m028",
-    "m029",
-    "m030",
-    "m032",
-    "m034",
-    "m036"
-   ]
-  },
-  {
-   "slug": "industrial-design",
-   "title": "Industrial Design",
-   "paragraphs": [
-    "Industrial décor is all about utilizing space, that is space management and it must be minimalistic. Form and function of the machine serves as important reference for any industrial concept. We have applied this concept to approach a definite design to get a suitable form, which fits best according to the location and type of the work to be performed there.",
-    "We limit innovation, technology, research, business and customers to provide new value and competitive advantage across economic, social and environmental sphere. Our designers create product ideas and then communicate those ideas to clients and production entities through technical drawings and convert into imperative design according to the attitude of the mind from concept and design all the way to providing new ideas in the market place.",
-    "We utilize innovation to develop and create products, system and services helping business succeed and better our quality of life. We embrace the skills and capabilities required to understand the concept, visualize it and convert it into reality. We are aware that good design is recognized as a major differentiator in ensuring product success in a crowded global market, so our designers are working on variety of products to have an impact on the visualizer and make our design differentiating and illustrating.",
-    "We turn more to creative designs that are able to command high values not only because of their function and reliability, but also because of the experience or special application they provide to their customer, as we are committed to obtain maximum interest and maximum output. We have experience of small scale, medium scale as well as large scale industries and depending upon the type of work performed there, products and designs that are advanced and high tech are recommended by our panelists to obtain maximum interest and maximum output."
-   ],
-   "list": [],
-   "images": [
-    "m020",
-    "m021",
-    "m022",
-    "m023",
-    "m024",
-    "m025",
-    "m026",
-    "m027",
-    "m028",
-    "m029",
-    "m030",
-    "m032",
-    "m034",
-    "m036"
-   ]
-  }
- ],
- "careers": {
-  "sections": [
-   {
-    "heading": "Business Development Executives",
-    "paragraphs": [
-     "Hiring For Freelance Business Development Executive @ Hyderabad.",
-     "We have an immediate opening for Freelance Business Development Executive/Officers Professionals who has Sales & Marketing Experience in construction/Interior Design Domain.",
-     "Interested candidates can mail their profiles to."
-    ],
-    "list": []
-   }
   ]
  },
  "gallery": {
@@ -283,15 +91,15 @@
    }
   ]
  },
- "video": {
-  "title": ""
- },
  "contact": {
   "heading": "Contact Us",
   "intro": "How To Find Us"
  },
  "labels": {
-  "gallery": "Portfolio"
+  "gallery": "Gallery",
+  "about": "About Us",
+  "services": "Services",
+  "contact": "Contact Us"
  },
  "footer": {
   "about": "",
@@ -390,109 +198,102 @@
    "alt": "Interior by Tanmaya Interiors, photo 13"
   },
   {
-   "id": "m014",
-   "src": "/media/m014.webp",
-   "w": 620,
-   "h": 420,
-   "alt": "Interior by Tanmaya Interiors, photo 14"
-  },
-  {
    "id": "m020",
    "src": "/media/m020.webp",
    "w": 1600,
    "h": 1000,
-   "alt": "Residential Design by Tanmaya Interiors, photo 1"
+   "alt": "Gallery by Tanmaya Interiors, photo 1"
   },
   {
    "id": "m021",
    "src": "/media/m021.webp",
    "w": 1600,
    "h": 1200,
-   "alt": "Residential Design by Tanmaya Interiors, photo 2"
+   "alt": "Gallery by Tanmaya Interiors, photo 2"
   },
   {
    "id": "m022",
    "src": "/media/m022.webp",
    "w": 1600,
    "h": 1000,
-   "alt": "Residential Design by Tanmaya Interiors, photo 3"
+   "alt": "Gallery by Tanmaya Interiors, photo 3"
   },
   {
    "id": "m023",
    "src": "/media/m023.webp",
    "w": 1600,
    "h": 1000,
-   "alt": "Residential Design by Tanmaya Interiors, photo 4"
+   "alt": "Gallery by Tanmaya Interiors, photo 4"
   },
   {
    "id": "m024",
    "src": "/media/m024.webp",
    "w": 1600,
    "h": 1000,
-   "alt": "Residential Design by Tanmaya Interiors, photo 5"
+   "alt": "Gallery by Tanmaya Interiors, photo 5"
   },
   {
    "id": "m025",
    "src": "/media/m025.webp",
    "w": 1600,
    "h": 1000,
-   "alt": "Residential Design by Tanmaya Interiors, photo 6"
+   "alt": "Gallery by Tanmaya Interiors, photo 6"
   },
   {
    "id": "m026",
    "src": "/media/m026.webp",
    "w": 1600,
    "h": 1000,
-   "alt": "Residential Design by Tanmaya Interiors, photo 7"
+   "alt": "Gallery by Tanmaya Interiors, photo 7"
   },
   {
    "id": "m027",
    "src": "/media/m027.webp",
    "w": 1600,
    "h": 1000,
-   "alt": "Residential Design by Tanmaya Interiors, photo 8"
+   "alt": "Gallery by Tanmaya Interiors, photo 8"
   },
   {
    "id": "m028",
    "src": "/media/m028.webp",
    "w": 1280,
    "h": 960,
-   "alt": "Residential Design by Tanmaya Interiors, photo 9"
+   "alt": "Gallery by Tanmaya Interiors, photo 9"
   },
   {
    "id": "m029",
    "src": "/media/m029.webp",
    "w": 1080,
    "h": 607,
-   "alt": "Residential Design by Tanmaya Interiors, photo 10"
+   "alt": "Gallery by Tanmaya Interiors, photo 10"
   },
   {
    "id": "m030",
    "src": "/media/m030.webp",
    "w": 1280,
    "h": 960,
-   "alt": "Residential Design by Tanmaya Interiors, photo 11"
+   "alt": "Gallery by Tanmaya Interiors, photo 11"
   },
   {
    "id": "m032",
    "src": "/media/m032.webp",
    "w": 1280,
    "h": 960,
-   "alt": "Residential Design by Tanmaya Interiors, photo 12"
+   "alt": "Gallery by Tanmaya Interiors, photo 12"
   },
   {
    "id": "m034",
    "src": "/media/m034.webp",
    "w": 1280,
    "h": 960,
-   "alt": "Residential Design by Tanmaya Interiors, photo 13"
+   "alt": "Gallery by Tanmaya Interiors, photo 13"
   },
   {
    "id": "m036",
    "src": "/media/m036.webp",
    "w": 1280,
    "h": 960,
-   "alt": "Residential Design by Tanmaya Interiors, photo 14"
+   "alt": "Gallery by Tanmaya Interiors, photo 14"
   }
  ],
  "pages": [
@@ -512,8 +313,7 @@
    "path": "/services",
    "from": "/services",
    "label": "Services",
-   "kind": "service",
-   "ref": "residential-design",
+   "kind": "services",
    "more": "services-more"
   },
   {
@@ -527,7 +327,8 @@
    "path": "/carrier",
    "from": "/carrier",
    "label": "Career",
-   "kind": "careers"
+   "kind": "page",
+   "ref": "carrier"
   },
   {
    "path": "/mail",
@@ -567,23 +368,23 @@
   {
    "path": "/commercial-interior-design-hyderabad",
    "from": "/commercial-interior-design-hyderabad",
-   "label": "Commercial Design",
-   "kind": "service",
-   "ref": "commercial-design"
+   "label": "Tanmaya Interiors",
+   "kind": "page",
+   "ref": "commercial-interior-design-hyderabad"
   },
   {
    "path": "/restaurant-interior-design-hyderabad",
    "from": "/restaurant-interior-design-hyderabad",
-   "label": "Restaurant Design",
-   "kind": "service",
-   "ref": "restaurant-design"
+   "label": "Tanmaya Interiors",
+   "kind": "page",
+   "ref": "restaurant-interior-design-hyderabad"
   },
   {
    "path": "/industrial-interior-design-hyderabad",
    "from": "/industrial-interior-design-hyderabad",
-   "label": "Industrial Design",
-   "kind": "service",
-   "ref": "industrial-design"
+   "label": "Tanmaya Interiors",
+   "kind": "page",
+   "ref": "industrial-interior-design-hyderabad"
   },
   {
    "path": "/estimates-interior-design-hyderabad",
@@ -649,6 +450,21 @@
   {
    "label": "Tanmaya Interiors",
    "path": "/residential-interior-design-hyderabad",
+   "children": []
+  },
+  {
+   "label": "Tanmaya Interiors",
+   "path": "/commercial-interior-design-hyderabad",
+   "children": []
+  },
+  {
+   "label": "Tanmaya Interiors",
+   "path": "/restaurant-interior-design-hyderabad",
+   "children": []
+  },
+  {
+   "label": "Tanmaya Interiors",
+   "path": "/industrial-interior-design-hyderabad",
    "children": []
   },
   {
@@ -727,6 +543,54 @@
       "Wall paper",
       "Wall paper"
      ],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "carrier",
+   "title": "Career",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Form",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Business Development Executives",
+     "paragraphs": [
+      "Hiring For Freelance Business Development Executive @ Hyderabad.",
+      "We have an immediate opening for Freelance Business Development Executive/Officers Professionals who has Sales & Marketing Experience in construction/Interior Design Domain.",
+      "Interested candidates can mail their profiles to."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "About Us",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Links",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Services",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Contact Us",
+     "paragraphs": [],
+     "list": [],
      "images": []
     }
    ],
@@ -841,6 +705,64 @@
       "Our designers primary focus in creating a livable space, as for a residential complex, it is very different from the interiors of a bank or a commercial centre. This means that residential designs need to be comfortable and usable. Our experts focus on the residential needs which tend to work on smaller group and more relaxed atmosphere and our designers ensure that the colors, lighting, furniture, appliances and general lay out meet these needs.",
       "Our team is specialized in various areas of living the kitchen, the bedroom, and the dining, home offices. By understanding clients need and combining it with the architects plan, our designers envision a more open interior feel. They manage architectural features so as to ensure the appropriate balance of private versus public space. Our another specialization is the use of eco materials that provide less burden on the environment and thus helps In contributing towards green earth and also providing to you the healthy living interior environment.",
       "We provide an interior choice that is wise for the future, ensuring your budget and using products and materials that enhances the beauty of a living space."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "commercial-interior-design-hyderabad",
+   "title": "Tanmaya Interiors",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Commercial Design",
+     "paragraphs": [
+      "It has often been said that key to a successful business is location. We get it; location is important. But even with the location, a business can become functional with its interior. After all, the purpose of a building is really defined by its interior. Commercial structures have very different needs, they help businesses make money. It is based on the concept of usability.",
+      "Every design is based on different concept as warehouse have different usage concept than restaurant and it has further different concept than office and our expert utilize physical space to enhance the purpose of a commercial structure as the design of a commercial building is based on usability as space needs to be usable for both employees and customers in order to maximize profit.",
+      "This does have its challenges unlike the average residential structure; commercial buildings have unique infrastructural needs. So the use of organized interior space is necessary to increase the effectiveness of the structure. Our panelists are trained to prioritize functionality and safety without sacrificing style or aesthetics, as we well understand the space plan without surrendering design.",
+      "We choose styles that suit the needs of the business and then brings it to life with the right accessories and finishes. We have had great designers and experts who thrive on fast paced projects and can communicate on the needs and visions of various businesses and have ability to conceptualize large spaces that everyone from clients to guests to customers will love and thus helping the business flourish."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "restaurant-interior-design-hyderabad",
+   "title": "Tanmaya Interiors",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Restaurant Design",
+     "paragraphs": [
+      "A good interior can do as much for a restaurant, cafe as good food and drinks can. We offer some of the most comprehensive and exclusive restaurant design services. As there are different types of restaurants like freestanding or within an existing structure, independent or chain, theme or non-theme, ethnic or generic or combination which encompass segment classification such as quick service, coffee shop, family restaurants, corporate cafeteria and much more.",
+      "Identifying the demographic profiles of potential customers is a crucial for restaurant designing success and we well understand the concept as some have expensive tastes, they love going to high-designed restaurants where decibels levels are off and ambient light levels are low, whereas others prefer to have a simple yet stylish area for dining. We have designs need to suit diverse groups of customers for a successful restaurant.",
+      "We have an extreme range from a particular color palette and design theme to bold and conceptual theme for imposing an attractive statement and accommodating different tastes because flexibility is a crucial design factor for such establishments that serves wide range of customers. We offer the use of latest technology which will impact the customers.",
+      "Our wise design team with the help of its architectural elements or space planning would help establish a property to accommodate customers and would be ready for future competition as well. We specialize in managed restaurant services and planning of kitchen designs and cuisine with variety of experts recommended designs for bar, pub, lounge, five star dining, buffet restaurant etc.",
+      "We begin from strategy and location to concept and planning with the selection of various themes like Indian, international, concept themes according to the choice of client and recommended changes by panel as we follow the concept that the quality of the physical environment and food are the significant determinants of a restaurants image. We guarantee that our concepts and ideas will help you create an outstanding and highly profitable restaurant."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "industrial-interior-design-hyderabad",
+   "title": "Tanmaya Interiors",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Industrial Design",
+     "paragraphs": [
+      "Industrial décor is all about utilizing space, that is space management and it must be minimalistic. Form and function of the machine serves as important reference for any industrial concept. We have applied this concept to approach a definite design to get a suitable form, which fits best according to the location and type of the work to be performed there.",
+      "We limit innovation, technology, research, business and customers to provide new value and competitive advantage across economic, social and environmental sphere. Our designers create product ideas and then communicate those ideas to clients and production entities through technical drawings and convert into imperative design according to the attitude of the mind from concept and design all the way to providing new ideas in the market place.",
+      "We utilize innovation to develop and create products, system and services helping business succeed and better our quality of life. We embrace the skills and capabilities required to understand the concept, visualize it and convert it into reality. We are aware that good design is recognized as a major differentiator in ensuring product success in a crowded global market, so our designers are working on variety of products to have an impact on the visualizer and make our design differentiating and illustrating.",
+      "We turn more to creative designs that are able to command high values not only because of their function and reliability, but also because of the experience or special application they provide to their customer, as we are committed to obtain maximum interest and maximum output. We have experience of small scale, medium scale as well as large scale industries and depending upon the type of work performed there, products and designs that are advanced and high tech are recommended by our panelists to obtain maximum interest and maximum output."
      ],
      "list": [],
      "images": []

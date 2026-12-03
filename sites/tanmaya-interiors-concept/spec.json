@@ -5,22 +5,22 @@
   "raised": "#2c2620",
   "ink": "#f2ede9",
   "muted": "#afa8a1",
-  "accent": "#159a8b",
-  "accentInk": "#161310",
-  "accentText": "#16a393",
-  "paper": "#f0f8f7",
+  "accent": "#2c6ea5",
+  "accentInk": "#ffffff",
+  "accentText": "#4e95d0",
+  "paper": "#f0f4f8",
   "paperInk": "#1e1915",
   "paperMuted": "#6a635e",
-  "paperAccent": "#107267"
+  "paperAccent": "#296699"
  },
  "fonts": {
-  "display": "Space Grotesk",
-  "body": "IBM Plex Sans",
-  "css": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600&family=IBM+Plex+Sans:wght@400;600&display=swap",
+  "display": "Roboto",
+  "body": "Arimo",
+  "css": "https://fonts.googleapis.com/css2?family=Roboto:wght@600&family=Arimo:wght@400;600&display=swap",
   "weight": 600
  },
  "motion": "cinematic",
- "radius": "soft",
+ "radius": "sharp",
  "home": "practice",
  "pageImages": {
   "about": "m007",
@@ -35,90 +35,91 @@
   "blog": "m023",
   "contact": "m025"
  },
- "fontPair": "spacegrotesk-plex",
+ "fontPair": "own-roboto-arimo",
  "ground": "warm",
- "brandAccent": "#159a8b",
+ "brandAccent": "#2c6ea5",
  "mode": "light",
- "shape": "soft",
+ "rhythm": "ground-first",
+ "shape": "angled",
  "cards": "glass",
- "buttons": "pill",
- "heads": "normal",
- "eyebrow": "line",
- "texture": "none",
+ "buttons": "soft",
+ "heads": "italic",
+ "eyebrow": "dot",
+ "texture": "grain",
  "recipe": {
-  "hero": "panorama",
-  "about": "quote",
-  "services": "accordion",
-  "highlights": "ribbon",
+  "hero": "frame",
+  "about": "panel",
+  "services": "tiles",
+  "highlights": "cards",
   "projects": "grid",
-  "stats": "cards",
+  "stats": "inline",
   "process": "cards",
-  "reviews": "carousel",
+  "reviews": "spotlight",
   "logos": "cards",
-  "cta": "minimal",
-  "pageHero": "centered",
+  "cta": "columns",
+  "pageHero": "mosaic",
   "footer": "centered"
  },
  "params": {
   "hero": {
    "flip": "no",
-   "ratio": "wide",
-   "orn": "line",
-   "align": "center"
+   "orn": "none",
+   "align": "center",
+   "plane": "layered"
   },
   "about": {
    "flip": "no",
    "ratio": "auto",
    "orn": "none",
-   "align": "start"
+   "plane": "layered"
   },
   "services": {
-   "flip": "no",
    "ratio": "auto",
-   "orn": "line",
-   "align": "start"
+   "orn": "none",
+   "align": "center",
+   "plane": "layered"
   },
   "highlights": {
-   "orn": "line",
-   "align": "center",
-   "plane": "flat"
+   "orn": "none",
+   "align": "start",
+   "plane": "layered"
   },
   "projects": {
    "ratio": "auto",
    "orn": "none",
-   "plane": "flat"
+   "plane": "layered"
   },
   "stats": {
    "orn": "none",
-   "align": "center",
-   "plane": "flat"
+   "align": "center"
   },
   "process": {
    "orn": "none",
-   "align": "start",
-   "plane": "flat"
+   "align": "center",
+   "plane": "layered"
   },
   "reviews": {
    "orn": "none",
-   "plane": "flat"
+   "align": "center"
   },
   "logos": {
    "orn": "none",
    "align": "center",
-   "plane": "flat"
+   "plane": "layered"
   },
   "cta": {
    "orn": "none",
-   "align": "center"
+   "align": "center",
+   "plane": "flat"
   },
   "pageHero": {
-   "ratio": "auto",
+   "flip": "no",
    "orn": "none",
-   "plane": "flat"
+   "plane": "layered"
   },
   "footer": {
    "orn": "none",
-   "plane": "flat"
+   "plane": "layered"
   },
   "motion": {
    "reveal": "rise",
@@ -127,79 +128,51 @@
  },
  "layout": {
   "hero": {
-   "variant": "panorama",
+   "variant": "frame",
    "params": {
     "flip": "no",
-    "ratio": "wide",
-    "orn": "line",
-    "align": "center"
-   }
-  },
-  "about": {
-   "variant": "quote",
-   "params": {
-    "flip": "no",
-    "ratio": "auto",
     "orn": "none",
-    "align": "start"
+    "align": "center",
+    "plane": "layered"
    }
   },
+  "about": null,
   "services": {
-   "variant": "accordion",
-   "params": {
-    "flip": "no",
-    "ratio": "auto",
-    "orn": "line",
-    "align": "start"
-   }
-  },
-  "highlights": {
-   "variant": "ribbon",
-   "params": {
-    "orn": "line",
-    "align": "center",
-    "plane": "flat"
-   }
-  },
-  "projects": {
-   "variant": "grid",
+   "variant": "tiles",
    "params": {
     "ratio": "auto",
     "orn": "none",
-    "plane": "flat"
-   }
-  },
-  "stats": {
-   "variant": "cards",
-   "params": {
-    "orn": "none",
     "align": "center",
-    "plane": "flat"
+    "plane": "layered"
    }
   },
+  "highlights": null,
+  "projects": null,
+  "stats": null,
   "process": null,
   "reviews": null,
   "logos": null,
   "cta": {
-   "variant": "minimal",
+   "variant": "columns",
    "params": {
     "orn": "none",
-    "align": "center"
+    "align": "center",
+    "plane": "flat"
    }
   },
   "pageHero": {
-   "variant": "centered",
+   "variant": "mosaic",
    "params": {
-    "ratio": "auto",
+    "flip": "no",
     "orn": "none",
-    "plane": "flat"
+    "plane": "layered"
    }
   },
   "footer": {
    "variant": "centered",
    "params": {
     "orn": "none",
-    "plane": "flat"
+    "plane": "layered"
    }
   },
   "motion": {
@@ -210,5 +183,5 @@
    }
   }
  },
- "note": "The design uses a soft, glass‑card aesthetic with a calm teal accent and spacious light ground, highlighting Tanmaya’s premium, versatile interior expertise through modern typography and cinematic motion. (chosen by openai/gpt-oss-120b; brand colours #c0a890, #604830, #a87848, #337ab7, #1abc9c, #ff4c4c)"
+ "note": "A premium, warm‑toned design with elegant angled geometry and glass‑styled cards highlights Tanmaya Interiors’ sophisticated architectural expertise while staying true to their brand palette. (chosen by openai/gpt-oss-120b; brand colours #c0a890, #604830, #a87848, #337ab7, #1abc9c, #ff4c4c)"
 }

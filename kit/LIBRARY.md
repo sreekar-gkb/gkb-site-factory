@@ -12,19 +12,19 @@ The daily run's Issue warns when a slot has fewer than 10 unused layouts left.
 
 | Slot | Variants (unused) | Layouts | Used | Unused |
 |---|---|---|---|---|
-| hero | 9 (3) | 324 | 6 | 318 |
+| hero | 9 (2) | 324 | 7 | 317 |
 | about | 7 (2) | 312 | 5 | 307 |
-| services | 8 (2) | 352 | 6 | 346 |
+| services | 8 (1) | 352 | 7 | 345 |
 | highlights | 7 (3) | 156 | 4 | 152 |
 | projects | 8 (4) | 352 | 4 | 348 |
 | stats | 6 (2) | 114 | 4 | 110 |
 | process | 6 (3) | 88 | 3 | 85 |
 | reviews | 6 (3) | 128 | 3 | 125 |
 | logos | 6 (4) | 64 | 2 | 62 |
-| cta | 7 (2) | 88 | 5 | 83 |
-| pageHero | 7 (2) | 154 | 5 | 149 |
-| footer | 6 (2) | 56 | 4 | 52 |
-| motion | 6 (1) | 48 | 5 | 43 |
+| cta | 7 (1) | 88 | 6 | 82 |
+| pageHero | 7 (1) | 154 | 6 | 148 |
+| footer | 6 (1) | 56 | 5 | 51 |
+| motion | 6 (0) | 48 | 6 | 42 |
 
 ## Parameters
 
@@ -51,7 +51,7 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 | mosaic | headline left, three photos layered at different depths (portfolio-rich studios) | flip, orn, plane | - | 16 | rainbow-home-renovation (plane=layered) |
 | stack | headline and buttons above three of their photos fanned in 3D like prints on a table (warm, crafted) | ratio, orn, align, plane | 3+ photos, else fullbleed | 64 | - |
 | panorama | large two-line headline with the buttons beside it, then a wide letterbox photo band that leans in 3D (calm, architectural) | flip, ratio, orn, align | - | 64 | idesign-interiors-and-decors |
-| frame | photo inside a deep passe-partout frame with the headline card overlapping its edge (gallery-like, luxury) | flip, orn, align, plane | - | 32 | - |
+| frame | photo inside a deep passe-partout frame with the headline card overlapping its edge (gallery-like, luxury) | flip, orn, align, plane | - | 32 | tanmaya-interiors (align=center, plane=layered) |
 | columns | headline beside three tall photo columns moving at different speeds (portfolio-rich, dynamic) | flip, ratio, orn, plane | 3+ photos, else split | 64 | - |
 
 ## about
@@ -77,7 +77,7 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 | accordion | rows that open to show each service's photo and text (many services, calm) | flip, ratio, orn, align | 2+ services, else list | 64 | nestova-interiors |
 | stack | photo cards that pile up on each other as you scroll (bold, modern) | flip, ratio, orn, plane | 3+ services, else cards | 64 | rainbow-home-renovation |
 | index | their services as a large typographic index in two columns, a small photo slides in on hover (editorial) | ratio, orn, align, plane | 3+ services, else list | 64 | - |
-| tiles | photo tiles that turn over in 3D on hover to show the text (playful, residential) | ratio, orn, align, plane | 2+ services, else cards | 64 | - |
+| tiles | photo tiles that turn over in 3D on hover to show the text (playful, residential) | ratio, orn, align, plane | 2+ services, else cards | 64 | tanmaya-interiors (align=center, plane=layered) |
 
 ## highlights
 
@@ -158,7 +158,7 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 | card | their photo full width with a contact card floating over it (hospitality, luxury) | flip, orn, align, plane | - | 32 | idesign-interiors-and-decors (align=center, plane=layered) |
 | minimal | one huge call-to-action line with an arrow, facts beneath (quiet, confident) | orn, align | - | 8 | rainbow-home-renovation (align=center) |
 | photo | call to action over a darkened photo that moves slower than the page (dramatic) | ratio, align | - | 8 | - |
-| columns | cards to call, write, visit and send an enquiry, each with its action (practical, corporate) | orn, align, plane | - | 16 | - |
+| columns | cards to call, write, visit and send an enquiry, each with its action (practical, corporate) | orn, align, plane | - | 16 | tanmaya-interiors (align=center) |
 
 ## pageHero
 
@@ -169,7 +169,7 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 | type | very large title and a thin photo strip | orn, align | - | 8 | green-oak-interio |
 | centered | centred title above a wide rounded photo band that leans in 3D (calm) | ratio, orn, plane | - | 32 | rainbow-home-renovation |
 | framed | photo inside a deep frame with the title card overlapping its lower edge (gallery-like) | flip, orn, plane | - | 16 | idesign-interiors-and-decors |
-| mosaic | title beside two of their photos layered at different depths (portfolio-rich) | flip, orn, plane | - | 16 | - |
+| mosaic | title beside two of their photos layered at different depths (portfolio-rich) | flip, orn, plane | - | 16 | tanmaya-interiors (plane=layered) |
 | minimal | title only, very large, with a small round photo and a fine rule (quiet, typographic) | flip, orn, align | - | 16 | - |
 
 ## footer
@@ -178,7 +178,7 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 |---|---|---|---|---|---|
 | columns | four columns | orn, align | - | 8 | home-swarga |
 | wordmark | four columns plus their name in huge outlined letters | orn, align | - | 8 | nestova-interiors |
-| centered | logo, links and contact centred in rows (calm, residential) | orn, plane | - | 8 | - |
+| centered | logo, links and contact centred in rows (calm, residential) | orn, plane | - | 8 | tanmaya-interiors (plane=layered) |
 | split | their phone and email set large on one side, links on the other (direct) | flip, orn | - | 8 | rainbow-home-renovation |
 | stacked | brand, links, services and contact as ruled rows (structured) | orn, align | - | 8 | - |
 | panel | the footer on a raised rounded panel floating over a deeper ground (layered, premium) | orn, align, plane | - | 16 | idesign-interiors-and-decors (orn=line, plane=layered) |
@@ -192,4 +192,4 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 | lively | quick, larger moves and stronger parallax: young, bold | reveal, pace | - | 8 | nestova-interiors |
 | drift | slow, floating moves with deep parallax: luxury, spa-like | reveal, pace | - | 8 | idesign-interiors-and-decors |
 | crisp | very short, precise moves and little parallax: corporate, technical | reveal, pace | - | 8 | rainbow-home-renovation |
-| cinematic | long, dramatic reveals with photos uncovered: bold studios, hospitality | reveal, pace | - | 8 | - |
+| cinematic | long, dramatic reveals with photos uncovered: bold studios, hospitality | reveal, pace | - | 8 | tanmaya-interiors |

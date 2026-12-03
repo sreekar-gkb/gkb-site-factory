@@ -1079,5 +1079,161 @@
    }
   },
   "built": "2026-12-03"
+ },
+ {
+  "project": "tanmaya-interiors-concept",
+  "slug": "085-tanmaya-interiors",
+  "name": "Tanmaya Interiors",
+  "url": "https://tanmaya-interiors-concept.pages.dev",
+  "fontPair": "own-roboto-arimo",
+  "ground": "warm",
+  "accent": "#2c6ea5",
+  "mode": "light",
+  "shape": "angled",
+  "cards": "glass",
+  "buttons": "soft",
+  "heads": "italic",
+  "eyebrow": "dot",
+  "texture": "grain",
+  "rhythm": "ground-first",
+  "recipe": {
+   "hero": "frame",
+   "about": "panel",
+   "services": "tiles",
+   "highlights": "cards",
+   "projects": "grid",
+   "stats": "inline",
+   "process": "cards",
+   "reviews": "spotlight",
+   "logos": "cards",
+   "cta": "columns",
+   "pageHero": "mosaic",
+   "footer": "centered"
+  },
+  "motion": "cinematic",
+  "params": {
+   "hero": {
+    "flip": "no",
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   },
+   "about": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "services": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   },
+   "highlights": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "projects": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "stats": {
+    "orn": "none",
+    "align": "center"
+   },
+   "process": {
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   },
+   "reviews": {
+    "orn": "none",
+    "align": "center"
+   },
+   "logos": {
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   },
+   "cta": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "pageHero": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "footer": {
+    "orn": "none",
+    "plane": "layered"
+   },
+   "motion": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "frame",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "align": "center",
+     "plane": "layered"
+    }
+   },
+   "about": null,
+   "services": {
+    "variant": "tiles",
+    "params": {
+     "ratio": "auto",
+     "orn": "none",
+     "align": "center",
+     "plane": "layered"
+    }
+   },
+   "highlights": null,
+   "projects": null,
+   "stats": null,
+   "process": null,
+   "reviews": null,
+   "logos": null,
+   "cta": {
+    "variant": "columns",
+    "params": {
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    }
+   },
+   "pageHero": {
+    "variant": "mosaic",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "layered"
+    }
+   },
+   "footer": {
+    "variant": "centered",
+    "params": {
+     "orn": "none",
+     "plane": "layered"
+    }
+   },
+   "motion": {
+    "variant": "cinematic",
+    "params": {
+     "reveal": "rise",
+     "pace": "even"
+    }
+   }
+  },
+  "built": "2026-12-03"
  }
 ]

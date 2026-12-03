@@ -1,14 +1,15 @@
 {
- "passed": false,
- "at": "2026-12-02T22:12:26.092Z",
+ "passed": true,
+ "at": "2026-12-03T07:36:01.708Z",
  "lighthouse": {
-  "perf": 89,
+  "perf": 100,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 3.2,
-  "cls": 0.036,
-  "tbt_ms": 17,
-  "weight_kb": 377
+  "lcp_s": 1.6,
+  "cls": 0.002,
+  "tbt_ms": 7,
+  "weight_kb": 217,
+  "url": "https://tanmaya-interiors-concept.pages.dev"
  },
  "results": [
   {
@@ -22,12 +23,12 @@
    "details": ""
   },
   {
-   "check": "all 32 photos appear and load",
+   "check": "all 27 photos appear and load",
    "pass": true,
    "details": "missing 0 ; broken 0 "
   },
   {
-   "check": "all 132 text blocks and contact facts present",
+   "check": "all 122 text blocks and contact facts present",
    "pass": true,
    "details": ""
   },
@@ -74,27 +75,36 @@
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 0.97 s, 335 KB loaded before scrolling (45 KB JS)"
+   "details": "LCP 1.34 s, 247 KB loaded before scrolling (45 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
    "pass": true,
-   "details": "1223 chars"
+   "details": "1679 chars"
   },
   {
    "check": "no console or network errors",
-   "pass": false,
-   "details": "desktop: Failed to load resource: the server responded with a status of 404 () | 360px: Failed to load resource: the server responded with a status of 404 () | 390px: Failed to load resource: the server responded with a status of 404 () | 768px: Failed to load resource: the server responded with a status of 404 () | 1024px: Failed to load resource: the server responded with a status of 404 () | 1440px: Failed to load resource: the server responded with a status of 404 ()"
+   "pass": true,
+   "details": ""
   },
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "306 frames, 95th percentile 16.8 ms, 0 over 50 ms"
+   "details": "317 frames, 95th percentile 16.8 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":89,\"a11y\":100,\"bp\":100,\"lcp_s\":3.2,\"cls\":0.036,\"tbt_ms\":17,\"weight_kb\":377}"
+   "details": "{\"perf\":96,\"a11y\":100,\"bp\":100,\"lcp_s\":2.4,\"cls\":0.002,\"tbt_ms\":0,\"weight_kb\":326}"
   }
- ]
+ ],
+ "lighthouse_local": {
+  "perf": 96,
+  "a11y": 100,
+  "bp": 100,
+  "lcp_s": 2.4,
+  "cls": 0.002,
+  "tbt_ms": 0,
+  "weight_kb": 326
+ }
 }

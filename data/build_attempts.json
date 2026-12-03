@@ -31,9 +31,9 @@
  },
  "085-tanmaya-interiors": {
   "failed": 0,
-  "passed": 0,
+  "passed": 1,
   "last": "2026-12-03",
-  "lastOutcome": "Build the site failed (exit 1)",
+  "lastOutcome": "live",
   "note": "reset 2026-12-03: both failures were pipeline bugs (dead YouTube video; video with no id), fixed"
  },
  "072-rainbow-home-renovation": {

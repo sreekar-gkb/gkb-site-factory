@@ -1,5 +1,7 @@
 {
  "decorative": [
+  "m013",
+  "m014",
   "m015",
   "m031",
   "m033",
@@ -24,7 +26,7 @@
  },
  "description": [
   "/",
-  42
+  6
  ],
  "hero": {
   "heading": [
@@ -37,37 +39,15 @@
   ],
   "image": "m001",
   "ctas": [
-   "Learn More",
-   "Call Now"
+   "LEARN MORE"
   ]
  },
- "stats": {
-  "items": [
-   [
-    "1987",
-    "In business since"
-   ],
-   [
-    "100+",
-    "Clients and customers"
-   ],
-   [
-    "4",
-    "States served"
-   ],
-   [
-    "13",
-    "Interior and furnishing services"
-   ]
-  ]
- },
- "intro": {
-  "eyebrow": "About Us",
+ "aboutPage": {
   "heading": [
    "/about",
    0
   ],
-  "paragraphs": [
+  "intro": [
    [
     "/about",
     1
@@ -75,14 +55,12 @@
    [
     "/about",
     2
-   ],
-   [
-    "/",
-    6
    ]
   ],
-  "image": "m002",
-  "link": "Read more"
+  "sections": [],
+  "images": [
+   "m002"
+  ]
  },
  "services": {
   "heading": [
@@ -124,196 +102,8 @@
      9
     ],
     "image": "m013"
-   },
-   {
-    "title": [
-     "/services",
-     10
-    ],
-    "image": "m014"
    }
   ]
- },
- "servicePages": [
-  {
-   "title": [
-    "/services",
-    5
-   ],
-   "paragraphs": [
-    [
-     "/residential-interior-design-hyderabad",
-     1
-    ]
-   ],
-   "images": [
-    [
-     "/gallery",
-     2
-    ]
-   ]
-  },
-  {
-   "title": [
-    "/services",
-    6
-   ],
-   "paragraphs": [
-    [
-     "/commercial-interior-design-hyderabad",
-     1
-    ]
-   ],
-   "images": [
-    [
-     "/gallery",
-     2
-    ]
-   ]
-  },
-  {
-   "title": [
-    "/services",
-    7
-   ],
-   "paragraphs": [
-    [
-     "/restaurant-interior-design-hyderabad",
-     1
-    ]
-   ],
-   "images": [
-    [
-     "/gallery",
-     2
-    ]
-   ]
-  },
-  {
-   "title": [
-    "/services",
-    8
-   ],
-   "paragraphs": [
-    [
-     "/industrial-interior-design-hyderabad",
-     1
-    ]
-   ],
-   "images": [
-    [
-     "/gallery",
-     2
-    ]
-   ]
-  }
- ],
- "highlights": {
-  "heading": [
-   "/",
-   20
-  ],
-  "items": [
-   {
-    "title": [
-     "/services",
-     14
-    ],
-    "text": [
-     "/services",
-     15
-    ]
-   },
-   {
-    "title": [
-     "/services",
-     17
-    ],
-    "text": [
-     "/services",
-     18
-    ]
-   },
-   {
-    "title": [
-     "/services",
-     20
-    ],
-    "text": [
-     "/services",
-     21
-    ]
-   }
-  ]
- },
- "featured": {
-  "heading": [
-   "/",
-   20
-  ],
-  "images": [
-   "m007",
-   "m020",
-   "m022",
-   "m024",
-   "m026",
-   "m030",
-   "m032",
-   "m034"
-  ]
- },
- "testimonials": {
-  "heading": "",
-  "intro": "",
-  "items": []
- },
- "process": {
-  "heading": "",
-  "steps": []
- },
- "clients": {
-  "heading": "",
-  "names": [],
-  "logos": []
- },
- "team": {
-  "heading": "",
-  "members": []
- },
- "news": {
-  "heading": "",
-  "items": []
- },
- "aboutPage": {
-  "heading": [
-   "/about",
-   0
-  ],
-  "intro": [
-   [
-    "/about",
-    1
-   ],
-   [
-    "/about",
-    2
-   ],
-   [
-    "/",
-    6
-   ]
-  ],
-  "sections": [],
-  "images": [
-   "m002"
-  ]
- },
- "products": {
-  "heading": "",
-  "groups": []
- },
- "careers": {
-  "page": "/carrier"
  },
  "gallery": {
   "groups": [
@@ -323,18 +113,42 @@
      0
     ],
     "images": [
-     [
-      "/gallery",
-      2
-     ]
+     "m020",
+     "m021",
+     "m022",
+     "m023",
+     "m024",
+     "m025",
+     "m026",
+     "m027",
+     "m028",
+     "m029",
+     "m030",
+     "m031",
+     "m032",
+     "m033",
+     "m034",
+     "m035",
+     "m036",
+     "m037",
+     "m038",
+     "m039"
     ]
    }
   ]
  },
- "blog": {
-  "posts": []
+ "intro": {
+  "eyebrow": "",
+  "heading": "",
+  "paragraphs": [
+   [
+    "/",
+    42
+   ]
+  ],
+  "image": "m007",
+  "link": "Read more"
  },
- "video": {},
  "contact": {
   "heading": [
    "/mail",
@@ -346,7 +160,15 @@
   ]
  },
  "labels": {
-  "gallery": "Portfolio"
+  "gallery": "Gallery",
+  "about": "About Us",
+  "services": "Services",
+  "contact": "Contact Us"
  },
- "pages": {}
+ "pages": {
+  "/about": "about",
+  "/services": "services",
+  "/gallery": "gallery",
+  "/mail": "contact"
+ }
 }
