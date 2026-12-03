@@ -1,0 +1,1156 @@
+{
+ "note": "B & B Associates (bnbassociates.co.in), reviewed map. Pointers are [page, block] or [page, block, listItem] into out/build/blocks.txt. Plain strings are verbatim from their live site where the harvest missed or truncated them: hero.sub (their green strip), the full Values sentence (vision.html). Stats are facts from their own profile text.",
+ "decorative": [
+  "m001",
+  "m018",
+  "m019",
+  "m043",
+  "m044",
+  "m045",
+  "m046",
+  "m047",
+  "m048",
+  "m078"
+ ],
+ "business": {
+  "phones": [
+   "9247257013",
+   "9989434647",
+   "9989434648"
+  ],
+  "emails": [
+   "bnbassociates_hyd@yahoo.com"
+  ],
+  "address": [
+   "/contact",
+   2
+  ]
+ },
+ "description": "We undertake all kinds of interior and furnishing works.",
+ "hero": {
+  "heading": [
+   "/",
+   0,
+   0
+  ],
+  "sub": "We undertake all kinds of interior and furnishing works.",
+  "image": "m182",
+  "ctas": [
+   "Call Now",
+   "Contact Our Expert"
+  ]
+ },
+ "stats": {
+  "items": [
+   [
+    "1987",
+    "In business since"
+   ],
+   [
+    "100+",
+    "Clients and customers"
+   ],
+   [
+    "4",
+    "States served"
+   ],
+   [
+    "13",
+    "Interior and furnishing services"
+   ]
+  ]
+ },
+ "intro": {
+  "eyebrow": "Our Profile",
+  "heading": [
+   "/",
+   1
+  ],
+  "paragraphs": [
+   [
+    "/about",
+    3
+   ]
+  ],
+  "image": "m108",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": [
+   "/",
+   11
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     12,
+     0
+    ],
+    "image": "m030"
+   },
+   {
+    "title": [
+     "/",
+     12,
+     1
+    ],
+    "image": "m031"
+   },
+   {
+    "title": [
+     "/",
+     12,
+     2
+    ],
+    "image": "m032"
+   },
+   {
+    "title": [
+     "/",
+     12,
+     3
+    ],
+    "image": "m033"
+   },
+   {
+    "title": [
+     "/",
+     12,
+     4
+    ],
+    "image": "m034"
+   },
+   {
+    "title": [
+     "/",
+     12,
+     5
+    ],
+    "image": "m035"
+   },
+   {
+    "title": [
+     "/",
+     12,
+     6
+    ],
+    "image": "m036"
+   },
+   {
+    "title": [
+     "/",
+     12,
+     7
+    ],
+    "image": "m037"
+   },
+   {
+    "title": [
+     "/",
+     12,
+     8
+    ],
+    "image": "m038"
+   },
+   {
+    "title": [
+     "/",
+     12,
+     9
+    ],
+    "image": "m039"
+   },
+   {
+    "title": [
+     "/",
+     12,
+     10
+    ],
+    "image": "m040"
+   },
+   {
+    "title": [
+     "/",
+     12,
+     11
+    ],
+    "image": "m041"
+   },
+   {
+    "title": [
+     "/",
+     12,
+     12
+    ],
+    "image": "m042"
+   }
+  ]
+ },
+ "servicePages": [
+  {
+   "slug": "false-ceiling-false-flooring",
+   "title": [
+    "/",
+    12,
+    0
+   ],
+   "paragraphs": [
+    [
+     "/false-ceiling-e2-80-93false-flooring",
+     4
+    ]
+   ],
+   "images": [
+    [
+     "/gallery-false-ceiling-e2-80-93false-flooring",
+     1
+    ]
+   ]
+  },
+  {
+   "slug": "wall-paneling",
+   "title": [
+    "/",
+    12,
+    1
+   ],
+   "paragraphs": [
+    [
+     "/wall-paneling",
+     1
+    ],
+    [
+     "/wall-paneling",
+     2
+    ],
+    [
+     "/wall-paneling",
+     3
+    ],
+    [
+     "/wall-paneling",
+     4
+    ],
+    [
+     "/wall-paneling",
+     5
+    ]
+   ],
+   "images": [
+    [
+     "/gallery-wall-paneling",
+     1
+    ]
+   ]
+  },
+  {
+   "slug": "aluminium-partitions",
+   "title": [
+    "/",
+    12,
+    2
+   ],
+   "paragraphs": [
+    [
+     "/aluminium-partitions",
+     2
+    ],
+    [
+     "/aluminium-partitions",
+     3
+    ],
+    [
+     "/aluminium-partitions",
+     4
+    ]
+   ],
+   "images": [
+    [
+     "/gallery-aluminium-partitions",
+     1
+    ]
+   ]
+  },
+  {
+   "slug": "furnitures-wardrobes-workstations",
+   "title": [
+    "/",
+    12,
+    3
+   ],
+   "paragraphs": [
+    [
+     "/furnitures-wardrobes-workstations",
+     3
+    ],
+    [
+     "/furnitures-wardrobes-workstations",
+     4
+    ],
+    [
+     "/furnitures-wardrobes-workstations",
+     5
+    ]
+   ],
+   "images": [
+    [
+     "/gallery-furnitures-wardrobes-workstations",
+     1
+    ]
+   ]
+  },
+  {
+   "slug": "acoustics-thermal-insulations",
+   "title": [
+    "/",
+    12,
+    4
+   ],
+   "paragraphs": [
+    [
+     "/acoustics-thermal-insulations",
+     2
+    ],
+    [
+     "/acoustics-thermal-insulations",
+     3
+    ]
+   ],
+   "images": [
+    [
+     "/gallery-acoustics-thermal-insulations",
+     1
+    ]
+   ]
+  },
+  {
+   "slug": "roller-vertical-blinds",
+   "title": [
+    "/",
+    12,
+    5
+   ],
+   "paragraphs": [
+    [
+     "/roller-vertical-blinds",
+     2
+    ],
+    [
+     "/roller-vertical-blinds",
+     3
+    ]
+   ],
+   "images": [
+    [
+     "/gallery-roller-vertical-blinds",
+     1
+    ]
+   ]
+  },
+  {
+   "slug": "gypsum-glass-wooden-partitions",
+   "title": [
+    "/",
+    12,
+    6
+   ],
+   "paragraphs": [
+    [
+     "/gypsum-glass-wooden-partitions",
+     2
+    ],
+    [
+     "/gypsum-glass-wooden-partitions",
+     3
+    ]
+   ],
+   "images": [
+    [
+     "/gallery-gypsum-glass-wooden-partitions",
+     1
+    ]
+   ]
+  },
+  {
+   "slug": "wooden-flooring",
+   "title": [
+    "/",
+    12,
+    7
+   ],
+   "paragraphs": [
+    [
+     "/wooden-flooring",
+     2
+    ]
+   ],
+   "images": [
+    [
+     "/gallery-wooden-flooring",
+     1
+    ]
+   ]
+  },
+  {
+   "slug": "structural-glazing-aluminum-cladding",
+   "title": [
+    "/",
+    12,
+    8
+   ],
+   "paragraphs": [
+    [
+     "/structural-glazing-aluminum-cladding",
+     1
+    ],
+    [
+     "/structural-glazing-aluminum-cladding",
+     2
+    ]
+   ],
+   "list": [
+    "/structural-glazing-aluminum-cladding",
+    3
+   ],
+   "images": [
+    [
+     "/gallery-structural-glazing-aluminum-cladding",
+     1
+    ]
+   ]
+  },
+  {
+   "slug": "civil-works",
+   "title": [
+    "/",
+    12,
+    9
+   ],
+   "paragraphs": [
+    [
+     "/civil-works",
+     2
+    ]
+   ],
+   "images": [
+    [
+     "/gallery-civil-works",
+     1
+    ]
+   ]
+  },
+  {
+   "slug": "fabrication-industrial-shades",
+   "title": [
+    "/",
+    12,
+    10
+   ],
+   "paragraphs": [
+    [
+     "/fabrication-industrial-shades",
+     2
+    ]
+   ],
+   "images": [
+    [
+     "/gallery-fabrication-industrial-shades",
+     1
+    ]
+   ]
+  },
+  {
+   "slug": "home-interiors",
+   "title": [
+    "/",
+    12,
+    11
+   ],
+   "paragraphs": [
+    [
+     "/home-interiors",
+     2
+    ]
+   ],
+   "images": [
+    [
+     "/gallery-home-interiors",
+     1
+    ]
+   ]
+  },
+  {
+   "slug": "showroom-works",
+   "title": [
+    "/",
+    12,
+    12
+   ],
+   "paragraphs": [
+    [
+     "/showroom-works",
+     2
+    ]
+   ],
+   "images": [
+    [
+     "/gallery-showroom-works",
+     1
+    ]
+   ]
+  }
+ ],
+ "process": {
+  "heading": [
+   "/our-20process",
+   0
+  ],
+  "steps": [
+   [
+    [
+     "/our-20process",
+     2
+    ],
+    [
+     "/our-20process",
+     3
+    ]
+   ],
+   [
+    [
+     "/our-20process",
+     5
+    ],
+    [
+     "/our-20process",
+     6
+    ]
+   ],
+   [
+    [
+     "/our-20process",
+     8
+    ],
+    [
+     "/our-20process",
+     9
+    ]
+   ],
+   [
+    [
+     "/our-20process",
+     11
+    ],
+    [
+     "/our-20process",
+     12
+    ]
+   ],
+   [
+    [
+     "/our-20process",
+     14
+    ],
+    [
+     "/our-20process",
+     15
+    ]
+   ],
+   [
+    [
+     "/our-20process",
+     17
+    ],
+    [
+     "/our-20process",
+     18
+    ]
+   ]
+  ]
+ },
+ "featured": {
+  "heading": [
+   "/",
+   13
+  ],
+  "images": [
+   "m111",
+   "m072",
+   "m108",
+   "m075",
+   "m062",
+   "m133",
+   "m140"
+  ]
+ },
+ "highlights": {
+  "heading": [
+   "/vision",
+   0
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     4
+    ],
+    "text": [
+     "/",
+     5
+    ]
+   },
+   {
+    "title": [
+     "/",
+     6
+    ],
+    "text": [
+     "/",
+     7
+    ]
+   },
+   {
+    "title": [
+     "/",
+     8
+    ],
+    "text": "We always believe in striving to deliver quality interior design services to our Clients within their define budget."
+   }
+  ]
+ },
+ "clients": {
+  "heading": [
+   "/clients",
+   0
+  ],
+  "names": [
+   [
+    "/clients",
+    2
+   ],
+   [
+    "/clients",
+    3
+   ]
+  ],
+  "logos": [
+   "m012",
+   "m010",
+   "m007",
+   "m008",
+   "m009",
+   "m011",
+   "m013",
+   "m014",
+   "m015",
+   "m016",
+   "m017"
+  ]
+ },
+ "aboutPage": {
+  "heading": [
+   "/about",
+   0
+  ],
+  "intro": [
+   [
+    "/about",
+    3
+   ]
+  ],
+  "sections": [
+   {
+    "heading": [
+     "/",
+     4
+    ],
+    "paragraphs": [
+     [
+      "/",
+      5
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/",
+     6
+    ],
+    "paragraphs": [
+     [
+      "/",
+      7
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/",
+     8
+    ],
+    "paragraphs": [
+     "We always believe in striving to deliver quality interior design services to our Clients within their define budget."
+    ]
+   },
+   {
+    "heading": [
+     "/vision",
+     1
+    ],
+    "paragraphs": [
+     [
+      "/vision",
+      2,
+      0
+     ],
+     [
+      "/vision",
+      2,
+      1
+     ],
+     [
+      "/vision",
+      2,
+      2
+     ],
+     [
+      "/vision",
+      2,
+      3
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about",
+     4
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      5
+     ]
+    ]
+   }
+  ],
+  "images": [
+   "m133",
+   "m140",
+   "m111",
+   "m135"
+  ]
+ },
+ "team": {
+  "heading": [
+   "/team",
+   0
+  ],
+  "members": [
+   {
+    "name": [
+     "/team",
+     2
+    ],
+    "role": [
+     "/team",
+     3
+    ],
+    "paragraphs": [
+     [
+      "/team",
+      4
+     ],
+     [
+      "/team",
+      5
+     ],
+     [
+      "/team",
+      6
+     ]
+    ],
+    "image": "m020"
+   },
+   {
+    "name": [
+     "/team",
+     8
+    ],
+    "role": [
+     "/team",
+     10
+    ],
+    "paragraphs": [
+     [
+      "/team",
+      9
+     ],
+     [
+      "/team",
+      11
+     ],
+     [
+      "/team",
+      12
+     ],
+     [
+      "/team",
+      13
+     ],
+     [
+      "/team",
+      14
+     ],
+     [
+      "/team",
+      15
+     ],
+     [
+      "/team",
+      16
+     ],
+     [
+      "/team",
+      17
+     ]
+    ],
+    "image": "m021"
+   },
+   {
+    "name": [
+     "/team",
+     19
+    ],
+    "role": [
+     "/team",
+     21
+    ],
+    "paragraphs": [
+     [
+      "/team",
+      20
+     ],
+     [
+      "/team",
+      22
+     ]
+    ],
+    "image": "m022"
+   },
+   {
+    "name": [
+     "/team",
+     24
+    ],
+    "role": [
+     "/team",
+     25
+    ],
+    "paragraphs": [
+     [
+      "/team",
+      26
+     ]
+    ],
+    "image": "m023"
+   }
+  ]
+ },
+ "news": {
+  "heading": [
+   "/news-events",
+   0
+  ],
+  "items": [
+   [
+    [
+     "/news-events",
+     2
+    ],
+    "m024"
+   ],
+   [
+    [
+     "/news-events",
+     4
+    ],
+    "m025"
+   ],
+   [
+    [
+     "/news-events",
+     6
+    ],
+    "m026"
+   ],
+   [
+    [
+     "/news-events",
+     8
+    ],
+    "m027"
+   ],
+   [
+    [
+     "/news-events",
+     10
+    ],
+    "m028"
+   ],
+   [
+    [
+     "/news-events",
+     12
+    ],
+    "m029"
+   ]
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": [
+     "/recent-projects",
+     0
+    ],
+    "images": [
+     [
+      "/recent-projects",
+      1
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/",
+     12,
+     0
+    ],
+    "images": [
+     [
+      "/gallery-false-ceiling-e2-80-93false-flooring",
+      1
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/",
+     12,
+     1
+    ],
+    "images": [
+     [
+      "/gallery-wall-paneling",
+      1
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/",
+     12,
+     2
+    ],
+    "images": [
+     [
+      "/gallery-aluminium-partitions",
+      1
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/",
+     12,
+     3
+    ],
+    "images": [
+     [
+      "/gallery-furnitures-wardrobes-workstations",
+      1
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/",
+     12,
+     4
+    ],
+    "images": [
+     [
+      "/gallery-acoustics-thermal-insulations",
+      1
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/",
+     12,
+     5
+    ],
+    "images": [
+     [
+      "/gallery-roller-vertical-blinds",
+      1
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/",
+     12,
+     6
+    ],
+    "images": [
+     [
+      "/gallery-gypsum-glass-wooden-partitions",
+      1
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/",
+     12,
+     7
+    ],
+    "images": [
+     [
+      "/gallery-wooden-flooring",
+      1
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/",
+     12,
+     8
+    ],
+    "images": [
+     [
+      "/gallery-structural-glazing-aluminum-cladding",
+      1
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/",
+     12,
+     9
+    ],
+    "images": [
+     [
+      "/gallery-civil-works",
+      1
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/",
+     12,
+     10
+    ],
+    "images": [
+     [
+      "/gallery-fabrication-industrial-shades",
+      1
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/",
+     12,
+     11
+    ],
+    "images": [
+     [
+      "/gallery-home-interiors",
+      1
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/",
+     12,
+     12
+    ],
+    "images": [
+     [
+      "/gallery-showroom-works",
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ "contact": {
+  "heading": [
+   "/contact",
+   0
+  ],
+  "intro": [
+   "/contact",
+   2
+  ]
+ },
+ "labels": {
+  "about": "About Us",
+  "profile": "Our Profile",
+  "team": "Our Team",
+  "news": "News & Events",
+  "process": "Our Process",
+  "gallery": "Portfolio",
+  "clients": "Clients",
+  "contact": "Contact Us",
+  "galleryMore": "View more",
+  "allServices": "All services"
+ },
+ "footer": {
+  "about": "We undertake all kinds of interior and furnishing works.",
+  "services": [
+   [
+    "/",
+    12,
+    0
+   ],
+   [
+    "/",
+    12,
+    1
+   ],
+   [
+    "/",
+    12,
+    2
+   ],
+   [
+    "/",
+    12,
+    3
+   ],
+   [
+    "/",
+    12,
+    6
+   ],
+   [
+    "/",
+    12,
+    11
+   ]
+  ]
+ },
+ "video": {
+  "title": "B. & B. Associates",
+  "youtube": "H-Nt_jAjduk"
+ }
+}

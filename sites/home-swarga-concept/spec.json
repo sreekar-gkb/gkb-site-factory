@@ -59,5 +59,149 @@
   "pageHero": "split",
   "footer": "columns"
  },
- "note": "The navy‑ground, dark‑mode layout with angled geometry and solid blue accents draws from Home Swarga’s brand blues, while the premium Bodoni‑FigTree pairing and soft rounded UI give a high‑end, comfortable feel that matches their promise of affordable luxury interiors. (chosen by openai/gpt-oss-120b; brand colours #0078f0, #0060f0, #3090f0, #014aee, #afffff, #007bff) Their own fonts and theme: Raleway + Open Sans, light."
+ "note": "The navy‑ground, dark‑mode layout with angled geometry and solid blue accents draws from Home Swarga’s brand blues, while the premium Bodoni‑FigTree pairing and soft rounded UI give a high‑end, comfortable feel that matches their promise of affordable luxury interiors. (chosen by openai/gpt-oss-120b; brand colours #0078f0, #0060f0, #3090f0, #014aee, #afffff, #007bff) Their own fonts and theme: Raleway + Open Sans, light.",
+ "params": {
+  "hero": {
+   "align": "start"
+  },
+  "about": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none"
+  },
+  "services": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "highlights": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "projects": {
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "stats": {
+   "align": "start"
+  },
+  "process": {
+   "flip": "no",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "reviews": {
+   "orn": "none",
+   "align": "start"
+  },
+  "logos": {
+   "orn": "none"
+  },
+  "cta": {
+   "orn": "none",
+   "align": "start"
+  },
+  "pageHero": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "footer": {
+   "orn": "none",
+   "align": "start"
+  },
+  "motion": {
+   "reveal": "rise",
+   "pace": "even"
+  }
+ },
+ "rhythm": "band-first",
+ "layout": {
+  "hero": {
+   "variant": "fullbleed",
+   "params": {
+    "align": "start"
+   }
+  },
+  "about": {
+   "variant": "badge",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none"
+   }
+  },
+  "services": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "highlights": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "projects": null,
+  "stats": {
+   "variant": "band",
+   "params": {
+    "align": "start"
+   }
+  },
+  "process": {
+   "variant": "steps",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "reviews": {
+   "variant": "spotlight",
+   "params": {
+    "orn": "none",
+    "align": "start"
+   }
+  },
+  "logos": null,
+  "cta": {
+   "variant": "band",
+   "params": {
+    "orn": "none",
+    "align": "start"
+   }
+  },
+  "pageHero": {
+   "variant": "split",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "footer": {
+   "variant": "columns",
+   "params": {
+    "orn": "none",
+    "align": "start"
+   }
+  },
+  "motion": {
+   "variant": "calm",
+   "params": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  }
+ }
 }

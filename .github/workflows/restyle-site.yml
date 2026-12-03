@@ -1,0 +1,91 @@
+name: Restyle a live site
+# Changes a site that is already live, entirely in GitHub Actions: rebuild it with the current kit, give it their own
+# fonts and theme, redesign it, or move one slot to another layout. Every check runs (verify with a second pass on a
+# busy runner, looks different from the other sites); it deploys only when all pass, records the design in the
+# registry and reports in an Issue. Uses the harvest kept in the "harvests" release and the records in sites/<project>/.
+on:
+  workflow_dispatch:
+    inputs:
+      project:
+        description: 'Project, e.g. nestova-interiors-concept (registry/kit-sites.json); "all" = every live site'
+        required: true
+      change:
+        description: 'rebuild | own-theme | redesign | slot=variant (e.g. stats=rings; several: stats=rings,cta=minimal)'
+        default: rebuild
+      deploy:
+        description: 'Deploy when every check passes (no = check only)'
+        type: choice
+        options: ['yes', 'no']
+        default: 'yes'
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: daily-site   # never at the same time as the daily run: both write the registry
+  cancel-in-progress: false
+jobs:
+  restyle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            kit/package-lock.json
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Restyle
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          CLOUDFLARE_AI_TOKEN: ${{ secrets.CLOUDFLARE_AI_TOKEN }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          DEPLOY: ${{ inputs.deploy == 'yes' && '1' || '0' }}
+          PROJECT: ${{ inputs.project }}
+          CHANGE: ${{ inputs.change }}
+        run: |
+          if [ "$PROJECT" = all ]; then
+            LIST=$(node -e "console.log(require('./registry/kit-sites.json').filter(r=>r.layout&&r.url).map(r=>r.project).join(' '))")
+          else LIST="$PROJECT"; fi
+          mkdir -p out/restyle; FAIL=0
+          for P in $LIST; do
+            echo "################ $P"
+            rm -rf out/build && mkdir -p out/build/site
+            if ! gh release download harvests -p "$P.tar.gz" -D out/restyle --clobber; then
+              echo "No kept harvest for $P (release harvests)" | tee out/restyle/$P.md; FAIL=1; continue; fi
+            tar -xzf "out/restyle/$P.tar.gz" -C out/build
+            for f in target.json map.json spec.json; do cp "sites/$P/$f" out/build/ || true; done
+            node pipeline/restyle.mjs "$CHANGE" || FAIL=1
+            cp out/build/summary.md "out/restyle/$P.md" 2>/dev/null || echo "$P: stopped before a summary" > "out/restyle/$P.md"
+            mkdir -p "out/restyle/$P" && cp -r out/build/shots out/build/*.json "out/restyle/$P/" 2>/dev/null || true
+          done
+          exit $FAIL
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: restyle-${{ github.run_number }}
+          path: out/restyle/
+          retention-days: 30
+      - name: Save records
+        if: always()
+        run: |
+          git config user.name "gkb-site-factory[bot]"
+          git config user.email "sreekar-gkb@users.noreply.github.com"
+          git add registry/kit-sites.json registry/looks/ kit/LIBRARY.md sites/ 2>/dev/null || true
+          git commit -m "Restyle run ${{ github.run_number }}: ${{ inputs.project }} (${{ inputs.change }})" || echo "no change"
+          for i in 1 2 3 4 5; do git pull --rebase --autostash && git push && break; sleep $((i * 10)); done
+      - name: Report as an Issue
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create restyle --color 0E8A16 --description "Restyle a live site" 2>/dev/null || true
+          { cat out/restyle/*.md 2>/dev/null || echo "No summary (the run stopped early)."; echo; echo "Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"; } > /tmp/body.md
+          gh issue create --title "Restyle $(date -u +%F): ${{ inputs.project }} (${{ inputs.change }})" --label restyle --body-file /tmp/body.md
