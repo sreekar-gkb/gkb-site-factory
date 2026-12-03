@@ -68,7 +68,8 @@ try {
   step('Build', 'node', ['pipeline/build.mjs']);
   let ok = verify();
   if (ok && !step('Looks different from the other sites', 'node', ['pipeline/looks.mjs', 'check'], { allowFail: true })) {
-    if (change !== 'redesign') throw new Error(`looks too much like ${(read('out/build/looks.json', {}).alike || []).join(', ')}: try change=redesign`);
+    // Any change, a rebuild included (a newer kit can bring two sites closer: BnB rebuilt looked like Nestova): the
+    // design is moved away from the look-alikes automatically instead of stopping for a person to ask for a redesign.
     step('Design moved away from look-alikes', 'node', ['pipeline/spec-ai.mjs'], { env: { LOOKS_AVOID: (read('out/build/looks.json', {}).alike || []).join(',') } });
     step('Build again', 'node', ['pipeline/build.mjs']);
     ok = verify() && step('Looks different (second try)', 'node', ['pipeline/looks.mjs', 'check'], { allowFail: true });
