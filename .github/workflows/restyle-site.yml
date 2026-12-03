@@ -101,9 +101,8 @@ jobs:
         run: |
           git config user.name "gkb-site-factory[bot]"
           git config user.email "sreekar-gkb@users.noreply.github.com"
-          git add registry/kit-sites.json registry/looks/ kit/LIBRARY.md sites/ 2>/dev/null || true
-          git commit -m "Restyle run ${{ github.run_number }}: ${{ inputs.project }} (${{ inputs.change }})" || echo "no change"
-          for i in 1 2 3 4 5; do git pull --rebase --autostash && git push && break; sleep $((i * 10)); done
+          # Only this run's changes, merged onto the latest main (another run may have saved in between).
+          node pipeline/save-records.mjs "Restyle run ${{ github.run_number }}: ${{ inputs.project }} (${{ inputs.change }})"
       - name: Report as an Issue
         if: always()
         env:

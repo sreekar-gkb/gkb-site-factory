@@ -1,0 +1,47 @@
+{
+ "passed": true,
+ "limit": {
+  "structure": 0.85,
+  "colour": 0.9
+ },
+ "compared": 4,
+ "closest": [
+  {
+   "site": "home-swarga-concept",
+   "desktop": {
+    "structure": 0.802,
+    "colour": 0.88
+   },
+   "phone": {
+    "structure": 0.908,
+    "colour": 0.857
+   },
+   "tooAlike": false
+  },
+  {
+   "site": "green-oak-interio-concept",
+   "desktop": {
+    "structure": 0.635,
+    "colour": 0.762
+   },
+   "phone": {
+    "structure": 0.709,
+    "colour": 0.59
+   },
+   "tooAlike": false
+  },
+  {
+   "site": "idesign-interiors-and-decors-concept",
+   "desktop": {
+    "structure": 0.37,
+    "colour": 0.786
+   },
+   "phone": {
+    "structure": 0.565,
+    "colour": 0.606
+   },
+   "tooAlike": false
+  }
+ ],
+ "alike": []
+}

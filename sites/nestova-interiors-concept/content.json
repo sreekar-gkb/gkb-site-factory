@@ -1,0 +1,786 @@
+{
+ "business": {
+  "name": "Nestova Interiors™",
+  "tagline": "",
+  "description": "Transform your home with elegant, functional and personalized interior designs by Nestova Interiors.",
+  "website": "https://nestovainteriors.com/",
+  "phones": [
+   "+91 73300 85240"
+  ],
+  "emails": [
+   "nestovainteriors@gmail.com"
+  ],
+  "whatsapp": "",
+  "address": "505, 5th Floor, Pvt Market, Kothapet - 500035",
+  "hours": "",
+  "socials": {
+   "facebook": "https://www.facebook.com/share/1DbW6Mw6n5/?mibextid=wwXIfr",
+   "instagram": "https://www.instagram.com/nestova_living_spaces"
+  },
+  "city": "Hyderabad",
+  "map": ""
+ },
+ "logo": "/media/logo.webp",
+ "hero": {
+  "heading": "Luxury Interiors for Modern Living",
+  "sub": "Transform your home with elegant, functional and personalized interior designs by Nestova Interiors.",
+  "image": "m001",
+  "ctas": [
+   "Call Now",
+   "Get Free Consultation"
+  ]
+ },
+ "intro": {
+  "eyebrow": "About",
+  "heading": "We are the best Interior, Exterior & Architecture Firm",
+  "paragraphs": [
+   "Nestova Interiors is dedicated to creating elegant and functional living spaces that reflect the lifestyle and personality of every client. With a passion for design and attention to detail, our team transforms ordinary spaces into beautiful interiors that combine comfort, style, and practicality. From modern living rooms to stylish modular kitchens and cozy bedrooms, we design interiors that enhance the way you live.",
+   "At Nestova Interiors, we believe that every space has the potential to become something extraordinary. Our approach focuses on understanding our clients’ needs, preferences, and vision to deliver customized interior solutions. With quality materials, creative designs, and professional execution, we aim to bring timeless aesthetics and lasting value to every home we design."
+  ],
+  "image": "m002",
+  "link": "Know More"
+ },
+ "services": {
+  "heading": "What We Do",
+  "items": [
+   {
+    "title": "Residential Design",
+    "text": "We carefully assess your lifestyle and requirements to design homes that combine comfort, elegance, and functionality.",
+    "image": "m033",
+    "icon": "home"
+   },
+   {
+    "title": "Modular Kitchen Design",
+    "text": "We design modular kitchens that combine smart storage, modern style, and functionality to make everyday cooking easy.",
+    "image": "m021",
+    "icon": "kitchen"
+   },
+   {
+    "title": "Bedroom & Living Room Design",
+    "text": "Our designers create comfortable and stylish living spaces using the perfect mix of colors, textures, and lighting.",
+    "image": "m034",
+    "icon": "bed"
+   }
+  ]
+ },
+ "highlights": {
+  "heading": "Why Choose Us",
+  "items": [
+   {
+    "title": "Certified Quality Raw Material",
+    "text": "We use only premium materials to ensure durability and long-lasting interiors.",
+    "icon": "certificate"
+   },
+   {
+    "title": "Unlimited Design Choices",
+    "text": "Choose from a wide range of layouts, styles, and finishes to match your taste.",
+    "icon": "palette"
+   },
+   {
+    "title": "Factory Made Fine Finishes",
+    "text": "Precision factory manufacturing ensures smooth finish and superior quality.",
+    "icon": "factory"
+   },
+   {
+    "title": "Warranty + After Sales Service",
+    "text": "We provide reliable warranty and dedicated after-sales support.",
+    "icon": "shield"
+   }
+  ]
+ },
+ "featured": {
+  "heading": "Featured Projects",
+  "images": [
+   "m004",
+   "m005",
+   "m006",
+   "m007",
+   "m008",
+   "m009",
+   "m010",
+   "m011"
+  ]
+ },
+ "stats": {
+  "image": "m012",
+  "items": [
+   {
+    "value": "1",
+    "label": "Years of Experienced"
+   },
+   {
+    "value": "15",
+    "label": "Happy Clients"
+   },
+   {
+    "value": "15",
+    "label": "Finished Projects"
+   },
+   {
+    "value": "93",
+    "label": "Working Days"
+   }
+  ]
+ },
+ "testimonials": {
+  "heading": "Our satisfied customer says",
+  "intro": "We take pride in turning houses into homes. Read what our clients have to say about their experience with our design team.",
+  "items": [
+   {
+    "quote": "The TV media unit with the marble finish and backlight has become the focal point of our living room. Excellent craftsmanship!",
+    "name": "Sanjana Reddy",
+    "role": ""
+   },
+   {
+    "quote": "Highly professional team. They understood our requirement for a contemporary guest bedroom and delivered it right on schedule.",
+    "name": "Arjun Kapoor",
+    "role": "IT Professional"
+   },
+   {
+    "quote": "From the Pooja room to the office space, every corner was handled with care. The quality of materials used is top-notch.",
+    "name": "Priya Sharma",
+    "role": "Business Consultant"
+   },
+   {
+    "quote": "The modular kitchen design completely transformed our cooking space. The finish is sleek and the storage is incredibly smart.",
+    "name": "Ananya Rao",
+    "role": "Homeowner, Jubilee Hills"
+   },
+   {
+    "quote": "Our master bedroom wardrobe is exactly what we dreamed of. The rose-tone finish is unique and the sliding mechanism is butter-smooth.",
+    "name": "Vikram Mehta",
+    "role": "Creative Director"
+   }
+  ]
+ },
+ "aboutPage": {
+  "heading": "Welcome to Nestova Interiors",
+  "intro": [
+   "Nestova Interiors, where creativity, innovation, and functionality come together to transform ordinary spaces into inspiring living environments. At Nestova Interiors, we believe that every home, office, and commercial space carries a unique identity waiting to be expressed through thoughtful design and carefully crafted interiors. Our goal is to create spaces that not only look beautiful but also enhance the way people live, work, and experience their surroundings.",
+   "Our design approach begins with understanding the lifestyle, preferences, and aspirations of each client. Every project is unique, and we carefully study the space, the client’s vision, and the practical requirements before creating a design concept. By combining creativity with technical expertise, we ensure that every interior reflects the personality of the client while maintaining elegance, comfort, and functionality.",
+   "Interior design is not simply about decoration; it is about designing environments that improve comfort, efficiency, and overall quality of life. At Nestova Interiors, we specialize in designing modern, stylish, and highly functional spaces that seamlessly blend aesthetics with practicality. Our team pays close attention to every detail, from space planning and furniture layout to color combinations, textures, materials, and lighting.",
+   "Each element is carefully selected to create a balanced and harmonious environment that feels welcoming and sophisticated. We offer a wide range of interior solutions including residential interiors, modular kitchen designs, wardrobe solutions, living room interiors, bedroom designs, office interiors, and complete turnkey interior projects. Whether it is a compact apartment, a spacious villa, or a professional workspace, our team works with dedication to deliver designs that maximize space utilization while maintaining a refined and elegant appearance.",
+   "Our design philosophy is built on simplicity, sophistication, and attention to detail. We believe that great design should be both visually appealing and practical for everyday living. From the initial consultation and concept development to 3D visualization, material selection, and final execution, every stage of the project is handled with professionalism and precision. At Nestova Interiors, client satisfaction is at the heart of everything we do.",
+   "We work closely with our clients throughout the design journey, ensuring transparency, clear communication, and timely delivery. Our commitment is to create interiors that not only meet expectations but exceed them, turning ideas into beautifully crafted spaces that inspire comfort, creativity, and lasting impressions."
+  ],
+  "sections": [
+   {
+    "heading": "Our Vision",
+    "paragraphs": [
+     "Our vision is to redefine interior spaces by blending creativity, technology, and craftsmanship. We aim to create interiors that not only look stunning but also improve the way people experience their homes and workspaces. Every project is an opportunity for us to design environments that inspire comfort, style, and functionality."
+    ]
+   },
+   {
+    "heading": "What Makes Nestova Interiors Unique",
+    "paragraphs": [
+     "At Nestova Interiors, we believe that great design begins with understanding our clients. Each project is approached with a fresh perspective, ensuring that the final outcome reflects the individuality of the space and the people who use it. Our design process focuses on innovation, thoughtful planning, and attention to detail, helping transform ideas into practical and visually appealing interiors.",
+     "We emphasize modern design trends while maintaining timeless elegance, ensuring that every space remains stylish and functional for years to come. Whether it is a residential interior, retail space, or corporate environment, our goal is to create spaces that feel comfortable, elegant, and uniquely personal."
+    ]
+   }
+  ],
+  "images": [
+   "m014",
+   "m015",
+   "m016",
+   "m017"
+  ],
+  "closing": {
+   "heading": "Our Design Philosophy",
+   "paragraphs": [
+    "Our philosophy is simple: every space deserves thoughtful design. We believe that interiors should seamlessly combine aesthetics with practicality, creating environments that support everyday living while expressing creativity. By integrating smart layouts, balanced color palettes, modern materials, and functional design elements, we bring spaces to life in a way that is both beautiful and purposeful."
+   ]
+  }
+ },
+ "products": {
+  "heading": "Our Products",
+  "intro": [
+   "At Nestova Interiors, we provide a wide range of thoughtfully designed interior products that combine style, durability, and functionality. Every product we offer is selected and crafted to enhance the beauty of your space while providing practical solutions for modern living.",
+   "Our collection focuses on quality materials, elegant finishes, and innovative designs that bring harmony and sophistication to residential and commercial interiors. Whether you are furnishing a new space or upgrading an existing one, our products are designed to deliver comfort, efficiency, and visual appeal."
+  ],
+  "groups": [
+   {
+    "title": "Modular Kitchen",
+    "paragraphs": [
+     "A kitchen is one of the most important spaces in any home, and a well-designed modular kitchen can make everyday cooking more convenient and enjoyable. Our modular kitchen solutions are designed to maximize storage, improve workflow, and create a clean, organized cooking environment.",
+     "We offer a variety of layouts, finishes, and materials that suit different preferences and lifestyles. Each kitchen design is planned carefully to ensure efficient space utilization while maintaining a modern and elegant look."
+    ],
+    "images": [
+     "m015",
+     "m018",
+     "m019",
+     "m020",
+     "m021",
+     "m022",
+     "m023",
+     "m024"
+    ]
+   },
+   {
+    "title": "TV Units & Living Room Furniture",
+    "paragraphs": [
+     "The living room is often the centerpiece of a home, and a well-designed TV unit can significantly elevate the overall ambiance of the space. Nestova Interiors offers modern TV units and living room furniture that blend functionality with contemporary design.",
+     "Our designs focus on clean lines, smart storage options, and elegant finishes that create a stylish focal point for your living area."
+    ],
+    "images": [
+     "m025",
+     "m026",
+     "m027",
+     "m028"
+    ]
+   },
+   {
+    "title": "Custom Interior Solutions",
+    "paragraphs": [
+     "Every space is unique, and sometimes standard designs do not meet specific requirements. Nestova Interiors offers customized interior solutions tailored to the individual needs of clients. Our team carefully studies the layout and purpose of the space to create designs that balance aesthetics with functionality."
+    ],
+    "images": [
+     "m016",
+     "m029",
+     "m030",
+     "m031"
+    ]
+   }
+  ]
+ },
+ "serviceDetails": {
+  "intro": [
+   "At Nestova Interiors, we provide comprehensive interior design services that focus on transforming spaces into elegant, functional, and personalized environments. Our team works closely with clients to understand their requirements, lifestyle, and design preferences so that each project reflects a unique identity while maintaining comfort and practicality.",
+   "From concept development to project completion, our services are designed to ensure a smooth and well-organized interior transformation process. Every stage of the project is handled with careful planning, attention to detail, and a commitment to delivering high-quality results."
+  ],
+  "tabs": [
+   {
+    "title": "Residential Interior Design",
+    "paragraphs": [
+     "A home should reflect the personality and lifestyle of the people who live in it. Our residential interior design services focus on creating comfortable and visually appealing living spaces that enhance everyday life.",
+     "We design interiors for apartments, villas, and independent homes, ensuring that each room is thoughtfully planned to provide both functionality and aesthetic balance. Our goal is to create spaces that feel warm, welcoming, and beautifully designed."
+    ],
+    "image": "m033"
+   },
+   {
+    "title": "Commercial Interior Design",
+    "paragraphs": [
+     "Well-designed commercial spaces play a crucial role in creating a professional and engaging environment. Nestova Interiors offers interior design solutions for offices, retail outlets, and business spaces that help create a strong visual identity while improving functionality.",
+     "Our commercial design approach focuses on efficient layouts, modern aesthetics, and environments that support productivity and customer experience."
+    ],
+    "image": "m012"
+   },
+   {
+    "title": "Space Planning & Layout Design",
+    "paragraphs": [
+     "Effective space planning is the foundation of successful interior design. Our team carefully studies the dimensions and structure of each space to develop layouts that maximize usability and comfort.",
+     "Through thoughtful planning, we ensure that every area within a space is utilized efficiently while maintaining visual harmony and ease of movement."
+    ],
+    "image": "m002"
+   },
+   {
+    "title": "Lighting Design",
+    "paragraphs": [
+     "Lighting plays a significant role in defining the atmosphere of an interior space. Our lighting design services focus on selecting and positioning lighting elements that enhance the beauty of interiors while improving visibility and ambiance.",
+     "Proper lighting can highlight architectural features, create mood, and add depth to interior spaces."
+    ],
+    "image": "m001"
+   },
+   {
+    "title": "Interior Renovation & Makeovers",
+    "paragraphs": [
+     "For spaces that need a refreshed appearance, we offer renovation and makeover services that transform outdated interiors into modern and stylish environments.",
+     "Our renovation approach carefully upgrades existing spaces while maintaining structural integrity and enhancing overall aesthetics."
+    ],
+    "image": "m026"
+   },
+   {
+    "title": "Customized Design Solutions",
+    "paragraphs": [
+     "Every project has unique requirements, and sometimes customized solutions are essential to achieve the desired result. Nestova Interiors provides tailored interior design solutions that address specific client needs, ensuring that every detail aligns with the overall vision of the space.",
+     "Our design team works collaboratively with clients to develop creative solutions that combine beauty, functionality, and practicality."
+    ],
+    "image": "m016"
+   },
+   {
+    "title": "Our Commitment to Quality",
+    "paragraphs": [
+     "At Nestova Interiors, our services are guided by a commitment to excellence, creativity, and precision. Each project is approached with a focus on delivering interiors that are visually impressive, thoughtfully designed, and built to enhance the overall experience of the space.",
+     "We strive to create interiors that not only look beautiful but also support comfortable and efficient living and working environments."
+    ],
+    "image": "m004"
+   }
+  ]
+ },
+ "careers": {
+  "sections": [
+   {
+    "heading": "Careers at Nestova Interiors",
+    "paragraphs": [
+     "At Nestova Interiors, we believe that exceptional designs are created by passionate individuals who bring creativity, dedication, and innovation to their work. Our team thrives on collaboration, fresh ideas, and a shared commitment to delivering outstanding interior experiences that transform spaces into beautiful and functional environments.",
+     "We are always excited to welcome talented and motivated individuals who are enthusiastic about design, architecture, creativity, and project execution. Whether you are an experienced professional or someone starting your journey in the interior design industry, Nestova Interiors provides a supportive environment where you can learn, grow, and develop your skills while working on inspiring projects. Our workplace encourages innovation, teamwork, and continuous learning.",
+     "Every team member plays an important role in shaping unique design solutions that meet the needs and aspirations of our clients. We believe in nurturing talent and providing opportunities that help individuals build rewarding careers in the world of interior design.",
+     "By joining Nestova Interiors, you become part of a creative team dedicated to excellence, quality, and customer satisfaction. Together, we aim to design spaces that inspire comfort, beauty, and functionality while setting new standards in modern interior design."
+    ],
+    "list": []
+   },
+   {
+    "heading": "Why Work with Nestova Interiors",
+    "paragraphs": [
+     "Joining Nestova Interiors means becoming part of a team that values creativity, professionalism, and continuous learning. We encourage our team members to explore new design perspectives, experiment with innovative ideas, and develop solutions that enhance interior environments.",
+     "Our workplace culture promotes teamwork, respect, and professional development, allowing individuals to build rewarding careers while contributing to exciting interior design projects."
+    ],
+    "list": []
+   },
+   {
+    "heading": "Opportunities We Offer",
+    "paragraphs": [
+     "Nestova Interiors offers opportunities across various roles related to interior design and project execution. We welcome professionals who have the passion and skills to contribute to the development of inspiring spaces.",
+     "Potential roles may include:",
+     "Each role plays an important part in transforming design ideas into successful interior spaces."
+    ],
+    "list": [
+     "Interior Designers",
+     "Site Supervisors",
+     "3D Visualizers",
+     "Project Coordinators",
+     "Sales & Client Relationship Executives",
+     "Marketing and Digital Media Professionals"
+    ]
+   },
+   {
+    "heading": "A Place to Grow Professionally",
+    "paragraphs": [
+     "We believe that learning never stops in the creative industry. At Nestova Interiors, team members are encouraged to improve their skills, explore new design technologies, and stay updated with industry developments.",
+     "Working with our team provides exposure to diverse interior projects and the opportunity to collaborate with experienced professionals who are passionate about creating inspiring environments."
+    ],
+    "list": []
+   }
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": "Kitchen",
+    "images": [
+     "m015",
+     "m021",
+     "m023",
+     "m020",
+     "m018",
+     "m019",
+     "m022",
+     "m024"
+    ]
+   },
+   {
+    "title": "Living Room",
+    "images": [
+     "m033",
+     "m028",
+     "m027",
+     "m026"
+    ]
+   },
+   {
+    "title": "Bedrooms",
+    "images": [
+     "m034",
+     "m031",
+     "m035",
+     "m036"
+    ]
+   }
+  ]
+ },
+ "blog": {
+  "intro": [
+   "Welcome to the Nestova Interiors Blog, a place where design inspiration meets practical ideas for creating beautiful and comfortable spaces. Our blog is dedicated to sharing insights, trends, and expert perspectives from the world of interior design, helping homeowners and businesses discover creative ways to enhance their environments.",
+   "Interior design is constantly evolving, influenced by new materials, innovative technologies, and changing lifestyle needs. Through this blog, we aim to provide valuable information that helps readers stay updated with the latest design trends while understanding how thoughtful planning can transform ordinary spaces into inspiring interiors."
+  ],
+  "posts": [
+   {
+    "image": "m037",
+    "title": "Design Inspiration for Modern Spaces",
+    "text": "Every space has the potential to reflect creativity and personal style. Our blog features design inspiration that explores different aesthetics, color combinations, and layout ideas suitable for modern homes and workspaces."
+   },
+   {
+    "image": "m038",
+    "title": "Latest Interior Design Trends",
+    "text": "These insights help readers understand how design trends evolve and how they can incorporate fresh ideas into their own spaces while maintaining comfort and functionality. In our blog, we explore current design trends, emerging materials, innovative lighting concepts, and modern styling approaches that are shaping contemporary interiors."
+   },
+   {
+    "image": "m039",
+    "title": "Tips for Better Space Planning",
+    "text": "Good interior design begins with effective space planning. Our blog shares helpful tips on organizing rooms, optimizing layouts, and creating interiors that feel spacious and functional."
+   },
+   {
+    "image": "m040",
+    "title": "Materials, Colors, and Finishes",
+    "text": "Choosing the right materials, colors, and finishes plays an important role in shaping the overall look and feel of an interior space. Understanding how these elements interact with lighting and layout helps create interiors that feel cohesive, elegant, and inviting."
+   }
+  ]
+ },
+ "contact": {
+  "heading": "Contact Nestova Interiors",
+  "intro": "We would love to help you design your dream space. Get in touch with our team today."
+ },
+ "labels": {},
+ "footer": {
+  "about": "We create elegant and functional interior spaces that reflect your lifestyle and personality with modern design and premium quality materials.",
+  "services": [
+   "Interior Design",
+   "Modular Kitchen",
+   "Living Room Design",
+   "Bedroom Interiors",
+   "Home Renovation"
+  ]
+ },
+ "images": [
+  {
+   "id": "m001",
+   "src": "/media/m001.webp",
+   "w": 1900,
+   "h": 1142,
+   "alt": "Interior by Nestova Interiors, photo 1"
+  },
+  {
+   "id": "m002",
+   "src": "/media/m002.webp",
+   "w": 922,
+   "h": 1230,
+   "alt": "Interior by Nestova Interiors, photo 2"
+  },
+  {
+   "id": "m004",
+   "src": "/media/m004.webp",
+   "w": 960,
+   "h": 1280,
+   "alt": "Interior by Nestova Interiors, photo 3"
+  },
+  {
+   "id": "m005",
+   "src": "/media/m005.webp",
+   "w": 960,
+   "h": 1280,
+   "alt": "Interior by Nestova Interiors, photo 4"
+  },
+  {
+   "id": "m006",
+   "src": "/media/m006.webp",
+   "w": 960,
+   "h": 1280,
+   "alt": "Interior by Nestova Interiors, photo 5"
+  },
+  {
+   "id": "m007",
+   "src": "/media/m007.webp",
+   "w": 960,
+   "h": 1280,
+   "alt": "Interior by Nestova Interiors, photo 6"
+  },
+  {
+   "id": "m008",
+   "src": "/media/m008.webp",
+   "w": 960,
+   "h": 1280,
+   "alt": "Interior by Nestova Interiors, photo 7"
+  },
+  {
+   "id": "m009",
+   "src": "/media/m009.webp",
+   "w": 960,
+   "h": 1280,
+   "alt": "Interior by Nestova Interiors, photo 8"
+  },
+  {
+   "id": "m010",
+   "src": "/media/m010.webp",
+   "w": 960,
+   "h": 1280,
+   "alt": "Interior by Nestova Interiors, photo 9"
+  },
+  {
+   "id": "m011",
+   "src": "/media/m011.webp",
+   "w": 960,
+   "h": 1280,
+   "alt": "Interior by Nestova Interiors, photo 10"
+  },
+  {
+   "id": "m012",
+   "src": "/media/m012.webp",
+   "w": 1500,
+   "h": 994,
+   "alt": "Interior by Nestova Interiors, photo 11"
+  },
+  {
+   "id": "m014",
+   "src": "/media/m014.webp",
+   "w": 600,
+   "h": 600,
+   "alt": "Interior by Nestova Interiors, photo 12"
+  },
+  {
+   "id": "m015",
+   "src": "/media/m015.webp",
+   "w": 600,
+   "h": 600,
+   "alt": "Kitchen by Nestova Interiors, photo 1"
+  },
+  {
+   "id": "m016",
+   "src": "/media/m016.webp",
+   "w": 600,
+   "h": 600,
+   "alt": "Custom Interior Solutions by Nestova Interiors, photo 1"
+  },
+  {
+   "id": "m017",
+   "src": "/media/m017.webp",
+   "w": 600,
+   "h": 600,
+   "alt": "Interior by Nestova Interiors, photo 15"
+  },
+  {
+   "id": "m018",
+   "src": "/media/m018.webp",
+   "w": 600,
+   "h": 600,
+   "alt": "Kitchen by Nestova Interiors, photo 5"
+  },
+  {
+   "id": "m019",
+   "src": "/media/m019.webp",
+   "w": 600,
+   "h": 600,
+   "alt": "Kitchen by Nestova Interiors, photo 6"
+  },
+  {
+   "id": "m020",
+   "src": "/media/m020.webp",
+   "w": 600,
+   "h": 600,
+   "alt": "Kitchen by Nestova Interiors, photo 4"
+  },
+  {
+   "id": "m021",
+   "src": "/media/m021.webp",
+   "w": 600,
+   "h": 600,
+   "alt": "Kitchen by Nestova Interiors, photo 2"
+  },
+  {
+   "id": "m022",
+   "src": "/media/m022.webp",
+   "w": 600,
+   "h": 600,
+   "alt": "Kitchen by Nestova Interiors, photo 7"
+  },
+  {
+   "id": "m023",
+   "src": "/media/m023.webp",
+   "w": 600,
+   "h": 600,
+   "alt": "Kitchen by Nestova Interiors, photo 3"
+  },
+  {
+   "id": "m024",
+   "src": "/media/m024.webp",
+   "w": 600,
+   "h": 600,
+   "alt": "Kitchen by Nestova Interiors, photo 8"
+  },
+  {
+   "id": "m025",
+   "src": "/media/m025.webp",
+   "w": 600,
+   "h": 600,
+   "alt": "TV Units & Living Room Furniture by Nestova Interiors, photo 1"
+  },
+  {
+   "id": "m026",
+   "src": "/media/m026.webp",
+   "w": 600,
+   "h": 600,
+   "alt": "Living Room by Nestova Interiors, photo 4"
+  },
+  {
+   "id": "m027",
+   "src": "/media/m027.webp",
+   "w": 600,
+   "h": 600,
+   "alt": "Living Room by Nestova Interiors, photo 3"
+  },
+  {
+   "id": "m028",
+   "src": "/media/m028.webp",
+   "w": 600,
+   "h": 600,
+   "alt": "Living Room by Nestova Interiors, photo 2"
+  },
+  {
+   "id": "m029",
+   "src": "/media/m029.webp",
+   "w": 600,
+   "h": 600,
+   "alt": "Custom Interior Solutions by Nestova Interiors, photo 2"
+  },
+  {
+   "id": "m030",
+   "src": "/media/m030.webp",
+   "w": 600,
+   "h": 600,
+   "alt": "Custom Interior Solutions by Nestova Interiors, photo 3"
+  },
+  {
+   "id": "m031",
+   "src": "/media/m031.webp",
+   "w": 600,
+   "h": 600,
+   "alt": "Bedrooms by Nestova Interiors, photo 2"
+  },
+  {
+   "id": "m033",
+   "src": "/media/m033.webp",
+   "w": 600,
+   "h": 600,
+   "alt": "Living Room by Nestova Interiors, photo 1"
+  },
+  {
+   "id": "m034",
+   "src": "/media/m034.webp",
+   "w": 600,
+   "h": 600,
+   "alt": "Bedrooms by Nestova Interiors, photo 1"
+  },
+  {
+   "id": "m035",
+   "src": "/media/m035.webp",
+   "w": 600,
+   "h": 600,
+   "alt": "Bedrooms by Nestova Interiors, photo 3"
+  },
+  {
+   "id": "m036",
+   "src": "/media/m036.webp",
+   "w": 600,
+   "h": 600,
+   "alt": "Bedrooms by Nestova Interiors, photo 4"
+  },
+  {
+   "id": "m037",
+   "src": "/media/m037.webp",
+   "w": 250,
+   "h": 220,
+   "alt": "Interior by Nestova Interiors, photo 34"
+  },
+  {
+   "id": "m038",
+   "src": "/media/m038.webp",
+   "w": 250,
+   "h": 220,
+   "alt": "Interior by Nestova Interiors, photo 35"
+  },
+  {
+   "id": "m039",
+   "src": "/media/m039.webp",
+   "w": 250,
+   "h": 220,
+   "alt": "Interior by Nestova Interiors, photo 36"
+  },
+  {
+   "id": "m040",
+   "src": "/media/m040.webp",
+   "w": 250,
+   "h": 220,
+   "alt": "Interior by Nestova Interiors, photo 37"
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "from": "/",
+   "label": "Home",
+   "kind": "home"
+  },
+  {
+   "path": "/about-us",
+   "from": "/about-us",
+   "label": "About",
+   "kind": "about"
+  },
+  {
+   "path": "/products",
+   "from": "/products",
+   "label": "Products",
+   "kind": "products"
+  },
+  {
+   "path": "/services",
+   "from": "/services",
+   "label": "Services",
+   "kind": "services"
+  },
+  {
+   "path": "/careers",
+   "from": "/careers",
+   "label": "Careers",
+   "kind": "careers"
+  },
+  {
+   "path": "/gallery",
+   "from": "/gallery",
+   "label": "Gallery",
+   "kind": "gallery"
+  },
+  {
+   "path": "/blog",
+   "from": "/blog",
+   "label": "Blog",
+   "kind": "blog"
+  },
+  {
+   "path": "/contact",
+   "from": "/default/pages/contact",
+   "label": "Contact",
+   "kind": "contact"
+  }
+ ],
+ "menu": [
+  {
+   "label": "Home",
+   "path": "/",
+   "children": []
+  },
+  {
+   "label": "About",
+   "path": "/about-us",
+   "children": []
+  },
+  {
+   "label": "Products",
+   "path": "/products",
+   "children": []
+  },
+  {
+   "label": "Services",
+   "path": "/services",
+   "children": []
+  },
+  {
+   "label": "Careers",
+   "path": "/careers",
+   "children": []
+  },
+  {
+   "label": "Gallery",
+   "path": "/gallery",
+   "children": []
+  },
+  {
+   "label": "Blog",
+   "path": "/blog",
+   "children": []
+  },
+  {
+   "label": "Contact",
+   "path": "/contact",
+   "children": []
+  }
+ ]
+}
