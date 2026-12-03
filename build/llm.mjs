@@ -1,5 +1,8 @@
 // Free-model client for the build stage. Chain for long design files: Gemini Flash -> Cloudflare Workers AI ->
-// Groq -> Gemini Pro -> OpenRouter free models; short judgment calls start with Groq. Waits on rate limits, falls through on errors, and counts every request in
+// Groq -> Gemini Pro -> OpenRouter free models; short judgment calls start with Groq, then GitHub Models.
+// GitHub Models needs no key and no card: in GitHub Actions the workflow's own token (permissions: models: read,
+// passed as GITHUB_MODELS_TOKEN) calls it; its free tier takes about 8k input tokens per request, so it only
+// answers short tasks (design spec, review, photo roles) and is skipped for long ones (the full-site content map). Waits on rate limits, falls through on errors, and counts every request in
 // out/build/llm-usage.json so each Issue reports exactly which models did the work.
 import fs from 'node:fs';
 
@@ -8,6 +11,11 @@ const OR = process.env.OPENROUTER_API_KEY, GQ = process.env.GROQ_API_KEY, GM = p
 // Cloudflare Workers AI (free plan: 10,000 Neurons a day, reset 00:00 UTC; ~400k input tokens on Llama 4 Scout).
 // Token: CLOUDFLARE_AI_TOKEN (Workers AI Read + Edit), separate from the Pages deploy token.
 const CF = process.env.CLOUDFLARE_AI_TOKEN, CF_ACCT = process.env.CLOUDFLARE_ACCOUNT_ID;
+const GH = process.env.GITHUB_MODELS_TOKEN;
+const GH_URL = 'https://models.github.ai/inference/chat/completions';
+// Preferred GitHub Models (first ones in its catalog win); the catalog decides which accept images.
+const GH_PREFER = ['openai/gpt-4.1', 'openai/gpt-4o', 'meta/llama-4-maverick-17b-128e-instruct-fp8', 'deepseek/deepseek-v3-0324', 'openai/gpt-4.1-mini'];
+const GH_MAX_CHARS = 24000; // ~8k tokens: the free tier's input limit per request
 const CF_URL = CF_ACCT && `https://api.cloudflare.com/client/v4/accounts/${CF_ACCT}/ai/v1/chat/completions`;
 // Free-plan models with long context (2026-12): paid-only and withdrawn ones are left out (they answer 403/410).
 const CF_MODELS = [{ id: '@cf/meta/llama-4-scout-17b-16e-instruct', vision: true }, { id: '@cf/google/gemma-4-26b-a4b-it', vision: true }, { id: '@cf/openai/gpt-oss-120b', vision: false }];
@@ -42,6 +50,15 @@ async function getChain() {
       gFlash = ids.filter(id => /-flash/.test(id)).slice(0, 2);
     } catch { gPro = []; gFlash = []; }
   }
+  // GitHub Models: its catalog says which models exist and which take images.
+  let gh = [];
+  if (GH) {
+    try {
+      const d = await (await fetch('https://models.github.ai/catalog/models', { headers: { Authorization: `Bearer ${GH}`, Accept: 'application/vnd.github+json' }, signal: AbortSignal.timeout(20000) })).json();
+      const byId = new Map((Array.isArray(d) ? d : []).map(m => [String(m.id).toLowerCase(), m]));
+      gh = GH_PREFER.filter(id => byId.has(id)).map(id => ({ provider: 'github', model: id, url: GH_URL, key: GH, vision: (byId.get(id).supported_input_modalities || []).includes('image'), maxChars: GH_MAX_CHARS }));
+    } catch { gh = GH_PREFER.slice(0, 2).map(id => ({ provider: 'github', model: id, url: GH_URL, key: GH, vision: /gpt-4/.test(id), maxChars: GH_MAX_CHARS })); }
+  }
   const gm = model => ({ provider: 'gemini', model, url: GM_URL, key: GM, vision: true });
   const orList = [...OR_PREFER.filter(id => free.includes(id) || !free.length), ...free.filter(id => !OR_PREFER.includes(id))].slice(0, 6);
   chain = [
@@ -52,8 +69,9 @@ async function getChain() {
     ...(OR ? orList.map(model => ({ provider: 'openrouter', model, url: 'https://openrouter.ai/api/v1/chat/completions', key: OR, vision: VISION.has(model) })) : []),
     ...(OR ? [...VISION].filter(m => !orList.includes(m)).slice(0, 3).map(model => ({ provider: 'openrouter', model, url: 'https://openrouter.ai/api/v1/chat/completions', key: OR, vision: true })) : []),
     ...(GQ ? GROQ.map(model => ({ provider: 'groq', model, url: 'https://api.groq.com/openai/v1/chat/completions', key: GQ })) : []),
+    ...gh,
   ];
-  if (!chain.length) throw new Error('No model keys (GEMINI_API_KEY / OPENROUTER_API_KEY / GROQ_API_KEY / CLOUDFLARE_AI_TOKEN)');
+  if (!chain.length) throw new Error('No model keys (GEMINI_API_KEY / OPENROUTER_API_KEY / GROQ_API_KEY / CLOUDFLARE_AI_TOKEN / GITHUB_MODELS_TOKEN)');
   console.log('Model chain:', chain.map(p => `${p.provider}:${p.model}`).join(' -> '));
   return chain;
 }
@@ -65,11 +83,14 @@ export async function ask({ system, user, maxTokens = 8000, json = false, label 
   const all = await getChain();
   // Short judgment calls go to Groq first (fast, generous daily limit); long files to OpenRouter (large context).
   const flash = all.filter(p => p.provider === 'gemini' && /flash/.test(p.model)), pro = all.filter(p => p.provider === 'gemini' && !/flash/.test(p.model));
-  const groq = all.filter(p => p.provider === 'groq'), or = all.filter(p => p.provider === 'openrouter'), cf = all.filter(p => p.provider === 'cloudflare');
+  const groq = all.filter(p => p.provider === 'groq'), or = all.filter(p => p.provider === 'openrouter'), cf = all.filter(p => p.provider === 'cloudflare'), gh = all.filter(p => p.provider === 'github');
   // groq: short judgment calls; fast: long tasks that must not crawl (a 550B free model takes 3-4 min per answer).
   // Cloudflare comes before Groq on long tasks: Groq refuses big requests (413), Cloudflare's models take 128-256k tokens.
-  let order = prefer === 'groq' ? [...groq, ...flash, ...cf, ...or, ...pro] : prefer === 'fast' ? [...flash, ...cf, ...groq, ...pro, ...or] : [...flash, ...cf, ...pro, ...or, ...groq];
+  let order = prefer === 'groq' ? [...groq, ...gh, ...flash, ...cf, ...or, ...pro] : prefer === 'fast' ? [...flash, ...cf, ...groq, ...gh, ...pro, ...or] : [...flash, ...gh, ...cf, ...pro, ...or, ...groq];
   if (images.length) order = order.filter(p => p.vision);
+  // Models with a small input limit (GitHub Models' free tier) only get requests that fit.
+  const size = (system || '').length + (user || '').length + images.length * 3000;
+  order = order.filter(p => !p.maxChars || size <= p.maxChars);
   if (!order.length) throw new Error(`No vision-capable model available for ${label}`);
   const content = images.length ? [{ type: 'text', text: user }, ...images.map(url => ({ type: 'image_url', image_url: { url } }))] : user;
   for (const p of order) {

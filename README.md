@@ -16,7 +16,7 @@ for a person to approve. Everything runs in GitHub Actions; no PC needs to be on
 | Content map: pointers into their harvest, never written text; one concept page per page of theirs, their menu | `pipeline/content-ai.mjs` + `pipeline/lib/map.mjs` | free model; code checks every pointer and sends errors back (4 rounds); code plans the pages |
 | Design spec: their brand colour, their fonts and light/dark theme, section variants + parameters, motion | `pipeline/spec-ai.mjs` + `pipeline/lib/color.mjs` + `pipeline/lib/brand-theme.mjs` + `pipeline/lib/layouts.mjs` | free model for taste; code for their fonts/theme, contrast (WCAG AA), uniqueness and no layout reuse per slot |
 | Build the static site from the kit | `pipeline/build.mjs` + `kit/` | code |
-| Verify: 17 checks (their pages = our pages, every photo/text, links, overflow, axe, chat, smoothness, LCP, Lighthouse) | `pipeline/verify.mjs` | code; any failure stops the run |
+| Verify: 17 checks (their pages = our pages, every photo/text, links, overflow, axe, chat, smoothness, LCP, Lighthouse) | `pipeline/verify.mjs` | code; a failed design check is fixed automatically (`pipeline/fix.mjs`, up to 2 rounds: rebuild, verify again); any other failure stops the run |
 | Side-by-side with their current site | `pipeline/compare.mjs` | code |
 | Design review against their site; "hold" stops the deploy | `pipeline/review-ai.mjs` | free vision model |
 | Deploy, live checks, Lighthouse on the live URL | `pipeline/deploy.mjs` | code (wrangler) |
@@ -30,6 +30,7 @@ searches in `data/discovery_queries.json`, then adds the next city automatically
 ## Other workflows
 | Workflow | What it does |
 |---|---|
+| Restyle a live site | Rebuild, their own theme, redesign or one slot to another layout for a live site (or all): every check, automatic fixes, deploy only when all pass, registry and Issue (`pipeline/restyle.mjs`; harvests kept in the private `harvests` release) |
 | Check secrets | Confirms every key still works (pass/fail only, never values) |
 | Discover new businesses | Next few Google Maps searches, slowly (stops on CAPTCHA) + OpenStreetMap weekly; saves `data/discovered.json` |
 | Audit new sites | 100-point rubric: Playwright + Lighthouse measure 74 points, a free vision model the 26-point reviewer share |
@@ -40,7 +41,7 @@ searches in `data/discovery_queries.json`, then adds the next city automatically
 kit/          the Astro site kit every concept is built from (read kit/AGENTS.md; kit/LIBRARY.md = every variant and
               parameter with the layouts still unused, written by `node pipeline/library.mjs`)
 pipeline/     daily run steps (above); fixtures/ = reviewed maps and specs used as examples and tests
-build/        harvest.mjs, llm.mjs (free-model client: Gemini -> OpenRouter -> Groq), pick.py
+build/        harvest.mjs, llm.mjs (free-model client: Gemini, Cloudflare Workers AI, OpenRouter, Groq, GitHub Models), pick.py
 sites/<project>/  inputs and results of every run: map, spec, photo roles, checks, review, email draft
 data/         businesses, scores, queue, redesigned, build_attempts, discovery plan
 registry/     kit-sites.json (design and per-slot layout of every site built; uniqueness), looks/, DESIGN_REGISTRY.md
@@ -48,6 +49,7 @@ discover/ audit/ gate/   finding, scoring and gating businesses
 ```
 
 ## Secrets
+GitHub Models needs no secret: the workflows pass their own token (`permissions: models: read`).
 `GEMINI_API_KEY`, `GROQ_API_KEY`, `OPENROUTER_API_KEY` (free models), `CLOUDFLARE_API_TOKEN` (Account ›
 Cloudflare Pages › Edit) and `CLOUDFLARE_ACCOUNT_ID`. Without the Cloudflare pair the daily run builds, checks
 and reviews but does not deploy.

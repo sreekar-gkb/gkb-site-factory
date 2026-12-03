@@ -29,7 +29,17 @@ function step(name, cmd, args, { allowFail = false, env = {} } = {}) {
   return s.ok;
 }
 // Speed checks can trip on a busy runner: one more full pass before a failure counts.
-const verify = () => step('Verify', 'node', ['pipeline/verify.mjs'], { allowFail: true }) || step('Verify (second pass)', 'node', ['pipeline/verify.mjs'], { allowFail: true });
+const verifyOnce = () => step('Verify', 'node', ['pipeline/verify.mjs'], { allowFail: true }) || step('Verify (second pass)', 'node', ['pipeline/verify.mjs'], { allowFail: true });
+// Automatic fixes (pipeline/fix.mjs) when a design check fails: fixed in code, rebuilt, verified again, at most twice.
+const verify = () => {
+  let ok = verifyOnce();
+  for (let round = 1; !ok && round <= 2; round++) {
+    if (!step(`Automatic fix ${round}`, 'node', ['pipeline/fix.mjs'], { allowFail: true })) break;
+    step(`Build (fix ${round})`, 'node', ['pipeline/build.mjs']);
+    ok = verifyOnce();
+  }
+  return ok;
+};
 
 try {
   if (!T || !fs.existsSync('out/build/site/site.json') || !fs.existsSync('out/build/map.json') || !fs.existsSync('out/build/spec.json'))
@@ -95,6 +105,8 @@ if (status.why) lines.push(`\n**Stopped:** ${status.why}`);
 lines.push('\n### Steps\n| Step | Result | Time |\n|---|---|---|', ...status.steps.map(s => `| ${s.name} | ${s.ok ? 'ok' : 'failed'} | ${s.seconds} s |`));
 if (spec) lines.push(`\n### Design\n${spec.fonts?.display} + ${spec.fonts?.body}, ${spec.mode} mode, ${spec.ground} ground, rhythm ${spec.rhythm || 'band-first'}; ${L.SLOTS.map(s => `${s} ${spec.recipe?.[s]}`).join(', ')}; motion ${spec.motion}`);
 if (status.sharedLayouts?.length) lines.push(`\nSection layouts it shares with an earlier site (kept from its earlier design): ${status.sharedLayouts.join('; ')}`);
+const fixes = read('out/build/fixes.json');
+if (fixes?.length) lines.push(`\n### Automatic fixes\n${fixes.map((f, i) => `- Round ${i + 1}: failed ${f.failed.join(', ') || '-'}; changed ${f.changed.join('; ') || 'nothing'}${f.notFixable.length ? `; not a design problem: ${f.notFixable.join(', ')}` : ''}`).join('\n')}`);
 if (lk) lines.push(`\n### Looks different\n${lk.passed ? 'PASS' : '**TOO ALIKE**'}; closest: ${(lk.closest || []).map(r => `${r.site} (${r.desktop.structure}/${r.desktop.colour})`).join(', ')}`);
 if (v?.results) lines.push('\n### Checks\n' + v.results.map(r => `- ${r.pass ? 'PASS' : '**FAIL**'} ${r.check}${r.details ? `: ${String(r.details).slice(0, 160)}` : ''}`).join('\n'));
 fs.writeFileSync('out/build/summary.md', lines.join('\n'));
