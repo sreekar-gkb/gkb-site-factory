@@ -1,19 +1,19 @@
 {
  "passed": true,
- "at": "2026-12-03T06:58:47.712Z",
+ "at": "2026-12-03T08:12:03.726Z",
  "lighthouse": {
-  "perf": 92,
+  "perf": 86,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 2.3,
+  "lcp_s": 3.1,
   "cls": 0.149,
-  "tbt_ms": 34,
-  "weight_kb": 354,
+  "tbt_ms": 136,
+  "weight_kb": 357,
   "url": "https://rainbow-home-renovation-concept.pages.dev"
  },
  "results": [
   {
-   "check": "all 28 pages load",
+   "check": "all 24 pages load",
    "pass": true,
    "details": ""
   },
@@ -28,14 +28,14 @@
    "details": "missing 0 ; broken 0 "
   },
   {
-   "check": "all 396 text blocks and contact facts present",
+   "check": "all 384 text blocks and contact facts present",
    "pass": true,
    "details": ""
   },
   {
-   "check": "every page of their site has a page here (28 pages)",
+   "check": "every page of their site has a page here (24 pages)",
    "pass": true,
-   "details": "/, /about, /services, /house-renovation, /construction, /kitchen-renovation, /bathroom-renovation, /false-ceilings, /electricals, /plumbing, /carpentry, /dismantling-work, /civil-works, /partitioning, /flooring, /-f0-9f-92-a6-waterproofing, /painting, /earthworks, /projects, /media-gallery, /contact, /page-21, /page-22, /-wprmegamenu-wpr-mega-menu-item-14, /attachment-category/commercial, /attachment-category/green-city, /wp-content/uploads/2023/03/use-of-equipment-jpg, /projects-2"
+   "details": "/, /about, /services, /house-renovation, /construction, /kitchen-renovation, /bathroom-renovation, /false-ceilings, /electricals, /plumbing, /carpentry, /dismantling-work, /civil-works, /partitioning, /flooring, /-f0-9f-92-a6-waterproofing, /painting, /earthworks, /projects, /media-gallery, /contact, /page-21, /page-22, /projects-2"
   },
   {
    "check": "no broken internal links",
@@ -70,17 +70,22 @@
   {
    "check": "page transition (nav click) works",
    "pass": true,
-   "details": "ok (/page-22)"
+   "details": "ok (/about)"
+  },
+  {
+   "check": "navigation reads well (one row, no overlaps, no repeats, real labels)",
+   "pass": true,
+   "details": ""
   },
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 1.81 s, 425 KB loaded before scrolling (156 KB JS)"
+   "details": "LCP 1.10 s, 423 KB loaded before scrolling (157 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
    "pass": true,
-   "details": "2131 chars"
+   "details": "1474 chars"
   },
   {
    "check": "no console or network errors",
@@ -90,12 +95,12 @@
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "311 frames, 95th percentile 16.7 ms, 1 over 50 ms"
+   "details": "297 frames, 95th percentile 16.7 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":83,\"a11y\":100,\"bp\":100,\"lcp_s\":3.5,\"cls\":0.149,\"tbt_ms\":43,\"weight_kb\":555}"
+   "details": "{\"perf\":83,\"a11y\":100,\"bp\":100,\"lcp_s\":3.5,\"cls\":0.149,\"tbt_ms\":52,\"weight_kb\":553}"
   }
  ],
  "lighthouse_local": {
@@ -104,7 +109,7 @@
   "bp": 100,
   "lcp_s": 3.5,
   "cls": 0.149,
-  "tbt_ms": 43,
-  "weight_kb": 555
+  "tbt_ms": 52,
+  "weight_kb": 553
  }
 }

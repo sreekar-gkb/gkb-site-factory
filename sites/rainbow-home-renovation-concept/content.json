@@ -52,11 +52,15 @@
     "text": ""
    },
    {
-    "title": "Bathroom Renovation",
-    "text": ""
+    "title": "Construction",
+    "text": "High-quality construction solutions for new builds, extensions, and structural repairs, executed with precision."
    },
    {
     "title": "Kitchen Renovation",
+    "text": ""
+   },
+   {
+    "title": "Bathroom Renovation",
     "text": ""
    },
    {
@@ -64,27 +68,15 @@
     "text": ""
    },
    {
-    "title": "Reliable and efficient plumbing services to ensure smooth water flow and proper drainage systems for hassle-free living.",
-    "text": ""
+    "title": "Electricals",
+    "text": "Safe and modern electrical installations for residential and commercial spaces, ensuring functionality and compliance with standards."
    },
    {
-    "title": "Safe and modern electrical installations for residential and commercial spaces, ensuring functionality and compliance with standards.",
-    "text": ""
+    "title": "Plumbing",
+    "text": "Reliable and efficient plumbing services to ensure smooth water flow and proper drainage systems for hassle-free living."
    },
    {
-    "title": "Civil Works",
-    "text": ""
-   },
-   {
-    "title": "Structural improvements and repairs to ensure the integrity, safety, and longevity of your property.",
-    "text": ""
-   },
-   {
-    "title": "Custom woodwork for furniture, cabinets, and more, designed and crafted to meet your unique style and functional needs.",
-    "text": ""
-   },
-   {
-    "title": "Flexible, aesthetic partitions for both residential and commercial spaces, creating distinct zones effortlessly.",
+    "title": "Carpentry",
     "text": ""
    },
    {
@@ -92,15 +84,27 @@
     "text": ""
    },
    {
-    "title": "Safe and efficient demolition services for remodeling and renovation projects, minimizing disruption.",
+    "title": "Civil Works",
     "text": ""
    },
    {
-    "title": "High-quality construction solutions for new builds, extensions, and structural repairs, executed with precision.",
+    "title": "Partitioning",
+    "text": "Flexible, aesthetic partitions for both residential and commercial spaces, creating distinct zones effortlessly."
+   },
+   {
+    "title": "Flooring",
     "text": ""
    },
    {
-    "title": "Skilled excavation and ground preparation for construction projects, ensuring a solid foundation for every build.",
+    "title": "Waterproofing",
+    "text": ""
+   },
+   {
+    "title": "Painting",
+    "text": ""
+   },
+   {
+    "title": "Earthworks",
     "text": ""
    }
   ]
@@ -310,8 +314,8 @@
    "Bathroom Renovation",
    "Kitchen Renovation",
    "False Ceilings",
-   "Reliable and efficient plumbing services to ensure smooth water flow and proper drainage systems for hassle-free living.",
-   "Safe and modern electrical installations for residential and commercial spaces, ensuring functionality and compliance with standards."
+   "Plumbing",
+   "Electricals"
   ]
  },
  "images": [
@@ -1724,34 +1728,6 @@
    "ref": "page-22"
   },
   {
-   "path": "/-wprmegamenu-wpr-mega-menu-item-14",
-   "from": "/-wprmegamenu-wpr-mega-menu-item-14",
-   "label": "wpr-mega-menu-item-14",
-   "kind": "page",
-   "ref": "wprmegamenu-wpr-mega-menu-item-14"
-  },
-  {
-   "path": "/attachment-category/commercial",
-   "from": "/attachment-category/commercial",
-   "label": "Commercial",
-   "kind": "page",
-   "ref": "attachment-category-commercial"
-  },
-  {
-   "path": "/attachment-category/green-city",
-   "from": "/attachment-category/green-city",
-   "label": "Green City",
-   "kind": "page",
-   "ref": "attachment-category-green-city"
-  },
-  {
-   "path": "/wp-content/uploads/2023/03/use-of-equipment-jpg",
-   "from": "/wp-content/uploads/2023/03/use-of-equipment-jpg",
-   "label": "use-of-equipment.jpg (1024×683)",
-   "kind": "page",
-   "ref": "wp-content-uploads-2023-03-use-of-equipment-jpg"
-  },
-  {
    "path": "/projects-2",
    "from": "/projects-2",
    "label": "Projects",
@@ -1763,31 +1739,6 @@
   {
    "label": "Home",
    "path": "/",
-   "children": []
-  },
-  {
-   "label": "Home",
-   "path": "/page-22",
-   "children": []
-  },
-  {
-   "label": "wpr-mega-menu-item-14",
-   "path": "/-wprmegamenu-wpr-mega-menu-item-14",
-   "children": []
-  },
-  {
-   "label": "Commercial",
-   "path": "/attachment-category/commercial",
-   "children": []
-  },
-  {
-   "label": "Green City",
-   "path": "/attachment-category/green-city",
-   "children": []
-  },
-  {
-   "label": "use-of-equipment.jpg (1024×683)",
-   "path": "/wp-content/uploads/2023/03/use-of-equipment-jpg",
    "children": []
   },
   {
@@ -1863,11 +1814,6 @@
   },
   {
    "label": "Projects",
-   "path": "/projects",
-   "children": []
-  },
-  {
-   "label": "Projects",
    "path": "/projects-2",
    "children": []
   },
@@ -1879,11 +1825,6 @@
   {
    "label": "Contact",
    "path": "/contact",
-   "children": []
-  },
-  {
-   "label": "Rainbow Home Renovation",
-   "path": "/page-21",
    "children": []
   }
  ],
@@ -2970,89 +2911,6 @@
     }
    ],
    "faq": []
-  },
-  {
-   "id": "wprmegamenu-wpr-mega-menu-item-14",
-   "title": "wpr-mega-menu-item-14",
-   "intro": [],
-   "sections": [
-    {
-     "heading": "Innovation in Construction",
-     "paragraphs": [],
-     "list": [
-      "High-rise Buildings",
-      "Using Modern Techniques",
-      "Modern Architecture and Design",
-      "Allocation of Green Space"
-     ],
-     "images": [
-      "m001",
-      "m055"
-     ]
-    },
-    {
-     "heading": "Complete Package",
-     "paragraphs": [],
-     "list": [
-      "Completed Repairs",
-      "Using Modern Techniques",
-      "Modern Architecture and Design"
-     ],
-     "images": [
-      "m053",
-      "m001"
-     ]
-    }
-   ],
-   "faq": []
-  },
-  {
-   "id": "attachment-category-commercial",
-   "title": "Commercial",
-   "intro": [],
-   "sections": [
-    {
-     "heading": "Nothing Found!",
-     "paragraphs": [
-      "Sorry, but nothing matched your search terms. Please try again with some different keywords."
-     ],
-     "list": [],
-     "images": [
-      "m053",
-      "m001"
-     ]
-    }
-   ],
-   "faq": [],
-   "image": "m001"
-  },
-  {
-   "id": "attachment-category-green-city",
-   "title": "Green City",
-   "intro": [],
-   "sections": [
-    {
-     "heading": "Nothing Found!",
-     "paragraphs": [
-      "Sorry, but nothing matched your search terms. Please try again with some different keywords."
-     ],
-     "list": [],
-     "images": [
-      "m053",
-      "m001"
-     ]
-    }
-   ],
-   "faq": [],
-   "image": "m001"
-  },
-  {
-   "id": "wp-content-uploads-2023-03-use-of-equipment-jpg",
-   "title": "use-of-equipment.jpg (1024×683)",
-   "intro": [],
-   "sections": [],
-   "faq": [],
-   "image": "m007"
   },
   {
    "id": "projects-2",
