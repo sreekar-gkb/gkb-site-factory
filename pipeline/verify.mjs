@@ -78,8 +78,10 @@ const browser = await chromium.launch({ headless: true, args: ['--use-angle=swif
 const errors = [];
 const watch = (pg, where) => {
   // Chrome's "Failed to load resource: ... 404" console line names no file, so HTTP errors are logged from the
-  // response instead (with the URL) and that console line is skipped as a duplicate.
-  pg.on('console', m => { if (m.type() === 'error' && !/^Failed to load resource: the server responded with a status of/.test(m.text())) errors.push(`${where}: ${m.text().slice(0, 200)}`); });
+  // response instead (with the URL) and that console line is skipped as a duplicate. "Permissions policy violation"
+  // comes from YouTube's own player code once a video starts (it asks for compute-pressure), not from the site.
+  const noise = /^Failed to load resource: the server responded with a status of|^Permissions policy violation: compute-pressure/;
+  pg.on('console', m => { if (m.type() === 'error' && !noise.test(m.text())) errors.push(`${where}: ${m.text().slice(0, 200)}`); });
   pg.on('response', r => { if (r.status() >= 400) errors.push(`${where}: HTTP ${r.status()} ${r.url().startsWith(BASE) ? r.url().replace(BASE, '') : r.url().slice(0, 200)}`); });
   pg.on('pageerror', e => errors.push(`${where}: ${String(e).slice(0, 300)}`));
   // Only the site's own files count; third-party embeds (e.g. Google Maps tiles) cancel requests routinely,

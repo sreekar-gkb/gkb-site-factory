@@ -118,8 +118,11 @@ export async function uiChecks({ browser, BASE, paths, site, add, watch }) {
             if (!vis(i) || !i.naturalWidth || i.closest('nav,footer,[data-gkb],[data-menu],.pswp')) continue;
             const b = i.getBoundingClientRect(); if (b.width < 160) continue;
             const name = (i.currentSrc || i.src).split('/').pop().replace(/-(480|960)\.webp$/, '.webp');
-            // Blown up more than 1.75x is visibly soft.
-            if (i.naturalWidth < b.width * dpr / 1.75) out.stretched.push(`${slotOf(i)}: ${name} ${i.naturalWidth}px shown ${Math.round(b.width)}px wide`);
+            // Blown up more than 1.75x is visibly soft. With a srcset, naturalWidth is the width the browser planned for
+            // (the file's width over its density from sizes), so the file's real width comes from its srcset entry.
+            const file = (i.srcset || '').split(',').map(c => c.trim().split(/\s+/)).find(([u]) => u && i.currentSrc.endsWith(u));
+            const realW = file && /^\d+w$/.test(file[1] || '') ? parseInt(file[1], 10) : i.naturalWidth;
+            if (realW < b.width * dpr / 1.75) out.stretched.push(`${slotOf(i)}: ${name} ${realW}px shown ${Math.round(b.width)}px wide`);
             const fit = getComputedStyle(i).objectFit, slot = slotOf(i);
             if (fit === 'cover' && !/hero|pageHero|page/i.test(slot)) {
               const fr = b.width / b.height, nr = i.naturalWidth / i.naturalHeight, k = Math.max(fr, nr) / Math.min(fr, nr);
