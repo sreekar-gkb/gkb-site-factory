@@ -11,7 +11,7 @@ import path from 'node:path';
 import http from 'node:http';
 import { createRequire } from 'node:module';
 import { chromium } from 'playwright';
-import { isErrorPage } from './lib/map.mjs';
+import { isErrorPage, isTheirPage } from './lib/map.mjs';
 
 const require = createRequire(import.meta.url);
 const AXE = fs.readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
@@ -138,7 +138,7 @@ add(`all ${texts.length} text blocks and contact facts present`, !missingText.le
 // the content file gives it (site.pages), and the concept site has no page their site does not have.
 {
   const H = fs.existsSync('out/build/site/site.json') ? JSON.parse(fs.readFileSync('out/build/site/site.json', 'utf8')) : null;
-  const theirs = H ? H.pages.filter(p => !isErrorPage(p)) : [];
+  const theirs = H ? H.pages.filter(isTheirPage) : [];
   const plan = site.pages || [];
   const built = new Set(paths);
   const missing = theirs.filter(p => { const e = plan.find(x => x.from === p.path); return !e || !built.has(e.path); }).map(p => p.path);
@@ -277,6 +277,57 @@ if (target) {
   transOk = new URL(page.url()).pathname.replace(/\/$/, '') === target.replace(/\/$/, '') && (await page.locator('h1').count()) > 0 && errors.length === before;
 }
 add('page transition (nav click) works', transOk, transOk ? `ok (${target})` : `url ${page.url()}, wanted ${target}`);
+
+// Navigation reads well (Rainbow went live with "wpr-mega-menu-item-14", "use-of-equipment.jpg (1024×683)", two
+// "Home" and two "Projects" links, and labels wrapping onto three lines): at every desktop width the bar shows,
+// each top-level label sits on one line, nothing overlaps the logo or the call button or runs off the bar, there
+// are at most 8 top-level entries, no label repeats, and every label in the menu and the footer reads as words.
+{
+  const BAD = /\.(jpe?g|png|webp|gif|svg|pdf)\b|\(\s*\d+\s*[×x]\s*\d+\s*\)|^wpr-|mega-?menu|elementor|^[a-z0-9]+(-[a-z0-9]+){2,}$|^page[- ]?\d+$/i;
+  const navFails = [];
+  const np = await (await browser.newContext({ viewport: { width: 1440, height: 900 } })).newPage(); watch(np, 'nav');
+  for (const w of [1100, 1280, 1440, 1920]) {
+    await np.setViewportSize({ width: w, height: 900 });
+    await np.goto(BASE + '/', { waitUntil: 'load' }); await np.waitForTimeout(300);
+    const n = await np.evaluate(() => {
+      const nav = document.querySelector('header nav[aria-label="Main"]');
+      if (!nav) return null;
+      const r = el => el?.getBoundingClientRect();
+      const over = (a, b) => a && b && a.width && b.width && a.left < b.right && b.left < a.right && a.top < b.bottom && b.top < a.bottom;
+      const top = [...nav.querySelectorAll(':scope > ul > li > a')];
+      const sub = [...nav.querySelectorAll('ul ul a')];
+      const brand = r(document.querySelector('header .nav__brand')), cta = r(document.querySelector('header .nav__cta'));
+      const bar = r(document.querySelector('header'));
+      return {
+        shown: nav.getBoundingClientRect().width > 0, // else the bar shows the menu button at this width
+        top: top.map(a => { const b = r(a), lh = parseFloat(getComputedStyle(a).lineHeight) || parseFloat(getComputedStyle(a).fontSize) * 1.2;
+          return { label: a.textContent.trim(), wraps: b.height > lh * 1.6 + 20, hitsLogo: over(b, brand), hitsCta: over(b, cta), off: b.right > innerWidth || b.left < 0 }; }),
+        sub: sub.map(a => a.textContent.trim()),
+        footer: [...document.querySelectorAll('footer a[href^="/"]')].map(a => a.textContent.trim()).filter(Boolean),
+        tall: bar && bar.height > 140,
+      };
+    });
+    if (!n) continue;
+    const at = `${w}px`;
+    for (const t of n.shown ? n.top : []) {
+      if (t.wraps) navFails.push(`${at}: "${t.label}" wraps onto more than one line`);
+      if (t.hitsLogo || t.hitsCta) navFails.push(`${at}: "${t.label}" overlaps the ${t.hitsLogo ? 'logo' : 'call button'}`);
+      if (t.off) navFails.push(`${at}: "${t.label}" runs off the screen`);
+    }
+    if (n.tall) navFails.push(`${at}: the header is taller than 140 px (the menu does not fit one row)`);
+    if (w === 1440) {
+      if (n.top.length > 8) navFails.push(`${n.top.length} top-level menu entries (at most 8)`);
+      const all = [...n.top.map(t => t.label), ...n.sub];
+      const dup = [...new Set(n.top.map(t => t.label.toLowerCase()).filter((l, i, a) => a.indexOf(l) !== i))];
+      if (dup.length) navFails.push(`repeated menu labels: ${dup.join(', ')}`);
+      // Top bar: short words; dropdown and footer entries may be longer page names, never sentences.
+      const bad = [...new Set([...n.top.map(t => t.label).filter(l => l.length > 28), ...[...all, ...n.footer].filter(l => BAD.test(l) || l.length > 48)])];
+      if (bad.length) navFails.push(`labels that are not words: ${bad.map(l => `"${l}"`).join(', ')}`);
+    }
+  }
+  const uniq = [...new Set(navFails)];
+  add('navigation reads well (one row, no overlaps, no repeats, real labels)', !uniq.length, uniq.slice(0, 8).join(' | '));
+}
 
 
 // Weight and speed of the home page (desktop, local network; real-world numbers come from Lighthouse in CI).

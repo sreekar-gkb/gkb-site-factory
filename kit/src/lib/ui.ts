@@ -43,6 +43,21 @@ function setup() {
   const bar = document.querySelector<HTMLElement>('[data-nav-bar]');
   const onScroll = () => bar?.setAttribute('data-scrolled', String(scrollY > 40));
   onScroll(); on(window, 'scroll', onScroll, { passive: true });
+  // Menu too long for one row (their menu, their words): the bar switches to the menu button, as on phones, instead
+  // of letting labels wrap or run into the logo and the call button.
+  const fit = () => {
+    if (!bar) return;
+    bar.removeAttribute('data-compact');
+    const ul = bar.querySelector<HTMLElement>('nav[aria-label="Main"] > ul'), cta = bar.querySelector<HTMLElement>('.nav__cta'), brand = bar.querySelector<HTMLElement>('.nav__brand');
+    if (!ul || !ul.offsetWidth) return;
+    const u = ul.getBoundingClientRect(), gap = 16, inner = bar.querySelector<HTMLElement>('.nav__in');
+    const tight = ul.scrollWidth > ul.clientWidth + 1 || u.right > innerWidth
+      || (inner && inner.scrollWidth > inner.clientWidth + 1) || (cta && cta.getBoundingClientRect().right > innerWidth)
+      || (cta && cta.offsetWidth && u.right + gap > cta.getBoundingClientRect().left)
+      || (brand && u.left < brand.getBoundingClientRect().right + gap);
+    if (tight) bar.setAttribute('data-compact', '');
+  };
+  fit(); on(window, 'resize', fit, { passive: true }); document.fonts?.ready.then(fit);
 
   // Lightbox: PhotoSwipe (pinch-zoom, swipe, keyboard), loaded only when a photo is first opened. Steps within data-group.
   document.querySelectorAll<HTMLAnchorElement>('[data-lightbox]').forEach(a => on(a, 'click', async e => {
