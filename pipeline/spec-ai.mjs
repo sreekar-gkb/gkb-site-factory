@@ -63,10 +63,10 @@ log.brandColours = candidates;
 const CAT = L.CAT;
 const TOKENS = Object.keys(CAT.tokens), SLOTS = L.SLOTS;
 // Uniqueness: these choices are compared with every earlier site; a new site must differ on at least MIN_DIFF.
-const DIMS = ['mode', 'hero', 'about', 'services', 'highlights', 'projects', 'stats', 'process', 'reviews', 'logos', 'cta', 'pageHero', 'footer', 'motion',
+const DIMS = ['mode', 'rhythm', 'hero', 'about', 'services', 'highlights', 'projects', 'stats', 'process', 'reviews', 'logos', 'cta', 'pageHero', 'footer', 'motion',
   'shape', 'cards', 'buttons', 'heads', 'eyebrow', 'texture', 'fontPair', 'ground'];
 const MIN_DIFF = 9;
-const flat = d => ({ ...d, ...(d.recipe || {}) });
+const flat = d => ({ rhythm: 'band-first', ...d, ...(d.recipe || {}) }); // older registry entries had no rhythm
 const designed = others.filter(r => r.hero || r.recipe?.hero).map(flat);
 const diff = (a, b) => DIMS.filter(k => a[k] !== b[k]);
 const usedLayouts = L.used(REG, T.project);
@@ -195,6 +195,8 @@ for (let guard = 0; guard < 40; guard++) {
 for (const d of designed.filter(d => AVOID.has(d.project))) {
   const heroes = L.variants('hero').filter(o => o !== d.hero && L.fits(site, 'hero', o));
   if (!MODE && c.mode === d.mode) c.mode = Object.keys(CAT.tokens.mode).find(o => o !== d.mode);
+  // Same light or dark theme (often: most of their sites are white): the band rhythm moves instead.
+  if (c.mode === d.mode && (c.rhythm || 'band-first') === (d.rhythm || 'band-first')) c.rhythm = (d.rhythm || 'band-first') === 'band-first' ? 'ground-first' : 'band-first';
   if (!GROUND && c.ground === (d.ground || 'neutral')) c.ground = Object.keys(GROUNDS).filter(g => g !== (d.ground || 'neutral')).sort((a, b) => usage('ground', a) - usage('ground', b))[0];
   // Their own dark ground only fixes the tone when it has a colour: plain black/graphite (neutral) is no brand signal,
   // so a look-alike moves it to a dark tone that goes with their accent (red brand -> plum/espresso bands).

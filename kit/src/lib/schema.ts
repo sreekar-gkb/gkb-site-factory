@@ -99,6 +99,8 @@ export const SpecSchema = z.object({
   heads: z.enum(['normal', 'caps', 'italic']).default('normal'),
   eyebrow: z.enum(['none', 'line', 'dot', 'index']).default('none'),
   texture: z.enum(['none', 'grain']).default('none'),
+  // Section rhythm on the home page: a contrasting band right after the hero, or one section later.
+  rhythm: z.enum(['band-first', 'ground-first']).default('band-first'),
   // Measured by pipeline/build.mjs: a 'light' logo vanishes on light grounds, a 'dark' one on dark grounds.
   logoTone: z.enum(['light', 'dark', 'mixed']).default('mixed'),
   // Which variant of each section the site uses (src/sections/<Type><Variant>.astro); options per slot in catalog.json.

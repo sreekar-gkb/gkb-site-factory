@@ -20,7 +20,7 @@ import Products from '../views/Products.astro';
 import Service from '../views/Service.astro';
 import Services from '../views/Services.astro';
 import Team from '../views/Team.astro';
-import { site, hasPage, route } from '../lib/site';
+import { site, spec, hasPage, route } from '../lib/site';
 import { recipe as r, overlayHero, CATALOG, count } from '../lib/recipe';
 
 // Every variant file, by name: src/sections/<Slot><Variant>.astro (variants are listed in src/design/catalog.json).
@@ -43,7 +43,8 @@ const showsLogos = !!LOGOS && !showsNames;
 // The split hero already shows the numbers; other heroes get a numbers section.
 const showStats = site.stats && r.hero !== 'split';
 // Alternate tones for sections in order of appearance.
-let k = 0; const tone = () => (k++ % 2 === 0 ? 't-alt' : 't-base');
+// spec.rhythm: the contrasting band comes right after the hero (band-first) or one section later (ground-first).
+let k = spec.rhythm === 'ground-first' ? 1 : 0; const tone = () => (k++ % 2 === 0 ? 't-alt' : 't-base');
 // Content of pages their site does not have (see the comment at the top).
 const svcLeft = (site.servicePages ?? []).filter(s => !route('service', s.slug));
 const left = {

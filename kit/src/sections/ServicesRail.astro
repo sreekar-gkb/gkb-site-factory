@@ -1,6 +1,7 @@
 ---
 // Services "rail": a sideways rail of tall photo cards you can drag or swipe (Embla, loaded only here),
-// with arrow buttons and a progress line. Services without a photo show their icon on a tinted card.
+// with arrow buttons and a progress line. A service without a photo is a text card of the same height: a large
+// accent icon, its title set larger, its own text and a link at the foot (never an empty photo box).
 import Img from '../components/Img.astro';
 import Icon from '../components/Icon.astro';
 import SectionHead from '../components/SectionHead.astro';
@@ -19,10 +20,18 @@ const { tone = 't-base' } = Astro.props as { tone?: string };
       <ul class="rail__track">
         {site.services.items.map((s, i) => (
           <li class="rail__slide">
-            <a class="sr__card card" href={serviceHref(s.title)} data-glow>
-              <div class="sr__img photo p-ratio">{s.image ? <Img id={s.image} sizes="(max-width: 700px) 80vw, 30vw" /> : <span class="sr__icon"><Icon name={s.icon ?? 'sofa'} size={56} /></span>}</div>
-              <div class="sr__body"><h3>{s.title}</h3>{s.text && <p class="muted">{s.text}</p>}</div>
-            </a>
+            {s.image ? (
+              <a class="sr__card card" href={serviceHref(s.title)} data-glow>
+                <div class="sr__img photo p-ratio"><Img id={s.image} sizes="(max-width: 700px) 80vw, 30vw" /></div>
+                <div class="sr__body"><h3>{s.title}</h3>{s.text && <p class="muted">{s.text}</p>}</div>
+              </a>
+            ) : (
+              <a class="sr__card sr__card--text card" href={serviceHref(s.title)} data-glow>
+                <span class="sr__icon"><Icon name={s.icon ?? ['sofa', 'lamp-ceiling', 'bed-double', 'cooking-pot', 'armchair', 'ruler'][i % 6]} size={34} /></span>
+                <div class="sr__body"><h3>{s.title}</h3>{s.text && <p class="muted">{s.text}</p>}</div>
+                <span class="sr__more">View service <Icon name="arrow" size={16} /></span>
+              </a>
+            )}
           </li>
         ))}
       </ul>
@@ -38,10 +47,17 @@ const { tone = 't-base' } = Astro.props as { tone?: string };
   .sr__card { display: grid; height: 100%; overflow: hidden; text-decoration: none; }
   .sr__img { aspect-ratio: 4 / 5; border-radius: 0; display: grid; place-items: center; }
   .sr__img :global(img) { width: 100%; height: 100%; object-fit: cover; }
-  .sr__icon { color: var(--accent-text); }
+  .sr__card--text { grid-template-rows: auto 1fr auto; align-content: start; padding: 30px 26px 26px; min-height: 100%;
+    background: linear-gradient(160deg, color-mix(in srgb, var(--accent) 10%, var(--surface)), var(--surface) 60%); }
+  .sr__card--text .sr__body { padding: 0; }
+  .sr__card--text .sr__body h3 { font-size: clamp(1.4rem, .8vw + 1.1rem, 1.8rem); margin: 26px 0 12px; }
+  .sr__icon { display: grid; place-items: center; width: 72px; height: 72px; border-radius: 999px; color: var(--accent-ink); background: var(--accent); }
+  .sr__more { display: inline-flex; gap: 10px; align-items: center; margin-top: 24px; font: 600 .76rem/1 var(--font-body); letter-spacing: .16em; text-transform: uppercase; color: var(--accent-text); }
+  .sr__card--text:hover .sr__more :global(svg) { transform: translateX(4px); }
+  .sr__more :global(svg) { transition: transform .3s; }
   .sr__body { padding: 22px 24px 26px; }
   .sr__body h3 { margin: 8px 0 6px; font-size: clamp(1.15rem, .5vw + 1rem, 1.4rem); }
   .sr__body p { font-size: .92rem; margin: 0; }
   :global([data-plane="layered"]) .rail__track { padding-bottom: 28px; padding-right: 28px; gap: 26px; }
-  .sr__card:hover :global(img) { transform: scale(1.06); }
+  .sr__card:hover :global(img) { transform: scale(1.03); }
 </style>
