@@ -64,7 +64,10 @@ const paths = walk(DIST)
 const browser = await chromium.launch({ headless: true, args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
 const errors = [];
 const watch = (pg, where) => {
-  pg.on('console', m => { if (m.type() === 'error') errors.push(`${where}: ${m.text().slice(0, 200)}`); });
+  // Chrome's "Failed to load resource: ... 404" console line names no file, so HTTP errors are logged from the
+  // response instead (with the URL) and that console line is skipped as a duplicate.
+  pg.on('console', m => { if (m.type() === 'error' && !/^Failed to load resource: the server responded with a status of/.test(m.text())) errors.push(`${where}: ${m.text().slice(0, 200)}`); });
+  pg.on('response', r => { if (r.status() >= 400) errors.push(`${where}: HTTP ${r.status()} ${r.url().startsWith(BASE) ? r.url().replace(BASE, '') : r.url().slice(0, 200)}`); });
   pg.on('pageerror', e => errors.push(`${where}: ${String(e).slice(0, 300)}`));
   // Only the site's own files count; third-party embeds (e.g. Google Maps tiles) cancel requests routinely,
   // and requests cancelled because the test moved to the next page are not failures.
