@@ -1,0 +1,740 @@
+{
+ "business": {
+  "name": "Green Oak Interio",
+  "tagline": "",
+  "description": "Welcome To Green Oak. To be a leader in the interior design industry by providing enhanced services, relationship and profitability.",
+  "website": "http://www.greenoakinterio.com/",
+  "phones": [
+   "+91 70955 77770",
+   "+91 98480 36236"
+  ],
+  "emails": [
+   "greenoakinterio@gmail.com"
+  ],
+  "whatsapp": "",
+  "address": "FLAT NO GF1, 1ST FLOOR, PLOT NO 21, PARK AVENUE COLONY, AMEERPET, HYDERABAD - 500016",
+  "hours": "",
+  "socials": {
+   "facebook": "https://www.facebook.com/greenoakinterio/?ref=bookmarks",
+   "instagram": "https://www.instagram.com/greenoakinterio/"
+  },
+  "city": "Hyderabad",
+  "map": ""
+ },
+ "logo": "/media/logo.webp",
+ "hero": {
+  "heading": "Welcome To Green Oak",
+  "sub": "To be a leader in the interior design industry by providing enhanced services, relationship and profitability.",
+  "image": "m054",
+  "ctas": [
+   "Call Now",
+   "Contact Us"
+  ]
+ },
+ "intro": {
+  "eyebrow": "About",
+  "heading": "About Us",
+  "paragraphs": [
+   "“Places and materials always represent the starting point. Traditions and customer’s tastes and wishes are the finishing line. ” Interior Design firm, Green Oak Interio has been founded in Hyderabad now has a staff of 10 people, including employees and associates. Great emphasis is placed on using strengths in high quality interior craftsmanship, providing the necessary continuity between the project and its realization, as well as defining the distinctive way of doing interiors.",
+   "Despite its knowledge and experience covering, Green Oak Interio is particularly focused on Interior Design projects for luxury Villas, Apartments and Office spaces both in Hyderabad and pan India."
+  ],
+  "image": "m033",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": "Portfolio",
+  "items": [
+   {
+    "title": "Modular Kitchen Designs",
+    "text": "",
+    "image": "m014"
+   },
+   {
+    "title": "Wardrobe Designs",
+    "text": "",
+    "image": "m022"
+   },
+   {
+    "title": "TV Unit Designs",
+    "text": "",
+    "image": "m027"
+   },
+   {
+    "title": "Pooja Unit Designs",
+    "text": "",
+    "image": "m035"
+   },
+   {
+    "title": "Office Space Designs",
+    "text": "",
+    "image": "m039"
+   },
+   {
+    "title": "False Ceiling Designs",
+    "text": "",
+    "image": "m043"
+   },
+   {
+    "title": "Living Room Designs",
+    "text": "",
+    "image": "m047"
+   },
+   {
+    "title": "Bedroom Designs",
+    "text": "",
+    "image": "m054"
+   }
+  ]
+ },
+ "highlights": {
+  "heading": "Core values",
+  "items": [
+   {
+    "title": "Core values",
+    "text": "We believe in treating our customers with respect and faith. We grow through creativity, invention and innovation. We integrate honesty, integrity and business ethics into all aspects of our business functioning."
+   }
+  ]
+ },
+ "featured": {
+  "heading": "Portfolio",
+  "images": [
+   "m001",
+   "m002",
+   "m014",
+   "m022",
+   "m027",
+   "m039",
+   "m046",
+   "m055"
+  ]
+ },
+ "aboutPage": {
+  "heading": "About Us",
+  "intro": [
+   "“Places and materials always represent the starting point. Traditions and customer’s tastes and wishes are the finishing line. ” Interior Design firm, Green Oak Interio has been founded in Hyderabad now has a staff of 10 people, including employees and associates. Great emphasis is placed on using strengths in high quality interior craftsmanship, providing the necessary continuity between the project and its realization, as well as defining the distinctive way of doing interiors.",
+   "Despite its knowledge and experience covering, Green Oak Interio is particularly focused on Interior Design projects for luxury Villas, Apartments and Office spaces both in Hyderabad and pan India."
+  ],
+  "sections": [
+   {
+    "heading": "Core values",
+    "paragraphs": [
+     "We believe in treating our customers with respect and faith. We grow through creativity, invention and innovation. We integrate honesty, integrity and business ethics into all aspects of our business functioning."
+    ]
+   }
+  ],
+  "images": [
+   "m005"
+  ]
+ },
+ "clients": {
+  "heading": "Brands",
+  "intro": "",
+  "names": [],
+  "logos": [
+   "m006",
+   "m007",
+   "m008",
+   "m009",
+   "m010",
+   "m011",
+   "m012",
+   "m013"
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": "Modular Kitchen Designs",
+    "images": [
+     "m014",
+     "m015",
+     "m016",
+     "m017",
+     "m018",
+     "m019",
+     "m020",
+     "m021"
+    ]
+   },
+   {
+    "title": "Wardrobe Designs",
+    "images": [
+     "m022",
+     "m023",
+     "m024",
+     "m025",
+     "m026"
+    ]
+   },
+   {
+    "title": "TV Unit Designs",
+    "images": [
+     "m027",
+     "m028",
+     "m029",
+     "m030",
+     "m031",
+     "m032",
+     "m033",
+     "m034"
+    ]
+   },
+   {
+    "title": "Pooja Unit Designs",
+    "images": [
+     "m035",
+     "m036",
+     "m037",
+     "m038"
+    ]
+   },
+   {
+    "title": "Office Space Designs",
+    "images": [
+     "m039",
+     "m040",
+     "m041",
+     "m042"
+    ]
+   },
+   {
+    "title": "False Ceiling Designs",
+    "images": [
+     "m043",
+     "m044",
+     "m045",
+     "m046"
+    ]
+   },
+   {
+    "title": "Living Room Designs",
+    "images": [
+     "m047",
+     "m048",
+     "m049",
+     "m050",
+     "m051",
+     "m052",
+     "m053"
+    ]
+   },
+   {
+    "title": "Bedroom Designs",
+    "images": [
+     "m054",
+     "m055",
+     "m056",
+     "m057",
+     "m058",
+     "m059",
+     "m060",
+     "m061"
+    ]
+   }
+  ]
+ },
+ "contact": {
+  "heading": "Contact Us",
+  "intro": "FLAT NO GF1, 1ST FLOOR, PLOT NO 21, PARK AVENUE COLONY, AMEERPET, HYDERABAD - 500016"
+ },
+ "labels": {
+  "about": "About Us",
+  "services": "Portfolio",
+  "gallery": "Portfolio",
+  "contact": "Contact Us"
+ },
+ "footer": {
+  "about": "“Places and materials always represent the starting point. Traditions and customer’s tastes and wishes are the finishing line. Thanks to this approach, the style is shared on each new project, changing every time in a unique and custom made experience.” Interior Design firm, Green Oak Interio has been founded in Hyderabad now has a staff of 10 people, including employees and associates. Great emphasis is placed on using strengths in high quality interior craftsmanship, providing the necessary continuity between the project and its realization, as well as defining the distinctive way of doing interiors. Despite its knowledge and experience covering, Green Oak Interio is particularly focused on Interior Design projects for luxury Villas, Apartments and Office spaces both in Hyderabad and pan India.",
+  "services": [
+   "Modular Kitchen Designs",
+   "Wardrobe Designs",
+   "TV Unit Designs",
+   "Pooja Unit Designs",
+   "Office Space Designs",
+   "False Ceiling Designs"
+  ]
+ },
+ "images": [
+  {
+   "id": "m001",
+   "src": "/media/m001.webp",
+   "w": 1250,
+   "h": 800,
+   "alt": "Submit Your Details and Resume by Green Oak Interio, photo 1"
+  },
+  {
+   "id": "m002",
+   "src": "/media/m002.webp",
+   "w": 1250,
+   "h": 800,
+   "alt": "Interior by Green Oak Interio, photo 2"
+  },
+  {
+   "id": "m005",
+   "src": "/media/m005.webp",
+   "w": 1250,
+   "h": 500,
+   "alt": "Interior by Green Oak Interio, photo 3"
+  },
+  {
+   "id": "m006",
+   "src": "/media/m006.webp",
+   "w": 415,
+   "h": 185,
+   "alt": "Client logo 1"
+  },
+  {
+   "id": "m007",
+   "src": "/media/m007.webp",
+   "w": 415,
+   "h": 185,
+   "alt": "Client logo 2"
+  },
+  {
+   "id": "m008",
+   "src": "/media/m008.webp",
+   "w": 415,
+   "h": 185,
+   "alt": "Client logo 3"
+  },
+  {
+   "id": "m009",
+   "src": "/media/m009.webp",
+   "w": 415,
+   "h": 185,
+   "alt": "Client logo 4"
+  },
+  {
+   "id": "m010",
+   "src": "/media/m010.webp",
+   "w": 415,
+   "h": 185,
+   "alt": "Client logo 5"
+  },
+  {
+   "id": "m011",
+   "src": "/media/m011.webp",
+   "w": 415,
+   "h": 185,
+   "alt": "Client logo 6"
+  },
+  {
+   "id": "m012",
+   "src": "/media/m012.webp",
+   "w": 415,
+   "h": 185,
+   "alt": "Client logo 7"
+  },
+  {
+   "id": "m013",
+   "src": "/media/m013.webp",
+   "w": 415,
+   "h": 185,
+   "alt": "Client logo 8"
+  },
+  {
+   "id": "m014",
+   "src": "/media/m014.webp",
+   "w": 858,
+   "h": 554,
+   "alt": "Modular Kitchen Designs by Green Oak Interio, photo 1"
+  },
+  {
+   "id": "m015",
+   "src": "/media/m015.webp",
+   "w": 858,
+   "h": 554,
+   "alt": "Modular Kitchen Designs by Green Oak Interio, photo 2"
+  },
+  {
+   "id": "m016",
+   "src": "/media/m016.webp",
+   "w": 858,
+   "h": 554,
+   "alt": "Modular Kitchen Designs by Green Oak Interio, photo 3"
+  },
+  {
+   "id": "m017",
+   "src": "/media/m017.webp",
+   "w": 858,
+   "h": 554,
+   "alt": "Modular Kitchen Designs by Green Oak Interio, photo 4"
+  },
+  {
+   "id": "m018",
+   "src": "/media/m018.webp",
+   "w": 800,
+   "h": 450,
+   "alt": "Modular Kitchen Designs by Green Oak Interio, photo 5"
+  },
+  {
+   "id": "m019",
+   "src": "/media/m019.webp",
+   "w": 1200,
+   "h": 675,
+   "alt": "Modular Kitchen Designs by Green Oak Interio, photo 6"
+  },
+  {
+   "id": "m020",
+   "src": "/media/m020.webp",
+   "w": 1200,
+   "h": 675,
+   "alt": "Modular Kitchen Designs by Green Oak Interio, photo 7"
+  },
+  {
+   "id": "m021",
+   "src": "/media/m021.webp",
+   "w": 800,
+   "h": 450,
+   "alt": "Modular Kitchen Designs by Green Oak Interio, photo 8"
+  },
+  {
+   "id": "m022",
+   "src": "/media/m022.webp",
+   "w": 858,
+   "h": 554,
+   "alt": "Wardrobe Designs by Green Oak Interio, photo 1"
+  },
+  {
+   "id": "m023",
+   "src": "/media/m023.webp",
+   "w": 858,
+   "h": 554,
+   "alt": "Wardrobe Designs by Green Oak Interio, photo 2"
+  },
+  {
+   "id": "m024",
+   "src": "/media/m024.webp",
+   "w": 858,
+   "h": 554,
+   "alt": "Wardrobe Designs by Green Oak Interio, photo 3"
+  },
+  {
+   "id": "m025",
+   "src": "/media/m025.webp",
+   "w": 858,
+   "h": 554,
+   "alt": "Wardrobe Designs by Green Oak Interio, photo 4"
+  },
+  {
+   "id": "m026",
+   "src": "/media/m026.webp",
+   "w": 800,
+   "h": 450,
+   "alt": "Wardrobe Designs by Green Oak Interio, photo 5"
+  },
+  {
+   "id": "m027",
+   "src": "/media/m027.webp",
+   "w": 800,
+   "h": 450,
+   "alt": "TV Unit Designs by Green Oak Interio, photo 1"
+  },
+  {
+   "id": "m028",
+   "src": "/media/m028.webp",
+   "w": 858,
+   "h": 554,
+   "alt": "TV Unit Designs by Green Oak Interio, photo 2"
+  },
+  {
+   "id": "m029",
+   "src": "/media/m029.webp",
+   "w": 858,
+   "h": 554,
+   "alt": "TV Unit Designs by Green Oak Interio, photo 3"
+  },
+  {
+   "id": "m030",
+   "src": "/media/m030.webp",
+   "w": 858,
+   "h": 554,
+   "alt": "TV Unit Designs by Green Oak Interio, photo 4"
+  },
+  {
+   "id": "m031",
+   "src": "/media/m031.webp",
+   "w": 800,
+   "h": 450,
+   "alt": "TV Unit Designs by Green Oak Interio, photo 5"
+  },
+  {
+   "id": "m032",
+   "src": "/media/m032.webp",
+   "w": 1200,
+   "h": 675,
+   "alt": "TV Unit Designs by Green Oak Interio, photo 6"
+  },
+  {
+   "id": "m033",
+   "src": "/media/m033.webp",
+   "w": 1200,
+   "h": 675,
+   "alt": "TV Unit Designs by Green Oak Interio, photo 7"
+  },
+  {
+   "id": "m034",
+   "src": "/media/m034.webp",
+   "w": 1200,
+   "h": 675,
+   "alt": "TV Unit Designs by Green Oak Interio, photo 8"
+  },
+  {
+   "id": "m035",
+   "src": "/media/m035.webp",
+   "w": 858,
+   "h": 554,
+   "alt": "Pooja Unit Designs by Green Oak Interio, photo 1"
+  },
+  {
+   "id": "m036",
+   "src": "/media/m036.webp",
+   "w": 858,
+   "h": 554,
+   "alt": "Pooja Unit Designs by Green Oak Interio, photo 2"
+  },
+  {
+   "id": "m037",
+   "src": "/media/m037.webp",
+   "w": 858,
+   "h": 554,
+   "alt": "Pooja Unit Designs by Green Oak Interio, photo 3"
+  },
+  {
+   "id": "m038",
+   "src": "/media/m038.webp",
+   "w": 858,
+   "h": 554,
+   "alt": "Pooja Unit Designs by Green Oak Interio, photo 4"
+  },
+  {
+   "id": "m039",
+   "src": "/media/m039.webp",
+   "w": 858,
+   "h": 554,
+   "alt": "Office Space Designs by Green Oak Interio, photo 1"
+  },
+  {
+   "id": "m040",
+   "src": "/media/m040.webp",
+   "w": 858,
+   "h": 554,
+   "alt": "Office Space Designs by Green Oak Interio, photo 2"
+  },
+  {
+   "id": "m041",
+   "src": "/media/m041.webp",
+   "w": 858,
+   "h": 554,
+   "alt": "Office Space Designs by Green Oak Interio, photo 3"
+  },
+  {
+   "id": "m042",
+   "src": "/media/m042.webp",
+   "w": 858,
+   "h": 554,
+   "alt": "Office Space Designs by Green Oak Interio, photo 4"
+  },
+  {
+   "id": "m043",
+   "src": "/media/m043.webp",
+   "w": 858,
+   "h": 554,
+   "alt": "False Ceiling Designs by Green Oak Interio, photo 1"
+  },
+  {
+   "id": "m044",
+   "src": "/media/m044.webp",
+   "w": 858,
+   "h": 554,
+   "alt": "False Ceiling Designs by Green Oak Interio, photo 2"
+  },
+  {
+   "id": "m045",
+   "src": "/media/m045.webp",
+   "w": 858,
+   "h": 554,
+   "alt": "False Ceiling Designs by Green Oak Interio, photo 3"
+  },
+  {
+   "id": "m046",
+   "src": "/media/m046.webp",
+   "w": 858,
+   "h": 554,
+   "alt": "False Ceiling Designs by Green Oak Interio, photo 4"
+  },
+  {
+   "id": "m047",
+   "src": "/media/m047.webp",
+   "w": 858,
+   "h": 554,
+   "alt": "Living Room Designs by Green Oak Interio, photo 1"
+  },
+  {
+   "id": "m048",
+   "src": "/media/m048.webp",
+   "w": 858,
+   "h": 554,
+   "alt": "Living Room Designs by Green Oak Interio, photo 2"
+  },
+  {
+   "id": "m049",
+   "src": "/media/m049.webp",
+   "w": 858,
+   "h": 554,
+   "alt": "Living Room Designs by Green Oak Interio, photo 3"
+  },
+  {
+   "id": "m050",
+   "src": "/media/m050.webp",
+   "w": 858,
+   "h": 554,
+   "alt": "Living Room Designs by Green Oak Interio, photo 4"
+  },
+  {
+   "id": "m051",
+   "src": "/media/m051.webp",
+   "w": 1200,
+   "h": 675,
+   "alt": "Living Room Designs by Green Oak Interio, photo 5"
+  },
+  {
+   "id": "m052",
+   "src": "/media/m052.webp",
+   "w": 1200,
+   "h": 675,
+   "alt": "Living Room Designs by Green Oak Interio, photo 6"
+  },
+  {
+   "id": "m053",
+   "src": "/media/m053.webp",
+   "w": 800,
+   "h": 450,
+   "alt": "Living Room Designs by Green Oak Interio, photo 7"
+  },
+  {
+   "id": "m054",
+   "src": "/media/m054.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Bedroom Designs by Green Oak Interio, photo 1"
+  },
+  {
+   "id": "m055",
+   "src": "/media/m055.webp",
+   "w": 858,
+   "h": 554,
+   "alt": "Bedroom Designs by Green Oak Interio, photo 2"
+  },
+  {
+   "id": "m056",
+   "src": "/media/m056.webp",
+   "w": 858,
+   "h": 554,
+   "alt": "Bedroom Designs by Green Oak Interio, photo 3"
+  },
+  {
+   "id": "m057",
+   "src": "/media/m057.webp",
+   "w": 800,
+   "h": 450,
+   "alt": "Bedroom Designs by Green Oak Interio, photo 4"
+  },
+  {
+   "id": "m058",
+   "src": "/media/m058.webp",
+   "w": 1200,
+   "h": 675,
+   "alt": "Bedroom Designs by Green Oak Interio, photo 5"
+  },
+  {
+   "id": "m059",
+   "src": "/media/m059.webp",
+   "w": 800,
+   "h": 450,
+   "alt": "Bedroom Designs by Green Oak Interio, photo 6"
+  },
+  {
+   "id": "m060",
+   "src": "/media/m060.webp",
+   "w": 900,
+   "h": 506,
+   "alt": "Bedroom Designs by Green Oak Interio, photo 7"
+  },
+  {
+   "id": "m061",
+   "src": "/media/m061.webp",
+   "w": 900,
+   "h": 506,
+   "alt": "Bedroom Designs by Green Oak Interio, photo 8"
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "from": "/",
+   "label": "Home",
+   "kind": "home"
+  },
+  {
+   "path": "/portfolio",
+   "from": "/portfolio",
+   "label": "Portfolio",
+   "kind": "gallery"
+  },
+  {
+   "path": "/careers",
+   "from": "/careers",
+   "label": "Careers",
+   "kind": "page",
+   "ref": "careers"
+  },
+  {
+   "path": "/contact",
+   "from": "/contact",
+   "label": "Contact Us",
+   "kind": "contact"
+  }
+ ],
+ "menu": [
+  {
+   "label": "Home",
+   "path": "/",
+   "children": []
+  },
+  {
+   "label": "Portfolio",
+   "path": "/portfolio",
+   "children": []
+  },
+  {
+   "label": "Careers",
+   "path": "/careers",
+   "children": []
+  },
+  {
+   "label": "Contact Us",
+   "path": "/contact",
+   "children": []
+  }
+ ],
+ "extraPages": [
+  {
+   "id": "careers",
+   "title": "Careers",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Submit Your Details and Resume",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m001"
+     ]
+    }
+   ],
+   "faq": [],
+   "form": true
+  }
+ ]
+}

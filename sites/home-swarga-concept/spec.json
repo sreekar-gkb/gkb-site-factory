@@ -14,9 +14,9 @@
   "paperAccent": "#014aee"
  },
  "fonts": {
-  "display": "Bodoni Moda",
-  "body": "Figtree",
-  "css": "https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@600&family=Figtree:wght@400;600&display=swap",
+  "display": "Raleway",
+  "body": "Open Sans",
+  "css": "https://fonts.googleapis.com/css2?family=Raleway:wght@600&family=Open+Sans:wght@400;600&display=swap",
   "weight": 600
  },
  "motion": "calm",
@@ -35,7 +35,7 @@
   "blog": "m027",
   "contact": "m028"
  },
- "fontPair": "bodoni-figtree",
+ "fontPair": "own-raleway-open-sans",
  "ground": "navy",
  "brandAccent": "#014aee",
  "mode": "light",
@@ -59,5 +59,5 @@
   "pageHero": "split",
   "footer": "columns"
  },
- "note": "The navy‑ground, dark‑mode layout with angled geometry and solid blue accents draws from Home Swarga’s brand blues, while the premium Bodoni‑FigTree pairing and soft rounded UI give a high‑end, comfortable feel that matches their promise of affordable luxury interiors. (chosen by openai/gpt-oss-120b; brand colours #0078f0, #0060f0, #3090f0, #014aee, #afffff, #007bff)"
+ "note": "The navy‑ground, dark‑mode layout with angled geometry and solid blue accents draws from Home Swarga’s brand blues, while the premium Bodoni‑FigTree pairing and soft rounded UI give a high‑end, comfortable feel that matches their promise of affordable luxury interiors. (chosen by openai/gpt-oss-120b; brand colours #0078f0, #0060f0, #3090f0, #014aee, #afffff, #007bff) Their own fonts and theme: Raleway + Open Sans, light."
 }

@@ -20,11 +20,12 @@
    "instagram": "https://www.instagram.com/idesigninteriorscompany/",
    "pinterest": "https://in.pinterest.com/idesigninteriorcompany/"
   },
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3807.1007284969305!2d78.37325609999999!3d17.406952999999994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb9742b3e811d5%3A0xe5bb1300734e9f45!2sIDesign%20Interiors%20and%20decors!5e0!3m2!1sen!2sin!4v1789195477269!5m2!1sen!2sin",
   "city": "Hyderabad"
  },
  "logo": "/media/logo.webp",
  "hero": {
-  "heading": "INTERIOR ARCHITECTURE FURNITURE Read More",
+  "heading": "INTERIOR ARCHITECTURE FURNITURE",
   "sub": "I DESIGN INTERIORS Committed to creating and delivering the best design to every client.",
   "image": "m005",
   "ctas": [
@@ -37,28 +38,47 @@
   "items": [
    {
     "title": "Modular Kitchen",
-    "text": "",
-    "image": "m010"
+    "text": "We recommend you the best design solution with the knowledge of technicalities."
+   },
+   {
+    "title": "Designer Wardrobes",
+    "text": "we visualize you the spaces to be designed with specific trending materials."
    },
    {
     "title": "Bedrooms",
-    "text": "",
-    "image": "m011"
+    "text": "work quality can be analised with the progressive updates, during the work commitment."
    },
    {
-    "title": "4",
-    "text": "",
-    "image": "m012"
+    "title": "Italian Marble Flooring",
+    "text": "concepts of visual presentation with respect to the clients budget choice."
    },
    {
-    "title": "We transform your exisiting spaces to a beautiful spaces with design aesthetics.",
-    "text": "",
-    "image": "m013"
+    "title": "Wooden Flooring",
+    "text": "We transform your exisiting spaces to a beautiful spaces with design aesthetics."
+   },
+   {
+    "title": "Glass Desgining",
+    "text": "we will provide you the best glass designing service according to your budget."
    },
    {
     "title": "False Ceiling",
     "text": "",
-    "image": "m014"
+    "image": "m010"
+   },
+   {
+    "title": "Kitchen Design",
+    "text": "",
+    "image": "m011"
+   },
+   {
+    "title": "Home Furniture",
+    "text": "",
+    "image": "m012"
+   },
+   {
+    "title": "Designer Lighting",
+    "text": "",
+    "image": "m013"
    }
   ]
  },
@@ -66,15 +86,15 @@
   "items": [
    {
     "value": "50",
-    "label": "50"
+    "label": "Bath Room"
    },
    {
     "value": "60",
-    "label": "60"
+    "label": "Bed Room"
    },
    {
     "value": "40",
-    "label": "40"
+    "label": "Kitchen"
    }
   ]
  },
@@ -99,6 +119,19 @@
   ],
   "images": [
    "m008"
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": "Gallery",
+    "images": [
+     "m014",
+     "m015",
+     "m016",
+     "m017"
+    ]
+   }
   ]
  },
  "contact": {
@@ -128,7 +161,7 @@
    "src": "/media/m008.webp",
    "w": 1600,
    "h": 914,
-   "alt": "Projects by IDesign Interiors and decors"
+   "alt": "Interior by IDesign Interiors and decors, photo 2"
   },
   {
    "id": "m010",
@@ -163,7 +196,28 @@
    "src": "/media/m014.webp",
    "w": 1000,
    "h": 800,
-   "alt": "Interior by IDesign Interiors and decors, photo 7"
+   "alt": "Gallery by IDesign Interiors and decors, photo 1"
+  },
+  {
+   "id": "m015",
+   "src": "/media/m015.webp",
+   "w": 1000,
+   "h": 800,
+   "alt": "Gallery by IDesign Interiors and decors, photo 2"
+  },
+  {
+   "id": "m016",
+   "src": "/media/m016.webp",
+   "w": 1000,
+   "h": 800,
+   "alt": "Gallery by IDesign Interiors and decors, photo 3"
+  },
+  {
+   "id": "m017",
+   "src": "/media/m017.webp",
+   "w": 1000,
+   "h": 800,
+   "alt": "Gallery by IDesign Interiors and decors, photo 4"
   }
  ],
  "pages": [
@@ -184,15 +238,13 @@
    "path": "/services",
    "from": "/services",
    "label": "Services",
-   "kind": "services",
-   "more": "services-more"
+   "kind": "services"
   },
   {
    "path": "/projects",
    "from": "/projects",
    "label": "Projects",
-   "kind": "page",
-   "ref": "projects"
+   "kind": "gallery"
   },
   {
    "path": "/contact",
@@ -247,69 +299,6 @@
     }
    ],
    "faq": []
-  },
-  {
-   "id": "services-more",
-   "title": "Services",
-   "intro": [],
-   "sections": [
-    {
-     "heading": "1",
-     "paragraphs": [
-      "We recommend you the best design solution with the knowledge of technicalities."
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "2",
-     "paragraphs": [
-      "we visualize you the spaces to be designed with specific trending materials."
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "3",
-     "paragraphs": [
-      "work quality can be analised with the progressive updates, during the work commitment."
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "Italian Marble Flooring",
-     "paragraphs": [
-      "concepts of visual presentation with respect to the clients budget choice."
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "6",
-     "paragraphs": [
-      "we will provide you the best glass designing service according to your budget."
-     ],
-     "list": [],
-     "images": []
-    }
-   ],
-   "faq": []
-  },
-  {
-   "id": "projects",
-   "title": "Projects",
-   "intro": [],
-   "sections": [
-    {
-     "heading": "Gallery",
-     "paragraphs": [],
-     "list": [],
-     "images": []
-    }
-   ],
-   "faq": [],
-   "image": "m008"
   },
   {
    "id": "contact-more",
