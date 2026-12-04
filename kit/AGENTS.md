@@ -112,7 +112,8 @@ LIBRARY.md               every variant and parameter, which site uses which layo
 
 ## Rules
 - Never invent text, reviews, numbers or photos. If the business does not have it, leave the section out.
-  Never drop one of their photos (a grid widens its last item with `lastSpan` instead).
+  Never drop one of their photos (a grid widens its last item with `lastSpan` instead; photo grids use `sharpLast`,
+  which puts the widest photo last and widens it only as far as it stays sharp).
 - Every page stays `noindex`; the GKB strip, watermark, credit band and chat stay on every page.
 - No gradient text; no decorative 01/02 numbering; hover lift 2px; photo zoom 1.03; reveals through `data-reveal`.
 - Animate only transform/opacity; no backdrop-filter on pinned bars, no permanent will-change on photo lists, no masks

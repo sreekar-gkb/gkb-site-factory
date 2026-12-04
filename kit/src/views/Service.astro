@@ -4,7 +4,7 @@
 import PhotoLink from '../components/PhotoLink.astro';
 import Icon from '../components/Icon.astro';
 import { site, tel, phone, label, links, route } from '../lib/site';
-import { lastSpan } from '../lib/recipe';
+import { sharpLast } from '../lib/recipe';
 const { slug } = Astro.props as { slug: string };
 const all = site.servicePages!;
 const i = Math.max(0, all.findIndex(p => p.slug === slug));
@@ -14,7 +14,7 @@ const linked = all.filter(p => route('service', p.slug));
 const k = linked.findIndex(p => p.slug === s.slug);
 const prev = k >= 0 && linked.length > 1 ? linked[(k - 1 + linked.length) % linked.length] : null, next = k >= 0 && linked.length > 1 ? linked[(k + 1) % linked.length] : null;
 const [lead, ...rest] = s.paragraphs;
-const span = lastSpan(s.images.length, 3), spanM = lastSpan(s.images.length, 2);
+const { ids: shots, span, spanM } = sharpLast(s.images, 3);
 ---
   <section class="section on-paper">
     <div class="wrap sd">
@@ -40,7 +40,7 @@ const span = lastSpan(s.images.length, 3), spanM = lastSpan(s.images.length, 2);
       <div class="wrap">
         <div class="head"><span class="eyebrow">{s.images.length} photos</span><h2 data-reveal>{s.title}</h2></div>
         <div class="sg" data-reveal="stagger">
-          {s.images.map((id, n) => <PhotoLink id={id} group={s.slug} sizes="(max-width: 700px) 50vw, 33vw" class="sg__i" style={n === s.images.length - 1 ? `--span:${span};--spanm:${spanM}` : undefined} />)}
+          {shots.map((id, n) => <PhotoLink id={id} group={s.slug} sizes="(max-width: 700px) 50vw, 33vw" class="sg__i" style={n === shots.length - 1 ? `--span:${span};--spanm:${spanM}` : undefined} />)}
         </div>
       </div>
     </section>

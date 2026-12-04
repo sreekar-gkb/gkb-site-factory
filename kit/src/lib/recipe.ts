@@ -3,7 +3,7 @@
 // components/PageHero, Footer, Consult) and is described, with the parameters it honours and the least content it
 // needs, in src/design/catalog.json. pipeline/spec-ai.mjs applies the same content-fit rules (count/fit below).
 import CAT from '../design/catalog.json';
-import { site, spec } from './site';
+import { site, spec, img } from './site';
 
 type Variant = { d: string; params: string[]; min: number; stats?: boolean; fallback?: string; place?: string; kind?: string };
 export const CATALOG = CAT.recipe as unknown as Record<string, Record<string, Variant>>;
@@ -75,4 +75,14 @@ export const isYear = (v: string) => /^(19|20)[0-9][0-9]$/.test(v);
 
 /** Column span for the LAST of `n` single-cell items in a grid of `cols`, so the final row has no empty cell
  *  (used instead of dropping photos). `taken` = cells already used by larger items. */
+/** A photo grid whose last tile stretches over the empty columns of its row: the widest photo goes last, and the
+ *  tile stretches only as far as that photo stays sharp (shown at most 1.75x its width; a 540 px photo spread over a
+ *  1240 px gallery row looked soft). width = the grid's widest layout (desktop), widthM = on a phone. */
+export function sharpLast(ids: string[], cols: number, colsM = 2, width = 1240, widthM = 358, gap = 14) {
+  const list = [...ids];
+  if (list.length > 1) { let k = 0; list.forEach((id, i) => { if (img(id).w > img(list[k]).w) k = i; }); list.push(...list.splice(k, 1)); }
+  const w = list.length ? img(list[list.length - 1]).w : 0;
+  const fit = (want: number, c: number, total: number) => { const col = (total - gap * (c - 1)) / c; let s = want; while (s > 1 && w * 1.75 < s * col + (s - 1) * gap) s--; return s; };
+  return { ids: list, span: fit(lastSpan(list.length, cols), cols, width), spanM: fit(lastSpan(list.length, colsM), colsM, widthM) };
+}
 export const lastSpan = (n: number, cols: number, taken = 0) => { const r = (n + taken) % cols; return r === 0 ? 1 : 1 + (cols - r); };
