@@ -48,6 +48,8 @@ for (const check of failed) {
     const d = detailsOf(check);
     const slots = slotsIn(d, /(?:no photo: |, )(\w+)(?: \(\.|: \d+ tall cards| cards \(\.)/g).concat(slotsIn(d, /empty sections: ([\w, ]+)/g));
     let any = false; for (const s of slots) any = otherVariant(s, 'empty photo frames') || any;
+    // A first screen without a real photo: a one-photo hero (the photo fills the screen).
+    if (/the hero shows no photo or scene/.test(d)) any = setSlot('hero', lightHeroes.filter(v => v !== spec.recipe.hero), {}, 'hero without a big photo') || any;
     if (!any) notMine.push(check);
     continue;
   }
@@ -57,7 +59,10 @@ for (const check of failed) {
     // The frame takes the photos' own shape: "wide" (16:10) for landscape photos, "tall" (4:5) for portrait ones
     // ("auto" is the variant's own shape, e.g. the list's 4:5, which kept cropping Tanmaya's 620x400 photos).
     const d = detailsOf(check);
-    for (const s of slotsIn(d, /(?:blurry|hard): (\w+):/g)) {
+    // Blown up (a 720 px photo across a 1440 px banner): a variant that shows the photo smaller (split, framed).
+    const soft = slotsIn(d, /blurry: (\w+):/g);
+    for (const s of soft) otherVariant(s, 'photos stretched: a layout that shows them smaller');
+    for (const s of slotsIn(d, /hard: (\w+):/g).filter(x => !soft.includes(x))) {
       const m = new RegExp(`${s}: \\S+ \\((\\d+)x(\\d+) in a`).exec(d);
       const want = m ? { ratio: +m[1] >= +m[2] * 1.15 ? 'wide' : +m[2] >= +m[1] * 1.15 ? 'tall' : 'square' } : { ratio: 'auto' };
       setSlot(s, [spec.recipe[s]], want, 'photos cropped: frames follow the photos\' shape') || setSlot(s, L.variants(s).filter(v => v !== spec.recipe[s]), want, 'photos cropped: frames follow the photos\' shape') || otherVariant(s, 'photos stretched or cropped');
