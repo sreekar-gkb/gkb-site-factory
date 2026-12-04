@@ -1,13 +1,13 @@
 {
  "passed": true,
- "at": "2026-12-04T09:47:54.758Z",
+ "at": "2026-12-04T13:22:06.724Z",
  "lighthouse": {
-  "perf": 98,
+  "perf": 99,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 2.4,
+  "lcp_s": 2,
   "cls": 0,
-  "tbt_ms": 34,
+  "tbt_ms": 0,
   "weight_kb": 315,
   "url": "https://nestova-interiors-concept.pages.dev"
  },
@@ -80,7 +80,7 @@
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 0.69 s, 438 KB loaded before scrolling (157 KB JS)"
+   "details": "LCP 0.64 s, 438 KB loaded before scrolling (157 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
@@ -140,7 +140,7 @@
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":93,\"a11y\":100,\"bp\":100,\"lcp_s\":2.9,\"cls\":0,\"tbt_ms\":0,\"weight_kb\":509,\"runs\":[93,93,94]}"
+   "details": "{\"perf\":93,\"a11y\":100,\"bp\":100,\"lcp_s\":2.9,\"cls\":0,\"tbt_ms\":2,\"weight_kb\":509,\"runs\":[93,93,93]}"
   }
  ],
  "lighthouse_local": {
@@ -149,12 +149,12 @@
   "bp": 100,
   "lcp_s": 2.9,
   "cls": 0,
-  "tbt_ms": 0,
+  "tbt_ms": 2,
   "weight_kb": 509,
   "runs": [
    93,
    93,
-   94
+   93
   ]
  }
 }

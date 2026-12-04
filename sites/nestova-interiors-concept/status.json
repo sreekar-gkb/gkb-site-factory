@@ -1,7 +1,7 @@
 {
- "started": "2026-12-04T09:43:18.277Z",
+ "started": "2026-12-04T13:18:02.951Z",
  "project": "nestova-interiors-concept",
- "change": "redesign",
+ "change": "rebuild",
  "steps": [
   {
    "name": "Content from their map",
@@ -9,34 +9,19 @@
    "seconds": 0
   },
   {
-   "name": "Repair what failed on the live site",
-   "ok": true,
-   "seconds": 0
-  },
-  {
-   "name": "New design (no layout reuse)",
-   "ok": true,
-   "seconds": 10
-  },
-  {
    "name": "Build",
    "ok": true,
-   "seconds": 24
+   "seconds": 21
   },
   {
    "name": "Verify",
    "ok": true,
-   "seconds": 243
-  },
-  {
-   "name": "Looks different from the other sites",
-   "ok": true,
-   "seconds": 0
+   "seconds": 223
   },
   {
    "name": "Deploy to Cloudflare Pages (checked there, repaired if needed)",
    "ok": true,
-   "seconds": 441
+   "seconds": 402
   },
   {
    "name": "Save its look for future comparisons",
