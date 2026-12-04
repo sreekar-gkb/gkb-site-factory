@@ -1,14 +1,14 @@
 {
  "passed": true,
- "at": "2026-12-01T10:47:26.901Z",
+ "at": "2026-12-04T05:59:20.892Z",
  "lighthouse": {
-  "perf": 93,
+  "perf": 99,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 1.4,
-  "cls": 0.154,
-  "tbt_ms": 19,
-  "weight_kb": 392,
+  "lcp_s": 2,
+  "cls": 0.003,
+  "tbt_ms": 0,
+  "weight_kb": 260,
   "url": "https://idesign-interiors-and-decors-concept.pages.dev"
  },
  "results": [
@@ -23,12 +23,12 @@
    "details": ""
   },
   {
-   "check": "all 7 photos appear and load",
+   "check": "all 10 photos appear and load",
    "pass": true,
    "details": "missing 0 ; broken 0 "
   },
   {
-   "check": "all 47 text blocks and contact facts present",
+   "check": "all 46 text blocks and contact facts present",
    "pass": true,
    "details": ""
   },
@@ -73,14 +73,59 @@
    "details": "ok (/about)"
   },
   {
+   "check": "navigation reads well (one row, no overlaps, no repeats, real labels)",
+   "pass": true,
+   "details": ""
+  },
+  {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 1.95 s, 475 KB loaded before scrolling (174 KB JS)"
+   "details": "LCP 1.14 s, 312 KB loaded before scrolling (64 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
    "pass": true,
-   "details": "735 chars"
+   "details": "1270 chars"
+  },
+  {
+   "check": "every photo, frame and section has its content (phone and desktop, every page)",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "photos shown well: not stretched, not cropped away, not repeated, no overlapping sections",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "contact map pins the business (phone and desktop)",
+   "pass": true,
+   "details": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3807.1007284969305!2d78.37325609999999!3d17.406952999999994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m"
+  },
+  {
+   "check": "phone: call bar, watermark and chat never cover each other or the footer",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "components work (rails, forms, lightbox)",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "every call, email and WhatsApp link is theirs",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "page titles and the 404 page",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "every page on a phone: no layout shift, right-sized photos, light first load",
+   "pass": true,
+   "details": "heaviest: /contact 722 KB"
   },
   {
    "check": "no console or network errors",
@@ -90,21 +135,26 @@
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "294 frames, 95th percentile 16.7 ms, 0 over 50 ms"
+   "details": "315 frames, 95th percentile 16.7 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":85,\"a11y\":100,\"bp\":100,\"lcp_s\":3,\"cls\":0.154,\"tbt_ms\":16,\"weight_kb\":580}"
+   "details": "{\"perf\":94,\"a11y\":100,\"bp\":100,\"lcp_s\":2.8,\"cls\":0.003,\"tbt_ms\":0,\"weight_kb\":388,\"runs\":[94,94,94]}"
   }
  ],
  "lighthouse_local": {
-  "perf": 85,
+  "perf": 94,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 3,
-  "cls": 0.154,
-  "tbt_ms": 16,
-  "weight_kb": 580
+  "lcp_s": 2.8,
+  "cls": 0.003,
+  "tbt_ms": 0,
+  "weight_kb": 388,
+  "runs": [
+   94,
+   94,
+   94
+  ]
  }
 }

@@ -763,7 +763,7 @@
     "align": "start"
    },
    "services": {
-    "ratio": "auto",
+    "ratio": "wide",
     "orn": "none",
     "plane": "flat"
    },
@@ -829,7 +829,7 @@
    "services": {
     "variant": "rail",
     "params": {
-     "ratio": "auto",
+     "ratio": "wide",
      "orn": "none",
      "plane": "flat"
     }
@@ -881,7 +881,7 @@
   },
   "built": "2026-12-01",
   "rhythm": "ground-first",
-  "restyled": "2026-12-03"
+  "restyled": "2026-12-04"
  },
  {
   "project": "rainbow-home-renovation-concept",

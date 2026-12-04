@@ -73,7 +73,7 @@
    "align": "start"
   },
   "services": {
-   "ratio": "auto",
+   "ratio": "wide",
    "orn": "none",
    "plane": "flat"
   },
@@ -139,7 +139,7 @@
   "services": {
    "variant": "rail",
    "params": {
-    "ratio": "auto",
+    "ratio": "wide",
     "orn": "none",
     "plane": "flat"
    }
