@@ -7,38 +7,38 @@
  "compared": 6,
  "closest": [
   {
-   "site": "idesign-interiors-and-decors-concept",
+   "site": "green-oak-interio-concept",
    "desktop": {
-    "structure": 0.869,
-    "colour": 0.887
+    "structure": 0.746,
+    "colour": 0.886
    },
    "phone": {
-    "structure": 0.759,
-    "colour": 0.614
-   },
-   "tooAlike": false
-  },
-  {
-   "site": "rainbow-home-renovation-concept",
-   "desktop": {
-    "structure": 0.654,
-    "colour": 0.869
-   },
-   "phone": {
-    "structure": 0.532,
-    "colour": 0.537
+    "structure": 0.341,
+    "colour": 0.339
    },
    "tooAlike": false
   },
   {
    "site": "bnb-associates-concept",
    "desktop": {
-    "structure": 0.703,
-    "colour": 0.721
+    "structure": 0.754,
+    "colour": 0.687
    },
    "phone": {
-    "structure": 0.622,
-    "colour": 0.589
+    "structure": 0.866,
+    "colour": 0.808
+   },
+   "tooAlike": false
+  },
+  {
+   "site": "idesign-interiors-and-decors-concept",
+   "desktop": {
+    "structure": 0.477,
+    "colour": 0.909
+   },
+   "phone": {
+    "structure": 0.442,
+    "colour": 0.386
    },
    "tooAlike": false
   }

@@ -1119,114 +1119,103 @@
   "name": "Tanmaya Interiors",
   "url": "https://tanmaya-interiors-concept.pages.dev",
   "fontPair": "own-roboto-arimo",
-  "ground": "warm",
-  "accent": "#2c6ea5",
+  "ground": "espresso",
+  "accent": "#a87848",
   "mode": "light",
-  "shape": "angled",
-  "cards": "glass",
-  "buttons": "soft",
-  "heads": "italic",
-  "eyebrow": "dot",
+  "shape": "rect",
+  "cards": "outline",
+  "buttons": "square",
+  "heads": "caps",
+  "eyebrow": "none",
   "texture": "grain",
-  "rhythm": "ground-first",
+  "rhythm": "band-first",
   "recipe": {
-   "hero": "frame",
-   "about": "panel",
-   "services": "tiles",
-   "highlights": "cards",
-   "projects": "grid",
-   "stats": "inline",
-   "process": "cards",
-   "reviews": "spotlight",
-   "logos": "cards",
-   "cta": "band",
-   "pageHero": "mosaic",
-   "footer": "centered"
+   "hero": "panorama",
+   "about": "statement",
+   "services": "list",
+   "highlights": "icons",
+   "projects": "mosaic",
+   "stats": "band",
+   "process": "rail",
+   "reviews": "carousel",
+   "logos": "wall",
+   "cta": "columns",
+   "pageHero": "photo",
+   "footer": "split"
   },
-  "motion": "cinematic",
+  "motion": "editorial",
   "params": {
    "hero": {
     "flip": "no",
+    "ratio": "auto",
     "orn": "none",
-    "align": "center",
-    "plane": "layered"
+    "align": "center"
    },
    "about": {
-    "flip": "no",
-    "ratio": "auto",
-    "orn": "none",
-    "plane": "layered"
+    "orn": "line",
+    "plane": "flat"
    },
    "services": {
+    "flip": "no",
     "ratio": "wide",
-    "orn": "none",
-    "align": "center",
-    "plane": "layered"
+    "orn": "line"
    },
    "highlights": {
-    "orn": "none",
-    "align": "start",
-    "plane": "layered"
+    "orn": "none"
    },
    "projects": {
-    "ratio": "auto",
     "orn": "none",
-    "plane": "layered"
+    "align": "start",
+    "plane": "flat"
    },
    "stats": {
-    "orn": "none",
     "align": "center"
    },
    "process": {
-    "orn": "none",
-    "align": "center",
-    "plane": "layered"
+    "orn": "line",
+    "align": "start"
    },
    "reviews": {
     "orn": "none",
-    "align": "center"
+    "plane": "flat"
    },
    "logos": {
-    "orn": "none",
-    "align": "center",
-    "plane": "layered"
+    "orn": "none"
    },
    "cta": {
     "orn": "none",
-    "align": "center"
+    "align": "start",
+    "plane": "flat"
    },
    "pageHero": {
-    "flip": "no",
-    "orn": "none",
-    "plane": "layered"
+    "align": "center"
    },
    "footer": {
-    "orn": "none",
-    "plane": "layered"
+    "flip": "no",
+    "orn": "line"
    },
    "motion": {
     "reveal": "rise",
-    "pace": "even"
+    "pace": "brisk"
    }
   },
   "layout": {
    "hero": {
-    "variant": "frame",
+    "variant": "panorama",
     "params": {
      "flip": "no",
+     "ratio": "auto",
      "orn": "none",
-     "align": "center",
-     "plane": "layered"
+     "align": "center"
     }
    },
    "about": null,
    "services": {
-    "variant": "tiles",
+    "variant": "list",
     "params": {
+     "flip": "no",
      "ratio": "wide",
-     "orn": "none",
-     "align": "center",
-     "plane": "layered"
+     "orn": "line"
     }
    },
    "highlights": null,
@@ -1236,36 +1225,35 @@
    "reviews": null,
    "logos": null,
    "cta": {
-    "variant": "band",
+    "variant": "columns",
     "params": {
      "orn": "none",
-     "align": "center"
+     "align": "start",
+     "plane": "flat"
     }
    },
    "pageHero": {
-    "variant": "mosaic",
+    "variant": "photo",
     "params": {
-     "flip": "no",
-     "orn": "none",
-     "plane": "layered"
+     "align": "center"
     }
    },
    "footer": {
-    "variant": "centered",
+    "variant": "split",
     "params": {
-     "orn": "none",
-     "plane": "layered"
+     "flip": "no",
+     "orn": "line"
     }
    },
    "motion": {
-    "variant": "cinematic",
+    "variant": "editorial",
     "params": {
      "reveal": "rise",
-     "pace": "even"
+     "pace": "brisk"
     }
    }
   },
   "built": "2026-12-03",
-  "restyled": "2026-12-03"
+  "restyled": "2026-12-04"
  }
 ]
