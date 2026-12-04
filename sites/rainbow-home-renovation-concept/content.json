@@ -23,7 +23,11 @@
    "youtube": "https://www.youtube.com/@RainbowHomeRenovation"
   },
   "map": "",
-  "city": "Hyderabad"
+  "city": "Hyderabad",
+  "geo": {
+   "lat": 17.474672,
+   "lng": 78.506951
+  }
  },
  "logo": "/media/logo.webp",
  "hero": {

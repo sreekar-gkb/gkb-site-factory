@@ -22,7 +22,7 @@ The daily run's Issue warns when a slot has fewer than 10 unused layouts left.
 | reviews | 6 (3) | 128 | 3 | 125 |
 | logos | 6 (4) | 64 | 2 | 62 |
 | cta | 7 (2) | 88 | 6 | 82 |
-| pageHero | 7 (1) | 154 | 6 | 148 |
+| pageHero | 7 (2) | 154 | 6 | 148 |
 | footer | 6 (1) | 56 | 5 | 51 |
 | motion | 6 (0) | 48 | 6 | 42 |
 
@@ -165,9 +165,9 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 | Variant | What it looks like | Parameters | Needs | Layouts | Used by |
 |---|---|---|---|---|---|
 | photo | inner pages open with a darkened full-width photo | align | - | 2 | nestova-interiors |
-| split | title beside a photo in the signature shape | flip, ratio, orn, plane | - | 64 | home-swarga |
+| split | title beside a photo in the signature shape | flip, ratio, orn, plane | - | 64 | home-swarga; rainbow-home-renovation (plane=layered) |
 | type | very large title and a thin photo strip | orn, align | - | 8 | green-oak-interio |
-| centered | centred title above a wide rounded photo band that leans in 3D (calm) | ratio, orn, plane | - | 32 | rainbow-home-renovation |
+| centered | centred title above a wide rounded photo band that leans in 3D (calm) | ratio, orn, plane | - | 32 | - |
 | framed | photo inside a deep frame with the title card overlapping its lower edge (gallery-like) | flip, orn, plane | - | 16 | idesign-interiors-and-decors |
 | mosaic | title beside two of their photos layered at different depths (portfolio-rich) | flip, orn, plane | - | 16 | tanmaya-interiors (plane=layered) |
 | minimal | title only, very large, with a small round photo and a fine rule (quiet, typographic) | flip, orn, align | - | 16 | - |

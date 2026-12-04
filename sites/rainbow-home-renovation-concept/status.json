@@ -1,5 +1,5 @@
 {
- "started": "2026-12-03T08:02:45.107Z",
+ "started": "2026-12-04T08:06:30.124Z",
  "project": "rainbow-home-renovation-concept",
  "change": "rebuild",
  "steps": [
@@ -11,22 +11,57 @@
   {
    "name": "Build",
    "ok": true,
-   "seconds": 38
+   "seconds": 34
   },
   {
    "name": "Verify",
-   "ok": true,
-   "seconds": 521
+   "ok": false,
+   "seconds": 573
   },
   {
-   "name": "Looks different from the other sites",
+   "name": "Verify (second pass)",
+   "ok": false,
+   "seconds": 570
+  },
+  {
+   "name": "Automatic fix 1",
    "ok": true,
    "seconds": 0
   },
   {
-   "name": "Deploy to Cloudflare Pages",
+   "name": "Build (fix 1)",
    "ok": true,
-   "seconds": 29
+   "seconds": 26
+  },
+  {
+   "name": "Verify",
+   "ok": false,
+   "seconds": 576
+  },
+  {
+   "name": "Verify (second pass)",
+   "ok": false,
+   "seconds": 578
+  },
+  {
+   "name": "Automatic fix 2",
+   "ok": true,
+   "seconds": 0
+  },
+  {
+   "name": "Build (fix 2)",
+   "ok": true,
+   "seconds": 26
+  },
+  {
+   "name": "Verify",
+   "ok": true,
+   "seconds": 538
+  },
+  {
+   "name": "Deploy to Cloudflare Pages (checked there, repaired if needed)",
+   "ok": true,
+   "seconds": 1056
   },
   {
    "name": "Save its look for future comparisons",

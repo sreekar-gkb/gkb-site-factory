@@ -910,7 +910,7 @@
    "reviews": "marquee",
    "logos": "cards",
    "cta": "minimal",
-   "pageHero": "centered",
+   "pageHero": "split",
    "footer": "split"
   },
   "motion": "crisp",
@@ -968,9 +968,10 @@
     "align": "center"
    },
    "pageHero": {
+    "flip": "no",
     "ratio": "auto",
     "orn": "none",
-    "plane": "flat"
+    "plane": "layered"
    },
    "footer": {
     "flip": "no",
@@ -1058,11 +1059,12 @@
     }
    },
    "pageHero": {
-    "variant": "centered",
+    "variant": "split",
     "params": {
+     "flip": "no",
      "ratio": "auto",
      "orn": "none",
-     "plane": "flat"
+     "plane": "layered"
     }
    },
    "footer": {
@@ -1081,7 +1083,7 @@
    }
   },
   "built": "2026-12-03",
-  "restyled": "2026-12-03"
+  "restyled": "2026-12-04"
  },
  {
   "project": "tanmaya-interiors-concept",

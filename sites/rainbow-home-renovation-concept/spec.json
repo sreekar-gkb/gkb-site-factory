@@ -57,7 +57,7 @@
   "reviews": "marquee",
   "logos": "cards",
   "cta": "minimal",
-  "pageHero": "centered",
+  "pageHero": "split",
   "footer": "split"
  },
  "params": {
@@ -114,9 +114,10 @@
    "align": "center"
   },
   "pageHero": {
+   "flip": "no",
    "ratio": "auto",
    "orn": "none",
-   "plane": "flat"
+   "plane": "layered"
   },
   "footer": {
    "flip": "no",
@@ -204,11 +205,12 @@
    }
   },
   "pageHero": {
-   "variant": "centered",
+   "variant": "split",
    "params": {
+    "flip": "no",
     "ratio": "auto",
     "orn": "none",
-    "plane": "flat"
+    "plane": "layered"
    }
   },
   "footer": {
