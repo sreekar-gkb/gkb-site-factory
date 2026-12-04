@@ -14,10 +14,10 @@ The daily run's Issue warns when a slot has fewer than 10 unused layouts left.
 |---|---|---|---|---|
 | hero | 9 (3) | 324 | 7 | 317 |
 | about | 7 (3) | 312 | 5 | 307 |
-| services | 8 (2) | 352 | 7 | 345 |
+| services | 8 (3) | 352 | 7 | 345 |
 | highlights | 7 (3) | 156 | 5 | 151 |
 | projects | 8 (4) | 352 | 4 | 348 |
-| stats | 6 (1) | 114 | 5 | 109 |
+| stats | 6 (2) | 114 | 5 | 109 |
 | process | 6 (3) | 88 | 3 | 85 |
 | reviews | 6 (3) | 128 | 3 | 125 |
 | logos | 6 (4) | 64 | 2 | 62 |
@@ -58,7 +58,7 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 
 | Variant | What it looks like | Parameters | Needs | Layouts | Used by |
 |---|---|---|---|---|---|
-| badge | photo in an offset frame with a floating number | flip, ratio, orn | - | 32 | bnb-associates (ratio=wide); home-swarga |
+| badge | photo in an offset frame with a floating number | flip, ratio, orn | - | 32 | bnb-associates (ratio=wide); home-swarga (ratio=wide, orn=line) |
 | stack | text beside two overlapping photos | flip, orn, plane | - | 16 | - |
 | statement | opening sentence set large, rest in columns, strip of three photos | orn, plane | - | 8 | green-oak-interio (orn=line) |
 | quote | their opening paragraph set large as a pull-quote beside a round photo (personal, founder-led) | flip, ratio, orn, align | - | 64 | - |
@@ -70,9 +70,9 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 
 | Variant | What it looks like | Parameters | Needs | Layouts | Used by |
 |---|---|---|---|---|---|
-| cards | tall photo cards with hover reveal (3-6 services) | orn, align, plane | - | 16 | home-swarga |
+| cards | tall photo cards with hover reveal (3-6 services) | orn, align, plane | - | 16 | - |
 | list | numbered list with photo preview on hover (many services, commercial) | flip, ratio, orn | - | 32 | bnb-associates; green-oak-interio (ratio=wide) |
-| rail | draggable sideways rail of photo cards (4+ services) | ratio, orn, plane | 4+ services, else cards | 32 | idesign-interiors-and-decors (ratio=wide) |
+| rail | draggable sideways rail of photo cards (4+ services) | ratio, orn, plane | 4+ services, else cards | 32 | home-swarga (ratio=wide, plane=layered); idesign-interiors-and-decors (ratio=wide) |
 | bento | mixed-size tile grid (4+ services with photos) | orn, align, plane | 4+ services, else cards | 16 | - |
 | accordion | rows that open to show each service's photo and text (many services, calm) | flip, ratio, orn, align | 2+ services, else list | 64 | rainbow-home-renovation (ratio=wide) |
 | stack | photo cards that pile up on each other as you scroll (bold, modern) | flip, ratio, orn, plane | 3+ services, else cards | 64 | - |
@@ -108,8 +108,8 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 
 | Variant | What it looks like | Parameters | Needs | Layouts | Used by |
 |---|---|---|---|---|---|
-| band | numbers over a parallax photo | align | - | 2 | home-swarga |
-| inline | large numbers on the ground with dividers | orn, align | - | 8 | bnb-associates |
+| band | numbers over a parallax photo | align | - | 2 | - |
+| inline | large numbers on the ground with dividers | orn, align | - | 8 | bnb-associates; home-swarga (align=center) |
 | cards | each number on its own raised card (clear, corporate) | orn, align, plane | - | 16 | - |
 | split | numbers stacked beside one of their photos (established firms) | flip, ratio, orn, plane | - | 64 | rainbow-home-renovation (ratio=wide) |
 | ticker | numbers gliding past in a slow band on the brand colour (bold) | flip, orn | 2+ numbers, else inline | 8 | idesign-interiors-and-decors |

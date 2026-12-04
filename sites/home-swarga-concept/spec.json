@@ -48,10 +48,10 @@
  "recipe": {
   "hero": "fullbleed",
   "about": "badge",
-  "services": "cards",
+  "services": "rail",
   "highlights": "cards",
   "projects": "grid",
-  "stats": "band",
+  "stats": "inline",
   "process": "steps",
   "reviews": "spotlight",
   "logos": "marquee",
@@ -66,13 +66,13 @@
   },
   "about": {
    "flip": "no",
-   "ratio": "auto",
-   "orn": "none"
+   "ratio": "wide",
+   "orn": "line"
   },
   "services": {
+   "ratio": "wide",
    "orn": "none",
-   "align": "start",
-   "plane": "flat"
+   "plane": "layered"
   },
   "highlights": {
    "orn": "none",
@@ -85,7 +85,8 @@
    "plane": "flat"
   },
   "stats": {
-   "align": "start"
+   "orn": "none",
+   "align": "center"
   },
   "process": {
    "flip": "no",
@@ -130,16 +131,16 @@
    "variant": "badge",
    "params": {
     "flip": "no",
-    "ratio": "auto",
-    "orn": "none"
+    "ratio": "wide",
+    "orn": "line"
    }
   },
   "services": {
-   "variant": "cards",
+   "variant": "rail",
    "params": {
+    "ratio": "wide",
     "orn": "none",
-    "align": "start",
-    "plane": "flat"
+    "plane": "layered"
    }
   },
   "highlights": {
@@ -152,9 +153,10 @@
   },
   "projects": null,
   "stats": {
-   "variant": "band",
+   "variant": "inline",
    "params": {
-    "align": "start"
+    "orn": "none",
+    "align": "center"
    }
   },
   "process": {
