@@ -8,7 +8,7 @@ import PhotoLink from '../components/PhotoLink.astro';
 import Img from '../components/Img.astro';
 import DemoForm from '../components/DemoForm.astro';
 import { site, links, label } from '../lib/site';
-import { lastSpan } from '../lib/recipe';
+import { sharpLast } from '../lib/recipe';
 const { id } = Astro.props as { id: string };
 const x = site.extraPages!.find(p => p.id === id)!;
 const cols = (n: number) => (n >= 3 ? 3 : n);
@@ -35,8 +35,8 @@ const cols = (n: number) => (n >= 3 ? 3 : n);
       )}
       {s.images.length > 0 && (
         <div class="xp__grid" data-reveal="stagger" style={`--c:${cols(s.images.length)}`}>
-          {s.images.map((im, i) => <PhotoLink id={im} group={`${x.id}-${k}`} sizes="(max-width: 700px) 50vw, 30vw" class="xp__ph"
-            style={i === s.images.length - 1 ? `--span:${lastSpan(s.images.length, cols(s.images.length))};--spanm:${lastSpan(s.images.length, 2)}` : undefined} />)}
+          {(t => t.ids.map((im, i) => <PhotoLink id={im} group={`${x.id}-${k}`} sizes="(max-width: 700px) 50vw, 30vw" class="xp__ph"
+            style={i === t.ids.length - 1 ? `--span:${t.span};--spanm:${t.spanM}` : undefined} />))(sharpLast(s.images, cols(s.images.length)))}
         </div>
       )}
     </div>
