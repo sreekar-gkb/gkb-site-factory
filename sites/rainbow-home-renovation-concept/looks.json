@@ -9,36 +9,36 @@
   {
    "site": "nestova-interiors-concept",
    "desktop": {
-    "structure": 0.922,
-    "colour": 0.888
+    "structure": 0.916,
+    "colour": 0.886
    },
    "phone": {
-    "structure": 0.883,
-    "colour": 0.767
+    "structure": 0.675,
+    "colour": 0.775
    },
    "tooAlike": false
   },
   {
    "site": "home-swarga-concept",
    "desktop": {
-    "structure": 0.818,
-    "colour": 0.787
+    "structure": 0.804,
+    "colour": 0.866
    },
    "phone": {
     "structure": 0.902,
-    "colour": 0.802
+    "colour": 0.873
    },
    "tooAlike": false
   },
   {
-   "site": "tanmaya-interiors-concept",
+   "site": "green-oak-interio-concept",
    "desktop": {
-    "structure": 0.67,
-    "colour": 0.866
+    "structure": 0.616,
+    "colour": 0.679
    },
    "phone": {
-    "structure": 0.532,
-    "colour": 0.537
+    "structure": 0.038,
+    "colour": 0.247
    },
    "tooAlike": false
   }

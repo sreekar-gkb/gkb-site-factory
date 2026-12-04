@@ -5,13 +5,13 @@
   "raised": "#242728",
   "ink": "#e9eff2",
   "muted": "#a1abaf",
-  "accent": "#b07a15",
+  "accent": "#c09018",
   "accentInk": "#121314",
-  "accentText": "#be8317",
+  "accentText": "#c09018",
   "paper": "#f8f5f0",
   "paperInk": "#171a1c",
   "paperMuted": "#5e656a",
-  "paperAccent": "#875e10"
+  "paperAccent": "#816010"
  },
  "fonts": {
   "display": "Raleway",
@@ -37,25 +37,25 @@
  },
  "fontPair": "own-raleway-arimo",
  "ground": "charcoal",
- "brandAccent": "#b07a15",
+ "brandAccent": "#c09018",
  "mode": "dark",
  "rhythm": "ground-first",
  "shape": "soft",
- "cards": "lifted",
- "buttons": "pill",
- "heads": "caps",
+ "cards": "solid",
+ "buttons": "soft",
+ "heads": "normal",
  "eyebrow": "line",
  "texture": "grain",
  "recipe": {
   "hero": "mosaic",
-  "about": "quote",
-  "services": "stack",
+  "about": "columns",
+  "services": "accordion",
   "highlights": "ribbon",
   "projects": "collage",
-  "stats": "cards",
+  "stats": "split",
   "process": "ladder",
   "reviews": "marquee",
-  "logos": "cards",
+  "logos": "marquee",
   "cta": "minimal",
   "pageHero": "split",
   "footer": "split"
@@ -63,25 +63,25 @@
  "params": {
   "hero": {
    "flip": "no",
-   "orn": "none",
+   "orn": "grid",
    "plane": "layered"
   },
   "about": {
-   "flip": "no",
-   "ratio": "auto",
+   "ratio": "tall",
    "orn": "line",
-   "align": "start"
+   "align": "start",
+   "plane": "flat"
   },
   "services": {
    "flip": "no",
-   "ratio": "auto",
+   "ratio": "wide",
    "orn": "none",
-   "plane": "flat"
+   "align": "start"
   },
   "highlights": {
-   "orn": "line",
-   "align": "center",
-   "plane": "layered"
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
   },
   "projects": {
    "ratio": "wide",
@@ -90,14 +90,15 @@
    "plane": "layered"
   },
   "stats": {
+   "flip": "no",
+   "ratio": "wide",
    "orn": "none",
-   "align": "center",
    "plane": "flat"
   },
   "process": {
    "flip": "no",
-   "orn": "none",
-   "plane": "layered"
+   "orn": "line",
+   "plane": "flat"
   },
   "reviews": {
    "flip": "no",
@@ -105,13 +106,11 @@
    "plane": "flat"
   },
   "logos": {
-   "orn": "line",
-   "align": "start",
-   "plane": "layered"
+   "orn": "none"
   },
   "cta": {
-   "orn": "none",
-   "align": "center"
+   "orn": "line",
+   "align": "start"
   },
   "pageHero": {
    "flip": "no",
@@ -133,34 +132,34 @@
    "variant": "mosaic",
    "params": {
     "flip": "no",
-    "orn": "none",
+    "orn": "grid",
     "plane": "layered"
    }
   },
   "about": {
-   "variant": "quote",
+   "variant": "columns",
    "params": {
-    "flip": "no",
-    "ratio": "auto",
+    "ratio": "tall",
     "orn": "line",
-    "align": "start"
+    "align": "start",
+    "plane": "flat"
    }
   },
   "services": {
-   "variant": "stack",
+   "variant": "accordion",
    "params": {
     "flip": "no",
-    "ratio": "auto",
+    "ratio": "wide",
     "orn": "none",
-    "plane": "flat"
+    "align": "start"
    }
   },
   "highlights": {
    "variant": "ribbon",
    "params": {
-    "orn": "line",
-    "align": "center",
-    "plane": "layered"
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
    }
   },
   "projects": {
@@ -173,10 +172,11 @@
    }
   },
   "stats": {
-   "variant": "cards",
+   "variant": "split",
    "params": {
+    "flip": "no",
+    "ratio": "wide",
     "orn": "none",
-    "align": "center",
     "plane": "flat"
    }
   },
@@ -184,8 +184,8 @@
    "variant": "ladder",
    "params": {
     "flip": "no",
-    "orn": "none",
-    "plane": "layered"
+    "orn": "line",
+    "plane": "flat"
    }
   },
   "reviews": {
@@ -200,8 +200,8 @@
   "cta": {
    "variant": "minimal",
    "params": {
-    "orn": "none",
-    "align": "center"
+    "orn": "line",
+    "align": "start"
    }
   },
   "pageHero": {
@@ -228,5 +228,5 @@
    }
   }
  },
- "note": "A dark, charcoal‑grounded layout with soft rounded shapes, premium lifted cards and subtle grain texture highlights Rainbow Home Renovation’s modern, high‑end renovation expertise. (chosen by openai/gpt-oss-120b; brand colours #4890c0, #c09018, #d84860, #605be5, #ffba00, #007bff)"
+ "note": "The dark charcoal ground with warm gold accents and cinematic motion elevates the renovation services into a premium, architectural experience that matches their promise of modern, functional upgrades. (chosen by qwen/qwen3.8-27b; brand colours #4890c0, #c09018, #d84860, #605be5, #ffba00, #007bff)"
 }
