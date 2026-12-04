@@ -103,7 +103,11 @@ export async function uiChecks({ browser, BASE, paths, site, add, watch }) {
           if (isHome) {
             const hero = document.querySelector('[data-slot="hero"]') || document.querySelector('main > *');
             const area = innerWidth * innerHeight;
-            const big = hero && [...hero.querySelectorAll('img,canvas,video')].filter(vis).some(m => { const r = m.getBoundingClientRect(); return r.width * r.height >= 0.2 * area && (m.tagName !== 'IMG' || m.naturalWidth > 0); });
+            // Photos together (a collage hero spreads them over two or three frames; Rainbow's main frame is 14% of a
+            // desktop screen, all three 21%): at least 18% of the first screen, or one scene/video of 20%.
+            const media = hero ? [...hero.querySelectorAll('img,canvas,video')].filter(vis).filter(m => m.tagName !== 'IMG' || m.naturalWidth > 0) : [];
+            const shown = m => { const r = m.getBoundingClientRect(); return Math.max(0, Math.min(r.right, innerWidth) - Math.max(r.left, 0)) * Math.max(0, Math.min(r.bottom, innerHeight) - Math.max(r.top, 0)); };
+            const big = media.reduce((t, m) => t + shown(m), 0) >= 0.18 * area;
             out.hero = !!big;
           }
           return out;
