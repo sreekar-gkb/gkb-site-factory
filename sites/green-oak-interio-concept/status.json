@@ -1,7 +1,7 @@
 {
- "started": "2026-12-04T09:14:20.950Z",
+ "started": "2026-12-04T14:15:57.399Z",
  "project": "green-oak-interio-concept",
- "change": "redesign",
+ "change": "rebuild",
  "steps": [
   {
    "name": "Content from their map",
@@ -9,74 +9,19 @@
    "seconds": 0
   },
   {
-   "name": "Repair what failed on the live site",
-   "ok": true,
-   "seconds": 0
-  },
-  {
-   "name": "New design (no layout reuse)",
-   "ok": true,
-   "seconds": 10
-  },
-  {
    "name": "Build",
    "ok": true,
-   "seconds": 30
-  },
-  {
-   "name": "Verify",
-   "ok": false,
-   "seconds": 200
-  },
-  {
-   "name": "Verify (second pass)",
-   "ok": false,
-   "seconds": 196
-  },
-  {
-   "name": "Automatic fix 1",
-   "ok": true,
-   "seconds": 0
-  },
-  {
-   "name": "Build (fix 1)",
-   "ok": true,
-   "seconds": 22
-  },
-  {
-   "name": "Verify",
-   "ok": false,
-   "seconds": 215
-  },
-  {
-   "name": "Verify (second pass)",
-   "ok": false,
-   "seconds": 215
-  },
-  {
-   "name": "Automatic fix 2",
-   "ok": true,
-   "seconds": 0
-  },
-  {
-   "name": "Build (fix 2)",
-   "ok": true,
-   "seconds": 24
+   "seconds": 45
   },
   {
    "name": "Verify",
    "ok": true,
-   "seconds": 206
-  },
-  {
-   "name": "Looks different from the other sites",
-   "ok": true,
-   "seconds": 0
+   "seconds": 178
   },
   {
    "name": "Deploy to Cloudflare Pages (checked there, repaired if needed)",
    "ok": true,
-   "seconds": 524
+   "seconds": 318
   },
   {
    "name": "Save its look for future comparisons",
