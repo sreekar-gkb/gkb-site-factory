@@ -1,8 +1,6 @@
 {
- "note": "B & B Associates (bnbassociates.co.in), reviewed map. Pointers are [page, block] or [page, block, listItem] into out/build/blocks.txt. Plain strings are verbatim from their live site where the harvest missed or truncated them: hero.sub (their green strip), the full Values sentence (vision.html). Stats are facts from their own profile text.",
  "decorative": [
   "m001",
-  "m018",
   "m019",
   "m043",
   "m044",
@@ -10,30 +8,61 @@
   "m046",
   "m047",
   "m048",
-  "m078"
+  "m078",
+  "m049",
+  "m050",
+  "m151",
+  "m152",
+  "m153",
+  "m154",
+  "m155",
+  "m156",
+  "m157",
+  "m158",
+  "m159",
+  "m160",
+  "m161",
+  "m162",
+  "m163",
+  "m164",
+  "m165",
+  "m166",
+  "m167",
+  "m168",
+  "m169",
+  "m170"
  ],
  "business": {
   "phones": [
-   "9247257013",
-   "9989434647",
-   "9989434648"
+   "+91 92472 57013",
+   "+91 9989434648",
+   "+91 9701849985",
+   "+91 9989434647"
   ],
   "emails": [
-   "bnbassociates_hyd@yahoo.com"
+   "bnbassociates_hyd@yahoo.com",
+   "baig_bgs@ymail.com",
+   "azhar499@gmail.com"
   ],
   "address": [
    "/contact",
    2
   ]
  },
- "description": "We undertake all kinds of interior and furnishing works.",
+ "description": [
+  "/about",
+  3
+ ],
  "hero": {
   "heading": [
    "/",
    0,
    0
   ],
-  "sub": "We undertake all kinds of interior and furnishing works.",
+  "sub": [
+   "/",
+   2
+  ],
   "image": "m182",
   "ctas": [
    "Call Now",
@@ -49,14 +78,6 @@
    [
     "100+",
     "Clients and customers"
-   ],
-   [
-    "4",
-    "States served"
-   ],
-   [
-    "13",
-    "Interior and furnishing services"
    ]
   ]
  },
@@ -189,7 +210,6 @@
  },
  "servicePages": [
   {
-   "slug": "false-ceiling-false-flooring",
    "title": [
     "/",
     12,
@@ -209,7 +229,6 @@
    ]
   },
   {
-   "slug": "wall-paneling",
    "title": [
     "/",
     12,
@@ -245,7 +264,6 @@
    ]
   },
   {
-   "slug": "aluminium-partitions",
    "title": [
     "/",
     12,
@@ -273,7 +291,6 @@
    ]
   },
   {
-   "slug": "furnitures-wardrobes-workstations",
    "title": [
     "/",
     12,
@@ -301,7 +318,6 @@
    ]
   },
   {
-   "slug": "acoustics-thermal-insulations",
    "title": [
     "/",
     12,
@@ -325,7 +341,6 @@
    ]
   },
   {
-   "slug": "roller-vertical-blinds",
    "title": [
     "/",
     12,
@@ -349,7 +364,6 @@
    ]
   },
   {
-   "slug": "gypsum-glass-wooden-partitions",
    "title": [
     "/",
     12,
@@ -373,7 +387,6 @@
    ]
   },
   {
-   "slug": "wooden-flooring",
    "title": [
     "/",
     12,
@@ -393,7 +406,6 @@
    ]
   },
   {
-   "slug": "structural-glazing-aluminum-cladding",
    "title": [
     "/",
     12,
@@ -421,7 +433,6 @@
    ]
   },
   {
-   "slug": "civil-works",
    "title": [
     "/",
     12,
@@ -441,7 +452,6 @@
    ]
   },
   {
-   "slug": "fabrication-industrial-shades",
    "title": [
     "/",
     12,
@@ -461,7 +471,6 @@
    ]
   },
   {
-   "slug": "home-interiors",
    "title": [
     "/",
     12,
@@ -481,7 +490,6 @@
    ]
   },
   {
-   "slug": "showroom-works",
    "title": [
     "/",
     12,
@@ -501,6 +509,59 @@
    ]
   }
  ],
+ "highlights": {
+  "heading": [
+   "/vision",
+   0
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     4
+    ],
+    "text": [
+     "/",
+     5
+    ]
+   },
+   {
+    "title": [
+     "/",
+     6
+    ],
+    "text": [
+     "/",
+     7
+    ]
+   },
+   {
+    "title": [
+     "/",
+     8
+    ],
+    "text": [
+     "/",
+     9
+    ]
+   }
+  ]
+ },
+ "featured": {
+  "heading": [
+   "/",
+   13
+  ],
+  "images": [
+   "m111",
+   "m072",
+   "m108",
+   "m075",
+   "m062",
+   "m133",
+   "m140"
+  ]
+ },
  "process": {
   "heading": [
    "/our-20process",
@@ -569,56 +630,6 @@
    ]
   ]
  },
- "featured": {
-  "heading": [
-   "/",
-   13
-  ],
-  "images": [
-   "m111",
-   "m072",
-   "m108",
-   "m075",
-   "m062",
-   "m133",
-   "m140"
-  ]
- },
- "highlights": {
-  "heading": [
-   "/vision",
-   0
-  ],
-  "items": [
-   {
-    "title": [
-     "/",
-     4
-    ],
-    "text": [
-     "/",
-     5
-    ]
-   },
-   {
-    "title": [
-     "/",
-     6
-    ],
-    "text": [
-     "/",
-     7
-    ]
-   },
-   {
-    "title": [
-     "/",
-     8
-    ],
-    "text": "We always believe in striving to deliver quality interior design services to our Clients within their define budget."
-   }
-  ]
- },
  "clients": {
   "heading": [
    "/clients",
@@ -646,99 +657,6 @@
    "m015",
    "m016",
    "m017"
-  ]
- },
- "aboutPage": {
-  "heading": [
-   "/about",
-   0
-  ],
-  "intro": [
-   [
-    "/about",
-    3
-   ]
-  ],
-  "sections": [
-   {
-    "heading": [
-     "/",
-     4
-    ],
-    "paragraphs": [
-     [
-      "/",
-      5
-     ]
-    ]
-   },
-   {
-    "heading": [
-     "/",
-     6
-    ],
-    "paragraphs": [
-     [
-      "/",
-      7
-     ]
-    ]
-   },
-   {
-    "heading": [
-     "/",
-     8
-    ],
-    "paragraphs": [
-     "We always believe in striving to deliver quality interior design services to our Clients within their define budget."
-    ]
-   },
-   {
-    "heading": [
-     "/vision",
-     1
-    ],
-    "paragraphs": [
-     [
-      "/vision",
-      2,
-      0
-     ],
-     [
-      "/vision",
-      2,
-      1
-     ],
-     [
-      "/vision",
-      2,
-      2
-     ],
-     [
-      "/vision",
-      2,
-      3
-     ]
-    ]
-   },
-   {
-    "heading": [
-     "/about",
-     4
-    ],
-    "paragraphs": [
-     [
-      "/about",
-      5
-     ]
-    ]
-   }
-  ],
-  "images": [
-   "m133",
-   "m140",
-   "m111",
-   "m135"
   ]
  },
  "team": {
@@ -905,6 +823,102 @@
     ],
     "m029"
    ]
+  ]
+ },
+ "aboutPage": {
+  "heading": [
+   "/about",
+   0
+  ],
+  "intro": [
+   [
+    "/about",
+    3
+   ]
+  ],
+  "sections": [
+   {
+    "heading": [
+     "/",
+     4
+    ],
+    "paragraphs": [
+     [
+      "/",
+      5
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/",
+     6
+    ],
+    "paragraphs": [
+     [
+      "/",
+      7
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/",
+     8
+    ],
+    "paragraphs": [
+     [
+      "/",
+      9
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/vision",
+     1
+    ],
+    "paragraphs": [
+     [
+      "/vision",
+      2,
+      0
+     ],
+     [
+      "/vision",
+      2,
+      1
+     ],
+     [
+      "/vision",
+      2,
+      2
+     ],
+     [
+      "/vision",
+      2,
+      3
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about",
+     4
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      5
+     ]
+    ]
+   }
+  ],
+  "images": [
+   "m133",
+   "m140",
+   "m111",
+   "m135"
   ]
  },
  "gallery": {
@@ -1104,18 +1118,19 @@
  },
  "labels": {
   "about": "About Us",
-  "profile": "Our Profile",
+  "services": "Services",
   "team": "Our Team",
   "news": "News & Events",
   "process": "Our Process",
   "gallery": "Portfolio",
   "clients": "Clients",
-  "contact": "Contact Us",
-  "galleryMore": "View more",
-  "allServices": "All services"
+  "contact": "Contact Us"
  },
  "footer": {
-  "about": "We undertake all kinds of interior and furnishing works.",
+  "about": [
+   "/",
+   2
+  ],
   "services": [
    [
     "/",
@@ -1148,9 +1163,5 @@
     11
    ]
   ]
- },
- "video": {
-  "title": "B. & B. Associates",
-  "youtube": "H-Nt_jAjduk"
  }
 }

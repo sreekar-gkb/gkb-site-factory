@@ -12,12 +12,12 @@ The daily run's Issue warns when a slot has fewer than 10 unused layouts left.
 
 | Slot | Variants (unused) | Layouts | Used | Unused |
 |---|---|---|---|---|
-| hero | 9 (2) | 324 | 7 | 317 |
-| about | 7 (2) | 312 | 5 | 307 |
+| hero | 9 (3) | 324 | 7 | 317 |
+| about | 7 (3) | 312 | 5 | 307 |
 | services | 8 (2) | 352 | 7 | 345 |
 | highlights | 7 (3) | 156 | 5 | 151 |
 | projects | 8 (4) | 352 | 4 | 348 |
-| stats | 6 (2) | 114 | 4 | 110 |
+| stats | 6 (1) | 114 | 5 | 109 |
 | process | 6 (3) | 88 | 3 | 85 |
 | reviews | 6 (3) | 128 | 3 | 125 |
 | logos | 6 (4) | 64 | 2 | 62 |
@@ -45,21 +45,21 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 | Variant | What it looks like | Parameters | Needs | Layouts | Used by |
 |---|---|---|---|---|---|
 | fullbleed | full-screen photo, centred tinted headline (luxury homes) | align | - | 2 | home-swarga |
-| split | headline and key numbers left, framed photo right (established firms with facts) | flip, ratio, orn, plane | numbers, else mosaic | 64 | bnb-associates |
+| split | headline and key numbers left, framed photo right (established firms with facts) | flip, ratio, orn, plane | numbers, else mosaic | 64 | - |
 | editorial | full-screen photo, huge headline bottom-left, floating contact card (bold studios) | align | - | 2 | - |
 | arch | headline left, photo in a tall arch with a layered second photo and rotating badge (residential, elegant) | flip, orn, plane | - | 16 | green-oak-interio (orn=ring, plane=layered) |
 | mosaic | headline left, three photos layered at different depths (portfolio-rich studios) | flip, orn, plane | - | 16 | rainbow-home-renovation (orn=grid, plane=layered) |
 | stack | headline and buttons above three of their photos fanned in 3D like prints on a table (warm, crafted) | ratio, orn, align, plane | 3+ photos, else fullbleed | 64 | nestova-interiors (orn=ring, plane=layered) |
 | panorama | large two-line headline with the buttons beside it, then a wide letterbox photo band that leans in 3D (calm, architectural) | flip, ratio, orn, align | - | 64 | idesign-interiors-and-decors |
-| frame | photo inside a deep passe-partout frame with the headline card overlapping its edge (gallery-like, luxury) | flip, orn, align, plane | - | 32 | tanmaya-interiors (align=center, plane=layered) |
+| frame | photo inside a deep passe-partout frame with the headline card overlapping its edge (gallery-like, luxury) | flip, orn, align, plane | - | 32 | bnb-associates; tanmaya-interiors (align=center, plane=layered) |
 | columns | headline beside three tall photo columns moving at different speeds (portfolio-rich, dynamic) | flip, ratio, orn, plane | 3+ photos, else split | 64 | - |
 
 ## about
 
 | Variant | What it looks like | Parameters | Needs | Layouts | Used by |
 |---|---|---|---|---|---|
-| badge | photo in an offset frame with a floating number | flip, ratio, orn | - | 32 | home-swarga |
-| stack | text beside two overlapping photos | flip, orn, plane | - | 16 | bnb-associates |
+| badge | photo in an offset frame with a floating number | flip, ratio, orn | - | 32 | bnb-associates (ratio=wide); home-swarga |
+| stack | text beside two overlapping photos | flip, orn, plane | - | 16 | - |
 | statement | opening sentence set large, rest in columns, strip of three photos | orn, plane | - | 8 | green-oak-interio (orn=line) |
 | quote | their opening paragraph set large as a pull-quote beside a round photo (personal, founder-led) | flip, ratio, orn, align | - | 64 | - |
 | panel | wide photo with a floating text panel overlapping it (layered, hospitality) | flip, ratio, orn, plane | - | 64 | - |
@@ -95,8 +95,8 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 
 | Variant | What it looks like | Parameters | Needs | Layouts | Used by |
 |---|---|---|---|---|---|
-| grid | edge-to-edge 4-column grid | ratio, orn, plane | 3+ photos | 32 | - |
-| mosaic | bento of one large and smaller photos | orn, align, plane | 3+ photos | 16 | bnb-associates |
+| grid | edge-to-edge 4-column grid | ratio, orn, plane | 3+ photos | 32 | bnb-associates (ratio=wide) |
+| mosaic | bento of one large and smaller photos | orn, align, plane | 3+ photos | 16 | - |
 | masonry | staggered columns, photos uncropped (4+ photos) | orn, align, plane | 4+ photos, else grid | 16 | nestova-interiors |
 | rail | large draggable sideways rail (4+ photos) | ratio, orn, plane | 4+ photos, else grid | 32 | - |
 | collage | photos overlapping at slight angles like a designer's pin board (crafted, residential) | ratio, orn, align, plane | 3+ photos, else grid | 64 | rainbow-home-renovation (ratio=wide, plane=layered) |
@@ -109,7 +109,7 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 | Variant | What it looks like | Parameters | Needs | Layouts | Used by |
 |---|---|---|---|---|---|
 | band | numbers over a parallax photo | align | - | 2 | home-swarga |
-| inline | large numbers on the ground with dividers | orn, align | - | 8 | - |
+| inline | large numbers on the ground with dividers | orn, align | - | 8 | bnb-associates |
 | cards | each number on its own raised card (clear, corporate) | orn, align, plane | - | 16 | - |
 | split | numbers stacked beside one of their photos (established firms) | flip, ratio, orn, plane | - | 64 | rainbow-home-renovation (ratio=wide) |
 | ticker | numbers gliding past in a slow band on the brand colour (bold) | flip, orn | 2+ numbers, else inline | 8 | idesign-interiors-and-decors |

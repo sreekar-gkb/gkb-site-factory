@@ -1,0 +1,78 @@
+{
+ "started": "2026-12-04T11:37:41.012Z",
+ "project": "bnb-associates-concept",
+ "change": "rebuild",
+ "steps": [
+  {
+   "name": "Content from their map",
+   "ok": true,
+   "seconds": 0
+  },
+  {
+   "name": "Build",
+   "ok": true,
+   "seconds": 23
+  },
+  {
+   "name": "Verify",
+   "ok": false,
+   "seconds": 724
+  },
+  {
+   "name": "Verify (second pass)",
+   "ok": false,
+   "seconds": 725
+  },
+  {
+   "name": "Automatic fix 1",
+   "ok": true,
+   "seconds": 760
+  },
+  {
+   "name": "Build (fix 1)",
+   "ok": true,
+   "seconds": 24
+  },
+  {
+   "name": "Verify",
+   "ok": false,
+   "seconds": 721
+  },
+  {
+   "name": "Verify (second pass)",
+   "ok": false,
+   "seconds": 727
+  },
+  {
+   "name": "Automatic fix 2",
+   "ok": true,
+   "seconds": 0
+  },
+  {
+   "name": "Build (fix 2)",
+   "ok": true,
+   "seconds": 24
+  },
+  {
+   "name": "Verify",
+   "ok": true,
+   "seconds": 717
+  },
+  {
+   "name": "Deploy to Cloudflare Pages (checked there, repaired if needed)",
+   "ok": true,
+   "seconds": 1430
+  },
+  {
+   "name": "Save its look for future comparisons",
+   "ok": true,
+   "seconds": 0
+  }
+ ],
+ "outcome": "live",
+ "sharedLayouts": [
+  "pageHero split (as home-swarga-concept)",
+  "footer columns (as home-swarga-concept)"
+ ],
+ "live": "https://bnb-associates-concept.pages.dev"
+}
