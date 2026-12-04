@@ -20,7 +20,9 @@ const once = async () => {
   const lh = JSON.parse(fs.readFileSync(out, 'utf8'));
   return { perf: Math.round(lh.categories.performance.score * 100), a11y: Math.round(lh.categories.accessibility.score * 100), bp: Math.round(lh.categories['best-practices'].score * 100),
     lcp_s: +(lh.audits['largest-contentful-paint'].numericValue / 1000).toFixed(1), cls: +lh.audits['cumulative-layout-shift'].numericValue.toFixed(3),
-    tbt_ms: Math.round(lh.audits['total-blocking-time'].numericValue), weight_kb: Math.round(lh.audits['total-byte-weight'].numericValue / 1024) };
+    tbt_ms: Math.round(lh.audits['total-blocking-time'].numericValue), weight_kb: Math.round(lh.audits['total-byte-weight'].numericValue / 1024),
+    // What moved (Rainbow: 0.149 on the runner, 0 on a fast machine): the biggest shifts' elements, so the cause shows in the Issue.
+    shifts: (lh.audits['layout-shifts']?.details?.items || []).slice(0, 3).map(i => `${(+i.score || 0).toFixed(3)} ${i.node?.selector || '?'}`.slice(0, 140)) };
 };
 const f = 'out/build/verify-live.json';
 const v = JSON.parse(fs.readFileSync(f, 'utf8'));

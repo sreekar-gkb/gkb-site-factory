@@ -25,7 +25,14 @@ if (site.video) {
   const gone = !/^[A-Za-z0-9_-]{11}$/.test(id) ? `has no usable YouTube id ("${id}")`
     : (await fetch(`https://i.ytimg.com/vi/${id}/hqdefault.jpg`, { method: 'HEAD', signal: AbortSignal.timeout(15000) }).catch(() => null))?.status === 404 ? `${id} no longer exists on YouTube` : '';
   if (gone) { console.log(`Video ${gone}: left out`); delete site.video; }
-  else if (!String(site.video.title || '').trim()) site.video.title = T.name;
+  else {
+    if (!String(site.video.title || '').trim()) site.video.title = T.name;
+    // The sharpest still YouTube has (missing sizes answer 404): hqdefault is only 480 px wide.
+    for (const s of ['maxresdefault', 'sddefault']) {
+      const r = await fetch(`https://i.ytimg.com/vi/${id}/${s}.jpg`, { method: 'HEAD', signal: AbortSignal.timeout(15000) }).catch(() => null);
+      if (r?.ok) { site.video.still = s; break; }
+    }
+  }
   fs.writeFileSync('out/build/content.json', JSON.stringify(site, null, 1));
 }
 // The contact map's pin: without an embed of their own, the coordinates of their address (OpenStreetMap Nominatim:

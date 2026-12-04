@@ -17,11 +17,15 @@ const used = L.used(reg, T.project);
 const failed = (verify.results || []).filter(r => !r.pass).map(r => r.check);
 const done = [], notMine = [];
 const lightHeroes = ['panorama', 'frame', 'fullbleed', 'editorial']; // one photo on the first screen
+const TITLES_ONLY = new Set(['list', 'bento']); // services layouts without the services' descriptions
 
 /** Move a slot to a variant (or keep its variant) with parameters no other site has, preferring `want`. */
 function setSlot(slot, variants, want = {}, why) {
   for (const v of variants) {
     if (slot !== 'motion' && !L.fits(site, slot, v)) continue;
+    // A services layout that shows only titles (list, bento) loses their descriptions, and the text check then fails
+    // (Home Swarga, run 35: cards -> list dropped four service texts).
+    if (slot === 'services' && TITLES_ONLY.has(v) && v !== spec.recipe.services && site.services?.items.some(s => s.text?.trim())) continue;
     // Same variant: every parameter not being fixed keeps its value (closest unused combination first).
     const curV = slot === 'motion' ? spec.motion : spec.recipe[slot];
     const prefer = v === curV ? { ...(spec.params?.[slot] || {}), ...want } : want;

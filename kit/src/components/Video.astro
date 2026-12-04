@@ -5,10 +5,14 @@
 import { site } from '../lib/site';
 const v = site.video!;
 const watch = `https://www.youtube.com/watch?v=${v.youtube}`;
+// The sharpest still image YouTube has for it (pipeline/build.mjs checks which exist): 480 px stretched across a
+// 1040 px frame looked blurry on BnB.
+const still = v.still || 'hqdefault';
+const [w, h] = ({ maxresdefault: [1280, 720], sddefault: [640, 480], hqdefault: [480, 360] } as const)[still];
 ---
 <figure class="vid" data-reveal>
   <a class="vid__frame" href={watch} target="_blank" rel="noopener" data-youtube={v.youtube} aria-label={`Play video: ${v.title}`}>
-    <img src={`https://i.ytimg.com/vi/${v.youtube}/hqdefault.jpg`} alt="" width="480" height="360" loading="lazy" />
+    <img src={`https://i.ytimg.com/vi/${v.youtube}/${still}.jpg`} srcset={`https://i.ytimg.com/vi/${v.youtube}/${still}.jpg ${w}w`} sizes="(max-width: 900px) 100vw, 1040px" alt="" width={w} height={h} loading="lazy" />
     <span class="vid__play" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
   </a>
   <figcaption>{v.title}</figcaption>

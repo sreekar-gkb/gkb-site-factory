@@ -48,7 +48,7 @@ export const SiteSchema = z.object({
   team: z.object({ heading: t, members: z.array(z.object({ name: t, role: z.string().default(''), paragraphs: z.array(t).min(1), image: id.optional() })).min(1) }).optional(),
   news: z.object({ heading: t, items: z.array(z.object({ title: t, image: id })).min(1) }).optional(),
   // Their own YouTube video (id from the embed URL), shown as a click-to-play still.
-  video: z.object({ title: t, youtube: z.string().regex(/^[A-Za-z0-9_-]{11}$/, 'YouTube video id') }).optional(),
+  video: z.object({ title: t, youtube: z.string().regex(/^[A-Za-z0-9_-]{11}$/, 'YouTube video id'), still: z.enum(['maxresdefault', 'sddefault', 'hqdefault']).optional() }).optional(),
   contact: z.object({ heading: t, intro: z.string().default('') }).optional(),
   // Their other pages, rebuilt from their own blocks (pipeline/lib/map.mjs pagePlan): headings, text, lists and
   // photos in their order; an FAQ page also has question/answer pairs (shown as an accordion).
