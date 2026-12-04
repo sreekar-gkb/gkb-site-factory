@@ -1,7 +1,7 @@
 {
- "started": "2026-12-04T05:51:27.759Z",
+ "started": "2026-12-04T15:07:04.190Z",
  "project": "idesign-interiors-and-decors-concept",
- "change": "rebuild",
+ "change": "redesign-new",
  "steps": [
   {
    "name": "Content from their map",
@@ -9,19 +9,24 @@
    "seconds": 0
   },
   {
+   "name": "New design, nothing of the current one kept",
+   "ok": true,
+   "seconds": 10
+  },
+  {
    "name": "Build",
    "ok": true,
-   "seconds": 11
+   "seconds": 13
   },
   {
    "name": "Verify",
    "ok": false,
-   "seconds": 150
+   "seconds": 171
   },
   {
    "name": "Verify (second pass)",
    "ok": false,
-   "seconds": 150
+   "seconds": 165
   },
   {
    "name": "Automatic fix 1",
@@ -31,17 +36,42 @@
   {
    "name": "Build (fix 1)",
    "ok": true,
-   "seconds": 11
+   "seconds": 16
+  },
+  {
+   "name": "Verify",
+   "ok": false,
+   "seconds": 168
+  },
+  {
+   "name": "Verify (second pass)",
+   "ok": false,
+   "seconds": 167
+  },
+  {
+   "name": "Automatic fix 2",
+   "ok": true,
+   "seconds": 0
+  },
+  {
+   "name": "Build (fix 2)",
+   "ok": true,
+   "seconds": 16
   },
   {
    "name": "Verify",
    "ok": true,
-   "seconds": 151
+   "seconds": 161
+  },
+  {
+   "name": "Looks different from the other sites",
+   "ok": true,
+   "seconds": 0
   },
   {
    "name": "Deploy to Cloudflare Pages (checked there, repaired if needed)",
    "ok": true,
-   "seconds": 259
+   "seconds": 447
   },
   {
    "name": "Save its look for future comparisons",

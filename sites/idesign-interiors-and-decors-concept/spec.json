@@ -1,17 +1,17 @@
 {
  "palette": {
-  "bg": "#18120e",
-  "surface": "#241a14",
-  "raised": "#31231c",
-  "ink": "#f2ece9",
-  "muted": "#afa6a1",
-  "accent": "#c03030",
+  "bg": "#141312",
+  "surface": "#1e1c1a",
+  "raised": "#292624",
+  "ink": "#f2ede9",
+  "muted": "#afa8a1",
+  "accent": "#c03048",
   "accentInk": "#ffffff",
-  "accentText": "#db7070",
-  "paper": "#f8f0f0",
-  "paperInk": "#211812",
-  "paperMuted": "#6a625e",
-  "paperAccent": "#b82e2e"
+  "accentText": "#da6c7f",
+  "paper": "#f8f0f1",
+  "paperInk": "#1c1917",
+  "paperMuted": "#67605c",
+  "paperAccent": "#b82e45"
  },
  "fonts": {
   "display": "Carlito",
@@ -19,8 +19,8 @@
   "css": "https://fonts.googleapis.com/css2?family=Carlito:wght@400;700&display=swap",
   "weight": 700
  },
- "motion": "drift",
- "radius": "round",
+ "motion": "cinematic",
+ "radius": "sharp",
  "home": "showcase",
  "pageImages": {
   "about": "m011",
@@ -36,41 +36,41 @@
   "contact": "m011"
  },
  "fontPair": "own-carlito",
- "ground": "espresso",
- "brandAccent": "#c03030",
+ "ground": "neutral",
+ "brandAccent": "#c03048",
  "mode": "light",
- "shape": "pill",
- "cards": "solid",
- "buttons": "soft",
- "heads": "caps",
- "eyebrow": "dot",
- "texture": "none",
+ "rhythm": "band-first",
+ "shape": "rect",
+ "cards": "outline",
+ "buttons": "square",
+ "heads": "italic",
+ "eyebrow": "none",
+ "texture": "grain",
  "recipe": {
-  "hero": "panorama",
-  "about": "quote",
+  "hero": "split",
+  "about": "stack",
   "services": "rail",
   "highlights": "statement",
   "projects": "grid",
-  "stats": "ticker",
+  "stats": "cards",
   "process": "zigzag",
-  "reviews": "carousel",
-  "logos": "grid",
-  "cta": "card",
-  "pageHero": "framed",
-  "footer": "panel"
+  "reviews": "spotlight",
+  "logos": "band",
+  "cta": "minimal",
+  "pageHero": "centered",
+  "footer": "centered"
  },
  "params": {
   "hero": {
    "flip": "no",
-   "ratio": "auto",
-   "orn": "none",
-   "align": "start"
+   "ratio": "tall",
+   "orn": "line",
+   "plane": "flat"
   },
   "about": {
    "flip": "no",
-   "ratio": "auto",
    "orn": "none",
-   "align": "start"
+   "plane": "flat"
   },
   "services": {
    "ratio": "wide",
@@ -78,61 +78,59 @@
    "plane": "flat"
   },
   "highlights": {
-   "orn": "line",
-   "align": "center"
+   "orn": "none",
+   "align": "start"
   },
   "projects": {
-   "ratio": "wide",
+   "ratio": "auto",
    "orn": "none",
-   "plane": "layered"
+   "plane": "flat"
   },
   "stats": {
-   "flip": "no",
-   "orn": "none"
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
   },
   "process": {
    "flip": "no",
-   "orn": "line",
+   "orn": "none",
    "plane": "flat"
   },
   "reviews": {
    "orn": "none",
-   "plane": "flat"
+   "align": "start"
   },
   "logos": {
-   "orn": "line",
-   "align": "start",
-   "plane": "flat"
-  },
-  "cta": {
    "flip": "no",
    "orn": "none",
-   "align": "center",
-   "plane": "layered"
+   "align": "start"
+  },
+  "cta": {
+   "orn": "none",
+   "align": "start"
   },
   "pageHero": {
-   "flip": "no",
+   "ratio": "wide",
    "orn": "none",
    "plane": "flat"
   },
   "footer": {
-   "orn": "line",
-   "align": "start",
-   "plane": "layered"
+   "orn": "none",
+   "plane": "flat"
   },
   "motion": {
-   "reveal": "rise",
+   "reveal": "fade",
    "pace": "even"
   }
  },
  "layout": {
   "hero": {
-   "variant": "panorama",
+   "variant": "split",
    "params": {
     "flip": "no",
-    "ratio": "auto",
-    "orn": "none",
-    "align": "start"
+    "ratio": "tall",
+    "orn": "line",
+    "plane": "flat"
    }
   },
   "about": null,
@@ -146,49 +144,39 @@
   },
   "highlights": null,
   "projects": null,
-  "stats": {
-   "variant": "ticker",
-   "params": {
-    "flip": "no",
-    "orn": "none"
-   }
-  },
+  "stats": null,
   "process": null,
   "reviews": null,
   "logos": null,
   "cta": {
-   "variant": "card",
+   "variant": "minimal",
    "params": {
-    "flip": "no",
     "orn": "none",
-    "align": "center",
-    "plane": "layered"
+    "align": "start"
    }
   },
   "pageHero": {
-   "variant": "framed",
+   "variant": "centered",
    "params": {
-    "flip": "no",
+    "ratio": "wide",
     "orn": "none",
     "plane": "flat"
    }
   },
   "footer": {
-   "variant": "panel",
+   "variant": "centered",
    "params": {
-    "orn": "line",
-    "align": "start",
-    "plane": "layered"
+    "orn": "none",
+    "plane": "flat"
    }
   },
   "motion": {
-   "variant": "drift",
+   "variant": "cinematic",
    "params": {
-    "reveal": "rise",
+    "reveal": "fade",
     "pace": "even"
    }
   }
  },
- "note": "The design uses a deep red accent, espresso ground and warm DM Serif/DMSans typography to convey premium, residential elegance that matches IDesign Interiors' brand and services. (chosen by openai/gpt-oss-120b; brand colours #c03048, #d89090, #c03030, #007bff)",
- "rhythm": "ground-first"
+ "note": "A refined, editorial light design with sharp architectural lines and subtle grain that elevates the brand's premium interior design focus while maintaining a clean, residential feel. (chosen by qwen/qwen3.8-27b; brand colours #c03048, #d89090, #c03030, #007bff)"
 }

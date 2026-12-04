@@ -4,41 +4,41 @@
   "structure": 0.85,
   "colour": 0.9
  },
- "compared": 4,
+ "compared": 6,
  "closest": [
   {
-   "site": "nestova-interiors-concept",
+   "site": "green-oak-interio-concept",
    "desktop": {
-    "structure": 0.881,
-    "colour": 0.851
+    "structure": 0.787,
+    "colour": 0.913
    },
    "phone": {
-    "structure": 0.669,
-    "colour": 0.744
-   },
-   "tooAlike": false
-  },
-  {
-   "site": "home-swarga-concept",
-   "desktop": {
-    "structure": 0.652,
-    "colour": 0.689
-   },
-   "phone": {
-    "structure": 0.372,
-    "colour": 0.651
+    "structure": 0.655,
+    "colour": 0.7
    },
    "tooAlike": false
   },
   {
    "site": "bnb-associates-concept",
    "desktop": {
-    "structure": 0.654,
-    "colour": 0.678
+    "structure": 0.758,
+    "colour": 0.813
    },
    "phone": {
-    "structure": 0.307,
-    "colour": 0.43
+    "structure": 0.66,
+    "colour": 0.693
+   },
+   "tooAlike": false
+  },
+  {
+   "site": "tanmaya-interiors-concept",
+   "desktop": {
+    "structure": 0.616,
+    "colour": 0.864
+   },
+   "phone": {
+    "structure": 0.704,
+    "colour": 0.59
    },
    "tooAlike": false
   }
