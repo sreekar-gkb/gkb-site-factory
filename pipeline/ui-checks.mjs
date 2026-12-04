@@ -8,7 +8,7 @@
 //                            and address), at a usable size on phone and desktop
 //   phone layers             the call bar, GKB watermark and chat button never cover each other, nor the footer
 //   components work          menu dropdowns open and lead somewhere, carousels and rails move, tabs and filters
-//                            switch, accordions and FAQs open, the photo lightbox opens a full photo and closes, the
+//                            switch, EVERY accordion and FAQ opens, EVERY lightbox photo opens its own full photo and closes, EVERY link and card in the page takes a click (nothing covers it), the
 //                            video plays, the demo form shows its note and sends nothing
 //   contact links            every tel: and mailto: is the business's own (or GKB's), none empty
 //   pages                    each page has a real title; a missing page answers 404 with the site's own 404 page
@@ -216,6 +216,7 @@ export async function uiChecks({ browser, BASE, paths, site, add, watch }) {
     const ctx = await browser.newContext({ ...desk, reducedMotion: 'no-preference' }); const pg = await ctx.newPage(); watch(pg, 'components');
     pg.setDefaultTimeout(10000);
     let step = '';
+    const faqName = d => d.locator('summary').innerText().then(t => t.trim().slice(0, 50)).catch(() => '?');
     const offsite = []; pg.on('request', r => { if (r.frame() === pg.mainFrame() && r.method() === 'POST' && !r.url().startsWith(BASE)) offsite.push(r.url()); });
     // Dropdowns: hover opens the panel, its first link leads to a page.
     await pg.goto(BASE + '/', { waitUntil: 'load' }); await pg.waitForTimeout(500);
@@ -278,40 +279,67 @@ export async function uiChecks({ browser, BASE, paths, site, add, watch }) {
           if (await all.count()) { await all.first().click(); await pg.waitForTimeout(250); }
         }
         // Accordions and FAQs.
-        for (const d of (await pg.locator('main details:visible').all()).slice(0, 4)) {
+        // Every item, not a sample.
+        for (const d of await pg.locator('main details:visible').all()) {
           ran.add('accordions'); step = 'FAQ'; await d.scrollIntoViewIfNeeded();
           // The first item usually starts open: a click closes it (that must work too), a second opens it again.
           const was = await d.evaluate(el => el.open);
           await d.locator('summary').click(); await pg.waitForTimeout(350);
           if (was) {
-            if (await d.evaluate(el => el.open)) { fails.push(`${p}: an open FAQ or accordion item does not close`); break; }
+            if (await d.evaluate(el => el.open)) { fails.push(`${p}: an open FAQ or accordion item does not close ("${await faqName(d)}")`); continue; }
             await d.locator('summary').click(); await pg.waitForTimeout(350);
           }
           const ok = await d.evaluate(el => el.open && el.getBoundingClientRect().height > el.querySelector('summary').getBoundingClientRect().height + 15);
-          if (!ok) { fails.push(`${p}: an FAQ or accordion item does not open`); break; }
+          if (!ok) fails.push(`${p}: an FAQ or accordion item does not open ("${await faqName(d)}")`);
         }
-        // Lightbox: the first photo link opens a full photo, Escape closes it.
-        if (await has('[data-lightbox]:visible') && !ran.has(`lightbox ${p}`)) {
-          ran.add('lightbox'); ran.add(`lightbox ${p}`);
-          step = 'photo lightbox'; const a = pg.locator('[data-lightbox]:visible').first();
+        // Lightbox: EVERY photo link on the page opens its own full photo, and Escape closes it.
+        const nLinks = await pg.locator('[data-lightbox]:visible').count();
+        if (nLinks) ran.add('lightbox');
+        for (let k = 0; k < nLinks; k++) {
+          step = `photo lightbox ${k + 1} of ${nLinks}`;
+          const a = pg.locator('[data-lightbox]:visible').nth(k);
+          const want = ((await a.getAttribute('href')) || '').split('/').pop().replace(/\.\w+$/, '');
           // Smooth scrolling and drifting columns (Green Oak's projects, data-parallax) keep the photo moving while
           // Playwright scrolls to it, so its click never sees it "stable" and times out. A person's click: centre it,
           // let it settle, click its middle with the mouse (a cover over it still takes the click and fails the check).
-          await a.evaluate(el => el.scrollIntoView({ block: 'center' })); await pg.waitForTimeout(900);
-          const bx = await a.boundingBox(); await pg.mouse.click(bx.x + bx.width / 2, bx.y + bx.height / 2);
-          const ok = await pg.waitForFunction(() => { const i = document.querySelector('.pswp--open .pswp__img:not(.pswp__img--placeholder)') || document.querySelector('.pswp .pswp__img'); return i && i.complete && i.naturalWidth > 200; }, null, { timeout: 6000 }).then(() => true).catch(() => false);
-          if (!ok) fails.push(`${p}: the photo lightbox does not open a full photo`);
+          await a.evaluate(el => el.scrollIntoView({ block: 'center' })); await pg.waitForTimeout(500);
+          const bx = await a.boundingBox();
+          if (!bx) continue; // a rail tile scrolled out of its rail
+          await pg.mouse.click(bx.x + bx.width / 2, bx.y + bx.height / 2);
+          // The open slide and its preloaded neighbours: the clicked photo must be among the loaded full photos.
+          const got = await pg.waitForFunction(() => { const im = [...document.querySelectorAll('.pswp--open .pswp__img:not(.pswp__img--placeholder)')].filter(i => i.complete && i.naturalWidth > 200); return im.length ? im.map(i => i.currentSrc || i.src).join(' ') : false; }, null, { timeout: 6000 }).then(h => h.jsonValue()).catch(() => '');
+          if (!got) fails.push(`${p}: photo ${k + 1} (${want}) does not open in the lightbox`);
+          else if (want && !String(got).includes(want)) fails.push(`${p}: photo ${k + 1} opens another photo (${want} -> ${String(got).split(' ')[0].split('/').pop()})`);
           await pg.keyboard.press('Escape');
           const closed = await pg.waitForFunction(() => !document.querySelector('.pswp--open'), null, { timeout: 3000 }).then(() => true).catch(() => false);
-          if (!closed) fails.push(`${p}: the photo lightbox does not close with Escape`);
+          if (!closed) { fails.push(`${p}: the photo lightbox does not close with Escape`); break; }
+          await pg.waitForTimeout(250);
         }
+        // Cards and links: EVERY visible link in the page body takes a click at its middle (nothing covers it) and leads
+        // to a page of the site, a phone, mail, map or another site (pages themselves are checked by verify.mjs).
+        step = 'cards and links';
+        const blocked = await pg.evaluate(async () => {
+          const out = [];
+          const links = [...document.querySelectorAll('main a[href]')].filter(a => a.checkVisibility?.() && !a.closest('[data-rail-viewport], [data-car-track], .pswp') && a.getBoundingClientRect().width > 4);
+          for (const a of links) {
+            a.scrollIntoView({ block: 'center', behavior: 'instant' }); await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
+            const b = a.getBoundingClientRect(); const x = b.left + b.width / 2, y = b.top + b.height / 2;
+            if (x < 0 || y < 0 || x > innerWidth || y > innerHeight) continue;
+            const hit = document.elementFromPoint(x, y);
+            if (hit && !a.contains(hit) && !hit.contains(a)) out.push(`"${(a.innerText || a.getAttribute('aria-label') || a.getAttribute('href')).trim().slice(0, 40)}" covered by ${hit.tagName.toLowerCase()}.${String(hit.className?.baseVal ?? hit.className).split(' ')[0]}`);
+          }
+          scrollTo(0, 0);
+          return { n: links.length, out };
+        });
+        if (blocked.n) ran.add('cards and links');
+        for (const b of blocked.out.slice(0, 3)) fails.push(`${p}: a link cannot be clicked: ${b}`);
         // Video: a click swaps in the player.
-        for (const v of (await pg.locator('[data-youtube]:visible').all()).slice(0, 1)) {
+        for (const v of await pg.locator('[data-youtube]:visible').all()) {
           ran.add('video'); step = 'video'; await v.scrollIntoViewIfNeeded(); await v.click(); await pg.waitForTimeout(800);
           if (!(await pg.locator('iframe[src*="youtube-nocookie.com/embed/"]').count())) fails.push(`${p}: the video does not start on click`);
         }
         // Demo form: filled and sent, it shows its note and sends nothing anywhere.
-        for (const f of (await pg.locator('form[data-demo-form]:visible').all()).slice(0, 1)) {
+        for (const f of await pg.locator('form[data-demo-form]:visible').all()) {
           ran.add('forms'); step = 'enquiry form'; await f.scrollIntoViewIfNeeded();
           for (const inp of await f.locator('input:not([type=hidden]):not([type=checkbox]):not([type=radio]), textarea').all()) {
             const t = (await inp.getAttribute('type')) || 'text';
