@@ -10,7 +10,7 @@ on:
         description: 'Project, e.g. nestova-interiors-concept (registry/kit-sites.json); "all" = every live site'
         required: true
       change:
-        description: 'rebuild | own-theme | redesign | slot=variant (e.g. stats=rings; several: stats=rings,cta=minimal)'
+        description: 'rebuild | own-theme | redesign | redesign-new (disliked: nothing of the current design kept) | slot=variant (e.g. stats=rings; several: stats=rings,cta=minimal)'
         default: rebuild
       deploy:
         description: 'Deploy when every check passes (no = check only)'
