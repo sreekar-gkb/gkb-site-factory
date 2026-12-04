@@ -21,45 +21,51 @@
   "ground": "neutral",
   "accent": "#d4af37",
   "mode": "light",
-  "shape": "rect",
+  "shape": "arch",
   "cards": "outline",
-  "buttons": "square",
-  "heads": "caps",
-  "eyebrow": "none",
+  "buttons": "soft",
+  "heads": "normal",
+  "eyebrow": "line",
   "texture": "grain",
   "recipe": {
-   "hero": "editorial",
+   "hero": "stack",
    "about": "layers",
-   "services": "accordion",
-   "highlights": "icons",
+   "services": "index",
+   "highlights": "split",
    "projects": "masonry",
    "stats": "rings",
-   "process": "steps",
-   "reviews": "split",
+   "process": "zigzag",
+   "reviews": "featured",
    "logos": "wall",
    "cta": "accent",
-   "pageHero": "photo",
+   "pageHero": "type",
    "footer": "wordmark"
   },
   "motion": "lively",
   "params": {
    "hero": {
-    "align": "start"
+    "ratio": "auto",
+    "orn": "ring",
+    "align": "start",
+    "plane": "layered"
    },
    "about": {
-    "flip": "no",
+    "flip": "yes",
     "ratio": "auto",
-    "orn": "none",
-    "plane": "flat"
+    "orn": "line",
+    "plane": "layered"
    },
    "services": {
-    "flip": "no",
     "ratio": "auto",
     "orn": "none",
-    "align": "start"
+    "align": "start",
+    "plane": "flat"
    },
    "highlights": {
-    "orn": "none"
+    "flip": "no",
+    "orn": "line",
+    "align": "start",
+    "plane": "flat"
    },
    "projects": {
     "orn": "none",
@@ -67,19 +73,18 @@
     "plane": "flat"
    },
    "stats": {
-    "orn": "none",
-    "align": "start",
+    "orn": "ring",
+    "align": "center",
     "plane": "flat"
    },
    "process": {
     "flip": "no",
-    "orn": "none",
+    "orn": "line",
     "plane": "flat"
    },
    "reviews": {
-    "flip": "no",
-    "ratio": "auto",
     "orn": "none",
+    "align": "start",
     "plane": "flat"
    },
    "logos": {
@@ -90,6 +95,7 @@
     "align": "start"
    },
    "pageHero": {
+    "orn": "line",
     "align": "start"
    },
    "footer": {
@@ -103,33 +109,39 @@
   },
   "layout": {
    "hero": {
-    "variant": "editorial",
+    "variant": "stack",
     "params": {
-     "align": "start"
+     "ratio": "auto",
+     "orn": "ring",
+     "align": "start",
+     "plane": "layered"
     }
    },
    "about": {
     "variant": "layers",
     "params": {
-     "flip": "no",
+     "flip": "yes",
      "ratio": "auto",
-     "orn": "none",
-     "plane": "flat"
+     "orn": "line",
+     "plane": "layered"
     }
    },
    "services": {
-    "variant": "accordion",
+    "variant": "index",
     "params": {
-     "flip": "no",
      "ratio": "auto",
      "orn": "none",
-     "align": "start"
+     "align": "start",
+     "plane": "flat"
     }
    },
    "highlights": {
-    "variant": "icons",
+    "variant": "split",
     "params": {
-     "orn": "none"
+     "flip": "no",
+     "orn": "line",
+     "align": "start",
+     "plane": "flat"
     }
    },
    "projects": {
@@ -143,18 +155,17 @@
    "stats": {
     "variant": "rings",
     "params": {
-     "orn": "none",
-     "align": "start",
+     "orn": "ring",
+     "align": "center",
      "plane": "flat"
     }
    },
    "process": null,
    "reviews": {
-    "variant": "split",
+    "variant": "featured",
     "params": {
-     "flip": "no",
-     "ratio": "auto",
      "orn": "none",
+     "align": "start",
      "plane": "flat"
     }
    },
@@ -167,8 +178,9 @@
     }
    },
    "pageHero": {
-    "variant": "photo",
+    "variant": "type",
     "params": {
+     "orn": "line",
      "align": "start"
     }
    },
@@ -189,7 +201,7 @@
   },
   "built": "2026-11-30",
   "rhythm": "band-first",
-  "restyled": "2026-12-03"
+  "restyled": "2026-12-04"
  },
  {
   "project": "bnb-associates-concept",

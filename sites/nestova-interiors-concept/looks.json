@@ -4,41 +4,41 @@
   "structure": 0.85,
   "colour": 0.9
  },
- "compared": 4,
+ "compared": 6,
  "closest": [
-  {
-   "site": "home-swarga-concept",
-   "desktop": {
-    "structure": 0.802,
-    "colour": 0.88
-   },
-   "phone": {
-    "structure": 0.908,
-    "colour": 0.857
-   },
-   "tooAlike": false
-  },
   {
    "site": "green-oak-interio-concept",
    "desktop": {
-    "structure": 0.635,
-    "colour": 0.762
+    "structure": 0.919,
+    "colour": 0.89
    },
    "phone": {
-    "structure": 0.709,
-    "colour": 0.59
+    "structure": 0.389,
+    "colour": 0.415
    },
    "tooAlike": false
   },
   {
-   "site": "idesign-interiors-and-decors-concept",
+   "site": "bnb-associates-concept",
    "desktop": {
-    "structure": 0.37,
-    "colour": 0.786
+    "structure": 0.522,
+    "colour": 0.841
    },
    "phone": {
-    "structure": 0.565,
-    "colour": 0.606
+    "structure": 0.63,
+    "colour": 0.433
+   },
+   "tooAlike": false
+  },
+  {
+   "site": "rainbow-home-renovation-concept",
+   "desktop": {
+    "structure": 0.545,
+    "colour": 0.79
+   },
+   "phone": {
+    "structure": 0.621,
+    "colour": 0.841
    },
    "tooAlike": false
   }

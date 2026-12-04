@@ -1,6 +1,10 @@
 {
  "project": "nestova-interiors-concept",
+ "at": "2026-12-04T09:55:15.852Z",
  "live": "https://nestova-interiors-concept.pages.dev",
- "preview": "https://9b054cb7.nestova-interiors-concept.pages.dev",
- "at": "2026-12-03T07:06:40.424Z"
+ "preview": "https://3e223fdd.nestova-interiors-concept.pages.dev",
+ "checked": {
+  "preview": "https://6ee5f55e.nestova-interiors-concept.pages.dev",
+  "production": "https://nestova-interiors-concept.pages.dev"
+ }
 }

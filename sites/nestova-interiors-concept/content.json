@@ -18,7 +18,11 @@
    "instagram": "https://www.instagram.com/nestova_living_spaces"
   },
   "city": "Hyderabad",
-  "map": ""
+  "map": "",
+  "geo": {
+   "lat": 17.366805,
+   "lng": 78.539111
+  }
  },
  "logo": "/media/logo.webp",
  "hero": {

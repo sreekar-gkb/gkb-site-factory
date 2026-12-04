@@ -20,7 +20,7 @@
   "weight": 600
  },
  "motion": "lively",
- "radius": "sharp",
+ "radius": "soft",
  "home": "showcase",
  "pageImages": {
   "about": "m012",
@@ -39,44 +39,51 @@
  "ground": "neutral",
  "brandAccent": "#d4af37",
  "mode": "light",
- "shape": "rect",
+ "rhythm": "band-first",
+ "shape": "arch",
  "cards": "outline",
- "buttons": "square",
- "heads": "caps",
- "eyebrow": "none",
+ "buttons": "soft",
+ "heads": "normal",
+ "eyebrow": "line",
  "texture": "grain",
  "recipe": {
-  "hero": "editorial",
+  "hero": "stack",
   "about": "layers",
-  "services": "accordion",
-  "highlights": "icons",
+  "services": "index",
+  "highlights": "split",
   "projects": "masonry",
   "stats": "rings",
-  "process": "steps",
-  "reviews": "split",
+  "process": "zigzag",
+  "reviews": "featured",
   "logos": "wall",
   "cta": "accent",
-  "pageHero": "photo",
+  "pageHero": "type",
   "footer": "wordmark"
  },
  "params": {
   "hero": {
-   "align": "start"
+   "ratio": "auto",
+   "orn": "ring",
+   "align": "start",
+   "plane": "layered"
   },
   "about": {
-   "flip": "no",
+   "flip": "yes",
    "ratio": "auto",
-   "orn": "none",
-   "plane": "flat"
+   "orn": "line",
+   "plane": "layered"
   },
   "services": {
-   "flip": "no",
    "ratio": "auto",
    "orn": "none",
-   "align": "start"
+   "align": "start",
+   "plane": "flat"
   },
   "highlights": {
-   "orn": "none"
+   "flip": "no",
+   "orn": "line",
+   "align": "start",
+   "plane": "flat"
   },
   "projects": {
    "orn": "none",
@@ -84,19 +91,18 @@
    "plane": "flat"
   },
   "stats": {
-   "orn": "none",
-   "align": "start",
+   "orn": "ring",
+   "align": "center",
    "plane": "flat"
   },
   "process": {
    "flip": "no",
-   "orn": "none",
+   "orn": "line",
    "plane": "flat"
   },
   "reviews": {
-   "flip": "no",
-   "ratio": "auto",
    "orn": "none",
+   "align": "start",
    "plane": "flat"
   },
   "logos": {
@@ -107,6 +113,7 @@
    "align": "start"
   },
   "pageHero": {
+   "orn": "line",
    "align": "start"
   },
   "footer": {
@@ -120,33 +127,39 @@
  },
  "layout": {
   "hero": {
-   "variant": "editorial",
+   "variant": "stack",
    "params": {
-    "align": "start"
+    "ratio": "auto",
+    "orn": "ring",
+    "align": "start",
+    "plane": "layered"
    }
   },
   "about": {
    "variant": "layers",
    "params": {
-    "flip": "no",
+    "flip": "yes",
     "ratio": "auto",
-    "orn": "none",
-    "plane": "flat"
+    "orn": "line",
+    "plane": "layered"
    }
   },
   "services": {
-   "variant": "accordion",
+   "variant": "index",
    "params": {
-    "flip": "no",
     "ratio": "auto",
     "orn": "none",
-    "align": "start"
+    "align": "start",
+    "plane": "flat"
    }
   },
   "highlights": {
-   "variant": "icons",
+   "variant": "split",
    "params": {
-    "orn": "none"
+    "flip": "no",
+    "orn": "line",
+    "align": "start",
+    "plane": "flat"
    }
   },
   "projects": {
@@ -160,18 +173,17 @@
   "stats": {
    "variant": "rings",
    "params": {
-    "orn": "none",
-    "align": "start",
+    "orn": "ring",
+    "align": "center",
     "plane": "flat"
    }
   },
   "process": null,
   "reviews": {
-   "variant": "split",
+   "variant": "featured",
    "params": {
-    "flip": "no",
-    "ratio": "auto",
     "orn": "none",
+    "align": "start",
     "plane": "flat"
    }
   },
@@ -184,8 +196,9 @@
    }
   },
   "pageHero": {
-   "variant": "photo",
+   "variant": "type",
    "params": {
+    "orn": "line",
     "align": "start"
    }
   },
@@ -204,6 +217,5 @@
    }
   }
  },
- "note": "Nestova brand: black + gold (#d4af37 / #eabf7b from their CSS), Poppins is their own font; Playfair Display added for headings (Cormorant was too thin, rejected 2026-11-27). (chosen by stored spec; brand colours #786030, #604818, #a87830, #eabf7b, #d4af37)",
- "rhythm": "band-first"
+ "note": "The design leverages Nestova's warm gold palette and arched shapes to create an elegant, residential aesthetic that feels personalized and premium, distinct from the darker or more corporate competitors. (chosen by qwen/qwen3.8-27b; brand colours #786030, #604818, #a87830, #eabf7b, #d4af37)"
 }

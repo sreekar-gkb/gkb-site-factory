@@ -46,10 +46,10 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 |---|---|---|---|---|---|
 | fullbleed | full-screen photo, centred tinted headline (luxury homes) | align | - | 2 | home-swarga |
 | split | headline and key numbers left, framed photo right (established firms with facts) | flip, ratio, orn, plane | numbers, else mosaic | 64 | bnb-associates |
-| editorial | full-screen photo, huge headline bottom-left, floating contact card (bold studios) | align | - | 2 | nestova-interiors |
+| editorial | full-screen photo, huge headline bottom-left, floating contact card (bold studios) | align | - | 2 | - |
 | arch | headline left, photo in a tall arch with a layered second photo and rotating badge (residential, elegant) | flip, orn, plane | - | 16 | green-oak-interio (orn=ring, plane=layered) |
 | mosaic | headline left, three photos layered at different depths (portfolio-rich studios) | flip, orn, plane | - | 16 | rainbow-home-renovation (plane=layered) |
-| stack | headline and buttons above three of their photos fanned in 3D like prints on a table (warm, crafted) | ratio, orn, align, plane | 3+ photos, else fullbleed | 64 | - |
+| stack | headline and buttons above three of their photos fanned in 3D like prints on a table (warm, crafted) | ratio, orn, align, plane | 3+ photos, else fullbleed | 64 | nestova-interiors (orn=ring, plane=layered) |
 | panorama | large two-line headline with the buttons beside it, then a wide letterbox photo band that leans in 3D (calm, architectural) | flip, ratio, orn, align | - | 64 | idesign-interiors-and-decors |
 | frame | photo inside a deep passe-partout frame with the headline card overlapping its edge (gallery-like, luxury) | flip, orn, align, plane | - | 32 | tanmaya-interiors (align=center, plane=layered) |
 | columns | headline beside three tall photo columns moving at different speeds (portfolio-rich, dynamic) | flip, ratio, orn, plane | 3+ photos, else split | 64 | - |
@@ -64,7 +64,7 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 | quote | their opening paragraph set large as a pull-quote beside a round photo (personal, founder-led) | flip, ratio, orn, align | - | 64 | rainbow-home-renovation (orn=line) |
 | panel | wide photo with a floating text panel overlapping it (layered, hospitality) | flip, ratio, orn, plane | - | 64 | - |
 | columns | heading pinned left, their paragraphs in newspaper columns, photo band below (editorial, text-rich) | ratio, orn, align, plane | - | 64 | - |
-| layers | two or three of their photos fanned on 3D layers that spread on hover, text beside (crafted, warm) | flip, ratio, orn, plane | 2+ photos, else badge | 64 | nestova-interiors |
+| layers | two or three of their photos fanned on 3D layers that spread on hover, text beside (crafted, warm) | flip, ratio, orn, plane | 2+ photos, else badge | 64 | nestova-interiors (flip=yes, orn=line, plane=layered) |
 
 ## services
 
@@ -74,19 +74,19 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 | list | numbered list with photo preview on hover (many services, commercial) | flip, ratio, orn | - | 32 | bnb-associates; green-oak-interio (ratio=wide) |
 | rail | draggable sideways rail of photo cards (4+ services) | ratio, orn, plane | 4+ services, else cards | 32 | idesign-interiors-and-decors (ratio=wide) |
 | bento | mixed-size tile grid (4+ services with photos) | orn, align, plane | 4+ services, else cards | 16 | - |
-| accordion | rows that open to show each service's photo and text (many services, calm) | flip, ratio, orn, align | 2+ services, else list | 64 | nestova-interiors |
+| accordion | rows that open to show each service's photo and text (many services, calm) | flip, ratio, orn, align | 2+ services, else list | 64 | - |
 | stack | photo cards that pile up on each other as you scroll (bold, modern) | flip, ratio, orn, plane | 3+ services, else cards | 64 | rainbow-home-renovation |
-| index | their services as a large typographic index in two columns, a small photo slides in on hover (editorial) | ratio, orn, align, plane | 3+ services, else list | 64 | - |
+| index | their services as a large typographic index in two columns, a small photo slides in on hover (editorial) | ratio, orn, align, plane | 3+ services, else list | 64 | nestova-interiors |
 | tiles | photo tiles that turn over in 3D on hover to show the text (playful, residential) | ratio, orn, align, plane | 2+ services, else cards | 64 | tanmaya-interiors (ratio=wide, align=center, plane=layered) |
 
 ## highlights
 
 | Variant | What it looks like | Parameters | Needs | Layouts | Used by |
 |---|---|---|---|---|---|
-| icons | columns with round line icons | orn | - | 4 | nestova-interiors |
+| icons | columns with round line icons | orn | - | 4 | - |
 | cards | cards with a glow that follows the mouse | orn, align, plane | - | 16 | green-oak-interio (plane=layered); home-swarga |
 | statement | full-width rows with large titles | orn, align | - | 8 | bnb-associates |
-| split | heading pinned left, their points as ruled rows on the right (structured, corporate) | flip, orn, align, plane | 2+ points, else icons | 32 | - |
+| split | heading pinned left, their points as ruled rows on the right (structured, corporate) | flip, orn, align, plane | 2+ points, else icons | 32 | nestova-interiors (orn=line) |
 | tiles | raised tiles with large icons that tilt toward the pointer (friendly) | orn, align, plane | 2+ points, else icons | 16 | - |
 | ribbon | their points in one band on the brand colour, divided by fine rules (bold, compact) | orn, align, plane | 2+ points, else statement | 16 | rainbow-home-renovation (orn=line, align=center, plane=layered) |
 | photo | one of their photos with their points on cards overlapping its edge (layered, residential) | flip, ratio, orn, plane | 2+ points, else cards | 64 | - |
@@ -113,7 +113,7 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 | cards | each number on its own raised card (clear, corporate) | orn, align, plane | - | 16 | rainbow-home-renovation (align=center) |
 | split | numbers stacked beside one of their photos (established firms) | flip, ratio, orn, plane | - | 64 | - |
 | ticker | numbers gliding past in a slow band on the brand colour (bold) | flip, orn | 2+ numbers, else inline | 8 | idesign-interiors-and-decors |
-| rings | each number inside a ring that draws itself (refined) | orn, align, plane | - | 16 | nestova-interiors |
+| rings | each number inside a ring that draws itself (refined) | orn, align, plane | - | 16 | nestova-interiors (orn=ring, align=center) |
 
 ## process
 
@@ -134,8 +134,8 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 | spotlight | one large review at a time | orn, align | - | 8 | home-swarga |
 | grid | every review on a card in staggered columns (many reviews) | orn, align, plane | 2+ reviews, else spotlight | 16 | - |
 | marquee | reviews gliding past slowly, pausing under the pointer (lively) | flip, orn, plane | 3+ reviews, else carousel | 16 | rainbow-home-renovation |
-| split | one of their photos beside the reviews (personal) | flip, ratio, orn, plane | - | 64 | nestova-interiors |
-| featured | first review set large, the others smaller beneath (calm) | orn, align, plane | 2+ reviews, else spotlight | 16 | - |
+| split | one of their photos beside the reviews (personal) | flip, ratio, orn, plane | - | 64 | - |
+| featured | first review set large, the others smaller beneath (calm) | orn, align, plane | 2+ reviews, else spotlight | 16 | nestova-interiors |
 
 ## logos
 
@@ -164,9 +164,9 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 
 | Variant | What it looks like | Parameters | Needs | Layouts | Used by |
 |---|---|---|---|---|---|
-| photo | inner pages open with a darkened full-width photo | align | - | 2 | nestova-interiors |
+| photo | inner pages open with a darkened full-width photo | align | - | 2 | - |
 | split | title beside a photo in the signature shape | flip, ratio, orn, plane | - | 64 | home-swarga; rainbow-home-renovation (plane=layered) |
-| type | very large title and a thin photo strip | orn, align | - | 8 | - |
+| type | very large title and a thin photo strip | orn, align | - | 8 | nestova-interiors (orn=line) |
 | centered | centred title above a wide rounded photo band that leans in 3D (calm) | ratio, orn, plane | - | 32 | - |
 | framed | photo inside a deep frame with the title card overlapping its lower edge (gallery-like) | flip, orn, plane | - | 16 | idesign-interiors-and-decors |
 | mosaic | title beside two of their photos layered at different depths (portfolio-rich) | flip, orn, plane | - | 16 | tanmaya-interiors (plane=layered) |
