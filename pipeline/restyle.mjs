@@ -11,6 +11,7 @@
 //   rebuild              same design, current kit and content code (fixes, page parity, maps...)
 //   own-theme            their own fonts and light/dark theme (pipeline/retheme.mjs), layouts kept
 //   redesign             a new design by the design step (free models; no layout any other site has)
+//   redesign-new         the same, and nothing of the current design kept (its layouts, font pair, accent): for a disliked site
 //   slot=variant[,...]   one or more slots to another variant no other site uses, e.g. stats=rings
 //   DEPLOY=0             everything except deploy and record
 // Writes out/build/status.json and summary.md (the Issue body).
@@ -60,6 +61,8 @@ try {
   // Design.
   if (change === 'own-theme') step('Their own fonts and theme', 'node', ['pipeline/retheme.mjs']);
   else if (change === 'redesign') step('New design (no layout reuse)', 'node', ['pipeline/spec-ai.mjs']);
+  // Asked for because the design was disliked: nothing of the current design is kept (layouts, fonts, accent).
+  else if (change === 'redesign-new') step('New design, nothing of the current one kept', 'node', ['pipeline/spec-ai.mjs'], { env: { AWAY_FROM_CURRENT: '1' } });
   else if (change !== 'rebuild') {
     const spec = read('out/build/spec.json'), site = read('out/build/content.json');
     const used = L.used(read('registry/kit-sites.json', []), T.project);

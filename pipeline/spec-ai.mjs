@@ -34,8 +34,11 @@ const T = JSON.parse(fs.readFileSync('out/build/target.json', 'utf8'));
 const FONTS = JSON.parse(fs.readFileSync('kit/src/design/fonts.json', 'utf8')).pairs;
 const REG_FILE = process.env.KIT_REGISTRY || 'registry/kit-sites.json';
 const REG = fs.existsSync(REG_FILE) ? JSON.parse(fs.readFileSync(REG_FILE, 'utf8')) : [];
-const others = REG.filter(r => r.project !== T.project);
-const usedFonts = new Set([...others.map(r => r.fontPair), ...FONTS.filter(f => f.usedBy && f.usedBy !== T.project).map(f => f.id)]);
+// AWAY_FROM_CURRENT=1 (a redesign someone asked for because they disliked the site): its current design counts as
+// another site's, so the new one shares none of its layouts, takes another font pair and an accent 30+ degrees away.
+const AWAY = process.env.AWAY_FROM_CURRENT === '1';
+const others = REG.filter(r => AWAY || r.project !== T.project);
+const usedFonts = new Set([...others.map(r => r.fontPair), ...FONTS.filter(f => f.usedBy && (AWAY || f.usedBy !== T.project)).map(f => f.id)]);
 const log = {};
 // Their fonts and theme (null when the harvest did not record them: then the model and the catalog decide).
 const OWN = await ownFonts(brand);
@@ -69,7 +72,7 @@ const MIN_DIFF = 9;
 const flat = d => ({ rhythm: 'band-first', ...d, ...(d.recipe || {}) }); // older registry entries had no rhythm
 const designed = others.filter(r => r.hero || r.recipe?.hero).map(flat);
 const diff = (a, b) => DIMS.filter(k => a[k] !== b[k]);
-const usedLayouts = L.used(REG, T.project);
+const usedLayouts = L.used(REG, AWAY ? null : T.project);
 const unusedVariant = (slot, v) => ![...usedLayouts[slot].keys()].some(k => k.split('|')[0] === v);
 const catalogText = [
   ...TOKENS.map(k => `${k}: ${Object.entries(CAT.tokens[k]).map(([o, d]) => `${o} (${d})`).join('; ')}`),
