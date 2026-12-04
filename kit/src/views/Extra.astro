@@ -7,11 +7,13 @@ import Icon from '../components/Icon.astro';
 import PhotoLink from '../components/PhotoLink.astro';
 import Img from '../components/Img.astro';
 import DemoForm from '../components/DemoForm.astro';
-import { site, links, label } from '../lib/site';
+import { site, links, label, img } from '../lib/site';
 import { sharpLast } from '../lib/recipe';
 const { id } = Astro.props as { id: string };
 const x = site.extraPages!.find(p => p.id === id)!;
 const cols = (n: number) => (n >= 3 ? 3 : n);
+// Small photos (Home Swarga's 310 px careers photos) are never shown more than 1.7x their width: the grid narrows.
+const gridMax = (ids: string[]) => { const c = cols(ids.length); return Math.round(c * Math.min(...ids.map(i => img(i).w)) * 1.7 + (c - 1) * 12); };
 ---
 {x.intro.length > 0 && (
   <section class="section--tight on-paper">
@@ -34,7 +36,7 @@ const cols = (n: number) => (n >= 3 ? 3 : n);
         </ul>
       )}
       {s.images.length > 0 && (
-        <div class="xp__grid" data-reveal="stagger" style={`--c:${cols(s.images.length)}`}>
+        <div class="xp__grid" data-reveal="stagger" style={`--c:${cols(s.images.length)};max-width:${gridMax(s.images)}px`}>
           {(t => t.ids.map((im, i) => <PhotoLink id={im} group={`${x.id}-${k}`} sizes="(max-width: 700px) 50vw, 30vw" class="xp__ph"
             style={i === t.ids.length - 1 ? `--span:${t.span};--spanm:${t.spanM}` : undefined} />))(sharpLast(s.images, cols(s.images.length)))}
         </div>

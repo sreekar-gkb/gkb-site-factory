@@ -280,14 +280,25 @@ export async function uiChecks({ browser, BASE, paths, site, add, watch }) {
         // Accordions and FAQs.
         for (const d of (await pg.locator('main details:visible').all()).slice(0, 4)) {
           ran.add('accordions'); step = 'FAQ'; await d.scrollIntoViewIfNeeded();
+          // The first item usually starts open: a click closes it (that must work too), a second opens it again.
+          const was = await d.evaluate(el => el.open);
           await d.locator('summary').click(); await pg.waitForTimeout(350);
+          if (was) {
+            if (await d.evaluate(el => el.open)) { fails.push(`${p}: an open FAQ or accordion item does not close`); break; }
+            await d.locator('summary').click(); await pg.waitForTimeout(350);
+          }
           const ok = await d.evaluate(el => el.open && el.getBoundingClientRect().height > el.querySelector('summary').getBoundingClientRect().height + 15);
           if (!ok) { fails.push(`${p}: an FAQ or accordion item does not open`); break; }
         }
         // Lightbox: the first photo link opens a full photo, Escape closes it.
         if (await has('[data-lightbox]:visible') && !ran.has(`lightbox ${p}`)) {
           ran.add('lightbox'); ran.add(`lightbox ${p}`);
-          step = 'photo lightbox'; const a = pg.locator('[data-lightbox]:visible').first(); await a.scrollIntoViewIfNeeded(); await a.click();
+          step = 'photo lightbox'; const a = pg.locator('[data-lightbox]:visible').first();
+          // Smooth scrolling and drifting columns (Green Oak's projects, data-parallax) keep the photo moving while
+          // Playwright scrolls to it, so its click never sees it "stable" and times out. A person's click: centre it,
+          // let it settle, click its middle with the mouse (a cover over it still takes the click and fails the check).
+          await a.evaluate(el => el.scrollIntoView({ block: 'center' })); await pg.waitForTimeout(900);
+          const bx = await a.boundingBox(); await pg.mouse.click(bx.x + bx.width / 2, bx.y + bx.height / 2);
           const ok = await pg.waitForFunction(() => { const i = document.querySelector('.pswp--open .pswp__img:not(.pswp__img--placeholder)') || document.querySelector('.pswp .pswp__img'); return i && i.complete && i.naturalWidth > 200; }, null, { timeout: 6000 }).then(() => true).catch(() => false);
           if (!ok) fails.push(`${p}: the photo lightbox does not open a full photo`);
           await pg.keyboard.press('Escape');
