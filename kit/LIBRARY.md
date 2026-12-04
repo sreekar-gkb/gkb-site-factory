@@ -14,17 +14,17 @@ The daily run's Issue warns when a slot has fewer than 10 unused layouts left.
 |---|---|---|---|---|
 | hero | 9 (2) | 324 | 7 | 317 |
 | about | 7 (2) | 312 | 5 | 307 |
-| services | 8 (1) | 352 | 7 | 345 |
-| highlights | 7 (3) | 156 | 4 | 152 |
+| services | 8 (2) | 352 | 7 | 345 |
+| highlights | 7 (3) | 156 | 5 | 151 |
 | projects | 8 (4) | 352 | 4 | 348 |
 | stats | 6 (2) | 114 | 4 | 110 |
 | process | 6 (3) | 88 | 3 | 85 |
 | reviews | 6 (3) | 128 | 3 | 125 |
 | logos | 6 (4) | 64 | 2 | 62 |
-| cta | 7 (2) | 88 | 6 | 82 |
+| cta | 7 (1) | 88 | 7 | 81 |
 | pageHero | 7 (2) | 154 | 6 | 148 |
-| footer | 6 (1) | 56 | 5 | 51 |
-| motion | 6 (0) | 48 | 6 | 42 |
+| footer | 6 (0) | 56 | 6 | 50 |
+| motion | 6 (0) | 48 | 7 | 41 |
 
 ## Parameters
 
@@ -47,7 +47,7 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 | fullbleed | full-screen photo, centred tinted headline (luxury homes) | align | - | 2 | home-swarga |
 | split | headline and key numbers left, framed photo right (established firms with facts) | flip, ratio, orn, plane | numbers, else mosaic | 64 | bnb-associates |
 | editorial | full-screen photo, huge headline bottom-left, floating contact card (bold studios) | align | - | 2 | nestova-interiors |
-| arch | headline left, photo in a tall arch with a layered second photo and rotating badge (residential, elegant) | flip, orn, plane | - | 16 | green-oak-interio |
+| arch | headline left, photo in a tall arch with a layered second photo and rotating badge (residential, elegant) | flip, orn, plane | - | 16 | green-oak-interio (orn=ring, plane=layered) |
 | mosaic | headline left, three photos layered at different depths (portfolio-rich studios) | flip, orn, plane | - | 16 | rainbow-home-renovation (plane=layered) |
 | stack | headline and buttons above three of their photos fanned in 3D like prints on a table (warm, crafted) | ratio, orn, align, plane | 3+ photos, else fullbleed | 64 | - |
 | panorama | large two-line headline with the buttons beside it, then a wide letterbox photo band that leans in 3D (calm, architectural) | flip, ratio, orn, align | - | 64 | idesign-interiors-and-decors |
@@ -60,7 +60,7 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 |---|---|---|---|---|---|
 | badge | photo in an offset frame with a floating number | flip, ratio, orn | - | 32 | home-swarga |
 | stack | text beside two overlapping photos | flip, orn, plane | - | 16 | bnb-associates |
-| statement | opening sentence set large, rest in columns, strip of three photos | orn, plane | - | 8 | green-oak-interio |
+| statement | opening sentence set large, rest in columns, strip of three photos | orn, plane | - | 8 | green-oak-interio (orn=line) |
 | quote | their opening paragraph set large as a pull-quote beside a round photo (personal, founder-led) | flip, ratio, orn, align | - | 64 | rainbow-home-renovation (orn=line) |
 | panel | wide photo with a floating text panel overlapping it (layered, hospitality) | flip, ratio, orn, plane | - | 64 | - |
 | columns | heading pinned left, their paragraphs in newspaper columns, photo band below (editorial, text-rich) | ratio, orn, align, plane | - | 64 | - |
@@ -71,9 +71,9 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 | Variant | What it looks like | Parameters | Needs | Layouts | Used by |
 |---|---|---|---|---|---|
 | cards | tall photo cards with hover reveal (3-6 services) | orn, align, plane | - | 16 | home-swarga |
-| list | numbered list with photo preview on hover (many services, commercial) | flip, ratio, orn | - | 32 | bnb-associates |
+| list | numbered list with photo preview on hover (many services, commercial) | flip, ratio, orn | - | 32 | bnb-associates; green-oak-interio (ratio=wide) |
 | rail | draggable sideways rail of photo cards (4+ services) | ratio, orn, plane | 4+ services, else cards | 32 | idesign-interiors-and-decors (ratio=wide) |
-| bento | mixed-size tile grid (4+ services with photos) | orn, align, plane | 4+ services, else cards | 16 | green-oak-interio |
+| bento | mixed-size tile grid (4+ services with photos) | orn, align, plane | 4+ services, else cards | 16 | - |
 | accordion | rows that open to show each service's photo and text (many services, calm) | flip, ratio, orn, align | 2+ services, else list | 64 | nestova-interiors |
 | stack | photo cards that pile up on each other as you scroll (bold, modern) | flip, ratio, orn, plane | 3+ services, else cards | 64 | rainbow-home-renovation |
 | index | their services as a large typographic index in two columns, a small photo slides in on hover (editorial) | ratio, orn, align, plane | 3+ services, else list | 64 | - |
@@ -84,7 +84,7 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 | Variant | What it looks like | Parameters | Needs | Layouts | Used by |
 |---|---|---|---|---|---|
 | icons | columns with round line icons | orn | - | 4 | nestova-interiors |
-| cards | cards with a glow that follows the mouse | orn, align, plane | - | 16 | home-swarga |
+| cards | cards with a glow that follows the mouse | orn, align, plane | - | 16 | green-oak-interio (plane=layered); home-swarga |
 | statement | full-width rows with large titles | orn, align | - | 8 | bnb-associates |
 | split | heading pinned left, their points as ruled rows on the right (structured, corporate) | flip, orn, align, plane | 2+ points, else icons | 32 | - |
 | tiles | raised tiles with large icons that tilt toward the pointer (friendly) | orn, align, plane | 2+ points, else icons | 16 | - |
@@ -98,9 +98,9 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 | grid | edge-to-edge 4-column grid | ratio, orn, plane | 3+ photos | 32 | - |
 | mosaic | bento of one large and smaller photos | orn, align, plane | 3+ photos | 16 | bnb-associates |
 | masonry | staggered columns, photos uncropped (4+ photos) | orn, align, plane | 4+ photos, else grid | 16 | nestova-interiors |
-| rail | large draggable sideways rail (4+ photos) | ratio, orn, plane | 4+ photos, else grid | 32 | green-oak-interio |
+| rail | large draggable sideways rail (4+ photos) | ratio, orn, plane | 4+ photos, else grid | 32 | - |
 | collage | photos overlapping at slight angles like a designer's pin board (crafted, residential) | ratio, orn, align, plane | 3+ photos, else grid | 64 | rainbow-home-renovation (ratio=wide, plane=layered) |
-| columns | three columns of photos drifting at different speeds as you scroll (dynamic, portfolio-rich) | flip, ratio, orn, plane | 4+ photos, else grid | 64 | - |
+| columns | three columns of photos drifting at different speeds as you scroll (dynamic, portfolio-rich) | flip, ratio, orn, plane | 4+ photos, else grid | 64 | green-oak-interio (ratio=wide, orn=grid) |
 | feature | one large photo beside a grid of the rest (clear, commercial) | flip, ratio, orn, plane | 3+ photos, else grid | 64 | - |
 | wall | justified rows of uncropped photos like a gallery wall (photo-rich studios) | ratio, orn, align, plane | 4+ photos, else grid | 64 | - |
 
@@ -141,11 +141,11 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 
 | Variant | What it looks like | Parameters | Needs | Layouts | Used by |
 |---|---|---|---|---|---|
-| wall | calm grid of client/brand logos | orn | logo images | 4 | green-oak-interio |
+| wall | calm grid of client/brand logos | orn | logo images | 4 | - |
 | marquee | endless strip of client names or logos under the hero | orn | 4+ names or logos | 4 | bnb-associates |
 | grid | logos in ruled cells like a directory (corporate) | orn, align, plane | logo images | 16 | - |
 | rows | two strips of names or logos gliding in opposite directions under the hero (busy, well-connected) | flip, orn | 4+ names or logos, else marquee | 8 | - |
-| band | heading on the left and logos in a line on the right, on a quiet band (compact) | flip, orn, align | logo images | 16 | - |
+| band | heading on the left and logos in a line on the right, on a quiet band (compact) | flip, orn, align | logo images | 16 | green-oak-interio |
 | cards | each logo on a small raised card that tilts toward the pointer (premium) | orn, align, plane | logo images | 16 | - |
 
 ## cta
@@ -157,7 +157,7 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 | accent | brand colour as the ground with a rotating badge (bold) | orn, align | - | 8 | nestova-interiors |
 | card | their photo full width with a contact card floating over it (hospitality, luxury) | flip, orn, align, plane | - | 32 | idesign-interiors-and-decors (align=center, plane=layered) |
 | minimal | one huge call-to-action line with an arrow, facts beneath (quiet, confident) | orn, align | - | 8 | rainbow-home-renovation (align=center) |
-| photo | call to action over a darkened photo that moves slower than the page (dramatic) | ratio, align | - | 8 | - |
+| photo | call to action over a darkened photo that moves slower than the page (dramatic) | ratio, align | - | 8 | green-oak-interio (ratio=wide) |
 | columns | cards to call, write, visit and send an enquiry, each with its action (practical, corporate) | orn, align, plane | - | 16 | - |
 
 ## pageHero
@@ -166,11 +166,11 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 |---|---|---|---|---|---|
 | photo | inner pages open with a darkened full-width photo | align | - | 2 | nestova-interiors |
 | split | title beside a photo in the signature shape | flip, ratio, orn, plane | - | 64 | home-swarga; rainbow-home-renovation (plane=layered) |
-| type | very large title and a thin photo strip | orn, align | - | 8 | green-oak-interio |
+| type | very large title and a thin photo strip | orn, align | - | 8 | - |
 | centered | centred title above a wide rounded photo band that leans in 3D (calm) | ratio, orn, plane | - | 32 | - |
 | framed | photo inside a deep frame with the title card overlapping its lower edge (gallery-like) | flip, orn, plane | - | 16 | idesign-interiors-and-decors |
 | mosaic | title beside two of their photos layered at different depths (portfolio-rich) | flip, orn, plane | - | 16 | tanmaya-interiors (plane=layered) |
-| minimal | title only, very large, with a small round photo and a fine rule (quiet, typographic) | flip, orn, align | - | 16 | - |
+| minimal | title only, very large, with a small round photo and a fine rule (quiet, typographic) | flip, orn, align | - | 16 | green-oak-interio (orn=line) |
 
 ## footer
 
@@ -180,7 +180,7 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 | wordmark | four columns plus their name in huge outlined letters | orn, align | - | 8 | nestova-interiors |
 | centered | logo, links and contact centred in rows (calm, residential) | orn, plane | - | 8 | tanmaya-interiors (plane=layered) |
 | split | their phone and email set large on one side, links on the other (direct) | flip, orn | - | 8 | rainbow-home-renovation |
-| stacked | brand, links, services and contact as ruled rows (structured) | orn, align | - | 8 | - |
+| stacked | brand, links, services and contact as ruled rows (structured) | orn, align | - | 8 | green-oak-interio (orn=line) |
 | panel | the footer on a raised rounded panel floating over a deeper ground (layered, premium) | orn, align, plane | - | 16 | idesign-interiors-and-decors (orn=line, plane=layered) |
 
 ## motion
@@ -190,6 +190,6 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 | calm | gentle fades and small rises: residential, quiet | reveal, pace | - | 8 | home-swarga |
 | editorial | measured rises, normal parallax: magazine-like | reveal, pace | - | 8 | bnb-associates |
 | lively | quick, larger moves and stronger parallax: young, bold | reveal, pace | - | 8 | nestova-interiors |
-| drift | slow, floating moves with deep parallax: luxury, spa-like | reveal, pace | - | 8 | idesign-interiors-and-decors |
+| drift | slow, floating moves with deep parallax: luxury, spa-like | reveal, pace | - | 8 | green-oak-interio (pace=brisk); idesign-interiors-and-decors |
 | crisp | very short, precise moves and little parallax: corporate, technical | reveal, pace | - | 8 | rainbow-home-renovation |
 | cinematic | long, dramatic reveals with photos uncovered: bold studios, hospitality | reveal, pace | - | 8 | tanmaya-interiors |

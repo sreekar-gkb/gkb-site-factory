@@ -19,7 +19,11 @@
    "instagram": "https://www.instagram.com/greenoakinterio/"
   },
   "city": "Hyderabad",
-  "map": ""
+  "map": "",
+  "geo": {
+   "lat": 17.437501,
+   "lng": 78.448251
+  }
  },
  "logo": "/media/logo.webp",
  "hero": {

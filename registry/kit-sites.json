@@ -379,61 +379,62 @@
   "url": "https://green-oak-interio-concept.pages.dev",
   "fontPair": "own-montserrat-open-sans",
   "ground": "cool",
-  "accent": "#146b4a",
+  "accent": "#18c078",
   "mode": "light",
   "shape": "arch",
   "cards": "glass",
-  "buttons": "pill",
-  "heads": "italic",
-  "eyebrow": "none",
-  "texture": "none",
+  "buttons": "soft",
+  "heads": "normal",
+  "eyebrow": "line",
+  "texture": "grain",
   "recipe": {
    "hero": "arch",
    "about": "statement",
-   "services": "bento",
+   "services": "list",
    "highlights": "cards",
-   "projects": "rail",
+   "projects": "columns",
    "stats": "inline",
-   "process": "steps",
+   "process": "zigzag",
    "reviews": "spotlight",
-   "logos": "wall",
-   "cta": "band",
-   "pageHero": "type",
-   "footer": "columns"
+   "logos": "band",
+   "cta": "photo",
+   "pageHero": "minimal",
+   "footer": "stacked"
   },
-  "motion": "calm",
+  "motion": "drift",
   "params": {
    "hero": {
     "flip": "no",
-    "orn": "none",
-    "plane": "flat"
+    "orn": "ring",
+    "plane": "layered"
    },
    "about": {
-    "orn": "none",
+    "orn": "line",
     "plane": "flat"
    },
    "services": {
-    "orn": "none",
-    "align": "start",
-    "plane": "flat"
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "none"
    },
    "highlights": {
     "orn": "none",
     "align": "start",
-    "plane": "flat"
+    "plane": "layered"
    },
    "projects": {
-    "ratio": "auto",
-    "orn": "none",
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "grid",
     "plane": "flat"
    },
    "stats": {
-    "orn": "none",
-    "align": "start"
+    "orn": "line",
+    "align": "center"
    },
    "process": {
     "flip": "no",
-    "orn": "none",
+    "orn": "line",
     "plane": "flat"
    },
    "reviews": {
@@ -441,23 +442,26 @@
     "align": "start"
    },
    "logos": {
-    "orn": "none"
+    "flip": "no",
+    "orn": "none",
+    "align": "start"
    },
    "cta": {
-    "orn": "none",
+    "ratio": "wide",
     "align": "start"
    },
    "pageHero": {
-    "orn": "none",
+    "flip": "no",
+    "orn": "line",
     "align": "start"
    },
    "footer": {
-    "orn": "none",
+    "orn": "line",
     "align": "start"
    },
    "motion": {
     "reveal": "rise",
-    "pace": "even"
+    "pace": "brisk"
    }
   },
   "layout": {
@@ -465,23 +469,23 @@
     "variant": "arch",
     "params": {
      "flip": "no",
-     "orn": "none",
-     "plane": "flat"
+     "orn": "ring",
+     "plane": "layered"
     }
    },
    "about": {
     "variant": "statement",
     "params": {
-     "orn": "none",
+     "orn": "line",
      "plane": "flat"
     }
    },
    "services": {
-    "variant": "bento",
+    "variant": "list",
     "params": {
-     "orn": "none",
-     "align": "start",
-     "plane": "flat"
+     "flip": "no",
+     "ratio": "wide",
+     "orn": "none"
     }
    },
    "highlights": {
@@ -489,14 +493,15 @@
     "params": {
      "orn": "none",
      "align": "start",
-     "plane": "flat"
+     "plane": "layered"
     }
    },
    "projects": {
-    "variant": "rail",
+    "variant": "columns",
     "params": {
-     "ratio": "auto",
-     "orn": "none",
+     "flip": "no",
+     "ratio": "wide",
+     "orn": "grid",
      "plane": "flat"
     }
    },
@@ -504,43 +509,46 @@
    "process": null,
    "reviews": null,
    "logos": {
-    "variant": "wall",
+    "variant": "band",
     "params": {
-     "orn": "none"
+     "flip": "no",
+     "orn": "none",
+     "align": "start"
     }
    },
    "cta": {
-    "variant": "band",
+    "variant": "photo",
     "params": {
-     "orn": "none",
+     "ratio": "wide",
      "align": "start"
     }
    },
    "pageHero": {
-    "variant": "type",
+    "variant": "minimal",
     "params": {
-     "orn": "none",
+     "flip": "no",
+     "orn": "line",
      "align": "start"
     }
    },
    "footer": {
-    "variant": "columns",
+    "variant": "stacked",
     "params": {
-     "orn": "none",
+     "orn": "line",
      "align": "start"
     }
    },
    "motion": {
-    "variant": "calm",
+    "variant": "drift",
     "params": {
      "reveal": "rise",
-     "pace": "even"
+     "pace": "brisk"
     }
    }
   },
   "built": "2026-11-30",
-  "rhythm": "band-first",
-  "restyled": "2026-12-03"
+  "rhythm": "ground-first",
+  "restyled": "2026-12-04"
  },
  {
   "project": "home-swarga-concept",

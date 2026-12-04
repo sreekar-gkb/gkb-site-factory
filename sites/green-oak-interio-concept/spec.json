@@ -5,13 +5,13 @@
   "raised": "#22262b",
   "ink": "#e9edf2",
   "muted": "#a1a8af",
-  "accent": "#146b4a",
-  "accentInk": "#ffffff",
-  "accentText": "#1ea371",
+  "accent": "#18c078",
+  "accentInk": "#111315",
+  "accentText": "#18c078",
   "paper": "#f0f8f4",
   "paperInk": "#16191d",
   "paperMuted": "#60666d",
-  "paperAccent": "#146b4a"
+  "paperAccent": "#0f7347"
  },
  "fonts": {
   "display": "Montserrat",
@@ -19,9 +19,9 @@
   "css": "https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Open+Sans:wght@400;600&display=swap",
   "weight": 600
  },
- "motion": "calm",
+ "motion": "drift",
  "radius": "soft",
- "home": "showcase",
+ "home": "practice",
  "pageImages": {
   "about": "m001",
   "products": "m002",
@@ -37,61 +37,62 @@
  },
  "fontPair": "own-montserrat-open-sans",
  "ground": "cool",
- "brandAccent": "#146b4a",
- "note": "A deep teal accent against a charcoal ground with the sculptural Rufina + Figtree pair gives a calm, premium feel that highlights Green Oak’s residential expertise. (chosen by openai/gpt-oss-120b; brand colours #78d830, #18c078, #90d818, #3fb58b) Their own fonts and theme: Montserrat + Open Sans, light.",
+ "brandAccent": "#18c078",
  "mode": "light",
+ "rhythm": "ground-first",
  "shape": "arch",
  "cards": "glass",
- "buttons": "pill",
- "heads": "italic",
- "eyebrow": "none",
- "texture": "none",
+ "buttons": "soft",
+ "heads": "normal",
+ "eyebrow": "line",
+ "texture": "grain",
  "recipe": {
   "hero": "arch",
   "about": "statement",
-  "services": "bento",
+  "services": "list",
   "highlights": "cards",
-  "projects": "rail",
+  "projects": "columns",
   "stats": "inline",
-  "process": "steps",
+  "process": "zigzag",
   "reviews": "spotlight",
-  "logos": "wall",
-  "cta": "band",
-  "pageHero": "type",
-  "footer": "columns"
+  "logos": "band",
+  "cta": "photo",
+  "pageHero": "minimal",
+  "footer": "stacked"
  },
  "params": {
   "hero": {
    "flip": "no",
-   "orn": "none",
-   "plane": "flat"
+   "orn": "ring",
+   "plane": "layered"
   },
   "about": {
-   "orn": "none",
+   "orn": "line",
    "plane": "flat"
   },
   "services": {
-   "orn": "none",
-   "align": "start",
-   "plane": "flat"
+   "flip": "no",
+   "ratio": "wide",
+   "orn": "none"
   },
   "highlights": {
    "orn": "none",
    "align": "start",
-   "plane": "flat"
+   "plane": "layered"
   },
   "projects": {
-   "ratio": "auto",
-   "orn": "none",
+   "flip": "no",
+   "ratio": "wide",
+   "orn": "grid",
    "plane": "flat"
   },
   "stats": {
-   "orn": "none",
-   "align": "start"
+   "orn": "line",
+   "align": "center"
   },
   "process": {
    "flip": "no",
-   "orn": "none",
+   "orn": "line",
    "plane": "flat"
   },
   "reviews": {
@@ -99,48 +100,50 @@
    "align": "start"
   },
   "logos": {
-   "orn": "none"
+   "flip": "no",
+   "orn": "none",
+   "align": "start"
   },
   "cta": {
-   "orn": "none",
+   "ratio": "wide",
    "align": "start"
   },
   "pageHero": {
-   "orn": "none",
+   "flip": "no",
+   "orn": "line",
    "align": "start"
   },
   "footer": {
-   "orn": "none",
+   "orn": "line",
    "align": "start"
   },
   "motion": {
    "reveal": "rise",
-   "pace": "even"
+   "pace": "brisk"
   }
  },
- "rhythm": "band-first",
  "layout": {
   "hero": {
    "variant": "arch",
    "params": {
     "flip": "no",
-    "orn": "none",
-    "plane": "flat"
+    "orn": "ring",
+    "plane": "layered"
    }
   },
   "about": {
    "variant": "statement",
    "params": {
-    "orn": "none",
+    "orn": "line",
     "plane": "flat"
    }
   },
   "services": {
-   "variant": "bento",
+   "variant": "list",
    "params": {
-    "orn": "none",
-    "align": "start",
-    "plane": "flat"
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "none"
    }
   },
   "highlights": {
@@ -148,14 +151,15 @@
    "params": {
     "orn": "none",
     "align": "start",
-    "plane": "flat"
+    "plane": "layered"
    }
   },
   "projects": {
-   "variant": "rail",
+   "variant": "columns",
    "params": {
-    "ratio": "auto",
-    "orn": "none",
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "grid",
     "plane": "flat"
    }
   },
@@ -163,38 +167,42 @@
   "process": null,
   "reviews": null,
   "logos": {
-   "variant": "wall",
+   "variant": "band",
    "params": {
-    "orn": "none"
+    "flip": "no",
+    "orn": "none",
+    "align": "start"
    }
   },
   "cta": {
-   "variant": "band",
+   "variant": "photo",
    "params": {
-    "orn": "none",
+    "ratio": "wide",
     "align": "start"
    }
   },
   "pageHero": {
-   "variant": "type",
+   "variant": "minimal",
    "params": {
-    "orn": "none",
+    "flip": "no",
+    "orn": "line",
     "align": "start"
    }
   },
   "footer": {
-   "variant": "columns",
+   "variant": "stacked",
    "params": {
-    "orn": "none",
+    "orn": "line",
     "align": "start"
    }
   },
   "motion": {
-   "variant": "calm",
+   "variant": "drift",
    "params": {
     "reveal": "rise",
-    "pace": "even"
+    "pace": "brisk"
    }
   }
- }
+ },
+ "note": "The design leverages the brand's green palette with a soft, arched aesthetic to create a premium, organic, and residential feel that distinguishes it from the sharper, more corporate competitors. (chosen by qwen/qwen3.8-27b; brand colours #78d830, #18c078, #90d818, #3fb58b)"
 }
