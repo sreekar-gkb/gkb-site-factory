@@ -1,5 +1,6 @@
-// Speed of a live site (daily check, .github/workflows/check-live.yml): Lighthouse mobile three times on the live
-// address, and the run with the median performance counts (one noisy run neither fails nor passes a site). Adds the
+// Speed of a live site (daily check, .github/workflows/check-live.yml): Lighthouse mobile on EVERY page of the live
+// site (the pages in content.json). Each page runs once; a page that misses a limit runs twice more and the run with
+// the median performance counts (one noisy run neither fails nor passes a page). The home page always gets three. Adds the
 // result to out/build/verify-live.json as one more check, so pipeline/live-repair.mjs treats a slow live site like
 // any other failure (repaired by pipeline/repair.mjs -> fix.mjs: a lighter hero, calmer motion).
 // Limits: performance 80+, accessibility 90+, best practices 90+, layout shift (CLS) 0.1 or less.
@@ -10,9 +11,9 @@ import { createRequire } from 'node:module';
 import { chromium } from 'playwright';
 
 const require = createRequire(import.meta.url);
-const URL_ = process.env.LIVE_URL.replace(/\/+$/, '') + '/';
+const BASE = process.env.LIVE_URL.replace(/\/+$/, '');
 const run = (...a) => new Promise((ok, bad) => execFile(...a, (e, so, se) => e ? bad(new Error(`${e.message}\n${se}`.slice(0, 600))) : ok(so)));
-const once = async () => {
+const once = async URL_ => {
   const out = 'out/build/lighthouse-live-check.json';
   await run(process.execPath, [require.resolve('lighthouse/cli/index.js'), URL_, '--quiet', '--output=json', `--output-path=${out}`,
     '--only-categories=performance,accessibility,best-practices', '--chrome-flags=--headless=new --no-sandbox'],
@@ -26,16 +27,28 @@ const once = async () => {
 };
 const f = 'out/build/verify-live.json';
 const v = JSON.parse(fs.readFileSync(f, 'utf8'));
-let check;
-try {
-  const runs = [];
-  for (let i = 0; i < 3; i++) runs.push(await once().catch(() => once()));
-  runs.sort((a, b) => a.perf - b.perf);
-  const m = { ...runs[1], runs: runs.map(r => r.perf) };
-  const why = [m.perf < 80 && `performance ${m.perf}`, m.a11y < 90 && `accessibility ${m.a11y}`, m.bp < 90 && `best practices ${m.bp}`, m.cls > 0.1 && `layout shift ${m.cls}`].filter(Boolean);
-  check = { check: 'Lighthouse mobile on the live site (median of 3)', pass: !why.length, details: `${why.length ? `too low: ${why.join(', ')}; ` : ''}${JSON.stringify(m)}` };
-  v.lighthouse = m;
-} catch (e) { check = { check: 'Lighthouse mobile on the live site ran', pass: false, details: String(e.message).slice(0, 300) }; }
+let site = {}; try { site = JSON.parse(fs.readFileSync('out/build/content.json', 'utf8')); } catch { /* home page only */ }
+const paths = [...new Set(['/', ...(site.pages || []).map(p => p.path).filter(p => typeof p === 'string' && p.startsWith('/'))])];
+const misses = m => [m.perf < 80 && `performance ${m.perf}`, m.a11y < 90 && `accessibility ${m.a11y}`, m.bp < 90 && `best practices ${m.bp}`, m.cls > 0.1 && `layout shift ${m.cls}`].filter(Boolean);
+const pages = {}, bad = [], broke = [];
+for (const p of paths) {
+  const url = BASE + p;
+  try {
+    const runs = [await once(url).catch(() => once(url))];
+    if (p === '/' || misses(runs[0]).length) for (let i = 0; i < 2; i++) runs.push(await once(url).catch(() => once(url)));
+    runs.sort((a, b) => a.perf - b.perf);
+    const m = { ...runs[runs.length === 3 ? 1 : 0], runs: runs.map(r => r.perf) };
+    pages[p] = m;
+    const why = misses(m);
+    console.log(`${why.length ? 'FAIL' : 'ok  '} ${p}  perf ${m.perf} a11y ${m.a11y} bp ${m.bp} cls ${m.cls} lcp ${m.lcp_s}s ${why.length && m.shifts?.length ? `shifts: ${m.shifts.join('; ')}` : ''}`);
+    if (why.length) bad.push(`${p}: ${why.join(', ')}${m.cls > 0.1 && m.shifts?.length ? ` (moved: ${m.shifts.join('; ')})` : ''}`);
+  } catch (e) { broke.push(`${p}: ${String(e.message).split('\n')[0].slice(0, 120)}`); }
+}
+const check = broke.length === paths.length
+  ? { check: 'Lighthouse mobile on the live site ran', pass: false, details: broke.slice(0, 3).join(' | ') }
+  : { check: `Lighthouse mobile on every live page (${paths.length} pages)`, pass: !bad.length && !broke.length,
+      details: [...bad, ...broke.map(b => `did not run: ${b}`)].slice(0, 8).join(' | ') || `home ${JSON.stringify(pages['/'] || {})}` };
+v.lighthouse = pages['/']; v.lighthousePages = pages;
 console.log(`${check.pass ? 'PASS' : 'FAIL'}  ${check.check}  -  ${check.details}`);
 v.results.push(check); v.passed = v.results.every(r => r.pass);
 fs.writeFileSync(f, JSON.stringify(v, null, 1));

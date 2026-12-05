@@ -45,7 +45,7 @@ jobs:
     needs: list
     if: needs.list.outputs.projects != '[]'
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 120
     strategy:
       fail-fast: false
       max-parallel: 4
@@ -77,7 +77,7 @@ jobs:
         run: |
           VERIFY_URL="$LIVE_URL" VERIFY_OUT=out/build/verify-live.json node pipeline/verify.mjs \
             || { sleep 60; VERIFY_URL="$LIVE_URL" VERIFY_OUT=out/build/verify-live.json node pipeline/verify.mjs; } || true
-      - name: Speed of the live site (Lighthouse mobile, median of 3)
+      - name: Speed of every live page (Lighthouse mobile)
         run: node pipeline/live-speed.mjs || true
       - name: Repair automatically, or ask a person
         if: always()
