@@ -1,0 +1,95 @@
+{
+ "photos": {
+  "source": "size rules (no vision model)",
+  "hero": "m452",
+  "intro": "m452",
+  "featured": [
+   "m453",
+   "m012",
+   "m201",
+   "m271",
+   "m272",
+   "m090",
+   "m157",
+   "m158"
+  ],
+  "logos": [],
+  "people": [],
+  "decorative": []
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "model": "gemini-3.8-flash",
+   "problems": [],
+   "unused": 0,
+   "bigUnused": 0,
+   "dropped": []
+  }
+ ],
+ "result": {
+  "dropped": [],
+  "photos": "584/585",
+  "sections": [
+   "hero",
+   "intro",
+   "services",
+   "featured",
+   "stats",
+   "aboutPage",
+   "team",
+   "gallery",
+   "contact"
+  ],
+  "unused": 0,
+  "pages": [
+   "/ (home)",
+   "/about (about)",
+   "/project (gallery)",
+   "/testimonial (page)",
+   "/contact (contact + more)",
+   "/project-detail-seo-newproject7 (services + more)",
+   "/project-detail-seo-newproject6 (page)",
+   "/project-detail-seo-newproject5 (page)",
+   "/project-detail-seo-villa-renovation-project (page)",
+   "/project-detail-seo-newproject4 (page)",
+   "/project-detail-seo-newproject3 (page)",
+   "/project-detail-seo-newproject1 (page)",
+   "/project-detail-seo-kompally-project (page)",
+   "/project-detail-seo-orange-estilla-karmanghat (page)",
+   "/project-detail-seo-aparna-serenity-kompally (page)",
+   "/project-detail-seo-newproject5-2 (page)",
+   "/project-detail-seo-newproject4-2 (page)",
+   "/project-detail-seo-blue-grey-home (page)",
+   "/project-detail-seo-wood-and-pastal-concept (page)",
+   "/project-detail-seo-grey-theme-project (page)",
+   "/project-detail-seo-minimalistic-white-concept (page)",
+   "/project-detail-seo-newproject-kompally (page)",
+   "/project-detail-seo-newproject2 (page)",
+   "/project-detail-seo-newproject (page)",
+   "/project-detail-seo-johnson-tile-showroom (page)",
+   "/project-detail-seo-dentalclinicatkompally (page)",
+   "/project-detail-seo-3bhkflat10 (page)",
+   "/project-detail-seo-3bhkflat8 (page)",
+   "/project-detail-seo-2bhkflat6 (page)",
+   "/project-detail-seo-3bhkflat5 (page)",
+   "/project-detail-seo-kitchenrenovationhyderabad (page)",
+   "/project-detail-seo-essenmarvelprojectsuchitra (page)",
+   "/project-detail-seo-prestigeflats (page)",
+   "/project-detail-seo-prestigehighfield-2 (page)",
+   "/project-detail-seo-prestigehighfield (page)",
+   "/project-detail-seo-showroom (page)",
+   "/project-detail-seo-nclsindhu (page)",
+   "/project-detail-seo-flat-design-15 (page)",
+   "/project-detail-seo-flat-design-14 (page)",
+   "/project-detail-seo-flat-design-13 (page)"
+  ],
+  "pageNotes": [
+   "pages: /testimonial has headings only on their site",
+   "pages: /project-detail-seo-johnson-tile-showroom has headings only on their site",
+   "team: their site has no page for it, so it is shown on the home page",
+   "menu: / (\"Home\") repeats a menu entry: left out of the menu",
+   "menu: /project-detail-seo-essenmarvelprojectsuchitra (\"Project Detail Seo\") repeats a menu entry: left out of the menu"
+  ]
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "palette": {
+  "bg": "#0c101a",
+  "surface": "#111827",
+  "raised": "#182035",
+  "ink": "#e9ebf2",
+  "muted": "#a1a6af",
+  "accent": "#ef8221",
+  "accentInk": "#0c101a",
+  "accentText": "#ef8221",
+  "paper": "#f8f3f0",
+  "paperInk": "#101623",
+  "paperMuted": "#60646d",
+  "paperAccent": "#9a4f0b"
+ },
+ "fonts": {
+  "display": "Marcellus",
+  "body": "Jost",
+  "css": "https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@400;600&display=swap",
+  "weight": 400
+ },
+ "motion": "editorial",
+ "radius": "sharp",
+ "home": "practice",
+ "pageImages": {
+  "about": "m453",
+  "products": "m012",
+  "services": "m201",
+  "process": "m271",
+  "careers": "m272",
+  "gallery": "m090",
+  "clients": "m157",
+  "team": "m158",
+  "news": "m171",
+  "blog": "m174",
+  "contact": "m176"
+ },
+ "fontPair": "marcellus-jost",
+ "ground": "navy",
+ "brandAccent": "#ef8221",
+ "mode": "light",
+ "rhythm": "ground-first",
+ "shape": "rect",
+ "cards": "solid",
+ "buttons": "square",
+ "heads": "normal",
+ "eyebrow": "line",
+ "texture": "none",
+ "recipe": {
+  "hero": "editorial",
+  "about": "panel",
+  "services": "list",
+  "highlights": "statement",
+  "projects": "feature",
+  "stats": "band",
+  "process": "zigzag",
+  "reviews": "spotlight",
+  "logos": "band",
+  "cta": "card",
+  "pageHero": "split",
+  "footer": "panel"
+ },
+ "params": {
+  "hero": {
+   "align": "start"
+  },
+  "about": {
+   "flip": "no",
+   "ratio": "wide",
+   "orn": "line",
+   "plane": "layered"
+  },
+  "services": {
+   "flip": "no",
+   "ratio": "wide",
+   "orn": "grid"
+  },
+  "highlights": {
+   "orn": "none",
+   "align": "center"
+  },
+  "projects": {
+   "flip": "no",
+   "ratio": "wide",
+   "orn": "line",
+   "plane": "flat"
+  },
+  "stats": {
+   "align": "start"
+  },
+  "process": {
+   "flip": "no",
+   "orn": "line",
+   "plane": "flat"
+  },
+  "reviews": {
+   "orn": "line",
+   "align": "start"
+  },
+  "logos": {
+   "flip": "no",
+   "orn": "none",
+   "align": "start"
+  },
+  "cta": {
+   "flip": "no",
+   "orn": "line",
+   "align": "start",
+   "plane": "layered"
+  },
+  "pageHero": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "line",
+   "plane": "flat"
+  },
+  "footer": {
+   "orn": "line",
+   "align": "start",
+   "plane": "flat"
+  },
+  "motion": {
+   "reveal": "fade",
+   "pace": "even"
+  }
+ },
+ "layout": {
+  "hero": {
+   "variant": "editorial",
+   "params": {
+    "align": "start"
+   }
+  },
+  "about": {
+   "variant": "panel",
+   "params": {
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "line",
+    "plane": "layered"
+   }
+  },
+  "services": {
+   "variant": "list",
+   "params": {
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "grid"
+   }
+  },
+  "highlights": null,
+  "projects": {
+   "variant": "feature",
+   "params": {
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "line",
+    "plane": "flat"
+   }
+  },
+  "stats": {
+   "variant": "band",
+   "params": {
+    "align": "start"
+   }
+  },
+  "process": null,
+  "reviews": null,
+  "logos": null,
+  "cta": {
+   "variant": "card",
+   "params": {
+    "flip": "no",
+    "orn": "line",
+    "align": "start",
+    "plane": "layered"
+   }
+  },
+  "pageHero": {
+   "variant": "split",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "line",
+    "plane": "flat"
+   }
+  },
+  "footer": {
+   "variant": "panel",
+   "params": {
+    "orn": "line",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "motion": {
+   "variant": "editorial",
+   "params": {
+    "reveal": "fade",
+    "pace": "even"
+   }
+  }
+ },
+ "note": "A clean, architectural light-mode design with sharp edges and a confident navy ground, using the brand's orange accent to highlight their practical, high-quality renovation services. (chosen by qwen/qwen3.8-27b; brand colours #184878, #486078, #304878, #ef8221, #25d366)"
+}

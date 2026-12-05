@@ -1,0 +1,133 @@
+{
+ "started": "2026-12-05T08:08:24.372Z",
+ "steps": [
+  {
+   "name": "Pick the next business",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Harvest their website (slow, polite)",
+   "ok": true,
+   "seconds": 520,
+   "exit": 0
+  },
+  {
+   "name": "Screenshot their current site",
+   "ok": true,
+   "seconds": 592,
+   "exit": 0
+  },
+  {
+   "name": "AI content map",
+   "ok": true,
+   "seconds": 195,
+   "exit": 0
+  },
+  {
+   "name": "AI design spec",
+   "ok": true,
+   "seconds": 12,
+   "exit": 0
+  },
+  {
+   "name": "Build the site",
+   "ok": true,
+   "seconds": 46,
+   "exit": 0
+  },
+  {
+   "name": "Verify (16 checks)",
+   "ok": false,
+   "seconds": 810,
+   "exit": 1
+  },
+  {
+   "name": "Verify (16 checks) (second try)",
+   "ok": false,
+   "seconds": 804,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 1",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 1)",
+   "ok": true,
+   "seconds": 52,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 1",
+   "ok": false,
+   "seconds": 829,
+   "exit": 1
+  },
+  {
+   "name": "Verify after fix 1 (second try)",
+   "ok": false,
+   "seconds": 831,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 2",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 2)",
+   "ok": true,
+   "seconds": 53,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 2",
+   "ok": false,
+   "seconds": 781,
+   "exit": 1
+  },
+  {
+   "name": "Verify after fix 2 (second try)",
+   "ok": false,
+   "seconds": 783,
+   "exit": 1
+  },
+  {
+   "name": "Side-by-side comparison",
+   "ok": true,
+   "seconds": 36,
+   "exit": 0
+  }
+ ],
+ "attempts": [
+  {
+   "name": "SN Space Studio",
+   "website": "https://snspacestudio.com/",
+   "outcome": "failed",
+   "why": "verification failed",
+   "minutes": 106
+  }
+ ],
+ "target": {
+  "slug": "190-sn-space-studio",
+  "name": "SN Space Studio",
+  "website": "https://snspacestudio.com/",
+  "score": 56.9,
+  "reach": 48.2,
+  "rank": 6,
+  "project": "sn-space-studio-concept",
+  "gate": {
+   "pages": 6,
+   "words": 331,
+   "photos": 54
+  }
+ },
+ "outcome": "failed",
+ "why": "verification failed",
+ "finished": "2026-12-05T09:54:09.892Z"
+}
