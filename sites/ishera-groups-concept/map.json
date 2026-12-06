@@ -1,0 +1,600 @@
+{
+ "decorative": [
+  "m001",
+  "m002",
+  "m004",
+  "m016",
+  "m018",
+  "m019",
+  "m020",
+  "m021",
+  "m022",
+  "m023",
+  "m024",
+  "m025",
+  "m026",
+  "m027",
+  "m033",
+  "m039",
+  "m045",
+  "m051",
+  "m053",
+  "m059",
+  "m060",
+  "m061"
+ ],
+ "business": {
+  "phones": [
+   "9949912319",
+   "9705573966"
+  ],
+  "emails": [
+   "info@ishera.in",
+   "isheragroups@gmail.com"
+  ]
+ },
+ "description": [
+  "/",
+  12
+ ],
+ "hero": {
+  "heading": [
+   "/",
+   9
+  ],
+  "sub": [
+   "/",
+   12
+  ],
+  "image": "m030",
+  "ctas": [
+   "Get A Quote",
+   "Why ISHERA"
+  ]
+ },
+ "intro": {
+  "eyebrow": "About Us",
+  "heading": [
+   "/about-company",
+   4
+  ],
+  "paragraphs": [
+   [
+    "/about-company",
+    5
+   ],
+   [
+    "/about-company",
+    6
+   ],
+   [
+    "/about-company",
+    7
+   ]
+  ],
+  "image": "m017",
+  "link": "About Company"
+ },
+ "services": {
+  "heading": [
+   "/",
+   11
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     14
+    ],
+    "text": [
+     "/",
+     15
+    ],
+    "image": "m003"
+   },
+   {
+    "title": [
+     "/",
+     18
+    ],
+    "text": [
+     "/",
+     19
+    ],
+    "image": "m005"
+   },
+   {
+    "title": [
+     "/",
+     21
+    ],
+    "text": [
+     "/",
+     22
+    ],
+    "image": "m006"
+   },
+   {
+    "title": [
+     "/",
+     24
+    ],
+    "text": [
+     "/",
+     25
+    ],
+    "image": "m007"
+   },
+   {
+    "title": [
+     "/",
+     27
+    ],
+    "text": [
+     "/",
+     28
+    ],
+    "image": "m008"
+   },
+   {
+    "title": [
+     "/",
+     30
+    ],
+    "text": [
+     "/",
+     31
+    ],
+    "image": "m009"
+   }
+  ]
+ },
+ "servicePages": [
+  {
+   "title": [
+    "/residential-interiors",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/residential-interiors",
+     5
+    ],
+    [
+     "/residential-interiors",
+     6
+    ],
+    [
+     "/residential-interiors",
+     7
+    ]
+   ],
+   "images": [
+    "m028",
+    "m029",
+    "m030",
+    "m031",
+    "m032"
+   ]
+  },
+  {
+   "title": [
+    "/corporate-interiors",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/corporate-interiors",
+     5
+    ],
+    [
+     "/corporate-interiors",
+     6
+    ],
+    [
+     "/corporate-interiors",
+     7
+    ],
+    [
+     "/corporate-interiors",
+     8
+    ]
+   ],
+   "images": [
+    "m034",
+    "m035",
+    "m036",
+    "m037",
+    "m038"
+   ]
+  },
+  {
+   "title": [
+    "/commercial-interiors",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/commercial-interiors",
+     5
+    ],
+    [
+     "/commercial-interiors",
+     6
+    ],
+    [
+     "/commercial-interiors",
+     7
+    ]
+   ],
+   "images": [
+    "m040",
+    "m041",
+    "m042",
+    "m043",
+    "m044"
+   ]
+  },
+  {
+   "title": [
+    "/architectural-services",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/architectural-services",
+     5
+    ],
+    [
+     "/architectural-services",
+     6
+    ],
+    [
+     "/architectural-services",
+     7
+    ]
+   ],
+   "images": [
+    "m046",
+    "m047",
+    "m048",
+    "m049",
+    "m050"
+   ]
+  },
+  {
+   "title": [
+    "/turnkey-projects",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/turnkey-projects",
+     5
+    ],
+    [
+     "/turnkey-projects",
+     6
+    ],
+    [
+     "/turnkey-projects",
+     7
+    ]
+   ],
+   "images": [
+    "m052"
+   ]
+  },
+  {
+   "title": [
+    "/hospitality-interiors",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/hospitality-interiors",
+     5
+    ],
+    [
+     "/hospitality-interiors",
+     6
+    ],
+    [
+     "/hospitality-interiors",
+     7
+    ],
+    [
+     "/hospitality-interiors",
+     8
+    ]
+   ],
+   "images": [
+    "m054",
+    "m055",
+    "m056",
+    "m057",
+    "m058"
+   ]
+  }
+ ],
+ "highlights": {
+  "heading": [
+   "/",
+   8
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     1
+    ],
+    "text": [
+     "/",
+     2
+    ]
+   },
+   {
+    "title": [
+     "/",
+     3
+    ],
+    "text": [
+     "/",
+     4
+    ]
+   },
+   {
+    "title": [
+     "/",
+     5
+    ],
+    "text": [
+     "/",
+     6
+    ]
+   }
+  ]
+ },
+ "featured": {
+  "heading": [
+   "/",
+   35
+  ],
+  "images": [
+   "m010",
+   "m011",
+   "m012",
+   "m013",
+   "m014",
+   "m015"
+  ]
+ },
+ "testimonials": {
+  "heading": [
+   "/",
+   50
+  ],
+  "items": [
+   [
+    [
+     "/",
+     51
+    ],
+    [
+     "/",
+     52
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     53
+    ],
+    [
+     "/",
+     54
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     55
+    ],
+    [
+     "/",
+     56
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     57
+    ],
+    [
+     "/",
+     58
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     59
+    ],
+    [
+     "/",
+     60
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     61
+    ],
+    [
+     "/",
+     62
+    ],
+    null
+   ]
+  ]
+ },
+ "aboutPage": {
+  "heading": [
+   "/about-company",
+   1
+  ],
+  "intro": [
+   [
+    "/about-company",
+    5
+   ],
+   [
+    "/about-company",
+    6
+   ],
+   [
+    "/about-company",
+    7
+   ],
+   [
+    "/about-company",
+    8
+   ],
+   [
+    "/about-company",
+    10
+   ]
+  ],
+  "sections": [
+   {
+    "heading": [
+     "/about-company",
+     11
+    ],
+    "paragraphs": [
+     [
+      "/about-company",
+      12
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about-company",
+     13
+    ],
+    "paragraphs": [
+     [
+      "/about-company",
+      14
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about-company",
+     15
+    ],
+    "paragraphs": [
+     [
+      "/about-company",
+      16
+     ],
+     [
+      "/about-company",
+      17
+     ],
+     [
+      "/about-company",
+      18
+     ],
+     [
+      "/about-company",
+      19
+     ],
+     [
+      "/about-company",
+      20
+     ]
+    ]
+   }
+  ],
+  "images": [
+   "m017"
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": [
+     "/our-projects",
+     1
+    ],
+    "images": [
+     "m010",
+     "m011",
+     "m012",
+     "m013",
+     "m014",
+     "m015"
+    ]
+   }
+  ]
+ },
+ "contact": {
+  "heading": [
+   "/get-a-quote",
+   1
+  ],
+  "intro": [
+   "/get-a-quote",
+   4
+  ]
+ },
+ "labels": {
+  "about": "About Company",
+  "services": "Services",
+  "gallery": "Our Projects",
+  "contact": "Get A Quote"
+ },
+ "pages": {
+  "/why-ishera": "faq"
+ },
+ "footer": {
+  "about": [
+   "/",
+   12
+  ],
+  "services": [
+   [
+    "/",
+    14
+   ],
+   [
+    "/",
+    18
+   ],
+   [
+    "/",
+    21
+   ],
+   [
+    "/",
+    24
+   ],
+   [
+    "/",
+    27
+   ],
+   [
+    "/",
+    30
+   ]
+  ]
+ }
+}

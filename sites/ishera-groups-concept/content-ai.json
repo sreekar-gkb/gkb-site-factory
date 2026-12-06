@@ -1,0 +1,96 @@
+{
+ "photos": {
+  "source": "gemini-3.8-flash",
+  "hero": "m030",
+  "intro": "m043",
+  "featured": [
+   "m031",
+   "m034",
+   "m037",
+   "m040",
+   "m042",
+   "m052",
+   "m054",
+   "m055"
+  ],
+  "logos": [
+   "m004",
+   "m018",
+   "m021"
+  ],
+  "people": [
+   "m003",
+   "m017",
+   "m046",
+   "m056"
+  ],
+  "decorative": [
+   "m001",
+   "m002",
+   "m004",
+   "m016",
+   "m018",
+   "m019",
+   "m020",
+   "m021",
+   "m022",
+   "m023",
+   "m024",
+   "m025",
+   "m026",
+   "m027",
+   "m033",
+   "m039",
+   "m045",
+   "m051",
+   "m053",
+   "m059",
+   "m060",
+   "m061"
+  ],
+  "notes": "Good variety of sharp residential and commercial interior project photos, though panoramic banner images are completely underexposed."
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "model": "gemini-3.8-flash",
+   "problems": [],
+   "unused": 0,
+   "bigUnused": 0,
+   "dropped": []
+  }
+ ],
+ "result": {
+  "dropped": [],
+  "photos": "39/61",
+  "sections": [
+   "hero",
+   "intro",
+   "services",
+   "highlights",
+   "featured",
+   "testimonials",
+   "aboutPage",
+   "servicePages",
+   "gallery",
+   "contact"
+  ],
+  "unused": 0,
+  "pages": [
+   "/ (home)",
+   "/about-company (about + more)",
+   "/why-ishera (faq)",
+   "/residential-interiors (service + more)",
+   "/corporate-interiors (service + more)",
+   "/commercial-interiors (service + more)",
+   "/architectural-services (service + more)",
+   "/turnkey-projects (service + more)",
+   "/hospitality-interiors (service + more)",
+   "/our-projects (gallery + more)",
+   "/get-a-quote (contact + more)"
+  ],
+  "pageNotes": [
+   "menu: / (\"Home\") repeats a menu entry: left out of the menu"
+  ]
+ }
+}

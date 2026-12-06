@@ -1,0 +1,140 @@
+{
+ "started": "2026-12-06T07:54:40.267Z",
+ "steps": [
+  {
+   "name": "Pick the next business",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Harvest their website (slow, polite)",
+   "ok": true,
+   "seconds": 108,
+   "exit": 0
+  },
+  {
+   "name": "Screenshot their current site",
+   "ok": true,
+   "seconds": 186,
+   "exit": 0
+  },
+  {
+   "name": "AI content map",
+   "ok": true,
+   "seconds": 65,
+   "exit": 0
+  },
+  {
+   "name": "AI design spec",
+   "ok": true,
+   "seconds": 6,
+   "exit": 0
+  },
+  {
+   "name": "Build the site",
+   "ok": true,
+   "seconds": 18,
+   "exit": 0
+  },
+  {
+   "name": "Verify (16 checks)",
+   "ok": false,
+   "seconds": 381,
+   "exit": 1
+  },
+  {
+   "name": "Verify (16 checks) (second try)",
+   "ok": false,
+   "seconds": 379,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 1",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 1)",
+   "ok": true,
+   "seconds": 11,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 1",
+   "ok": false,
+   "seconds": 352,
+   "exit": 1
+  },
+  {
+   "name": "Verify after fix 1 (second try)",
+   "ok": false,
+   "seconds": 355,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 2",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 2)",
+   "ok": true,
+   "seconds": 11,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 2",
+   "ok": false,
+   "seconds": 357,
+   "exit": 1
+  },
+  {
+   "name": "Verify after fix 2 (second try)",
+   "ok": false,
+   "seconds": 359,
+   "exit": 1
+  },
+  {
+   "name": "Side-by-side comparison",
+   "ok": true,
+   "seconds": 14,
+   "exit": 0
+  }
+ ],
+ "attempts": [
+  {
+   "name": "SRI AARADHYA INTERIORS",
+   "website": "https://aaradhyainteriors.com/",
+   "outcome": "failed",
+   "why": "Harvest their website (slow, polite) failed (exit 2)",
+   "minutes": 1
+  },
+  {
+   "name": "ISHERA GROUPS",
+   "website": "https://ishera.in/",
+   "outcome": "failed",
+   "why": "verification failed",
+   "minutes": 44
+  }
+ ],
+ "target": {
+  "slug": "075-ishera-groups",
+  "name": "ISHERA GROUPS",
+  "website": "https://ishera.in/",
+  "score": 58.9,
+  "reach": 53,
+  "rank": 15,
+  "project": "ishera-groups-concept",
+  "gate": {
+   "pages": 7,
+   "words": 1391,
+   "photos": 40
+  }
+ },
+ "outcome": "failed",
+ "why": "verification failed",
+ "finished": "2026-12-06T08:39:04.333Z"
+}

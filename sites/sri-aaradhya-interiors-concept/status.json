@@ -1,0 +1,43 @@
+{
+ "started": "2026-12-06T07:54:40.267Z",
+ "steps": [
+  {
+   "name": "Pick the next business",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Harvest their website (slow, polite)",
+   "ok": false,
+   "seconds": 54,
+   "exit": 2
+  }
+ ],
+ "attempts": [
+  {
+   "name": "SRI AARADHYA INTERIORS",
+   "website": "https://aaradhyainteriors.com/",
+   "outcome": "failed",
+   "why": "Harvest their website (slow, polite) failed (exit 2)",
+   "minutes": 1
+  }
+ ],
+ "target": {
+  "slug": "165-sri-aaradhya-interiors",
+  "name": "SRI AARADHYA INTERIORS",
+  "website": "https://aaradhyainteriors.com/",
+  "score": 58.8,
+  "reach": 50.4,
+  "rank": 11,
+  "project": "sri-aaradhya-interiors-concept",
+  "gate": {
+   "pages": 7,
+   "words": 1377,
+   "photos": 47
+  }
+ },
+ "outcome": "failed",
+ "why": "Harvest their website (slow, polite) failed (exit 2)",
+ "finished": "2026-12-06T07:55:39.503Z"
+}

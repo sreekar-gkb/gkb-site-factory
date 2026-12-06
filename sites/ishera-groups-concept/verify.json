@@ -1,0 +1,150 @@
+{
+ "passed": false,
+ "at": "2026-12-06T08:38:49.998Z",
+ "lighthouse": {
+  "perf": 93,
+  "a11y": 100,
+  "bp": 96,
+  "lcp_s": 2.8,
+  "cls": 0,
+  "tbt_ms": 0,
+  "weight_kb": 410,
+  "runs": [
+   93,
+   93,
+   93
+  ]
+ },
+ "results": [
+  {
+   "check": "all 11 pages load",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "noindex, GKB strip, watermark and credit band on every page",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "all 39 photos appear and load",
+   "pass": true,
+   "details": "missing 0 ; broken 0 "
+  },
+  {
+   "check": "all 139 text blocks and contact facts present",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "every page of their site has a page here (11 pages)",
+   "pass": true,
+   "details": "/, /about-company, /why-ishera, /residential-interiors, /corporate-interiors, /commercial-interiors, /architectural-services, /turnkey-projects, /hospitality-interiors, /our-projects, /get-a-quote"
+  },
+  {
+   "check": "no broken internal links",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "no sideways scrolling at 360-1920 px",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "3D moment loads and responds",
+   "pass": true,
+   "details": "CSS depth layer follows the pointer"
+  },
+  {
+   "check": "every section appears when scrolled to",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "accessibility: no serious/critical axe issues",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "demo chat assistant opens and answers from site facts",
+   "pass": true,
+   "details": "ok"
+  },
+  {
+   "check": "page transition (nav click) works",
+   "pass": true,
+   "details": "ok (/about-company)"
+  },
+  {
+   "check": "navigation reads well (one row, no overlaps, no repeats, real labels)",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "home: LCP under 2.5 s on a throttled phone",
+   "pass": true,
+   "details": "LCP 2.41 s, 364 KB loaded before scrolling (64 KB JS)"
+  },
+  {
+   "check": "llms.txt describes the business",
+   "pass": true,
+   "details": "1273 chars"
+  },
+  {
+   "check": "every photo, frame and section has its content (phone and desktop, every page)",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "photos shown well: not stretched, not cropped away, not repeated, no overlapping sections",
+   "pass": false,
+   "details": "desktop /: stretched or blurry: hero: m030.webp 770px shown 1689px wide, projects: m015.webp 405px shown 1049px wide"
+  },
+  {
+   "check": "contact map pins the business (phone and desktop)",
+   "pass": true,
+   "details": "https://maps.google.com/maps?q=17.367224,78.430728&z=16&output=embed"
+  },
+  {
+   "check": "phone: call bar, watermark and chat never cover each other or the footer",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "components work (dropdowns, rails, lightbox, cards and links, forms, accordions)",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "every call, email and WhatsApp link is theirs",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "page titles and the 404 page",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "every page on a phone: no layout shift, right-sized photos, light first load",
+   "pass": true,
+   "details": "heaviest: /get-a-quote 717 KB"
+  },
+  {
+   "check": "no console or network errors",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "smooth scrolling (home page, mouse wheel)",
+   "pass": true,
+   "details": "314 frames, 95th percentile 16.7 ms, 0 over 50 ms"
+  },
+  {
+   "check": "Lighthouse mobile: performance 80+, accessibility 90+",
+   "pass": true,
+   "details": "{\"perf\":93,\"a11y\":100,\"bp\":96,\"lcp_s\":2.8,\"cls\":0,\"tbt_ms\":0,\"weight_kb\":410,\"runs\":[93,93,93]}"
+  }
+ ]
+}

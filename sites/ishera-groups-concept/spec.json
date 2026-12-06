@@ -1,0 +1,206 @@
+{
+ "palette": {
+  "bg": "#141312",
+  "surface": "#1e1c1a",
+  "raised": "#292624",
+  "ink": "#f2ede9",
+  "muted": "#afa8a1",
+  "accent": "#b04a28",
+  "accentInk": "#ffffff",
+  "accentText": "#d87352",
+  "paper": "#f8f2f0",
+  "paperInk": "#1c1917",
+  "paperMuted": "#6a635e",
+  "paperAccent": "#a84726"
+ },
+ "fonts": {
+  "display": "Rubik",
+  "body": "Rubik",
+  "css": "https://fonts.googleapis.com/css2?family=Rubik:wght@400;600&display=swap",
+  "weight": 600
+ },
+ "motion": "drift",
+ "radius": "soft",
+ "home": "practice",
+ "pageImages": {
+  "about": "m031",
+  "products": "m034",
+  "services": "m037",
+  "process": "m040",
+  "careers": "m042",
+  "gallery": "m052",
+  "clients": "m054",
+  "team": "m055",
+  "news": "m031",
+  "blog": "m034",
+  "contact": "m037"
+ },
+ "fontPair": "own-rubik",
+ "ground": "neutral",
+ "brandAccent": "#b04a28",
+ "mode": "light",
+ "rhythm": "ground-first",
+ "shape": "pill",
+ "cards": "glass",
+ "buttons": "pill",
+ "heads": "caps",
+ "eyebrow": "dot",
+ "texture": "grain",
+ "recipe": {
+  "hero": "editorial",
+  "about": "quote",
+  "services": "rail",
+  "highlights": "icons",
+  "projects": "grid",
+  "stats": "cards",
+  "process": "cards",
+  "reviews": "grid",
+  "logos": "cards",
+  "cta": "band",
+  "pageHero": "framed",
+  "footer": "panel"
+ },
+ "params": {
+  "hero": {
+   "align": "start"
+  },
+  "about": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "line",
+   "align": "start"
+  },
+  "services": {
+   "ratio": "wide",
+   "orn": "line",
+   "plane": "flat"
+  },
+  "highlights": {
+   "orn": "line"
+  },
+  "projects": {
+   "ratio": "wide",
+   "orn": "none",
+   "plane": "layered"
+  },
+  "stats": {
+   "orn": "none",
+   "align": "center",
+   "plane": "flat"
+  },
+  "process": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "reviews": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "logos": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "cta": {
+   "orn": "none",
+   "align": "center"
+  },
+  "pageHero": {
+   "flip": "no",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "footer": {
+   "orn": "none",
+   "align": "start",
+   "plane": "layered"
+  },
+  "motion": {
+   "reveal": "fade",
+   "pace": "even"
+  }
+ },
+ "layout": {
+  "hero": {
+   "variant": "editorial",
+   "params": {
+    "align": "start"
+   }
+  },
+  "about": {
+   "variant": "quote",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "line",
+    "align": "start"
+   }
+  },
+  "services": {
+   "variant": "rail",
+   "params": {
+    "ratio": "wide",
+    "orn": "line",
+    "plane": "flat"
+   }
+  },
+  "highlights": {
+   "variant": "icons",
+   "params": {
+    "orn": "line"
+   }
+  },
+  "projects": {
+   "variant": "grid",
+   "params": {
+    "ratio": "wide",
+    "orn": "none",
+    "plane": "layered"
+   }
+  },
+  "stats": null,
+  "process": null,
+  "reviews": {
+   "variant": "grid",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "logos": null,
+  "cta": {
+   "variant": "band",
+   "params": {
+    "orn": "none",
+    "align": "center"
+   }
+  },
+  "pageHero": {
+   "variant": "framed",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "footer": {
+   "variant": "panel",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   }
+  },
+  "motion": {
+   "variant": "drift",
+   "params": {
+    "reveal": "fade",
+    "pace": "even"
+   }
+  }
+ },
+ "note": "The design uses a warm ground, premium pill shapes and glass cards to showcase ISHERA GROUPS’ elegant interiors while the editorial hero and soft rounded UI convey luxury and honesty. (chosen by openai/gpt-oss-120b; brand colours #d86030, #c06048, #f04818, #007bff, #ff4d06)"
+}

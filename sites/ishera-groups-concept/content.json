@@ -1,0 +1,946 @@
+{
+ "business": {
+  "name": "ISHERA GROUPS",
+  "tagline": "",
+  "description": "We are an Interior Designer, Who believe in excellence, quality and honesty, yes we design beautiful home interiors.",
+  "website": "https://ishera.in/",
+  "phones": [
+   "+91 99499 12319",
+   "+91 97055 73966"
+  ],
+  "emails": [
+   "info@ishera.in",
+   "isheragroups@gmail.com"
+  ],
+  "whatsapp": "",
+  "address": "3-4-162/6/1, Beside Krishnaveni Talent School, Attapur, Hyderabad, Telangana - 500048",
+  "hours": "Mon - Sat: 9am to 8pm",
+  "socials": {
+   "facebook": "https://www.facebook.com/isheragroups/",
+   "x": "https://twitter.com/isheragroups",
+   "youtube": "https://www.youtube.com/channel/UCIAIZIhZrSoTgeLp1NikUKw",
+   "instagram": "https://www.instagram.com/isheragroups/"
+  },
+  "map": "",
+  "city": "Hyderabad",
+  "geo": {
+   "lat": 17.367224,
+   "lng": 78.430728
+  }
+ },
+ "logo": "/media/logo.webp",
+ "hero": {
+  "heading": "Creating lasting impressions through INTERIOR DESIGN.",
+  "sub": "We are an Interior Designer, Who believe in excellence, quality and honesty, yes we design beautiful home interiors.",
+  "image": "m030",
+  "ctas": [
+   "Get A Quote",
+   "Why ISHERA"
+  ]
+ },
+ "intro": {
+  "eyebrow": "About Us",
+  "heading": "Ishera Interiors & Architect",
+  "paragraphs": [
+   "Are you searching for one of the best interiors and architecture services in the recent times? If yes, then ISHERA GROUPS can be one stop solution for all your queries.",
+   "ISHERA GROUPS - Interiors & Architect is an Organisation launched by a group of innovative minds eager to take up creative challenges. We take our pride in creating unique design concepts and quality execution, while remaining responsive to the clients' diverse requirements and solutions, that are crafted well to cater their needs. Our specialties include residential, commercial, and hospitality design, including retail and corporate offices specifically, from concept inception to completion of project.",
+   "We are a Hyderabad based company, but aim at expanding it to the whole of India. Currently, we may not be pioneers in the business world but we strive to become one over a period of time."
+  ],
+  "image": "m017",
+  "link": "About Company"
+ },
+ "services": {
+  "heading": "Our Company SERVICES",
+  "items": [
+   {
+    "title": "Architectural Services",
+    "text": "Explore new ideas, technology and data to challenge conventions.",
+    "image": "m003"
+   },
+   {
+    "title": "Turnkey Projects",
+    "text": "To make your life easy from inception to a time-bound completion of your space",
+    "image": "m005"
+   },
+   {
+    "title": "Hospitality Interiors",
+    "text": "Now designed with a different strategy to accommodate the needs of everyguest.",
+    "image": "m006"
+   },
+   {
+    "title": "Residential Interiors",
+    "text": "We design the structure to incorporate the occupant's culture and lifestyle.",
+    "image": "m007"
+   },
+   {
+    "title": "Corporate Interiors",
+    "text": "Inspirational workspaces that reflect the unique culture of your organization.",
+    "image": "m008"
+   },
+   {
+    "title": "Commercial Interiors",
+    "text": "Our team make maximum use of all the available space in an effective manner",
+    "image": "m009"
+   }
+  ]
+ },
+ "highlights": {
+  "heading": "Interiors & Architect",
+  "items": [
+   {
+    "title": "Customized Furniture",
+    "text": "Kitchens, Wardrobes, Sofa Sets, TV Units, Dining Sets, Study And Kids Furniture"
+   },
+   {
+    "title": "Interior Solutions",
+    "text": "Painting, Wallpaper ,False Ceiling, Electrical wiring, Carpentry And Integration of locks"
+   },
+   {
+    "title": "Integration Services",
+    "text": "Light Fixtures, Home Appliances, Home security systems And Home automation"
+   }
+  ]
+ },
+ "featured": {
+  "heading": "Our Latest PROJECTS",
+  "images": [
+   "m010",
+   "m011",
+   "m012",
+   "m013",
+   "m014",
+   "m015"
+  ]
+ },
+ "testimonials": {
+  "heading": "Our Customer WORDS",
+  "intro": "",
+  "items": [
+   {
+    "quote": "\"A big thanks to the entire team for such beautiful execution. Dream your home interior and let them pen it and bring it to reality. Professional & beautiful interior work done for my dream home. Best wishes to ISHERA INTERIORS & ARCHITECT\".",
+    "name": "- Divya Nagasri",
+    "role": ""
+   },
+   {
+    "quote": "\"When I saw our flat I was astonished, I thought I have entered a 3star hotel. ISHERA team done excellent job. Keep it up. God bless you all. Timely delivery of the service is something that I wish to mention here specifically. \".",
+    "name": "- Karan",
+    "role": ""
+   },
+   {
+    "quote": "\"ISHERA team is more focussed on customer requirement and try to align with you completely. You can instantly develop that connect with them and have comfortable discussions about how you want your home to be. Thanks to the entire team\".",
+    "name": "- Sumedha",
+    "role": ""
+   },
+   {
+    "quote": "\"The whole house was transformed in no time into a beautiful, tasteful and cosy home as each room was provided with the best quality for value blinds and curtains. I would like to highly recomend ISHERA INTERIORS\".",
+    "name": "- Amith",
+    "role": ""
+   },
+   {
+    "quote": "\"The main words that come to mind are availability, reliability, attention to details, great personal care, top class products and finishing touches. I first saw ISHERA's work at a friends home and was extremely impresed.\".",
+    "name": "- Vikas",
+    "role": ""
+   },
+   {
+    "quote": "\"Don't know how to say thanks. ISHERA team took the time to understand my style and helped me express myself in my home. The team's attention to detail was phenomenal. I'd definitely recommend them\".",
+    "name": "- Raghunath",
+    "role": ""
+   }
+  ]
+ },
+ "aboutPage": {
+  "heading": "About Company",
+  "intro": [
+   "Are you searching for one of the best interiors and architecture services in the recent times? If yes, then ISHERA GROUPS can be one stop solution for all your queries.",
+   "ISHERA GROUPS - Interiors & Architect is an Organisation launched by a group of innovative minds eager to take up creative challenges. We take our pride in creating unique design concepts and quality execution, while remaining responsive to the clients' diverse requirements and solutions, that are crafted well to cater their needs. Our specialties include residential, commercial, and hospitality design, including retail and corporate offices specifically, from concept inception to completion of project.",
+   "We are a Hyderabad based company, but aim at expanding it to the whole of India. Currently, we may not be pioneers in the business world but we strive to become one over a period of time.",
+   "We have a holistic approach toward every project that we take up.",
+   "Ultimately, this will enable us to provide our customers delightfully finished projects."
+  ],
+  "sections": [
+   {
+    "heading": "Our Vision",
+    "paragraphs": [
+     "Our Vision is to make interiors and architectures a lifestyle for a common man."
+    ]
+   },
+   {
+    "heading": "Our Mission",
+    "paragraphs": [
+     "Our mission is to innovate world class designs and offer customised quality services at affordable prices for corporate, residential, hospitality and retail interiors and architectures."
+    ]
+   },
+   {
+    "heading": "Our Values",
+    "paragraphs": [
+     "Respect : We believe everyone needs to be treated with dignity and honour.",
+     "Integrity : It is the foundation on which we build relationships and trust.",
+     "Creativity : Creativity is a way of living life that embraces originality and enables us to grow.",
+     "Teamwork : Working together for a common goal brings out the best results.",
+     "Sustainability : We have a sense of deep responsibility towards our resources."
+    ]
+   }
+  ],
+  "images": [
+   "m017"
+  ]
+ },
+ "servicePages": [
+  {
+   "slug": "residential-interiors",
+   "title": "Residential Interiors",
+   "paragraphs": [
+    "With the rapid globalization and changing lifestyles of people, the values, cultures and economics are highly influencing the spaces that we live in. When it comes to our home, we always wish to get the best of the brands available in the market. Though each space has its own uniqueness in terms of location, area, density, character etc. we design the structure to incorporate the occupant's culture and lifestyle.",
+    "Our skilled professional experts can be the best solution for the problem of your home or living space interior designs. luxury villa designs (bathroom, bedroom interior, kitchen, lobby entrance, Majlis interior, family sitting room, space planning), Villa exterior designs (exterior design proposals, boundary designs), and landscape interior designs (garden, swimming pool design) and many else options which we will first discuss with our clients transparently and will deliver the best result in a given frame of time and in most affordable price.",
+    "ISHERA INTERIORS & ARCHITECT main aim is to deliver their thoughts & desires. Family living areas for modern families are different from earlier ones and we take care for every requirement of our clientele. Under Residential Designing, ISHERA offer services for villas, farmhouses & flats etc"
+   ],
+   "list": [],
+   "images": [
+    "m028",
+    "m029",
+    "m030",
+    "m031",
+    "m032"
+   ]
+  },
+  {
+   "slug": "corporate-interiors",
+   "title": "Corporate Interiors",
+   "paragraphs": [
+    "Corporate interior design concepts are extremely important to consider in terms of employee productivity. There is absolutely no doubt whatsoever that by utilizing some or all of the aforementioned tips, all of your employees will feel good and their lives will flow much more positively.",
+    "There are many companies that always seek to save money by purchasing only the cheapest possible furniture pieces and utilizing an assembly line-type process to arrange the pieces in such a way to accommodate a large amount of workers in a smaller-sized space.",
+    "Many businesses are rethinking this process as they begin to discover that these particular types of office interior design concepts have a truly negative effect on the overall performance level of their employees.",
+    "Research studies have been conducted which show that employees will work much more productively when the more \"traditional\" model is not imposed. Furthermore, the fact that we can spend vast amounts of time working in these spaces means that we should do everything within our power to obtain maximum benefit from them by optimizing them as best as we can."
+   ],
+   "list": [],
+   "images": [
+    "m034",
+    "m035",
+    "m036",
+    "m037",
+    "m038"
+   ]
+  },
+  {
+   "slug": "commercial-interiors",
+   "title": "Commercial Interiors",
+   "paragraphs": [
+    "Commercial interior design plays a pivotal role in the success of any business. Commercial interior designers conceptualize spaces for businesses. This would include hotels and lounges, restaurants and retail spaces, offices, banks, theaters, hospitals and examination rooms, libraries, schools, country clubs, spas, shopping malls, and everything in between.",
+    "Commercial design seeks to increase functionality and elevate style for financial gain. Whether it's a luxury hotel developer or a small business owner, it is up to the commercial interior designer to translate the client's vision in ways that are practical, profitable and of course, chic.",
+    "Commercial interior designers know how to space plan without surrendering design. They are also trained to ensure that everything within the physical structure is safe and up to code. They are heavily involved in the renovation and construction process, and work closely with contractors and manufacturers to make important structural decisions including architectural details, lighting, floor and ceiling design, window placement, and technological upgrades. Commercial interior designers also define the project's scope of work, draw schematics and blueprints."
+   ],
+   "list": [],
+   "images": [
+    "m040",
+    "m041",
+    "m042",
+    "m043",
+    "m044"
+   ]
+  },
+  {
+   "slug": "architectural-services",
+   "title": "Architectural Services",
+   "paragraphs": [
+    "We have architects who only do architecture. We have interior designers that primarily select finishes and furniture. We also have people who do both and walk that line. It also means that if we are working with either an interior designer or an architect outside of our firm, we like to work together with all of the design consultants from as early as possible.",
+    "In the most basic form, when you hire an architect, we are looking at not only the forms of a space, but also the big picture pieces, such as life safety issues, engineering, exterior materials, and the big code questions.",
+    "Some clients are hiring us to make every single decision, while others really want to be part or sole owner of the selection of interior finishes and furnishings. Often we'll have a client who has a great past relationship with an interior designer, and will bring that person to the table (hopefully early on), and we always welcome that working relationship. In the end, we feel it is our client's home and helping them find a path to get a great finished product is our job no matter what level of interest or variety of design consultants that they want to bring to a project."
+   ],
+   "list": [],
+   "images": [
+    "m046",
+    "m047",
+    "m048",
+    "m049",
+    "m050"
+   ]
+  },
+  {
+   "slug": "turnkey-projects",
+   "title": "Turnkey Projects",
+   "paragraphs": [
+    "ISHERA offers our loyal clientele fantastic deals on all turnkey projects. We offer affordable ratings and provide you with the concept and design made by always choosing the highest quality and what's best for you in term of space, work productivity, ventilation, lighting, etc. Turnkey projects taken up by us are a timeline and meet the client's deadlines. We can also assist with the best project planning, patterned to fit your budget.",
+    "We have a well known and experienced team of project handlers who at the end of work will hand over the key to the owner through a quick and easy process. The only which they will leave the customers is to move into their property with their personal assets or stuff. The concept of turnkey products and homes has become quite the rage, owing to their time-effectiveness and offer of a package deal.",
+    "Interior design has become a creative practice that analyzes programmatic information, establishes a conceptual direction, refines the design direction, and produces graphic communication and construction documents. Turnkey home interiors are the latest innovation in this area, which contributes to an effective style statement for homes of every kind, size and class."
+   ],
+   "list": [],
+   "images": [
+    "m052"
+   ]
+  },
+  {
+   "slug": "hospitality-interiors",
+   "title": "Hospitality Interiors",
+   "paragraphs": [
+    "Hospitality design focuses on environments that entertain or host the public, including nightclubs, restaurants, theatres, hotels, city and country clubs, golf facilities, cruise ships and conference facilities.",
+    "Every space in hospitality interiors is now designed with a different strategy to accommodate the needs of every guest- from those who decide to stay in their rooms for those who view hotels as a new place for business, networking, socializing and relaxation.",
+    "Our work defines the guest experience through visual storytelling and attention to every detail. Our design approach is built on a deep understanding of nearly every hospitality brand and a passion for creating environments embedded in local culture. Our interior design creates brand loyalty and added value for owners and operators.",
+    "No matter the project-new construction, renovation or adaptive reuse-we focus on creating experiences that exceed guests' expectations. From the first sight of the hotel upon arrival through the journey to the most intimate of spaces, no detail is too small when shaping the memories that will be shared with friends and recalled when planning a return trip."
+   ],
+   "list": [],
+   "images": [
+    "m054",
+    "m055",
+    "m056",
+    "m057",
+    "m058"
+   ]
+  }
+ ],
+ "gallery": {
+  "groups": [
+   {
+    "title": "Our Projects",
+    "images": [
+     "m010",
+     "m011",
+     "m012",
+     "m013",
+     "m014",
+     "m015"
+    ]
+   }
+  ]
+ },
+ "contact": {
+  "heading": "Get A Quote",
+  "intro": "HAVE QUESTION OR WOULD LIKE MORE INFORMATION ON OUR WORKS ?"
+ },
+ "labels": {
+  "about": "About Company",
+  "services": "Services",
+  "gallery": "Our Projects",
+  "contact": "Get A Quote"
+ },
+ "footer": {
+  "about": "We are an Interior Designer, Who believe in excellence, quality and honesty, yes we design beautiful home interiors.",
+  "services": [
+   "Architectural Services",
+   "Turnkey Projects",
+   "Hospitality Interiors",
+   "Residential Interiors",
+   "Corporate Interiors",
+   "Commercial Interiors"
+  ]
+ },
+ "images": [
+  {
+   "id": "m003",
+   "src": "/media/m003.webp",
+   "w": 370,
+   "h": 250,
+   "alt": "Interior by ISHERA GROUPS, photo 1"
+  },
+  {
+   "id": "m005",
+   "src": "/media/m005.webp",
+   "w": 370,
+   "h": 250,
+   "alt": "Interior by ISHERA GROUPS, photo 2"
+  },
+  {
+   "id": "m006",
+   "src": "/media/m006.webp",
+   "w": 370,
+   "h": 250,
+   "alt": "Interior by ISHERA GROUPS, photo 3"
+  },
+  {
+   "id": "m007",
+   "src": "/media/m007.webp",
+   "w": 370,
+   "h": 250,
+   "alt": "Interior by ISHERA GROUPS, photo 4"
+  },
+  {
+   "id": "m008",
+   "src": "/media/m008.webp",
+   "w": 370,
+   "h": 250,
+   "alt": "Interior by ISHERA GROUPS, photo 5"
+  },
+  {
+   "id": "m009",
+   "src": "/media/m009.webp",
+   "w": 370,
+   "h": 250,
+   "alt": "Interior by ISHERA GROUPS, photo 6"
+  },
+  {
+   "id": "m010",
+   "src": "/media/m010.webp",
+   "w": 405,
+   "h": 330,
+   "alt": "Our Projects by ISHERA GROUPS, photo 1"
+  },
+  {
+   "id": "m011",
+   "src": "/media/m011.webp",
+   "w": 405,
+   "h": 330,
+   "alt": "Our Projects by ISHERA GROUPS, photo 2"
+  },
+  {
+   "id": "m012",
+   "src": "/media/m012.webp",
+   "w": 405,
+   "h": 330,
+   "alt": "Our Projects by ISHERA GROUPS, photo 3"
+  },
+  {
+   "id": "m013",
+   "src": "/media/m013.webp",
+   "w": 405,
+   "h": 330,
+   "alt": "Our Projects by ISHERA GROUPS, photo 4"
+  },
+  {
+   "id": "m014",
+   "src": "/media/m014.webp",
+   "w": 405,
+   "h": 330,
+   "alt": "Our Projects by ISHERA GROUPS, photo 5"
+  },
+  {
+   "id": "m015",
+   "src": "/media/m015.webp",
+   "w": 405,
+   "h": 330,
+   "alt": "Our Projects by ISHERA GROUPS, photo 6"
+  },
+  {
+   "id": "m017",
+   "src": "/media/m017.webp",
+   "w": 410,
+   "h": 570,
+   "alt": "Interior by ISHERA GROUPS, photo 13"
+  },
+  {
+   "id": "m028",
+   "src": "/media/m028.webp",
+   "w": 770,
+   "h": 435,
+   "alt": "Residential Interiors by ISHERA GROUPS, photo 1"
+  },
+  {
+   "id": "m029",
+   "src": "/media/m029.webp",
+   "w": 770,
+   "h": 435,
+   "alt": "Residential Interiors by ISHERA GROUPS, photo 2"
+  },
+  {
+   "id": "m030",
+   "src": "/media/m030.webp",
+   "w": 770,
+   "h": 435,
+   "alt": "Residential Interiors by ISHERA GROUPS, photo 3"
+  },
+  {
+   "id": "m031",
+   "src": "/media/m031.webp",
+   "w": 770,
+   "h": 435,
+   "alt": "Residential Interiors by ISHERA GROUPS, photo 4"
+  },
+  {
+   "id": "m032",
+   "src": "/media/m032.webp",
+   "w": 770,
+   "h": 435,
+   "alt": "Residential Interiors by ISHERA GROUPS, photo 5"
+  },
+  {
+   "id": "m034",
+   "src": "/media/m034.webp",
+   "w": 770,
+   "h": 435,
+   "alt": "Corporate Interiors by ISHERA GROUPS, photo 1"
+  },
+  {
+   "id": "m035",
+   "src": "/media/m035.webp",
+   "w": 770,
+   "h": 435,
+   "alt": "Corporate Interiors by ISHERA GROUPS, photo 2"
+  },
+  {
+   "id": "m036",
+   "src": "/media/m036.webp",
+   "w": 770,
+   "h": 435,
+   "alt": "Corporate Interiors by ISHERA GROUPS, photo 3"
+  },
+  {
+   "id": "m037",
+   "src": "/media/m037.webp",
+   "w": 770,
+   "h": 435,
+   "alt": "Corporate Interiors by ISHERA GROUPS, photo 4"
+  },
+  {
+   "id": "m038",
+   "src": "/media/m038.webp",
+   "w": 770,
+   "h": 435,
+   "alt": "Corporate Interiors by ISHERA GROUPS, photo 5"
+  },
+  {
+   "id": "m040",
+   "src": "/media/m040.webp",
+   "w": 770,
+   "h": 435,
+   "alt": "Commercial Interiors by ISHERA GROUPS, photo 1"
+  },
+  {
+   "id": "m041",
+   "src": "/media/m041.webp",
+   "w": 770,
+   "h": 435,
+   "alt": "Commercial Interiors by ISHERA GROUPS, photo 2"
+  },
+  {
+   "id": "m042",
+   "src": "/media/m042.webp",
+   "w": 770,
+   "h": 435,
+   "alt": "Commercial Interiors by ISHERA GROUPS, photo 3"
+  },
+  {
+   "id": "m043",
+   "src": "/media/m043.webp",
+   "w": 770,
+   "h": 435,
+   "alt": "Commercial Interiors by ISHERA GROUPS, photo 4"
+  },
+  {
+   "id": "m044",
+   "src": "/media/m044.webp",
+   "w": 770,
+   "h": 435,
+   "alt": "Commercial Interiors by ISHERA GROUPS, photo 5"
+  },
+  {
+   "id": "m046",
+   "src": "/media/m046.webp",
+   "w": 770,
+   "h": 435,
+   "alt": "Architectural Services by ISHERA GROUPS, photo 1"
+  },
+  {
+   "id": "m047",
+   "src": "/media/m047.webp",
+   "w": 770,
+   "h": 435,
+   "alt": "Architectural Services by ISHERA GROUPS, photo 2"
+  },
+  {
+   "id": "m048",
+   "src": "/media/m048.webp",
+   "w": 770,
+   "h": 435,
+   "alt": "Architectural Services by ISHERA GROUPS, photo 3"
+  },
+  {
+   "id": "m049",
+   "src": "/media/m049.webp",
+   "w": 770,
+   "h": 435,
+   "alt": "Architectural Services by ISHERA GROUPS, photo 4"
+  },
+  {
+   "id": "m050",
+   "src": "/media/m050.webp",
+   "w": 770,
+   "h": 435,
+   "alt": "Architectural Services by ISHERA GROUPS, photo 5"
+  },
+  {
+   "id": "m052",
+   "src": "/media/m052.webp",
+   "w": 770,
+   "h": 435,
+   "alt": "Turnkey Projects by ISHERA GROUPS, photo 1"
+  },
+  {
+   "id": "m054",
+   "src": "/media/m054.webp",
+   "w": 770,
+   "h": 435,
+   "alt": "Hospitality Interiors by ISHERA GROUPS, photo 1"
+  },
+  {
+   "id": "m055",
+   "src": "/media/m055.webp",
+   "w": 770,
+   "h": 435,
+   "alt": "Hospitality Interiors by ISHERA GROUPS, photo 2"
+  },
+  {
+   "id": "m056",
+   "src": "/media/m056.webp",
+   "w": 770,
+   "h": 435,
+   "alt": "Hospitality Interiors by ISHERA GROUPS, photo 3"
+  },
+  {
+   "id": "m057",
+   "src": "/media/m057.webp",
+   "w": 770,
+   "h": 435,
+   "alt": "Hospitality Interiors by ISHERA GROUPS, photo 4"
+  },
+  {
+   "id": "m058",
+   "src": "/media/m058.webp",
+   "w": 770,
+   "h": 435,
+   "alt": "Hospitality Interiors by ISHERA GROUPS, photo 5"
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "from": "/",
+   "label": "Home",
+   "kind": "home"
+  },
+  {
+   "path": "/about-company",
+   "from": "/about-company",
+   "label": "About Company",
+   "kind": "about",
+   "more": "about-company-more"
+  },
+  {
+   "path": "/why-ishera",
+   "from": "/why-ishera",
+   "label": "Why ISHERA",
+   "kind": "faq",
+   "ref": "why-ishera"
+  },
+  {
+   "path": "/residential-interiors",
+   "from": "/residential-interiors",
+   "label": "Residential Interiors",
+   "kind": "service",
+   "ref": "residential-interiors",
+   "more": "residential-interiors-more"
+  },
+  {
+   "path": "/corporate-interiors",
+   "from": "/corporate-interiors",
+   "label": "Corporate Interiors",
+   "kind": "service",
+   "ref": "corporate-interiors",
+   "more": "corporate-interiors-more"
+  },
+  {
+   "path": "/commercial-interiors",
+   "from": "/commercial-interiors",
+   "label": "Commercial Interiors",
+   "kind": "service",
+   "ref": "commercial-interiors",
+   "more": "commercial-interiors-more"
+  },
+  {
+   "path": "/architectural-services",
+   "from": "/architectural-services",
+   "label": "Architectural Services",
+   "kind": "service",
+   "ref": "architectural-services",
+   "more": "architectural-services-more"
+  },
+  {
+   "path": "/turnkey-projects",
+   "from": "/turnkey-projects",
+   "label": "Turnkey Projects",
+   "kind": "service",
+   "ref": "turnkey-projects",
+   "more": "turnkey-projects-more"
+  },
+  {
+   "path": "/hospitality-interiors",
+   "from": "/hospitality-interiors",
+   "label": "Hospitality Interiors",
+   "kind": "service",
+   "ref": "hospitality-interiors",
+   "more": "hospitality-interiors-more"
+  },
+  {
+   "path": "/our-projects",
+   "from": "/our-projects",
+   "label": "Our Projects",
+   "kind": "gallery",
+   "more": "our-projects-more"
+  },
+  {
+   "path": "/get-a-quote",
+   "from": "/get-a-quote",
+   "label": "Get A Quote",
+   "kind": "contact",
+   "more": "get-a-quote-more"
+  }
+ ],
+ "menu": [
+  {
+   "label": "Home",
+   "path": "/",
+   "children": []
+  },
+  {
+   "label": "About Us",
+   "path": null,
+   "children": [
+    {
+     "label": "About Company",
+     "path": "/about-company"
+    },
+    {
+     "label": "Why ISHERA",
+     "path": "/why-ishera"
+    }
+   ]
+  },
+  {
+   "label": "Services",
+   "path": null,
+   "children": [
+    {
+     "label": "Residential Interiors",
+     "path": "/residential-interiors"
+    },
+    {
+     "label": "Corporate Interiors",
+     "path": "/corporate-interiors"
+    },
+    {
+     "label": "Commercial Interiors",
+     "path": "/commercial-interiors"
+    },
+    {
+     "label": "Architectural Services",
+     "path": "/architectural-services"
+    },
+    {
+     "label": "Turnkey Projects",
+     "path": "/turnkey-projects"
+    },
+    {
+     "label": "Hospitality Interiors",
+     "path": "/hospitality-interiors"
+    }
+   ]
+  },
+  {
+   "label": "Our Projects",
+   "path": "/our-projects",
+   "children": []
+  },
+  {
+   "label": "Get A Quote",
+   "path": "/get-a-quote",
+   "children": []
+  }
+ ],
+ "extraPages": [
+  {
+   "id": "about-company-more",
+   "title": "About Company",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [
+      "Home",
+      "We deploy expert's craftsman who ensure the high quality of the project.",
+      "We adopt the best-in-industry practices to provide commitment and integrity in what we deliver.",
+      "We also, involve our clients at every step of the process to ensure the transparency in the system."
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "why-ishera",
+   "title": "Why ISHERA",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [
+      "Home"
+     ],
+     "images": []
+    }
+   ],
+   "faq": [
+    {
+     "q": "What is the difference between an interior decorator and an interior designer ?",
+     "a": [
+      "A best interior designer should have knowledge of interior architecture principals, drafting skills and more. Interior decorators typically focus on the decorative elements of a space, such as: paint color, furniture etc. Interior designers do this, and many more."
+     ]
+    },
+    {
+     "q": "Why should we go with ISHERA INTERIORS & ARCHITECT to design our space ?",
+     "a": [
+      "ISHERA INTERIORS & ARCHITECT has redefined interior design through an end-to-end space interiors service that's powered by cutting-edge technology. Reliable warranties and professional installation and furnishing your dream space personal and easy."
+     ]
+    },
+    {
+     "q": "What is the starting point for an interior design project?",
+     "a": [
+      "Begin with a space plan. Consider how the room will be used and what will be happening in the room. Secondly, evaluate the overall color scheme. Is it a warm or a cool color palette? Next work with larger items to the smaller ones."
+     ]
+    },
+    {
+     "q": "How can the designer help me in procurement of the materials ?",
+     "a": [
+      "Designer has enough experience and expertise to help you in procurement of materials at reasonable prices. ISHERA has a procurement team that works closely with the designers to help cost-effective procurement of any material."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "residential-interiors-more",
+   "title": "Residential Interiors",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [
+      "Home",
+      "Residential Interiors Residential Interiors",
+      "Corporate Interiors Corporate Interiors",
+      "Commercial Interiors Commercial Interiors",
+      "Architectural Services Architectural Services",
+      "Turnkey Projects Turnkey Projects",
+      "Hospitality Interiors Hospitality Interiors"
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "corporate-interiors-more",
+   "title": "Corporate Interiors",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [
+      "Home"
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "commercial-interiors-more",
+   "title": "Commercial Interiors",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [
+      "Home"
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "architectural-services-more",
+   "title": "Architectural Services",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [
+      "Home"
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "turnkey-projects-more",
+   "title": "Turnkey Projects",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [
+      "Home"
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "hospitality-interiors-more",
+   "title": "Hospitality Interiors",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [
+      "Home"
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "our-projects-more",
+   "title": "Our Projects",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [
+      "Home",
+      "ALL PROJECTS 3",
+      "RESIDENTIAL 1",
+      "CORPORATE 0",
+      "COMMERCIAL 2"
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "get-a-quote-more",
+   "title": "Get A Quote",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [
+      "Home"
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  }
+ ]
+}

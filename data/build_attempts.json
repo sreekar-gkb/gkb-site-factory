@@ -47,5 +47,17 @@
   "passed": 0,
   "last": "2026-12-05",
   "lastOutcome": "verification failed"
+ },
+ "165-sri-aaradhya-interiors": {
+  "failed": 1,
+  "passed": 0,
+  "last": "2026-12-06",
+  "lastOutcome": "Harvest their website (slow, polite) failed (exit 2)"
+ },
+ "075-ishera-groups": {
+  "failed": 1,
+  "passed": 0,
+  "last": "2026-12-06",
+  "lastOutcome": "verification failed"
  }
 }
