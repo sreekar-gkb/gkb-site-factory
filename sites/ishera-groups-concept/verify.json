@@ -1,18 +1,18 @@
 {
  "passed": false,
- "at": "2026-12-06T08:38:49.998Z",
+ "at": "2026-12-06T14:26:18.978Z",
  "lighthouse": {
   "perf": 93,
   "a11y": 100,
   "bp": 96,
-  "lcp_s": 2.8,
+  "lcp_s": 2.9,
   "cls": 0,
   "tbt_ms": 0,
   "weight_kb": 410,
   "runs": [
    93,
    93,
-   93
+   94
   ]
  },
  "results": [
@@ -84,7 +84,7 @@
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 2.41 s, 364 KB loaded before scrolling (64 KB JS)"
+   "details": "LCP 2.32 s, 364 KB loaded before scrolling (64 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
@@ -99,7 +99,7 @@
   {
    "check": "photos shown well: not stretched, not cropped away, not repeated, no overlapping sections",
    "pass": false,
-   "details": "desktop /: stretched or blurry: hero: m030.webp 770px shown 1689px wide, projects: m015.webp 405px shown 1049px wide"
+   "details": "desktop /: stretched or blurry: hero: m030.webp 770px shown 1687px wide, projects: m015.webp 405px shown 1049px wide"
   },
   {
    "check": "contact map pins the business (phone and desktop)",
@@ -139,12 +139,12 @@
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "314 frames, 95th percentile 16.7 ms, 0 over 50 ms"
+   "details": "313 frames, 95th percentile 16.7 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":93,\"a11y\":100,\"bp\":96,\"lcp_s\":2.8,\"cls\":0,\"tbt_ms\":0,\"weight_kb\":410,\"runs\":[93,93,93]}"
+   "details": "{\"perf\":93,\"a11y\":100,\"bp\":96,\"lcp_s\":2.9,\"cls\":0,\"tbt_ms\":0,\"weight_kb\":410,\"runs\":[93,93,94]}"
   }
  ]
 }
