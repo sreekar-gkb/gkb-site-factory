@@ -21,7 +21,11 @@ export function photoPool(skip: string[] = []) {
     ...(site.gallery?.groups.flatMap(g => g.images) || []), ...(site.servicePages?.flatMap(p => p.images) || []), ...site.services.items.map(s => s.image)];
   const out: string[] = [];
   for (const id of order) if (id && !logos.has(id) && !skip.includes(id) && !out.includes(id)) out.push(id);
-  return out;
+  // Sections that borrow a photo from this pool (highlights, reviews, CTA, hero side photos) show it large: photos
+  // sharp enough for that come first, each group in the order above (ISHERA, 7 Dec 2026: a 405 px project photo,
+  // first in the list, was blown up to 676 px in the highlights).
+  const w = new Map(site.images.map(i => [i.id, i.w || 0]));
+  return [...out.filter(id => (w.get(id) ?? 0) >= 700), ...out.filter(id => (w.get(id) ?? 0) < 700)];
 }
 
 /** How much content a slot has, the measure catalog.json "min" is compared with. */

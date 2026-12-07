@@ -60,7 +60,9 @@ export function uniquePhotos(dist, site) {
       // A swap: their photo not on this page yet, not a logo, closest in shape, and not much smaller.
       const r = x.i.w / x.i.h;
       const pick = site.images.filter(c => work.has(c.id) && !onPage.has(c.id) && !logos.has(c.id) && c.w >= Math.min(x.i.w, 700) * 0.8)
-        .sort((a, b) => Math.abs(Math.log(a.w / a.h / r)) - Math.abs(Math.log(b.w / b.h / r)))[0];
+        // At least as wide as the photo it replaces first (a smaller one would be stretched where this one fitted:
+        // ISHERA, 7 Dec 2026, a 370 px photo in a 676 px frame), then the closest in shape.
+        .sort((a, b) => (a.w < x.i.w) - (b.w < x.i.w) || Math.abs(Math.log(a.w / a.h / r)) - Math.abs(Math.log(b.w / b.h / r)))[0];
       const link = [...ctx].reverse().find(a => a.name === 'a' && /\sdata-lightbox\b/.test(a.text));
       const inGallery = ctx.some(a => /\sdata-filter-item=/.test(a.text));
       if (pick && !inGallery && Math.abs(Math.log(pick.w / pick.h / r)) < 0.5) {

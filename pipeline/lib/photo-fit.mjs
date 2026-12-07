@@ -49,25 +49,28 @@ function replaceIn(node, from, to) {
   return n;
 }
 
-/** Replace the first `from` with `to` in `node`, skipping the objects in `skip`. True when one was replaced. */
-function replaceFirst(node, from, to, skip) {
-  if (!node || typeof node !== 'object' || skip.has(node)) return false;
-  for (const k of Object.keys(node)) {
-    if (node[k] === from) { node[k] = to; return true; }
-    if (replaceFirst(node[k], from, to, skip)) return true;
-  }
-  return false;
+/** The first photo list (an array) in `node` holding `id`, skipping the objects in `skip`. */
+function listWith(node, id, skip) {
+  if (!node || typeof node !== 'object' || skip.has(node)) return null;
+  if (Array.isArray(node) && node.includes(id)) return node;
+  for (const k of Object.keys(node)) { const l = listWith(node[k], id, skip); if (l) return l; }
+  return null;
 }
 
 /**
  * Every photo of theirs must still appear somewhere ("all photos appear" check): a photo swapped out of a section
- * that is now shown nowhere takes the place its replacement had (they trade places). ISHERA, run 47: m009 left the
- * services for m028 and, shown nowhere, failed the check on every later round.
+ * that is now shown nowhere joins the end of the photo list its replacement came from (a gallery tile, shown small).
+ * ISHERA, run 47: m009 left the services for m028 and, shown nowhere, failed the check on every later round. Not in
+ * the replacement's own place: that is often a page's first photo, its banner, where the small photo would be
+ * stretched again.
  */
 function keepShown(site, out, inn, skip) {
   if (usedIds(site).has(out)) return '';
   const top = Object.fromEntries(Object.entries(site).filter(([k]) => k !== 'images'));
-  return replaceFirst(top, inn, out, skip) ? `; ${out} takes ${inn}'s old place` : '';
+  const list = listWith(top, inn, skip);
+  if (!list) return '';
+  list.push(out);
+  return `; ${out} joins the end of ${inn}'s photo list`;
 }
 
 /** Before a build: banners and large project tiles get photos large enough for them. */
