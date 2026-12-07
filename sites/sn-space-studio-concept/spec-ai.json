@@ -1,6 +1,6 @@
 {
  "brandTheme": {
-  "fonts": "not found: a catalog pair is used",
+  "fonts": "Josefin Sans (theirs: {\"heading\":\"\",\"body\":\"\\\"Josefin Sans\\\", sans-serif\"})",
   "mode": "light",
   "ground": "(model)",
   "measured": {
@@ -19,99 +19,96 @@
  ],
  "round1": {
   "choice": {
-   "accent": "#ef8221",
-   "ground": "navy",
-   "fontPair": "marcellus-jost",
-   "motion": "editorial",
+   "accent": "#c66b1a",
+   "ground": "teal",
+   "fontPair": "own-josefin-sans",
+   "motion": "drift",
    "radius": "sharp",
    "mode": "light",
    "rhythm": "ground-first",
-   "shape": "rect",
-   "cards": "solid",
-   "buttons": "square",
-   "heads": "normal",
-   "eyebrow": "line",
+   "shape": "angled",
+   "cards": "glass",
+   "buttons": "pill",
+   "heads": "caps",
+   "eyebrow": "dot",
    "texture": "none",
    "recipe": {
     "hero": "editorial",
-    "about": "panel",
-    "services": "bento",
-    "highlights": "statement",
-    "projects": "feature",
+    "about": "quote",
+    "services": "cards",
+    "highlights": "icons",
+    "projects": "mosaic",
     "stats": "band",
-    "process": "zigzag",
-    "reviews": "spotlight",
-    "logos": "band",
+    "process": "cards",
+    "reviews": "carousel",
+    "logos": "cards",
     "cta": "card",
     "pageHero": "framed",
     "footer": "panel"
    },
    "params": {
     "hero": {
-     "align": "start"
+     "align": "center"
     },
     "about": {
      "flip": "no",
-     "ratio": "wide",
+     "ratio": "tall",
      "orn": "line",
-     "plane": "layered"
-    },
-    "services": {
-     "orn": "line",
-     "align": "start",
-     "plane": "flat"
-    },
-    "highlights": {
-     "orn": "none",
-     "align": "center",
-     "plane": "flat"
-    },
-    "projects": {
-     "flip": "no",
-     "ratio": "wide",
-     "orn": "line",
-     "plane": "flat"
-    },
-    "stats": {
      "align": "start"
     },
+    "services": {
+     "orn": "none",
+     "align": "center",
+     "plane": "layered"
+    },
+    "highlights": {
+     "orn": "none"
+    },
+    "projects": {
+     "orn": "grid",
+     "align": "center",
+     "plane": "layered"
+    },
+    "stats": {
+     "align": "center"
+    },
     "process": {
-     "flip": "no",
      "orn": "line",
+     "align": "start",
      "plane": "flat"
     },
     "reviews": {
-     "orn": "line",
-     "align": "start"
+     "orn": "none",
+     "plane": "flat"
     },
     "logos": {
-     "flip": "no",
      "orn": "none",
-     "align": "start"
+     "align": "center",
+     "plane": "layered"
     },
     "cta": {
      "flip": "no",
-     "orn": "line",
-     "align": "start",
+     "orn": "none",
+     "align": "center",
      "plane": "layered"
     },
     "pageHero": {
      "flip": "no",
-     "orn": "line",
+     "orn": "none",
      "plane": "flat"
     },
     "footer": {
-     "orn": "line",
-     "align": "start",
-     "plane": "flat"
+     "orn": "none",
+     "align": "center",
+     "plane": "layered"
     },
     "motion": {
-     "reveal": "fade",
+     "reveal": "rise",
      "pace": "even"
     }
    },
-   "why": "A clean, architectural light-mode design with sharp edges and a confident navy ground, using the brand's orange accent to highlight their practical, high-quality renovation services.",
-   "model": "qwen/qwen3.8-27b"
+   "why": "A light, navy‑teal palette with premium glass cards and pill buttons gives SN Space Studio a modern, upscale feel that highlights their design expertise while staying true to their brand colours.",
+   "model": "openai/gpt-oss-120b"
   },
   "problems": []
  },
@@ -119,68 +116,59 @@
   "hero": {
    "variant": "editorial",
    "params": {
-    "align": "start"
+    "align": "center"
    },
    "why": "model"
   },
   "about": {
-   "variant": "panel",
+   "variant": "quote",
    "params": {
     "flip": "no",
-    "ratio": "wide",
+    "ratio": "tall",
     "orn": "line",
-    "plane": "layered"
+    "align": "start"
    },
    "why": "model"
   },
   "services": {
-   "variant": "bento",
+   "variant": "cards",
    "params": {
-    "orn": "line",
-    "align": "start",
-    "plane": "flat"
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
    },
    "why": "model"
   },
   "highlights": {
-   "variant": "statement",
+   "variant": "icons",
    "shown": false
   },
   "projects": {
-   "variant": "feature",
-   "params": {
-    "flip": "no",
-    "ratio": "wide",
-    "orn": "line",
-    "plane": "flat"
-   },
-   "why": "model"
+   "variant": "mosaic",
+   "shown": false
   },
   "stats": {
    "variant": "band",
-   "params": {
-    "align": "start"
-   },
-   "why": "split is used by rainbow-home-renovation-concept"
+   "shown": false
   },
   "process": {
-   "variant": "zigzag",
+   "variant": "cards",
    "shown": false
   },
   "reviews": {
-   "variant": "spotlight",
+   "variant": "carousel",
    "shown": false
   },
   "logos": {
-   "variant": "band",
+   "variant": "cards",
    "shown": false
   },
   "cta": {
    "variant": "card",
    "params": {
     "flip": "no",
-    "orn": "line",
-    "align": "start",
+    "orn": "none",
+    "align": "center",
     "plane": "layered"
    },
    "why": "model"
@@ -189,7 +177,7 @@
    "variant": "framed",
    "params": {
     "flip": "no",
-    "orn": "line",
+    "orn": "none",
     "plane": "flat"
    },
    "why": "model"
@@ -197,19 +185,19 @@
   "footer": {
    "variant": "panel",
    "params": {
-    "orn": "line",
-    "align": "start",
-    "plane": "flat"
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
    },
-   "why": "stacked is used by green-oak-interio-concept"
+   "why": "model"
   },
   "motion": {
-   "variant": "editorial",
+   "variant": "drift",
    "params": {
-    "reveal": "fade",
+    "reveal": "rise",
     "pace": "even"
    },
-   "why": "model variant, parameters changed"
+   "why": "model"
   }
  },
  "capacity": {
@@ -243,17 +231,17 @@
   },
   "projects": {
    "variants": 8,
-   "unusedVariants": 3,
+   "unusedVariants": 4,
    "layouts": 352,
-   "usedLayouts": 5,
-   "unusedLayouts": 347
+   "usedLayouts": 4,
+   "unusedLayouts": 348
   },
   "stats": {
    "variants": 6,
-   "unusedVariants": 2,
+   "unusedVariants": 3,
    "layouts": 114,
-   "usedLayouts": 5,
-   "unusedLayouts": 109
+   "usedLayouts": 4,
+   "unusedLayouts": 110
   },
   "process": {
    "variants": 6,
@@ -307,126 +295,124 @@
  },
  "spec": {
   "palette": {
-   "bg": "#0c101a",
-   "surface": "#111827",
-   "raised": "#182035",
-   "ink": "#e9ebf2",
-   "muted": "#a1a6af",
-   "accent": "#ef8221",
-   "accentInk": "#0c101a",
-   "accentText": "#ef8221",
+   "bg": "#0d1819",
+   "surface": "#142324",
+   "raised": "#1b3032",
+   "ink": "#e9f1f2",
+   "muted": "#a1aeaf",
+   "accent": "#c66b1a",
+   "accentInk": "#0d1819",
+   "accentText": "#e17a1e",
    "paper": "#f8f3f0",
-   "paperInk": "#101623",
-   "paperMuted": "#60646d",
-   "paperAccent": "#9a4f0b"
+   "paperInk": "#122021",
+   "paperMuted": "#5c6567",
+   "paperAccent": "#985314"
   },
   "fonts": {
-   "display": "Marcellus",
-   "body": "Jost",
-   "css": "https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@400;600&display=swap",
-   "weight": 400
+   "display": "Josefin Sans",
+   "body": "Josefin Sans",
+   "css": "https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600&display=swap",
+   "weight": 600
   },
-  "motion": "editorial",
+  "motion": "drift",
   "radius": "sharp",
-  "home": "practice",
+  "home": "showcase",
   "pageImages": {
-   "about": "m453",
-   "products": "m012",
-   "services": "m201",
-   "process": "m271",
-   "careers": "m272",
-   "gallery": "m090",
-   "clients": "m157",
-   "team": "m158",
-   "news": "m171",
-   "blog": "m174",
-   "contact": "m176"
+   "about": "m011",
+   "products": "m021",
+   "services": "m031",
+   "process": "m042",
+   "careers": "m046",
+   "gallery": "m051",
+   "clients": "m061",
+   "team": "m072",
+   "news": "m452",
+   "blog": "m453",
+   "contact": "m157"
   },
-  "fontPair": "marcellus-jost",
-  "ground": "navy",
-  "brandAccent": "#ef8221",
+  "fontPair": "own-josefin-sans",
+  "ground": "teal",
+  "brandAccent": "#c66b1a",
   "mode": "light",
   "rhythm": "ground-first",
-  "shape": "rect",
-  "cards": "solid",
-  "buttons": "square",
-  "heads": "normal",
-  "eyebrow": "line",
+  "shape": "angled",
+  "cards": "glass",
+  "buttons": "pill",
+  "heads": "caps",
+  "eyebrow": "dot",
   "texture": "none",
   "recipe": {
    "hero": "editorial",
-   "about": "panel",
-   "services": "bento",
-   "highlights": "statement",
-   "projects": "feature",
+   "about": "quote",
+   "services": "cards",
+   "highlights": "icons",
+   "projects": "mosaic",
    "stats": "band",
-   "process": "zigzag",
-   "reviews": "spotlight",
-   "logos": "band",
+   "process": "cards",
+   "reviews": "carousel",
+   "logos": "cards",
    "cta": "card",
    "pageHero": "framed",
    "footer": "panel"
   },
   "params": {
    "hero": {
-    "align": "start"
+    "align": "center"
    },
    "about": {
     "flip": "no",
-    "ratio": "wide",
+    "ratio": "tall",
     "orn": "line",
-    "plane": "layered"
-   },
-   "services": {
-    "orn": "line",
-    "align": "start",
-    "plane": "flat"
-   },
-   "highlights": {
-    "orn": "none",
-    "align": "center"
-   },
-   "projects": {
-    "flip": "no",
-    "ratio": "wide",
-    "orn": "line",
-    "plane": "flat"
-   },
-   "stats": {
     "align": "start"
    },
+   "services": {
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   },
+   "highlights": {
+    "orn": "none"
+   },
+   "projects": {
+    "orn": "grid",
+    "align": "center",
+    "plane": "layered"
+   },
+   "stats": {
+    "align": "center"
+   },
    "process": {
-    "flip": "no",
     "orn": "line",
+    "align": "start",
     "plane": "flat"
    },
    "reviews": {
-    "orn": "line",
-    "align": "start"
+    "orn": "none",
+    "plane": "flat"
    },
    "logos": {
-    "flip": "no",
     "orn": "none",
-    "align": "start"
+    "align": "center",
+    "plane": "layered"
    },
    "cta": {
     "flip": "no",
-    "orn": "line",
-    "align": "start",
+    "orn": "none",
+    "align": "center",
     "plane": "layered"
    },
    "pageHero": {
     "flip": "no",
-    "orn": "line",
+    "orn": "none",
     "plane": "flat"
    },
    "footer": {
-    "orn": "line",
-    "align": "start",
-    "plane": "flat"
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
    },
    "motion": {
-    "reveal": "fade",
+    "reveal": "rise",
     "pace": "even"
    }
   },
@@ -434,42 +420,29 @@
    "hero": {
     "variant": "editorial",
     "params": {
-     "align": "start"
+     "align": "center"
     }
    },
    "about": {
-    "variant": "panel",
+    "variant": "quote",
     "params": {
      "flip": "no",
-     "ratio": "wide",
+     "ratio": "tall",
      "orn": "line",
-     "plane": "layered"
-    }
-   },
-   "services": {
-    "variant": "bento",
-    "params": {
-     "orn": "line",
-     "align": "start",
-     "plane": "flat"
-    }
-   },
-   "highlights": null,
-   "projects": {
-    "variant": "feature",
-    "params": {
-     "flip": "no",
-     "ratio": "wide",
-     "orn": "line",
-     "plane": "flat"
-    }
-   },
-   "stats": {
-    "variant": "band",
-    "params": {
      "align": "start"
     }
    },
+   "services": {
+    "variant": "cards",
+    "params": {
+     "orn": "none",
+     "align": "center",
+     "plane": "layered"
+    }
+   },
+   "highlights": null,
+   "projects": null,
+   "stats": null,
    "process": null,
    "reviews": null,
    "logos": null,
@@ -477,8 +450,8 @@
     "variant": "card",
     "params": {
      "flip": "no",
-     "orn": "line",
-     "align": "start",
+     "orn": "none",
+     "align": "center",
      "plane": "layered"
     }
    },
@@ -486,72 +459,72 @@
     "variant": "framed",
     "params": {
      "flip": "no",
-     "orn": "line",
+     "orn": "none",
      "plane": "flat"
     }
    },
    "footer": {
     "variant": "panel",
     "params": {
-     "orn": "line",
-     "align": "start",
-     "plane": "flat"
+     "orn": "none",
+     "align": "center",
+     "plane": "layered"
     }
    },
    "motion": {
-    "variant": "editorial",
+    "variant": "drift",
     "params": {
-     "reveal": "fade",
+     "reveal": "rise",
      "pace": "even"
     }
    }
   },
-  "note": "A clean, architectural light-mode design with sharp edges and a confident navy ground, using the brand's orange accent to highlight their practical, high-quality renovation services. (chosen by qwen/qwen3.8-27b; brand colours #184878, #486078, #304878, #ef8221, #25d366)"
+  "note": "A light, navy‑teal palette with premium glass cards and pill buttons gives SN Space Studio a modern, upscale feel that highlights their design expertise while staying true to their brand colours. (chosen by openai/gpt-oss-120b; brand colours #184878, #486078, #304878, #ef8221, #25d366)"
  },
  "contrast": [
   {
    "pair": "ink on bg",
-   "ratio": 15.96
+   "ratio": 15.78
   },
   {
    "pair": "muted on bg",
-   "ratio": 7.78
+   "ratio": 7.91
   },
   {
    "pair": "muted on surface",
-   "ratio": 7.26
+   "ratio": 7.09
   },
   {
    "pair": "accentText on bg",
-   "ratio": 7.14
+   "ratio": 6.03
   },
   {
    "pair": "accentText on surface",
-   "ratio": 6.66
+   "ratio": 5.41
   },
   {
    "pair": "accentInk on accent",
-   "ratio": 7.14
+   "ratio": 4.75
   },
   {
    "pair": "paperInk on paper",
-   "ratio": 16.42
+   "ratio": 15.2
   },
   {
    "pair": "paperMuted on paper",
-   "ratio": 5.39
+   "ratio": 5.43
   },
   {
    "pair": "paperAccent on paper",
-   "ratio": 5.45
+   "ratio": 5.32
   },
   {
    "pair": "paperMuted on paperSurface",
-   "ratio": 4.7
+   "ratio": 4.73
   },
   {
    "pair": "paperAccent on paperSurface",
-   "ratio": 4.75
+   "ratio": 4.64
   }
  ]
 }

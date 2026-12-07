@@ -1,18 +1,18 @@
 {
- "passed": true,
- "at": "2026-12-07T08:01:59.747Z",
+ "passed": false,
+ "at": "2026-12-07T12:34:15.453Z",
  "lighthouse": {
-  "perf": 94,
+  "perf": 95,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 2.7,
-  "cls": 0.023,
-  "tbt_ms": 5,
-  "weight_kb": 335,
+  "lcp_s": 2.6,
+  "cls": 0,
+  "tbt_ms": 0,
+  "weight_kb": 307,
   "runs": [
-   94,
-   94,
-   94
+   95,
+   95,
+   95
   ]
  },
  "results": [
@@ -32,7 +32,7 @@
    "details": "missing 0 ; broken 0 "
   },
   {
-   "check": "all 103 text blocks and contact facts present",
+   "check": "all 90 text blocks and contact facts present",
    "pass": true,
    "details": ""
   },
@@ -68,8 +68,8 @@
   },
   {
    "check": "demo chat assistant opens and answers from site facts",
-   "pass": true,
-   "details": "ok"
+   "pass": false,
+   "details": "phone: \"You can call +91 73308 55560, WhatsApp 917288972777, email snspacestudio@gmail.c\" | service: \"Our dedication to craftsmanship and attention to detail sets us apart, ensuring \" | price: \"SN Space Studio does not publish prices on its website; every project is quoted \""
   },
   {
    "check": "page transition (nav click) works",
@@ -84,12 +84,12 @@
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 1.71 s, 282 KB loaded before scrolling (46 KB JS)"
+   "details": "LCP 2.16 s, 271 KB loaded before scrolling (46 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
    "pass": true,
-   "details": "1108 chars"
+   "details": "907 chars"
   },
   {
    "check": "every photo, frame and section has its content (phone and desktop, every page)",
@@ -98,8 +98,8 @@
   },
   {
    "check": "photos shown well: not stretched, not cropped away, not repeated, no overlapping sections",
-   "pass": true,
-   "details": ""
+   "pass": false,
+   "details": "phone /: cropped too hard: services: m005.webp (358x269 in a 358x480 frame) | desktop /project-detail-seo-3bhkflat8: stretched or blurry: pageHero: m028.webp 540px shown 1265px wide | desktop /project-detail-seo-dentalclinicatkompally: stretched or blurry: pageHero: m026.webp 540px shown 1265px wide | desktop /project-detail-seo-newproject5-2: stretched or blurry: pageHero: m015.webp 590px shown 1265px wide"
   },
   {
    "check": "contact map pins the business (phone and desktop)",
@@ -112,7 +112,7 @@
    "details": ""
   },
   {
-   "check": "components work (dropdowns, lightbox, cards and links, forms, filters)",
+   "check": "components work (dropdowns, cards and links, lightbox, forms)",
    "pass": true,
    "details": ""
   },
@@ -129,7 +129,7 @@
   {
    "check": "every page on a phone: no layout shift, right-sized photos, light first load",
    "pass": true,
-   "details": "heaviest: /project 784 KB"
+   "details": "heaviest: /contact 723 KB"
   },
   {
    "check": "no console or network errors",
@@ -139,12 +139,12 @@
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "295 frames, 95th percentile 16.7 ms, 0 over 50 ms"
+   "details": "310 frames, 95th percentile 16.7 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":94,\"a11y\":100,\"bp\":100,\"lcp_s\":2.7,\"cls\":0.023,\"tbt_ms\":5,\"weight_kb\":335,\"runs\":[94,94,94]}"
+   "details": "{\"perf\":95,\"a11y\":100,\"bp\":100,\"lcp_s\":2.6,\"cls\":0,\"tbt_ms\":0,\"weight_kb\":307,\"runs\":[95,95,95]}"
   }
  ]
 }
