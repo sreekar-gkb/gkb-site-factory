@@ -19,10 +19,10 @@
  ],
  "round1": {
   "choice": {
-   "accent": "#c66b1a",
-   "ground": "teal",
+   "accent": "#d66b0f",
+   "ground": "charcoal",
    "fontPair": "own-josefin-sans",
-   "motion": "drift",
+   "motion": "lively",
    "radius": "sharp",
    "mode": "light",
    "rhythm": "ground-first",
@@ -37,10 +37,10 @@
     "about": "quote",
     "services": "cards",
     "highlights": "icons",
-    "projects": "mosaic",
+    "projects": "feature",
     "stats": "band",
     "process": "cards",
-    "reviews": "carousel",
+    "reviews": "grid",
     "logos": "cards",
     "cta": "card",
     "pageHero": "framed",
@@ -52,45 +52,47 @@
     },
     "about": {
      "flip": "no",
-     "ratio": "tall",
-     "orn": "line",
+     "ratio": "auto",
+     "orn": "none",
      "align": "start"
     },
     "services": {
      "orn": "none",
      "align": "center",
-     "plane": "layered"
+     "plane": "flat"
     },
     "highlights": {
      "orn": "none"
     },
     "projects": {
-     "orn": "grid",
-     "align": "center",
-     "plane": "layered"
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
     },
     "stats": {
      "align": "center"
     },
     "process": {
-     "orn": "line",
+     "orn": "none",
      "align": "start",
      "plane": "flat"
     },
     "reviews": {
      "orn": "none",
+     "align": "center",
      "plane": "flat"
     },
     "logos": {
      "orn": "none",
      "align": "center",
-     "plane": "layered"
+     "plane": "flat"
     },
     "cta": {
      "flip": "no",
      "orn": "none",
      "align": "center",
-     "plane": "layered"
+     "plane": "flat"
     },
     "pageHero": {
      "flip": "no",
@@ -100,15 +102,112 @@
     "footer": {
      "orn": "none",
      "align": "center",
-     "plane": "layered"
+     "plane": "flat"
     },
     "motion": {
-     "reveal": "rise",
+     "reveal": "fade",
      "pace": "even"
     }
    },
-   "why": "A light, navy‑teal palette with premium glass cards and pill buttons gives SN Space Studio a modern, upscale feel that highlights their design expertise while staying true to their brand colours.",
+   "why": "A premium, angular layout with glass cards and pill buttons highlights SN Space Studio’s modern, high‑quality interior design ethos while staying true to its blue‑orange palette.",
    "model": "openai/gpt-oss-120b"
+  },
+  "problems": [
+   "accent #d66b0f with ground charcoal is too close to Rainbow Home Renovation (#c09018, same ground): pick a different brand colour or ground"
+  ]
+ },
+ "round2": {
+  "choice": {
+   "accent": "#ef8221",
+   "ground": "navy",
+   "fontPair": "own-josefin-sans",
+   "motion": "calm",
+   "radius": "soft",
+   "mode": "light",
+   "rhythm": "ground-first",
+   "shape": "soft",
+   "cards": "lifted",
+   "buttons": "soft",
+   "heads": "normal",
+   "eyebrow": "line",
+   "texture": "none",
+   "recipe": {
+    "hero": "editorial",
+    "about": "quote",
+    "services": "cards",
+    "highlights": "icons",
+    "projects": "grid",
+    "stats": "inline",
+    "process": "steps",
+    "reviews": "spotlight",
+    "logos": "wall",
+    "cta": "card",
+    "pageHero": "framed",
+    "footer": "panel"
+   },
+   "params": {
+    "hero": {
+     "align": "start"
+    },
+    "about": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "line",
+     "align": "start"
+    },
+    "services": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    },
+    "highlights": {
+     "orn": "none"
+    },
+    "projects": {
+     "flip": "no",
+     "ratio": "wide",
+     "orn": "none",
+     "plane": "flat"
+    },
+    "stats": {
+     "orn": "none",
+     "align": "start"
+    },
+    "process": {
+     "flip": "no",
+     "orn": "line",
+     "plane": "flat"
+    },
+    "reviews": {
+     "orn": "none",
+     "align": "start"
+    },
+    "logos": {
+     "orn": "none"
+    },
+    "cta": {
+     "flip": "no",
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    },
+    "pageHero": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "flat"
+    },
+    "footer": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    },
+    "motion": {
+     "reveal": "rise",
+     "pace": "brisk"
+    }
+   },
+   "why": "A clean, light, and airy design with soft shapes and a calm motion profile reflects the firm's commitment to quality and client expectations, using their brand orange as a warm accent against a professional navy ground.",
+   "model": "qwen/qwen3.8-27b"
   },
   "problems": []
  },
@@ -116,7 +215,7 @@
   "hero": {
    "variant": "editorial",
    "params": {
-    "align": "center"
+    "align": "start"
    },
    "why": "model"
   },
@@ -124,43 +223,46 @@
    "variant": "quote",
    "params": {
     "flip": "no",
-    "ratio": "tall",
+    "ratio": "auto",
     "orn": "line",
     "align": "start"
    },
-   "why": "model"
+   "why": "statement is used by green-oak-interio-concept"
   },
   "services": {
    "variant": "cards",
    "params": {
     "orn": "none",
-    "align": "center",
-    "plane": "layered"
+    "align": "start",
+    "plane": "flat"
    },
    "why": "model"
   },
   "highlights": {
    "variant": "icons",
-   "shown": false
+   "params": {
+    "orn": "none"
+   },
+   "why": "model"
   },
   "projects": {
-   "variant": "mosaic",
+   "variant": "grid",
    "shown": false
   },
   "stats": {
-   "variant": "band",
+   "variant": "inline",
    "shown": false
   },
   "process": {
-   "variant": "cards",
+   "variant": "steps",
    "shown": false
   },
   "reviews": {
-   "variant": "carousel",
+   "variant": "spotlight",
    "shown": false
   },
   "logos": {
-   "variant": "cards",
+   "variant": "wall",
    "shown": false
   },
   "cta": {
@@ -168,10 +270,10 @@
    "params": {
     "flip": "no",
     "orn": "none",
-    "align": "center",
-    "plane": "layered"
+    "align": "start",
+    "plane": "flat"
    },
-   "why": "model"
+   "why": "band is used by home-swarga-concept"
   },
   "pageHero": {
    "variant": "framed",
@@ -180,24 +282,24 @@
     "orn": "none",
     "plane": "flat"
    },
-   "why": "model"
+   "why": "minimal is used by green-oak-interio-concept"
   },
   "footer": {
    "variant": "panel",
    "params": {
     "orn": "none",
-    "align": "center",
-    "plane": "layered"
+    "align": "start",
+    "plane": "flat"
    },
-   "why": "model"
+   "why": "columns is used by home-swarga-concept"
   },
   "motion": {
-   "variant": "drift",
+   "variant": "calm",
    "params": {
     "reveal": "rise",
-    "pace": "even"
+    "pace": "brisk"
    },
-   "why": "model"
+   "why": "model variant, parameters changed"
   }
  },
  "capacity": {
@@ -224,10 +326,10 @@
   },
   "highlights": {
    "variants": 7,
-   "unusedVariants": 3,
+   "unusedVariants": 2,
    "layouts": 156,
-   "usedLayouts": 5,
-   "unusedLayouts": 151
+   "usedLayouts": 6,
+   "unusedLayouts": 150
   },
   "projects": {
    "variants": 8,
@@ -295,18 +397,18 @@
  },
  "spec": {
   "palette": {
-   "bg": "#0d1819",
-   "surface": "#142324",
-   "raised": "#1b3032",
-   "ink": "#e9f1f2",
-   "muted": "#a1aeaf",
-   "accent": "#c66b1a",
-   "accentInk": "#0d1819",
-   "accentText": "#e17a1e",
+   "bg": "#0c101a",
+   "surface": "#111827",
+   "raised": "#182035",
+   "ink": "#e9ebf2",
+   "muted": "#a1a6af",
+   "accent": "#ef8221",
+   "accentInk": "#0c101a",
+   "accentText": "#ef8221",
    "paper": "#f8f3f0",
-   "paperInk": "#122021",
-   "paperMuted": "#5c6567",
-   "paperAccent": "#985314"
+   "paperInk": "#101623",
+   "paperMuted": "#60646d",
+   "paperAccent": "#9a4f0b"
   },
   "fonts": {
    "display": "Josefin Sans",
@@ -314,92 +416,91 @@
    "css": "https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600&display=swap",
    "weight": 600
   },
-  "motion": "drift",
-  "radius": "sharp",
+  "motion": "calm",
+  "radius": "soft",
   "home": "showcase",
   "pageImages": {
-   "about": "m011",
-   "products": "m021",
-   "services": "m031",
+   "about": "m012",
+   "products": "m020",
+   "services": "m030",
    "process": "m042",
-   "careers": "m046",
-   "gallery": "m051",
-   "clients": "m061",
-   "team": "m072",
+   "careers": "m047",
+   "gallery": "m050",
+   "clients": "m054",
+   "team": "m060",
    "news": "m452",
    "blog": "m453",
    "contact": "m157"
   },
   "fontPair": "own-josefin-sans",
-  "ground": "teal",
-  "brandAccent": "#c66b1a",
+  "ground": "navy",
+  "brandAccent": "#ef8221",
   "mode": "light",
   "rhythm": "ground-first",
-  "shape": "angled",
-  "cards": "glass",
-  "buttons": "pill",
-  "heads": "caps",
-  "eyebrow": "dot",
+  "shape": "soft",
+  "cards": "lifted",
+  "buttons": "soft",
+  "heads": "normal",
+  "eyebrow": "line",
   "texture": "none",
   "recipe": {
    "hero": "editorial",
    "about": "quote",
    "services": "cards",
    "highlights": "icons",
-   "projects": "mosaic",
-   "stats": "band",
-   "process": "cards",
-   "reviews": "carousel",
-   "logos": "cards",
+   "projects": "grid",
+   "stats": "inline",
+   "process": "steps",
+   "reviews": "spotlight",
+   "logos": "wall",
    "cta": "card",
    "pageHero": "framed",
    "footer": "panel"
   },
   "params": {
    "hero": {
-    "align": "center"
+    "align": "start"
    },
    "about": {
     "flip": "no",
-    "ratio": "tall",
+    "ratio": "auto",
     "orn": "line",
     "align": "start"
    },
    "services": {
     "orn": "none",
-    "align": "center",
-    "plane": "layered"
+    "align": "start",
+    "plane": "flat"
    },
    "highlights": {
     "orn": "none"
    },
    "projects": {
-    "orn": "grid",
-    "align": "center",
-    "plane": "layered"
+    "ratio": "wide",
+    "orn": "none",
+    "plane": "flat"
    },
    "stats": {
-    "align": "center"
+    "orn": "none",
+    "align": "start"
    },
    "process": {
+    "flip": "no",
     "orn": "line",
-    "align": "start",
     "plane": "flat"
    },
    "reviews": {
     "orn": "none",
-    "plane": "flat"
+    "align": "start"
    },
    "logos": {
-    "orn": "none",
-    "align": "center",
-    "plane": "layered"
+    "orn": "none"
    },
    "cta": {
     "flip": "no",
     "orn": "none",
-    "align": "center",
-    "plane": "layered"
+    "align": "start",
+    "plane": "flat"
    },
    "pageHero": {
     "flip": "no",
@@ -408,26 +509,26 @@
    },
    "footer": {
     "orn": "none",
-    "align": "center",
-    "plane": "layered"
+    "align": "start",
+    "plane": "flat"
    },
    "motion": {
     "reveal": "rise",
-    "pace": "even"
+    "pace": "brisk"
    }
   },
   "layout": {
    "hero": {
     "variant": "editorial",
     "params": {
-     "align": "center"
+     "align": "start"
     }
    },
    "about": {
     "variant": "quote",
     "params": {
      "flip": "no",
-     "ratio": "tall",
+     "ratio": "auto",
      "orn": "line",
      "align": "start"
     }
@@ -436,11 +537,16 @@
     "variant": "cards",
     "params": {
      "orn": "none",
-     "align": "center",
-     "plane": "layered"
+     "align": "start",
+     "plane": "flat"
     }
    },
-   "highlights": null,
+   "highlights": {
+    "variant": "icons",
+    "params": {
+     "orn": "none"
+    }
+   },
    "projects": null,
    "stats": null,
    "process": null,
@@ -451,8 +557,8 @@
     "params": {
      "flip": "no",
      "orn": "none",
-     "align": "center",
-     "plane": "layered"
+     "align": "start",
+     "plane": "flat"
     }
    },
    "pageHero": {
@@ -467,64 +573,64 @@
     "variant": "panel",
     "params": {
      "orn": "none",
-     "align": "center",
-     "plane": "layered"
+     "align": "start",
+     "plane": "flat"
     }
    },
    "motion": {
-    "variant": "drift",
+    "variant": "calm",
     "params": {
      "reveal": "rise",
-     "pace": "even"
+     "pace": "brisk"
     }
    }
   },
-  "note": "A light, navy‑teal palette with premium glass cards and pill buttons gives SN Space Studio a modern, upscale feel that highlights their design expertise while staying true to their brand colours. (chosen by openai/gpt-oss-120b; brand colours #184878, #486078, #304878, #ef8221, #25d366)"
+  "note": "A clean, light, and airy design with soft shapes and a calm motion profile reflects the firm's commitment to quality and client expectations, using their brand orange as a warm accent against a professional navy ground. (chosen by qwen/qwen3.8-27b; brand colours #184878, #486078, #304878, #ef8221, #25d366)"
  },
  "contrast": [
   {
    "pair": "ink on bg",
-   "ratio": 15.78
+   "ratio": 15.96
   },
   {
    "pair": "muted on bg",
-   "ratio": 7.91
+   "ratio": 7.78
   },
   {
    "pair": "muted on surface",
-   "ratio": 7.09
+   "ratio": 7.26
   },
   {
    "pair": "accentText on bg",
-   "ratio": 6.03
+   "ratio": 7.14
   },
   {
    "pair": "accentText on surface",
-   "ratio": 5.41
+   "ratio": 6.66
   },
   {
    "pair": "accentInk on accent",
-   "ratio": 4.75
+   "ratio": 7.14
   },
   {
    "pair": "paperInk on paper",
-   "ratio": 15.2
+   "ratio": 16.42
   },
   {
    "pair": "paperMuted on paper",
-   "ratio": 5.43
+   "ratio": 5.39
   },
   {
    "pair": "paperAccent on paper",
-   "ratio": 5.32
+   "ratio": 5.45
   },
   {
    "pair": "paperMuted on paperSurface",
-   "ratio": 4.73
+   "ratio": 4.7
   },
   {
    "pair": "paperAccent on paperSurface",
-   "ratio": 4.64
+   "ratio": 4.75
   }
  ]
 }

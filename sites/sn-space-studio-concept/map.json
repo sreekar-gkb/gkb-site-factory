@@ -1,6 +1,7 @@
 {
  "decorative": [
-  "m005"
+  "m002",
+  "m003"
  ],
  "business": {
   "phones": [
@@ -33,22 +34,19 @@
    "Get in Touch"
   ]
  },
- "stats": {
-  "items": []
- },
  "intro": {
-  "eyebrow": "About Us",
+  "eyebrow": "Welcome",
   "heading": [
-   "/about",
-   0
+   "/",
+   1
   ],
   "paragraphs": [
    [
     "/about",
-    3
+    2
    ]
   ],
-  "image": "m002",
+  "image": "m019",
   "link": "Read more"
  },
  "services": {
@@ -60,108 +58,51 @@
    {
     "title": [
      "/project",
-     2,
-     0
-    ],
-    "text": [
-     "/project-detail-seo-newproject7",
      2
     ],
     "image": "m005"
+   },
+   {
+    "title": [
+     "/project-detail-seo-newproject7",
+     1
+    ],
+    "image": "m012"
+   },
+   {
+    "title": [
+     "/project-detail-seo-newproject6",
+     1
+    ],
+    "image": "m006"
    }
   ]
  },
- "servicePages": [],
  "highlights": {
-  "heading": null,
-  "items": []
- },
- "featured": {
-  "heading": null,
-  "images": []
- },
- "testimonials": {
-  "heading": [
-   "/testimonial",
-   0
-  ],
-  "intro": null,
-  "items": []
- },
- "process": {
-  "heading": null,
-  "steps": []
- },
- "clients": {
-  "heading": null,
-  "names": [],
-  "logos": []
- },
- "team": {
   "heading": [
    "/about",
-   4
+   0
   ],
-  "members": [
+  "items": [
    {
-    "name": [
-     "/about",
-     7
-    ],
-    "role": "Founder",
-    "paragraphs": [],
-    "image": "m003"
-   },
-   {
-    "name": [
+    "title": [
      "/about",
      1
     ],
-    "role": "Co-founder",
-    "paragraphs": [],
-    "image": "m002"
-   }
-  ]
- },
- "news": {
-  "heading": null,
-  "items": []
- },
- "aboutPage": {
-  "heading": [
-   "/about",
-   0
-  ],
-  "intro": [],
-  "sections": [],
-  "images": []
- },
- "products": {
-  "heading": null,
-  "groups": []
- },
- "gallery": {
-  "groups": [
-   {
-    "title": [
-     "/project",
-     2
-    ],
-    "images": [
-     [
-      "/project",
-      1
-     ]
+    "text": [
+     "/about",
+     1
     ]
    }
   ]
  },
- "blog": {
-  "posts": []
- },
- "video": {
-  "title": null,
-  "youtube": null
+ "clients": {
+  "heading": [
+   "/contact",
+   0
+  ],
+  "names": [],
+  "logos": []
  },
  "contact": {
   "heading": [
@@ -174,7 +115,18 @@
   ]
  },
  "labels": {
-  "gallery": "Portfolio"
+  "about": "About",
+  "services": "Services",
+  "gallery": "Portfolio",
+  "clients": "Clients",
+  "contact": "Contact Us"
  },
- "pages": {}
+ "pages": {
+  "/contact": "contact",
+  "/about": "about",
+  "/project": "page",
+  "/project-detail-seo-newproject7": "page",
+  "/project-detail-seo-newproject6": "page",
+  "/project-detail-seo-newproject5": "page"
+ }
 }

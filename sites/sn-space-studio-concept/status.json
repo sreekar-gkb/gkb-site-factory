@@ -1,52 +1,52 @@
 {
- "started": "2026-12-07T12:52:30.552Z",
+ "started": "2026-12-07T15:56:48.043Z",
  "steps": [
   {
    "name": "Pick the next business",
    "ok": true,
    "seconds": 0,
-   "reused": true
+   "exit": 0
   },
   {
    "name": "Harvest their website (slow, polite)",
    "ok": true,
-   "seconds": 0,
-   "reused": true
+   "seconds": 627,
+   "exit": 0
   },
   {
    "name": "Screenshot their current site",
    "ok": true,
-   "seconds": 0,
-   "reused": true
+   "seconds": 629,
+   "exit": 0
   },
   {
-   "name": "Content from the earlier map",
+   "name": "AI content map",
    "ok": true,
-   "seconds": 0,
+   "seconds": 139,
    "exit": 0
   },
   {
    "name": "AI design spec",
    "ok": true,
-   "seconds": 0,
-   "reused": true
+   "seconds": 10,
+   "exit": 0
   },
   {
    "name": "Build the site",
    "ok": true,
-   "seconds": 56,
+   "seconds": 45,
    "exit": 0
   },
   {
    "name": "Verify (16 checks)",
    "ok": false,
-   "seconds": 1880,
+   "seconds": 1822,
    "exit": 1
   },
   {
    "name": "Verify (16 checks) (second try)",
    "ok": false,
-   "seconds": 1879,
+   "seconds": 1815,
    "exit": 1
   },
   {
@@ -58,19 +58,19 @@
   {
    "name": "Build the site (fix 1 (16 checks))",
    "ok": true,
-   "seconds": 59,
+   "seconds": 50,
    "exit": 0
   },
   {
    "name": "Verify after fix 1 (16 checks)",
    "ok": false,
-   "seconds": 1892,
+   "seconds": 1824,
    "exit": 1
   },
   {
    "name": "Verify after fix 1 (16 checks) (second try)",
    "ok": false,
-   "seconds": 1864,
+   "seconds": 1818,
    "exit": 1
   },
   {
@@ -82,30 +82,23 @@
   {
    "name": "Build the site (fix 2 (16 checks))",
    "ok": true,
-   "seconds": 58,
+   "seconds": 49,
    "exit": 0
   },
   {
    "name": "Verify after fix 2 (16 checks)",
    "ok": false,
-   "seconds": 1886,
-   "exit": 1
-  },
-  {
-   "name": "Verify after fix 2 (16 checks) (second try)",
-   "ok": false,
-   "seconds": 300,
+   "seconds": 1020,
    "exit": 1
   }
  ],
- "resumedFrom": "build",
  "attempts": [
   {
    "name": "SN Space Studio",
    "website": "https://snspacestudio.com/",
    "outcome": "failed",
-   "why": "out of time before \"Side-by-side comparison\" (165-minute limit): resume this run from here",
-   "minutes": 165
+   "why": "out of time before \"Verify after fix 2 (16 checks) (second try)\" (165-minute limit): resume this run from here",
+   "minutes": 164
   }
  ],
  "target": {
@@ -124,6 +117,6 @@
  },
  "outOfTime": true,
  "outcome": "failed",
- "why": "out of time before \"Side-by-side comparison\" (165-minute limit): resume this run from here",
- "finished": "2026-12-07T15:37:03.450Z"
+ "why": "out of time before \"Verify after fix 2 (16 checks) (second try)\" (165-minute limit): resume this run from here",
+ "finished": "2026-12-07T18:41:00.826Z"
 }

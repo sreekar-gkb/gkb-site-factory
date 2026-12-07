@@ -1,17 +1,17 @@
 {
  "palette": {
-  "bg": "#0d1819",
-  "surface": "#142324",
-  "raised": "#1b3032",
-  "ink": "#e9f1f2",
-  "muted": "#a1aeaf",
-  "accent": "#c66b1a",
-  "accentInk": "#0d1819",
-  "accentText": "#e17a1e",
+  "bg": "#0c101a",
+  "surface": "#111827",
+  "raised": "#182035",
+  "ink": "#e9ebf2",
+  "muted": "#a1a6af",
+  "accent": "#ef8221",
+  "accentInk": "#0c101a",
+  "accentText": "#ef8221",
   "paper": "#f8f3f0",
-  "paperInk": "#122021",
-  "paperMuted": "#5c6567",
-  "paperAccent": "#985314"
+  "paperInk": "#101623",
+  "paperMuted": "#60646d",
+  "paperAccent": "#9a4f0b"
  },
  "fonts": {
   "display": "Josefin Sans",
@@ -19,93 +19,92 @@
   "css": "https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600&display=swap",
   "weight": 600
  },
- "motion": "drift",
- "radius": "sharp",
+ "motion": "calm",
+ "radius": "soft",
  "home": "showcase",
  "pageImages": {
-  "about": "m452",
-  "products": "m021",
-  "services": "m031",
+  "about": "m012",
+  "products": "m020",
+  "services": "m452",
   "process": "m042",
-  "careers": "m046",
-  "gallery": "m051",
-  "clients": "m061",
-  "team": "m072",
+  "careers": "m047",
+  "gallery": "m050",
+  "clients": "m054",
+  "team": "m060",
   "news": "m452",
   "blog": "m453",
   "contact": "m157",
   "page": "m452"
  },
  "fontPair": "own-josefin-sans",
- "ground": "teal",
- "brandAccent": "#c66b1a",
+ "ground": "navy",
+ "brandAccent": "#ef8221",
  "mode": "light",
  "rhythm": "ground-first",
- "shape": "angled",
- "cards": "glass",
- "buttons": "pill",
- "heads": "caps",
- "eyebrow": "dot",
+ "shape": "soft",
+ "cards": "lifted",
+ "buttons": "soft",
+ "heads": "normal",
+ "eyebrow": "line",
  "texture": "none",
  "recipe": {
   "hero": "editorial",
   "about": "quote",
-  "services": "cards",
+  "services": "list",
   "highlights": "icons",
-  "projects": "mosaic",
-  "stats": "band",
-  "process": "cards",
-  "reviews": "carousel",
-  "logos": "cards",
+  "projects": "grid",
+  "stats": "inline",
+  "process": "steps",
+  "reviews": "spotlight",
+  "logos": "wall",
   "cta": "card",
   "pageHero": "framed",
   "footer": "panel"
  },
  "params": {
   "hero": {
-   "align": "center"
+   "align": "start"
   },
   "about": {
    "flip": "no",
-   "ratio": "tall",
+   "ratio": "auto",
    "orn": "line",
    "align": "start"
   },
   "services": {
-   "orn": "none",
-   "align": "center",
-   "plane": "layered"
+   "flip": "no",
+   "ratio": "wide",
+   "orn": "grid"
   },
   "highlights": {
    "orn": "none"
   },
   "projects": {
-   "orn": "grid",
-   "align": "center",
-   "plane": "layered"
+   "ratio": "wide",
+   "orn": "none",
+   "plane": "flat"
   },
   "stats": {
-   "align": "center"
+   "orn": "none",
+   "align": "start"
   },
   "process": {
+   "flip": "no",
    "orn": "line",
-   "align": "start",
    "plane": "flat"
   },
   "reviews": {
    "orn": "none",
-   "plane": "flat"
+   "align": "start"
   },
   "logos": {
-   "orn": "none",
-   "align": "center",
-   "plane": "layered"
+   "orn": "none"
   },
   "cta": {
    "flip": "no",
    "orn": "none",
-   "align": "center",
-   "plane": "layered"
+   "align": "start",
+   "plane": "flat"
   },
   "pageHero": {
    "flip": "no",
@@ -114,39 +113,44 @@
   },
   "footer": {
    "orn": "none",
-   "align": "center",
-   "plane": "layered"
+   "align": "start",
+   "plane": "flat"
   },
   "motion": {
    "reveal": "rise",
-   "pace": "even"
+   "pace": "brisk"
   }
  },
  "layout": {
   "hero": {
    "variant": "editorial",
    "params": {
-    "align": "center"
+    "align": "start"
    }
   },
   "about": {
    "variant": "quote",
    "params": {
     "flip": "no",
-    "ratio": "tall",
+    "ratio": "auto",
     "orn": "line",
     "align": "start"
    }
   },
   "services": {
-   "variant": "cards",
+   "variant": "list",
    "params": {
-    "orn": "none",
-    "align": "center",
-    "plane": "layered"
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "grid"
    }
   },
-  "highlights": null,
+  "highlights": {
+   "variant": "icons",
+   "params": {
+    "orn": "none"
+   }
+  },
   "projects": null,
   "stats": null,
   "process": null,
@@ -157,8 +161,8 @@
    "params": {
     "flip": "no",
     "orn": "none",
-    "align": "center",
-    "plane": "layered"
+    "align": "start",
+    "plane": "flat"
    }
   },
   "pageHero": {
@@ -173,17 +177,17 @@
    "variant": "panel",
    "params": {
     "orn": "none",
-    "align": "center",
-    "plane": "layered"
+    "align": "start",
+    "plane": "flat"
    }
   },
   "motion": {
-   "variant": "drift",
+   "variant": "calm",
    "params": {
     "reveal": "rise",
-    "pace": "even"
+    "pace": "brisk"
    }
   }
  },
- "note": "A light, navy‑teal palette with premium glass cards and pill buttons gives SN Space Studio a modern, upscale feel that highlights their design expertise while staying true to their brand colours. (chosen by openai/gpt-oss-120b; brand colours #184878, #486078, #304878, #ef8221, #25d366)"
+ "note": "A clean, light, and airy design with soft shapes and a calm motion profile reflects the firm's commitment to quality and client expectations, using their brand orange as a warm accent against a professional navy ground. (chosen by qwen/qwen3.8-27b; brand colours #184878, #486078, #304878, #ef8221, #25d366)"
 }

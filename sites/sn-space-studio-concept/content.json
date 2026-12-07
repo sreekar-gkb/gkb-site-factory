@@ -32,12 +32,12 @@
   ]
  },
  "intro": {
-  "eyebrow": "About Us",
-  "heading": "Welcome to Sn Space Studio",
+  "eyebrow": "Welcome",
+  "heading": "Sibani Mohanty (Founder)",
   "paragraphs": [
-   "Our dedication to craftsmanship and attention to detail sets us apart, ensuring that each project is executed to perfection. At SN Space Studio, we believe in transforming spaces into inspiring environments that reflect our clients' vision and exceed their expectations."
+   "SN Space Studio, established in 2020, is an interior design firm founded on a commitment to delivering client expectations and quality design. We provide unique designs and deliver quality services to our clients with a well-equipped team of plumbers, carpenters, electricians, painters, masons, and site supervisors. We always strive to deliver projects on time to save our clients' time."
   ],
-  "image": "m002",
+  "image": "m019",
   "link": "Read more"
  },
  "services": {
@@ -45,64 +45,27 @@
   "items": [
    {
     "title": "Designs",
-    "text": "Need To Redesign Your Living Space? Hire Us Now",
+    "text": "",
     "image": "m005"
+   },
+   {
+    "title": "New Project - Kokapet",
+    "text": "",
+    "image": "m012"
+   },
+   {
+    "title": "New Projects",
+    "text": "",
+    "image": "m006"
    }
   ]
  },
- "gallery": {
-  "groups": [
+ "highlights": {
+  "heading": "Welcome to Sn Space Studio",
+  "items": [
    {
-    "title": "Designs",
-    "images": [
-     "m006",
-     "m007",
-     "m008",
-     "m009",
-     "m010",
-     "m011",
-     "m012",
-     "m013",
-     "m014",
-     "m015",
-     "m016",
-     "m017",
-     "m018",
-     "m019",
-     "m020",
-     "m021",
-     "m022",
-     "m023",
-     "m024",
-     "m025",
-     "m026",
-     "m027",
-     "m452",
-     "m029",
-     "m030",
-     "m031",
-     "m032",
-     "m033",
-     "m034",
-     "m035",
-     "m036",
-     "m037",
-     "m038",
-     "m452",
-     "m452",
-     "m452",
-     "m452",
-     "m452",
-     "m452",
-     "m452",
-     "m452",
-     "m452",
-     "m452",
-     "m452",
-     "m452",
-     "m452",
-     "m028"
-    ]
+    "title": "Where exceptional interior design meets your expectations",
+    "text": "Where exceptional interior design meets your expectations"
    }
   ]
  },
@@ -111,7 +74,11 @@
   "intro": "+91 7288 972 777"
  },
  "labels": {
-  "gallery": "Portfolio"
+  "about": "About",
+  "services": "Services",
+  "gallery": "Portfolio",
+  "clients": "Clients",
+  "contact": "Contact Us"
  },
  "footer": {
   "about": "",
@@ -123,259 +90,245 @@
    "src": "/media/m001.webp",
    "w": 1194,
    "h": 666,
-   "alt": "Flat Design-14 by SN Space Studio, photo 1"
-  },
-  {
-   "id": "m002",
-   "src": "/media/m002.webp",
-   "w": 1080,
-   "h": 1080,
-   "alt": "Sibani Mohanty (Founder) by SN Space Studio, photo 1"
-  },
-  {
-   "id": "m003",
-   "src": "/media/m003.webp",
-   "w": 960,
-   "h": 960,
-   "alt": "Niraj Dubey (Co-founder) by SN Space Studio, photo 1"
+   "alt": "Our Videos by SN Space Studio, photo 2"
   },
   {
    "id": "m005",
    "src": "/media/m005.webp",
    "w": 1280,
    "h": 963,
-   "alt": "Interior by SN Space Studio, photo 4"
+   "alt": "Designs by SN Space Studio, photo 1"
   },
   {
    "id": "m006",
    "src": "/media/m006.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Designs by SN Space Studio, photo 1"
+   "alt": "Designs by SN Space Studio, photo 2"
   },
   {
    "id": "m007",
    "src": "/media/m007.webp",
    "w": 1280,
    "h": 591,
-   "alt": "Designs by SN Space Studio, photo 2"
+   "alt": "Designs by SN Space Studio, photo 3"
   },
   {
    "id": "m008",
    "src": "/media/m008.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Designs by SN Space Studio, photo 3"
+   "alt": "Designs by SN Space Studio, photo 4"
   },
   {
    "id": "m009",
    "src": "/media/m009.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Designs by SN Space Studio, photo 4"
+   "alt": "Designs by SN Space Studio, photo 5"
   },
   {
    "id": "m010",
    "src": "/media/m010.webp",
    "w": 853,
    "h": 1280,
-   "alt": "Designs by SN Space Studio, photo 5"
+   "alt": "Designs by SN Space Studio, photo 6"
   },
   {
    "id": "m011",
    "src": "/media/m011.webp",
    "w": 960,
    "h": 1280,
-   "alt": "Designs by SN Space Studio, photo 6"
+   "alt": "Designs by SN Space Studio, photo 7"
   },
   {
    "id": "m012",
    "src": "/media/m012.webp",
    "w": 1600,
    "h": 1585,
-   "alt": "Designs by SN Space Studio, photo 7"
+   "alt": "Designs by SN Space Studio, photo 8"
   },
   {
    "id": "m013",
    "src": "/media/m013.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Designs by SN Space Studio, photo 8"
+   "alt": "Designs by SN Space Studio, photo 9"
   },
   {
    "id": "m014",
    "src": "/media/m014.webp",
    "w": 853,
    "h": 1280,
-   "alt": "Designs by SN Space Studio, photo 9"
+   "alt": "Designs by SN Space Studio, photo 10"
   },
   {
    "id": "m015",
    "src": "/media/m015.webp",
    "w": 590,
    "h": 1280,
-   "alt": "Designs by SN Space Studio, photo 10"
+   "alt": "Designs by SN Space Studio, photo 11"
   },
   {
    "id": "m016",
    "src": "/media/m016.webp",
    "w": 1280,
    "h": 960,
-   "alt": "Designs by SN Space Studio, photo 11"
+   "alt": "Designs by SN Space Studio, photo 12"
   },
   {
    "id": "m017",
    "src": "/media/m017.webp",
    "w": 1000,
    "h": 673,
-   "alt": "Designs by SN Space Studio, photo 12"
+   "alt": "Designs by SN Space Studio, photo 13"
   },
   {
    "id": "m018",
    "src": "/media/m018.webp",
    "w": 1280,
    "h": 854,
-   "alt": "Designs by SN Space Studio, photo 13"
+   "alt": "Designs by SN Space Studio, photo 14"
   },
   {
    "id": "m019",
    "src": "/media/m019.webp",
    "w": 1280,
    "h": 854,
-   "alt": "Designs by SN Space Studio, photo 14"
+   "alt": "Designs by SN Space Studio, photo 15"
   },
   {
    "id": "m020",
    "src": "/media/m020.webp",
    "w": 1280,
    "h": 854,
-   "alt": "Designs by SN Space Studio, photo 15"
+   "alt": "Designs by SN Space Studio, photo 16"
   },
   {
    "id": "m021",
    "src": "/media/m021.webp",
    "w": 1280,
    "h": 854,
-   "alt": "Designs by SN Space Studio, photo 16"
+   "alt": "Designs by SN Space Studio, photo 17"
   },
   {
    "id": "m022",
    "src": "/media/m022.webp",
    "w": 1280,
    "h": 854,
-   "alt": "Designs by SN Space Studio, photo 17"
+   "alt": "Designs by SN Space Studio, photo 18"
   },
   {
    "id": "m023",
    "src": "/media/m023.webp",
    "w": 1280,
    "h": 854,
-   "alt": "Designs by SN Space Studio, photo 18"
+   "alt": "Designs by SN Space Studio, photo 19"
   },
   {
    "id": "m024",
    "src": "/media/m024.webp",
    "w": 1280,
    "h": 854,
-   "alt": "Designs by SN Space Studio, photo 19"
+   "alt": "Designs by SN Space Studio, photo 20"
   },
   {
    "id": "m025",
    "src": "/media/m025.webp",
    "w": 1024,
    "h": 683,
-   "alt": "Designs by SN Space Studio, photo 20"
+   "alt": "Designs by SN Space Studio, photo 21"
   },
   {
    "id": "m026",
    "src": "/media/m026.webp",
    "w": 540,
    "h": 360,
-   "alt": "Designs by SN Space Studio, photo 21"
+   "alt": "Designs by SN Space Studio, photo 22"
   },
   {
    "id": "m027",
    "src": "/media/m027.webp",
    "w": 1280,
    "h": 854,
-   "alt": "Designs by SN Space Studio, photo 22"
+   "alt": "Designs by SN Space Studio, photo 23"
   },
   {
    "id": "m028",
    "src": "/media/m028.webp",
    "w": 540,
    "h": 360,
-   "alt": "Designs by SN Space Studio, photo 23"
+   "alt": "Designs by SN Space Studio, photo 24"
   },
   {
    "id": "m029",
    "src": "/media/m029.webp",
    "w": 1280,
    "h": 854,
-   "alt": "Designs by SN Space Studio, photo 24"
+   "alt": "Designs by SN Space Studio, photo 25"
   },
   {
    "id": "m030",
    "src": "/media/m030.webp",
    "w": 1000,
    "h": 667,
-   "alt": "Designs by SN Space Studio, photo 25"
+   "alt": "Designs by SN Space Studio, photo 26"
   },
   {
    "id": "m031",
    "src": "/media/m031.webp",
    "w": 1280,
    "h": 854,
-   "alt": "Designs by SN Space Studio, photo 26"
+   "alt": "Designs by SN Space Studio, photo 27"
   },
   {
    "id": "m032",
    "src": "/media/m032.webp",
    "w": 1280,
    "h": 854,
-   "alt": "Designs by SN Space Studio, photo 27"
+   "alt": "Designs by SN Space Studio, photo 28"
   },
   {
    "id": "m033",
    "src": "/media/m033.webp",
    "w": 1280,
    "h": 854,
-   "alt": "Designs by SN Space Studio, photo 28"
+   "alt": "Designs by SN Space Studio, photo 29"
   },
   {
    "id": "m034",
    "src": "/media/m034.webp",
    "w": 1280,
    "h": 854,
-   "alt": "Designs by SN Space Studio, photo 29"
+   "alt": "Designs by SN Space Studio, photo 30"
   },
   {
    "id": "m035",
    "src": "/media/m035.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Designs by SN Space Studio, photo 30"
+   "alt": "Designs by SN Space Studio, photo 31"
   },
   {
    "id": "m036",
    "src": "/media/m036.webp",
    "w": 1280,
    "h": 854,
-   "alt": "Designs by SN Space Studio, photo 31"
+   "alt": "Designs by SN Space Studio, photo 32"
   },
   {
    "id": "m037",
    "src": "/media/m037.webp",
    "w": 1280,
    "h": 854,
-   "alt": "Designs by SN Space Studio, photo 32"
+   "alt": "Designs by SN Space Studio, photo 33"
   },
   {
    "id": "m038",
    "src": "/media/m038.webp",
    "w": 1280,
    "h": 851,
-   "alt": "Designs by SN Space Studio, photo 33"
+   "alt": "Designs by SN Space Studio, photo 34"
   },
   {
    "id": "m039",
@@ -389,287 +342,287 @@
    "src": "/media/m040.webp",
    "w": 1196,
    "h": 664,
-   "alt": "Our Videos by SN Space Studio, photo 2"
+   "alt": "Our Videos by SN Space Studio, photo 3"
   },
   {
    "id": "m041",
    "src": "/media/m041.webp",
    "w": 1212,
    "h": 678,
-   "alt": "Our Videos by SN Space Studio, photo 3"
+   "alt": "Our Videos by SN Space Studio, photo 4"
   },
   {
    "id": "m042",
    "src": "/media/m042.webp",
    "w": 1280,
    "h": 854,
-   "alt": "Our Videos by SN Space Studio, photo 4"
+   "alt": "Our Videos by SN Space Studio, photo 5"
   },
   {
    "id": "m043",
    "src": "/media/m043.webp",
    "w": 1000,
    "h": 562,
-   "alt": "Our Videos by SN Space Studio, photo 5"
+   "alt": "Our Videos by SN Space Studio, photo 6"
   },
   {
    "id": "m044",
    "src": "/media/m044.webp",
    "w": 1280,
    "h": 851,
-   "alt": "Our Videos by SN Space Studio, photo 6"
+   "alt": "Our Videos by SN Space Studio, photo 7"
   },
   {
    "id": "m045",
    "src": "/media/m045.webp",
    "w": 540,
    "h": 360,
-   "alt": "Our Videos by SN Space Studio, photo 7"
+   "alt": "Our Videos by SN Space Studio, photo 8"
   },
   {
    "id": "m046",
    "src": "/media/m046.webp",
    "w": 1280,
    "h": 854,
-   "alt": "Our Videos by SN Space Studio, photo 8"
+   "alt": "Our Videos by SN Space Studio, photo 9"
   },
   {
    "id": "m047",
    "src": "/media/m047.webp",
    "w": 1280,
    "h": 854,
-   "alt": "Our Videos by SN Space Studio, photo 9"
+   "alt": "Our Videos by SN Space Studio, photo 10"
   },
   {
    "id": "m048",
    "src": "/media/m048.webp",
    "w": 1280,
    "h": 854,
-   "alt": "Our Videos by SN Space Studio, photo 10"
+   "alt": "Our Videos by SN Space Studio, photo 11"
   },
   {
    "id": "m049",
    "src": "/media/m049.webp",
    "w": 1280,
    "h": 854,
-   "alt": "Our Videos by SN Space Studio, photo 11"
+   "alt": "Our Videos by SN Space Studio, photo 12"
   },
   {
    "id": "m050",
    "src": "/media/m050.webp",
    "w": 1280,
    "h": 854,
-   "alt": "Our Videos by SN Space Studio, photo 12"
+   "alt": "Our Videos by SN Space Studio, photo 13"
   },
   {
    "id": "m051",
    "src": "/media/m051.webp",
    "w": 1280,
    "h": 854,
-   "alt": "Our Videos by SN Space Studio, photo 13"
+   "alt": "Our Videos by SN Space Studio, photo 14"
   },
   {
    "id": "m052",
    "src": "/media/m052.webp",
    "w": 1280,
    "h": 854,
-   "alt": "Our Videos by SN Space Studio, photo 14"
+   "alt": "Our Videos by SN Space Studio, photo 15"
   },
   {
    "id": "m053",
    "src": "/media/m053.webp",
    "w": 1280,
    "h": 854,
-   "alt": "Our Videos by SN Space Studio, photo 15"
+   "alt": "Our Videos by SN Space Studio, photo 16"
   },
   {
    "id": "m054",
    "src": "/media/m054.webp",
    "w": 1280,
    "h": 854,
-   "alt": "Our Videos by SN Space Studio, photo 16"
+   "alt": "Our Videos by SN Space Studio, photo 17"
   },
   {
    "id": "m055",
    "src": "/media/m055.webp",
    "w": 1280,
    "h": 963,
-   "alt": "New Project - Kokapet by SN Space Studio, photo 1"
+   "alt": "New Project - Kokapet by SN Space Studio, photo 2"
   },
   {
    "id": "m056",
    "src": "/media/m056.webp",
    "w": 1280,
    "h": 963,
-   "alt": "New Project - Kokapet by SN Space Studio, photo 2"
+   "alt": "New Project - Kokapet by SN Space Studio, photo 3"
   },
   {
    "id": "m057",
    "src": "/media/m057.webp",
    "w": 1280,
    "h": 963,
-   "alt": "New Project - Kokapet by SN Space Studio, photo 3"
+   "alt": "New Project - Kokapet by SN Space Studio, photo 4"
   },
   {
    "id": "m058",
    "src": "/media/m058.webp",
    "w": 1280,
    "h": 963,
-   "alt": "New Project - Kokapet by SN Space Studio, photo 4"
+   "alt": "New Project - Kokapet by SN Space Studio, photo 5"
   },
   {
    "id": "m059",
    "src": "/media/m059.webp",
    "w": 1280,
    "h": 963,
-   "alt": "New Project - Kokapet by SN Space Studio, photo 5"
+   "alt": "New Project - Kokapet by SN Space Studio, photo 6"
   },
   {
    "id": "m060",
    "src": "/media/m060.webp",
    "w": 1280,
    "h": 963,
-   "alt": "New Project - Kokapet by SN Space Studio, photo 6"
+   "alt": "New Project - Kokapet by SN Space Studio, photo 7"
   },
   {
    "id": "m061",
    "src": "/media/m061.webp",
    "w": 1280,
    "h": 963,
-   "alt": "New Project - Kokapet by SN Space Studio, photo 7"
+   "alt": "New Project - Kokapet by SN Space Studio, photo 8"
   },
   {
    "id": "m062",
    "src": "/media/m062.webp",
    "w": 1280,
    "h": 963,
-   "alt": "New Project - Kokapet by SN Space Studio, photo 8"
+   "alt": "New Project - Kokapet by SN Space Studio, photo 9"
   },
   {
    "id": "m063",
    "src": "/media/m063.webp",
    "w": 1280,
    "h": 963,
-   "alt": "New Project - Kokapet by SN Space Studio, photo 9"
+   "alt": "New Project - Kokapet by SN Space Studio, photo 10"
   },
   {
    "id": "m064",
    "src": "/media/m064.webp",
    "w": 1280,
    "h": 963,
-   "alt": "New Project - Kokapet by SN Space Studio, photo 10"
+   "alt": "New Project - Kokapet by SN Space Studio, photo 11"
   },
   {
    "id": "m065",
    "src": "/media/m065.webp",
    "w": 1280,
    "h": 963,
-   "alt": "New Project - Kokapet by SN Space Studio, photo 11"
+   "alt": "New Project - Kokapet by SN Space Studio, photo 12"
   },
   {
    "id": "m066",
    "src": "/media/m066.webp",
    "w": 1280,
    "h": 963,
-   "alt": "New Project - Kokapet by SN Space Studio, photo 12"
+   "alt": "New Project - Kokapet by SN Space Studio, photo 13"
   },
   {
    "id": "m067",
    "src": "/media/m067.webp",
    "w": 1280,
    "h": 963,
-   "alt": "New Project - Kokapet by SN Space Studio, photo 13"
+   "alt": "New Project - Kokapet by SN Space Studio, photo 14"
   },
   {
    "id": "m068",
    "src": "/media/m068.webp",
    "w": 1280,
    "h": 963,
-   "alt": "New Project - Kokapet by SN Space Studio, photo 14"
+   "alt": "New Project - Kokapet by SN Space Studio, photo 15"
   },
   {
    "id": "m069",
    "src": "/media/m069.webp",
    "w": 1280,
    "h": 963,
-   "alt": "New Project - Kokapet by SN Space Studio, photo 15"
+   "alt": "New Project - Kokapet by SN Space Studio, photo 16"
   },
   {
    "id": "m070",
    "src": "/media/m070.webp",
    "w": 1280,
    "h": 963,
-   "alt": "New Project - Kokapet by SN Space Studio, photo 16"
+   "alt": "New Project - Kokapet by SN Space Studio, photo 17"
   },
   {
    "id": "m071",
    "src": "/media/m071.webp",
    "w": 1280,
    "h": 963,
-   "alt": "New Project - Kokapet by SN Space Studio, photo 17"
+   "alt": "New Project - Kokapet by SN Space Studio, photo 18"
   },
   {
    "id": "m072",
    "src": "/media/m072.webp",
    "w": 1280,
    "h": 963,
-   "alt": "New Project - Kokapet by SN Space Studio, photo 18"
+   "alt": "New Project - Kokapet by SN Space Studio, photo 19"
   },
   {
    "id": "m073",
    "src": "/media/m073.webp",
    "w": 1280,
    "h": 963,
-   "alt": "New Project - Kokapet by SN Space Studio, photo 19"
+   "alt": "New Project - Kokapet by SN Space Studio, photo 20"
   },
   {
    "id": "m074",
    "src": "/media/m074.webp",
    "w": 1280,
    "h": 963,
-   "alt": "New Project - Kokapet by SN Space Studio, photo 20"
+   "alt": "New Project - Kokapet by SN Space Studio, photo 21"
   },
   {
    "id": "m075",
    "src": "/media/m075.webp",
    "w": 1280,
    "h": 963,
-   "alt": "New Project - Kokapet by SN Space Studio, photo 21"
+   "alt": "New Project - Kokapet by SN Space Studio, photo 22"
   },
   {
    "id": "m076",
    "src": "/media/m076.webp",
    "w": 1280,
    "h": 963,
-   "alt": "New Project - Kokapet by SN Space Studio, photo 22"
+   "alt": "New Project - Kokapet by SN Space Studio, photo 23"
   },
   {
    "id": "m077",
    "src": "/media/m077.webp",
    "w": 1280,
    "h": 963,
-   "alt": "New Project - Kokapet by SN Space Studio, photo 23"
+   "alt": "New Project - Kokapet by SN Space Studio, photo 24"
   },
   {
    "id": "m078",
    "src": "/media/m078.webp",
    "w": 1280,
    "h": 963,
-   "alt": "New Project - Kokapet by SN Space Studio, photo 24"
+   "alt": "New Project - Kokapet by SN Space Studio, photo 25"
   },
   {
    "id": "m079",
    "src": "/media/m079.webp",
    "w": 1280,
    "h": 963,
-   "alt": "New Project - Kokapet by SN Space Studio, photo 25"
+   "alt": "New Project - Kokapet by SN Space Studio, photo 26"
   },
   {
    "id": "m080",
    "src": "/media/m080.webp",
    "w": 1280,
    "h": 576,
-   "alt": "New Project - Kokapet by SN Space Studio, photo 26"
+   "alt": "New Project - Kokapet by SN Space Studio, photo 27"
   },
   {
    "id": "m081",
@@ -4225,8 +4178,8 @@
    "path": "/project",
    "from": "/project",
    "label": "Portfolio",
-   "kind": "gallery",
-   "more": "project-more"
+   "kind": "page",
+   "ref": "project"
   },
   {
    "path": "/testimonial",
@@ -4246,8 +4199,8 @@
    "path": "/project-detail-seo-newproject7",
    "from": "/project-detail-seo-newproject7",
    "label": "Project Detail Seo Newproject7",
-   "kind": "services",
-   "more": "project-detail-seo-newproject7-more"
+   "kind": "page",
+   "ref": "project-detail-seo-newproject7"
   },
   {
    "path": "/project-detail-seo-newproject6",
@@ -4690,32 +4643,76 @@
      "heading": "Sibani Mohanty (Founder)",
      "paragraphs": [],
      "list": [],
-     "images": [
-      "m002"
-     ]
+     "images": []
     },
     {
      "heading": "Niraj Dubey (Co-founder)",
      "paragraphs": [],
      "list": [],
-     "images": [
-      "m003"
-     ]
+     "images": []
     }
    ],
    "faq": []
   },
   {
-   "id": "project-more",
+   "id": "project",
    "title": "Portfolio",
    "intro": [],
    "sections": [
+    {
+     "heading": "Our Projects",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Designs",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m005",
+      "m006",
+      "m007",
+      "m008",
+      "m009",
+      "m010",
+      "m011",
+      "m012",
+      "m013",
+      "m014",
+      "m015",
+      "m016",
+      "m017",
+      "m018",
+      "m019",
+      "m020",
+      "m021",
+      "m022",
+      "m023",
+      "m024",
+      "m025",
+      "m026",
+      "m027",
+      "m028",
+      "m029",
+      "m030",
+      "m031",
+      "m032",
+      "m033",
+      "m034",
+      "m035",
+      "m036",
+      "m037",
+      "m038"
+     ]
+    },
     {
      "heading": "Our Videos",
      "paragraphs": [],
      "list": [],
      "images": [
       "m039",
+      "m001",
       "m040",
       "m041",
       "m042",
@@ -4767,7 +4764,7 @@
    "faq": []
   },
   {
-   "id": "project-detail-seo-newproject7-more",
+   "id": "project-detail-seo-newproject7",
    "title": "Project Detail Seo Newproject7",
    "intro": [],
    "sections": [
@@ -4776,6 +4773,7 @@
      "paragraphs": [],
      "list": [],
      "images": [
+      "m005",
       "m055",
       "m056",
       "m057",
@@ -4803,6 +4801,14 @@
       "m079",
       "m080"
      ]
+    },
+    {
+     "heading": "Need To Redesign Your Living Space? Hire Us Now",
+     "paragraphs": [
+      "Contact Us"
+     ],
+     "list": [],
+     "images": []
     }
    ],
    "faq": []
@@ -5467,7 +5473,7 @@
      "paragraphs": [],
      "list": [],
      "images": [
-      "m452",
+      "m028",
       "m396",
       "m397",
       "m398",
