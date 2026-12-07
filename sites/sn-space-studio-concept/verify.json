@@ -1,14 +1,14 @@
 {
- "passed": false,
- "at": "2026-12-05T15:34:42.640Z",
+ "passed": true,
+ "at": "2026-12-07T08:01:59.747Z",
  "lighthouse": {
   "perf": 94,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 2.8,
+  "lcp_s": 2.7,
   "cls": 0.023,
-  "tbt_ms": 0,
-  "weight_kb": 334,
+  "tbt_ms": 5,
+  "weight_kb": 335,
   "runs": [
    94,
    94,
@@ -84,7 +84,7 @@
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 1.74 s, 282 KB loaded before scrolling (46 KB JS)"
+   "details": "LCP 1.71 s, 282 KB loaded before scrolling (46 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
@@ -103,8 +103,8 @@
   },
   {
    "check": "contact map pins the business (phone and desktop)",
-   "pass": false,
-   "details": "phone: the map is a text search with no place or coordinates, so it may show no pin (https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d951.1318929390152!2d78.4870032696237!3d17.53005127778419) | desktop: the map is a text search with no place or coordinates, so it may show no pin (https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d951.1318929390152!2d78.4870032696237!3d17.53005127778419)"
+   "pass": true,
+   "details": "https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d951.1318929390152!2d78.4870032696237!3d17.53005127778419!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2"
   },
   {
    "check": "phone: call bar, watermark and chat never cover each other or the footer",
@@ -113,8 +113,8 @@
   },
   {
    "check": "components work (dropdowns, lightbox, cards and links, forms, filters)",
-   "pass": false,
-   "details": "/: photo 1 opens another photo (m453 -> m158.webp) | /: a link cannot be clicked: \"Open photo: Project Detail Seo by SN Spa\" covered by span.plink__zoom"
+   "pass": true,
+   "details": ""
   },
   {
    "check": "every call, email and WhatsApp link is theirs",
@@ -139,12 +139,12 @@
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "294 frames, 95th percentile 16.7 ms, 0 over 50 ms"
+   "details": "295 frames, 95th percentile 16.7 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":94,\"a11y\":100,\"bp\":100,\"lcp_s\":2.8,\"cls\":0.023,\"tbt_ms\":0,\"weight_kb\":334,\"runs\":[94,94,94]}"
+   "details": "{\"perf\":94,\"a11y\":100,\"bp\":100,\"lcp_s\":2.7,\"cls\":0.023,\"tbt_ms\":5,\"weight_kb\":335,\"runs\":[94,94,94]}"
   }
  ]
 }

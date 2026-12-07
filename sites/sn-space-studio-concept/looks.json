@@ -1,0 +1,47 @@
+{
+ "passed": true,
+ "limit": {
+  "structure": 0.85,
+  "colour": 0.9
+ },
+ "compared": 7,
+ "closest": [
+  {
+   "site": "idesign-interiors-and-decors-concept",
+   "desktop": {
+    "structure": 0.903,
+    "colour": 0.836
+   },
+   "phone": {
+    "structure": 0.527,
+    "colour": 0.766
+   },
+   "tooAlike": false
+  },
+  {
+   "site": "tanmaya-interiors-concept",
+   "desktop": {
+    "structure": 0.879,
+    "colour": 0.833
+   },
+   "phone": {
+    "structure": 0.283,
+    "colour": 0.727
+   },
+   "tooAlike": false
+  },
+  {
+   "site": "home-swarga-concept",
+   "desktop": {
+    "structure": 0.606,
+    "colour": 0.833
+   },
+   "phone": {
+    "structure": 0.62,
+    "colour": 0.664
+   },
+   "tooAlike": false
+  }
+ ],
+ "alike": []
+}

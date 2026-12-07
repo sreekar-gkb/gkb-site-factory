@@ -1,0 +1,9 @@
+{
+ "project": "sn-space-studio-concept",
+ "at": "2026-12-07T08:13:21.387Z",
+ "stage": "preview",
+ "preview": "https://d8c991d8.sn-space-studio-concept.pages.dev",
+ "failed": [
+  "the check crashed (exit 1): }  Node.js v22.23.5"
+ ]
+}

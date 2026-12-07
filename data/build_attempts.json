@@ -43,10 +43,10 @@
   "lastOutcome": "live"
  },
  "190-sn-space-studio": {
-  "failed": 0,
+  "failed": 1,
   "passed": 0,
-  "last": "2026-12-05",
-  "lastOutcome": "verification failed",
+  "last": "2026-12-07",
+  "lastOutcome": "Deploy to Cloudflare Pages failed (exit 1)",
   "requeued": "2026-12-07: failures were pipeline blockers (map check, photo frame width, stretched photos), fixed"
  },
  "165-sri-aaradhya-interiors": {

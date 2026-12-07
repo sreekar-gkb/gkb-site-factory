@@ -1,5 +1,5 @@
 {
- "started": "2026-12-05T13:37:51.036Z",
+ "started": "2026-12-07T07:32:32.044Z",
  "steps": [
   {
    "name": "Pick the next business",
@@ -34,56 +34,38 @@
   {
    "name": "Build the site",
    "ok": true,
-   "seconds": 37,
+   "seconds": 38,
    "exit": 0
   },
   {
    "name": "Verify (16 checks)",
-   "ok": false,
-   "seconds": 1737,
-   "exit": 1
-  },
-  {
-   "name": "Verify (16 checks) (second try)",
-   "ok": false,
-   "seconds": 1743,
-   "exit": 1
-  },
-  {
-   "name": "Automatic fix 1",
    "ok": true,
-   "seconds": 0,
+   "seconds": 1730,
    "exit": 0
   },
   {
-   "name": "Build the site (fix 1)",
+   "name": "Looks different from earlier sites",
    "ok": true,
-   "seconds": 41,
-   "exit": 0
-  },
-  {
-   "name": "Verify after fix 1",
-   "ok": false,
-   "seconds": 1717,
-   "exit": 1
-  },
-  {
-   "name": "Verify after fix 1 (second try)",
-   "ok": false,
-   "seconds": 1735,
-   "exit": 1
-  },
-  {
-   "name": "Automatic fix 2",
-   "ok": false,
    "seconds": 0,
-   "exit": 3
+   "exit": 0
   },
   {
    "name": "Side-by-side comparison",
    "ok": true,
-   "seconds": 34,
+   "seconds": 33,
    "exit": 0
+  },
+  {
+   "name": "AI design review",
+   "ok": false,
+   "seconds": 600,
+   "exit": "SIGTERM"
+  },
+  {
+   "name": "Deploy to Cloudflare Pages (checked there, repaired if needed)",
+   "ok": false,
+   "seconds": 49,
+   "exit": 1
   }
  ],
  "resumedFrom": "build",
@@ -92,8 +74,8 @@
    "name": "SN Space Studio",
    "website": "https://snspacestudio.com/",
    "outcome": "failed",
-   "why": "verification failed",
-   "minutes": 117
+   "why": "Deploy to Cloudflare Pages failed (exit 1)",
+   "minutes": 41
   }
  ],
  "target": {
@@ -111,6 +93,6 @@
   }
  },
  "outcome": "failed",
- "why": "verification failed",
- "finished": "2026-12-05T15:35:16.467Z"
+ "why": "Deploy to Cloudflare Pages failed (exit 1)",
+ "finished": "2026-12-07T08:13:21.398Z"
 }
