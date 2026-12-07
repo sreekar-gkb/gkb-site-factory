@@ -213,7 +213,15 @@ jobs:
           gh label create daily-site --color 5319E7 --description "Daily site run" 2>/dev/null || true
           T=$(node -e "const s=require('./out/build/status.json');console.log((s.target?.name||'no site')+': '+s.outcome)" 2>/dev/null || echo "run failed")
           { cat out/build/summary.md 2>/dev/null || echo "No summary (the run stopped early)."; echo; echo "Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"; } > /tmp/body.md
-          gh issue create --title "Site of the day $(date -u +%F): $T" --label daily-site --body-file /tmp/body.md
+          U=$(gh issue create --title "Site of the day $(date -u +%F): $T" --label daily-site --body-file /tmp/body.md) && echo "ISSUE_URL=$U" >> "$GITHUB_ENV"; echo "$U"
+      # The result in the Zoho Cliq channel (pipeline/cliq-report.mjs); never fails the run.
+      - name: Message on Zoho Cliq
+        if: always() && steps.guard.outputs.skip != 'true' && env.DRY_RUN != '1'
+        env:
+          CLIQ_WEBHOOK_TOKEN: ${{ secrets.CLIQ_WEBHOOK_TOKEN }}
+          CLIQ_CHANNEL: ${{ secrets.CLIQ_CHANNEL }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: node pipeline/cliq-report.mjs daily || true
       # Cloudflare or network trouble (not a failed check: those are repaired in the run) is retried at once, from the
       # deploy step, once; anything else waits for the next retry run (every 2 hours).
       - name: Retry at once after Cloudflare or network trouble

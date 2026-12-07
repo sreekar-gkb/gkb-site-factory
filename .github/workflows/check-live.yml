@@ -84,6 +84,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           REPAIR: ${{ inputs.repair || 'yes' }}
+          # A failing site (or one repaired since) is messaged in the Zoho Cliq channel; passing sites are not.
+          CLIQ_WEBHOOK_TOKEN: ${{ secrets.CLIQ_WEBHOOK_TOKEN }}
+          CLIQ_CHANNEL: ${{ secrets.CLIQ_CHANNEL }}
         run: node pipeline/live-repair.mjs
       - uses: actions/upload-artifact@v4
         if: always()

@@ -1,11 +1,15 @@
 name: Test Zoho Cliq message
 # Sends one test message to the Cliq channel in the CLIQ_CHANNEL secret, to check the token and channel name work.
+# "sample" sends what a Daily site report looks like instead, made from an existing live site's records.
 on:
   workflow_dispatch:
     inputs:
       text:
         description: 'Message to send'
         default: 'Test from GKB Site Factory: Cliq messages work. Daily site results will arrive here.'
+      sample:
+        description: 'Send a sample Daily site report instead (from the records of this live site, e.g. tanmaya-interiors-concept)'
+        default: ''
 permissions:
   contents: read
 jobs:
@@ -22,4 +26,11 @@ jobs:
           CLIQ_WEBHOOK_TOKEN: ${{ secrets.CLIQ_WEBHOOK_TOKEN }}
           CLIQ_CHANNEL: ${{ secrets.CLIQ_CHANNEL }}
           TEXT: ${{ inputs.text }}
-        run: node pipeline/notify-cliq.mjs --strict "$TEXT"
+          SAMPLE: ${{ inputs.sample }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          if [ -n "$SAMPLE" ]; then
+            [ -f "sites/$SAMPLE/status.json" ] || { echo "No records in sites/$SAMPLE"; exit 1; }
+            mkdir -p out/build && cp "sites/$SAMPLE/status.json" "sites/$SAMPLE/target.json" out/build/
+            node pipeline/cliq-report.mjs daily
+          else node pipeline/notify-cliq.mjs --strict "$TEXT"; fi

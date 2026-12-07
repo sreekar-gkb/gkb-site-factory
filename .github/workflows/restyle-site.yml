@@ -114,7 +114,17 @@ jobs:
         run: |
           gh label create restyle --color 0E8A16 --description "Restyle a live site" 2>/dev/null || true
           { cat out/restyle/*.md 2>/dev/null || echo "No summary (the run stopped early)."; echo; echo "Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"; } > /tmp/body.md
-          gh issue create --title "Restyle $(date -u +%F): ${{ inputs.project }} (${{ inputs.change }})" --label restyle --body-file /tmp/body.md
+          U=$(gh issue create --title "Restyle $(date -u +%F): ${{ inputs.project }} (${{ inputs.change }})" --label restyle --body-file /tmp/body.md) && echo "ISSUE_URL=$U" >> "$GITHUB_ENV"; echo "$U"
+      # The result in the Zoho Cliq channel (pipeline/cliq-report.mjs); never fails the run.
+      - name: Message on Zoho Cliq
+        if: always()
+        env:
+          CLIQ_WEBHOOK_TOKEN: ${{ secrets.CLIQ_WEBHOOK_TOKEN }}
+          CLIQ_CHANNEL: ${{ secrets.CLIQ_CHANNEL }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          PROJECT: ${{ inputs.project }}
+          CHANGE: ${{ inputs.change }}
+        run: node pipeline/cliq-report.mjs restyle || true
       # Open Issues kept tidy (pipeline/tidy-issues.mjs): finished reports closed, email approvals left open.
       - name: Tidy the Issues
         if: always()
