@@ -14,13 +14,13 @@
   "paperAccent": "#9a4f0b"
  },
  "fonts": {
-  "display": "Marcellus",
-  "body": "Jost",
-  "css": "https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@400;600&display=swap",
-  "weight": 400
+  "display": "Josefin Sans",
+  "body": "Josefin Sans",
+  "css": "https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600&display=swap",
+  "weight": 600
  },
- "motion": "editorial",
- "radius": "sharp",
+ "motion": "calm",
+ "radius": "soft",
  "home": "practice",
  "pageImages": {
   "about": "m453",
@@ -30,34 +30,34 @@
   "careers": "m272",
   "gallery": "m090",
   "clients": "m157",
-  "team": "m158",
+  "team": "m452",
   "news": "m171",
   "blog": "m174",
   "contact": "m176"
  },
- "fontPair": "marcellus-jost",
+ "fontPair": "own-josefin-sans",
  "ground": "navy",
  "brandAccent": "#ef8221",
  "mode": "light",
  "rhythm": "ground-first",
- "shape": "rect",
- "cards": "solid",
- "buttons": "square",
+ "shape": "soft",
+ "cards": "lifted",
+ "buttons": "soft",
  "heads": "normal",
  "eyebrow": "line",
  "texture": "none",
  "recipe": {
   "hero": "editorial",
   "about": "panel",
-  "services": "list",
+  "services": "bento",
   "highlights": "statement",
   "projects": "feature",
   "stats": "band",
-  "process": "zigzag",
+  "process": "steps",
   "reviews": "spotlight",
   "logos": "band",
   "cta": "card",
-  "pageHero": "split",
+  "pageHero": "framed",
   "footer": "panel"
  },
  "params": {
@@ -71,18 +71,18 @@
    "plane": "layered"
   },
   "services": {
-   "flip": "no",
-   "ratio": "wide",
-   "orn": "grid"
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
   },
   "highlights": {
    "orn": "none",
-   "align": "center"
+   "align": "start"
   },
   "projects": {
    "flip": "no",
    "ratio": "wide",
-   "orn": "line",
+   "orn": "none",
    "plane": "flat"
   },
   "stats": {
@@ -90,11 +90,11 @@
   },
   "process": {
    "flip": "no",
-   "orn": "line",
+   "orn": "none",
    "plane": "flat"
   },
   "reviews": {
-   "orn": "line",
+   "orn": "none",
    "align": "start"
   },
   "logos": {
@@ -104,24 +104,23 @@
   },
   "cta": {
    "flip": "no",
-   "orn": "line",
+   "orn": "none",
    "align": "start",
    "plane": "layered"
   },
   "pageHero": {
    "flip": "no",
-   "ratio": "auto",
-   "orn": "line",
+   "orn": "none",
    "plane": "flat"
   },
   "footer": {
-   "orn": "line",
+   "orn": "none",
    "align": "start",
-   "plane": "flat"
+   "plane": "layered"
   },
   "motion": {
-   "reveal": "fade",
-   "pace": "even"
+   "reveal": "rise",
+   "pace": "brisk"
   }
  },
  "layout": {
@@ -141,11 +140,11 @@
    }
   },
   "services": {
-   "variant": "list",
+   "variant": "bento",
    "params": {
-    "flip": "no",
-    "ratio": "wide",
-    "orn": "grid"
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
    }
   },
   "highlights": null,
@@ -154,7 +153,7 @@
    "params": {
     "flip": "no",
     "ratio": "wide",
-    "orn": "line",
+    "orn": "none",
     "plane": "flat"
    }
   },
@@ -171,35 +170,34 @@
    "variant": "card",
    "params": {
     "flip": "no",
-    "orn": "line",
+    "orn": "none",
     "align": "start",
     "plane": "layered"
    }
   },
   "pageHero": {
-   "variant": "split",
+   "variant": "framed",
    "params": {
     "flip": "no",
-    "ratio": "auto",
-    "orn": "line",
+    "orn": "none",
     "plane": "flat"
    }
   },
   "footer": {
    "variant": "panel",
    "params": {
-    "orn": "line",
+    "orn": "none",
     "align": "start",
-    "plane": "flat"
+    "plane": "layered"
    }
   },
   "motion": {
-   "variant": "editorial",
+   "variant": "calm",
    "params": {
-    "reveal": "fade",
-    "pace": "even"
+    "reveal": "rise",
+    "pace": "brisk"
    }
   }
  },
- "note": "A clean, architectural light-mode design with sharp edges and a confident navy ground, using the brand's orange accent to highlight their practical, high-quality renovation services. (chosen by qwen/qwen3.8-27b; brand colours #184878, #486078, #304878, #ef8221, #25d366)"
+ "note": "The light mode with navy ground and warm orange accents creates a premium, airy feel that highlights the studio's residential focus and quality craftsmanship. (chosen by qwen/qwen3.8-27b; brand colours #184878, #486078, #304878, #ef8221, #25d366)"
 }
