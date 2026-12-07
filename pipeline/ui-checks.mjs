@@ -176,7 +176,9 @@ export async function uiChecks({ browser, BASE, paths, site, add, watch }) {
         // search pins only when Google happens to know them (Rainbow's showed an empty map): that fails, and the
         // repair rebuild looks up their coordinates (pipeline/build.mjs).
         const u = new URL(m.src), q = u.searchParams.get('q') || '';
-        const place = /!1s0x[0-9a-f]+|place_id|!2s[^!]{3,}/i.test(m.src) || /\/maps\/embed\/v1\/place/.test(u.pathname);
+        // !2z<base64> is a dropped pin at coordinates ("17°31'48.2"N 78°29'15.5"E": SN Space's own embed, run 36,
+        // showed its pin but failed here).
+        const place = /!1s0x[0-9a-f]+|place_id|!2s[^!]{3,}|!2z[A-Za-z0-9+/=_-]{8,}/i.test(m.src) || /\/maps\/embed\/v1\/place/.test(u.pathname);
         const coords = /^-?\d{1,2}\.\d{3,},\s*-?\d{1,3}\.\d{3,}/.test(q);
         if (!place && !coords) fails.push(`${dev}: the map is a text search with no place or coordinates, so it may show no pin (${m.src.slice(0, 110)})`);
       }

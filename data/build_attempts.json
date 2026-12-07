@@ -43,10 +43,11 @@
   "lastOutcome": "live"
  },
  "190-sn-space-studio": {
-  "failed": 2,
+  "failed": 0,
   "passed": 0,
   "last": "2026-12-05",
-  "lastOutcome": "verification failed"
+  "lastOutcome": "verification failed",
+  "requeued": "2026-12-07: failures were pipeline blockers (map check, photo frame width, stretched photos), fixed"
  },
  "165-sri-aaradhya-interiors": {
   "failed": 1,
@@ -55,9 +56,10 @@
   "lastOutcome": "Harvest their website (slow, polite) failed (exit 2)"
  },
  "075-ishera-groups": {
-  "failed": 2,
+  "failed": 0,
   "passed": 0,
   "last": "2026-12-06",
-  "lastOutcome": "verification failed"
+  "lastOutcome": "verification failed",
+  "requeued": "2026-12-07: failures were pipeline blockers (map check, photo frame width, stretched photos), fixed"
  }
 }

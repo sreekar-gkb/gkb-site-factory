@@ -13,6 +13,7 @@ import sharp from 'sharp';
 import { fixLight } from './lib/color.mjs';
 import * as L from './lib/layouts.mjs';
 import { uniquePhotos } from './unique-photos.mjs';
+import { prefit } from './lib/photo-fit.mjs';
 
 const T = JSON.parse(fs.readFileSync('out/build/target.json', 'utf8'));
 const site = JSON.parse(fs.readFileSync('out/build/content.json', 'utf8'));
@@ -63,7 +64,22 @@ if (!site.business.map && !site.business.geo && site.business.address) {
   if (!site.business.geo) console.log('Map pin: their address could not be located; the map searches their name and address');
   fs.writeFileSync('out/build/content.json', JSON.stringify(site, null, 1));
 }
+// Their own embed with only a view and no pin (no place, no !2z dropped pin) shows an empty map: its centre
+// coordinates (!3d lat, !2d lng) pin them instead.
+if (site.business.map && /\/maps\/embed\?pb=/.test(site.business.map) && !/!1s0x[0-9a-f]+|!2s[^!]{3,}|!2z[A-Za-z0-9+/=_-]{8,}/i.test(site.business.map)) {
+  const lat = +(/!3d(-?\d+\.\d+)/.exec(site.business.map) || [])[1], lng = +(/!2d(-?\d+\.\d+)/.exec(site.business.map) || [])[1];
+  if (lat && lng) { site.business.geo = { lat: +lat.toFixed(6), lng: +lng.toFixed(6) }; delete site.business.map; console.log(`Map pin: their embed has no pin; its centre ${lat},${lng} is used`); fs.writeFileSync('out/build/content.json', JSON.stringify(site, null, 1)); }
+}
 const spec = JSON.parse(fs.readFileSync('out/build/spec.json', 'utf8'));
+// Photos sharp enough for where they are shown large (hero, page banners, the big project tiles): lib/photo-fit.mjs.
+{
+  const changed = prefit(site, spec);
+  if (changed.length) {
+    console.log(`Sharper photos: ${changed.join('; ')}`);
+    fs.writeFileSync('out/build/content.json', JSON.stringify(site, null, 1));
+    fs.writeFileSync('out/build/spec.json', JSON.stringify(spec, null, 1));
+  }
+}
 spec.palette = fixLight(spec.palette); // light-ground text must pass on the card ground too (older specs predate this)
 const DIR = path.resolve('out/sites', T.project);
 const KIT = path.resolve('kit');

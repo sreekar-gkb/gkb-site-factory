@@ -24,7 +24,7 @@ const span = lastSpan(rest.length, cols);
   </div>
 </section>
 <style>
-  .pf { display: grid; grid-template-columns: 1.15fr 1fr; gap: clamp(14px, 2.4vw, 30px); align-items: stretch; }
+  .pf { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(14px, 2.4vw, 30px); align-items: stretch; }
   .pf > :global(.pf__big) { min-height: 360px; align-self: stretch; }
   .pf__grid { display: grid; grid-template-columns: repeat(var(--cols), 1fr); gap: clamp(10px, 1.6vw, 20px); align-content: start; }
   .pf__grid > :global(.pf__i) { aspect-ratio: 1; }

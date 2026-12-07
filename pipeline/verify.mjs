@@ -74,7 +74,7 @@ const paths = (!process.env.VERIFY_URL && fs.existsSync(DIST) ? walk(DIST)
   .sort((a, b) => (a === '/' ? -1 : b === '/' ? 1 : a.localeCompare(b)));
 // VERIFY_NO_GPU=1: a machine whose Chromium GPU process hangs (opening a page never returns) runs without it.
 const NO_GPU = process.env.VERIFY_NO_GPU === '1' ? ['--disable-gpu'] : [];
-const browser = await chromium.launch({ headless: true, args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', ...NO_GPU] });
+const browser = await chromium.launch({ headless: true, channel: process.env.PW_CHANNEL || undefined, args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', ...NO_GPU] });
 const errors = [];
 const watch = (pg, where) => {
   // Chrome's "Failed to load resource: ... 404" console line names no file, so HTTP errors are logged from the
@@ -428,7 +428,7 @@ await browser.close();
 if (!REMOTE) {
   // Own browser with default (GPU-style) compositing: the main one runs software WebGL (swiftshader) for the 3D
   // check, which makes every composited frame slow and would make this measurement meaningless.
-  const sb = await chromium.launch({ headless: true, args: NO_GPU });
+  const sb = await chromium.launch({ headless: true, channel: process.env.PW_CHANNEL || undefined, args: NO_GPU });
   const sp = await (await sb.newContext({ viewport: { width: 1440, height: 900 } })).newPage();
   await sp.goto(BASE + '/', { waitUntil: 'load' }); await sp.waitForTimeout(2500);
   await sp.evaluate(() => { window.__f = []; let last = performance.now(); const loop = n => { window.__f.push(n - last); last = n; requestAnimationFrame(loop); }; requestAnimationFrame(loop); });

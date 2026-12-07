@@ -9,6 +9,7 @@
 // Usage: node pipeline/fix.mjs    exit 0 = something was changed (rebuild and verify again), 3 = nothing it can fix
 import fs from 'node:fs';
 import * as L from './lib/layouts.mjs';
+import { swapStretched } from './lib/photo-fit.mjs';
 
 const read = (f, d = null) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return d; } };
 const verify = read('out/build/verify.json', {}), spec = read('out/build/spec.json'), site = read('out/build/content.json'), T = read('out/build/target.json', {});
@@ -16,6 +17,7 @@ const reg = read(process.env.KIT_REGISTRY || 'registry/kit-sites.json', []);
 const used = L.used(reg, T.project);
 const failed = (verify.results || []).filter(r => !r.pass).map(r => r.check);
 const done = [], notMine = [];
+let siteChanged = false;
 const lightHeroes = ['panorama', 'frame', 'fullbleed', 'editorial']; // one photo on the first screen
 const TITLES_ONLY = new Set(['list', 'bento']); // services layouts without the services' descriptions
 
@@ -63,9 +65,16 @@ for (const check of failed) {
     // The frame takes the photos' own shape: "wide" (16:10) for landscape photos, "tall" (4:5) for portrait ones
     // ("auto" is the variant's own shape, e.g. the list's 4:5, which kept cropping Tanmaya's 620x400 photos).
     const d = detailsOf(check);
-    // Blown up (a 720 px photo across a 1440 px banner): a variant that shows the photo smaller (split, framed).
-    const soft = slotsIn(d, /blurry: (\w+):/g);
-    for (const s of soft) otherVariant(s, 'photos stretched: a layout that shows them smaller');
+    // Blown up (a 720 px photo across a 1440 px banner): first one of their sharper photos goes there and the layout
+    // stays (lib/photo-fit.mjs; ISHERA, run 40: moving the hero to another full-width layout left it just as soft).
+    const sharper = swapStretched(site, spec, d);
+    if (sharper.changed.length) { done.push(...sharper.changed.map(c => `sharper photo: ${c}`)); siteChanged = true; }
+    // No sharper photo of theirs: a layout that shows the photo smaller (a hero beside its text or in a frame).
+    const soft = [...new Set([...d.matchAll(/(\w+): [\w-]+\.\w+ \d+px shown \d+px wide/g)].map(m => m[1]).filter(s => spec.recipe?.[s]))].filter(s => !sharper.slots.includes(s));
+    for (const s of soft) {
+      if (s === 'hero') setSlot('hero', ['split', 'frame', 'columns', 'arch', 'stack', 'mosaic'].filter(v => v !== spec.recipe.hero), {}, 'photos stretched: a hero that shows its photo smaller') || otherVariant(s, 'photos stretched: a layout that shows them smaller');
+      else otherVariant(s, 'photos stretched: a layout that shows them smaller');
+    }
     for (const s of slotsIn(d, /hard: (\w+):/g).filter(x => !soft.includes(x))) {
       const m = new RegExp(`${s}: \\S+ \\((\\d+)x(\\d+) in a`).exec(d);
       const want = m ? { ratio: +m[1] >= +m[2] * 1.15 ? 'wide' : +m[2] >= +m[1] * 1.15 ? 'tall' : 'square' } : { ratio: 'auto' };
@@ -88,6 +97,7 @@ for (const check of failed) {
 }
 spec.layout = L.layoutOf(spec, site);
 fs.writeFileSync('out/build/spec.json', JSON.stringify(spec, null, 1));
+if (siteChanged) fs.writeFileSync('out/build/content.json', JSON.stringify(site, null, 1));
 const log = read('out/build/fixes.json', []);
 log.push({ at: new Date().toISOString(), failed, changed: done, notFixable: notMine });
 fs.writeFileSync('out/build/fixes.json', JSON.stringify(log, null, 1));

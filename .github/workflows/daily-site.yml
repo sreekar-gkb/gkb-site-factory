@@ -119,7 +119,12 @@ jobs:
           if [ -n "$FROM" ]; then
             echo "run=$NUM" >> "$GITHUB_OUTPUT"; echo "from_step=$FROM" >> "$GITHUB_OUTPUT"; echo "::notice::Resuming Daily site run $NUM from $FROM"
           elif [ -n "$RETRY_ONLY" ]; then
-            echo "Retry run with nothing to resume: nothing to do"; echo "skip=true" >> "$GITHUB_OUTPUT"
+            # Nothing to resume and nothing live today: the day is not given up. The 00:30 run may never have started
+            # (GitHub dropped it on 7 Dec 2026) or both its businesses failed: a retry run builds the next business,
+            # up to MAX_TRIED businesses a day (the free models' daily quotas).
+            TRIED=$(node -e "const d=new Date().toISOString().slice(0,10);const a=require('./data/build_attempts.json');console.log(Object.values(a).filter(x=>x.last===d||String(x.at||'').startsWith(d)).length)")
+            if [ "$TRIED" -lt "${MAX_TRIED:-4}" ]; then echo "::notice::Nothing live today and $TRIED businesses tried: building the next business"
+            else echo "Nothing live today, but $TRIED businesses were already tried: nothing more today"; echo "skip=true" >> "$GITHUB_OUTPUT"; fi
           else echo "Building the next business"; fi
       - run: npm ci
         if: steps.guard.outputs.skip != 'true'
@@ -156,7 +161,8 @@ jobs:
           DEPLOY: ${{ env.DRY_RUN != '1' && (inputs.deploy || 'yes') == 'yes' && secrets.CLOUDFLARE_API_TOKEN != '' && '1' || '0' }}
           FROM_STEP: ${{ inputs.resume_run != '' && inputs.from_step || steps.guard.outputs.from_step || '' }}
           # A scheduled resume that fails again goes on to the next businesses, so the day is not lost.
-          AUTO_RESUME: ${{ steps.guard.outputs.run != '' && env.AS_SCHEDULE == 'daily' && '1' || '' }}
+          # Retry runs too (before 7 Dec 2026 a failed retry resume ended the day with nothing live).
+          AUTO_RESUME: ${{ steps.guard.outputs.run != '' && env.AS_SCHEDULE != '' && '1' || '' }}
         run: node pipeline/daily.mjs "${{ inputs.slug }}"
       # A site that went live keeps its harvest (their pages and photos, as its content map points into them) in the
       # private "harvests" release, so restyle-site.yml can rebuild or redesign it later. Run artifacts expire in days.

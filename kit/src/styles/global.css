@@ -117,7 +117,10 @@ html[data-buttons="square"] { --btn-r: 2px; } html[data-buttons="soft"] { --btn-
 .link-arrow:hover svg { transform: translateX(5px); }
 
 /* ---------- photos, shapes, cards ---------- */
-.photo { position: relative; overflow: hidden; background: var(--raised); border-radius: var(--r-lg); }
+/* min-width: 0: a photo frame with a fixed shape (data-ratio) stretched to its row's height would otherwise widen its
+   grid column to height x ratio (SN Space, run 36: a 16:10 tile 1,972 px wide on a 1,440 px screen, past the edge,
+   its links unclickable). A grid item's minimum width is its content's; a photo frame's should be nothing, and it never outgrows its column. */
+.photo { position: relative; overflow: hidden; background: var(--raised); border-radius: var(--r-lg); min-width: 0; max-width: 100%; }
 .photo img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.1s cubic-bezier(.2,.7,.2,1); }
 a.photo:hover img, .photo:hover > img { transform: scale(1.03); }
 html[data-shape="rect"] .shape { border-radius: 2px; }
@@ -204,6 +207,10 @@ html[data-logo="plate"] .nav__brand img, html[data-logo="plate"] .ft__brand img 
 [data-ratio="tall"] .p-ratio { aspect-ratio: 4 / 5 !important; height: auto !important; }
 [data-ratio="square"] .p-ratio { aspect-ratio: 1 !important; height: auto !important; }
 [data-ratio="wide"] .p-ratio { aspect-ratio: 16 / 10 !important; height: auto !important; }
+/* A fixed shape is measured from the frame's width: a frame stretched to its row's height (projects "feature": the big
+   photo stretched to the grid beside it) would keep the shape by growing sideways past its column (SN Space, run 36: 16:10 at 1,233 px tall = 1,972 px
+   wide on a 1,440 px screen, its links covered). Start-aligned and as wide as its column, the shape holds. */
+[data-ratio="tall"] .pf__big, [data-ratio="square"] .pf__big, [data-ratio="wide"] .pf__big { align-self: start !important; min-height: 0 !important; }
 [data-align="center"] .head, [data-align="center"] .p-text { text-align: center; margin-inline: auto; }
 [data-align="center"] .p-text p, [data-align="center"] .head p, [data-align="center"] .p-text h2 { margin-inline: auto; }
 [data-align="center"] .p-text .btns, [data-align="center"] .head--split, [data-align="center"] .p-text .eyebrow { justify-content: center; }

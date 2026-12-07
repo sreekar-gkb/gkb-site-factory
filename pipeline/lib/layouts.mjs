@@ -54,17 +54,29 @@ export function count(site, slot, kind = 'either') {
     default: return photoPool(site).length;
   }
 }
-/** Whether their content suits a variant as it is (no fallback needed). */
-export function fits(site, slot, v) {
+/** Heroes that spread their photo across the whole screen (about 1,450-1,700 px wide on a desktop). */
+export const WIDE_HEROES = new Set(['fullbleed', 'editorial', 'panorama']);
+/** Their widest landscape work photo (logos left out): what a full-screen hero could show. */
+export const sharpestLandscape = site => Math.max(0, ...(site.images || [])
+  .filter(i => i.w && i.h && i.w / i.h >= 1.1 && i.w / i.h <= 2.8 && !(site.clients?.logos || []).includes(i.id)).map(i => i.w));
+/** A full-screen hero needs a photo this wide (the check fails a photo shown over 1.75x its width). */
+export const WIDE_HERO_MIN = 1100;
+/**
+ * Whether their content suits a variant as it is (no fallback needed). With `photos` (choosing a design), a
+ * full-screen hero also needs a photo sharp enough for it: ISHERA (run 40) had only 770 px photos, its editorial hero
+ * showed one 1,690 px wide and failed "photos shown well" in every repair round.
+ */
+export function fits(site, slot, v, { photos = true } = {}) {
   if (slot === 'motion') return true;
   const o = CAT.recipe[slot][v];
+  if (photos && slot === 'hero' && WIDE_HEROES.has(v) && sharpestLandscape(site) < WIDE_HERO_MIN) return false;
   return !!o && count(site, slot, o.kind) >= o.min && (!o.stats || !!site.stats);
 }
 /** The variant a site actually shows for a choice (the catalog's fallback chain, as recipe.ts fit). */
 export function shownVariant(site, slot, v) {
   if (slot === 'motion') return v;
   let cur = CAT.recipe[slot][v] ? v : variants(slot)[0];
-  for (let k = 0; k < 8 && !fits(site, slot, cur) && CAT.recipe[slot][cur].fallback; k++) cur = CAT.recipe[slot][cur].fallback;
+  for (let k = 0; k < 8 && !fits(site, slot, cur, { photos: false }) && CAT.recipe[slot][cur].fallback; k++) cur = CAT.recipe[slot][cur].fallback;
   return cur;
 }
 /** Whether the slot appears on the site at all (a site without reviews has no reviews layout). */
@@ -76,7 +88,7 @@ export function isShown(site, slot, recipe) {
     case 'stats': return !!site.stats && recipe.hero !== 'split';
     case 'process': return !!site.process;
     case 'reviews': return !!site.testimonials;
-    case 'logos': return !!site.clients && fits(site, 'logos', shownVariant(site, 'logos', recipe.logos));
+    case 'logos': return !!site.clients && fits(site, 'logos', shownVariant(site, 'logos', recipe.logos), { photos: false });
     default: return true;
   }
 }
