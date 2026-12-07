@@ -121,7 +121,6 @@ jobs:
         env:
           CLIQ_WEBHOOK_TOKEN: ${{ secrets.CLIQ_WEBHOOK_TOKEN }}
           CLIQ_CHANNEL: ${{ secrets.CLIQ_CHANNEL }}
-          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
           PROJECT: ${{ inputs.project }}
           CHANGE: ${{ inputs.change }}
         run: node pipeline/cliq-report.mjs restyle || true

@@ -32,7 +32,7 @@ const run = `${process.env.GITHUB_SERVER_URL}/${process.env.GITHUB_REPOSITORY}/a
 if (v?.passed) {
   if (repairOn) for (const i of open) gh('issue', 'close', String(i.number), '--comment', `${URL_} passes every check again (${run}).`);
   console.log(`${P}: passes${open.length && repairOn ? `; closed #${open.map(i => i.number).join(', #')}` : ''}`);
-  if (open.length) await sendCliq(`✅ *Live check: ${P}* passes every check again\n${URL_}\nRun: ${run}`);
+  if (open.length) await sendCliq(`✅ *Live check: ${P}* fixed\n${URL_}`);
   process.exit(0);
 }
 
@@ -41,10 +41,8 @@ const failed = v ? results.map(r => `- **${r.check}**${r.details ? `: ${String(r
 const body = `${URL_} failed the daily check.\n\n${failed.join('\n')}\n\nRun: ${run}`;
 // What failed, for the repair step (pipeline/restyle.mjs FIX_CHECKS: "check::details|check::details").
 const fixChecks = results.map(r => `${r.check}::${String(r.details || '').replace(/[|\n]/g, ' ').slice(0, 300)}`).join('|').slice(0, 3000);
-// One Cliq message per failing site: what failed and what happens next.
-const cliq = next => sendCliq([`❌ *Live check: ${P}* failed`, URL_,
-  ...(v ? results.slice(0, 6).map(r => `- ${r.check}${r.details ? `: ${String(r.details).replace(/\s+/g, ' ').slice(0, 120)}` : ''}`) : ['- the check did not run']),
-  `Next: ${next}`, `Run: ${run}`].join('\n'));
+// One short Cliq message per failing site: the site, its link and what happens next (details in the Issue).
+const cliq = next => sendCliq([`❌ *Live check failed: ${P}*`, URL_, `Next: ${next}`].join('\n'));
 const repair = change => gh('workflow', 'run', 'restyle-site.yml', '-f', `project=${P}`, '-f', `change=${change}`, '-f', 'deploy=yes', '-f', `fixes=${fixChecks}`);
 
 if (!repairOn) {

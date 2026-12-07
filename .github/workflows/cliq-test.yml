@@ -1,15 +1,20 @@
-name: Test Zoho Cliq message
-# Sends one test message to the Cliq channel in the CLIQ_CHANNEL secret, to check the token and channel name work.
-# "sample" sends what a Daily site report looks like instead, made from an existing live site's records.
+name: Send to Zoho Cliq
+# Sends a message to the Cliq channel in the CLIQ_CHANNEL secret: every live site's link (all-links), a sample
+# Site of the day message from a live site's records (sample), or your own text (the token and channel check).
 on:
   workflow_dispatch:
     inputs:
-      text:
-        description: 'Message to send'
-        default: 'Test from GKB Site Factory: Cliq messages work. Daily site results will arrive here.'
+      what:
+        description: 'What to send'
+        type: choice
+        options: [all-links, sample, text]
+        default: all-links
       sample:
-        description: 'Send a sample Daily site report instead (from the records of this live site, e.g. tanmaya-interiors-concept)'
-        default: ''
+        description: 'For sample: the live site whose records to use'
+        default: 'tanmaya-interiors-concept'
+      text:
+        description: 'For text: the message'
+        default: 'Test from GKB Site Factory: Cliq messages work.'
 permissions:
   contents: read
 jobs:
@@ -21,16 +26,19 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Send the test message
+      - name: Send
         env:
           CLIQ_WEBHOOK_TOKEN: ${{ secrets.CLIQ_WEBHOOK_TOKEN }}
           CLIQ_CHANNEL: ${{ secrets.CLIQ_CHANNEL }}
-          TEXT: ${{ inputs.text }}
+          WHAT: ${{ inputs.what }}
           SAMPLE: ${{ inputs.sample }}
-          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          TEXT: ${{ inputs.text }}
         run: |
-          if [ -n "$SAMPLE" ]; then
-            [ -f "sites/$SAMPLE/status.json" ] || { echo "No records in sites/$SAMPLE"; exit 1; }
-            mkdir -p out/build && cp "sites/$SAMPLE/status.json" "sites/$SAMPLE/target.json" out/build/
-            node pipeline/cliq-report.mjs daily
-          else node pipeline/notify-cliq.mjs --strict "$TEXT"; fi
+          case "$WHAT" in
+            all-links) node pipeline/cliq-report.mjs all ;;
+            sample)
+              [ -f "sites/$SAMPLE/status.json" ] || { echo "No records in sites/$SAMPLE"; exit 1; }
+              mkdir -p out/build && cp "sites/$SAMPLE/status.json" "sites/$SAMPLE/target.json" out/build/
+              node pipeline/cliq-report.mjs daily ;;
+            *) node pipeline/notify-cliq.mjs --strict "$TEXT" ;;
+          esac

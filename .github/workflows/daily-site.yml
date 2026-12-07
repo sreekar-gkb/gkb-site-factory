@@ -220,7 +220,6 @@ jobs:
         env:
           CLIQ_WEBHOOK_TOKEN: ${{ secrets.CLIQ_WEBHOOK_TOKEN }}
           CLIQ_CHANNEL: ${{ secrets.CLIQ_CHANNEL }}
-          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: node pipeline/cliq-report.mjs daily || true
       # Cloudflare or network trouble (not a failed check: those are repaired in the run) is retried at once, from the
       # deploy step, once; anything else waits for the next retry run (every 2 hours).
