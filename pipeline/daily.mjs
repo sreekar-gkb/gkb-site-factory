@@ -78,7 +78,10 @@ function retry(name, cmd, args, opts) {
 function record(T) {
   const attempts = read('data/build_attempts.json', {});
   const a = attempts[T.slug] || { failed: 0, passed: 0 };
-  if (outcome === 'live') a.passed = (a.passed || 0) + 1; else if (canDeploy && !a.unreachable && !status.outOfTime) a.failed = (a.failed || 0) + 1;
+  // Cloudflare or network trouble at deploy (exit 1) is not the business's failure: it is retried from deploy and
+  // never counts toward the two failures that take a business out of the queue (SN Space, run 43).
+  const infra = /Deploy to Cloudflare Pages failed \(exit 1\)/.test(why);
+  if (outcome === 'live') a.passed = (a.passed || 0) + 1; else if (canDeploy && !a.unreachable && !status.outOfTime && !infra) a.failed = (a.failed || 0) + 1;
   a.last = new Date().toISOString().slice(0, 10); a.lastOutcome = outcome === 'live' ? 'live' : why.slice(0, 160);
   attempts[T.slug] = a; fs.writeFileSync('data/build_attempts.json', JSON.stringify(attempts, null, 1));
   // Reviewable inputs of every run, kept in the repo (the built site itself is rebuilt from these).
