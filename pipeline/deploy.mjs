@@ -56,7 +56,7 @@ const checkDeployed = async (url, out) => {
   let crash = '';
   for (let i = 1; i <= 2; i++) {
     fs.rmSync(out, { force: true });
-    const r = spawnSync(process.execPath, ['pipeline/verify.mjs'], { env: { ...process.env, VERIFY_URL: url, VERIFY_OUT: out }, stdio: ['ignore', 'inherit', 'pipe'], encoding: 'utf8', timeout: 1200000 });
+    const r = spawnSync(process.execPath, ['pipeline/verify.mjs'], { env: { ...process.env, VERIFY_URL: url, VERIFY_OUT: out }, stdio: ['ignore', 'inherit', 'pipe'], encoding: 'utf8', timeout: 3600000 });
     if (r.stderr) process.stderr.write(r.stderr);
     if (r.status === 0) return { ok: true };
     crash = fs.existsSync(out) ? '' : `the check crashed (exit ${r.status ?? r.signal}): ${String(r.stderr || r.error?.message || '').trim().split('\n').slice(-3).join(' ').slice(0, 300)}`;

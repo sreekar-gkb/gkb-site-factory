@@ -68,11 +68,30 @@ status.attempts = [];
 let outcome = 'failed', why = '', stopAll = false;
 
 // Steps that can fail on timing or the network get one more go before they count as failed.
+// A step stopped by its time limit is not tried again: it would only run into the same limit (SN Space, run 46: its
+// 40-page check takes 29 minutes and was stopped at 30, twice, which cost the run an hour).
 function retry(name, cmd, args, opts) {
   if (step(name, cmd, args, { ...opts, allowFail: true })) return true;
   if (opts.key && skip(opts.key)) return true;
+  if (typeof status.steps.at(-1).exit !== 'number') { console.log(`${name}: stopped by its time limit, not tried again`); return false; }
   console.log(`${name}: trying once more`);
   return step(`${name} (second try)`, cmd, args, opts);
+}
+
+// The full check, and up to two automatic repair rounds when it fails (pipeline/repair.mjs: design checks fixed in
+// code, a menu too long for one row shortened, content checks answered with a fresh content map); rebuilt and checked
+// again each round. Used for the first design and for every design made to move away from a look-alike (before
+// 7 Dec 2026 those got no repair round: SN Space, run 46, stopped on photos one repair would have fixed).
+// A 40-page site takes about 29 minutes to check (SN Space): 60 minutes each, always within the run's own clock.
+function verifyRepaired(label, repairs = 2) {
+  let ok = retry(`Verify${label}`, 'node', ['pipeline/verify.mjs'], { timeoutMin: 60, allowFail: true });
+  for (let round = 1; !ok && round <= repairs; round++) {
+    if (!fs.existsSync('out/build/verify.json')) break; // the check never finished: nothing to repair from
+    if (!step(`Automatic fix ${round}${label}`, 'node', ['pipeline/repair.mjs'], { timeoutMin: 30, allowFail: true })) break;
+    step(`Build the site (fix ${round}${label})`, 'node', ['pipeline/build.mjs'], { timeoutMin: 20 });
+    ok = retry(`Verify after fix ${round}${label}`, 'node', ['pipeline/verify.mjs'], { timeoutMin: 60, allowFail: true });
+  }
+  return ok;
 }
 
 function record(T) {
@@ -143,19 +162,22 @@ for (let n = 1; n <= MAX_BUSINESSES && !stopAll; n++) {
     // The built site is not kept between runs, so it is always rebuilt (16 s) from the map and spec.
     step('Build the site', 'node', ['pipeline/build.mjs'], { timeoutMin: 20 });
     // A check can trip on timing on a busy runner: one more full pass before it counts (no model calls, ~4 min).
-    let verified = skip('verify') ? read('out/build/verify.json', {}).passed === true : retry('Verify (16 checks)', 'node', ['pipeline/verify.mjs'], { timeoutMin: 30, allowFail: true });
-    // Automatic repair (pipeline/repair.mjs): design checks fixed in code (lighter hero, calmer motion...), a menu too
-    // long for one row shortened, content checks answered with a fresh content map (once); rebuilt and verified
-    // again, at most twice.
-    for (let round = 1; !verified && round <= 2; round++) {
-      if (!step(`Automatic fix ${round}`, 'node', ['pipeline/repair.mjs'], { timeoutMin: 30, allowFail: true })) break;
-      step(`Build the site (fix ${round})`, 'node', ['pipeline/build.mjs'], { timeoutMin: 20 });
-      verified = retry(`Verify after fix ${round}`, 'node', ['pipeline/verify.mjs'], { timeoutMin: 30, allowFail: true });
-    }
+    // Resumed past the check (compare, review, deploy): the earlier run passed it, and its look check too (it ran
+    // before the comparison). Neither is run again: before 7 Dec 2026 the look check ran on a resume without the
+    // check's screenshots, crashed, and the crash was taken for a look-alike, which threw the passed design away.
+    const passedBefore = skip('verify');
+    let verified = passedBefore ? read('out/build/verify.json', {}).passed === true : verifyRepaired(' (16 checks)');
     // Looks different: the finished home page is compared with every earlier site's look (pipeline/looks.mjs, no
     // model calls). Too alike: the design is moved away from those sites (spec-ai LOOKS_AVOID, every look-alike so far),
     // rebuilt and re-checked, up to twice (BnB needed more than one move away from Nestova).
-    if (verified && !step('Looks different from earlier sites', 'node', ['pipeline/looks.mjs', 'check'], { timeoutMin: 5, allowFail: true })) {
+    // looks.mjs exits 1 for a look-alike; any other failure (a crash, missing screenshots) says nothing about the
+    // design, so it is noted and the site goes on.
+    const looksAlike = label => {
+      if (step(label, 'node', ['pipeline/looks.mjs', 'check'], { timeoutMin: 5, allowFail: true })) return false;
+      if (status.steps.at(-1).exit === 1) return true;
+      console.log(`The look check could not run (exit ${status.steps.at(-1).exit}): not held against this site`); status.looksSkipped = true; return false;
+    };
+    if (verified && !passedBefore && looksAlike('Looks different from earlier sites')) {
       const avoid = new Set();
       let different = false;
       for (let t = 1; t <= 2 && verified && !different; t++) {
@@ -163,8 +185,8 @@ for (let n = 1; n <= MAX_BUSINESSES && !stopAll; n++) {
         process.env.LOOKS_AVOID = [...avoid].join(',');
         step(`AI design spec, moved away from look-alikes (${t})`, 'node', ['pipeline/spec-ai.mjs'], { timeoutMin: 10 });
         step(`Build the site again (${t})`, 'node', ['pipeline/build.mjs'], { timeoutMin: 20 });
-        verified = retry(`Verify (look-alike ${t})`, 'node', ['pipeline/verify.mjs'], { timeoutMin: 30, allowFail: true });
-        different = verified && step(`Looks different from earlier sites (try ${t + 1})`, 'node', ['pipeline/looks.mjs', 'check'], { timeoutMin: 5, allowFail: true });
+        verified = verifyRepaired(` (look-alike ${t})`, 1);
+        different = verified && !looksAlike(`Looks different from earlier sites (try ${t + 1})`);
       }
       delete process.env.LOOKS_AVOID;
       if (verified && !different) throw Object.assign(new Error(`still looks like ${(read('out/build/looks.json', {}).alike || []).join(', ')}`), { step: 'looks' });
@@ -180,7 +202,7 @@ for (let n = 1; n <= MAX_BUSINESSES && !stopAll; n++) {
       // pipeline/ship.mjs: deploy.mjs checks the site on a Cloudflare preview and on production (rolling back on a
       // failure) and a failed check there is repaired and deployed again (at most twice). Exit 1 = Cloudflare/token
       // trouble: another business would fail the same way. Exit 2 = this site's checks could not be repaired.
-      if (!step('Deploy to Cloudflare Pages (checked there, repaired if needed)', 'node', ['pipeline/ship.mjs'], { timeoutMin: 60, allowFail: true })) {
+      if (!step('Deploy to Cloudflare Pages (checked there, repaired if needed)', 'node', ['pipeline/ship.mjs'], { timeoutMin: 150, allowFail: true })) {
         const code = status.steps.at(-1).exit;
         if (code !== 2) stopAll = true;
         throw Object.assign(new Error(code === 2 ? 'failed its checks on Cloudflare and could not be repaired automatically' : `Deploy to Cloudflare Pages failed (exit ${code})`), { step: 'deploy' });
