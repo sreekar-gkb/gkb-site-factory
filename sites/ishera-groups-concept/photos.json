@@ -1,36 +1,26 @@
 {
- "source": "gemini-3.8-flash",
- "hero": "m030",
- "intro": "m043",
+ "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
+ "hero": "m016",
+ "intro": "m006",
  "featured": [
-  "m031",
+  "m007",
+  "m008",
+  "m014",
+  "m015",
+  "m028",
+  "m030",
   "m034",
-  "m037",
-  "m040",
-  "m042",
-  "m052",
-  "m054",
-  "m055"
+  "m036"
  ],
  "logos": [
-  "m004",
-  "m018",
-  "m021"
- ],
- "people": [
-  "m003",
-  "m017",
-  "m046",
-  "m056"
- ],
- "decorative": [
   "m001",
   "m002",
+  "m003",
   "m004",
-  "m016",
-  "m018",
-  "m019",
-  "m020",
+  "m005"
+ ],
+ "people": [],
+ "decorative": [
   "m021",
   "m022",
   "m023",
@@ -38,14 +28,7 @@
   "m025",
   "m026",
   "m027",
-  "m033",
-  "m039",
-  "m045",
-  "m051",
-  "m053",
-  "m059",
-  "m060",
   "m061"
  ],
- "notes": "Good variety of sharp residential and commercial interior project photos, though panoramic banner images are completely underexposed."
+ "notes": "Most photos are clear and of good quality, but some have low resolution or appear to be logos or icons."
 }

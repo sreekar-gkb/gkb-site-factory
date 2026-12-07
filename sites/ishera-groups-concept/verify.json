@@ -1,18 +1,18 @@
 {
  "passed": false,
- "at": "2026-12-06T14:26:18.978Z",
+ "at": "2026-12-07T10:04:52.637Z",
  "lighthouse": {
-  "perf": 93,
+  "perf": 96,
   "a11y": 100,
   "bp": 96,
-  "lcp_s": 2.9,
+  "lcp_s": 2.5,
   "cls": 0,
   "tbt_ms": 0,
-  "weight_kb": 410,
+  "weight_kb": 304,
   "runs": [
-   93,
-   93,
-   94
+   96,
+   96,
+   96
   ]
  },
  "results": [
@@ -28,8 +28,8 @@
   },
   {
    "check": "all 39 photos appear and load",
-   "pass": true,
-   "details": "missing 0 ; broken 0 "
+   "pass": false,
+   "details": "missing 1 /media/m009.webp; broken 0 "
   },
   {
    "check": "all 139 text blocks and contact facts present",
@@ -84,7 +84,7 @@
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 2.32 s, 364 KB loaded before scrolling (64 KB JS)"
+   "details": "LCP 0.62 s, 252 KB loaded before scrolling (46 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
@@ -99,7 +99,7 @@
   {
    "check": "photos shown well: not stretched, not cropped away, not repeated, no overlapping sections",
    "pass": false,
-   "details": "desktop /: stretched or blurry: hero: m030.webp 770px shown 1687px wide, projects: m015.webp 405px shown 1049px wide"
+   "details": "phone /: cropped too hard: services: m003.webp (370x250 in a 358x480 frame), services: m005.webp (370x250 in a 358x480 frame) | desktop /: cropped too hard: services: m003.webp (370x250 in a 399x560 frame), services: m005.webp (370x250 in a 399x560 frame)"
   },
   {
    "check": "contact map pins the business (phone and desktop)",
@@ -112,7 +112,7 @@
    "details": ""
   },
   {
-   "check": "components work (dropdowns, rails, lightbox, cards and links, forms, accordions)",
+   "check": "components work (dropdowns, lightbox, cards and links, forms, accordions)",
    "pass": true,
    "details": ""
   },
@@ -139,12 +139,12 @@
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "313 frames, 95th percentile 16.7 ms, 0 over 50 ms"
+   "details": "294 frames, 95th percentile 16.7 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":93,\"a11y\":100,\"bp\":96,\"lcp_s\":2.9,\"cls\":0,\"tbt_ms\":0,\"weight_kb\":410,\"runs\":[93,93,94]}"
+   "details": "{\"perf\":96,\"a11y\":100,\"bp\":96,\"lcp_s\":2.5,\"cls\":0,\"tbt_ms\":0,\"weight_kb\":304,\"runs\":[96,96,96]}"
   }
  ]
 }

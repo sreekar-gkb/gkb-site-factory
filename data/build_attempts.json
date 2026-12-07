@@ -56,9 +56,9 @@
   "lastOutcome": "Harvest their website (slow, polite) failed (exit 2)"
  },
  "075-ishera-groups": {
-  "failed": 0,
+  "failed": 1,
   "passed": 0,
-  "last": "2026-12-06",
+  "last": "2026-12-07",
   "lastOutcome": "verification failed",
   "requeued": "2026-12-07: failures were pipeline blockers (map check, photo frame width, stretched photos), fixed"
  }
