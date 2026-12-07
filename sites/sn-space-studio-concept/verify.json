@@ -1,6 +1,6 @@
 {
  "passed": false,
- "at": "2026-12-07T12:34:15.453Z",
+ "at": "2026-12-07T15:32:03.291Z",
  "lighthouse": {
   "perf": 95,
   "a11y": 100,
@@ -84,7 +84,7 @@
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 2.16 s, 271 KB loaded before scrolling (46 KB JS)"
+   "details": "LCP 2.43 s, 271 KB loaded before scrolling (46 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
@@ -99,7 +99,7 @@
   {
    "check": "photos shown well: not stretched, not cropped away, not repeated, no overlapping sections",
    "pass": false,
-   "details": "phone /: cropped too hard: services: m005.webp (358x269 in a 358x480 frame) | desktop /project-detail-seo-3bhkflat8: stretched or blurry: pageHero: m028.webp 540px shown 1265px wide | desktop /project-detail-seo-dentalclinicatkompally: stretched or blurry: pageHero: m026.webp 540px shown 1265px wide | desktop /project-detail-seo-newproject5-2: stretched or blurry: pageHero: m015.webp 590px shown 1265px wide"
+   "details": "phone /: cropped too hard: services: m005.webp (358x269 in a 358x480 frame) | desktop /: stretched or blurry: cta: m028.webp 540px shown 1440px wide | desktop /about: stretched or blurry: cta: m028.webp 540px shown 1440px wide | desktop /project: stretched or blurry: cta: m028.webp 540px shown 1440px wide | desktop /project-detail-seo-2bhkflat6: stretched or blurry: cta: m028.webp 540px shown 1440px wide | desktop /project-detail-seo-3bhkflat10: stretched or blurry: cta: m028.webp 540px shown 1440px wide | desktop /project-detail-seo-3bhkflat5: stretched or blurry: cta: m028.webp 540px shown 1440px wide | desktop /project-detail-seo-3bhkflat8: stretched or blurry: cta: m028.webp 540px shown 1440px wide"
   },
   {
    "check": "contact map pins the business (phone and desktop)",
@@ -139,7 +139,7 @@
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "310 frames, 95th percentile 16.7 ms, 0 over 50 ms"
+   "details": "327 frames, 95th percentile 16.7 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
