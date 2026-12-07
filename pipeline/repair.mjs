@@ -18,8 +18,11 @@ const run = (...args) => spawnSync('node', args, { stdio: 'inherit', env: proces
 const done = [];
 console.log(`Failed checks: ${failed.map(r => r.check).join('; ') || 'none'}`);
 
-// 1. Design.
-if (failed.some(r => /LCP|Lighthouse|sideways|smooth scrolling|section appears|photo, frame and section|photos shown well/.test(r.check)) && run('pipeline/fix.mjs') === 0) done.push('design (fix.mjs)');
+// 1. Design. Not for a live site (LOCK_DESIGN=1, set by pipeline/restyle.mjs for a rebuild): once a site is built and
+//    deployed its design is final, so only content, menu and map repairs apply to it.
+const locked = process.env.LOCK_DESIGN === '1';
+if (locked) console.log('Design locked (a live site): layouts are not changed, only content, menu and map');
+if (!locked && failed.some(r => /LCP|Lighthouse|sideways|smooth scrolling|section appears|photo, frame and section|photos shown well/.test(r.check)) && run('pipeline/fix.mjs') === 0) done.push('design (fix.mjs)');
 
 // A map with no pin: the next build looks up their coordinates (pipeline/build.mjs), unless they are already there.
 if (failed.some(r => /contact map pins/.test(r.check))) {

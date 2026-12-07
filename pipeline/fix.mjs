@@ -11,6 +11,9 @@ import fs from 'node:fs';
 import * as L from './lib/layouts.mjs';
 import { swapStretched } from './lib/photo-fit.mjs';
 
+// A live site's design is final (LOCK_DESIGN=1, pipeline/restyle.mjs rebuild): nothing here may change it.
+if (process.env.LOCK_DESIGN === '1') { console.log('Design locked (a live site): nothing changed'); process.exit(3); }
+
 const read = (f, d = null) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return d; } };
 const verify = read('out/build/verify.json', {}), spec = read('out/build/spec.json'), site = read('out/build/content.json'), T = read('out/build/target.json', {});
 const reg = read(process.env.KIT_REGISTRY || 'registry/kit-sites.json', []);

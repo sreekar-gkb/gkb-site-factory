@@ -3,7 +3,7 @@ name: Check live sites
 # with VERIFY_URL: pages, photos, text, links, headers, GKB elements, layout at every width, menus on phone, tablet
 # and desktop, accessibility, chat, console errors) and a speed check (pipeline/live-speed.mjs: Lighthouse mobile,
 # median of 3). A failing site is repaired automatically (pipeline/live-repair.mjs): day 1 a rebuild with the failed
-# checks repaired first, day 2 a full redesign, day 3 the Issue asks a person. Each deploys only when every check
+# checks repaired first, day 2 the Issue asks a person (a live design is never redesigned automatically). Each deploys only when every check
 # passes on the Cloudflare preview and on production. A pass closes the Issue.
 on:
   schedule:

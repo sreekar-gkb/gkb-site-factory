@@ -20,6 +20,11 @@ on:
       fixes:
         description: 'Checks that failed on the live site, repaired first (set by the daily live check; leave empty)'
         default: ''
+      unlock_design:
+        description: 'A live design is final. yes = I want to change it (needed for redesign, redesign-new, own-theme, slot=variant)'
+        type: choice
+        options: ['no', 'yes']
+        default: 'no'
 permissions:
   contents: write
   issues: write
@@ -77,6 +82,7 @@ jobs:
           PROJECT: ${{ inputs.project }}
           CHANGE: ${{ inputs.change }}
           FIX_CHECKS: ${{ inputs.fixes }}
+          DESIGN_UNLOCK: ${{ inputs.unlock_design }}
         run: |
           if [ "$PROJECT" = all ]; then
             LIST=$(node -e "console.log(require('./registry/kit-sites.json').filter(r=>r.layout&&r.url).map(r=>r.project).join(' '))")

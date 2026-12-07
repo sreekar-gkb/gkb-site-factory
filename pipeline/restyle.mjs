@@ -2,9 +2,10 @@
 // it their own fonts and theme, redesign it, or change one slot's layout; check everything; deploy only when every
 // check passes; record it. Nothing about a live site is changed on a PC.
 // Policy: a site's first design is final (unique when it is made: daily.mjs's look-alike gate and no layout reuse).
+// LOCKED since 7 Dec 2026: a deployed design is never changed automatically (see LOCK_DESIGN below).
 // Nothing restyles a live site on a schedule. A restyle happens only to repair something broken or odd: the daily
-// live check (pipeline/live-repair.mjs) starts a "rebuild" (design kept) on day 1 and a "redesign" only if the
-// site still fails on day 2; a person can start one by hand for a site that looks wrong.
+// live check (pipeline/live-repair.mjs) starts a "rebuild" (design kept) on day 1 and then asks a person (it never
+// redesigns); only a person can start a design change, with unlock_design = yes.
 //   out/build must hold the site's kept harvest (GitHub release "harvests": site/, brand.json, sources.json,
 //   photos.json) and its records from sites/<project>/ (target.json, map.json, spec.json); the workflow puts them there.
 // Usage: node pipeline/restyle.mjs <change>
@@ -24,6 +25,15 @@ const canDeploy = process.env.DEPLOY !== '0';
 const read = (f, d = null) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return d; } };
 const T = read('out/build/target.json');
 const status = { started: new Date().toISOString(), project: T?.project, change, steps: [], outcome: 'failed' };
+// Once built and deployed, a site's design is final. A rebuild keeps it exactly (LOCK_DESIGN=1: the repair and build
+// steps change no layout and move no photo; only content, menu, map and kit fixes). Any change of design (redesign,
+// redesign-new, own-theme, slot=variant) needs a person's explicit choice: DESIGN_UNLOCK=yes (restyle-site.yml input
+// "unlock_design"), which nothing automatic ever sets (pipeline/live-repair.mjs starts rebuilds only).
+if (change === 'rebuild') process.env.LOCK_DESIGN = '1';
+else if (process.env.DESIGN_UNLOCK !== 'yes') {
+  console.error(`"${change}" would change the design of a live site, which is final once deployed. Only a person can allow it: start "Restyle a live site" by hand with unlock_design = yes.`);
+  process.exit(1);
+}
 const save = () => fs.writeFileSync('out/build/status.json', JSON.stringify(status, null, 1));
 function step(name, cmd, args, { allowFail = false, env = {} } = {}) {
   const t0 = Date.now(); console.log(`\n=== ${name}`);

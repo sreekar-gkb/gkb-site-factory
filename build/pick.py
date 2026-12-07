@@ -19,6 +19,10 @@ pick = None
 queue = sorted(queue, key=lambda r: (r.get('score', 100), r.get('reach', 100)))
 for r in queue:
     if want and r['slug'] != want: continue
+    # Once built and deployed, a business's site is final: never built again (that would replace its design), even
+    # when asked for by name. A live site is changed only through "Restyle a live site".
+    if want and dom(r['website']) in done:
+        print(f"{r['name']} is already live: its design is final, not built again (use Restyle a live site to rebuild it)"); sys.exit(1)
     if not want and r['slug'] in exclude: continue
     if not want and (dom(r['website']) in done or attempts.get(r['slug'], {}).get('failed', 0) >= 2): continue
     pick = r; break

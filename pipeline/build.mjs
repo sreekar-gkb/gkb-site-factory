@@ -72,7 +72,8 @@ if (site.business.map && /\/maps\/embed\?pb=/.test(site.business.map) && !/!1s0x
 }
 const spec = JSON.parse(fs.readFileSync('out/build/spec.json', 'utf8'));
 // Photos sharp enough for where they are shown large (hero, page banners, the big project tiles): lib/photo-fit.mjs.
-{
+// Not for a live site (LOCK_DESIGN=1, a rebuild): its photos stay where its design put them.
+if (process.env.LOCK_DESIGN !== '1') {
   const changed = prefit(site, spec);
   if (changed.length) {
     console.log(`Sharper photos: ${changed.join('; ')}`);
