@@ -1,0 +1,25 @@
+name: Test Zoho Cliq message
+# Sends one test message to the Cliq channel in the CLIQ_CHANNEL secret, to check the token and channel name work.
+on:
+  workflow_dispatch:
+    inputs:
+      text:
+        description: 'Message to send'
+        default: 'Test from GKB Site Factory: Cliq messages work. Daily site results will arrive here.'
+permissions:
+  contents: read
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Send the test message
+        env:
+          CLIQ_WEBHOOK_TOKEN: ${{ secrets.CLIQ_WEBHOOK_TOKEN }}
+          CLIQ_CHANNEL: ${{ secrets.CLIQ_CHANNEL }}
+          TEXT: ${{ inputs.text }}
+        run: node pipeline/notify-cliq.mjs --strict "$TEXT"
