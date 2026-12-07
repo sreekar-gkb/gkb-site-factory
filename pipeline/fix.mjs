@@ -19,10 +19,12 @@ const failed = (verify.results || []).filter(r => !r.pass).map(r => r.check);
 const done = [], notMine = [];
 let siteChanged = false;
 const lightHeroes = ['panorama', 'frame', 'fullbleed', 'editorial']; // one photo on the first screen
-const TITLES_ONLY = new Set(['list', 'bento']); // services layouts without the services' descriptions
+const TITLES_ONLY = L.TITLES_ONLY; // services layouts without the services' descriptions
 
 /** Move a slot to a variant (or keep its variant) with parameters no other site has, preferring `want`. */
-function setSlot(slot, variants, want = {}, why) {
+// strict: every parameter in `want` must be one the variant has (a crop fix asking for wide frames must not settle
+// for a layout with fixed tall frames: ISHERA, run 47, bento -> cards with 4:5 frames for 370x250 photos).
+function setSlot(slot, variants, want = {}, why, strict = false) {
   for (const v of variants) {
     if (slot !== 'motion' && !L.fits(site, slot, v)) continue;
     // A services layout that shows only titles (list, bento) loses their descriptions, and the text check then fails
@@ -31,7 +33,7 @@ function setSlot(slot, variants, want = {}, why) {
     // Same variant: every parameter not being fixed keeps its value (closest unused combination first).
     const curV = slot === 'motion' ? spec.motion : spec.recipe[slot];
     const prefer = v === curV ? { ...(spec.params?.[slot] || {}), ...want } : want;
-    const p = L.combos(slot, v, prefer).find(c => !used[slot].has(L.key(slot, v, c)) && Object.entries(want).every(([k, x]) => !(k in c) || c[k] === x));
+    const p = L.combos(slot, v, prefer).find(c => !used[slot].has(L.key(slot, v, c)) && Object.entries(want).every(([k, x]) => strict ? c[k] === x : !(k in c) || c[k] === x));
     if (!p) continue;
     const before = slot === 'motion' ? `${spec.motion} ${JSON.stringify(spec.params?.motion || {})}` : `${spec.recipe[slot]} ${JSON.stringify(spec.params?.[slot] || {})}`;
     if (slot === 'motion') spec.motion = v; else spec.recipe[slot] = v;
@@ -78,7 +80,7 @@ for (const check of failed) {
     for (const s of slotsIn(d, /hard: (\w+):/g).filter(x => !soft.includes(x))) {
       const m = new RegExp(`${s}: \\S+ \\((\\d+)x(\\d+) in a`).exec(d);
       const want = m ? { ratio: +m[1] >= +m[2] * 1.15 ? 'wide' : +m[2] >= +m[1] * 1.15 ? 'tall' : 'square' } : { ratio: 'auto' };
-      setSlot(s, [spec.recipe[s]], want, 'photos cropped: frames follow the photos\' shape') || setSlot(s, L.variants(s).filter(v => v !== spec.recipe[s]), want, 'photos cropped: frames follow the photos\' shape') || otherVariant(s, 'photos stretched or cropped');
+      setSlot(s, [spec.recipe[s]], want, 'photos cropped: frames follow the photos\' shape', true) || setSlot(s, L.variants(s).filter(v => v !== spec.recipe[s]), want, 'photos cropped: frames follow the photos\' shape', true) || otherVariant(s, 'photos stretched or cropped');
     }
     continue;
   }

@@ -49,6 +49,27 @@ function replaceIn(node, from, to) {
   return n;
 }
 
+/** Replace the first `from` with `to` in `node`, skipping the objects in `skip`. True when one was replaced. */
+function replaceFirst(node, from, to, skip) {
+  if (!node || typeof node !== 'object' || skip.has(node)) return false;
+  for (const k of Object.keys(node)) {
+    if (node[k] === from) { node[k] = to; return true; }
+    if (replaceFirst(node[k], from, to, skip)) return true;
+  }
+  return false;
+}
+
+/**
+ * Every photo of theirs must still appear somewhere ("all photos appear" check): a photo swapped out of a section
+ * that is now shown nowhere takes the place its replacement had (they trade places). ISHERA, run 47: m009 left the
+ * services for m028 and, shown nowhere, failed the check on every later round.
+ */
+function keepShown(site, out, inn, skip) {
+  if (usedIds(site).has(out)) return '';
+  const top = Object.fromEntries(Object.entries(site).filter(([k]) => k !== 'images'));
+  return replaceFirst(top, inn, out, skip) ? `; ${out} takes ${inn}'s old place` : '';
+}
+
 /** Before a build: banners and large project tiles get photos large enough for them. */
 export function prefit(site, spec) {
   const changed = [], all = pool(site), byId = new Map(all.map(i => [i.id, i]));
@@ -57,7 +78,7 @@ export function prefit(site, spec) {
   // text or in a frame keep the photo the design chose.
   if (site.hero?.image && WIDE_HEROES.has(spec?.recipe?.hero) && !sharp(site.hero.image, BANNER)) {
     const pick = best(all.filter(i => i.id !== site.hero.image), BANNER);
-    if (pick) { changed.push(`hero ${site.hero.image} (${byId.get(site.hero.image)?.w || '?'} px) -> ${pick.id} (${pick.w} px)`); site.hero.image = pick.id; }
+    if (pick) { const was = site.hero.image; site.hero.image = pick.id; changed.push(`hero ${was} (${byId.get(was)?.w || '?'} px) -> ${pick.id} (${pick.w} px)${keepShown(site, was, pick.id, new Set([site.hero]))}`); }
   }
   for (const [page, id] of Object.entries(spec?.pageImages || {})) {
     if (sharp(id, BANNER)) continue;
@@ -102,7 +123,8 @@ export function swapStretched(site, spec, details) {
       const banner = slot === 'hero' || slot === 'pageHero' || slot === 'cta';
       const pick = best(all.filter(i => i.id !== id && (banner || !used.has(i.id))), need, banner ? null : cur) || (banner ? best(all.filter(i => i.id !== id), need, cur) : null);
       if (!pick) continue;
-      if (slot === 'hero' && site.hero?.image === id) site.hero.image = pick.id;
+      let skip = new Set();
+      if (slot === 'hero' && site.hero?.image === id) { site.hero.image = pick.id; skip = new Set([site.hero]); }
       else if (slot === 'pageHero') {
         const kind = (site.pages || []).find(p => p.path === page)?.kind || page.replace(/^\//, '');
         spec.pageImages = { ...(spec.pageImages || {}) };
@@ -114,8 +136,10 @@ export function swapStretched(site, spec, details) {
         const n = replaceIn(root, id, pick.id);
         if (root === site) site.images = copy;
         if (!n) continue;
+        skip = root === site ? new Set() : new Set(Object.values(root === site.featured || root === site.services ? { r: root } : root).filter(Boolean));
       }
-      changed.push(`${slot}${page !== '/' ? ` on ${page}` : ''}: ${id} (${cur.w} px, shown ${shownW} px) -> ${pick.id} (${pick.w} px)`);
+      const kept = keepShown(site, id, pick.id, skip);
+      changed.push(`${slot}${page !== '/' ? ` on ${page}` : ''}: ${id} (${cur.w} px, shown ${shownW} px) -> ${pick.id} (${pick.w} px)${kept}`);
       slots.add(slot);
     }
   }

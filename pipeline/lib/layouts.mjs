@@ -66,10 +66,14 @@ export const WIDE_HERO_MIN = 1100;
  * full-screen hero also needs a photo sharp enough for it: ISHERA (run 40) had only 770 px photos, its editorial hero
  * showed one 1,690 px wide and failed "photos shown well" in every repair round.
  */
+export const TITLES_ONLY = new Set(['list', 'bento']);
 export function fits(site, slot, v, { photos = true } = {}) {
   if (slot === 'motion') return true;
   const o = CAT.recipe[slot][v];
   if (photos && slot === 'hero' && WIDE_HEROES.has(v) && sharpestLandscape(site) < WIDE_HERO_MIN) return false;
+  // Services layouts that show only titles (list, bento) drop the services' descriptions, and the text check then
+  // fails (Home Swarga, run 35; ISHERA, run 47, where the design itself chose bento): not chosen for such a site.
+  if (photos && slot === 'services' && TITLES_ONLY.has(v) && site.services?.items?.some(s => s.text?.trim())) return false;
   return !!o && count(site, slot, o.kind) >= o.min && (!o.stats || !!site.stats);
 }
 /** The variant a site actually shows for a choice (the catalog's fallback chain, as recipe.ts fit). */
