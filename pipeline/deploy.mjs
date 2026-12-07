@@ -38,7 +38,21 @@ catch (e) { if (!/already exists|8000002/i.test(e.message)) throw e; }
 // The full check (pipeline/verify.mjs) on a deployed copy, once more on a miss (the network, a cold edge cache).
 // Its output goes to the log. A check that crashes (no result file) counts as a failure, so production is rolled back:
 // BnB's redesign stayed live unchecked when the production check crashed and the missing file stopped this script.
+// A new project's address has no TLS certificate for the first minutes (SN Space, run 43: ERR_SSL_VERSION_OR_CIPHER_MISMATCH
+// on every page for over a minute, then fine): the check waits until the address answers, up to 15 minutes. One that
+// never answers is Cloudflare trouble (exit 1: the run is retried from deploy), not a failed check.
+const waitServed = async url => {
+  const until = Date.now() + 15 * 60000;
+  for (let n = 0; Date.now() < until; n++) {
+    const r = await fetch(url, { redirect: 'follow', signal: AbortSignal.timeout(20000) }).catch(e => ({ status: 0, why: e.cause?.code || e.message }));
+    if (r.status >= 200 && r.status < 400) { if (n) console.log(`${url} answers now (after ${n} tries)`); return; }
+    if (n % 3 === 0) console.log(`${url} does not answer yet (${r.status || r.why}): waiting for Cloudflare`);
+    await new Promise(res => setTimeout(res, 20000));
+  }
+  console.error(`${url} never answered within 15 minutes: Cloudflare trouble`); process.exit(1);
+};
 const checkDeployed = async (url, out) => {
+  await waitServed(url);
   let crash = '';
   for (let i = 1; i <= 2; i++) {
     fs.rmSync(out, { force: true });

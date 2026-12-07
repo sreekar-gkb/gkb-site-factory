@@ -14,6 +14,9 @@ for (let round = 0; ; round++) {
   if (code !== 3 && code !== 4) process.exit(1);
   const where = code === 3 ? 'preview' : 'live';
   if (round >= 2) { console.log(`Still failing on Cloudflare (${where}) after ${round} repair rounds`); process.exit(2); }
+  // A check that crashed left no result: the site was not reachable there (network, TLS), nothing to repair; the
+  // workflow retries the run from deploy (exit 1). Before 7 Dec 2026 this line crashed instead (SN Space, run 43).
+  if (!fs.existsSync(`out/build/verify-${where}.json`)) { console.log(`The ${where} check on Cloudflare crashed without a result: Cloudflare or network trouble`); process.exit(1); }
   // The failed Cloudflare check becomes the result to repair from (repair.mjs and fix.mjs read verify.json).
   fs.copyFileSync(`out/build/verify-${where}.json`, 'out/build/verify.json');
   console.log(`\n=== Repair ${round + 1}: the ${where} check on Cloudflare failed`);

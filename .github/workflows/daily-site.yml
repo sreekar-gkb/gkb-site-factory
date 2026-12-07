@@ -228,7 +228,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if node -e "const s=require('./out/build/status.json');process.exit(s.outcome!=='live'&&/Deploy to Cloudflare Pages failed (exit 1)/.test(s.why||'')?0:1)" 2>/dev/null; then
+          if node -e "const s=require('./out/build/status.json');process.exit(s.outcome!=='live'&&/Deploy to Cloudflare Pages failed \(exit 1\)/.test(s.why||'')?0:1)" 2>/dev/null; then
             gh workflow run daily-site.yml -f resume_run=${{ github.run_number }} -f from_step=deploy -f retry_of=${{ github.run_number }} && echo "Retry started"
           else echo "No Cloudflare or network trouble to retry"; fi
       # Open Issues kept tidy (pipeline/tidy-issues.mjs): finished reports closed, email approvals left open.
