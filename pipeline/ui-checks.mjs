@@ -322,11 +322,16 @@ export async function uiChecks({ browser, BASE, paths, site, add, watch }) {
           await a.evaluate(el => el.scrollIntoView({ block: 'center' })); await pg.waitForTimeout(500);
           const bx = await a.boundingBox();
           if (!bx) continue; // a rail tile scrolled out of its rail
-          await pg.mouse.click(bx.x + bx.width / 2, bx.y + bx.height / 2);
+          // A photo in a reveal block (data-reveal="clip") is clipped until its reveal has run, and a click passes through
+          // the clipped part: on a busy runner the click came first (Nestova photo 1, regression runs 1, 3 and 4, 8 Dec 2026).
+          // Click when the photo is really under the pointer, as a person does once they see it (up to 5 s); one that is still
+          // covered then fails as covered.
+          const cx = bx.x + bx.width / 2, cy = bx.y + bx.height / 2;
+          const reachable = await pg.waitForFunction(([el, x, y]) => { const t = document.elementFromPoint(x, y); return !!t && (t === el || el.contains(t)); }, [await a.elementHandle(), cx, cy], { timeout: 5000 }).then(() => true).catch(() => false);
+          if (!reachable) { const top = await pg.evaluate(([x, y]) => { const t = document.elementFromPoint(x, y); return t ? `${t.tagName.toLowerCase()}.${[...t.classList].join('.')}` : 'nothing'; }, [cx, cy]); fails.push(`${p}: photo ${k + 1} (${want}) is covered by ${top} and cannot be clicked`); continue; }
+          await pg.mouse.click(cx, cy);
           // The open slide and its preloaded neighbours: the clicked photo must be among the loaded full photos.
-          // The first photo also loads PhotoSwipe itself (the kit imports it on the first click): on a busy runner checking
-          // pages in parallel that took over 6 s (Nestova, regression runs 1 and 3, 8 Dec 2026), so it gets 15 s; the rest 6 s.
-          const got = await pg.waitForFunction(() => { const im = [...document.querySelectorAll('.pswp--open .pswp__img:not(.pswp__img--placeholder)')].filter(i => i.complete && i.naturalWidth > 200); return im.length ? im.map(i => i.currentSrc || i.src).join(' ') : false; }, null, { timeout: k === 0 ? 15000 : 6000 }).then(h => h.jsonValue()).catch(() => '');
+          const got = await pg.waitForFunction(() => { const im = [...document.querySelectorAll('.pswp--open .pswp__img:not(.pswp__img--placeholder)')].filter(i => i.complete && i.naturalWidth > 200); return im.length ? im.map(i => i.currentSrc || i.src).join(' ') : false; }, null, { timeout: 6000 }).then(h => h.jsonValue()).catch(() => '');
           if (!got) fails.push(`${p}: photo ${k + 1} (${want}) does not open in the lightbox`);
           else if (want && !String(got).includes(want)) fails.push(`${p}: photo ${k + 1} opens another photo (${want} -> ${String(got).split(' ')[0].split('/').pop()})`);
           await pg.keyboard.press('Escape');
