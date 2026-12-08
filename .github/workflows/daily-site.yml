@@ -33,10 +33,17 @@ on:
       retry_of:
         description: 'Set automatically on an immediate retry after Cloudflare or network trouble (leave empty)'
         default: ''
+      trigger:
+        description: 'Set by the Cloudflare scheduler (scheduler/): this run IS the 00:30 daily run or a retry run, for real (leave off)'
+        type: choice
+        options: ['off', 'daily', 'retry']
+        default: 'off'
 env:
   # What the schedule logic acts as: the 00:30 daily run, a retry run, or nothing (a manual run). A dry run
   # (as_schedule) acts as the schedule but never deploys, saves records or opens an Issue.
-  AS_SCHEDULE: ${{ github.event_name == 'schedule' && (github.event.schedule == '30 0 * * *' && 'daily' || 'retry') || (inputs.as_schedule != 'off' && inputs.as_schedule || '') }}
+  # The Cloudflare scheduler (scheduler/, since 8 Dec 2026) starts the scheduled runs with "trigger": GitHub's own
+  # schedule dropped most runs. Such a run is real (deploys, records, Issue), unlike an as_schedule dry run.
+  AS_SCHEDULE: ${{ github.event_name == 'schedule' && (github.event.schedule == '30 0 * * *' && 'daily' || 'retry') || (inputs.trigger != '' && inputs.trigger != 'off' && inputs.trigger) || (inputs.as_schedule != '' && inputs.as_schedule != 'off' && inputs.as_schedule || '') }}
   DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.as_schedule != 'off' && '1' || '' }}
 permissions:
   contents: write

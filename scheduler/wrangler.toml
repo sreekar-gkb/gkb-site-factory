@@ -1,0 +1,13 @@
+# Cloudflare Worker that starts the factory's GitHub workflows on time (see src/index.js).
+# Deploy: npx wrangler@4 deploy        Secret: npx wrangler@4 secret put GITHUB_TOKEN
+# Logs:   npx wrangler@4 tail          (or Cloudflare dashboard > Workers > gkb-factory-scheduler > Logs)
+name = "gkb-factory-scheduler"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = false
+
+[triggers]
+crons = ["30 0 * * *", "30 2-22/2 * * *", "0 3 * * *"]
+
+[observability]
+enabled = true
