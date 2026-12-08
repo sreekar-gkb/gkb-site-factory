@@ -1,0 +1,143 @@
+{
+ "photos": {
+  "source": "google/gemma-4-31b-it:free",
+  "hero": "m076",
+  "intro": "m087",
+  "featured": [
+   "m037",
+   "m047",
+   "m066",
+   "m072",
+   "m113",
+   "m148",
+   "m207",
+   "m247"
+  ],
+  "logos": [
+   "m006",
+   "m008"
+  ],
+  "people": [
+   "m009",
+   "m017",
+   "m018",
+   "m019",
+   "m020",
+   "m295"
+  ],
+  "decorative": [
+   "m001",
+   "m007",
+   "m016",
+   "m294"
+  ],
+  "notes": "High quality professional architectural photography with consistent lighting and wide angles."
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "problems": [
+    "business: [\"/contact\",2] is a list: add an item index",
+    "services: [\"/\",17] is a photo group, not text",
+    "testimonials: [\"/\",53] is a photo group, not text",
+    "clients: [\"/\",38] is a list: add an item index",
+    "contact: [\"/contact\",2] is a list: add an item index"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 2,
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "problems": [
+    "clients: [\"/\",38] is a list: add an item index"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 3,
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "problems": [
+    "clients: [\"/\",38] is a list: add an item index"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 4,
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "problems": [
+    "business.address points to \"Contact Us\", which is not an address: point to their street address block, or leave business.address out"
+   ],
+   "unused": 6,
+   "bigUnused": 0,
+   "dropped": []
+  }
+ ],
+ "salvaged": {
+  "left": [],
+  "note": "no clean map after 4 rounds: the newest map was used without these optional sections"
+ },
+ "result": {
+  "dropped": [],
+  "photos": "281/297",
+  "sections": [
+   "hero",
+   "intro",
+   "services",
+   "highlights",
+   "featured",
+   "stats",
+   "testimonials",
+   "servicePages",
+   "process",
+   "clients",
+   "team",
+   "careers",
+   "gallery",
+   "contact"
+  ],
+  "unused": 6,
+  "pages": [
+   "/ (home)",
+   "/services (services + more)",
+   "/apollo-gallery (gallery)",
+   "/apollomed (gallery)",
+   "/appm (gallery)",
+   "/aptos (gallery)",
+   "/camelot (gallery)",
+   "/caprus (gallery)",
+   "/microsoft-moc (gallery)",
+   "/microsoft-cafeteria (gallery)",
+   "/microsoft (gallery)",
+   "/microsoft-phase2 (gallery)",
+   "/microsoft-phase-3 (gallery)",
+   "/microsoft-phase-4 (gallery)",
+   "/oliva (gallery)",
+   "/pims (gallery)",
+   "/polaris (gallery)",
+   "/qualcomm (gallery)",
+   "/reancloud (gallery)",
+   "/spectra (gallery)",
+   "/syngenta (gallery)",
+   "/tpcl (gallery)",
+   "/vistara (gallery)",
+   "/company-profile (team)",
+   "/careers (careers)",
+   "/contact (contact)",
+   "/interior-design (service + more)",
+   "/contracting (service + more)",
+   "/furnishing-styling (service + more)"
+  ],
+  "pageNotes": [
+   "process: their site has no page for it, so it is shown on the home page",
+   "clients: their site has no page for it, so it is shown on the home page",
+   "footer: service entries that were sentences replaced by their service names (3 -> 3)"
+  ]
+ }
+}

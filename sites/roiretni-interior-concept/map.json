@@ -1,10 +1,5 @@
 {
- "decorative": [
-  "m004",
-  "m006",
-  "m008",
-  "m009"
- ],
+ "decorative": [],
  "business": {
   "phones": [
    "9885757473"
@@ -19,37 +14,21 @@
  },
  "description": [
   "/",
-  3
+  6
  ],
  "hero": {
   "heading": [
    "/",
-   1
+   2
   ],
   "sub": [
    "/",
-   2
+   3
   ],
   "image": "m001",
   "ctas": [
    "Call Now",
    "Book Now"
-  ]
- },
- "stats": {
-  "items": [
-   [
-    "45 min",
-    "Consultation Duration"
-   ],
-   [
-    "8,000",
-    "Lighting Consultation Price"
-   ],
-   [
-    "15,000",
-    "Pre-Construction Consultation Price"
-   ]
   ]
  },
  "intro": {
@@ -74,7 +53,7 @@
  "services": {
   "heading": [
    "/",
-   41
+   16
   ],
   "items": [
    {
@@ -83,8 +62,8 @@
      0
     ],
     "text": [
-     "/",
-     42
+     "/service-page/pre-construction-consultation",
+     2
     ],
     "image": "m005"
    },
@@ -94,8 +73,8 @@
      0
     ],
     "text": [
-     "/",
-     45
+     "/service-page/lighting-design-consultation",
+     5
     ],
     "image": "m004"
    },
@@ -105,8 +84,8 @@
      0
     ],
     "text": [
-     "/",
-     48
+     "/service-page/spatial-planning",
+     2
     ],
     "image": "m006"
    }
@@ -171,60 +150,33 @@
  "highlights": {
   "heading": [
    "/",
-   16
+   30
   ],
   "items": [
    {
     "title": [
      "/",
-     18
+     30
     ],
     "text": [
      "/",
-     17
+     31
     ]
-   },
-   {
-    "title": [
-     "/",
-     19
-    ],
-    "text": [
-     "/",
-     20
-    ]
-   },
-   {
-    "title": [
-     "/",
-     22
-    ],
-    "text": [
-     "/",
-     24
-    ]
-   },
-   {
-    "title": [
-     "/",
-     25
-    ],
-    "text": null
-   },
-   {
-    "title": [
-     "/",
-     27
-    ],
-    "text": null
-   },
-   {
-    "title": [
-     "/",
-     28
-    ],
-    "text": null
    }
+  ]
+ },
+ "featured": {
+  "heading": [
+   "/",
+   16
+  ],
+  "images": [
+   "m003",
+   "m001",
+   "m002",
+   "m004",
+   "m005",
+   "m006"
   ]
  },
  "clients": {
@@ -260,6 +212,51 @@
    }
   ]
  },
+ "aboutPage": {
+  "heading": [
+   "/",
+   10
+  ],
+  "intro": [
+   [
+    "/",
+    11
+   ]
+  ],
+  "sections": [
+   {
+    "heading": [
+     "/",
+     13
+    ],
+    "paragraphs": [
+     [
+      "/",
+      14
+     ],
+     [
+      "/",
+      15
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/",
+     16
+    ],
+    "paragraphs": [
+     [
+      "/",
+      17
+     ]
+    ]
+   }
+  ],
+  "images": [
+   "m003"
+  ]
+ },
  "contact": {
   "heading": [
    "/",
@@ -272,16 +269,22 @@
  },
  "labels": {
   "about": "About Us",
-  "services": "Our Services",
-  "contact": "Contact Us",
-  "team": "Our Team",
+  "services": "Services",
+  "gallery": "Portfolio",
   "clients": "Clients",
-  "projects": "Projects"
+  "team": "Team",
+  "contact": "Contact Us"
+ },
+ "pages": {
+  "/book-online": "services",
+  "/booking-calendar/pre-construction-consultation": "services",
+  "/booking-calendar/lighting-design-consultation": "services",
+  "/booking-calendar/spatial-planning": "services"
  },
  "footer": {
   "about": [
    "/",
-   11
+   6
   ],
   "services": [
    [

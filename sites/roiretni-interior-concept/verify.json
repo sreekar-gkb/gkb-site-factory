@@ -1,18 +1,18 @@
 {
  "passed": false,
- "at": "2026-12-08T13:01:43.996Z",
+ "at": "2026-12-08T13:49:21.879Z",
  "lighthouse": {
-  "perf": 89,
+  "perf": 94,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 3.6,
+  "lcp_s": 2.8,
   "cls": 0,
   "tbt_ms": 0,
-  "weight_kb": 475,
+  "weight_kb": 322,
   "runs": [
-   87,
-   89,
-   95
+   93,
+   94,
+   96
   ]
  },
  "results": [
@@ -27,12 +27,12 @@
    "details": ""
   },
   {
-   "check": "all 4 photos appear and load",
+   "check": "all 9 photos appear and load",
    "pass": true,
    "details": "missing 0 ; broken 0 "
   },
   {
-   "check": "all 72 text blocks and contact facts present",
+   "check": "all 67 text blocks and contact facts present",
    "pass": true,
    "details": ""
   },
@@ -84,12 +84,12 @@
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 1.33 s, 345 KB loaded before scrolling (157 KB JS)"
+   "details": "LCP 2.07 s, 259 KB loaded before scrolling (64 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
    "pass": true,
-   "details": "2300 chars"
+   "details": "2314 chars"
   },
   {
    "check": "every photo, frame and section has its content (phone and desktop, every page)",
@@ -99,7 +99,7 @@
   {
    "check": "photos shown well: not stretched, not cropped away, not repeated, no overlapping sections",
    "pass": false,
-   "details": "phone /: the same photo twice: m002.webp x2 (about, page) | desktop /: the same photo twice: m002.webp x2 (about, page) | desktop /service-page/pre-construction-consultation: stretched or blurry: pageHero: m005.webp 232px shown 531px wide"
+   "details": "desktop /: stretched or blurry: projects: m004.webp 232px shown 640px wide, projects: m006.webp 232px shown 640px wide"
   },
   {
    "check": "contact map pins the business (phone and desktop)",
@@ -112,9 +112,9 @@
    "details": ""
   },
   {
-   "check": "components work (lightbox, cards and links, forms)",
-   "pass": true,
-   "details": ""
+   "check": "components work (lightbox, rails, cards and links, forms)",
+   "pass": false,
+   "details": "/: photo 1 (m001) is covered by nothing and cannot be clicked"
   },
   {
    "check": "every call, email and WhatsApp link is theirs",
@@ -129,7 +129,7 @@
   {
    "check": "every page on a phone: no layout shift, right-sized photos, light first load",
    "pass": true,
-   "details": "heaviest: / 445 KB"
+   "details": "heaviest: / 307 KB"
   },
   {
    "check": "no console or network errors",
@@ -139,12 +139,12 @@
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "341 frames, 95th percentile 16.8 ms, 0 over 50 ms"
+   "details": "315 frames, 95th percentile 16.7 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":89,\"a11y\":100,\"bp\":100,\"lcp_s\":3.6,\"cls\":0,\"tbt_ms\":0,\"weight_kb\":475,\"runs\":[87,89,95]}"
+   "details": "{\"perf\":94,\"a11y\":100,\"bp\":100,\"lcp_s\":2.8,\"cls\":0,\"tbt_ms\":0,\"weight_kb\":322,\"runs\":[93,94,96]}"
   }
  ]
 }

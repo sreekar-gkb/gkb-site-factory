@@ -19,8 +19,8 @@
   "css": "https://fonts.googleapis.com/css2?family=Arimo:wght@400;600&display=swap",
   "weight": 600
  },
- "motion": "drift",
- "radius": "sharp",
+ "motion": "calm",
+ "radius": "soft",
  "home": "showcase",
  "pageImages": {
   "about": "m001",
@@ -40,37 +40,34 @@
  "brandAccent": "#0000ee",
  "mode": "light",
  "rhythm": "ground-first",
- "shape": "rect",
- "cards": "solid",
- "buttons": "square",
- "heads": "caps",
- "eyebrow": "none",
- "texture": "grain",
+ "shape": "angled",
+ "cards": "lifted",
+ "buttons": "pill",
+ "heads": "italic",
+ "eyebrow": "index",
+ "texture": "none",
  "recipe": {
-  "hero": "panorama",
-  "about": "badge",
+  "hero": "fullbleed",
+  "about": "stack",
   "services": "cards",
-  "highlights": "statement",
-  "projects": "mosaic",
+  "highlights": "icons",
+  "projects": "rail",
   "stats": "inline",
-  "process": "zigzag",
+  "process": "accordion",
   "reviews": "spotlight",
-  "logos": "wall",
-  "cta": "accent",
-  "pageHero": "split",
-  "footer": "panel"
+  "logos": "grid",
+  "cta": "band",
+  "pageHero": "minimal",
+  "footer": "wordmark"
  },
  "params": {
   "hero": {
-   "flip": "no",
-   "ratio": "wide",
-   "orn": "grid",
-   "align": "start"
+   "align": "center"
   },
   "about": {
    "flip": "no",
-   "ratio": "auto",
-   "orn": "none"
+   "orn": "none",
+   "plane": "flat"
   },
   "services": {
    "orn": "none",
@@ -78,66 +75,62 @@
    "plane": "flat"
   },
   "highlights": {
-   "orn": "line",
-   "align": "start"
+   "orn": "line"
   },
   "projects": {
+   "ratio": "auto",
    "orn": "none",
-   "align": "start",
-   "plane": "layered"
+   "plane": "flat"
   },
   "stats": {
-   "orn": "grid",
+   "orn": "none",
    "align": "start"
   },
   "process": {
    "flip": "no",
-   "orn": "line",
-   "plane": "flat"
+   "orn": "none",
+   "align": "start"
   },
   "reviews": {
    "orn": "none",
-   "align": "center"
+   "align": "start"
   },
   "logos": {
-   "orn": "none"
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
   },
   "cta": {
-   "orn": "ring",
+   "orn": "none",
    "align": "center"
   },
   "pageHero": {
    "flip": "no",
-   "ratio": "auto",
-   "orn": "ring",
-   "plane": "flat"
+   "orn": "none",
+   "align": "start"
   },
   "footer": {
    "orn": "none",
-   "align": "start",
-   "plane": "layered"
+   "align": "center"
   },
   "motion": {
    "reveal": "rise",
-   "pace": "even"
+   "pace": "brisk"
   }
  },
  "layout": {
   "hero": {
-   "variant": "panorama",
+   "variant": "fullbleed",
    "params": {
-    "flip": "no",
-    "ratio": "wide",
-    "orn": "grid",
-    "align": "start"
+    "align": "center"
    }
   },
   "about": {
-   "variant": "badge",
+   "variant": "stack",
    "params": {
     "flip": "no",
-    "ratio": "auto",
-    "orn": "none"
+    "orn": "none",
+    "plane": "flat"
    }
   },
   "services": {
@@ -149,54 +142,52 @@
    }
   },
   "highlights": {
-   "variant": "statement",
+   "variant": "icons",
    "params": {
-    "orn": "line",
-    "align": "start"
+    "orn": "line"
    }
   },
-  "projects": null,
-  "stats": {
-   "variant": "inline",
+  "projects": {
+   "variant": "rail",
    "params": {
-    "orn": "grid",
-    "align": "start"
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
    }
   },
+  "stats": null,
   "process": null,
   "reviews": null,
   "logos": null,
   "cta": {
-   "variant": "accent",
+   "variant": "band",
    "params": {
-    "orn": "ring",
+    "orn": "none",
     "align": "center"
    }
   },
   "pageHero": {
-   "variant": "split",
+   "variant": "minimal",
    "params": {
     "flip": "no",
-    "ratio": "auto",
-    "orn": "ring",
-    "plane": "flat"
+    "orn": "none",
+    "align": "start"
    }
   },
   "footer": {
-   "variant": "panel",
+   "variant": "wordmark",
    "params": {
     "orn": "none",
-    "align": "start",
-    "plane": "layered"
+    "align": "center"
    }
   },
   "motion": {
-   "variant": "drift",
+   "variant": "calm",
    "params": {
     "reveal": "rise",
-    "pace": "even"
+    "pace": "brisk"
    }
   }
  },
- "note": "The deep navy ground and electric blue accent create a sophisticated, nocturnal atmosphere that elevates the firm's bespoke luxury positioning, while the architectural rect shapes and grain texture convey a crafted, intimate design process. (rules completed the design) (chosen by qwen/qwen3.8-27b + rules; brand colours #0000ee, #116dff)"
+ "note": "(rules completed the design) (chosen by rules; brand colours #0000ee, #116dff)"
 }

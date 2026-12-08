@@ -15,123 +15,23 @@
   "#116dff"
  ],
  "round1": {
-  "choice": {
-   "accent": "#0000ee",
-   "ground": "navy",
-   "fontPair": "own-arimo",
-   "motion": "drift",
-   "radius": "sharp",
-   "mode": "light",
-   "rhythm": "ground-first",
-   "shape": "rect",
-   "cards": "solid",
-   "buttons": "square",
-   "heads": "caps",
-   "eyebrow": "none",
-   "texture": "grain",
-   "recipe": {
-    "hero": "panorama",
-    "about": "stack",
-    "services": "cards",
-    "highlights": "statement",
-    "projects": "mosaic",
-    "stats": "band",
-    "process": "zigzag",
-    "reviews": "spotlight",
-    "logos": "wall",
-    "cta": "accent",
-    "pageHero": "framed",
-    "footer": "panel"
-   },
-   "params": {
-    "hero": {
-     "flip": "no",
-     "ratio": "wide",
-     "orn": "grid",
-     "align": "start"
-    },
-    "about": {
-     "flip": "no",
-     "orn": "line",
-     "plane": "layered"
-    },
-    "services": {
-     "orn": "none",
-     "align": "start",
-     "plane": "flat"
-    },
-    "highlights": {
-     "orn": "line",
-     "align": "start",
-     "plane": "flat"
-    },
-    "projects": {
-     "orn": "none",
-     "align": "start",
-     "plane": "layered"
-    },
-    "stats": {
-     "align": "center"
-    },
-    "process": {
-     "flip": "no",
-     "orn": "line",
-     "plane": "flat"
-    },
-    "reviews": {
-     "orn": "none",
-     "align": "center"
-    },
-    "logos": {
-     "orn": "none"
-    },
-    "cta": {
-     "orn": "ring",
-     "align": "center"
-    },
-    "pageHero": {
-     "flip": "no",
-     "orn": "line",
-     "plane": "layered"
-    },
-    "footer": {
-     "orn": "none",
-     "align": "start",
-     "plane": "layered"
-    },
-    "motion": {
-     "reveal": "rise",
-     "pace": "even"
-    }
-   },
-   "why": "The deep navy ground and electric blue accent create a sophisticated, nocturnal atmosphere that elevates the firm's bespoke luxury positioning, while the architectural rect shapes and grain texture convey a crafted, intimate design process.",
-   "model": "qwen/qwen3.8-27b"
-  },
-  "problems": [
-   "accent #0000ee with ground navy is too close to Home Swarga (#014aee, same ground): pick a different brand colour or ground"
-  ]
- },
- "round2": {
-  "error": "All models failed for design spec: openai/gpt-oss-120b: rate-limited | qwen/qwen3.8-27b: rate-limited | openai/gpt-4.1: empty reply | openai/gpt-4o: empty reply | @cf/openai/gpt-oss-120b: rate-limited"
+  "error": "All models failed for design spec: openai/gpt-oss-120b: 400 Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details. | qwen/qwen3.8-27b: rate-limited | openai/gpt-"
  },
  "fallback": true,
  "layouts": {
   "hero": {
-   "variant": "panorama",
+   "variant": "fullbleed",
    "params": {
-    "flip": "no",
-    "ratio": "wide",
-    "orn": "grid",
-    "align": "start"
+    "align": "center"
    },
-   "why": "model"
+   "why": "model variant, parameters changed"
   },
   "about": {
    "variant": "stack",
    "params": {
     "flip": "no",
-    "orn": "line",
-    "plane": "layered"
+    "orn": "none",
+    "plane": "flat"
    },
    "why": "model"
   },
@@ -142,22 +42,30 @@
     "align": "start",
     "plane": "flat"
    },
-   "why": "index is used by nestova-interiors-concept"
+   "why": "model"
   },
   "highlights": {
-   "variant": "statement",
-   "shown": false
+   "variant": "icons",
+   "params": {
+    "orn": "line"
+   },
+   "why": "model variant, parameters changed"
   },
   "projects": {
-   "variant": "mosaic",
-   "shown": false
+   "variant": "rail",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "model"
   },
   "stats": {
-   "variant": "band",
+   "variant": "inline",
    "shown": false
   },
   "process": {
-   "variant": "zigzag",
+   "variant": "accordion",
    "shown": false
   },
   "reviews": {
@@ -165,40 +73,39 @@
    "shown": false
   },
   "logos": {
-   "variant": "wall",
+   "variant": "grid",
    "shown": false
   },
   "cta": {
-   "variant": "accent",
+   "variant": "band",
    "params": {
-    "orn": "ring",
+    "orn": "none",
     "align": "center"
    },
-   "why": "model"
+   "why": "model variant, parameters changed"
   },
   "pageHero": {
    "variant": "framed",
    "params": {
     "flip": "no",
-    "orn": "line",
-    "plane": "layered"
+    "orn": "none",
+    "plane": "flat"
    },
    "why": "model"
   },
   "footer": {
-   "variant": "panel",
+   "variant": "wordmark",
    "params": {
     "orn": "none",
-    "align": "start",
-    "plane": "layered"
+    "align": "center"
    },
-   "why": "model"
+   "why": "model variant, parameters changed"
   },
   "motion": {
-   "variant": "drift",
+   "variant": "calm",
    "params": {
     "reveal": "rise",
-    "pace": "even"
+    "pace": "brisk"
    },
    "why": "model variant, parameters changed"
   }
@@ -229,15 +136,15 @@
    "variants": 7,
    "unusedVariants": 2,
    "layouts": 156,
-   "usedLayouts": 6,
-   "unusedLayouts": 150
+   "usedLayouts": 7,
+   "unusedLayouts": 149
   },
   "projects": {
    "variants": 8,
-   "unusedVariants": 3,
+   "unusedVariants": 2,
    "layouts": 352,
-   "usedLayouts": 6,
-   "unusedLayouts": 346
+   "usedLayouts": 7,
+   "unusedLayouts": 345
   },
   "stats": {
    "variants": 6,
@@ -317,8 +224,8 @@
    "css": "https://fonts.googleapis.com/css2?family=Arimo:wght@400;600&display=swap",
    "weight": 600
   },
-  "motion": "drift",
-  "radius": "sharp",
+  "motion": "calm",
+  "radius": "soft",
   "home": "showcase",
   "pageImages": {
    "about": "m003",
@@ -338,37 +245,34 @@
   "brandAccent": "#0000ee",
   "mode": "light",
   "rhythm": "ground-first",
-  "shape": "rect",
-  "cards": "solid",
-  "buttons": "square",
-  "heads": "caps",
-  "eyebrow": "none",
-  "texture": "grain",
+  "shape": "angled",
+  "cards": "lifted",
+  "buttons": "pill",
+  "heads": "italic",
+  "eyebrow": "index",
+  "texture": "none",
   "recipe": {
-   "hero": "panorama",
+   "hero": "fullbleed",
    "about": "stack",
    "services": "cards",
-   "highlights": "statement",
-   "projects": "mosaic",
-   "stats": "band",
-   "process": "zigzag",
+   "highlights": "icons",
+   "projects": "rail",
+   "stats": "inline",
+   "process": "accordion",
    "reviews": "spotlight",
-   "logos": "wall",
-   "cta": "accent",
+   "logos": "grid",
+   "cta": "band",
    "pageHero": "framed",
-   "footer": "panel"
+   "footer": "wordmark"
   },
   "params": {
    "hero": {
-    "flip": "no",
-    "ratio": "wide",
-    "orn": "grid",
-    "align": "start"
+    "align": "center"
    },
    "about": {
     "flip": "no",
-    "orn": "line",
-    "plane": "layered"
+    "orn": "none",
+    "plane": "flat"
    },
    "services": {
     "orn": "none",
@@ -376,64 +280,62 @@
     "plane": "flat"
    },
    "highlights": {
-    "orn": "line",
-    "align": "start"
+    "orn": "line"
    },
    "projects": {
+    "ratio": "auto",
     "orn": "none",
-    "align": "start",
-    "plane": "layered"
+    "plane": "flat"
    },
    "stats": {
-    "align": "center"
+    "orn": "none",
+    "align": "start"
    },
    "process": {
     "flip": "no",
-    "orn": "line",
-    "plane": "flat"
+    "orn": "none",
+    "align": "start"
    },
    "reviews": {
     "orn": "none",
-    "align": "center"
+    "align": "start"
    },
    "logos": {
-    "orn": "none"
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
    },
    "cta": {
-    "orn": "ring",
+    "orn": "none",
     "align": "center"
    },
    "pageHero": {
     "flip": "no",
-    "orn": "line",
-    "plane": "layered"
+    "orn": "none",
+    "plane": "flat"
    },
    "footer": {
     "orn": "none",
-    "align": "start",
-    "plane": "layered"
+    "align": "center"
    },
    "motion": {
     "reveal": "rise",
-    "pace": "even"
+    "pace": "brisk"
    }
   },
   "layout": {
    "hero": {
-    "variant": "panorama",
+    "variant": "fullbleed",
     "params": {
-     "flip": "no",
-     "ratio": "wide",
-     "orn": "grid",
-     "align": "start"
+     "align": "center"
     }
    },
    "about": {
     "variant": "stack",
     "params": {
      "flip": "no",
-     "orn": "line",
-     "plane": "layered"
+     "orn": "none",
+     "plane": "flat"
     }
    },
    "services": {
@@ -444,16 +346,28 @@
      "plane": "flat"
     }
    },
-   "highlights": null,
-   "projects": null,
+   "highlights": {
+    "variant": "icons",
+    "params": {
+     "orn": "line"
+    }
+   },
+   "projects": {
+    "variant": "rail",
+    "params": {
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
    "stats": null,
    "process": null,
    "reviews": null,
    "logos": null,
    "cta": {
-    "variant": "accent",
+    "variant": "band",
     "params": {
-     "orn": "ring",
+     "orn": "none",
      "align": "center"
     }
    },
@@ -461,27 +375,26 @@
     "variant": "framed",
     "params": {
      "flip": "no",
-     "orn": "line",
-     "plane": "layered"
+     "orn": "none",
+     "plane": "flat"
     }
    },
    "footer": {
-    "variant": "panel",
+    "variant": "wordmark",
     "params": {
      "orn": "none",
-     "align": "start",
-     "plane": "layered"
+     "align": "center"
     }
    },
    "motion": {
-    "variant": "drift",
+    "variant": "calm",
     "params": {
      "reveal": "rise",
-     "pace": "even"
+     "pace": "brisk"
     }
    }
   },
-  "note": "The deep navy ground and electric blue accent create a sophisticated, nocturnal atmosphere that elevates the firm's bespoke luxury positioning, while the architectural rect shapes and grain texture convey a crafted, intimate design process. (rules completed the design) (chosen by qwen/qwen3.8-27b + rules; brand colours #0000ee, #116dff)"
+  "note": "(rules completed the design) (chosen by rules; brand colours #0000ee, #116dff)"
  },
  "contrast": [
   {

@@ -1,0 +1,239 @@
+{
+ "palette": {
+  "bg": "#141312",
+  "surface": "#1e1c1a",
+  "raised": "#292624",
+  "ink": "#f2ede9",
+  "muted": "#afa8a1",
+  "accent": "#303090",
+  "accentInk": "#ffffff",
+  "accentText": "#8787d7",
+  "paper": "#f0f0f8",
+  "paperInk": "#1c1917",
+  "paperMuted": "#67605c",
+  "paperAccent": "#303090"
+ },
+ "fonts": {
+  "display": "Poppins",
+  "body": "Barlow",
+  "css": "https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Barlow:wght@400;600&display=swap",
+  "weight": 600
+ },
+ "motion": "cinematic",
+ "radius": "sharp",
+ "home": "practice",
+ "pageImages": {
+  "about": "m037",
+  "products": "m047",
+  "services": "m066",
+  "process": "m072",
+  "careers": "m113",
+  "gallery": "m148",
+  "clients": "m207",
+  "team": "m247",
+  "news": "m021",
+  "blog": "m022",
+  "contact": "m025"
+ },
+ "fontPair": "own-poppins-barlow",
+ "ground": "neutral",
+ "brandAccent": "#303090",
+ "mode": "light",
+ "rhythm": "ground-first",
+ "shape": "angled",
+ "cards": "solid",
+ "buttons": "pill",
+ "heads": "italic",
+ "eyebrow": "index",
+ "texture": "none",
+ "recipe": {
+  "hero": "arch",
+  "about": "stack",
+  "services": "cards",
+  "highlights": "tiles",
+  "projects": "wall",
+  "stats": "cards",
+  "process": "cards",
+  "reviews": "grid",
+  "logos": "cards",
+  "cta": "card",
+  "pageHero": "framed",
+  "footer": "panel"
+ },
+ "params": {
+  "hero": {
+   "flip": "no",
+   "orn": "line",
+   "plane": "layered"
+  },
+  "about": {
+   "flip": "no",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "services": {
+   "orn": "line",
+   "align": "center",
+   "plane": "layered"
+  },
+  "highlights": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "projects": {
+   "ratio": "wide",
+   "orn": "none",
+   "align": "center",
+   "plane": "layered"
+  },
+  "stats": {
+   "orn": "none",
+   "align": "center",
+   "plane": "flat"
+  },
+  "process": {
+   "orn": "line",
+   "align": "start",
+   "plane": "layered"
+  },
+  "reviews": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "logos": {
+   "orn": "line",
+   "align": "center",
+   "plane": "layered"
+  },
+  "cta": {
+   "flip": "no",
+   "orn": "none",
+   "align": "center",
+   "plane": "layered"
+  },
+  "pageHero": {
+   "flip": "no",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "footer": {
+   "orn": "line",
+   "align": "start",
+   "plane": "layered"
+  },
+  "motion": {
+   "reveal": "rise",
+   "pace": "even"
+  }
+ },
+ "layout": {
+  "hero": {
+   "variant": "arch",
+   "params": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "layered"
+   }
+  },
+  "about": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "services": {
+   "variant": "cards",
+   "params": {
+    "orn": "line",
+    "align": "center",
+    "plane": "layered"
+   }
+  },
+  "highlights": {
+   "variant": "tiles",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "projects": {
+   "variant": "wall",
+   "params": {
+    "ratio": "wide",
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   }
+  },
+  "stats": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   }
+  },
+  "process": {
+   "variant": "cards",
+   "params": {
+    "orn": "line",
+    "align": "start",
+    "plane": "layered"
+   }
+  },
+  "reviews": {
+   "variant": "grid",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "logos": {
+   "variant": "cards",
+   "params": {
+    "orn": "line",
+    "align": "center",
+    "plane": "layered"
+   }
+  },
+  "cta": {
+   "variant": "card",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   }
+  },
+  "pageHero": {
+   "variant": "framed",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "footer": {
+   "variant": "panel",
+   "params": {
+    "orn": "line",
+    "align": "start",
+    "plane": "layered"
+   }
+  },
+  "motion": {
+   "variant": "cinematic",
+   "params": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  }
+ },
+ "note": "A premium, angular design with deep‑blue accent and pill‑style buttons highlights Inspace Projects’ turnkey expertise while staying fresh and light‑mode friendly. (chosen by openai/gpt-oss-120b; brand colours #08f008, #303090, #48c0f0, #e09714, #d5ac63, #1a73e8)"
+}

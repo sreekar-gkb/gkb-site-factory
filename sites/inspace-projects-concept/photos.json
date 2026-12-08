@@ -1,0 +1,34 @@
+{
+ "source": "google/gemma-4-31b-it:free",
+ "hero": "m076",
+ "intro": "m087",
+ "featured": [
+  "m037",
+  "m047",
+  "m066",
+  "m072",
+  "m113",
+  "m148",
+  "m207",
+  "m247"
+ ],
+ "logos": [
+  "m006",
+  "m008"
+ ],
+ "people": [
+  "m009",
+  "m017",
+  "m018",
+  "m019",
+  "m020",
+  "m295"
+ ],
+ "decorative": [
+  "m001",
+  "m007",
+  "m016",
+  "m294"
+ ],
+ "notes": "High quality professional architectural photography with consistent lighting and wide angles."
+}

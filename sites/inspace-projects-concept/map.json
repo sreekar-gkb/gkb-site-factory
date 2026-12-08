@@ -1,0 +1,760 @@
+{
+ "decorative": [
+  "m001",
+  "m007",
+  "m016",
+  "m294"
+ ],
+ "business": {
+  "phones": [
+   "+91 9849029761",
+   "+91 40 27765521",
+   "+91 40 27765523"
+  ],
+  "emails": [
+   "info@inspaceprojects.com",
+   "info@inspace.com",
+   "info@inspaceprojects.com."
+  ],
+  "address": [
+   "/contact",
+   2,
+   1
+  ]
+ },
+ "description": [
+  "/",
+  2
+ ],
+ "hero": {
+  "heading": [
+   "/",
+   1
+  ],
+  "sub": [
+   "/",
+   3
+  ],
+  "image": "m076",
+  "ctas": [
+   "Call Now",
+   "GET IN TOUCH"
+  ]
+ },
+ "stats": {
+  "items": [
+   [
+    "30+",
+    [
+     "/company-profile",
+     12
+    ]
+   ],
+   [
+    "30 lacs+",
+    [
+     "/company-profile",
+     13
+    ]
+   ]
+  ]
+ },
+ "intro": {
+  "eyebrow": "About",
+  "heading": [
+   "/company-profile",
+   5
+  ],
+  "paragraphs": [
+   [
+    "/company-profile",
+    6
+   ],
+   [
+    "/company-profile",
+    7
+   ],
+   [
+    "/company-profile",
+    8
+   ],
+   [
+    "/company-profile",
+    9
+   ]
+  ],
+  "image": "m087",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": [
+   "/",
+   10
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     12
+    ],
+    "text": [
+     "/",
+     13
+    ],
+    "image": "m296"
+   },
+   {
+    "title": [
+     "/",
+     16
+    ],
+    "text": [
+     "/",
+     16
+    ],
+    "image": "m297"
+   },
+   {
+    "title": [
+     "/",
+     18
+    ],
+    "text": [
+     "/",
+     19
+    ],
+    "image": "m296"
+   }
+  ]
+ },
+ "servicePages": [
+  {
+   "title": [
+    "/interior-design",
+    3
+   ],
+   "paragraphs": [
+    [
+     "/interior-design",
+     7
+    ],
+    [
+     "/interior-design",
+     9
+    ],
+    [
+     "/interior-design",
+     10
+    ],
+    [
+     "/interior-design",
+     11
+    ]
+   ],
+   "images": [
+    "m296"
+   ]
+  },
+  {
+   "title": [
+    "/contracting",
+    4
+   ],
+   "paragraphs": [
+    [
+     "/contracting",
+     7
+    ],
+    [
+     "/contracting",
+     8
+    ]
+   ],
+   "list": [
+    "/contracting",
+    10
+   ],
+   "images": [
+    "m297"
+   ]
+  },
+  {
+   "title": [
+    "/furnishing-styling",
+    5
+   ],
+   "paragraphs": [
+    [
+     "/furnishing-styling",
+     7
+    ],
+    [
+     "/furnishing-styling",
+     8
+    ]
+   ],
+   "images": [
+    "m296"
+   ]
+  }
+ ],
+ "highlights": {
+  "heading": [
+   "/",
+   22
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     23
+    ],
+    "text": [
+     "/",
+     24
+    ]
+   },
+   {
+    "title": [
+     "/",
+     25
+    ],
+    "text": [
+     "/",
+     26
+    ]
+   },
+   {
+    "title": [
+     "/",
+     27
+    ],
+    "text": [
+     "/",
+     28
+    ]
+   },
+   {
+    "title": [
+     "/",
+     29
+    ],
+    "text": [
+     "/",
+     30
+    ]
+   },
+   {
+    "title": [
+     "/",
+     31
+    ],
+    "text": [
+     "/",
+     32
+    ]
+   },
+   {
+    "title": [
+     "/",
+     33
+    ],
+    "text": [
+     "/",
+     34
+    ]
+   }
+  ]
+ },
+ "featured": {
+  "heading": [
+   "/",
+   75
+  ],
+  "images": [
+   "m037",
+   "m047",
+   "m066",
+   "m072",
+   "m113",
+   "m148",
+   "m207",
+   "m247"
+  ]
+ },
+ "testimonials": {
+  "heading": [
+   "/",
+   52
+  ],
+  "intro": [
+   "/",
+   52
+  ],
+  "items": [
+   [
+    [
+     "/",
+     54
+    ],
+    [
+     "/",
+     55
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     57
+    ],
+    [
+     "/",
+     58
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     60
+    ],
+    [
+     "/",
+     61
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     63
+    ],
+    [
+     "/",
+     64
+    ],
+    null
+   ]
+  ]
+ },
+ "process": {
+  "heading": [
+   "/",
+   66
+  ],
+  "steps": [
+   [
+    [
+     "/",
+     67
+    ],
+    [
+     "/",
+     68
+    ]
+   ],
+   [
+    [
+     "/",
+     69
+    ],
+    [
+     "/",
+     70
+    ]
+   ],
+   [
+    [
+     "/",
+     71
+    ],
+    [
+     "/",
+     72
+    ]
+   ],
+   [
+    [
+     "/",
+     73
+    ],
+    [
+     "/",
+     74
+    ]
+   ]
+  ]
+ },
+ "clients": {
+  "heading": [
+   "/",
+   38,
+   0
+  ],
+  "names": [
+   [
+    "/",
+    38,
+    1
+   ],
+   [
+    "/",
+    38,
+    2
+   ],
+   [
+    "/",
+    38,
+    3
+   ],
+   [
+    "/",
+    38,
+    4
+   ],
+   [
+    "/",
+    38,
+    5
+   ],
+   [
+    "/",
+    38,
+    6
+   ]
+  ],
+  "logos": [
+   "m006",
+   "m008"
+  ]
+ },
+ "team": {
+  "heading": [
+   "/company-profile",
+   10
+  ],
+  "members": [
+   {
+    "name": [
+     "/company-profile",
+     10
+    ],
+    "role": [
+     "/company-profile",
+     10
+    ],
+    "paragraphs": [
+     [
+      "/company-profile",
+      12
+     ],
+     [
+      "/company-profile",
+      13
+     ]
+    ],
+    "image": "m295"
+   }
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": [
+     "/apollo-gallery",
+     1
+    ],
+    "images": [
+     [
+      "/apollo-gallery",
+      3
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/apollomed",
+     1
+    ],
+    "images": [
+     [
+      "/apollomed",
+      3
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/appm",
+     1
+    ],
+    "images": [
+     [
+      "/appm",
+      3
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/aptos",
+     1
+    ],
+    "images": [
+     [
+      "/aptos",
+      3
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/camelot",
+     1
+    ],
+    "images": [
+     [
+      "/camelot",
+      3
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/caprus",
+     1
+    ],
+    "images": [
+     [
+      "/caprus",
+      3
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/microsoft-moc",
+     1
+    ],
+    "images": [
+     [
+      "/microsoft-moc",
+      3
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/microsoft-cafeteria",
+     1
+    ],
+    "images": [
+     [
+      "/microsoft-cafeteria",
+      3
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/microsoft",
+     1
+    ],
+    "images": [
+     [
+      "/microsoft",
+      3
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/microsoft-phase2",
+     1
+    ],
+    "images": [
+     [
+      "/microsoft-phase2",
+      3
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/microsoft-phase-3",
+     1
+    ],
+    "images": [
+     [
+      "/microsoft-phase-3",
+      3
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/microsoft-phase-4",
+     1
+    ],
+    "images": [
+     [
+      "/microsoft-phase-4",
+      3
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/oliva",
+     1
+    ],
+    "images": [
+     [
+      "/oliva",
+      3
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/pims",
+     1
+    ],
+    "images": [
+     [
+      "/pims",
+      3
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/polaris",
+     1
+    ],
+    "images": [
+     [
+      "/polaris",
+      3
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/qualcomm",
+     1
+    ],
+    "images": [
+     [
+      "/qualcomm",
+      3
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/reancloud",
+     1
+    ],
+    "images": [
+     [
+      "/reancloud",
+      3
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/spectra",
+     1
+    ],
+    "images": [
+     [
+      "/spectra",
+      3
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/syngenta",
+     1
+    ],
+    "images": [
+     [
+      "/syngenta",
+      3
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/tpcl",
+     1
+    ],
+    "images": [
+     [
+      "/tpcl",
+      3
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/vistara",
+     1
+    ],
+    "images": [
+     [
+      "/vistara",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ "careers": {
+  "page": "/careers"
+ },
+ "contact": {
+  "heading": [
+   "/contact",
+   1
+  ],
+  "intro": [
+   "/contact",
+   2,
+   1
+  ]
+ },
+ "labels": {
+  "about": "Company Profile",
+  "services": "Services",
+  "process": "Our Process",
+  "gallery": "Gallery",
+  "clients": "Clients",
+  "team": "Team",
+  "contact": "Contact Us"
+ },
+ "footer": {
+  "about": [
+   "/company-profile",
+   6
+  ],
+  "services": [
+   [
+    "/",
+    12
+   ],
+   [
+    "/",
+    16
+   ],
+   [
+    "/",
+    18
+   ]
+  ]
+ }
+}

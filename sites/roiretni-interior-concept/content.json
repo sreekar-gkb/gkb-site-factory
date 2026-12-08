@@ -2,7 +2,7 @@
  "business": {
   "name": "Roiretni Interior",
   "tagline": "We Provide end to end services with Designing and execution , with excellent use of materials and products",
-  "description": "Looking for a professional expert to shed some light on your outdated interior and turn it into one that you enjoy spending time in? When you choose to work with us, We listen to your interior design requests, and we are fully committed to making your interior design dreams come true. Our goal as interior designers is to enhance the way you live by making the most out of your space and bringing its full potential to life. Call us today for a consultation.",
+  "description": "Roiretni Interior is known for their unique approach to Interior design, which is a bespoke and very intimate process of discovering each client’s personal style. Over the past few years, Roiretni Interior has emerged as a leading full-service Luxury Interior Design and Décor firm based in Hyderabad and have been working across key cities in the country with clients including leaders in business, finance and industry. With a team of over 8 Architects and Interior Designers .",
   "website": "https://www.roiretni.in/",
   "phones": [
    "+91 98857 57473"
@@ -26,8 +26,8 @@
  },
  "logo": null,
  "hero": {
-  "heading": "ROIRETNI INTERIOR",
-  "sub": "Your Space. Redesigned.",
+  "heading": "Your Space. Redesigned.",
+  "sub": "Looking for a professional expert to shed some light on your outdated interior and turn it into one that you enjoy spending time in? When you choose to work with us, We listen to your interior design requests, and we are fully committed to making your interior design dreams come true. Our goal as interior designers is to enhance the way you live by making the most out of your space and bringing its full potential to life. Call us today for a consultation.",
   "image": "m001",
   "ctas": [
    "Call Now",
@@ -45,65 +45,63 @@
   "link": "Read more"
  },
  "services": {
-  "heading": "Personalized Attention For All Your Design Needs",
+  "heading": "Projects",
   "items": [
    {
     "title": "Pre-Construction Consultation",
-    "text": "A lot of people underestimate the importance of well thought out Pre-Construction Consultation and the impact it can have on their space. Since 2009, we been designing spaces in a wide range of different fields and areas, and work together with my clients to create the designs that that are most suitable to their specific needs. Contact us today and book a consultation."
+    "text": "A lot of people underestimate the importance of well thought out Pre-Construction Consultation and the impact it can have on their space. Since 2000, I’ve been designing spaces in a wide range of different fields and areas, and work together with my clients to create the designs that that are most suitable to their specific needs. Contact me today and book a consultation."
    },
    {
     "title": "Lighting Design Consultation",
-    "text": "Everyone knows how important your space is to your general well being, so why not add a touch of flair to your life? With some nice shades, a well-planned Lighting Design Consultation, and some nice functional features, you can brighten up your space and give it a bit of personality. Bring out the new you through your space! Call us today and see what we can do for you"
+    "text": "Everyone knows how important your space is to your general wellbeing, so why not add a touch of flair to your life? With some nice shades, a well-planned Lighting Design Consultation, and some nice functional features, you can brighten up your space and give it a bit of personality. Bring out the new you through your space! Call me today and see what I can do for you!"
    },
    {
     "title": "Spatial Planning",
-    "text": "Every space has its own personality, and with a few touch ups and the right Spatial Planning, you can really make it shine. At ROIRETNI INTERIOR, We work with our clients throughout the whole process, and make sure to bring their vision to life with our designs. Book a consultation today and see what we can offer you!"
+    "text": "Every space has its own personality, and with a few touch ups and the right Spatial Planning, you can really make it shine. At ROIRETNI INTERIOR, I work with my clients throughout the whole process, and make sure to bring their vision to life with my designs. Book a consultation today and see what I can offer you!"
    }
   ]
  },
  "highlights": {
-  "heading": "Projects",
+  "heading": "Our Clients",
   "items": [
    {
-    "title": "4 Bhk Luxurious Apartment",
-    "text": "4 bhk luxury apartment"
-   },
-   {
-    "title": "Business Center Lobby",
-    "text": "Pranava one"
-   },
-   {
-    "title": "4 Bhk Luxurious Duplex",
-    "text": "Lodha Hyderabad"
-   },
-   {
-    "title": "Luxurious Bungalow ,Hyderabad",
-    "text": ""
-   },
-   {
-    "title": "Cafe Bombay Diaries",
-    "text": ""
-   },
-   {
-    "title": "Naturals Unisex Salon",
-    "text": ""
+    "title": "Our Clients",
+    "text": "For many years, We’ve helped a number of different individuals and businesses with their Interior design needs — leading them on the successful path of transformation. There are always new designs to explore, and we make sure to incorporate all the latest industry trends into all our projects. Take a glimpse at the work we’ve done in the past, and see what we can do for you today!"
    }
   ]
  },
- "stats": {
-  "items": [
+ "featured": {
+  "heading": "Projects",
+  "images": [
+   "m001",
+   "m004",
+   "m006",
+   "m005",
+   "m003"
+  ]
+ },
+ "aboutPage": {
+  "heading": "About Us",
+  "intro": [
+   "Want to touch up your space in a way that really brings out your personality? As an experienced Interior Designers, we can help bring your vision to life. We cater our designs to the specific requests of our clients, and go out of our way to making sure that the work we do is a reflection of their own tastes and preferences. And we’ve been at it since 2009."
+  ],
+  "sections": [
    {
-    "value": "45 min",
-    "label": "Consultation Duration"
+    "heading": "Walk-in Closet",
+    "paragraphs": [
+     "Chic And Sophisticated",
+     "We dressed up this space with a sleek, sophisticated decor that is ready to impress. The owners of this space sought to retain the architecture but soften its formality. Stylish and innovative use of form and color meet the challenge. Do you want us to model your next space? Contact today."
+    ]
    },
    {
-    "value": "8,000",
-    "label": "Lighting Consultation Price"
-   },
-   {
-    "value": "15,000",
-    "label": "Pre-Construction Consultation Price"
+    "heading": "Projects",
+    "paragraphs": [
+     "4 bhk luxury apartment"
+    ]
    }
+  ],
+  "images": [
+   "m003"
   ]
  },
  "servicePages": [
@@ -125,7 +123,9 @@
     "Everyone knows how important your space is to your general wellbeing, so why not add a touch of flair to your life? With some nice shades, a well-planned Lighting Design Consultation, and some nice functional features, you can brighten up your space and give it a bit of personality. Bring out the new you through your space! Call me today and see what I can do for you!"
    ],
    "list": [],
-   "images": []
+   "images": [
+    "m004"
+   ]
   },
   {
    "slug": "spatial-planning",
@@ -134,7 +134,9 @@
     "Every space has its own personality, and with a few touch ups and the right Spatial Planning, you can really make it shine. At ROIRETNI INTERIOR, I work with my clients throughout the whole process, and make sure to bring their vision to life with my designs. Book a consultation today and see what I can offer you!"
    ],
    "list": [],
-   "images": []
+   "images": [
+    "m006"
+   ]
   }
  ],
  "team": {
@@ -145,8 +147,7 @@
     "role": "Founder & Principal Designer",
     "paragraphs": [
      "Roiretni Interior is known for their unique approach to Interior design, which is a bespoke and very intimate process of discovering each client’s personal style. Over the past few years, Roiretni Interior has emerged as a leading full-service Luxury Interior Design and Décor firm based in Hyderabad and have been working across key cities in the country with clients including leaders in business, finance and industry. With a team of over 8 Architects and Interior Designers ."
-    ],
-    "image": "m002"
+    ]
    }
   ]
  },
@@ -156,14 +157,14 @@
  },
  "labels": {
   "about": "About Us",
-  "services": "Our Services",
-  "contact": "Contact Us",
-  "team": "Our Team",
+  "services": "Services",
+  "gallery": "Portfolio",
   "clients": "Clients",
-  "projects": "Projects"
+  "team": "Team",
+  "contact": "Contact Us"
  },
  "footer": {
-  "about": "Want to touch up your space in a way that really brings out your personality? As an experienced Interior Designers, we can help bring your vision to life. We cater our designs to the specific requests of our clients, and go out of our way to making sure that the work we do is a reflection of their own tastes and preferences. And we’ve been at it since 2009.",
+  "about": "Roiretni Interior is known for their unique approach to Interior design, which is a bespoke and very intimate process of discovering each client’s personal style. Over the past few years, Roiretni Interior has emerged as a leading full-service Luxury Interior Design and Décor firm based in Hyderabad and have been working across key cities in the country with clients including leaders in business, finance and industry. With a team of over 8 Architects and Interior Designers .",
   "services": [
    "Pre-Construction Consultation",
    "Lighting Design Consultation",
@@ -183,7 +184,21 @@
    "src": "/media/m002.webp",
    "w": 720,
    "h": 900,
-   "alt": "Manish Gorak, Founder & Principal Designer"
+   "alt": "Interior by Roiretni Interior, photo 2"
+  },
+  {
+   "id": "m003",
+   "src": "/media/m003.webp",
+   "w": 1000,
+   "h": 625,
+   "alt": "Interior by Roiretni Interior, photo 3"
+  },
+  {
+   "id": "m004",
+   "src": "/media/m004.webp",
+   "w": 232,
+   "h": 232,
+   "alt": "Lighting Design Consultation by Roiretni Interior, photo 1"
   },
   {
    "id": "m005",
@@ -193,11 +208,32 @@
    "alt": "Pre-Construction Consultation by Roiretni Interior, photo 1"
   },
   {
+   "id": "m006",
+   "src": "/media/m006.webp",
+   "w": 232,
+   "h": 232,
+   "alt": "Spatial Planning by Roiretni Interior, photo 1"
+  },
+  {
    "id": "m007",
    "src": "/media/m007.webp",
    "w": 290,
    "h": 194,
-   "alt": "Book Online by Roiretni Interior, photo 1"
+   "alt": "Services by Roiretni Interior, photo 1"
+  },
+  {
+   "id": "m008",
+   "src": "/media/m008.webp",
+   "w": 290,
+   "h": 194,
+   "alt": "Services by Roiretni Interior, photo 2"
+  },
+  {
+   "id": "m009",
+   "src": "/media/m009.webp",
+   "w": 290,
+   "h": 194,
+   "alt": "Services by Roiretni Interior, photo 3"
   }
  ],
  "pages": [
@@ -232,9 +268,9 @@
   {
    "path": "/book-online",
    "from": "/book-online",
-   "label": "Book Online",
-   "kind": "page",
-   "ref": "book-online"
+   "label": "Services",
+   "kind": "services",
+   "more": "book-online-more"
   },
   {
    "path": "/booking-calendar/pre-construction-consultation",
@@ -265,7 +301,7 @@
    "children": []
   },
   {
-   "label": "Book Online",
+   "label": "Services",
    "path": "/book-online",
    "children": []
   },
@@ -303,8 +339,8 @@
    "faq": []
   },
   {
-   "id": "book-online",
-   "title": "Book Online",
+   "id": "book-online-more",
+   "title": "Services",
    "intro": [],
    "sections": [
     {
@@ -316,12 +352,13 @@
       "Spatial Planning Read More 45 min 10,000 Indian rupees ₹10,000 Book Now"
      ],
      "images": [
-      "m007"
+      "m007",
+      "m008",
+      "m009"
      ]
     }
    ],
-   "faq": [],
-   "image": "m001"
+   "faq": []
   },
   {
    "id": "booking-calendar-pre-construction-consultation",
