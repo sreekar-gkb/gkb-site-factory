@@ -1,9 +1,10 @@
 {
  "project": "sn-space-studio-concept",
- "at": "2026-12-08T04:58:17.592Z",
- "stage": "preview",
- "preview": "https://f5801256.sn-space-studio-concept.pages.dev",
- "failed": [
-  "photos shown well: not stretched, not cropped away, not repeated, no overlapping sections: desktop /: stretched or blurry: cta: m045.webp 540px shown 1440px wide | desktop /about: stretched or blurry: cta: m045.webp 540px shown 1440px wide | desktop /project: stretched or blurry: cta: m045."
- ]
+ "at": "2026-12-08T06:23:58.011Z",
+ "live": "https://sn-space-studio-concept.pages.dev",
+ "preview": "https://5124f46c.sn-space-studio-concept.pages.dev",
+ "checked": {
+  "preview": "https://7c329ca7.sn-space-studio-concept.pages.dev",
+  "production": "https://sn-space-studio-concept.pages.dev"
+ }
 }

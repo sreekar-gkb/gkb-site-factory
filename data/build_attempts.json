@@ -44,9 +44,9 @@
  },
  "190-sn-space-studio": {
   "failed": 2,
-  "passed": 0,
+  "passed": 1,
   "last": "2026-12-08",
-  "lastOutcome": "verification failed",
+  "lastOutcome": "live",
   "requeued": "7 Dec 2026: run 46 failed on pipeline faults (check time limit, look check on resume), not on the site"
  },
  "165-sri-aaradhya-interiors": {
