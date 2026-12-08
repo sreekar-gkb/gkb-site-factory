@@ -108,6 +108,11 @@ export function prefit(site, spec) {
  */
 export function swapStretched(site, spec, details) {
   const changed = [], slots = new Set(), all = pool(site), byId = new Map(all.map(i => [i.id, i]));
+  // Every frame each section showed a cropped photo in, on every device: a section's frame often differs between
+  // phone and desktop (172x160 vs 927x245), and a photo fitted to one was cropped on the other (8 Dec 2026, run 63:
+  // the services and about photos were swapped every round). A replacement must suit all of them.
+  const framesOf = {};
+  for (const m of String(details).matchAll(/(\w+): [\w-]+\.\w+ \(\d+x\d+ in a (\d+)x(\d+) frame\)/g)) (framesOf[m[1]] ||= []).push({ w: +m[2], h: +m[3] });
   for (const part of String(details).split(' | ')) {
     const page = (/^\w+ (\/\S*):/.exec(part) || [])[1] || '/';
     for (const m of part.matchAll(/(\w+): ([\w-]+)\.\w+ (\d+)px shown (\d+)px wide/g)) {
@@ -184,7 +189,7 @@ export function swapStretched(site, spec, details) {
       if (close(cur, frame, 1.25)) continue; // already close in shape: the crop is the variant's, not the photo's
       const used = page === '/' ? usedIds({ images: site.images, hero: site.hero, intro: site.intro, featured: site.featured, services: site.services, highlights: site.highlights, clients: site.clients }) : usedIds(site);
       const pick = best(all.filter(i => i.id !== id && !used.has(i.id)), need, frame);
-      if (!pick || !close(pick, frame, 1.25)) continue;
+      if (!pick || !(framesOf[slot] || [frame]).every(fr => close(pick, fr, 1.25))) continue;
       if (!replaceIn(root, id, pick.id)) continue;
       const kept = keepShown(site, id, pick.id, new Set(Object.values(root === site.featured || root === site.services ? { r: root } : root).filter(Boolean)));
       changed.push(`${slot}${page !== '/' ? ` on ${page}` : ''}: ${id} (${cur.w}x${cur.h}, cropped in a ${fw}x${fh} frame) -> ${pick.id} (${pick.w}x${pick.h})${kept}`);

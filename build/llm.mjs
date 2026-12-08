@@ -89,6 +89,10 @@ export async function ask({ system, user, maxTokens = 8000, json = false, label 
   // Cloudflare comes before Groq on long tasks: Groq refuses big requests (413), Cloudflare's models take 128-256k tokens.
   let order = prefer === 'groq' ? [...groq, ...gh, ...flash, ...cf, ...or, ...pro] : prefer === 'fast' ? [...flash, ...cf, ...groq, ...gh, ...pro, ...or] : [...flash, ...gh, ...cf, ...pro, ...or, ...groq];
   if (images.length) order = order.filter(p => p.vision);
+  // Text only: Cloudflare's gpt-oss-120b before its vision models (Llama 4 Scout, Gemma), which are weaker at long
+  // structured answers. 8 Dec 2026, run 63: Gemini was down all run and every content map came from Llama 4 Scout,
+  // which pointed past their pages' last blocks and put blog post titles in the menu; two businesses failed on it.
+  else { const text = order.filter(p => p.provider === 'cloudflare' && !p.vision); order = order.flatMap(p => p.provider === 'cloudflare' ? (p === order.find(q => q.provider === 'cloudflare') ? [...text, ...order.filter(q => q.provider === 'cloudflare' && q.vision)] : []) : [p]); }
   if (exclude.length) order = order.filter(p => !exclude.includes(p.model));
   // Models with a small input limit (GitHub Models' free tier) only get requests that fit.
   const size = (system || '').length + (user || '').length + images.length * 3000;
