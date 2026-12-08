@@ -51,6 +51,8 @@ function setSlot(slot, variants, want = {}, why, strict = false) {
 // Which sections a failed check names (pipeline/ui-checks.mjs puts the data-slot name first: "services: ...").
 const detailsOf = check => String((verify.results || []).find(r => r.check === check)?.details || '');
 const slotsIn = (text, re) => [...new Set([...text.matchAll(re)].map(m => m[1]).filter(s => spec.recipe?.[s]))];
+// Variants that show a banner's photo smaller than full width, sharpest-looking first (kit/src/design/catalog.json).
+const SMALLER = { pageHero: ['split', 'mosaic', 'minimal', 'type'], cta: ['split', 'columns', 'band', 'accent', 'minimal'] };
 const otherVariant = (slot, why, want = {}) => setSlot(slot, L.variants(slot).filter(v => v !== spec.recipe[slot]), want, why);
 for (const check of failed) {
   if (/every photo, frame and section has its content/.test(check)) {
@@ -78,6 +80,10 @@ for (const check of failed) {
     const soft = [...new Set([...d.matchAll(/(\w+): [\w-]+\.\w+ \d+px shown \d+px wide/g)].map(m => m[1]).filter(s => spec.recipe?.[s]))].filter(s => !sharper.slots.includes(s));
     for (const s of soft) {
       if (s === 'hero') setSlot('hero', ['split', 'frame', 'columns', 'arch', 'stack', 'mosaic'].filter(v => v !== spec.recipe.hero), {}, 'photos stretched: a hero that shows its photo smaller') || otherVariant(s, 'photos stretched: a layout that shows them smaller');
+      // Banners: only layouts that really show the photo smaller (catalog.json). Any other variant could be the
+      // full-width one: ISHERA (run 56, 8 Dec 2026) went from "framed" to "photo", which blew the banners up to
+      // 1440 px, and the second repair round was spent undoing that.
+      else if (SMALLER[s]) setSlot(s, SMALLER[s].filter(v => v !== spec.recipe[s]), {}, 'photos stretched: a layout that shows them smaller') || otherVariant(s, 'photos stretched: a layout that shows them smaller');
       else otherVariant(s, 'photos stretched: a layout that shows them smaller');
     }
     for (const s of slotsIn(d, /hard: (\w+):/g).filter(x => !soft.includes(x) && !sharper.slots.includes(x))) {

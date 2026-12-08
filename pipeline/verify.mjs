@@ -28,6 +28,8 @@ const site = JSON.parse(fs.readFileSync('out/build/content.json', 'utf8'));
 const DIST = path.resolve('out/sites', T.project, 'dist');
 const SHOTS = 'out/build/shots';
 fs.mkdirSync(SHOTS, { recursive: true });
+// No result file until this run writes one: a run that crashes leaves none (pipeline/lib/verify-result.mjs reads that as a crash).
+fs.rmSync(process.env.VERIFY_OUT || 'out/build/verify.json', { force: true });
 for (const f of fs.readdirSync(SHOTS)) fs.rmSync(path.join(SHOTS, f), { force: true }); // keep the folder (it may be open elsewhere)
 
 // ---------- tiny static server with Cloudflare-style _headers ----------

@@ -19,6 +19,7 @@
 import fs from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import * as L from './lib/layouts.mjs';
+import { worthRerun } from './lib/verify-result.mjs';
 
 const change = process.argv[2] || 'rebuild';
 const canDeploy = process.env.DEPLOY !== '0';
@@ -43,8 +44,15 @@ function step(name, cmd, args, { allowFail = false, env = {} } = {}) {
   if (!s.ok && !allowFail) throw new Error(`${name} failed`);
   return s.ok;
 }
-// Speed checks can trip on a busy runner: one more full pass before a failure counts.
-const verifyOnce = () => step('Verify', 'node', ['pipeline/verify.mjs'], { allowFail: true }) || step('Verify (second pass)', 'node', ['pipeline/verify.mjs'], { allowFail: true });
+// Speed checks can trip on a busy runner: one more full pass, but only when a second run could pass (it crashed, or
+// only timed checks failed: pipeline/lib/verify-result.mjs). Other failures go straight to repair.
+const verifyOnce = () => {
+  if (step('Verify', 'node', ['pipeline/verify.mjs'], { allowFail: true })) return true;
+  const again = worthRerun();
+  if (!again.rerun) { console.log(`Verify: not run again, ${again.why}`); return false; }
+  console.log(`Verify: once more (${again.why})`);
+  return step('Verify (second pass)', 'node', ['pipeline/verify.mjs'], { allowFail: true });
+};
 // Automatic repair (pipeline/repair.mjs: design, a menu too long for one row, content) when a check fails: repaired,
 // rebuilt, verified again, at most twice.
 const verify = () => {

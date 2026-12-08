@@ -6,6 +6,7 @@
 //                                 could not repair (production unchanged or rolled back)
 import fs from 'node:fs';
 import { spawnSync } from 'node:child_process';
+import { worthRerun } from './lib/verify-result.mjs';
 
 const node = (...args) => { console.log(`\n--- ${args.join(' ')}`); return spawnSync('node', args, { stdio: 'inherit', env: process.env, shell: process.platform === 'win32' }).status; };
 for (let round = 0; ; round++) {
@@ -22,8 +23,8 @@ for (let round = 0; ; round++) {
   console.log(`\n=== Repair ${round + 1}: the ${where} check on Cloudflare failed`);
   if (node('pipeline/repair.mjs') !== 0) { console.log('Nothing to repair automatically'); process.exit(2); }
   if (node('pipeline/build.mjs') !== 0) process.exit(2);
-  // Local check (twice on a miss, like the pipeline's own verify) before uploading again.
-  if (node('pipeline/verify.mjs') !== 0 && node('pipeline/verify.mjs') !== 0) {
+  // Local check before uploading again (a second run only when it could pass, like the pipeline's own verify).
+  if (node('pipeline/verify.mjs') !== 0 && !(worthRerun().rerun && node('pipeline/verify.mjs') === 0)) {
     if (node('pipeline/repair.mjs') !== 0 || node('pipeline/build.mjs') !== 0 || node('pipeline/verify.mjs') !== 0) { console.log('The repaired site fails its local check'); process.exit(2); }
   }
 }

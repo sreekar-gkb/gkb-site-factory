@@ -10,6 +10,7 @@
 //        DEPLOY=0 node pipeline/daily.mjs    (everything except deploy, email and record)
 import fs from 'node:fs';
 import { spawnSync } from 'node:child_process';
+import { worthRerun } from './lib/verify-result.mjs';
 
 const slug = process.argv[2] || '';
 const canDeploy = process.env.DEPLOY !== '0';
@@ -67,14 +68,17 @@ const tried = []; // slugs that failed in this run: pick.py skips them (PICK_EXC
 status.attempts = [];
 let outcome = 'failed', why = '', stopAll = false;
 
-// Steps that can fail on timing or the network get one more go before they count as failed.
-// A step stopped by its time limit is not tried again: it would only run into the same limit (SN Space, run 46: its
-// 40-page check takes 29 minutes and was stopped at 30, twice, which cost the run an hour).
+// The check gets one more go only when a second run could pass (pipeline/lib/verify-result.mjs): it crashed, or only
+// timed checks failed. Other failed checks go straight to repair (before 8 Dec 2026 every failed check ran twice and
+// failed the same way twice). A step stopped by its time limit is not tried again: it would only run into the same
+// limit (SN Space, run 46: its 40-page check takes 29 minutes and was stopped at 30, twice, which cost the run an hour).
 function retry(name, cmd, args, opts) {
   if (step(name, cmd, args, { ...opts, allowFail: true })) return true;
   if (opts.key && skip(opts.key)) return true;
   if (typeof status.steps.at(-1).exit !== 'number') { console.log(`${name}: stopped by its time limit, not tried again`); return false; }
-  console.log(`${name}: trying once more`);
+  const again = worthRerun();
+  if (!again.rerun) { console.log(`${name}: not run again, ${again.why}`); return false; }
+  console.log(`${name}: trying once more (${again.why})`);
   return step(`${name} (second try)`, cmd, args, opts);
 }
 
@@ -188,7 +192,7 @@ for (let n = 1; n <= MAX_BUSINESSES && !stopAll; n++) {
         process.env.LOOKS_AVOID = [...avoid].join(',');
         step(`AI design spec, moved away from look-alikes (${t})`, 'node', ['pipeline/spec-ai.mjs'], { timeoutMin: 10 });
         step(`Build the site again (${t})`, 'node', ['pipeline/build.mjs'], { timeoutMin: 20 });
-        verified = verifyRepaired(` (look-alike ${t})`, 1);
+        verified = verifyRepaired(` (look-alike ${t})`, 2); // 2 rounds, as the first design (ISHERA run 56: 1 was not enough)
         different = verified && !looksAlike(`Looks different from earlier sites (try ${t + 1})`);
       }
       delete process.env.LOOKS_AVOID;

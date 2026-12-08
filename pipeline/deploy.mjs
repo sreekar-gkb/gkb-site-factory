@@ -1,19 +1,21 @@
 // Step 6 of the daily pipeline: publish the verified site to Cloudflare Pages, then check the live copy.
 // Runs only after verify.mjs passed. One Cloudflare Pages project per business: https://<project>.pages.dev
 // Needs CLOUDFLARE_API_TOKEN (permission: Account > Cloudflare Pages > Edit) and CLOUDFLARE_ACCOUNT_ID.
-// Checked on the real host twice, all automatic:
-//   1. upload to a Cloudflare preview address and run the full check there (verify.mjs, VERIFY_URL): a failure
-//      stops here and production is unchanged;
-//   2. go live, then the full check on production: a failure rolls production back to the version that was live
+// Checked on the real host twice, all automatic, with pipeline/lib/host-check.mjs (every built file served
+// unchanged, noindex on every page, every page opens without errors; verify.mjs already passed on these exact files):
+//   1. upload to a Cloudflare preview address and check it there: a failure stops here and production is unchanged;
+//   2. go live, then the same check on production: a failure rolls production back to the version that was live
 //      before. Either way the run fails and the next scheduled retry resumes it from this step.
+// Until 8 Dec 2026 both were the full verify (VERIFY_URL): up to 30 minutes each on a large site, for the same bytes.
 // Then Lighthouse mobile on the live URL, so the email compares the live concept with the live original.
 // Usage: node pipeline/deploy.mjs   exit 0 live; 3 the preview failed a check; 4 production failed a check (rolled back);
 //                                   1 anything else (Cloudflare, network, sign-in): worth retrying as it is
 import fs from 'node:fs';
 import path from 'node:path';
-import { execFile, spawnSync } from 'node:child_process';
+import { execFile } from 'node:child_process';
 import { createRequire } from 'node:module';
 import { chromium } from 'playwright';
+import { hostCheck } from './lib/host-check.mjs';
 
 const require = createRequire(import.meta.url);
 const T = JSON.parse(fs.readFileSync('out/build/target.json', 'utf8'));
@@ -35,7 +37,7 @@ const WRANGLER = ['--yes', 'wrangler@4'];
 try { await run('npx', [...WRANGLER, 'pages', 'project', 'create', T.project, '--production-branch', 'main', '--force']); console.log(`Created Pages project ${T.project}`); }
 catch (e) { if (!/already exists|8000002/i.test(e.message)) throw e; }
 
-// The full check (pipeline/verify.mjs) on a deployed copy, once more on a miss (the network, a cold edge cache).
+// The host check (pipeline/lib/host-check.mjs) on a deployed copy, once more on a miss (the network, a cold edge cache).
 // Its output goes to the log. A check that crashes (no result file) counts as a failure, so production is rolled back:
 // BnB's redesign stayed live unchecked when the production check crashed and the missing file stopped this script.
 // A new project's address has no TLS certificate for the first minutes (SN Space, run 43: ERR_SSL_VERSION_OR_CIPHER_MISMATCH
@@ -54,17 +56,21 @@ const waitServed = async url => {
 const checkDeployed = async (url, out) => {
   await waitServed(url);
   let crash = '';
+  let last = null;
   for (let i = 1; i <= 2; i++) {
     fs.rmSync(out, { force: true });
-    const r = spawnSync(process.execPath, ['pipeline/verify.mjs'], { env: { ...process.env, VERIFY_URL: url, VERIFY_OUT: out }, stdio: ['ignore', 'inherit', 'pipe'], encoding: 'utf8', timeout: 3600000 });
-    if (r.stderr) process.stderr.write(r.stderr);
-    if (r.status === 0) return { ok: true };
-    crash = fs.existsSync(out) ? '' : `the check crashed (exit ${r.status ?? r.signal}): ${String(r.stderr || r.error?.message || '').trim().split('\n').slice(-3).join(' ').slice(0, 300)}`;
+    const t0 = Date.now();
+    try {
+      last = await hostCheck(DIST, url, out); crash = '';
+      console.log(`Host check of ${url}: ${last.ok ? 'passed' : 'failed'} in ${Math.round((Date.now() - t0) / 1000)} s`);
+      if (last.ok) return last;
+    } catch (e) {
+      // No result file: pipeline/ship.mjs reads that as Cloudflare or network trouble (retry from deploy), not a site to repair.
+      crash = `the check crashed: ${String(e.message || e).split('\n')[0].slice(0, 300)}`; fs.rmSync(out, { force: true });
+    }
     if (i === 1) { console.log(`Check of ${url} failed: once more in 30 s`); await new Promise(res => setTimeout(res, 30000)); }
   }
-  if (crash) return { ok: false, failed: [crash] };
-  const v = JSON.parse(fs.readFileSync(out, 'utf8'));
-  return { ok: false, failed: v.results.filter(r => !r.pass).map(r => `${r.check}${r.details ? `: ${String(r.details).slice(0, 200)}` : ''}`) };
+  return crash ? { ok: false, failed: [crash] } : last;
 };
 const deployTo = branch => run('npx', [...WRANGLER, 'pages', 'deploy', path.relative(process.cwd(), DIST), '--project-name', T.project, '--branch', branch, '--commit-dirty=true']);
 const urlIn = out => (out.match(/https:\/\/[a-z0-9-]+\.[a-z0-9-]+\.pages\.dev/) || [])[0];
