@@ -1,19 +1,15 @@
 {
- "passed": false,
- "at": "2026-12-08T10:09:38.513Z",
+ "passed": true,
+ "at": "2026-12-08T19:08:18.544Z",
  "lighthouse": {
-  "perf": 97,
+  "perf": 99,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 2.4,
+  "lcp_s": 2,
   "cls": 0,
   "tbt_ms": 0,
-  "weight_kb": 387,
-  "runs": [
-   97,
-   97,
-   97
-  ]
+  "weight_kb": 220,
+  "url": "https://vamshi-interiors-concept.pages.dev"
  },
  "results": [
   {
@@ -27,7 +23,7 @@
    "details": ""
   },
   {
-   "check": "all 26 photos appear and load",
+   "check": "all 88 photos appear and load",
    "pass": true,
    "details": "missing 0 ; broken 0 "
   },
@@ -84,12 +80,12 @@
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 0.63 s, 348 KB loaded before scrolling (157 KB JS)"
+   "details": "LCP 0.61 s, 334 KB loaded before scrolling (157 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
    "pass": true,
-   "details": "1158 chars"
+   "details": "1166 chars"
   },
   {
    "check": "every photo, frame and section has its content (phone and desktop, every page)",
@@ -98,8 +94,8 @@
   },
   {
    "check": "photos shown well: not stretched, not cropped away, not repeated, no overlapping sections",
-   "pass": false,
-   "details": "desktop /: the same photo twice: m085.webp x2"
+   "pass": true,
+   "details": ""
   },
   {
    "check": "contact map pins the business (phone and desktop)",
@@ -129,7 +125,7 @@
   {
    "check": "every page on a phone: no layout shift, right-sized photos, light first load",
    "pass": true,
-   "details": "heaviest: /contact 751 KB"
+   "details": "heaviest: /gallery 899 KB"
   },
   {
    "check": "no console or network errors",
@@ -144,7 +140,21 @@
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":97,\"a11y\":100,\"bp\":100,\"lcp_s\":2.4,\"cls\":0,\"tbt_ms\":0,\"weight_kb\":387,\"runs\":[97,97,97]}"
+   "details": "{\"perf\":97,\"a11y\":100,\"bp\":100,\"lcp_s\":2.3,\"cls\":0,\"tbt_ms\":0,\"weight_kb\":396,\"runs\":[97,97,97]}"
   }
- ]
+ ],
+ "lighthouse_local": {
+  "perf": 97,
+  "a11y": 100,
+  "bp": 100,
+  "lcp_s": 2.3,
+  "cls": 0,
+  "tbt_ms": 0,
+  "weight_kb": 396,
+  "runs": [
+   97,
+   97,
+   97
+  ]
+ }
 }

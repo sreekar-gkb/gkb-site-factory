@@ -1,85 +1,15 @@
 {
- "decorative": [
-  "m003",
-  "m004",
-  "m008",
-  "m011",
-  "m012",
-  "m013",
-  "m014",
-  "m015",
-  "m017",
-  "m018",
-  "m019",
-  "m021",
-  "m023",
-  "m024",
-  "m025",
-  "m026",
-  "m027",
-  "m028",
-  "m029",
-  "m032",
-  "m033",
-  "m034",
-  "m035",
-  "m036",
-  "m037",
-  "m038",
-  "m039",
-  "m040",
-  "m041",
-  "m042",
-  "m043",
-  "m050",
-  "m056",
-  "m057",
-  "m059",
-  "m060",
-  "m061",
-  "m062",
-  "m063",
-  "m064",
-  "m065",
-  "m066",
-  "m067",
-  "m068",
-  "m070",
-  "m071",
-  "m072",
-  "m073",
-  "m074",
-  "m075",
-  "m076",
-  "m077",
-  "m078",
-  "m079",
-  "m080",
-  "m081",
-  "m082",
-  "m084",
-  "m044",
-  "m045",
-  "m048",
-  "m049",
-  "m083",
-  "m085",
-  "m086",
-  "m087",
-  "m088",
-  "m089"
- ],
  "business": {
   "phones": [
-   "7002310025",
-   "9252367498",
-   "919246265566",
-   "919842775566"
+   "+700-231-0025",
+   "925-236-7498",
+   "+91 9246265566",
+   "+91 7842775566"
   ],
   "emails": [
    "support@my-domain.com",
    "support@the-teknik.com",
-   "teknik.net"
+   "support@teknik.net"
   ],
   "address": [
    "/contact",
@@ -102,7 +32,7 @@
   "image": "m002",
   "ctas": [
    "Call Now",
-   "Free Estimate"
+   "Free Quote"
   ]
  },
  "stats": {
@@ -117,19 +47,15 @@
   "eyebrow": "About",
   "heading": [
    "/about",
-   1
+   3
   ],
   "paragraphs": [
    [
     "/about",
     4
-   ],
-   [
-    "/about",
-    5
    ]
   ],
-  "image": "m002",
+  "image": "m003",
   "link": "Read more"
  },
  "services": {
@@ -143,57 +69,59 @@
      "/services",
      4
     ],
-    "image": "m085"
+    "image": "m086"
    },
    {
     "title": [
      "/services",
      6
     ],
-    "image": "m086"
+    "image": "m087"
    },
    {
     "title": [
      "/services",
      8
     ],
-    "image": "m087"
+    "image": "m088"
    },
    {
     "title": [
      "/services",
      10
     ],
-    "image": "m088"
+    "image": "m089"
    },
    {
     "title": [
      "/services",
      12
     ],
-    "image": "m089"
+    "image": "m090"
    },
    {
     "title": [
      "/services",
      14
     ],
-    "image": "m090"
+    "image": "m005"
    }
   ]
  },
- "featured": {
-  "heading": [
-   "/gallery",
-   1
-  ],
-  "images": [
-   "m044",
-   "m045",
-   "m046",
-   "m047",
-   "m048",
-   "m049"
+ "gallery": {
+  "groups": [
+   {
+    "title": [
+     "/gallery",
+     1
+    ],
+    "images": [
+     [
+      "/gallery",
+      2
+     ]
+    ]
+   }
   ]
  },
  "contact": {
@@ -211,6 +139,12 @@
   "services": "Our Services",
   "gallery": "Portfolio",
   "contact": "Contact Us"
+ },
+ "pages": {
+  "/about": "about",
+  "/services": "services",
+  "/gallery": "gallery",
+  "/contact": "contact"
  },
  "footer": {
   "about": [
@@ -243,5 +177,8 @@
     14
    ]
   ]
- }
+ },
+ "decorative": [
+  "m001"
+ ]
 }

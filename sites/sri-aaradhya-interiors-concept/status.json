@@ -1,5 +1,5 @@
 {
- "started": "2026-12-08T05:33:28.256Z",
+ "started": "2026-12-08T18:19:55.911Z",
  "steps": [
   {
    "name": "Pick the next business",
@@ -10,37 +10,29 @@
   {
    "name": "Harvest their website (slow, polite)",
    "ok": true,
-   "seconds": 126,
+   "seconds": 123,
    "exit": 0
   },
   {
    "name": "Screenshot their current site",
    "ok": true,
-   "seconds": 197,
+   "seconds": 195,
    "exit": 0
   },
   {
    "name": "AI content map",
    "ok": false,
-   "seconds": 119,
+   "seconds": 6,
    "exit": 1
   }
  ],
- "resumedFrom": "deploy",
  "attempts": [
-  {
-   "name": "SN Space Studio",
-   "website": "https://snspacestudio.com/",
-   "outcome": "failed",
-   "why": "verification failed",
-   "minutes": 1
-  },
   {
    "name": "SRI AARADHYA INTERIORS",
    "website": "https://aaradhyainteriors.com/",
    "outcome": "failed",
    "why": "AI content map failed (exit 1)",
-   "minutes": 8
+   "minutes": 5
   }
  ],
  "target": {
@@ -59,5 +51,5 @@
  },
  "outcome": "failed",
  "why": "AI content map failed (exit 1)",
- "finished": "2026-12-08T05:41:29.896Z"
+ "finished": "2026-12-08T18:25:22.109Z"
 }

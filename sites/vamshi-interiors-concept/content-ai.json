@@ -1,154 +1,43 @@
 {
  "photos": {
-  "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
-  "hero": "m006",
-  "intro": "m051",
+  "source": "size rules (no vision model)",
+  "hero": "m043",
+  "intro": "m043",
   "featured": [
-   "m020",
-   "m022",
-   "m030",
-   "m046",
-   "m047",
-   "m052",
-   "m058",
-   "m090"
-  ],
-  "logos": [
-   "m001",
-   "m005",
-   "m007",
-   "m069"
-  ],
-  "people": [
-   "m054",
-   "m055"
-  ],
-  "decorative": [
-   "m003",
-   "m004",
-   "m008",
-   "m011",
-   "m012",
-   "m013",
-   "m014",
-   "m015",
-   "m017",
-   "m018",
-   "m019",
-   "m021",
-   "m023",
-   "m024",
-   "m025",
-   "m026",
-   "m027",
-   "m028",
-   "m029",
-   "m032",
-   "m033",
-   "m034",
-   "m035",
-   "m036",
-   "m037",
-   "m038",
-   "m039",
-   "m040",
-   "m041",
-   "m042",
-   "m043",
-   "m044",
-   "m045",
-   "m048",
-   "m049",
-   "m050",
-   "m056",
-   "m057",
-   "m059",
-   "m060",
-   "m061",
-   "m062",
-   "m063",
-   "m064",
-   "m065",
-   "m066",
-   "m067",
-   "m068",
-   "m070",
-   "m071",
-   "m072",
-   "m073",
-   "m074",
-   "m075",
-   "m076",
-   "m077",
-   "m078",
-   "m079",
-   "m080",
-   "m081",
-   "m082",
    "m083",
-   "m084",
-   "m085",
+   "m057",
+   "m006",
+   "m002",
+   "m049",
    "m086",
-   "m087",
-   "m088",
-   "m089"
+   "m054",
+   "m062"
   ],
-  "notes": "Most photos are clear and of good quality, but some have watermarks or are not as sharp."
+  "logos": [],
+  "people": [],
+  "decorative": [
+   "m001"
+  ]
  },
  "rounds": [
   {
    "round": 1,
-   "model": "@cf/openai/gpt-oss-120b",
-   "problems": [
-    "intro: unknown photo \"/about,8\""
-   ],
-   "unused": null,
-   "bigUnused": 0,
-   "dropped": []
-  },
-  {
-   "round": 2,
-   "model": "@cf/openai/gpt-oss-120b",
-   "problems": [
-    "section featured: fewer than 3 photos: point to the right blocks, or leave the section out"
-   ],
-   "unused": 0,
-   "bigUnused": 0,
-   "dropped": [
-    "featured: fewer than 3 photos"
-   ]
-  },
-  {
-   "round": 3,
-   "model": "@cf/openai/gpt-oss-120b",
-   "problems": [
-    "intro: unknown photo \"/about,8\""
-   ],
-   "unused": null,
-   "bigUnused": 0,
-   "dropped": []
-  },
-  {
-   "round": 4,
-   "model": "@cf/openai/gpt-oss-120b",
+   "model": "openai/gpt-oss-120b",
    "problems": [],
    "unused": 0,
    "bigUnused": 0,
-   "dropped": [
-    "featured: fewer than 3 photos"
-   ]
+   "dropped": []
   }
  ],
  "result": {
-  "dropped": [
-   "featured: fewer than 3 photos"
-  ],
-  "photos": "26/90",
+  "dropped": [],
+  "photos": "88/90",
   "sections": [
    "hero",
    "intro",
    "services",
    "stats",
+   "gallery",
    "contact"
   ],
   "unused": 0,
@@ -158,11 +47,12 @@
    "/residential (page)",
    "/office (page)",
    "/commercial (page)",
-   "/gallery (page)",
+   "/gallery (gallery + more)",
    "/contact (contact + more)",
    "/services (services + more)"
   ],
   "pageNotes": [
+   "pages: \"about\" does not fit /about (ignored)",
    "menu: / (\"Home\") repeats a menu entry: left out of the menu"
   ]
  }

@@ -1,32 +1,18 @@
 {
- "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
- "hero": "m001",
- "intro": "m045",
+ "source": "size rules (no vision model)",
+ "hero": "m007",
+ "intro": "m002",
  "featured": [
   "m010",
-  "m030",
+  "m003",
+  "m007",
+  "m011",
+  "m045",
   "m046",
   "m047",
-  "m052",
-  "m054",
-  "m056"
+  "m048"
  ],
- "logos": [
-  "m017"
- ],
- "people": [
-  "m012",
-  "m014",
-  "m024",
-  "m042"
- ],
- "decorative": [
-  "m005",
-  "m007",
-  "m016",
-  "m021",
-  "m033",
-  "m035"
- ],
- "notes": "Most photos are sharp and of good quality, but some have text overlays or are too small."
+ "logos": [],
+ "people": [],
+ "decorative": []
 }

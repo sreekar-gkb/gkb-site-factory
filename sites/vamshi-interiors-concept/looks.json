@@ -1,0 +1,47 @@
+{
+ "passed": true,
+ "limit": {
+  "structure": 0.85,
+  "colour": 0.9
+ },
+ "compared": 9,
+ "closest": [
+  {
+   "site": "rainbow-home-renovation-concept",
+   "desktop": {
+    "structure": 0.847,
+    "colour": 0.909
+   },
+   "phone": {
+    "structure": 0.887,
+    "colour": 0.877
+   },
+   "tooAlike": false
+  },
+  {
+   "site": "nestova-interiors-concept",
+   "desktop": {
+    "structure": 0.839,
+    "colour": 0.889
+   },
+   "phone": {
+    "structure": 0.777,
+    "colour": 0.806
+   },
+   "tooAlike": false
+  },
+  {
+   "site": "home-swarga-concept",
+   "desktop": {
+    "structure": 0.822,
+    "colour": 0.827
+   },
+   "phone": {
+    "structure": 0.902,
+    "colour": 0.896
+   },
+   "tooAlike": false
+  }
+ ],
+ "alike": []
+}

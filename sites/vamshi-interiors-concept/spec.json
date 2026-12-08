@@ -1,16 +1,16 @@
 {
  "palette": {
-  "bg": "#141312",
-  "surface": "#1e1c1a",
-  "raised": "#292624",
-  "ink": "#f2ede9",
-  "muted": "#afa8a1",
+  "bg": "#18120e",
+  "surface": "#241a14",
+  "raised": "#31231c",
+  "ink": "#f2ece9",
+  "muted": "#afa6a1",
   "accent": "#a83030",
   "accentInk": "#ffffff",
   "accentText": "#d77272",
   "paper": "#f8f0f0",
-  "paperInk": "#1c1917",
-  "paperMuted": "#67605c",
+  "paperInk": "#211812",
+  "paperMuted": "#6a625e",
   "paperAccent": "#a83030"
  },
  "fonts": {
@@ -19,44 +19,44 @@
   "css": "https://fonts.googleapis.com/css2?family=Rubik:wght@400;600&display=swap",
   "weight": 600
  },
- "motion": "calm",
- "radius": "soft",
+ "motion": "editorial",
+ "radius": "sharp",
  "home": "practice",
  "pageImages": {
-  "about": "m058",
-  "products": "m058",
-  "services": "m058",
-  "process": "m058",
-  "careers": "m058",
-  "gallery": "m058",
-  "clients": "m058",
-  "team": "m058",
-  "news": "m006",
+  "about": "m083",
+  "products": "m043",
+  "services": "m006",
+  "process": "m002",
+  "careers": "m043",
+  "gallery": "m086",
+  "clients": "m043",
+  "team": "m043",
+  "news": "m043",
   "blog": "m058",
-  "contact": "m058"
+  "contact": "m061"
  },
  "fontPair": "own-rubik",
- "ground": "neutral",
+ "ground": "espresso",
  "brandAccent": "#a83030",
  "mode": "light",
- "rhythm": "ground-first",
- "shape": "soft",
+ "rhythm": "band-first",
+ "shape": "rect",
  "cards": "lifted",
- "buttons": "soft",
- "heads": "normal",
- "eyebrow": "line",
- "texture": "none",
+ "buttons": "square",
+ "heads": "caps",
+ "eyebrow": "index",
+ "texture": "grain",
  "recipe": {
   "hero": "frame",
-  "about": "stack",
-  "services": "list",
+  "about": "badge",
+  "services": "bento",
   "highlights": "icons",
   "projects": "mosaic",
-  "stats": "cards",
-  "process": "cards",
+  "stats": "split",
+  "process": "zigzag",
   "reviews": "spotlight",
-  "logos": "wall",
-  "cta": "card",
+  "logos": "marquee",
+  "cta": "photo",
   "pageHero": "framed",
   "footer": "panel"
  },
@@ -69,13 +69,13 @@
   },
   "about": {
    "flip": "no",
-   "orn": "none",
-   "plane": "flat"
+   "ratio": "wide",
+   "orn": "grid"
   },
   "services": {
-   "flip": "no",
-   "ratio": "wide",
-   "orn": "ring"
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
   },
   "highlights": {
    "orn": "none"
@@ -86,13 +86,14 @@
    "plane": "flat"
   },
   "stats": {
+   "flip": "no",
+   "ratio": "wide",
    "orn": "none",
-   "align": "start",
-   "plane": "flat"
+   "plane": "layered"
   },
   "process": {
+   "flip": "no",
    "orn": "none",
-   "align": "start",
    "plane": "flat"
   },
   "reviews": {
@@ -103,14 +104,12 @@
    "orn": "none"
   },
   "cta": {
-   "flip": "no",
-   "orn": "none",
-   "align": "start",
-   "plane": "layered"
+   "ratio": "wide",
+   "align": "center"
   },
   "pageHero": {
    "flip": "no",
-   "orn": "none",
+   "orn": "line",
    "plane": "flat"
   },
   "footer": {
@@ -119,8 +118,8 @@
    "plane": "flat"
   },
   "motion": {
-   "reveal": "rise",
-   "pace": "brisk"
+   "reveal": "scale",
+   "pace": "even"
   }
  },
  "layout": {
@@ -134,48 +133,47 @@
    }
   },
   "about": {
-   "variant": "stack",
-   "params": {
-    "flip": "no",
-    "orn": "none",
-    "plane": "flat"
-   }
-  },
-  "services": {
-   "variant": "list",
+   "variant": "badge",
    "params": {
     "flip": "no",
     "ratio": "wide",
-    "orn": "ring"
+    "orn": "grid"
+   }
+  },
+  "services": {
+   "variant": "bento",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
    }
   },
   "highlights": null,
   "projects": null,
   "stats": {
-   "variant": "cards",
+   "variant": "split",
    "params": {
+    "flip": "no",
+    "ratio": "wide",
     "orn": "none",
-    "align": "start",
-    "plane": "flat"
+    "plane": "layered"
    }
   },
   "process": null,
   "reviews": null,
   "logos": null,
   "cta": {
-   "variant": "card",
+   "variant": "photo",
    "params": {
-    "flip": "no",
-    "orn": "none",
-    "align": "start",
-    "plane": "layered"
+    "ratio": "wide",
+    "align": "center"
    }
   },
   "pageHero": {
    "variant": "framed",
    "params": {
     "flip": "no",
-    "orn": "none",
+    "orn": "line",
     "plane": "flat"
    }
   },
@@ -188,12 +186,12 @@
    }
   },
   "motion": {
-   "variant": "calm",
+   "variant": "editorial",
    "params": {
-    "reveal": "rise",
-    "pace": "brisk"
+    "reveal": "scale",
+    "pace": "even"
    }
   }
  },
- "note": "The design uses a clean, light aesthetic with soft shapes and lifted cards to convey a premium, approachable, and modern residential interior design brand, distinct from the darker or more rigid styles of competitors. (chosen by qwen/qwen3.8-27b; brand colours #f01818, #d81818, #a83030, #f20f0f, #f89429)"
+ "note": "A clean, architectural light theme with sharp rectangles and a deep red accent reflects the company's established 2015 presence and professional approach to commercial and residential design in Hyderabad. (chosen by qwen/qwen3.8-27b; brand colours #f01818, #d81818, #a83030, #f20f0f, #f89429)"
 }

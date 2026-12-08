@@ -1,5 +1,5 @@
 {
- "started": "2026-12-08T09:53:39.529Z",
+ "started": "2026-12-08T18:19:55.911Z",
  "steps": [
   {
    "name": "Pick the next business",
@@ -10,37 +10,37 @@
   {
    "name": "Harvest their website (slow, polite)",
    "ok": true,
-   "seconds": 97,
+   "seconds": 96,
    "exit": 0
   },
   {
    "name": "Screenshot their current site",
    "ok": true,
-   "seconds": 147,
+   "seconds": 143,
    "exit": 0
   },
   {
    "name": "AI content map",
    "ok": true,
-   "seconds": 120,
+   "seconds": 8,
    "exit": 0
   },
   {
    "name": "AI design spec",
    "ok": true,
-   "seconds": 10,
+   "seconds": 2,
    "exit": 0
   },
   {
    "name": "Build the site",
    "ok": true,
-   "seconds": 18,
+   "seconds": 14,
    "exit": 0
   },
   {
    "name": "Verify (16 checks)",
    "ok": false,
-   "seconds": 183,
+   "seconds": 265,
    "exit": 1
   },
   {
@@ -52,13 +52,13 @@
   {
    "name": "Build the site (fix 1 (16 checks))",
    "ok": true,
-   "seconds": 21,
+   "seconds": 17,
    "exit": 0
   },
   {
    "name": "Verify after fix 1 (16 checks)",
    "ok": false,
-   "seconds": 170,
+   "seconds": 276,
    "exit": 1
   },
   {
@@ -70,35 +70,162 @@
   {
    "name": "Build the site (fix 2 (16 checks))",
    "ok": true,
-   "seconds": 20,
+   "seconds": 17,
    "exit": 0
   },
   {
    "name": "Verify after fix 2 (16 checks)",
    "ok": false,
-   "seconds": 171,
+   "seconds": 270,
    "exit": 1
   },
   {
    "name": "Automatic fix 3 (16 checks)",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 3 (16 checks))",
+   "ok": true,
+   "seconds": 17,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 3 (16 checks)",
+   "ok": true,
+   "seconds": 278,
+   "exit": 0
+  },
+  {
+   "name": "Looks different from earlier sites",
    "ok": false,
    "seconds": 0,
-   "exit": 3
+   "exit": 1
+  },
+  {
+   "name": "AI design spec, moved away from look-alikes (1)",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Build the site again (1)",
+   "ok": true,
+   "seconds": 17,
+   "exit": 0
+  },
+  {
+   "name": "Verify (look-alike 1)",
+   "ok": false,
+   "seconds": 268,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 1 (look-alike 1)",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 1 (look-alike 1))",
+   "ok": true,
+   "seconds": 17,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 1 (look-alike 1)",
+   "ok": false,
+   "seconds": 278,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 2 (look-alike 1)",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 2 (look-alike 1))",
+   "ok": true,
+   "seconds": 17,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 2 (look-alike 1)",
+   "ok": false,
+   "seconds": 275,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 3 (look-alike 1)",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 3 (look-alike 1))",
+   "ok": true,
+   "seconds": 17,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 3 (look-alike 1)",
+   "ok": true,
+   "seconds": 280,
+   "exit": 0
+  },
+  {
+   "name": "Looks different from earlier sites (try 2)",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
   },
   {
    "name": "Side-by-side comparison",
    "ok": true,
-   "seconds": 51,
+   "seconds": 59,
+   "exit": 0
+  },
+  {
+   "name": "AI design review",
+   "ok": true,
+   "seconds": 3,
+   "exit": 0
+  },
+  {
+   "name": "Deploy to Cloudflare Pages (checked there, repaired if needed)",
+   "ok": true,
+   "seconds": 174,
+   "exit": 0
+  },
+  {
+   "name": "Draft the email (not sent)",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Save its look for future comparisons",
+   "ok": true,
+   "seconds": 0,
    "exit": 0
   }
  ],
  "attempts": [
   {
+   "name": "SRI AARADHYA INTERIORS",
+   "website": "https://aaradhyainteriors.com/",
+   "outcome": "failed",
+   "why": "AI content map failed (exit 1)",
+   "minutes": 5
+  },
+  {
    "name": "Vamshi interiors",
    "website": "https://www.vamshiinteriors.com/",
-   "outcome": "failed",
-   "why": "verification failed",
-   "minutes": 17
+   "outcome": "live",
+   "why": "",
+   "minutes": 52
   }
  ],
  "target": {
@@ -115,7 +242,8 @@
    "photos": 79
   }
  },
- "outcome": "failed",
- "why": "verification failed",
- "finished": "2026-12-08T10:10:30.018Z"
+ "outcome": "live",
+ "why": "",
+ "finished": "2026-12-08T19:12:14.295Z",
+ "live": "https://vamshi-interiors-concept.pages.dev"
 }
