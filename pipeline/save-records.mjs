@@ -30,7 +30,10 @@ for (const f of [...Object.keys(KEYED), ...MAPS]) {
   } else mine[f] = Object.fromEntries(Object.entries(now).filter(([k, v]) => JSON.stringify(was[k]) !== JSON.stringify(v)));
 }
 // Per-site files this run wrote (new or changed against the start commit).
-const changed = sh('git status --porcelain --untracked-files=all -- sites registry/looks').split('\n').filter(Boolean).map(l => l.slice(3).replace(/^"|"$/g, ''));
+// -z and no trim: sh() trims, which took the leading space off the first line (" M sites/...") so slice(3) made it
+// "ites/..." and the first changed file was never saved (run 55: SN Space's content.json, 8 Dec 2026).
+const changed = execSync('git status --porcelain -z --untracked-files=all -- sites registry/looks', { encoding: 'utf8' })
+  .split('\0').filter(Boolean).map(l => l.slice(3));
 const stash = fs.mkdtempSync(path.join(process.env.RUNNER_TEMP || os.tmpdir(), 'records-'));
 for (const f of changed) if (fs.existsSync(f)) { fs.mkdirSync(path.join(stash, path.dirname(f)), { recursive: true }); fs.copyFileSync(f, path.join(stash, f)); }
 const count = Object.values(mine).reduce((n, v) => n + (Array.isArray(v) ? v.length : Object.keys(v).length), 0);

@@ -16,8 +16,9 @@
 export function keepPlacement(site, saved) {
   if (!site || !saved) return [];
   // Only saved content that is the live site's: the same photos (id, file, size), the same pages and the same hero
-  // text as the content made now. SN Space (8 Dec 2026): its content.json is from failed run 52 (hero "Sibani Mohanty
-  // (Founder)", photo m001), not from run 55 that went live (hero photo m452); copying from it would move its photos.
+  // text as the content made now. SN Space (8 Dec 2026): its content.json was from failed run 52 (hero "Sibani Mohanty
+  // (Founder)", photo m001), not from run 55 that went live (hero photo m452), because pipeline/save-records.mjs dropped
+  // the first changed file of a run (fixed); copying from it would have moved its photos.
   const was = new Map((saved.images || []).map(i => [i.id, `${i.src}|${i.w}x${i.h}`]));
   const other = (site.images || []).filter(i => was.get(i.id) !== `${i.src}|${i.w}x${i.h}`);
   if (other.length) return { skipped: `the saved content has other photos (${other.length} of ${site.images.length} differ, e.g. ${other[0].id})` };
