@@ -20,8 +20,11 @@ const LOOKS = process.env.KIT_LOOKS || 'registry/looks'; // KIT_LOOKS: another f
 // colour 0.64-0.82 against each other; one business's content in another site's exact design scored 0.94 / 0.97.
 // (Identical design choices are already stopped at the design step: spec-ai requires 9 of 17 to differ.)
 const LIMIT = { structure: 0.85, colour: 0.90 };
-// A rebuild against its own stored look (mode self): both must stay at or above these, on desktop and phone.
-const SELF_LIMIT = { structure: 0.90, colour: 0.90 };
+// A rebuild against its live site (mode self): both must stay at or above these, on desktop and phone. Calibrated
+// 8 Dec 2026 on all 8 live sites: the same design scores structure 0.885-0.983, colour 0.945-0.979 (the phone shot moves
+// a little: counters, marquees); a changed design (another font, a band turned dark) scored structure 0.36-0.55 or colour
+// 0.81-0.86.
+const SELF_LIMIT = { structure: 0.80, colour: 0.90 };
 const VIEWS = { desktop: { shot: 'home-1440-plain.png', w: 1440, h: 2700, tw: 240 }, phone: { shot: 'home-390-plain.png', w: 390, h: 2400, tw: 120 } };
 
 /** Top of a full-page screenshot (the first three screens), as a small JPEG thumbnail. */

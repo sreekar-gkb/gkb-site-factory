@@ -1,0 +1,11 @@
+{
+ "_about": "Failures the regression check (pipeline/regress.mjs) already knows about: a live site that fails a check today whatever the code change. A failed verify check listed here with the same details is reported as known and does not fail the run; a new or changed failure still does. Remove an entry once the site is repaired.",
+ "idesign-interiors-and-decors-concept": [
+  {
+   "check": "every photo, frame and section has its content (phone and desktop, every page)",
+   "details": "phone /: the hero shows no photo or scene",
+   "since": "2026-12-08",
+   "note": "The live site is the same (checked on a phone): deployed 4 Dec 2026, before verify required a photo in the phone hero. Not caused by a code change."
+  }
+ ]
+}

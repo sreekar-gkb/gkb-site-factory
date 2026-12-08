@@ -31,7 +31,7 @@ searches in `data/discovery_queries.json`, then adds the next city automatically
 | Workflow | What it does |
 |---|---|
 | Restyle a live site | Rebuild, their own theme, redesign or one slot to another layout for a live site (or all): every check, automatic fixes, deploy only when all pass, registry and Issue (`pipeline/restyle.mjs`; harvests kept in the private `harvests` release) |
-| Regression check | On every push or pull request that changes `kit/`, `pipeline/` or `build/`: every live site rebuilt from its kept harvest, map and design with the new code, one job per site; must build, pass every verify check except the timed ones, keep its design and still look like its live version (`pipeline/regress.mjs`, no models, nothing deployed). Run one site locally: `node pipeline/regress.mjs <project>` |
+| Regression check | On every push or pull request that changes `kit/`, `pipeline/` or `build/`: every live site rebuilt from its kept harvest, map and design with the new code, one job per site; must build, pass every verify check except the timed ones, keep its design and still look like the live site (`pipeline/regress.mjs`, no models, nothing deployed). Failures a live site already has are listed in `registry/regress-known.json` and do not fail the run. Run one site locally: `node pipeline/regress.mjs <project>` |
 | Check secrets | Confirms every key still works (pass/fail only, never values) |
 | Discover new businesses | Next few Google Maps searches, slowly (stops on CAPTCHA) + OpenStreetMap weekly; saves `data/discovered.json` |
 | Audit new sites | 100-point rubric: Playwright + Lighthouse measure 74 points, a free vision model the 26-point reviewer share |

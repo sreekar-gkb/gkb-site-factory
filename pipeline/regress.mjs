@@ -79,8 +79,15 @@ try {
   const v = read('out/build/verify.json');
   if (!v) check('verify ran', false, `stopped without a result (exit ${r.exit})`);
   else {
-    const failed = v.results.filter(c => !c.pass);
-    check(`every verify check (${v.results.length} checks)`, !failed.length, failed.map(c => `${c.check}${c.details ? `: ${String(c.details).slice(0, 160)}` : ''}`).join(' ; ') || `${r.seconds} s`);
+    // A failure the live site already has (registry/regress-known.json, same check and same details) is reported, not failed.
+    const known = read('registry/regress-known.json', {})[P] || [];
+    const isKnown = c => known.some(k => k.check === c.check && k.details === String(c.details || ''));
+    const failed = v.results.filter(c => !c.pass), fresh = failed.filter(c => !isKnown(c)), old = failed.filter(isKnown);
+    const say = c => `${c.check}${c.details ? `: ${String(c.details).slice(0, 160)}` : ''}`;
+    check(`every verify check (${v.results.length} checks)`, !fresh.length,
+      [...fresh.map(say), ...old.map(c => `known, the live site has it too: ${say(c)}`)].join(' ; ') || `${r.seconds} s`);
+    // A known failure that no longer happens: its entry can go.
+    for (const k of known) if (!failed.some(c => c.check === k.check && String(c.details || '') === k.details)) console.log(`Known failure no longer seen (remove it from registry/regress-known.json): ${k.check}: ${k.details}`);
   }
 
   // 4. Design kept: what this build would record equals what the registry recorded when it went live.

@@ -7,9 +7,9 @@ name: Regression check (every live site)
 on:
   push:
     branches: [main]
-    paths: ['kit/**', 'pipeline/**', 'build/**', 'package.json', 'package-lock.json', '.github/workflows/regress.yml']
+    paths: ['kit/**', 'pipeline/**', 'build/**', 'package.json', 'package-lock.json', 'registry/regress-known.json', '.github/workflows/regress.yml']
   pull_request:
-    paths: ['kit/**', 'pipeline/**', 'build/**', 'package.json', 'package-lock.json', '.github/workflows/regress.yml']
+    paths: ['kit/**', 'pipeline/**', 'build/**', 'package.json', 'package-lock.json', 'registry/regress-known.json', '.github/workflows/regress.yml']
   workflow_dispatch:
     inputs:
       project:
