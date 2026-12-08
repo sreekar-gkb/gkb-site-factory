@@ -260,7 +260,10 @@ export async function uiChecks({ browser, BASE, paths, site, add, watch }) {
           const before = await state(); const next = c.locator('[data-car-next]');
           const items = await c.locator('[data-car-track] > *').count();
           if (items < 2) continue;
-          if (await next.isVisible()) { await next.click(); await pg.waitForTimeout(900); if ((await state()) === before) fails.push(`${p}: the review carousel does not move on "next"`); }
+          // Up to 4 s for the smooth scroll to start: with 4 pages checked at once (lib/parallel.mjs) a busy runner can
+          // take longer than the old fixed 0.9 s (ISHERA runs 56-60, 8 Dec 2026; the carousel moved every time locally).
+          const moved = async () => { for (let k = 0; k < 20; k++) { await pg.waitForTimeout(200); if ((await state()) !== before) return true; } return false; };
+          if (await next.isVisible()) { await next.click(); if (!(await moved())) fails.push(`${p}: the review carousel does not move on "next"`); }
         }
         // Rail: Embla ready and "next" moves it.
         for (const r of await pg.locator('[data-rail]:visible').all()) {
