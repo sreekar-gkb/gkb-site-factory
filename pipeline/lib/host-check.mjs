@@ -12,6 +12,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
+import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { chromium } from 'playwright';
 
@@ -58,9 +59,38 @@ export async function hostCheck(dist, url, outFile) {
   })).filter(Boolean);
   add('noindex header on every page', !noIdx.length, noIdx.slice(0, 6).join('; '));
 
-  // 3. Every page opens in a browser on the host without errors (same filters as verify.mjs).
+  // 3. Every page opens in a browser on the host without errors (same filters as verify.mjs). In a child process with
+  // a hard time limit: a Chromium that hangs (its GPU process never answers: seen on a Windows PC, 8 Dec 2026) is
+  // killed and counts as a crash of the check (Cloudflare or machine trouble, retried), never a deploy that waits forever.
+  // The child's own watchdog kills Chromium's whole process tree at the limit (exit 9); the parent's limit, 30 s later,
+  // is the backstop if the child itself stops answering.
+  const limitMs = Number(process.env.HOST_CHECK_LIMIT_MS) || Math.min(15 * 60000, 120000 + pages.length * 20000);
+  const r = spawnSync(process.execPath, [fileURLToPath(import.meta.url), '--browser', BASE, JSON.stringify(pages), String(limitMs)],
+    { encoding: 'utf8', timeout: limitMs + 30000, killSignal: 'SIGKILL', maxBuffer: 16 << 20, env: process.env });
+  const line = String(r.stdout || '').trim().split(/\r?\n/).pop() || '';
+  let errors;
+  try { errors = JSON.parse(line).errors; } catch {
+    const limit = limitMs >= 60000 ? `${Math.round(limitMs / 60000)} min` : `${Math.round(limitMs / 1000)} s`;
+    const why = r.status === 9 || r.error?.code === 'ETIMEDOUT' || r.signal ? `did not finish in ${limit} (the browser hung)` : `crashed (exit ${r.status}): ${String(r.stderr || '').trim().split('\n').slice(-2).join(' ').slice(0, 300)}`;
+    throw new Error(`browser check of ${BASE} ${why}`);
+  }
+  add(`every page opens without errors on the host (${pages.length} pages)`, !errors.length, errors.slice(0, 6).join(' | '));
+
+  const passed = results.every(r => r.pass);
+  if (outFile) fs.writeFileSync(outFile, JSON.stringify({ passed, at: new Date().toISOString(), url: BASE, host: true, results }, null, 1));
+  return { ok: passed, failed: results.filter(r => !r.pass).map(r => `${r.check}${r.details ? `: ${r.details.slice(0, 200)}` : ''}`) };
+}
+
+// The browser part on its own (run by hostCheck as a child process): prints {"errors":[...]} as its last line.
+// Software WebGL and no GPU process, like verify.mjs's software mode: nothing here depends on the machine's GPU.
+// Chromium runs as a server so the watchdog can kill its whole process tree (server.kill()): killing only this
+// process left Chromium running on Windows.
+async function browserErrors(BASE, pages, limitMs) {
   const errors = [];
-  const browser = await chromium.launch({ headless: true, channel: process.env.PW_CHANNEL || undefined, args: process.env.VERIFY_NO_GPU === '1' ? ['--disable-gpu'] : [] });
+  const server = await chromium.launchServer({ headless: true, timeout: 60000, channel: process.env.PW_CHANNEL || undefined,
+    args: ['--disable-gpu', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
+  setTimeout(async () => { await Promise.race([server.kill().catch(() => {}), new Promise(r => setTimeout(r, 10000))]); process.exit(9); }, limitMs).unref();
+  const browser = await chromium.connect(server.wsEndpoint());
   try {
     const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 } });
     const noise = /^Failed to load resource: the server responded with a status of|^Permissions policy violation: compute-pressure/;
@@ -76,15 +106,15 @@ export async function hostCheck(dist, url, outFile) {
       } catch (e) { errors.push(`${p}: did not open (${String(e.message).split('\n')[0].slice(0, 160)})`); }
       await pg.close();
     });
-  } finally { await browser.close(); }
-  add(`every page opens without errors on the host (${pages.length} pages)`, !errors.length, errors.slice(0, 6).join(' | '));
-
-  const passed = results.every(r => r.pass);
-  if (outFile) fs.writeFileSync(outFile, JSON.stringify({ passed, at: new Date().toISOString(), url: BASE, host: true, results }, null, 1));
-  return { ok: passed, failed: results.filter(r => !r.pass).map(r => `${r.check}${r.details ? `: ${r.details.slice(0, 200)}` : ''}`) };
+  } finally { await browser.close().catch(() => {}); await server.close(); }
+  return errors;
 }
 
-if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+if (process.argv[2] === '--browser') {
+  const errors = await browserErrors(process.argv[3], JSON.parse(process.argv[4]), Number(process.argv[5]) || 15 * 60000);
+  process.stdout.write('\n' + JSON.stringify({ errors }) + '\n');
+  process.exit(0);
+} else if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const [dist, url, out] = process.argv.slice(2);
   if (!dist || !url) { console.error('Usage: node pipeline/lib/host-check.mjs <dist folder> <url> [out.json]'); process.exit(2); }
   const t0 = Date.now();
