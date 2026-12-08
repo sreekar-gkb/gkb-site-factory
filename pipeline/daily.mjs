@@ -87,13 +87,20 @@ function retry(name, cmd, args, opts) {
 // again each round. Used for the first design and for every design made to move away from a look-alike (before
 // 7 Dec 2026 those got no repair round: SN Space, run 46, stopped on photos one repair would have fixed).
 // A 40-page site takes about 29 minutes to check (SN Space): 60 minutes each, always within the run's own clock.
+// One extra round when the checks are quick (under 15 minutes, a small site), so a big site stays within the job's
+// clock: a repair often uncovers the next problem (ISHERA, runs 56-59, 8 Dec 2026: a sharper photo swapped in during
+// the last round was then cropped, with no round left).
 function verifyRepaired(label, repairs = 2) {
+  let t0 = Date.now();
   let ok = retry(`Verify${label}`, 'node', ['pipeline/verify.mjs'], { timeoutMin: 60, allowFail: true });
-  for (let round = 1; !ok && round <= repairs; round++) {
+  let lastMin = (Date.now() - t0) / 60000;
+  for (let round = 1; !ok && (round <= repairs || (round === repairs + 1 && lastMin < 15)); round++) {
     if (!fs.existsSync('out/build/verify.json')) break; // the check never finished: nothing to repair from
     if (!step(`Automatic fix ${round}${label}`, 'node', ['pipeline/repair.mjs'], { timeoutMin: 30, allowFail: true })) break;
     step(`Build the site (fix ${round}${label})`, 'node', ['pipeline/build.mjs'], { timeoutMin: 20 });
+    t0 = Date.now();
     ok = retry(`Verify after fix ${round}${label}`, 'node', ['pipeline/verify.mjs'], { timeoutMin: 60, allowFail: true });
+    lastMin = (Date.now() - t0) / 60000;
   }
   return ok;
 }
