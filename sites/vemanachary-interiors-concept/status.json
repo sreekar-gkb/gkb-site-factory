@@ -1,5 +1,5 @@
 {
- "started": "2026-12-08T11:00:08.964Z",
+ "started": "2026-12-08T12:10:53.723Z",
  "steps": [
   {
    "name": "Pick the next business",
@@ -16,31 +16,31 @@
   {
    "name": "Screenshot their current site",
    "ok": true,
-   "seconds": 24,
+   "seconds": 26,
    "exit": 0
   },
   {
    "name": "AI content map",
    "ok": true,
-   "seconds": 508,
+   "seconds": 166,
    "exit": 0
   },
   {
    "name": "AI design spec",
    "ok": true,
-   "seconds": 9,
+   "seconds": 424,
    "exit": 0
   },
   {
    "name": "Build the site",
    "ok": true,
-   "seconds": 18,
+   "seconds": 17,
    "exit": 0
   },
   {
    "name": "Verify (16 checks)",
    "ok": false,
-   "seconds": 131,
+   "seconds": 114,
    "exit": 1
   },
   {
@@ -52,13 +52,13 @@
   {
    "name": "Build the site (fix 1 (16 checks))",
    "ok": true,
-   "seconds": 20,
+   "seconds": 19,
    "exit": 0
   },
   {
    "name": "Verify after fix 1 (16 checks)",
    "ok": false,
-   "seconds": 124,
+   "seconds": 114,
    "exit": 1
   },
   {
@@ -70,7 +70,7 @@
   {
    "name": "Side-by-side comparison",
    "ok": true,
-   "seconds": 14,
+   "seconds": 13,
    "exit": 0
   }
  ],
@@ -99,5 +99,5 @@
  },
  "outcome": "failed",
  "why": "verification failed",
- "finished": "2026-12-08T11:14:44.358Z"
+ "finished": "2026-12-08T12:26:12.712Z"
 }

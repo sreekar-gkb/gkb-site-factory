@@ -1,11 +1,10 @@
 {
  "decorative": [
-  "m012",
-  "m013"
+  "m011"
  ],
  "business": {
   "phones": [
-   "9177903035"
+   "919177903035"
   ],
   "emails": [
    "info@vemanacharyinteriors.in"
@@ -13,7 +12,7 @@
  },
  "description": [
   "/",
-  14
+  2
  ],
  "hero": {
   "heading": [
@@ -24,7 +23,7 @@
    "/",
    2
   ],
-  "image": "m001",
+  "image": "m002",
   "ctas": [
    "Call Now",
    "REQUEST YOUR SERVICE"
@@ -34,17 +33,7 @@
   "items": [
    [
     "10+",
-    [
-     "/",
-     13
-    ]
-   ],
-   [
-    "2010",
-    [
-     "/",
-     14
-    ]
+    "Years of Experience"
    ]
   ]
  },
@@ -60,7 +49,7 @@
     14
    ]
   ],
-  "image": "m004",
+  "image": "m003",
   "link": "Read more"
  },
  "services": {
@@ -74,12 +63,20 @@
      "/",
      22
     ],
+    "text": [
+     "/",
+     23
+    ],
     "image": "m006"
    },
    {
     "title": [
      "/",
      26
+    ],
+    "text": [
+     "/",
+     27
     ],
     "image": "m007"
    },
@@ -88,27 +85,11 @@
      "/",
      29
     ],
+    "text": [
+     "/",
+     30
+    ],
     "image": "m008"
-   },
-   {
-    "title": [
-     "/",
-     32
-    ],
-    "image": "m010"
-   },
-   {
-    "title": [
-     "/",
-     35
-    ],
-    "image": "m011"
-   },
-   {
-    "title": [
-     "/",
-     38
-    ]
    }
   ]
  },
@@ -164,34 +145,43 @@
  "featured": {
   "heading": [
    "/",
-   41
+   32
   ],
   "images": [
-   "m001",
-   "m002",
-   "m003",
    "m004",
    "m005",
-   "m006",
+   "m001",
    "m007",
-   "m008"
+   "m008",
+   "m006"
   ]
+ },
+ "testimonials": {
+  "heading": [
+   "/",
+   51
+  ],
+  "intro": [
+   "/",
+   52
+  ],
+  "items": []
  },
  "contact": {
   "heading": [
    "/",
-   41
+   32
   ],
   "intro": [
    "/",
-   42
+   33
   ]
  },
  "labels": {
   "about": "About",
   "services": "Our Services",
-  "contact": "Contact Us",
-  "gallery": "Portfolio"
+  "gallery": "Portfolio",
+  "contact": "Contact"
  },
  "footer": {
   "about": [
@@ -210,18 +200,6 @@
    [
     "/",
     29
-   ],
-   [
-    "/",
-    32
-   ],
-   [
-    "/",
-    35
-   ],
-   [
-    "/",
-    38
    ]
   ]
  }

@@ -1,0 +1,23 @@
+{
+ "source": "particle-ai/particle-1:free",
+ "hero": "m001",
+ "intro": "m002",
+ "featured": [
+  "m003"
+ ],
+ "logos": [
+  "m006",
+  "m009"
+ ],
+ "people": [
+  "m005",
+  "m007"
+ ],
+ "decorative": [
+  "m004",
+  "m006",
+  "m008",
+  "m009"
+ ],
+ "notes": "Only three genuine interior project photos are present; the rest are small stock detail or construction/people images."
+}

@@ -1,0 +1,532 @@
+{
+ "brandTheme": {
+  "fonts": "Arimo (for their Arial) (theirs: {\"heading\":\"brandon-grot-w01-light, sans-serif\",\"body\":\"Arial, Helvetica, sans-serif\"})",
+  "mode": "light",
+  "ground": "(model)",
+  "measured": {
+   "mode": "light",
+   "light": 1,
+   "main": "#ffffff",
+   "dark": ""
+  }
+ },
+ "brandColours": [
+  "#0000ee",
+  "#116dff"
+ ],
+ "round1": {
+  "choice": {
+   "accent": "#0000ee",
+   "ground": "navy",
+   "fontPair": "own-arimo",
+   "motion": "drift",
+   "radius": "sharp",
+   "mode": "light",
+   "rhythm": "ground-first",
+   "shape": "rect",
+   "cards": "solid",
+   "buttons": "square",
+   "heads": "caps",
+   "eyebrow": "none",
+   "texture": "grain",
+   "recipe": {
+    "hero": "panorama",
+    "about": "stack",
+    "services": "cards",
+    "highlights": "statement",
+    "projects": "mosaic",
+    "stats": "band",
+    "process": "zigzag",
+    "reviews": "spotlight",
+    "logos": "wall",
+    "cta": "accent",
+    "pageHero": "framed",
+    "footer": "panel"
+   },
+   "params": {
+    "hero": {
+     "flip": "no",
+     "ratio": "wide",
+     "orn": "grid",
+     "align": "start"
+    },
+    "about": {
+     "flip": "no",
+     "orn": "line",
+     "plane": "layered"
+    },
+    "services": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    },
+    "highlights": {
+     "orn": "line",
+     "align": "start",
+     "plane": "flat"
+    },
+    "projects": {
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    },
+    "stats": {
+     "align": "center"
+    },
+    "process": {
+     "flip": "no",
+     "orn": "line",
+     "plane": "flat"
+    },
+    "reviews": {
+     "orn": "none",
+     "align": "center"
+    },
+    "logos": {
+     "orn": "none"
+    },
+    "cta": {
+     "orn": "ring",
+     "align": "center"
+    },
+    "pageHero": {
+     "flip": "no",
+     "orn": "line",
+     "plane": "layered"
+    },
+    "footer": {
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    },
+    "motion": {
+     "reveal": "rise",
+     "pace": "even"
+    }
+   },
+   "why": "The deep navy ground and electric blue accent create a sophisticated, nocturnal atmosphere that elevates the firm's bespoke luxury positioning, while the architectural rect shapes and grain texture convey a crafted, intimate design process.",
+   "model": "qwen/qwen3.8-27b"
+  },
+  "problems": [
+   "accent #0000ee with ground navy is too close to Home Swarga (#014aee, same ground): pick a different brand colour or ground"
+  ]
+ },
+ "round2": {
+  "error": "All models failed for design spec: openai/gpt-oss-120b: rate-limited | qwen/qwen3.8-27b: rate-limited | openai/gpt-4.1: empty reply | openai/gpt-4o: empty reply | @cf/openai/gpt-oss-120b: rate-limited"
+ },
+ "fallback": true,
+ "layouts": {
+  "hero": {
+   "variant": "panorama",
+   "params": {
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "grid",
+    "align": "start"
+   },
+   "why": "model"
+  },
+  "about": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "services": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "why": "index is used by nestova-interiors-concept"
+  },
+  "highlights": {
+   "variant": "statement",
+   "shown": false
+  },
+  "projects": {
+   "variant": "mosaic",
+   "shown": false
+  },
+  "stats": {
+   "variant": "band",
+   "shown": false
+  },
+  "process": {
+   "variant": "zigzag",
+   "shown": false
+  },
+  "reviews": {
+   "variant": "spotlight",
+   "shown": false
+  },
+  "logos": {
+   "variant": "wall",
+   "shown": false
+  },
+  "cta": {
+   "variant": "accent",
+   "params": {
+    "orn": "ring",
+    "align": "center"
+   },
+   "why": "model"
+  },
+  "pageHero": {
+   "variant": "framed",
+   "params": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "footer": {
+   "variant": "panel",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "motion": {
+   "variant": "drift",
+   "params": {
+    "reveal": "rise",
+    "pace": "even"
+   },
+   "why": "model variant, parameters changed"
+  }
+ },
+ "capacity": {
+  "hero": {
+   "variants": 9,
+   "unusedVariants": 0,
+   "layouts": 324,
+   "usedLayouts": 10,
+   "unusedLayouts": 314
+  },
+  "about": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 312,
+   "usedLayouts": 8,
+   "unusedLayouts": 304
+  },
+  "services": {
+   "variants": 8,
+   "unusedVariants": 3,
+   "layouts": 352,
+   "usedLayouts": 10,
+   "unusedLayouts": 342
+  },
+  "highlights": {
+   "variants": 7,
+   "unusedVariants": 2,
+   "layouts": 156,
+   "usedLayouts": 6,
+   "unusedLayouts": 150
+  },
+  "projects": {
+   "variants": 8,
+   "unusedVariants": 3,
+   "layouts": 352,
+   "usedLayouts": 6,
+   "unusedLayouts": 346
+  },
+  "stats": {
+   "variants": 6,
+   "unusedVariants": 3,
+   "layouts": 114,
+   "usedLayouts": 5,
+   "unusedLayouts": 109
+  },
+  "process": {
+   "variants": 6,
+   "unusedVariants": 3,
+   "layouts": 88,
+   "usedLayouts": 3,
+   "unusedLayouts": 85
+  },
+  "reviews": {
+   "variants": 6,
+   "unusedVariants": 2,
+   "layouts": 128,
+   "usedLayouts": 4,
+   "unusedLayouts": 124
+  },
+  "logos": {
+   "variants": 6,
+   "unusedVariants": 4,
+   "layouts": 64,
+   "usedLayouts": 2,
+   "unusedLayouts": 62
+  },
+  "cta": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 88,
+   "usedLayouts": 10,
+   "unusedLayouts": 78
+  },
+  "pageHero": {
+   "variants": 7,
+   "unusedVariants": 1,
+   "layouts": 154,
+   "usedLayouts": 9,
+   "unusedLayouts": 145
+  },
+  "footer": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 56,
+   "usedLayouts": 9,
+   "unusedLayouts": 47
+  },
+  "motion": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 48,
+   "usedLayouts": 10,
+   "unusedLayouts": 38
+  }
+ },
+ "spec": {
+  "palette": {
+   "bg": "#141312",
+   "surface": "#1e1c1a",
+   "raised": "#292624",
+   "ink": "#f2ede9",
+   "muted": "#afa8a1",
+   "accent": "#0000ee",
+   "accentInk": "#ffffff",
+   "accentText": "#8383ff",
+   "paper": "#f0f0f8",
+   "paperInk": "#1c1917",
+   "paperMuted": "#67605c",
+   "paperAccent": "#0000ee"
+  },
+  "fonts": {
+   "display": "Arimo",
+   "body": "Arimo",
+   "css": "https://fonts.googleapis.com/css2?family=Arimo:wght@400;600&display=swap",
+   "weight": 600
+  },
+  "motion": "drift",
+  "radius": "sharp",
+  "home": "showcase",
+  "pageImages": {
+   "about": "m003",
+   "products": "m003",
+   "services": "m003",
+   "process": "m003",
+   "careers": "m003",
+   "gallery": "m003",
+   "clients": "m003",
+   "team": "m003",
+   "news": "m003",
+   "blog": "m003",
+   "contact": "m003"
+  },
+  "fontPair": "own-arimo",
+  "ground": "neutral",
+  "brandAccent": "#0000ee",
+  "mode": "light",
+  "rhythm": "ground-first",
+  "shape": "rect",
+  "cards": "solid",
+  "buttons": "square",
+  "heads": "caps",
+  "eyebrow": "none",
+  "texture": "grain",
+  "recipe": {
+   "hero": "panorama",
+   "about": "stack",
+   "services": "cards",
+   "highlights": "statement",
+   "projects": "mosaic",
+   "stats": "band",
+   "process": "zigzag",
+   "reviews": "spotlight",
+   "logos": "wall",
+   "cta": "accent",
+   "pageHero": "framed",
+   "footer": "panel"
+  },
+  "params": {
+   "hero": {
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "grid",
+    "align": "start"
+   },
+   "about": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "layered"
+   },
+   "services": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "highlights": {
+    "orn": "line",
+    "align": "start"
+   },
+   "projects": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "stats": {
+    "align": "center"
+   },
+   "process": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "flat"
+   },
+   "reviews": {
+    "orn": "none",
+    "align": "center"
+   },
+   "logos": {
+    "orn": "none"
+   },
+   "cta": {
+    "orn": "ring",
+    "align": "center"
+   },
+   "pageHero": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "layered"
+   },
+   "footer": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "motion": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "panorama",
+    "params": {
+     "flip": "no",
+     "ratio": "wide",
+     "orn": "grid",
+     "align": "start"
+    }
+   },
+   "about": {
+    "variant": "stack",
+    "params": {
+     "flip": "no",
+     "orn": "line",
+     "plane": "layered"
+    }
+   },
+   "services": {
+    "variant": "cards",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "highlights": null,
+   "projects": null,
+   "stats": null,
+   "process": null,
+   "reviews": null,
+   "logos": null,
+   "cta": {
+    "variant": "accent",
+    "params": {
+     "orn": "ring",
+     "align": "center"
+    }
+   },
+   "pageHero": {
+    "variant": "framed",
+    "params": {
+     "flip": "no",
+     "orn": "line",
+     "plane": "layered"
+    }
+   },
+   "footer": {
+    "variant": "panel",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    }
+   },
+   "motion": {
+    "variant": "drift",
+    "params": {
+     "reveal": "rise",
+     "pace": "even"
+    }
+   }
+  },
+  "note": "The deep navy ground and electric blue accent create a sophisticated, nocturnal atmosphere that elevates the firm's bespoke luxury positioning, while the architectural rect shapes and grain texture convey a crafted, intimate design process. (rules completed the design) (chosen by qwen/qwen3.8-27b + rules; brand colours #0000ee, #116dff)"
+ },
+ "contrast": [
+  {
+   "pair": "ink on bg",
+   "ratio": 15.96
+  },
+  {
+   "pair": "muted on bg",
+   "ratio": 7.9
+  },
+  {
+   "pair": "muted on surface",
+   "ratio": 7.23
+  },
+  {
+   "pair": "accentText on bg",
+   "ratio": 5.88
+  },
+  {
+   "pair": "accentText on surface",
+   "ratio": 5.38
+  },
+  {
+   "pair": "accentInk on accent",
+   "ratio": 9.4
+  },
+  {
+   "pair": "paperInk on paper",
+   "ratio": 15.43
+  },
+  {
+   "pair": "paperMuted on paper",
+   "ratio": 5.44
+  },
+  {
+   "pair": "paperAccent on paper",
+   "ratio": 8.29
+  },
+  {
+   "pair": "paperMuted on paperSurface",
+   "ratio": 4.74
+  },
+  {
+   "pair": "paperAccent on paperSurface",
+   "ratio": 7.22
+  }
+ ]
+}

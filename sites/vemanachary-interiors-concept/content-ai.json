@@ -1,35 +1,28 @@
 {
  "photos": {
-  "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
-  "hero": "m001",
+  "source": "size rules (no vision model)",
+  "hero": "m002",
   "intro": "m003",
   "featured": [
-   "m002",
+   "m004",
    "m005",
+   "m001",
    "m007",
    "m008",
-   "m009",
-   "m010",
-   "m011"
+   "m006"
   ],
-  "logos": [
-   "m014",
-   "m015"
-  ],
+  "logos": [],
   "people": [],
   "decorative": [
-   "m012",
-   "m013"
-  ],
-  "notes": "Photos are generally sharp and of good quality, but some have text overlays or are too small."
+   "m011"
+  ]
  },
  "rounds": [
   {
    "round": 1,
-   "model": "@cf/openai/gpt-oss-120b",
+   "model": "openai/gpt-oss-120b",
    "problems": [
-    "highlights: [\"/\",12] is a list: add an item index",
-    "testimonials: no block /#null (that page has 63 blocks)"
+    "testimonials: no block /#null (that page has 54 blocks)"
    ],
    "unused": null,
    "bigUnused": 0,
@@ -37,9 +30,9 @@
   },
   {
    "round": 2,
-   "model": "@cf/openai/gpt-oss-120b",
+   "model": "qwen/qwen3.8-27b",
    "problems": [
-    "testimonials: no block /#null (that page has 63 blocks)"
+    "testimonials: Cannot read properties of undefined (reading 'map')"
    ],
    "unused": null,
    "bigUnused": 0,
@@ -47,34 +40,20 @@
   },
   {
    "round": 3,
-   "model": "@cf/openai/gpt-oss-120b",
-   "problems": [
-    "testimonials: no block /#null (that page has 63 blocks)"
-   ],
-   "unused": null,
-   "bigUnused": 0,
-   "dropped": []
-  },
-  {
-   "round": 4,
-   "model": "@cf/openai/gpt-oss-120b",
-   "problems": [
-    "testimonials: no block /#null (that page has 63 blocks)"
-   ],
-   "unused": null,
-   "bigUnused": 0,
-   "dropped": []
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "problems": [],
+   "unused": 8,
+   "bigUnused": 2,
+   "dropped": [
+    "testimonials: no reviews"
+   ]
   }
  ],
- "salvaged": {
-  "left": [
-   "testimonials"
-  ],
-  "note": "no clean map after 4 rounds: the newest map was used without these optional sections"
- },
  "result": {
-  "dropped": [],
-  "photos": "10/15",
+  "dropped": [
+   "testimonials: no reviews"
+  ],
+  "photos": "8/12",
   "sections": [
    "hero",
    "intro",
@@ -84,7 +63,7 @@
    "stats",
    "contact"
   ],
-  "unused": 15,
+  "unused": 8,
   "pages": [
    "/ (home)"
   ],

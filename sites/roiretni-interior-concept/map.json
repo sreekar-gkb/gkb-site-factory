@@ -1,0 +1,301 @@
+{
+ "decorative": [
+  "m004",
+  "m006",
+  "m008",
+  "m009"
+ ],
+ "business": {
+  "phones": [
+   "9885757473"
+  ],
+  "emails": [
+   "info@roiretni.in"
+  ],
+  "address": [
+   "/",
+   50
+  ]
+ },
+ "description": [
+  "/",
+  3
+ ],
+ "hero": {
+  "heading": [
+   "/",
+   1
+  ],
+  "sub": [
+   "/",
+   2
+  ],
+  "image": "m001",
+  "ctas": [
+   "Call Now",
+   "Book Now"
+  ]
+ },
+ "stats": {
+  "items": [
+   [
+    "45 min",
+    "Consultation Duration"
+   ],
+   [
+    "8,000",
+    "Lighting Consultation Price"
+   ],
+   [
+    "15,000",
+    "Pre-Construction Consultation Price"
+   ]
+  ]
+ },
+ "intro": {
+  "eyebrow": "About",
+  "heading": [
+   "/",
+   10
+  ],
+  "paragraphs": [
+   [
+    "/",
+    11
+   ],
+   [
+    "/",
+    12
+   ]
+  ],
+  "image": "m002",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": [
+   "/",
+   41
+  ],
+  "items": [
+   {
+    "title": [
+     "/service-page/pre-construction-consultation",
+     0
+    ],
+    "text": [
+     "/",
+     42
+    ],
+    "image": "m005"
+   },
+   {
+    "title": [
+     "/service-page/lighting-design-consultation",
+     0
+    ],
+    "text": [
+     "/",
+     45
+    ],
+    "image": "m004"
+   },
+   {
+    "title": [
+     "/service-page/spatial-planning",
+     0
+    ],
+    "text": [
+     "/",
+     48
+    ],
+    "image": "m006"
+   }
+  ]
+ },
+ "servicePages": [
+  {
+   "title": [
+    "/service-page/pre-construction-consultation",
+    0
+   ],
+   "paragraphs": [
+    [
+     "/service-page/pre-construction-consultation",
+     2
+    ]
+   ],
+   "images": [
+    [
+     "/service-page/pre-construction-consultation",
+     3
+    ]
+   ]
+  },
+  {
+   "title": [
+    "/service-page/lighting-design-consultation",
+    0
+   ],
+   "paragraphs": [
+    [
+     "/service-page/lighting-design-consultation",
+     5
+    ]
+   ],
+   "images": [
+    [
+     "/service-page/lighting-design-consultation",
+     6
+    ]
+   ]
+  },
+  {
+   "title": [
+    "/service-page/spatial-planning",
+    0
+   ],
+   "paragraphs": [
+    [
+     "/service-page/spatial-planning",
+     2
+    ]
+   ],
+   "images": [
+    [
+     "/service-page/spatial-planning",
+     3
+    ]
+   ]
+  }
+ ],
+ "highlights": {
+  "heading": [
+   "/",
+   16
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     18
+    ],
+    "text": [
+     "/",
+     17
+    ]
+   },
+   {
+    "title": [
+     "/",
+     19
+    ],
+    "text": [
+     "/",
+     20
+    ]
+   },
+   {
+    "title": [
+     "/",
+     22
+    ],
+    "text": [
+     "/",
+     24
+    ]
+   },
+   {
+    "title": [
+     "/",
+     25
+    ],
+    "text": null
+   },
+   {
+    "title": [
+     "/",
+     27
+    ],
+    "text": null
+   },
+   {
+    "title": [
+     "/",
+     28
+    ],
+    "text": null
+   }
+  ]
+ },
+ "clients": {
+  "heading": [
+   "/",
+   30
+  ],
+  "names": [],
+  "logos": []
+ },
+ "team": {
+  "heading": [
+   "/",
+   4
+  ],
+  "members": [
+   {
+    "name": [
+     "/",
+     8
+    ],
+    "role": [
+     "/",
+     7
+    ],
+    "paragraphs": [
+     [
+      "/",
+      6
+     ]
+    ],
+    "image": "m002"
+   }
+  ]
+ },
+ "contact": {
+  "heading": [
+   "/",
+   49
+  ],
+  "intro": [
+   "/",
+   50
+  ]
+ },
+ "labels": {
+  "about": "About Us",
+  "services": "Our Services",
+  "contact": "Contact Us",
+  "team": "Our Team",
+  "clients": "Clients",
+  "projects": "Projects"
+ },
+ "footer": {
+  "about": [
+   "/",
+   11
+  ],
+  "services": [
+   [
+    "/service-page/pre-construction-consultation",
+    0
+   ],
+   [
+    "/service-page/lighting-design-consultation",
+    0
+   ],
+   [
+    "/service-page/spatial-planning",
+    0
+   ]
+  ]
+ }
+}

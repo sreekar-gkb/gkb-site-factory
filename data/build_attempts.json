@@ -75,12 +75,20 @@
   "lastOutcome": "verification failed"
  },
  "182-vemanachary-interiors": {
-  "failed": 1,
+  "failed": 2,
   "passed": 0,
   "last": "2026-12-08",
   "lastOutcome": "verification failed"
  },
  "181-tejas-interiors-pvt-ltd": {
+  "failed": 2,
+  "passed": 0,
+  "last": "2026-12-08",
+  "lastOutcome": "verification failed",
+  "unreachable": "Timeout 20000ms exceeded.",
+  "at": "2026-12-08T12:26:33.122Z"
+ },
+ "220-roiretni-interior": {
   "failed": 1,
   "passed": 0,
   "last": "2026-12-08",

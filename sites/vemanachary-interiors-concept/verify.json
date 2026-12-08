@@ -1,18 +1,18 @@
 {
  "passed": false,
- "at": "2026-12-08T11:14:29.958Z",
+ "at": "2026-12-08T12:25:59.667Z",
  "lighthouse": {
   "perf": 93,
   "a11y": 100,
   "bp": 100,
   "lcp_s": 2.8,
   "cls": 0,
-  "tbt_ms": 17,
-  "weight_kb": 453,
+  "tbt_ms": 24,
+  "weight_kb": 426,
   "runs": [
    93,
    93,
-   94
+   93
   ]
  },
  "results": [
@@ -27,12 +27,12 @@
    "details": ""
   },
   {
-   "check": "all 10 photos appear and load",
+   "check": "all 8 photos appear and load",
    "pass": true,
    "details": "missing 0 ; broken 0 "
   },
   {
-   "check": "all 37 text blocks and contact facts present",
+   "check": "all 32 text blocks and contact facts present",
    "pass": true,
    "details": ""
   },
@@ -73,8 +73,8 @@
   },
   {
    "check": "page transition (nav click) works",
-   "pass": false,
-   "details": "url http://127.0.0.1:41365/, wanted undefined"
+   "pass": true,
+   "details": "one-page site: no inner page to move to"
   },
   {
    "check": "navigation reads well (one row, no overlaps, no repeats, real labels)",
@@ -84,12 +84,12 @@
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 0.66 s, 389 KB loaded before scrolling (157 KB JS)"
+   "details": "LCP 1.24 s, 372 KB loaded before scrolling (157 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
    "pass": true,
-   "details": "1036 chars"
+   "details": "985 chars"
   },
   {
    "check": "every photo, frame and section has its content (phone and desktop, every page)",
@@ -99,7 +99,7 @@
   {
    "check": "photos shown well: not stretched, not cropped away, not repeated, no overlapping sections",
    "pass": false,
-   "details": "phone /: the same photo twice: m004.webp x2, m002.webp x2 | desktop /: the same photo twice: m004.webp x2, m006.webp x2, m002.webp x2"
+   "details": "phone /: the same photo twice: m006.webp x2 (services, projects), m007.webp x2 (services, projects), m008.webp x2 (services, projects) | desktop /: the same photo twice: m006.webp x2 (services, projects), m007.webp x2 (services, projects), m008.webp x2 (services, projects)"
   },
   {
    "check": "contact map pins the business (phone and desktop)",
@@ -113,8 +113,8 @@
   },
   {
    "check": "components work (lightbox, cards and links, forms)",
-   "pass": true,
-   "details": ""
+   "pass": false,
+   "details": "/: a link cannot be clicked: \"VIEW SERVICE\" covered by div.sx__front | /: a link cannot be clicked: \"VIEW SERVICE\" covered by div.sx__front | /: a link cannot be clicked: \"VIEW SERVICE\" covered by div.sx__front"
   },
   {
    "check": "every call, email and WhatsApp link is theirs",
@@ -129,7 +129,7 @@
   {
    "check": "every page on a phone: no layout shift, right-sized photos, light first load",
    "pass": true,
-   "details": "heaviest: / 537 KB"
+   "details": "heaviest: / 494 KB"
   },
   {
    "check": "no console or network errors",
@@ -139,12 +139,12 @@
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "344 frames, 95th percentile 16.7 ms, 0 over 50 ms"
+   "details": "331 frames, 95th percentile 16.8 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":93,\"a11y\":100,\"bp\":100,\"lcp_s\":2.8,\"cls\":0,\"tbt_ms\":17,\"weight_kb\":453,\"runs\":[93,93,94]}"
+   "details": "{\"perf\":93,\"a11y\":100,\"bp\":100,\"lcp_s\":2.8,\"cls\":0,\"tbt_ms\":24,\"weight_kb\":426,\"runs\":[93,93,93]}"
   }
  ]
 }

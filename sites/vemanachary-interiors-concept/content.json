@@ -2,7 +2,7 @@
  "business": {
   "name": "Vemanachary Interiors",
   "tagline": "Looking for trusted interior designers in Hyderabad? Vemanachary Interiors offers plywood, PVC & WPC interiors since 2010. Call +91 91779 03035.",
-  "description": "Vemanachary Interiors is one of the most trusted interior designers in Hyderabad, delivering premium residential and commercial interior solutions since 2010. We specialize in plywood, PVC, and WPC interior works, offering complete design, execution, and turnkey interior solutions tailored to your space, lifestyle, and budget. With an experienced in-house team, transparent pricing, and quality materials, we have become a reliable interior design company in Hyderabad for homes, apartments, villas, offices, and commercial spaces.",
+  "description": "From modular kitchens to full home interiors – we design, build and deliver interiors that last for years.",
   "website": "https://vemanacharyinteriors.in/",
   "phones": [
    "+91 91779 03035"
@@ -21,7 +21,7 @@
  "hero": {
   "heading": "TRANSFORM WITH TRUSTED INTERIOR DESIGNERS IN HYDERABAD",
   "sub": "From modular kitchens to full home interiors – we design, build and deliver interiors that last for years.",
-  "image": "m001",
+  "image": "m002",
   "ctas": [
    "Call Now",
    "REQUEST YOUR SERVICE"
@@ -33,7 +33,7 @@
   "paragraphs": [
    "Vemanachary Interiors is one of the most trusted interior designers in Hyderabad, delivering premium residential and commercial interior solutions since 2010. We specialize in plywood, PVC, and WPC interior works, offering complete design, execution, and turnkey interior solutions tailored to your space, lifestyle, and budget. With an experienced in-house team, transparent pricing, and quality materials, we have become a reliable interior design company in Hyderabad for homes, apartments, villas, offices, and commercial spaces."
   ],
-  "image": "m004",
+  "image": "m003",
   "link": "Read more"
  },
  "services": {
@@ -41,32 +41,18 @@
   "items": [
    {
     "title": "PVC Interior Works",
-    "text": "",
+    "text": "PVC interiors are perfect for moisture-prone areas. We offer PVC cupboards, wardrobes, and kitchen interiors that are cost-effective and maintenance-free.",
     "image": "m006"
    },
    {
     "title": "Cabinetry and Storage",
-    "text": "",
+    "text": "For clients seeking high durability, we provide WPC interior designs in Hyderabad, ideal for wardrobes, kitchens, and modular furniture with superior strength and water resistance.",
     "image": "m007"
    },
    {
     "title": "Bedroom, Living Room & TV Unit Designs",
-    "text": "",
+    "text": "We create customized interiors for bedrooms, living rooms, TV units, and wardrobes, blending aesthetics with smart space utilization.",
     "image": "m008"
-   },
-   {
-    "title": "Turnkey & Full Home Interior Solutions",
-    "text": "",
-    "image": "m010"
-   },
-   {
-    "title": "Modular Kitchen Interiors",
-    "text": "",
-    "image": "m011"
-   },
-   {
-    "title": "Commercial Interior Works",
-    "text": ""
    }
   ]
  },
@@ -94,25 +80,19 @@
  "featured": {
   "heading": "Expert Interior & Carpentry Works Built to Last",
   "images": [
-   "m001",
-   "m002",
-   "m003",
    "m004",
-   "m005",
    "m006",
+   "m001",
    "m007",
-   "m008"
+   "m008",
+   "m005"
   ]
  },
  "stats": {
   "items": [
    {
     "value": "10+",
-    "label": "INTERIOR DESIGNERS IN HYDERABAD WITH 10+ YEARS OF EXPERIENCE"
-   },
-   {
-    "value": "2010",
-    "label": "Vemanachary Interiors is one of the most trusted interior designers in Hyderabad, delivering premium residential and commercial interior solutions since 2010. We specialize in plywood, PVC, and WPC interior works, offering complete design, execution, and turnkey interior solutions tailored to your space, lifestyle, and budget. With an experienced in-house team, transparent pricing, and quality materials, we have become a reliable interior design company in Hyderabad for homes, apartments, villas, offices, and commercial spaces."
+    "label": "Years of Experience"
    }
   ]
  },
@@ -123,18 +103,15 @@
  "labels": {
   "about": "About",
   "services": "Our Services",
-  "contact": "Contact Us",
-  "gallery": "Portfolio"
+  "gallery": "Portfolio",
+  "contact": "Contact"
  },
  "footer": {
   "about": "Vemanachary Interiors is one of the most trusted interior designers in Hyderabad, delivering premium residential and commercial interior solutions since 2010. We specialize in plywood, PVC, and WPC interior works, offering complete design, execution, and turnkey interior solutions tailored to your space, lifestyle, and budget. With an experienced in-house team, transparent pricing, and quality materials, we have become a reliable interior design company in Hyderabad for homes, apartments, villas, offices, and commercial spaces.",
   "services": [
    "PVC Interior Works",
    "Cabinetry and Storage",
-   "Bedroom, Living Room & TV Unit Designs",
-   "Turnkey & Full Home Interior Solutions",
-   "Modular Kitchen Interiors",
-   "Commercial Interior Works"
+   "Bedroom, Living Room & TV Unit Designs"
   ]
  },
  "images": [
@@ -193,20 +170,6 @@
    "w": 1024,
    "h": 768,
    "alt": "Interior by Vemanachary Interiors, photo 8"
-  },
-  {
-   "id": "m010",
-   "src": "/media/m010.webp",
-   "w": 1024,
-   "h": 768,
-   "alt": "Interior by Vemanachary Interiors, photo 9"
-  },
-  {
-   "id": "m011",
-   "src": "/media/m011.webp",
-   "w": 1024,
-   "h": 681,
-   "alt": "Interior by Vemanachary Interiors, photo 10"
   }
  ],
  "pages": [
