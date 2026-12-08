@@ -1,5 +1,5 @@
 {
- "started": "2026-12-08T08:35:34.490Z",
+ "started": "2026-12-08T09:53:39.529Z",
  "steps": [
   {
    "name": "Pick the next business",
@@ -10,19 +10,19 @@
   {
    "name": "Harvest their website (slow, polite)",
    "ok": true,
-   "seconds": 212,
+   "seconds": 179,
    "exit": 0
   },
   {
    "name": "Screenshot their current site",
    "ok": true,
-   "seconds": 401,
+   "seconds": 413,
    "exit": 0
   },
   {
    "name": "AI content map",
    "ok": true,
-   "seconds": 272,
+   "seconds": 118,
    "exit": 0
   },
   {
@@ -34,31 +34,31 @@
   {
    "name": "Build the site",
    "ok": true,
-   "seconds": 29,
+   "seconds": 28,
    "exit": 0
   },
   {
    "name": "Verify (16 checks)",
    "ok": false,
-   "seconds": 357,
+   "seconds": 263,
    "exit": 1
   },
   {
    "name": "Automatic fix 1 (16 checks)",
    "ok": true,
-   "seconds": 429,
+   "seconds": 418,
    "exit": 0
   },
   {
    "name": "Build the site (fix 1 (16 checks))",
    "ok": true,
-   "seconds": 29,
+   "seconds": 30,
    "exit": 0
   },
   {
    "name": "Verify after fix 1 (16 checks)",
    "ok": false,
-   "seconds": 286,
+   "seconds": 348,
    "exit": 1
   },
   {
@@ -70,25 +70,37 @@
   {
    "name": "Build the site (fix 2 (16 checks))",
    "ok": true,
-   "seconds": 20,
+   "seconds": 21,
    "exit": 0
   },
   {
    "name": "Verify after fix 2 (16 checks)",
    "ok": false,
-   "seconds": 283,
+   "seconds": 398,
    "exit": 1
   },
   {
    "name": "Automatic fix 3 (16 checks)",
-   "ok": false,
+   "ok": true,
    "seconds": 0,
-   "exit": 3
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 3 (16 checks))",
+   "ok": true,
+   "seconds": 21,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 3 (16 checks)",
+   "ok": false,
+   "seconds": 389,
+   "exit": 1
   },
   {
    "name": "Side-by-side comparison",
    "ok": true,
-   "seconds": 34,
+   "seconds": 46,
    "exit": 0
   }
  ],
@@ -98,14 +110,14 @@
    "website": "https://www.vamshiinteriors.com/",
    "outcome": "failed",
    "why": "verification failed",
-   "minutes": 36
+   "minutes": 17
   },
   {
    "name": "Lucky interiors",
    "website": "https://www.luckyinteriorshyd.com/",
    "outcome": "failed",
    "why": "verification failed",
-   "minutes": 75
+   "minutes": 62
   }
  ],
  "target": {
@@ -124,5 +136,5 @@
  },
  "outcome": "failed",
  "why": "verification failed",
- "finished": "2026-12-08T09:50:55.769Z"
+ "finished": "2026-12-08T10:55:13.665Z"
 }

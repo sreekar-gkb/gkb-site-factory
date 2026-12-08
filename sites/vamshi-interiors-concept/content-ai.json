@@ -7,7 +7,7 @@
    "m020",
    "m022",
    "m030",
-   "m037",
+   "m046",
    "m047",
    "m052",
    "m058",
@@ -16,53 +16,91 @@
   "logos": [
    "m001",
    "m005",
-   "m007"
+   "m007",
+   "m069"
   ],
   "people": [
    "m054",
-   "m087"
+   "m055"
   ],
   "decorative": [
    "m003",
    "m004",
+   "m008",
    "m011",
+   "m012",
    "m013",
    "m014",
+   "m015",
    "m017",
+   "m018",
+   "m019",
    "m021",
    "m023",
+   "m024",
+   "m025",
+   "m026",
+   "m027",
+   "m028",
+   "m029",
+   "m032",
    "m033",
+   "m034",
    "m035",
+   "m036",
+   "m037",
+   "m038",
+   "m039",
+   "m040",
+   "m041",
+   "m042",
+   "m043",
    "m044",
    "m045",
+   "m048",
+   "m049",
+   "m050",
+   "m056",
+   "m057",
+   "m059",
+   "m060",
+   "m061",
+   "m062",
+   "m063",
+   "m064",
    "m065",
    "m066",
    "m067",
    "m068",
-   "m069",
+   "m070",
+   "m071",
+   "m072",
+   "m073",
+   "m074",
+   "m075",
    "m076",
+   "m077",
+   "m078",
+   "m079",
+   "m080",
+   "m081",
    "m082",
+   "m083",
+   "m084",
+   "m085",
+   "m086",
+   "m087",
+   "m088",
    "m089"
   ],
-  "notes": "Most photos are sharp and of good quality, but some have text overlays or watermarks."
+  "notes": "Most photos are clear and of good quality, but some have watermarks or are not as sharp."
  },
  "rounds": [
   {
    "round": 1,
-   "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+   "model": "@cf/openai/gpt-oss-120b",
    "problems": [
-    "hero: no block /#0 (that page has 0 blocks)",
-    "intro: text pointer must be [page, block] or a string, got 4",
-    "highlights: Cannot read properties of undefined (reading 'map')",
-    "stats: Cannot read properties of undefined (reading 'map')",
-    "testimonials: Cannot read properties of undefined (reading 'map')",
-    "aboutPage: text pointer must be [page, block] or a string, got 3",
-    "products: Cannot read properties of undefined (reading 'map')",
-    "process: Cannot read properties of undefined (reading 'map')",
-    "team: Cannot read properties of undefined (reading 'map')",
-    "news: Cannot read properties of undefined (reading 'map')",
-    "careers: no harvested page \"undefined\" (pages: /, /about, /residential, /office, /commercial, /gallery, /contact, /services)",
-    "blog: Cannot read properties of undefined (reading 'map')"
+    "intro: unknown photo \"/about,8\""
    ],
    "unused": null,
    "bigUnused": 0,
@@ -70,24 +108,21 @@
   },
   {
    "round": 2,
-   "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+   "model": "@cf/openai/gpt-oss-120b",
    "problems": [
-    "intro: text pointer must be [page, block] or a string, got 4",
-    "stats: Cannot read properties of undefined (reading 'map')",
-    "aboutPage: text pointer must be [page, block] or a string, got 3",
-    "careers: no harvested page \"\" (pages: /, /about, /residential, /office, /commercial, /gallery, /contact, /services)"
+    "section featured: fewer than 3 photos: point to the right blocks, or leave the section out"
    ],
-   "unused": null,
+   "unused": 0,
    "bigUnused": 0,
-   "dropped": []
+   "dropped": [
+    "featured: fewer than 3 photos"
+   ]
   },
   {
    "round": 3,
-   "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+   "model": "@cf/openai/gpt-oss-120b",
    "problems": [
-    "intro: text pointer must be [page, block] or a string, got 4",
-    "aboutPage: text pointer must be [page, block] or a string, got 3",
-    "careers: no harvested page \"/careers-page-path\" (pages: /, /about, /residential, /office, /commercial, /gallery, /contact, /services)"
+    "intro: unknown photo \"/about,8\""
    ],
    "unused": null,
    "bigUnused": 0,
@@ -95,54 +130,35 @@
   },
   {
    "round": 4,
-   "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
-   "problems": [
-    "careers: no harvested page \"undefined\" (pages: /, /about, /residential, /office, /commercial, /gallery, /contact, /services)"
-   ],
-   "unused": null,
+   "model": "@cf/openai/gpt-oss-120b",
+   "problems": [],
+   "unused": 0,
    "bigUnused": 0,
-   "dropped": []
+   "dropped": [
+    "featured: fewer than 3 photos"
+   ]
   }
  ],
- "salvaged": {
-  "left": [
-   "careers"
-  ],
-  "note": "no clean map after 4 rounds: the newest map was used without these optional sections"
- },
  "result": {
   "dropped": [
-   "hero.heading \"ABOUT US\" replaced by \"Vamshi interiors\"",
-   "servicePages: no service has text or photos",
-   "highlights: no items",
-   "stats: no numbers",
-   "testimonials: no reviews",
-   "products: no groups",
-   "blog: no posts",
-   "process: fewer than 2 steps",
-   "clients: no names or logos",
-   "team: no members",
-   "news: no items"
+   "featured: fewer than 3 photos"
   ],
-  "photos": "69/90",
+  "photos": "26/90",
   "sections": [
    "hero",
    "intro",
    "services",
-   "featured",
-   "aboutPage",
-   "gallery",
-   "video",
+   "stats",
    "contact"
   ],
   "unused": 0,
   "pages": [
    "/ (home)",
-   "/about (about + more)",
+   "/about (page)",
    "/residential (page)",
    "/office (page)",
    "/commercial (page)",
-   "/gallery (gallery + more)",
+   "/gallery (page)",
    "/contact (contact + more)",
    "/services (services + more)"
   ],

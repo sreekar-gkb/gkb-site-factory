@@ -30,26 +30,27 @@
    "cards": "lifted",
    "buttons": "soft",
    "heads": "normal",
-   "eyebrow": "dot",
+   "eyebrow": "line",
    "texture": "none",
    "recipe": {
-    "hero": "mosaic",
+    "hero": "split",
     "about": "stack",
     "services": "bento",
     "highlights": "icons",
-    "projects": "wall",
+    "projects": "mosaic",
     "stats": "cards",
-    "process": "steps",
+    "process": "cards",
     "reviews": "spotlight",
     "logos": "wall",
     "cta": "card",
     "pageHero": "framed",
-    "footer": "stacked"
+    "footer": "panel"
    },
    "params": {
     "hero": {
      "flip": "no",
-     "orn": "line",
+     "ratio": "tall",
+     "orn": "none",
      "plane": "layered"
     },
     "about": {
@@ -64,28 +65,28 @@
     },
     "highlights": {
      "orn": "none",
-     "align": "center",
+     "align": "start",
      "plane": "flat"
     },
     "projects": {
-     "ratio": "auto",
      "orn": "none",
      "align": "start",
      "plane": "flat"
     },
     "stats": {
      "orn": "none",
-     "align": "center",
+     "align": "start",
      "plane": "flat"
     },
     "process": {
-     "flip": "no",
-     "orn": "line",
+     "orn": "none",
+     "align": "start",
      "plane": "flat"
     },
     "reviews": {
      "orn": "none",
-     "align": "start"
+     "align": "start",
+     "plane": "flat"
     },
     "logos": {
      "orn": "none"
@@ -103,24 +104,26 @@
     },
     "footer": {
      "orn": "none",
-     "align": "start"
+     "align": "start",
+     "plane": "flat"
     },
     "motion": {
      "reveal": "rise",
      "pace": "brisk"
     }
    },
-   "why": "A clean, residential-focused design that uses the brand's deep red for premium accents while maintaining a light, airy feel suitable for a local interior design firm.",
+   "why": "The design uses a clean, light aesthetic with soft shapes and lifted cards to convey a premium, approachable, and modern residential interior design brand, distinct from the darker or more rigid styles of competitors.",
    "model": "qwen/qwen3.8-27b"
   },
   "problems": []
  },
  "layouts": {
   "hero": {
-   "variant": "mosaic",
+   "variant": "split",
    "params": {
     "flip": "no",
-    "orn": "line",
+    "ratio": "tall",
+    "orn": "none",
     "plane": "layered"
    },
    "why": "model"
@@ -148,21 +151,15 @@
    "shown": false
   },
   "projects": {
-   "variant": "wall",
-   "params": {
-    "ratio": "auto",
-    "orn": "none",
-    "align": "start",
-    "plane": "flat"
-   },
-   "why": "model"
+   "variant": "mosaic",
+   "shown": false
   },
   "stats": {
    "variant": "cards",
    "shown": false
   },
   "process": {
-   "variant": "steps",
+   "variant": "cards",
    "shown": false
   },
   "reviews": {
@@ -193,10 +190,11 @@
    "why": "model"
   },
   "footer": {
-   "variant": "stacked",
+   "variant": "panel",
    "params": {
     "orn": "none",
-    "align": "start"
+    "align": "start",
+    "plane": "flat"
    },
    "why": "model"
   },
@@ -240,10 +238,10 @@
   },
   "projects": {
    "variants": 8,
-   "unusedVariants": 2,
+   "unusedVariants": 3,
    "layouts": 352,
-   "usedLayouts": 7,
-   "unusedLayouts": 345
+   "usedLayouts": 6,
+   "unusedLayouts": 346
   },
   "stats": {
    "variants": 6,
@@ -325,19 +323,19 @@
   },
   "motion": "calm",
   "radius": "soft",
-  "home": "showcase",
+  "home": "practice",
   "pageImages": {
    "about": "m020",
    "products": "m022",
    "services": "m030",
-   "process": "m037",
+   "process": "m046",
    "careers": "m047",
    "gallery": "m052",
    "clients": "m058",
    "team": "m090",
-   "news": "m002",
-   "blog": "m043",
-   "contact": "m083"
+   "news": "m006",
+   "blog": "m054",
+   "contact": "m020"
   },
   "fontPair": "own-rubik",
   "ground": "neutral",
@@ -348,26 +346,27 @@
   "cards": "lifted",
   "buttons": "soft",
   "heads": "normal",
-  "eyebrow": "dot",
+  "eyebrow": "line",
   "texture": "none",
   "recipe": {
-   "hero": "mosaic",
+   "hero": "split",
    "about": "stack",
    "services": "bento",
    "highlights": "icons",
-   "projects": "wall",
+   "projects": "mosaic",
    "stats": "cards",
-   "process": "steps",
+   "process": "cards",
    "reviews": "spotlight",
    "logos": "wall",
    "cta": "card",
    "pageHero": "framed",
-   "footer": "stacked"
+   "footer": "panel"
   },
   "params": {
    "hero": {
     "flip": "no",
-    "orn": "line",
+    "ratio": "tall",
+    "orn": "none",
     "plane": "layered"
    },
    "about": {
@@ -384,19 +383,18 @@
     "orn": "none"
    },
    "projects": {
-    "ratio": "auto",
     "orn": "none",
     "align": "start",
     "plane": "flat"
    },
    "stats": {
     "orn": "none",
-    "align": "center",
+    "align": "start",
     "plane": "flat"
    },
    "process": {
-    "flip": "no",
-    "orn": "line",
+    "orn": "none",
+    "align": "start",
     "plane": "flat"
    },
    "reviews": {
@@ -419,7 +417,8 @@
    },
    "footer": {
     "orn": "none",
-    "align": "start"
+    "align": "start",
+    "plane": "flat"
    },
    "motion": {
     "reveal": "rise",
@@ -428,10 +427,11 @@
   },
   "layout": {
    "hero": {
-    "variant": "mosaic",
+    "variant": "split",
     "params": {
      "flip": "no",
-     "orn": "line",
+     "ratio": "tall",
+     "orn": "none",
      "plane": "layered"
     }
    },
@@ -452,15 +452,7 @@
     }
    },
    "highlights": null,
-   "projects": {
-    "variant": "wall",
-    "params": {
-     "ratio": "auto",
-     "orn": "none",
-     "align": "start",
-     "plane": "flat"
-    }
-   },
+   "projects": null,
    "stats": null,
    "process": null,
    "reviews": null,
@@ -483,10 +475,11 @@
     }
    },
    "footer": {
-    "variant": "stacked",
+    "variant": "panel",
     "params": {
      "orn": "none",
-     "align": "start"
+     "align": "start",
+     "plane": "flat"
     }
    },
    "motion": {
@@ -497,7 +490,7 @@
     }
    }
   },
-  "note": "A clean, residential-focused design that uses the brand's deep red for premium accents while maintaining a light, airy feel suitable for a local interior design firm. (chosen by qwen/qwen3.8-27b; brand colours #f01818, #d81818, #a83030, #f20f0f, #f89429)"
+  "note": "The design uses a clean, light aesthetic with soft shapes and lifted cards to convey a premium, approachable, and modern residential interior design brand, distinct from the darker or more rigid styles of competitors. (chosen by qwen/qwen3.8-27b; brand colours #f01818, #d81818, #a83030, #f20f0f, #f89429)"
  },
  "contrast": [
   {

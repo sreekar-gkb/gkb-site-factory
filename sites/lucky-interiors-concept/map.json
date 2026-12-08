@@ -1,60 +1,8 @@
 {
- "decorative": [
-  "m002",
-  "m003",
-  "m004",
-  "m005",
-  "m006",
-  "m007",
-  "m008",
-  "m009",
-  "m011",
-  "m012",
-  "m013",
-  "m014",
-  "m015",
-  "m020",
-  "m021",
-  "m022",
-  "m023",
-  "m026",
-  "m027",
-  "m028",
-  "m029",
-  "m031",
-  "m032",
-  "m033",
-  "m034",
-  "m035",
-  "m036",
-  "m037",
-  "m038",
-  "m039",
-  "m040",
-  "m042",
-  "m043",
-  "m044",
-  "m045",
-  "m046",
-  "m047",
-  "m048",
-  "m049",
-  "m050",
-  "m051",
-  "m052",
-  "m053",
-  "m054",
-  "m055",
-  "m056",
-  "m057",
-  "m058",
-  "m059",
-  "m060",
-  "m073"
- ],
+ "decorative": [],
  "business": {
   "phones": [
-   "+91 9989010288",
+   "9989010288",
    "9959534368"
   ],
   "emails": [
@@ -62,7 +10,7 @@
   ],
   "address": [
    "/",
-   36
+   38
   ]
  },
  "description": [
@@ -81,11 +29,19 @@
   "image": "m001",
   "ctas": [
    "Call Now",
-   "Get in Touch"
+   "Get Inspired by our work"
+  ]
+ },
+ "stats": {
+  "items": [
+   [
+    "2013",
+    "Founded"
+   ]
   ]
  },
  "intro": {
-  "eyebrow": "Our Story",
+  "eyebrow": "About",
   "heading": [
    "/",
    16
@@ -96,7 +52,7 @@
     20
    ]
   ],
-  "image": "m010",
+  "image": "m005",
   "link": "Read more"
  },
  "services": {
@@ -125,7 +81,7 @@
      "/",
      30
     ],
-    "image": null
+    "image": "m012"
    },
    {
     "title": [
@@ -136,14 +92,91 @@
      "/",
      33
     ],
-    "image": null
+    "image": "m013"
    }
   ]
  },
- "servicePages": [],
+ "servicePages": [
+  {
+   "slug": "livingroominteriors",
+   "title": [
+    "/",
+    13
+   ],
+   "paragraphs": [],
+   "images": [
+    [
+     "/livingroominteriors",
+     0
+    ]
+   ]
+  },
+  {
+   "slug": "kitcheninteriors",
+   "title": [
+    "/",
+    7
+   ],
+   "paragraphs": [],
+   "images": [
+    [
+     "/kitcheninteriors",
+     0
+    ]
+   ]
+  },
+  {
+   "slug": "bedroominteriors",
+   "title": [
+    "/",
+    10
+   ],
+   "paragraphs": [],
+   "images": [
+    [
+     "/bedroominteriors",
+     0
+    ]
+   ]
+  }
+ ],
  "highlights": {
-  "heading": null,
-  "items": []
+  "heading": [
+   "/",
+   23
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     26
+    ],
+    "text": [
+     "/",
+     27
+    ]
+   },
+   {
+    "title": [
+     "/",
+     29
+    ],
+    "text": [
+     "/",
+     30
+    ]
+   },
+   {
+    "title": [
+     "/",
+     32
+    ],
+    "text": [
+     "/",
+     33
+    ]
+   }
+  ]
  },
  "featured": {
   "heading": [
@@ -151,22 +184,125 @@
    4
   ],
   "images": [
-   "m014",
    "m017",
-   "m030",
-   "m044",
-   "m055",
-   "m065"
+   "m018",
+   "m019",
+   "m020",
+   "m021",
+   "m022",
+   "m023",
+   "m024"
   ]
  },
- "process": {
-  "heading": null,
-  "steps": []
+ "testimonials": {
+  "heading": [
+   "/",
+   43
+  ],
+  "items": [
+   [
+    [
+     "/",
+     45
+    ],
+    [
+     "/",
+     44
+    ],
+    null
+   ]
+  ]
  },
- "clients": {
-  "heading": null,
-  "names": [],
-  "logos": []
+ "gallery": {
+  "groups": [
+   {
+    "title": [
+     "/portfolio",
+     0
+    ],
+    "images": [
+     [
+      "/portfolio",
+      3
+     ],
+     [
+      "/portfolio",
+      6
+     ],
+     [
+      "/portfolio",
+      9
+     ],
+     [
+      "/portfolio",
+      11
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/",
+     13
+    ],
+    "images": [
+     [
+      "/livingroominteriors",
+      0
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/",
+     7
+    ],
+    "images": [
+     [
+      "/kitcheninteriors",
+      0
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/",
+     10
+    ],
+    "images": [
+     [
+      "/bedroominteriors",
+      0
+     ]
+    ]
+   }
+  ]
+ },
+ "aboutPage": {
+  "heading": [
+   "/",
+   16
+  ],
+  "intro": [
+   [
+    "/",
+    20
+   ]
+  ],
+  "sections": [
+   {
+    "heading": [
+     "/",
+     17
+    ],
+    "paragraphs": []
+   }
+  ],
+  "images": [
+   "m007",
+   "m008",
+   "m009",
+   "m010"
+  ]
  },
  "team": {
   "heading": [
@@ -181,10 +317,10 @@
     ],
     "role": [
      "/",
-     19
+     17
     ],
     "paragraphs": [],
-    "image": null
+    "image": "m007"
    },
    {
     "name": [
@@ -193,76 +329,12 @@
     ],
     "role": [
      "/",
-     18
+     17
     ],
     "paragraphs": [],
-    "image": null
+    "image": "m008"
    }
   ]
- },
- "news": {
-  "heading": null,
-  "items": []
- },
- "gallery": {
-  "groups": [
-   {
-    "title": [
-     "/livingroominteriors",
-     0
-    ],
-    "images": [
-     [
-      "/livingroominteriors",
-      0
-     ]
-    ]
-   },
-   {
-    "title": [
-     "/kitcheninteriors",
-     0
-    ],
-    "images": [
-     [
-      "/kitcheninteriors",
-      0
-     ]
-    ]
-   },
-   {
-    "title": [
-     "/bedroominteriors",
-     0
-    ],
-    "images": [
-     [
-      "/bedroominteriors",
-      0
-     ]
-    ]
-   }
-  ]
- },
- "blog": {
-  "posts": [
-   [
-    "m073",
-    [
-     "/post/amazing-ways-to-design-your-tv-unit-for-living-room",
-     0
-    ],
-    [
-     "/post/amazing-ways-to-design-your-tv-unit-for-living-room",
-     1,
-     0
-    ]
-   ]
-  ]
- },
- "video": {
-  "title": null,
-  "youtube": null
  },
  "contact": {
   "heading": [
@@ -271,11 +343,33 @@
   ],
   "intro": [
    "/",
-   36
+   38
   ]
  },
  "labels": {
-  "gallery": "Portfolio"
+  "about": "Our Story",
+  "services": "Services We Offer",
+  "gallery": "Portfolio",
+  "contact": "Contact us"
  },
- "pages": {}
+ "footer": {
+  "about": [
+   "/",
+   20
+  ],
+  "services": [
+   [
+    "/",
+    25
+   ],
+   [
+    "/",
+    28
+   ],
+   [
+    "/",
+    31
+   ]
+  ]
+ }
 }

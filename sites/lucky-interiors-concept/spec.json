@@ -40,32 +40,32 @@
  "brandAccent": "#0000ee",
  "mode": "light",
  "rhythm": "ground-first",
- "shape": "arch",
- "cards": "glass",
+ "shape": "soft",
+ "cards": "lifted",
  "buttons": "soft",
  "heads": "italic",
  "eyebrow": "line",
  "texture": "grain",
  "recipe": {
-  "hero": "panorama",
+  "hero": "split",
   "about": "badge",
   "services": "cards",
   "highlights": "icons",
   "projects": "grid",
-  "stats": "inline",
+  "stats": "band",
   "process": "zigzag",
-  "reviews": "carousel",
-  "logos": "marquee",
+  "reviews": "split",
+  "logos": "wall",
   "cta": "photo",
-  "pageHero": "mosaic",
+  "pageHero": "framed",
   "footer": "panel"
  },
  "params": {
   "hero": {
    "flip": "no",
-   "ratio": "wide",
+   "ratio": "tall",
    "orn": "line",
-   "align": "start"
+   "plane": "layered"
   },
   "about": {
    "flip": "no",
@@ -78,7 +78,7 @@
    "plane": "flat"
   },
   "highlights": {
-   "orn": "ring"
+   "orn": "none"
   },
   "projects": {
    "ratio": "wide",
@@ -86,8 +86,7 @@
    "plane": "flat"
   },
   "stats": {
-   "orn": "none",
-   "align": "start"
+   "align": "center"
   },
   "process": {
    "flip": "no",
@@ -95,6 +94,8 @@
    "plane": "flat"
   },
   "reviews": {
+   "flip": "no",
+   "ratio": "wide",
    "orn": "none",
    "plane": "flat"
   },
@@ -112,8 +113,8 @@
   },
   "footer": {
    "orn": "none",
-   "align": "center",
-   "plane": "layered"
+   "align": "start",
+   "plane": "flat"
   },
   "motion": {
    "reveal": "scale",
@@ -122,12 +123,12 @@
  },
  "layout": {
   "hero": {
-   "variant": "panorama",
+   "variant": "split",
    "params": {
     "flip": "no",
-    "ratio": "wide",
+    "ratio": "tall",
     "orn": "line",
-    "align": "start"
+    "plane": "layered"
    }
   },
   "about": {
@@ -146,7 +147,12 @@
     "plane": "flat"
    }
   },
-  "highlights": null,
+  "highlights": {
+   "variant": "icons",
+   "params": {
+    "orn": "none"
+   }
+  },
   "projects": {
    "variant": "grid",
    "params": {
@@ -157,7 +163,15 @@
   },
   "stats": null,
   "process": null,
-  "reviews": null,
+  "reviews": {
+   "variant": "split",
+   "params": {
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
   "logos": null,
   "cta": {
    "variant": "photo",
@@ -167,7 +181,7 @@
    }
   },
   "pageHero": {
-   "variant": "mosaic",
+   "variant": "framed",
    "params": {
     "flip": "no",
     "orn": "none",
@@ -178,8 +192,8 @@
    "variant": "panel",
    "params": {
     "orn": "none",
-    "align": "center",
-    "plane": "layered"
+    "align": "start",
+    "plane": "flat"
    }
   },
   "motion": {
@@ -190,5 +204,5 @@
    }
   }
  },
- "note": "The light mode with arch shapes and glass cards creates a premium, airy residential feel that complements their 2013 heritage and commitment to meaningful dialogue, while the editorial motion and grain texture add a crafted, timeless quality. (chosen by qwen/qwen3.8-27b; brand colours #0000ee, #116dff)"
+ "note": "The design leverages the brand's electric blue accent and serif headings to create a premium, editorial feel that balances the 'creative and innovative' nature of the studio with a grounded, trustworthy residential aesthetic. (chosen by qwen/qwen3.8-27b; brand colours #0000ee, #116dff)"
 }

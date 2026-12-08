@@ -21,19 +21,19 @@
  },
  "motion": "calm",
  "radius": "soft",
- "home": "showcase",
+ "home": "practice",
  "pageImages": {
-  "about": "m043",
-  "products": "m043",
-  "services": "m043",
-  "process": "m043",
-  "careers": "m043",
-  "gallery": "m043",
+  "about": "m058",
+  "products": "m058",
+  "services": "m058",
+  "process": "m058",
+  "careers": "m058",
+  "gallery": "m058",
   "clients": "m058",
-  "team": "m043",
-  "news": "m002",
-  "blog": "m043",
-  "contact": "m083"
+  "team": "m058",
+  "news": "m006",
+  "blog": "m058",
+  "contact": "m058"
  },
  "fontPair": "own-rubik",
  "ground": "neutral",
@@ -44,55 +44,55 @@
  "cards": "lifted",
  "buttons": "soft",
  "heads": "normal",
- "eyebrow": "dot",
+ "eyebrow": "line",
  "texture": "none",
  "recipe": {
-  "hero": "mosaic",
-  "about": "badge",
-  "services": "bento",
+  "hero": "frame",
+  "about": "stack",
+  "services": "list",
   "highlights": "icons",
-  "projects": "wall",
+  "projects": "mosaic",
   "stats": "cards",
-  "process": "steps",
+  "process": "cards",
   "reviews": "spotlight",
   "logos": "wall",
   "cta": "card",
   "pageHero": "framed",
-  "footer": "stacked"
+  "footer": "panel"
  },
  "params": {
   "hero": {
    "flip": "no",
-   "orn": "line",
+   "orn": "none",
+   "align": "start",
    "plane": "layered"
   },
   "about": {
    "flip": "no",
-   "ratio": "wide",
-   "orn": "grid"
+   "orn": "none",
+   "plane": "flat"
   },
   "services": {
-   "orn": "none",
-   "align": "start",
-   "plane": "flat"
+   "flip": "no",
+   "ratio": "wide",
+   "orn": "ring"
   },
   "highlights": {
    "orn": "none"
   },
   "projects": {
-   "ratio": "auto",
    "orn": "none",
    "align": "start",
    "plane": "flat"
   },
   "stats": {
    "orn": "none",
-   "align": "center",
+   "align": "start",
    "plane": "flat"
   },
   "process": {
-   "flip": "no",
-   "orn": "line",
+   "orn": "none",
+   "align": "start",
    "plane": "flat"
   },
   "reviews": {
@@ -115,7 +115,8 @@
   },
   "footer": {
    "orn": "none",
-   "align": "start"
+   "align": "start",
+   "plane": "flat"
   },
   "motion": {
    "reveal": "rise",
@@ -124,40 +125,40 @@
  },
  "layout": {
   "hero": {
-   "variant": "mosaic",
+   "variant": "frame",
    "params": {
     "flip": "no",
-    "orn": "line",
+    "orn": "none",
+    "align": "start",
     "plane": "layered"
    }
   },
   "about": {
-   "variant": "badge",
+   "variant": "stack",
    "params": {
     "flip": "no",
-    "ratio": "wide",
-    "orn": "grid"
+    "orn": "none",
+    "plane": "flat"
    }
   },
   "services": {
-   "variant": "bento",
+   "variant": "list",
    "params": {
-    "orn": "none",
-    "align": "start",
-    "plane": "flat"
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "ring"
    }
   },
   "highlights": null,
-  "projects": {
-   "variant": "wall",
+  "projects": null,
+  "stats": {
+   "variant": "cards",
    "params": {
-    "ratio": "auto",
     "orn": "none",
     "align": "start",
     "plane": "flat"
    }
   },
-  "stats": null,
   "process": null,
   "reviews": null,
   "logos": null,
@@ -179,10 +180,11 @@
    }
   },
   "footer": {
-   "variant": "stacked",
+   "variant": "panel",
    "params": {
     "orn": "none",
-    "align": "start"
+    "align": "start",
+    "plane": "flat"
    }
   },
   "motion": {
@@ -193,5 +195,5 @@
    }
   }
  },
- "note": "A clean, residential-focused design that uses the brand's deep red for premium accents while maintaining a light, airy feel suitable for a local interior design firm. (chosen by qwen/qwen3.8-27b; brand colours #f01818, #d81818, #a83030, #f20f0f, #f89429)"
+ "note": "The design uses a clean, light aesthetic with soft shapes and lifted cards to convey a premium, approachable, and modern residential interior design brand, distinct from the darker or more rigid styles of competitors. (chosen by qwen/qwen3.8-27b; brand colours #f01818, #d81818, #a83030, #f20f0f, #f89429)"
 }
