@@ -17,229 +17,130 @@
   "#007bff",
   "#ff4d06"
  ],
- "round1": {
-  "choice": {
-   "accent": "#b04a24",
-   "ground": "neutral",
-   "fontPair": "own-rubik",
-   "motion": "drift",
-   "radius": "round",
-   "mode": "light",
-   "rhythm": "ground-first",
-   "shape": "pill",
-   "cards": "glass",
-   "buttons": "pill",
-   "heads": "caps",
-   "eyebrow": "dot",
-   "texture": "none",
-   "recipe": {
-    "hero": "editorial",
-    "about": "panel",
-    "services": "cards",
-    "highlights": "icons",
-    "projects": "feature",
-    "stats": "band",
-    "process": "cards",
-    "reviews": "split",
-    "logos": "cards",
-    "cta": "card",
-    "pageHero": "columns",
-    "footer": "panel"
-   },
-   "params": {
-    "hero": {
-     "align": "start"
-    },
-    "about": {
-     "flip": "no",
-     "ratio": "auto",
-     "orn": "none",
-     "plane": "layered"
-    },
-    "services": {
-     "orn": "line",
-     "align": "center",
-     "plane": "layered"
-    },
-    "highlights": {
-     "orn": "line"
-    },
-    "projects": {
-     "flip": "no",
-     "ratio": "auto",
-     "orn": "none",
-     "plane": "flat"
-    },
-    "stats": {
-     "align": "center"
-    },
-    "process": {
-     "orn": "none",
-     "align": "start",
-     "plane": "flat"
-    },
-    "reviews": {
-     "flip": "no",
-     "ratio": "auto",
-     "orn": "none",
-     "plane": "flat"
-    },
-    "logos": {
-     "orn": "none",
-     "align": "center",
-     "plane": "layered"
-    },
-    "cta": {
-     "flip": "no",
-     "orn": "none",
-     "align": "center",
-     "plane": "layered"
-    },
-    "pageHero": {
-     "flip": "no",
-     "ratio": "auto",
-     "orn": "none",
-     "plane": "layered"
-    },
-    "footer": {
-     "orn": "none",
-     "align": "center",
-     "plane": "layered"
-    }
-   },
-   "why": "A premium, rounded‑corner design with dark mode and warm ground highlights ISHERA GROUPS’s elegant interiors while showcasing their services and projects in a clean, modern layout.",
-   "model": "openai/gpt-oss-120b"
-  },
-  "problems": [
-   "recipe.pageHero must be one of photo, split, type, centered, framed, mosaic, minimal"
-  ]
- },
- "round2": {
-  "choice": {
-   "accent": "#d86030",
-   "ground": "neutral",
-   "fontPair": "own-rubik",
-   "motion": "editorial",
-   "radius": "sharp",
-   "mode": "light",
-   "rhythm": "ground-first",
-   "shape": "rect",
-   "cards": "solid",
-   "buttons": "square",
-   "heads": "caps",
-   "eyebrow": "none",
-   "texture": "none",
-   "recipe": {
-    "hero": "columns",
-    "about": "panel",
-    "services": "bento",
-    "highlights": "photo",
-    "projects": "wall",
-    "stats": "inline",
-    "process": "zigzag",
-    "reviews": "split",
-    "logos": "wall",
-    "cta": "card",
-    "pageHero": "framed",
-    "footer": "panel"
-   },
-   "params": {
-    "hero": {
-     "flip": "no",
-     "ratio": "tall",
-     "orn": "grid",
-     "plane": "layered"
-    },
-    "about": {
-     "flip": "no",
-     "ratio": "wide",
-     "orn": "line",
-     "plane": "flat"
-    },
-    "services": {
-     "orn": "none",
-     "align": "start",
-     "plane": "flat"
-    },
-    "highlights": {
-     "flip": "no",
-     "ratio": "auto",
-     "orn": "none",
-     "plane": "flat"
-    },
-    "projects": {
-     "ratio": "auto",
-     "orn": "none",
-     "align": "start",
-     "plane": "flat"
-    },
-    "stats": {
-     "flip": "no",
-     "orn": "none"
-    },
-    "process": {
-     "flip": "no",
-     "orn": "line",
-     "plane": "flat"
-    },
-    "reviews": {
-     "flip": "no",
-     "ratio": "auto",
-     "orn": "none",
-     "plane": "flat"
-    },
-    "logos": {
-     "orn": "none"
-    },
-    "cta": {
-     "flip": "no",
-     "orn": "none",
-     "align": "center",
-     "plane": "flat"
-    },
-    "pageHero": {
-     "flip": "no",
-     "orn": "none",
-     "plane": "flat"
-    },
-    "footer": {
-     "orn": "none",
-     "align": "start",
-     "plane": "flat"
-    },
-    "motion": {
-     "reveal": "fade",
-     "pace": "even"
-    }
-   },
-   "why": "The architectural rect shape and editorial motion reflect the firm's focus on structural integrity and professional excellence, while the warm terracotta accent and solid cards convey the honesty and quality of their turnkey projects.",
-   "model": "qwen/qwen3.8-27b"
-  },
+ "reusedChoice": {
+  "from": "spec-ai.json",
   "problems": []
  },
+ "choice": {
+  "accent": "#c06048",
+  "ground": "neutral",
+  "fontPair": "own-rubik",
+  "motion": "cinematic",
+  "radius": "soft",
+  "mode": "light",
+  "rhythm": "ground-first",
+  "shape": "angled",
+  "cards": "glass",
+  "buttons": "pill",
+  "heads": "caps",
+  "eyebrow": "dot",
+  "texture": "grain",
+  "recipe": {
+   "hero": "columns",
+   "about": "quote",
+   "services": "cards",
+   "highlights": "icons",
+   "projects": "wall",
+   "stats": "band",
+   "process": "cards",
+   "reviews": "carousel",
+   "logos": "cards",
+   "cta": "columns",
+   "pageHero": "framed",
+   "footer": "centered"
+  },
+  "params": {
+   "hero": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "about": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start"
+   },
+   "services": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "highlights": {
+    "orn": "none"
+   },
+   "projects": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "stats": {
+    "align": "start"
+   },
+   "process": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "reviews": {
+    "orn": "none",
+    "plane": "flat"
+   },
+   "logos": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "cta": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "pageHero": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "footer": {
+    "orn": "none",
+    "plane": "layered"
+   },
+   "motion": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  },
+  "why": "The design uses warm, premium tones, soft rounded forms and glassy cards to showcase ISHERA GROUPS’ elegant interiors while staying true to their brand colours and modern Rubik typography.",
+  "model": "openai/gpt-oss-120b"
+ },
+ "uniqueness": [
+  "looked too much like B & B Associates: now light mode, espresso ground, columns hero, 22 of 23 choices differ"
+ ],
  "layouts": {
   "hero": {
    "variant": "columns",
    "params": {
     "flip": "no",
-    "ratio": "tall",
-    "orn": "grid",
-    "plane": "layered"
-   },
-   "why": "model"
-  },
-  "about": {
-   "variant": "panel",
-   "params": {
-    "flip": "no",
-    "ratio": "wide",
-    "orn": "line",
+    "ratio": "auto",
+    "orn": "none",
     "plane": "flat"
    },
    "why": "model"
   },
+  "about": {
+   "variant": "quote",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start"
+   },
+   "why": "model"
+  },
   "services": {
-   "variant": "bento",
+   "variant": "cards",
    "params": {
     "orn": "none",
     "align": "start",
@@ -248,14 +149,11 @@
    "why": "model"
   },
   "highlights": {
-   "variant": "photo",
+   "variant": "icons",
    "params": {
-    "flip": "no",
-    "ratio": "auto",
-    "orn": "none",
-    "plane": "flat"
+    "orn": "none"
    },
-   "why": "ribbon is used by rainbow-home-renovation-concept"
+   "why": "model"
   },
   "projects": {
    "variant": "wall",
@@ -268,36 +166,33 @@
    "why": "model"
   },
   "stats": {
-   "variant": "inline",
+   "variant": "band",
    "shown": false
   },
   "process": {
-   "variant": "zigzag",
+   "variant": "cards",
    "shown": false
   },
   "reviews": {
-   "variant": "split",
+   "variant": "carousel",
    "params": {
-    "flip": "no",
-    "ratio": "auto",
     "orn": "none",
     "plane": "flat"
    },
-   "why": "featured is used by nestova-interiors-concept"
+   "why": "model"
   },
   "logos": {
-   "variant": "wall",
+   "variant": "cards",
    "shown": false
   },
   "cta": {
-   "variant": "card",
+   "variant": "columns",
    "params": {
-    "flip": "no",
     "orn": "none",
-    "align": "center",
-    "plane": "flat"
+    "align": "start",
+    "plane": "layered"
    },
-   "why": "band is used by home-swarga-concept"
+   "why": "model"
   },
   "pageHero": {
    "variant": "framed",
@@ -309,44 +204,43 @@
    "why": "model"
   },
   "footer": {
-   "variant": "panel",
+   "variant": "centered",
    "params": {
     "orn": "none",
-    "align": "start",
-    "plane": "flat"
+    "plane": "layered"
    },
    "why": "model"
   },
   "motion": {
-   "variant": "editorial",
+   "variant": "cinematic",
    "params": {
-    "reveal": "fade",
+    "reveal": "rise",
     "pace": "even"
    },
-   "why": "model variant, parameters changed"
+   "why": "model"
   }
  },
  "capacity": {
   "hero": {
    "variants": 9,
-   "unusedVariants": 1,
+   "unusedVariants": 0,
    "layouts": 324,
-   "usedLayouts": 8,
-   "unusedLayouts": 316
+   "usedLayouts": 9,
+   "unusedLayouts": 315
   },
   "about": {
    "variants": 7,
-   "unusedVariants": 2,
+   "unusedVariants": 1,
    "layouts": 312,
-   "usedLayouts": 6,
-   "unusedLayouts": 306
+   "usedLayouts": 7,
+   "unusedLayouts": 305
   },
   "services": {
    "variants": 8,
    "unusedVariants": 3,
    "layouts": 352,
-   "usedLayouts": 8,
-   "unusedLayouts": 344
+   "usedLayouts": 9,
+   "unusedLayouts": 343
   },
   "highlights": {
    "variants": 7,
@@ -357,17 +251,17 @@
   },
   "projects": {
    "variants": 8,
-   "unusedVariants": 3,
+   "unusedVariants": 2,
    "layouts": 352,
-   "usedLayouts": 5,
-   "unusedLayouts": 347
+   "usedLayouts": 6,
+   "unusedLayouts": 346
   },
   "stats": {
    "variants": 6,
    "unusedVariants": 3,
    "layouts": 114,
-   "usedLayouts": 4,
-   "unusedLayouts": 110
+   "usedLayouts": 5,
+   "unusedLayouts": 109
   },
   "process": {
    "variants": 6,
@@ -394,45 +288,45 @@
    "variants": 7,
    "unusedVariants": 0,
    "layouts": 88,
-   "usedLayouts": 8,
-   "unusedLayouts": 80
+   "usedLayouts": 9,
+   "unusedLayouts": 79
   },
   "pageHero": {
    "variants": 7,
    "unusedVariants": 1,
    "layouts": 154,
-   "usedLayouts": 7,
-   "unusedLayouts": 147
+   "usedLayouts": 8,
+   "unusedLayouts": 146
   },
   "footer": {
    "variants": 6,
    "unusedVariants": 0,
    "layouts": 56,
-   "usedLayouts": 7,
-   "unusedLayouts": 49
+   "usedLayouts": 8,
+   "unusedLayouts": 48
   },
   "motion": {
    "variants": 6,
    "unusedVariants": 0,
    "layouts": 48,
-   "usedLayouts": 8,
-   "unusedLayouts": 40
+   "usedLayouts": 9,
+   "unusedLayouts": 39
   }
  },
  "spec": {
   "palette": {
-   "bg": "#141312",
-   "surface": "#1e1c1a",
-   "raised": "#292624",
-   "ink": "#f2ede9",
-   "muted": "#afa8a1",
-   "accent": "#d86030",
-   "accentInk": "#141312",
-   "accentText": "#dc7045",
-   "paper": "#f8f2f0",
-   "paperInk": "#1c1917",
-   "paperMuted": "#6a635e",
-   "paperAccent": "#a64620"
+   "bg": "#18120e",
+   "surface": "#241a14",
+   "raised": "#31231c",
+   "ink": "#f2ece9",
+   "muted": "#afa6a1",
+   "accent": "#b95840",
+   "accentInk": "#ffffff",
+   "accentText": "#ca7a66",
+   "paper": "#f8f1f0",
+   "paperInk": "#211812",
+   "paperMuted": "#6a625e",
+   "paperAccent": "#9f4c36"
   },
   "fonts": {
    "display": "Rubik",
@@ -440,59 +334,59 @@
    "css": "https://fonts.googleapis.com/css2?family=Rubik:wght@400;600&display=swap",
    "weight": 600
   },
-  "motion": "editorial",
-  "radius": "sharp",
+  "motion": "cinematic",
+  "radius": "soft",
   "home": "practice",
   "pageImages": {
-   "about": "m031",
-   "products": "m034",
-   "services": "m037",
-   "process": "m040",
-   "careers": "m042",
-   "gallery": "m052",
-   "clients": "m054",
-   "team": "m055",
-   "news": "m031",
-   "blog": "m034",
-   "contact": "m037"
+   "about": "m007",
+   "products": "m008",
+   "services": "m014",
+   "process": "m015",
+   "careers": "m028",
+   "gallery": "m030",
+   "clients": "m034",
+   "team": "m036",
+   "news": "m007",
+   "blog": "m008",
+   "contact": "m014"
   },
   "fontPair": "own-rubik",
-  "ground": "neutral",
-  "brandAccent": "#d86030",
+  "ground": "espresso",
+  "brandAccent": "#c06048",
   "mode": "light",
   "rhythm": "ground-first",
-  "shape": "rect",
-  "cards": "solid",
-  "buttons": "square",
+  "shape": "angled",
+  "cards": "glass",
+  "buttons": "pill",
   "heads": "caps",
-  "eyebrow": "none",
-  "texture": "none",
+  "eyebrow": "dot",
+  "texture": "grain",
   "recipe": {
    "hero": "columns",
-   "about": "panel",
-   "services": "bento",
-   "highlights": "photo",
+   "about": "quote",
+   "services": "cards",
+   "highlights": "icons",
    "projects": "wall",
-   "stats": "inline",
-   "process": "zigzag",
-   "reviews": "split",
-   "logos": "wall",
-   "cta": "card",
+   "stats": "band",
+   "process": "cards",
+   "reviews": "carousel",
+   "logos": "cards",
+   "cta": "columns",
    "pageHero": "framed",
-   "footer": "panel"
+   "footer": "centered"
   },
   "params": {
    "hero": {
     "flip": "no",
-    "ratio": "tall",
-    "orn": "grid",
-    "plane": "layered"
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
    },
    "about": {
     "flip": "no",
-    "ratio": "wide",
-    "orn": "line",
-    "plane": "flat"
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start"
    },
    "services": {
     "orn": "none",
@@ -500,10 +394,7 @@
     "plane": "flat"
    },
    "highlights": {
-    "flip": "no",
-    "ratio": "auto",
-    "orn": "none",
-    "plane": "flat"
+    "orn": "none"
    },
    "projects": {
     "ratio": "auto",
@@ -512,28 +403,26 @@
     "plane": "flat"
    },
    "stats": {
-    "orn": "none",
     "align": "start"
    },
    "process": {
-    "flip": "no",
-    "orn": "line",
+    "orn": "none",
+    "align": "start",
     "plane": "flat"
    },
    "reviews": {
-    "flip": "no",
-    "ratio": "auto",
     "orn": "none",
     "plane": "flat"
    },
    "logos": {
-    "orn": "none"
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
    },
    "cta": {
-    "flip": "no",
     "orn": "none",
-    "align": "center",
-    "plane": "flat"
+    "align": "start",
+    "plane": "layered"
    },
    "pageHero": {
     "flip": "no",
@@ -542,11 +431,10 @@
    },
    "footer": {
     "orn": "none",
-    "align": "start",
-    "plane": "flat"
+    "plane": "layered"
    },
    "motion": {
-    "reveal": "fade",
+    "reveal": "rise",
     "pace": "even"
    }
   },
@@ -555,22 +443,22 @@
     "variant": "columns",
     "params": {
      "flip": "no",
-     "ratio": "tall",
-     "orn": "grid",
-     "plane": "layered"
-    }
-   },
-   "about": {
-    "variant": "panel",
-    "params": {
-     "flip": "no",
-     "ratio": "wide",
-     "orn": "line",
+     "ratio": "auto",
+     "orn": "none",
      "plane": "flat"
     }
    },
+   "about": {
+    "variant": "quote",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "align": "start"
+    }
+   },
    "services": {
-    "variant": "bento",
+    "variant": "cards",
     "params": {
      "orn": "none",
      "align": "start",
@@ -578,12 +466,9 @@
     }
    },
    "highlights": {
-    "variant": "photo",
+    "variant": "icons",
     "params": {
-     "flip": "no",
-     "ratio": "auto",
-     "orn": "none",
-     "plane": "flat"
+     "orn": "none"
     }
    },
    "projects": {
@@ -598,22 +483,19 @@
    "stats": null,
    "process": null,
    "reviews": {
-    "variant": "split",
+    "variant": "carousel",
     "params": {
-     "flip": "no",
-     "ratio": "auto",
      "orn": "none",
      "plane": "flat"
     }
    },
    "logos": null,
    "cta": {
-    "variant": "card",
+    "variant": "columns",
     "params": {
-     "flip": "no",
      "orn": "none",
-     "align": "center",
-     "plane": "flat"
+     "align": "start",
+     "plane": "layered"
     }
    },
    "pageHero": {
@@ -625,67 +507,66 @@
     }
    },
    "footer": {
-    "variant": "panel",
+    "variant": "centered",
     "params": {
      "orn": "none",
-     "align": "start",
-     "plane": "flat"
+     "plane": "layered"
     }
    },
    "motion": {
-    "variant": "editorial",
+    "variant": "cinematic",
     "params": {
-     "reveal": "fade",
+     "reveal": "rise",
      "pace": "even"
     }
    }
   },
-  "note": "The architectural rect shape and editorial motion reflect the firm's focus on structural integrity and professional excellence, while the warm terracotta accent and solid cards convey the honesty and quality of their turnkey projects. (chosen by qwen/qwen3.8-27b; brand colours #d86030, #c06048, #f04818, #007bff, #ff4d06)"
+  "note": "The design uses warm, premium tones, soft rounded forms and glassy cards to showcase ISHERA GROUPS’ elegant interiors while staying true to their brand colours and modern Rubik typography. (chosen by openai/gpt-oss-120b; brand colours #d86030, #c06048, #f04818, #007bff, #ff4d06)"
  },
  "contrast": [
   {
    "pair": "ink on bg",
-   "ratio": 15.96
+   "ratio": 15.86
   },
   {
    "pair": "muted on bg",
-   "ratio": 7.9
+   "ratio": 7.77
   },
   {
    "pair": "muted on surface",
-   "ratio": 7.23
+   "ratio": 7.13
   },
   {
    "pair": "accentText on bg",
-   "ratio": 5.7
+   "ratio": 5.73
   },
   {
    "pair": "accentText on surface",
-   "ratio": 5.21
+   "ratio": 5.26
   },
   {
    "pair": "accentInk on accent",
-   "ratio": 4.98
+   "ratio": 4.63
   },
   {
    "pair": "paperInk on paper",
-   "ratio": 15.78
+   "ratio": 15.64
   },
   {
    "pair": "paperMuted on paper",
-   "ratio": 5.32
+   "ratio": 5.35
   },
   {
    "pair": "paperAccent on paper",
-   "ratio": 5.39
+   "ratio": 5.29
   },
   {
    "pair": "paperMuted on paperSurface",
-   "ratio": 4.65
+   "ratio": 4.66
   },
   {
    "pair": "paperAccent on paperSurface",
-   "ratio": 4.7
+   "ratio": 4.61
   }
  ]
 }
