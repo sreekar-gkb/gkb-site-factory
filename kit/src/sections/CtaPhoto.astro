@@ -3,9 +3,9 @@
 // ratio sets the band shape (tall and square narrow it so it stays on screen); text is left-aligned, align=center centres it.
 import Img from '../components/Img.astro';
 import { site, tel, phone, email, links } from '../lib/site';
-import { photoPool, P } from '../lib/recipe';
+import { ctaPhoto, P } from '../lib/recipe';
 const heading = site.hero.ctas[1] ?? site.hero.ctas[0] ?? 'Get in touch';
-const photo = photoPool([site.hero.image]).at(-1) ?? site.hero.image;
+const photo = ctaPhoto();
 ---
 <section class="cp t-dark" {...P('cta')}>
   <div class="cp__frame p-ratio">

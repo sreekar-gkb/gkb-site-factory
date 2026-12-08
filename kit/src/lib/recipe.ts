@@ -28,6 +28,18 @@ export function photoPool(skip: string[] = []) {
   return [...out.filter(id => (w.get(id) ?? 0) >= 700), ...out.filter(id => (w.get(id) ?? 0) < 700)];
 }
 
+/**
+ * The call-to-action band's photo: it is shown full width (up to 1440 px), so it takes the last photo of the pool that
+ * is wide enough for that (the earlier ones go to the highlights, stats and hero side photos), else the widest photo
+ * the site has, the hero included. SN Space (run 53, 8 Dec 2026): the pool's last photo, 540 px, was blown up to 1440.
+ */
+export function ctaPhoto(): string {
+  const w = new Map(site.images.map(i => [i.id, i.w || 0]));
+  const pool = photoPool([site.hero.image]);
+  return pool.filter(id => (w.get(id) ?? 0) >= 1100).at(-1)
+    ?? [...pool, site.hero.image].sort((a, b) => (w.get(b) ?? 0) - (w.get(a) ?? 0))[0] ?? site.hero.image;
+}
+
 /** How much content a slot has, the measure catalog.json "min" is compared with. */
 export function count(slot: string, kind = 'either'): number {
   const c = site.clients;

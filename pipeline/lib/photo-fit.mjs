@@ -115,6 +115,10 @@ export function swapStretched(site, spec, details) {
       // Photos already on that page: the home page's own sections; for other pages (not known here) every photo used.
       const used = page === '/' ? usedIds({ images: site.images, hero: site.hero, intro: site.intro, featured: site.featured, services: site.services, highlights: site.highlights, clients: site.clients }) : usedIds(site);
       if (!cur || cur.w >= need) continue;
+      // The call-to-action band already takes the widest suitable photo the site has (ctaPhoto, kit/src/lib/recipe.ts):
+      // renaming photos cannot make it sharper, so nothing changes here and the caller moves it to a smaller layout.
+      // SN Space (run 53): three rounds swapped one 540 px CTA photo for another.
+      if (slot === 'cta') continue;
       // 1. Projects (and the about photos): a sharper photo already in the same list trades places with it.
       const list = slot === 'projects' ? site.featured?.images : slot === 'about' ? site.aboutPage?.images : null;
       if (list?.includes(id)) {

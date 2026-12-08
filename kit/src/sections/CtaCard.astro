@@ -5,9 +5,9 @@ import Img from '../components/Img.astro';
 import Icon from '../components/Icon.astro';
 import Orn from '../components/Orn.astro';
 import { site, tel, phone, email, links } from '../lib/site';
-import { photoPool, P } from '../lib/recipe';
+import { ctaPhoto, P } from '../lib/recipe';
 const heading = site.hero.ctas[1] ?? site.hero.ctas[0] ?? 'Get in touch';
-const photo = photoPool([site.hero.image]).at(-1) ?? site.hero.image;
+const photo = ctaPhoto();
 const b = site.business;
 ---
 <section class="cc t-base" {...P('cta')}>
