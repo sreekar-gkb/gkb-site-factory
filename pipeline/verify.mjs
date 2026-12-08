@@ -59,6 +59,9 @@ await new Promise(r => server.listen(0, r));
 const REMOTE = (process.env.VERIFY_URL || '').replace(/\/+$/, '');
 const BASE = REMOTE || `http://127.0.0.1:${server.address().port}`;
 if (REMOTE) console.log(`Checking the deployed copy at ${REMOTE}`);
+// VERIFY_SKIP_TIMED=1 (pipeline/regress.mjs): leave out the timed checks (LCP, smooth scrolling, Lighthouse). They measure
+// the machine as much as the site, and the regression suite looks for code that breaks a site, not for a slow runner.
+const TIMED = !REMOTE && process.env.VERIFY_SKIP_TIMED !== '1';
 
 // ---------- checks ----------
 const results = [];
@@ -419,7 +422,7 @@ if (!(lcp > 0 && lcp < 2500)) {
   await perfPage.goto(BASE + '/?again', { waitUntil: 'load' }); await perfPage.waitForTimeout(3000);
   const again = await readLcp(); if (again > 0 && (lcp === 0 || again < lcp)) lcp = again;
 }
-if (!REMOTE) add('home: LCP under 2.5 s on a throttled phone', lcp > 0 && lcp < 2500, `LCP ${(lcp / 1000).toFixed(2)} s, ${(bytes / 1024).toFixed(0)} KB loaded before scrolling (${(js / 1024).toFixed(0)} KB JS)`);
+if (TIMED) add('home: LCP under 2.5 s on a throttled phone', lcp > 0 && lcp < 2500, `LCP ${(lcp / 1000).toFixed(2)} s, ${(bytes / 1024).toFixed(0)} KB loaded before scrolling (${(js / 1024).toFixed(0)} KB JS)`);
 
 const llms = await (await fetch(BASE + '/llms.txt')).text().catch(() => '');
 add('llms.txt describes the business', llms.includes(site.business.name) && llms.includes('unofficial redesign concept'), `${llms.length} chars`);
@@ -432,7 +435,7 @@ const chromePath = chromium.executablePath();
 await browser.close();
 
 // Smoothness (after the main browser has closed, so nothing else is animating): scroll the home page with the mouse wheel on desktop and time every frame.
-if (!REMOTE) {
+if (TIMED) {
   // Own browser with default (GPU-style) compositing: the main one runs software WebGL (swiftshader) for the 3D
   // check, which makes every composited frame slow and would make this measurement meaningless.
   const sb = await chromium.launch({ headless: true, channel: process.env.PW_CHANNEL || undefined, args: NO_GPU });
@@ -451,7 +454,7 @@ if (!REMOTE) {
 // Lighthouse (mobile, same tool and settings as the audit of their current site), so the email can compare
 // like with like. SEO is not scored: concept sites are noindex on purpose.
 let lighthouse = null;
-if (!REMOTE) try {
+if (TIMED) try {
   // Async on purpose: the local server runs in this process and must keep answering while Lighthouse loads pages.
   const { execFile } = await import('node:child_process');
   const run = (...a) => new Promise((ok, bad) => execFile(...a, (e, so, se) => e ? bad(new Error(`${e.message}

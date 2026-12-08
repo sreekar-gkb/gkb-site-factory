@@ -1,0 +1,75 @@
+name: Regression check (every live site)
+# Every live kit site is rebuilt from its kept harvest, reviewed map and design with the current code, then checked
+# (pipeline/regress.mjs): it builds, passes every verify check except the timed ones, keeps its design and still looks
+# like its live version. One job per site, in parallel. No model calls, nothing deployed, nothing recorded.
+# Runs on every push or pull request that changes the kit or pipeline code, so a change that breaks a site fails here
+# instead of in the next daily run. The daily run's own commits (sites/, data/, registry/) do not start it.
+on:
+  push:
+    branches: [main]
+    paths: ['kit/**', 'pipeline/**', 'build/**', 'package.json', 'package-lock.json', '.github/workflows/regress.yml']
+  pull_request:
+    paths: ['kit/**', 'pipeline/**', 'build/**', 'package.json', 'package-lock.json', '.github/workflows/regress.yml']
+  workflow_dispatch:
+    inputs:
+      project:
+        description: 'One project (e.g. nestova-interiors-concept), or "all"'
+        default: all
+permissions:
+  contents: read
+# A newer push makes an older check of the same branch pointless.
+concurrency:
+  group: regress-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs:
+      projects: ${{ steps.list.outputs.projects }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: registry/kit-sites.json
+          sparse-checkout-cone-mode: false
+      - id: list
+        env:
+          ONE: ${{ inputs.project }}
+        run: |
+          P=$(node -e "const r=require('./registry/kit-sites.json').filter(s=>s.layout&&s.url).map(s=>s.project);const one=process.env.ONE;console.log(JSON.stringify(one&&one!=='all'?r.filter(p=>p===one):r))")
+          echo "Sites: $P"; echo "projects=$P" >> "$GITHUB_OUTPUT"
+  site:
+    needs: list
+    if: needs.list.outputs.projects != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 75   # the largest site (40 pages) takes about 30 minutes to check
+    strategy:
+      fail-fast: false
+      matrix:
+        project: ${{ fromJSON(needs.list.outputs.projects) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            kit/package-lock.json
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Rebuild and check ${{ matrix.project }}
+        env:
+          GH_TOKEN: ${{ github.token }}   # downloads the kept harvest from the "harvests" release
+        run: node pipeline/regress.mjs ${{ matrix.project }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: regress-${{ matrix.project }}
+          path: |
+            out/regress/
+            out/build/verify.json
+            out/build/looks-self.json
+            out/build/build-error.log
+            out/build/shots/
+          retention-days: 14
+          if-no-files-found: ignore

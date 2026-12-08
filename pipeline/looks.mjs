@@ -9,6 +9,8 @@
 // Usage: node pipeline/looks.mjs check        writes out/build/looks.json; exit 1 when too alike
 //        node pipeline/looks.mjs save         stores this site's thumbnails in registry/looks/ (after it goes live)
 //        node pipeline/looks.mjs matrix       prints every pair of stored sites (for calibrating the limits)
+//        node pipeline/looks.mjs self         this build against its OWN stored look (pipeline/regress.mjs: a rebuild of a
+//                                             live site must still look like it); writes out/build/looks-self.json, exit 1 when not
 import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
@@ -18,6 +20,8 @@ const LOOKS = process.env.KIT_LOOKS || 'registry/looks'; // KIT_LOOKS: another f
 // colour 0.64-0.82 against each other; one business's content in another site's exact design scored 0.94 / 0.97.
 // (Identical design choices are already stopped at the design step: spec-ai requires 9 of 17 to differ.)
 const LIMIT = { structure: 0.85, colour: 0.90 };
+// A rebuild against its own stored look (mode self): both must stay at or above these, on desktop and phone.
+const SELF_LIMIT = { structure: 0.90, colour: 0.90 };
 const VIEWS = { desktop: { shot: 'home-1440-plain.png', w: 1440, h: 2700, tw: 240 }, phone: { shot: 'home-390-plain.png', w: 390, h: 2400, tw: 120 } };
 
 /** Top of a full-page screenshot (the first three screens), as a small JPEG thumbnail. */
@@ -85,4 +89,19 @@ if (mode === 'save') {
   console.log(out.passed ? `Looks different from all ${rows.length} earlier sites (closest: ${out.closest[0] ? `${out.closest[0].site} ${JSON.stringify(out.closest[0].desktop)}` : 'none'})`
     : `TOO ALIKE: ${alike.map(r => `${r.site} ${JSON.stringify(r.desktop)}`).join('; ')}`);
   process.exit(out.passed ? 0 : 1);
-} else { console.error('Usage: node pipeline/looks.mjs check | save | matrix'); process.exit(2); }
+} else if (mode === 'self') {
+  // A rebuild of a live site against the look saved when it went live (photo-free shots, so new photos do not count).
+  // Below these on desktop or phone = the design changed. Calibrated 8 Dec 2026 (see SELF_LIMIT below).
+  const T = JSON.parse(fs.readFileSync('out/build/target.json', 'utf8')), out = { project: T.project, limit: SELF_LIMIT };
+  if (!fs.existsSync(path.join(LOOKS, `${T.project}-desktop.jpg`))) { out.passed = true; out.note = 'no stored look for this site'; }
+  else {
+    for (const [k, v] of Object.entries(VIEWS)) {
+      const ref = path.join(LOOKS, `${T.project}-${k}.jpg`); if (!fs.existsSync(ref)) continue;
+      out[k] = compare(await features(await thumb(path.join('out/build/shots', v.shot), v)), await features(fs.readFileSync(ref)));
+    }
+    out.passed = ['desktop', 'phone'].every(k => !out[k] || (out[k].structure >= SELF_LIMIT.structure && out[k].colour >= SELF_LIMIT.colour));
+  }
+  fs.writeFileSync('out/build/looks-self.json', JSON.stringify(out, null, 1));
+  console.log(`${out.passed ? 'Looks like its live version' : 'LOOKS DIFFERENT from its live version'}: ${JSON.stringify({ desktop: out.desktop, phone: out.phone })}`);
+  process.exit(out.passed ? 0 : 1);
+} else { console.error('Usage: node pipeline/looks.mjs check | save | matrix | self'); process.exit(2); }
