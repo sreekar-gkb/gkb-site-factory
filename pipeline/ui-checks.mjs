@@ -324,7 +324,9 @@ export async function uiChecks({ browser, BASE, paths, site, add, watch }) {
           if (!bx) continue; // a rail tile scrolled out of its rail
           await pg.mouse.click(bx.x + bx.width / 2, bx.y + bx.height / 2);
           // The open slide and its preloaded neighbours: the clicked photo must be among the loaded full photos.
-          const got = await pg.waitForFunction(() => { const im = [...document.querySelectorAll('.pswp--open .pswp__img:not(.pswp__img--placeholder)')].filter(i => i.complete && i.naturalWidth > 200); return im.length ? im.map(i => i.currentSrc || i.src).join(' ') : false; }, null, { timeout: 6000 }).then(h => h.jsonValue()).catch(() => '');
+          // The first photo also loads PhotoSwipe itself (the kit imports it on the first click): on a busy runner checking
+          // pages in parallel that took over 6 s (Nestova, regression runs 1 and 3, 8 Dec 2026), so it gets 15 s; the rest 6 s.
+          const got = await pg.waitForFunction(() => { const im = [...document.querySelectorAll('.pswp--open .pswp__img:not(.pswp__img--placeholder)')].filter(i => i.complete && i.naturalWidth > 200); return im.length ? im.map(i => i.currentSrc || i.src).join(' ') : false; }, null, { timeout: k === 0 ? 15000 : 6000 }).then(h => h.jsonValue()).catch(() => '');
           if (!got) fails.push(`${p}: photo ${k + 1} (${want}) does not open in the lightbox`);
           else if (want && !String(got).includes(want)) fails.push(`${p}: photo ${k + 1} opens another photo (${want} -> ${String(got).split(' ')[0].split('/').pop()})`);
           await pg.keyboard.press('Escape');
