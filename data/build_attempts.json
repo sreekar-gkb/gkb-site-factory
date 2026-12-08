@@ -101,10 +101,23 @@
   "note": "reset 2026-12-08: failures were pipeline bugs (content map, menu, photos, gallery refs), fixed"
  },
  "118-inspace-projects": {
-  "failed": 0,
+  "failed": 2,
   "passed": 0,
   "last": "2026-12-08",
   "lastOutcome": "Build the site failed (exit 1)",
-  "note": "reset 2026-12-08: failures were pipeline bugs (content map, menu, photos, gallery refs), fixed"
+  "unreachable": "Timeout 20000ms exceeded.",
+  "at": "2026-12-08T16:48:48.496Z"
+ },
+ "246-elaan-interiors": {
+  "failed": 1,
+  "passed": 0,
+  "last": "2026-12-08",
+  "lastOutcome": "verification failed"
+ },
+ "11-pristine-interno": {
+  "failed": 1,
+  "passed": 0,
+  "last": "2026-12-08",
+  "lastOutcome": "still looks like nestova-interiors-concept"
  }
 }

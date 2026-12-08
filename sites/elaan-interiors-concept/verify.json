@@ -1,0 +1,150 @@
+{
+ "passed": false,
+ "at": "2026-12-08T17:54:34.183Z",
+ "lighthouse": {
+  "perf": 95,
+  "a11y": 100,
+  "bp": 100,
+  "lcp_s": 2.7,
+  "cls": 0,
+  "tbt_ms": 17,
+  "weight_kb": 286,
+  "runs": [
+   95,
+   95,
+   95
+  ]
+ },
+ "results": [
+  {
+   "check": "all 40 pages load",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "noindex, GKB strip, watermark and credit band on every page",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "all 20 photos appear and load",
+   "pass": true,
+   "details": "missing 0 ; broken 0 "
+  },
+  {
+   "check": "all 1018 text blocks and contact facts present",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "every page of their site has a page here (40 pages)",
+   "pass": true,
+   "details": "/, /about-us, /best-premium-interior-designers-in-hyderabad, /luxury-interior-designers-in-hyderabad, /job-openings, /blogs, /contact-us, /2019/03/04/maintaining-furniture-ensure-long-life, /2022/03/28/extend-your-personality-your-interiors, /2019/03/11/how-luxurious-home-decor-defining-new-age-homes-2022, /2022/04/22/summer-decor-trends-make-your-house-look-cool, /2022/04/28/reasons-why-interior-design-important-your-home, /2022/04/28/how-make-your-living-space-better, /2022/05/09/how-to-use-hollow-elements-in-home-architecture, /2022/05/20/high-end-decorating-luxury-home, /2022/06/30/commercial-interior-designers-in-hyderabad, /2022/06/30/residential-interior-designers-in-hyderabad, /2022/06/30/office-interior-designers-in-hyderabad, /2022/08/25/here-are-the-six-best-wall-paper-trends, /2022/08/25/here-are-the-details-of-the-interior-designing-trends-over-the-decades, /2022/08/25/guide-to-use-textures-in-interior-designing, /2022/08/25/the-ultimate-guide-to-luxury-interior-lighting, /2022/10/07/top-modern-luxury-villa-design-ideas-that-will-transform-your-interiors, /2023/05/03/ideas-for-minimalist-interior-design-the-traditional-method-of-decorating-a-small-space, /2023/05/03/creating-interiors-for-hyderabad-villas, /2023/05/03/how-interior-designers-can-customize-your-homes-interior-to-make-a-big-impact, /2023/11/14/premium-interior-designing-company-in-hyderabad, /2023/11/14/luxury-interior-designing-company-in-hyderabad, /2023/11/23/reasons-why-interior-design-is-important-for-you-home, /2023/11/23/how-interior-design-encourages-family-wellness, /2023/12/27/everything-you-need-to-know-living-room-interior-designing-trends-in-2024, /2023/12/27/5-key-elements-to-know-about-commercial-interior-desgin, /2022/04/20/the-allure-of-hublot-sang-bleu-replica-watches, /2016/07/15/transform-your-space-the-art-of-interior-design-in-hyderabad-with-elaan-interiors, /2016/07/15/transforming-spaces-the-art-of-interior-design-in-hyderabad-with-elaan-interiors, /2016/07/15/elevating-home-decor-in-hyderabad-a-dive-into-premium-interior-design-with-elaan-interiors, /2016/07/15/transforming-spaces-the-excellence-of-interior-design-in-hyderabad-with-elaan-interiors, /2016/07/15/exploring-the-world-of-premium-interior-design-in-hyderabad-with-elaan-interiors, /2016/07/15/transform-your-home-with-premium-interior-design-in-hyderabad-a-glimpse-into-elaan-interiors, /2016/07/15/transform-your-space-the-elegance-of-premium-interior-design-in-hyderabad-with-elaan-interiors"
+  },
+  {
+   "check": "no broken internal links",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "no sideways scrolling at 360-1920 px",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "3D moment loads and responds",
+   "pass": true,
+   "details": "CSS depth layer follows the pointer"
+  },
+  {
+   "check": "every section appears when scrolled to",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "accessibility: no serious/critical axe issues",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "demo chat assistant opens and answers from site facts",
+   "pass": true,
+   "details": "ok"
+  },
+  {
+   "check": "page transition (nav click) works",
+   "pass": true,
+   "details": "ok (/about-us)"
+  },
+  {
+   "check": "navigation reads well (one row, no overlaps, no repeats, real labels)",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "home: LCP under 2.5 s on a throttled phone",
+   "pass": true,
+   "details": "LCP 0.86 s, 226 KB loaded before scrolling (46 KB JS)"
+  },
+  {
+   "check": "llms.txt describes the business",
+   "pass": true,
+   "details": "1097 chars"
+  },
+  {
+   "check": "every photo, frame and section has its content (phone and desktop, every page)",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "photos shown well: not stretched, not cropped away, not repeated, no overlapping sections",
+   "pass": false,
+   "details": "phone /2022/08/25/here-are-the-details-of-the-interior-designing-trends-over-the-decades: stretched or blurry: pageHero: m052.webp 200px shown 355px wide | phone /2022/08/25/here-are-the-six-best-wall-paper-trends: stretched or blurry: pageHero: m052.webp 200px shown 355px wide | phone /2022/08/25/the-ultimate-guide-to-luxury-interior-lighting: stretched or blurry: pageHero: m052.webp 200px shown 355px wide | phone /2022/10/07/top-modern-luxury-villa-design-ideas-that-will-transform-your-interiors: stretched or blurry: pageHero: m052.webp 200px shown 355px wide | phone /2023/05/03/creating-interiors-for-hyderabad-villas: stretched or blurry: pageHero: m052.webp 200px shown 355px wide | phone /2023/05/03/how-interior-designers-can-customize-your-homes-interior-to-make-a-big-impact: stretched or blurry: pageHero: m052.webp 200px shown 355px wide | phone /2023/05/03/ideas-for-minimalist-interior-design-the-traditional-method-of-decorating-a-small-space: stretched or blurry: pageHero: m052.webp 200px shown 355px wide | phone /2023/11/14/luxury-interior-designing-company-in-hyderabad: stretched or blurry: pageHero: m052.webp 200px shown 355px wide"
+  },
+  {
+   "check": "contact map pins the business (phone and desktop)",
+   "pass": true,
+   "details": "https://maps.google.com/maps?q=17.442543,78.387154&z=16&output=embed"
+  },
+  {
+   "check": "phone: call bar, watermark and chat never cover each other or the footer",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "components work (lightbox, cards and links, forms)",
+   "pass": false,
+   "details": "/: photo 1 (m052) does not open in the lightbox | /2016/07/15/elevating-home-decor-in-hyderabad-a-dive-into-premium-interior-design-with-elaan-interiors: photo 1 (m052) does not open in the lightbox | /2016/07/15/exploring-the-world-of-premium-interior-design-in-hyderabad-with-elaan-interiors: photo 1 (m052) does not open in the lightbox | /2016/07/15/transform-your-home-with-premium-interior-design-in-hyderabad-a-glimpse-into-elaan-interiors: photo 1 (m052) does not open in the lightbox | /2016/07/15/transform-your-space-the-art-of-interior-design-in-hyderabad-with-elaan-interiors: photo 1 (m052) does not open in the lightbox | /2016/07/15/transform-your-space-the-elegance-of-premium-interior-design-in-hyderabad-with-elaan-interiors: photo 1 (m052) does not open in the lightbox | /2016/07/15/transforming-spaces-the-art-of-interior-design-in-hyderabad-with-elaan-interiors: photo 1 (m052) does not open in the lightbox | /2016/07/15/transforming-spaces-the-excellence-of-interior-design-in-hyderabad-with-elaan-interiors: photo 1 (m052) does not open in the lightbox"
+  },
+  {
+   "check": "every call, email and WhatsApp link is theirs",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "page titles and the 404 page",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "every page on a phone: no layout shift, right-sized photos, light first load",
+   "pass": true,
+   "details": "heaviest: /contact-us 805 KB"
+  },
+  {
+   "check": "no console or network errors",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "smooth scrolling (home page, mouse wheel)",
+   "pass": true,
+   "details": "319 frames, 95th percentile 16.7 ms, 0 over 50 ms"
+  },
+  {
+   "check": "Lighthouse mobile: performance 80+, accessibility 90+",
+   "pass": true,
+   "details": "{\"perf\":95,\"a11y\":100,\"bp\":100,\"lcp_s\":2.7,\"cls\":0,\"tbt_ms\":17,\"weight_kb\":286,\"runs\":[95,95,95]}"
+  }
+ ]
+}

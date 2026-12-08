@@ -1,0 +1,542 @@
+{
+ "brandTheme": {
+  "fonts": "Montserrat + Poppins (theirs: {\"heading\":\"Montserrat, sans-serif\",\"body\":\"Poppins\"})",
+  "mode": "dark",
+  "ground": "neutral",
+  "measured": {
+   "mode": "dark",
+   "light": 0,
+   "main": "#000000",
+   "dark": "#000000"
+  }
+ },
+ "brandColours": [
+  "#184830",
+  "#486030",
+  "#c0a860",
+  "#e7ac2c"
+ ],
+ "round1": {
+  "choice": {
+   "accent": "#c0a860",
+   "ground": "neutral",
+   "fontPair": "own-montserrat-poppins",
+   "motion": "cinematic",
+   "radius": "sharp",
+   "mode": "dark",
+   "rhythm": "ground-first",
+   "shape": "rect",
+   "cards": "outline",
+   "buttons": "square",
+   "heads": "caps",
+   "eyebrow": "none",
+   "texture": "grain",
+   "recipe": {
+    "hero": "panorama",
+    "about": "stack",
+    "services": "bento",
+    "highlights": "tiles",
+    "projects": "grid",
+    "stats": "inline",
+    "process": "zigzag",
+    "reviews": "carousel",
+    "logos": "marquee",
+    "cta": "photo",
+    "pageHero": "framed",
+    "footer": "wordmark"
+   },
+   "params": {
+    "hero": {
+     "flip": "no",
+     "ratio": "wide",
+     "orn": "line",
+     "align": "center"
+    },
+    "about": {
+     "flip": "no",
+     "orn": "grid",
+     "plane": "layered"
+    },
+    "services": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    },
+    "highlights": {
+     "orn": "line",
+     "align": "start",
+     "plane": "flat"
+    },
+    "projects": {
+     "ratio": "auto",
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    },
+    "stats": {
+     "flip": "no",
+     "orn": "none"
+    },
+    "process": {
+     "flip": "no",
+     "orn": "line",
+     "plane": "flat"
+    },
+    "reviews": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "flat"
+    },
+    "logos": {
+     "flip": "no",
+     "orn": "none"
+    },
+    "cta": {
+     "ratio": "wide",
+     "align": "center"
+    },
+    "pageHero": {
+     "flip": "no",
+     "orn": "line",
+     "plane": "layered"
+    },
+    "footer": {
+     "orn": "line",
+     "align": "start"
+    },
+    "motion": {
+     "reveal": "rise",
+     "pace": "even"
+    }
+   },
+   "why": "The dark green ground and gold accents mirror the brand's 25-year legacy of uncompromising elegance, while the architectural rect shapes and cinematic motion convey precision and high-end luxury.",
+   "model": "qwen/qwen3.8-27b"
+  },
+  "problems": []
+ },
+ "layouts": {
+  "hero": {
+   "variant": "panorama",
+   "params": {
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "line",
+    "align": "center"
+   },
+   "why": "model"
+  },
+  "about": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "orn": "grid",
+    "plane": "layered"
+   },
+   "why": "statement is used by green-oak-interio-concept"
+  },
+  "services": {
+   "variant": "bento",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "highlights": {
+   "variant": "tiles",
+   "params": {
+    "orn": "line",
+    "align": "start",
+    "plane": "flat"
+   },
+   "why": "ribbon is used by rainbow-home-renovation-concept"
+  },
+  "projects": {
+   "variant": "grid",
+   "shown": false
+  },
+  "stats": {
+   "variant": "inline",
+   "shown": false
+  },
+  "process": {
+   "variant": "zigzag",
+   "shown": false
+  },
+  "reviews": {
+   "variant": "carousel",
+   "shown": false
+  },
+  "logos": {
+   "variant": "marquee",
+   "shown": false
+  },
+  "cta": {
+   "variant": "photo",
+   "params": {
+    "ratio": "wide",
+    "align": "center"
+   },
+   "why": "model"
+  },
+  "pageHero": {
+   "variant": "framed",
+   "params": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "footer": {
+   "variant": "wordmark",
+   "params": {
+    "orn": "line",
+    "align": "start"
+   },
+   "why": "model"
+  },
+  "motion": {
+   "variant": "cinematic",
+   "params": {
+    "reveal": "rise",
+    "pace": "even"
+   },
+   "why": "model"
+  }
+ },
+ "capacity": {
+  "hero": {
+   "variants": 9,
+   "unusedVariants": 0,
+   "layouts": 324,
+   "usedLayouts": 10,
+   "unusedLayouts": 314
+  },
+  "about": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 312,
+   "usedLayouts": 8,
+   "unusedLayouts": 304
+  },
+  "services": {
+   "variants": 8,
+   "unusedVariants": 3,
+   "layouts": 352,
+   "usedLayouts": 10,
+   "unusedLayouts": 342
+  },
+  "highlights": {
+   "variants": 7,
+   "unusedVariants": 1,
+   "layouts": 156,
+   "usedLayouts": 7,
+   "unusedLayouts": 149
+  },
+  "projects": {
+   "variants": 8,
+   "unusedVariants": 3,
+   "layouts": 352,
+   "usedLayouts": 6,
+   "unusedLayouts": 346
+  },
+  "stats": {
+   "variants": 6,
+   "unusedVariants": 3,
+   "layouts": 114,
+   "usedLayouts": 5,
+   "unusedLayouts": 109
+  },
+  "process": {
+   "variants": 6,
+   "unusedVariants": 3,
+   "layouts": 88,
+   "usedLayouts": 3,
+   "unusedLayouts": 85
+  },
+  "reviews": {
+   "variants": 6,
+   "unusedVariants": 2,
+   "layouts": 128,
+   "usedLayouts": 4,
+   "unusedLayouts": 124
+  },
+  "logos": {
+   "variants": 6,
+   "unusedVariants": 4,
+   "layouts": 64,
+   "usedLayouts": 2,
+   "unusedLayouts": 62
+  },
+  "cta": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 88,
+   "usedLayouts": 10,
+   "unusedLayouts": 78
+  },
+  "pageHero": {
+   "variants": 7,
+   "unusedVariants": 1,
+   "layouts": 154,
+   "usedLayouts": 9,
+   "unusedLayouts": 145
+  },
+  "footer": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 56,
+   "usedLayouts": 9,
+   "unusedLayouts": 47
+  },
+  "motion": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 48,
+   "usedLayouts": 10,
+   "unusedLayouts": 38
+  }
+ },
+ "spec": {
+  "palette": {
+   "bg": "#141312",
+   "surface": "#1e1c1a",
+   "raised": "#292624",
+   "ink": "#f2ede9",
+   "muted": "#afa8a1",
+   "accent": "#c0a860",
+   "accentInk": "#141312",
+   "accentText": "#c0a860",
+   "paper": "#f8f6f0",
+   "paperInk": "#1c1917",
+   "paperMuted": "#6a635e",
+   "paperAccent": "#77652f"
+  },
+  "fonts": {
+   "display": "Montserrat",
+   "body": "Poppins",
+   "css": "https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Poppins:wght@400;600&display=swap",
+   "weight": 600
+  },
+  "motion": "cinematic",
+  "radius": "sharp",
+  "home": "practice",
+  "pageImages": {
+   "about": "m011",
+   "products": "m012",
+   "services": "m014",
+   "process": "m015",
+   "careers": "m016",
+   "gallery": "m018",
+   "clients": "m041",
+   "team": "m042",
+   "news": "m007",
+   "blog": "m008",
+   "contact": "m009"
+  },
+  "fontPair": "own-montserrat-poppins",
+  "ground": "neutral",
+  "brandAccent": "#c0a860",
+  "mode": "dark",
+  "rhythm": "ground-first",
+  "shape": "rect",
+  "cards": "outline",
+  "buttons": "square",
+  "heads": "caps",
+  "eyebrow": "none",
+  "texture": "grain",
+  "recipe": {
+   "hero": "panorama",
+   "about": "stack",
+   "services": "bento",
+   "highlights": "tiles",
+   "projects": "grid",
+   "stats": "inline",
+   "process": "zigzag",
+   "reviews": "carousel",
+   "logos": "marquee",
+   "cta": "photo",
+   "pageHero": "framed",
+   "footer": "wordmark"
+  },
+  "params": {
+   "hero": {
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "line",
+    "align": "center"
+   },
+   "about": {
+    "flip": "no",
+    "orn": "grid",
+    "plane": "layered"
+   },
+   "services": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "highlights": {
+    "orn": "line",
+    "align": "start",
+    "plane": "flat"
+   },
+   "projects": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "stats": {
+    "orn": "none",
+    "align": "start"
+   },
+   "process": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "flat"
+   },
+   "reviews": {
+    "orn": "none",
+    "plane": "flat"
+   },
+   "logos": {
+    "orn": "none"
+   },
+   "cta": {
+    "ratio": "wide",
+    "align": "center"
+   },
+   "pageHero": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "layered"
+   },
+   "footer": {
+    "orn": "line",
+    "align": "start"
+   },
+   "motion": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "panorama",
+    "params": {
+     "flip": "no",
+     "ratio": "wide",
+     "orn": "line",
+     "align": "center"
+    }
+   },
+   "about": {
+    "variant": "stack",
+    "params": {
+     "flip": "no",
+     "orn": "grid",
+     "plane": "layered"
+    }
+   },
+   "services": {
+    "variant": "bento",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "highlights": {
+    "variant": "tiles",
+    "params": {
+     "orn": "line",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "projects": null,
+   "stats": null,
+   "process": null,
+   "reviews": null,
+   "logos": null,
+   "cta": {
+    "variant": "photo",
+    "params": {
+     "ratio": "wide",
+     "align": "center"
+    }
+   },
+   "pageHero": {
+    "variant": "framed",
+    "params": {
+     "flip": "no",
+     "orn": "line",
+     "plane": "layered"
+    }
+   },
+   "footer": {
+    "variant": "wordmark",
+    "params": {
+     "orn": "line",
+     "align": "start"
+    }
+   },
+   "motion": {
+    "variant": "cinematic",
+    "params": {
+     "reveal": "rise",
+     "pace": "even"
+    }
+   }
+  },
+  "note": "The dark green ground and gold accents mirror the brand's 25-year legacy of uncompromising elegance, while the architectural rect shapes and cinematic motion convey precision and high-end luxury. (chosen by qwen/qwen3.8-27b; brand colours #184830, #486030, #c0a860, #e7ac2c)"
+ },
+ "contrast": [
+  {
+   "pair": "ink on bg",
+   "ratio": 15.96
+  },
+  {
+   "pair": "muted on bg",
+   "ratio": 7.9
+  },
+  {
+   "pair": "muted on surface",
+   "ratio": 7.23
+  },
+  {
+   "pair": "accentText on bg",
+   "ratio": 7.96
+  },
+  {
+   "pair": "accentText on surface",
+   "ratio": 7.29
+  },
+  {
+   "pair": "accentInk on accent",
+   "ratio": 7.96
+  },
+  {
+   "pair": "paperInk on paper",
+   "ratio": 16.18
+  },
+  {
+   "pair": "paperMuted on paper",
+   "ratio": 5.46
+  },
+  {
+   "pair": "paperAccent on paper",
+   "ratio": 5.27
+  },
+  {
+   "pair": "paperMuted on paperSurface",
+   "ratio": 4.77
+  },
+  {
+   "pair": "paperAccent on paperSurface",
+   "ratio": 4.61
+  }
+ ]
+}

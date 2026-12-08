@@ -1,0 +1,194 @@
+{
+ "palette": {
+  "bg": "#141312",
+  "surface": "#1e1c1a",
+  "raised": "#292624",
+  "ink": "#f2ede9",
+  "muted": "#afa8a1",
+  "accent": "#c0a860",
+  "accentInk": "#141312",
+  "accentText": "#c0a860",
+  "paper": "#f8f6f0",
+  "paperInk": "#1c1917",
+  "paperMuted": "#6a635e",
+  "paperAccent": "#77652f"
+ },
+ "fonts": {
+  "display": "Montserrat",
+  "body": "Poppins",
+  "css": "https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Poppins:wght@400;600&display=swap",
+  "weight": 600
+ },
+ "motion": "cinematic",
+ "radius": "sharp",
+ "home": "practice",
+ "pageImages": {
+  "about": "m011",
+  "products": "m012",
+  "services": "m014",
+  "process": "m015",
+  "careers": "m016",
+  "gallery": "m018",
+  "clients": "m001",
+  "team": "m001",
+  "news": "m007",
+  "blog": "m008",
+  "contact": "m009"
+ },
+ "fontPair": "own-montserrat-poppins",
+ "ground": "neutral",
+ "brandAccent": "#c0a860",
+ "mode": "dark",
+ "rhythm": "ground-first",
+ "shape": "rect",
+ "cards": "outline",
+ "buttons": "square",
+ "heads": "caps",
+ "eyebrow": "none",
+ "texture": "grain",
+ "recipe": {
+  "hero": "frame",
+  "about": "badge",
+  "services": "bento",
+  "highlights": "tiles",
+  "projects": "grid",
+  "stats": "inline",
+  "process": "zigzag",
+  "reviews": "carousel",
+  "logos": "marquee",
+  "cta": "band",
+  "pageHero": "framed",
+  "footer": "wordmark"
+ },
+ "params": {
+  "hero": {
+   "flip": "no",
+   "orn": "none",
+   "align": "start",
+   "plane": "layered"
+  },
+  "about": {
+   "flip": "no",
+   "ratio": "wide",
+   "orn": "grid"
+  },
+  "services": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "highlights": {
+   "orn": "line",
+   "align": "start",
+   "plane": "flat"
+  },
+  "projects": {
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "stats": {
+   "orn": "none",
+   "align": "start"
+  },
+  "process": {
+   "flip": "no",
+   "orn": "line",
+   "plane": "flat"
+  },
+  "reviews": {
+   "orn": "none",
+   "plane": "flat"
+  },
+  "logos": {
+   "orn": "none"
+  },
+  "cta": {
+   "orn": "none",
+   "align": "center"
+  },
+  "pageHero": {
+   "flip": "no",
+   "orn": "line",
+   "plane": "layered"
+  },
+  "footer": {
+   "orn": "line",
+   "align": "start"
+  },
+  "motion": {
+   "reveal": "rise",
+   "pace": "even"
+  }
+ },
+ "layout": {
+  "hero": {
+   "variant": "frame",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   }
+  },
+  "about": {
+   "variant": "badge",
+   "params": {
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "grid"
+   }
+  },
+  "services": {
+   "variant": "bento",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "highlights": {
+   "variant": "tiles",
+   "params": {
+    "orn": "line",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "projects": null,
+  "stats": null,
+  "process": null,
+  "reviews": null,
+  "logos": null,
+  "cta": {
+   "variant": "band",
+   "params": {
+    "orn": "none",
+    "align": "center"
+   }
+  },
+  "pageHero": {
+   "variant": "framed",
+   "params": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "layered"
+   }
+  },
+  "footer": {
+   "variant": "wordmark",
+   "params": {
+    "orn": "line",
+    "align": "start"
+   }
+  },
+  "motion": {
+   "variant": "cinematic",
+   "params": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  }
+ },
+ "note": "The dark green ground and gold accents mirror the brand's 25-year legacy of uncompromising elegance, while the architectural rect shapes and cinematic motion convey precision and high-end luxury. (chosen by qwen/qwen3.8-27b; brand colours #184830, #486030, #c0a860, #e7ac2c)"
+}

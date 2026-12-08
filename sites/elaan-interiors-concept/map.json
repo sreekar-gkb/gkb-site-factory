@@ -1,0 +1,437 @@
+{
+ "business": {
+  "phones": [
+   "917780280463"
+  ],
+  "emails": [
+   "marketing@elaan-interior.com",
+   "dor@mikado.com",
+   "info@elan-interior.com"
+  ],
+  "address": [
+   "/",
+   115
+  ]
+ },
+ "description": [
+  "/",
+  6
+ ],
+ "hero": {
+  "heading": [
+   "/",
+   5
+  ],
+  "sub": [
+   "/",
+   6
+  ],
+  "image": "m001",
+  "ctas": [
+   "Call Now",
+   "Request a Call Back"
+  ]
+ },
+ "intro": {
+  "eyebrow": "About",
+  "heading": [
+   "/about-us",
+   1
+  ],
+  "paragraphs": [
+   [
+    "/",
+    8
+   ],
+   [
+    "/",
+    9
+   ],
+   [
+    "/about-us",
+    17
+   ],
+   [
+    "/about-us",
+    18
+   ],
+   [
+    "/about-us",
+    19
+   ]
+  ],
+  "image": "m055",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": [
+   "/",
+   1
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     2
+    ]
+   },
+   {
+    "title": [
+     "/",
+     3
+    ]
+   },
+   {
+    "title": [
+     "/",
+     4
+    ]
+   },
+   {
+    "title": [
+     "/",
+     5
+    ]
+   }
+  ]
+ },
+ "servicePages": [
+  {
+   "slug": "residential-interior-designers",
+   "title": [
+    "/luxury-interior-designers-in-hyderabad",
+    2
+   ],
+   "paragraphs": [
+    [
+     "/luxury-interior-designers-in-hyderabad",
+     1
+    ]
+   ],
+   "images": [
+    [
+     "/luxury-interior-designers-in-hyderabad",
+     4
+    ]
+   ]
+  },
+  {
+   "slug": "commercial-interior-designers",
+   "title": [
+    "/luxury-interior-designers-in-hyderabad",
+    7
+   ],
+   "paragraphs": [
+    [
+     "/luxury-interior-designers-in-hyderabad",
+     6
+    ]
+   ],
+   "images": [
+    [
+     "/luxury-interior-designers-in-hyderabad",
+     9
+    ]
+   ]
+  },
+  {
+   "slug": "hospitality-interior-designers",
+   "title": [
+    "/luxury-interior-designers-in-hyderabad",
+    11
+   ],
+   "paragraphs": [
+    [
+     "/luxury-interior-designers-in-hyderabad",
+     10
+    ]
+   ],
+   "images": [
+    [
+     "/luxury-interior-designers-in-hyderabad",
+     13
+    ]
+   ]
+  }
+ ],
+ "highlights": {
+  "heading": [
+   "/",
+   44
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     46
+    ],
+    "text": [
+     "/",
+     47
+    ]
+   },
+   {
+    "title": [
+     "/",
+     49
+    ],
+    "text": [
+     "/",
+     50
+    ]
+   },
+   {
+    "title": [
+     "/",
+     52
+    ],
+    "text": [
+     "/",
+     53
+    ]
+   },
+   {
+    "title": [
+     "/",
+     55
+    ],
+    "text": [
+     "/",
+     56
+    ]
+   }
+  ]
+ },
+ "contact": {
+  "heading": [
+   "/contact-us",
+   0
+  ],
+  "intro": [
+   "/contact-us",
+   2
+  ]
+ },
+ "aboutPage": {
+  "heading": [
+   "/about-us",
+   1
+  ],
+  "intro": [
+   [
+    "/about-us",
+    17
+   ],
+   [
+    "/about-us",
+    18
+   ],
+   [
+    "/about-us",
+    19
+   ]
+  ],
+  "sections": [
+   {
+    "heading": [
+     "/",
+     12
+    ],
+    "paragraphs": [
+     [
+      "/",
+      14
+     ],
+     [
+      "/",
+      16
+     ],
+     [
+      "/",
+      18
+     ],
+     [
+      "/",
+      20
+     ],
+     [
+      "/",
+      22
+     ],
+     [
+      "/",
+      24
+     ],
+     [
+      "/",
+      26
+     ],
+     [
+      "/",
+      28
+     ],
+     [
+      "/",
+      30
+     ],
+     [
+      "/",
+      32
+     ],
+     [
+      "/",
+      34
+     ],
+     [
+      "/",
+      36
+     ],
+     [
+      "/",
+      38
+     ],
+     [
+      "/",
+      40
+     ],
+     [
+      "/",
+      42
+     ]
+    ]
+   }
+  ],
+  "images": [
+   "m055",
+   "m052"
+  ]
+ },
+ "labels": {
+  "about": "About Us",
+  "services": "Our Services",
+  "process": "Process",
+  "gallery": "Portfolio",
+  "clients": "Clients",
+  "team": "Team",
+  "news": "News",
+  "contact": "Contact Us"
+ },
+ "footer": {
+  "about": [
+   "/",
+   6
+  ],
+  "services": [
+   [
+    "/",
+    2
+   ],
+   [
+    "/",
+    3
+   ],
+   [
+    "/",
+    4
+   ],
+   [
+    "/",
+    5
+   ],
+   [
+    "/",
+    2
+   ],
+   [
+    "/",
+    3
+   ]
+  ]
+ },
+ "decorative": [
+  "m022",
+  "m023",
+  "m024",
+  "m025",
+  "m026",
+  "m027",
+  "m028",
+  "m029",
+  "m030",
+  "m031",
+  "m032",
+  "m033",
+  "m034",
+  "m035",
+  "m036",
+  "m037",
+  "m038",
+  "m039",
+  "m040",
+  "m043",
+  "m044",
+  "m045",
+  "m046",
+  "m047",
+  "m048",
+  "m049",
+  "m050",
+  "m051",
+  "m053",
+  "m054",
+  "m056",
+  "m057",
+  "m058",
+  "m059",
+  "m060",
+  "m061",
+  "m062",
+  "m063",
+  "m064",
+  "m065",
+  "m066",
+  "m067",
+  "m068",
+  "m069",
+  "m070",
+  "m071",
+  "m072",
+  "m073",
+  "m074",
+  "m075",
+  "m076",
+  "m077",
+  "m078",
+  "m079",
+  "m080",
+  "m081",
+  "m082",
+  "m083",
+  "m084",
+  "m085",
+  "m086",
+  "m087",
+  "m088",
+  "m089",
+  "m090",
+  "m091",
+  "m092",
+  "m093",
+  "m094",
+  "m095",
+  "m096",
+  "m097",
+  "m098",
+  "m099",
+  "m100",
+  "m101",
+  "m102",
+  "m103",
+  "m104",
+  "m105",
+  "m106",
+  "m107",
+  "m108",
+  "m109"
+ ]
+}

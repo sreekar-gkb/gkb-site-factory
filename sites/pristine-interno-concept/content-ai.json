@@ -1,0 +1,77 @@
+{
+ "photos": {
+  "source": "size rules (no vision model)",
+  "hero": "m017",
+  "intro": "m019",
+  "featured": [
+   "m021",
+   "m026",
+   "m002",
+   "m017",
+   "m018",
+   "m001",
+   "m010",
+   "m015"
+  ],
+  "logos": [
+   "m006",
+   "m009"
+  ],
+  "people": [],
+  "decorative": [
+   "m006"
+  ]
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "model": "openai/gpt-oss-120b",
+   "problems": [
+    "hero: [\"/\",0] is a photo group, not text",
+    "testimonials: no block /#57 (that page has 46 blocks)"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 2,
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "problems": [],
+   "unused": 4,
+   "bigUnused": 1,
+   "dropped": []
+  },
+  {
+   "round": 3,
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "problems": [],
+   "unused": 3,
+   "bigUnused": 0,
+   "dropped": []
+  }
+ ],
+ "result": {
+  "dropped": [],
+  "photos": "27/28",
+  "sections": [
+   "hero",
+   "intro",
+   "services",
+   "featured",
+   "testimonials",
+   "team",
+   "contact"
+  ],
+  "unused": 3,
+  "pages": [
+   "/ (home)",
+   "/index (page)"
+  ],
+  "pageNotes": [
+   "team: their site has no page for it, so it is shown on the home page",
+   "contact: their site has no page for it, so it is shown on the home page",
+   "footer: service entries that were sentences replaced by their service names (5 -> 3)"
+  ]
+ }
+}

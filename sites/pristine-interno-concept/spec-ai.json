@@ -1,0 +1,538 @@
+{
+ "brandTheme": {
+  "fonts": "Poppins + Roboto (theirs: {\"heading\":\"Poppins, sans-serif\",\"body\":\"Roboto, sans-serif\"})",
+  "mode": "light",
+  "ground": "(model)",
+  "measured": {
+   "mode": "light",
+   "light": 1,
+   "main": "#ffffff",
+   "dark": ""
+  }
+ },
+ "brandColours": [
+  "#08f008"
+ ],
+ "reusedChoice": {
+  "from": "spec-ai.json",
+  "problems": []
+ },
+ "choice": {
+  "accent": "#006600",
+  "ground": "espresso",
+  "fontPair": "own-poppins-roboto",
+  "motion": "drift",
+  "radius": "sharp",
+  "mode": "light",
+  "rhythm": "ground-first",
+  "shape": "angled",
+  "cards": "glass",
+  "buttons": "pill",
+  "heads": "caps",
+  "eyebrow": "dot",
+  "texture": "none",
+  "recipe": {
+   "hero": "fullbleed",
+   "about": "stack",
+   "services": "stack",
+   "highlights": "icons",
+   "projects": "wall",
+   "stats": "cards",
+   "process": "cards",
+   "reviews": "grid",
+   "logos": "cards",
+   "cta": "minimal",
+   "pageHero": "framed",
+   "footer": "panel"
+  },
+  "params": {
+   "hero": {
+    "align": "center"
+   },
+   "about": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "services": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "projects": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "reviews": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "cta": {
+    "orn": "grid",
+    "align": "start"
+   },
+   "pageHero": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "footer": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "motion": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  },
+  "model": "openai/gpt-oss-120b"
+ },
+ "uniqueness": [
+  "looked too much like Nestova Interiors: now light mode, espresso ground, fullbleed hero, 22 of 23 choices differ",
+  "looked too much like SN Space Studio: now light mode, espresso ground, fullbleed hero, 20 of 23 choices differ"
+ ],
+ "layouts": {
+  "hero": {
+   "variant": "fullbleed",
+   "params": {
+    "align": "center"
+   },
+   "why": "model"
+  },
+  "about": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "services": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "highlights": {
+   "variant": "icons",
+   "shown": false
+  },
+  "projects": {
+   "variant": "wall",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "stats": {
+   "variant": "cards",
+   "shown": false
+  },
+  "process": {
+   "variant": "cards",
+   "shown": false
+  },
+  "reviews": {
+   "variant": "grid",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "logos": {
+   "variant": "cards",
+   "shown": false
+  },
+  "cta": {
+   "variant": "minimal",
+   "params": {
+    "orn": "grid",
+    "align": "start"
+   },
+   "why": "model"
+  },
+  "pageHero": {
+   "variant": "framed",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "footer": {
+   "variant": "panel",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "motion": {
+   "variant": "drift",
+   "params": {
+    "reveal": "rise",
+    "pace": "even"
+   },
+   "why": "model"
+  }
+ },
+ "capacity": {
+  "hero": {
+   "variants": 9,
+   "unusedVariants": 0,
+   "layouts": 324,
+   "usedLayouts": 10,
+   "unusedLayouts": 314
+  },
+  "about": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 312,
+   "usedLayouts": 8,
+   "unusedLayouts": 304
+  },
+  "services": {
+   "variants": 8,
+   "unusedVariants": 3,
+   "layouts": 352,
+   "usedLayouts": 10,
+   "unusedLayouts": 342
+  },
+  "highlights": {
+   "variants": 7,
+   "unusedVariants": 2,
+   "layouts": 156,
+   "usedLayouts": 6,
+   "unusedLayouts": 150
+  },
+  "projects": {
+   "variants": 8,
+   "unusedVariants": 2,
+   "layouts": 352,
+   "usedLayouts": 7,
+   "unusedLayouts": 345
+  },
+  "stats": {
+   "variants": 6,
+   "unusedVariants": 3,
+   "layouts": 114,
+   "usedLayouts": 5,
+   "unusedLayouts": 109
+  },
+  "process": {
+   "variants": 6,
+   "unusedVariants": 3,
+   "layouts": 88,
+   "usedLayouts": 3,
+   "unusedLayouts": 85
+  },
+  "reviews": {
+   "variants": 6,
+   "unusedVariants": 1,
+   "layouts": 128,
+   "usedLayouts": 5,
+   "unusedLayouts": 123
+  },
+  "logos": {
+   "variants": 6,
+   "unusedVariants": 4,
+   "layouts": 64,
+   "usedLayouts": 2,
+   "unusedLayouts": 62
+  },
+  "cta": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 88,
+   "usedLayouts": 10,
+   "unusedLayouts": 78
+  },
+  "pageHero": {
+   "variants": 7,
+   "unusedVariants": 1,
+   "layouts": 154,
+   "usedLayouts": 9,
+   "unusedLayouts": 145
+  },
+  "footer": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 56,
+   "usedLayouts": 9,
+   "unusedLayouts": 47
+  },
+  "motion": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 48,
+   "usedLayouts": 10,
+   "unusedLayouts": 38
+  }
+ },
+ "spec": {
+  "palette": {
+   "bg": "#18120e",
+   "surface": "#241a14",
+   "raised": "#31231c",
+   "ink": "#f2ece9",
+   "muted": "#afa6a1",
+   "accent": "#006600",
+   "accentInk": "#ffffff",
+   "accentText": "#00a800",
+   "paper": "#f0f8f0",
+   "paperInk": "#211812",
+   "paperMuted": "#6d6460",
+   "paperAccent": "#006600"
+  },
+  "fonts": {
+   "display": "Poppins",
+   "body": "Roboto",
+   "css": "https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Roboto:wght@400;600&display=swap",
+   "weight": 600
+  },
+  "motion": "drift",
+  "radius": "sharp",
+  "home": "practice",
+  "pageImages": {
+   "about": "m021",
+   "products": "m026",
+   "services": "m002",
+   "process": "m017",
+   "careers": "m018",
+   "gallery": "m001",
+   "clients": "m010",
+   "team": "m015",
+   "news": "m025",
+   "blog": "m014",
+   "contact": "m003"
+  },
+  "fontPair": "own-poppins-roboto",
+  "ground": "espresso",
+  "brandAccent": "#006600",
+  "mode": "light",
+  "rhythm": "band-first",
+  "shape": "angled",
+  "cards": "glass",
+  "buttons": "pill",
+  "heads": "caps",
+  "eyebrow": "dot",
+  "texture": "none",
+  "recipe": {
+   "hero": "fullbleed",
+   "about": "stack",
+   "services": "stack",
+   "highlights": "icons",
+   "projects": "wall",
+   "stats": "cards",
+   "process": "cards",
+   "reviews": "grid",
+   "logos": "cards",
+   "cta": "minimal",
+   "pageHero": "framed",
+   "footer": "panel"
+  },
+  "params": {
+   "hero": {
+    "align": "center"
+   },
+   "about": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "services": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "highlights": {
+    "orn": "none"
+   },
+   "projects": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "stats": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "process": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "reviews": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "logos": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "cta": {
+    "orn": "grid",
+    "align": "start"
+   },
+   "pageHero": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "footer": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "motion": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "fullbleed",
+    "params": {
+     "align": "center"
+    }
+   },
+   "about": {
+    "variant": "stack",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "services": {
+    "variant": "stack",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "highlights": null,
+   "projects": {
+    "variant": "wall",
+    "params": {
+     "ratio": "auto",
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "stats": null,
+   "process": null,
+   "reviews": {
+    "variant": "grid",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "logos": null,
+   "cta": {
+    "variant": "minimal",
+    "params": {
+     "orn": "grid",
+     "align": "start"
+    }
+   },
+   "pageHero": {
+    "variant": "framed",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "footer": {
+    "variant": "panel",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "motion": {
+    "variant": "drift",
+    "params": {
+     "reveal": "rise",
+     "pace": "even"
+    }
+   }
+  },
+  "note": " (chosen by openai/gpt-oss-120b; brand colours #08f008)"
+ },
+ "contrast": [
+  {
+   "pair": "ink on bg",
+   "ratio": 15.86
+  },
+  {
+   "pair": "muted on bg",
+   "ratio": 7.77
+  },
+  {
+   "pair": "muted on surface",
+   "ratio": 7.13
+  },
+  {
+   "pair": "accentText on bg",
+   "ratio": 5.83
+  },
+  {
+   "pair": "accentText on surface",
+   "ratio": 5.35
+  },
+  {
+   "pair": "accentInk on accent",
+   "ratio": 7.24
+  },
+  {
+   "pair": "paperInk on paper",
+   "ratio": 16.1
+  },
+  {
+   "pair": "paperMuted on paper",
+   "ratio": 5.32
+  },
+  {
+   "pair": "paperAccent on paper",
+   "ratio": 6.69
+  },
+  {
+   "pair": "paperMuted on paperSurface",
+   "ratio": 4.63
+  },
+  {
+   "pair": "paperAccent on paperSurface",
+   "ratio": 5.81
+  }
+ ]
+}

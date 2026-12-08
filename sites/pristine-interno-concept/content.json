@@ -1,0 +1,611 @@
+{
+ "business": {
+  "name": "Pristine Interno",
+  "tagline": "",
+  "description": "Welcome to Pristine Interno, a leading interior design company that is dedicated to creating beautiful, functional and unique spaces that reflect your style and personality. We specialize in providing personalized design solutions that cater to your specific needs and budget.",
+  "website": "https://pristineinterno.com/",
+  "phones": [
+   "+91 98480 32330"
+  ],
+  "emails": [
+   "pristineinterno@gmail.com"
+  ],
+  "whatsapp": "",
+  "address": "Raichandani square, Golden Mile Rd, Kokapet, Hyderabad, Telangana 500075",
+  "hours": "",
+  "socials": {
+   "facebook": "https://www.facebook.com/profile.php?id=100090092095986",
+   "instagram": "https://www.instagram.com/pristineinterno/",
+   "linkedin": "https://www.linkedin.com/in/soumyarmohapatro/"
+  },
+  "map": "",
+  "city": "Hyderabad",
+  "geo": {
+   "lat": 17.399647,
+   "lng": 78.351242
+  }
+ },
+ "logo": "/media/logo.webp",
+ "hero": {
+  "heading": "Enhance Your Home Style",
+  "sub": "Our goal is to create inspiring and functional spaces that exceed our clients' expectations while reflecting their unique style and personality.",
+  "image": "m017",
+  "ctas": [
+   "Call Now",
+   "Contact Us Now"
+  ]
+ },
+ "intro": {
+  "eyebrow": "About",
+  "heading": "Pristine Interno: Creating Beautiful and Functional Spaces for You.",
+  "paragraphs": [
+   "Welcome to Pristine Interno, a leading interior design company that is dedicated to creating beautiful, functional and unique spaces that reflect your style and personality. We specialize in providing personalized design solutions that cater to your specific needs and budget.",
+   "Our team of experienced designers and decorators have the expertise to transform any space into a beautiful and functional area that suits your lifestyle. From concept to completion, we work closely with our clients to ensure that every detail is tailored to their individual preferences.",
+   "Our commitment to exceptional customer service sets us apart from other interior design companies. We pride ourselves on delivering projects on time and within budget, and our goal is to exceed your expectations at every stage of the design process."
+  ],
+  "image": "m019",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": "Services",
+  "items": [
+   {
+    "title": "Residential Interior Design - Transforming Your Home",
+    "text": "Our designers work closely with you to create a personalized and functional interior that reflects your unique style and preferences"
+   },
+   {
+    "title": "Commercial Interior Design - Innovative Solutions for Your Business",
+    "text": "We specialize in designing commercial spaces that are both functional and visually appealing, helping businesses stand out from the competition."
+   },
+   {
+    "title": "Space Planning and Design - Maximize Your Space",
+    "text": "Our experts create custom layouts that maximize the use of your space and enhance the flow of your interior."
+   },
+   {
+    "title": "Interior Decoration - Elevate Your Space",
+    "text": "From selecting the right colors and textures to choosing furniture and accessories, we create visually stunning interiors that reflect your personality."
+   },
+   {
+    "title": "Home Styling and Staging - Preparing Your Home for Sale",
+    "text": "Our home styling and staging services help homeowners showcase their property in the best possible light, enhancing its appeal to potential buyers."
+   }
+  ]
+ },
+ "featured": {
+  "heading": "Portfolio",
+  "images": [
+   "m021",
+   "m026",
+   "m002",
+   "m017",
+   "m018",
+   "m001",
+   "m010",
+   "m015"
+  ]
+ },
+ "testimonials": {
+  "heading": "TESTIMONIALS",
+  "intro": "Our customers say it all",
+  "items": [
+   {
+    "quote": "We never imagined we'd be able to create a beautiful, quiet home out of those concrete walls when I bought my flat. We think of it as a stroke of luck that Pristine Interno was able to colour our dreams. We had a very tight budget, yet Pristine Interno planned everything to perfection, down to the smallest details. It's the 4th anniversary of our housewarming, and we're still getting positive comments on the ambience inside. Pristine Interno deserves all of the credit for making it our dream home.",
+    "name": "Soundarya",
+    "role": "Vishakapatnam"
+   },
+   {
+    "quote": "Pristine Interno is, without a doubt, the top interior design agency in the city, with the best team of designers. They were in charge of both the design and the execution of my home's interiors. I still receive envious looks and praises after all these years. The after-sale service is also outstanding. Pristine Interno is a company with a remarkable level of integrity and honesty, and they have always kept their commitments. A truly wonderful experience!! Without hesitation, I give five stars.",
+    "name": "Abdul Razi",
+    "role": "Hyderabad"
+   },
+   {
+    "quote": "Pristine Interno completed the interior design work at my apartment in the stipulated allotted time without any delay. They've done a fantastic job. We suggest Pristine to all our friends and acquaintances for proper planning and execution of work. They stayed on track throughout the project, from conception to completion, and they were always available at every beck and call. Keep up the excellent work!",
+    "name": "Ajay Reddy",
+    "role": ""
+   },
+   {
+    "quote": "Even though we were stationed abroad, Pristine Interno made it incredibly easy for us to carry out our interior designing project. Pristine Interno proved their significant expertise in coordinating efficiently with the civil contractor and others involved with the project. All the detail-oriented discussions and their willingness to pay attention to all our suggestions are indeed praiseworthy. We couldn't have asked for more. We strongly would recommend Pristine Interno for future projects.",
+    "name": "Kumar",
+    "role": ""
+   }
+  ]
+ },
+ "team": {
+  "heading": "Our Company",
+  "members": [
+   {
+    "name": "Mounika",
+    "role": "Creative Outlet",
+    "paragraphs": [
+     "As a Creative Designer, I transform spaces into stunning experiences, blending civil engineering with innovative interior design. I understand clients' dreams and use the latest tools to bring them to life, managing every detail with care. My eco-friendly, stylish designs create lasting, life-improving spaces. Driven by excellence, I exceed expectations, staying ahead of trends to craft unique, inspiring solutions."
+    ],
+    "image": "m005"
+   },
+   {
+    "name": "Smita",
+    "role": "Visionary",
+    "paragraphs": [
+     "Growing up, I embraced independence and a belief in destiny, which guided me to the teaching field. But, my passion for design led me to start Pristine Interno, where I specialize in creating personalized interiors that blend beauty with functionality. Through my studio, I aim to make sophisticated, artfully designed homes accessible, transforming everyday living spaces into unique environments. My vision is to blend innovation with tradition, weaving textures, colors, and concepts with soulful elegance to craft inspiring living spaces."
+    ]
+   }
+  ]
+ },
+ "contact": {
+  "heading": "Need to chat?",
+  "intro": "Looking to transform your space into a beautiful and functional environment? Let us bring your vision to life. Contact us today to discuss your interior design needs with our experts and schedule a consultation."
+ },
+ "labels": {
+  "about": "About",
+  "services": "Services",
+  "gallery": "Portfolio",
+  "team": "Team",
+  "contact": "Contact"
+ },
+ "footer": {
+  "about": "Welcome to Pristine Interno, a leading interior design company that is dedicated to creating beautiful, functional and unique spaces that reflect your style and personality. We specialize in providing personalized design solutions that cater to your specific needs and budget.",
+  "services": [
+   "Residential Interior Design - Transforming Your Home",
+   "Space Planning and Design - Maximize Your Space",
+   "Interior Decoration - Elevate Your Space"
+  ]
+ },
+ "images": [
+  {
+   "id": "m001",
+   "src": "/media/m001.webp",
+   "w": 1500,
+   "h": 1001,
+   "alt": "Enhance Your Home Style by Pristine Interno, photo 1"
+  },
+  {
+   "id": "m002",
+   "src": "/media/m002.webp",
+   "w": 1920,
+   "h": 2234,
+   "alt": "Enhance Your Home Style by Pristine Interno, photo 2"
+  },
+  {
+   "id": "m003",
+   "src": "/media/m003.webp",
+   "w": 1024,
+   "h": 768,
+   "alt": "Pristine Interno: Creating Beautiful and Functional Spaces for You. by Pristine Interno, photo 1"
+  },
+  {
+   "id": "m004",
+   "src": "/media/m004.webp",
+   "w": 754,
+   "h": 723,
+   "alt": "Our Company by Pristine Interno, photo 1"
+  },
+  {
+   "id": "m005",
+   "src": "/media/m005.webp",
+   "w": 484,
+   "h": 484,
+   "alt": "Mounika, Creative Outlet"
+  },
+  {
+   "id": "m007",
+   "src": "/media/m007.webp",
+   "w": 863,
+   "h": 162,
+   "alt": "Creating Inspiring and Functional Spaces by Pristine Interno, photo 1"
+  },
+  {
+   "id": "m008",
+   "src": "/media/m008.webp",
+   "w": 836,
+   "h": 254,
+   "alt": "Creating Inspiring and Functional Spaces by Pristine Interno, photo 2"
+  },
+  {
+   "id": "m009",
+   "src": "/media/m009.webp",
+   "w": 509,
+   "h": 164,
+   "alt": "Creating Inspiring and Functional Spaces by Pristine Interno, photo 3"
+  },
+  {
+   "id": "m010",
+   "src": "/media/m010.webp",
+   "w": 1000,
+   "h": 1500,
+   "alt": "Creating Inspiring and Functional Spaces by Pristine Interno, photo 4"
+  },
+  {
+   "id": "m011",
+   "src": "/media/m011.webp",
+   "w": 1024,
+   "h": 1024,
+   "alt": "Creating Inspiring and Functional Spaces by Pristine Interno, photo 5"
+  },
+  {
+   "id": "m012",
+   "src": "/media/m012.webp",
+   "w": 512,
+   "h": 512,
+   "alt": "Exceptional Customer Service by Pristine Interno, photo 1"
+  },
+  {
+   "id": "m013",
+   "src": "/media/m013.webp",
+   "w": 512,
+   "h": 512,
+   "alt": "Affordable Design Solutions by Pristine Interno, photo 1"
+  },
+  {
+   "id": "m014",
+   "src": "/media/m014.webp",
+   "w": 1200,
+   "h": 699,
+   "alt": "Need to chat? by Pristine Interno, photo 1"
+  },
+  {
+   "id": "m015",
+   "src": "/media/m015.webp",
+   "w": 1280,
+   "h": 960,
+   "alt": "Our Numbers Speak for Themselves by Pristine Interno, photo 1"
+  },
+  {
+   "id": "m016",
+   "src": "/media/m016.webp",
+   "w": 1920,
+   "h": 2560,
+   "alt": "Our Numbers Speak for Themselves by Pristine Interno, photo 2"
+  },
+  {
+   "id": "m017",
+   "src": "/media/m017.webp",
+   "w": 1920,
+   "h": 1440,
+   "alt": "Our Numbers Speak for Themselves by Pristine Interno, photo 3"
+  },
+  {
+   "id": "m018",
+   "src": "/media/m018.webp",
+   "w": 1920,
+   "h": 1440,
+   "alt": "Our Numbers Speak for Themselves by Pristine Interno, photo 4"
+  },
+  {
+   "id": "m019",
+   "src": "/media/m019.webp",
+   "w": 1920,
+   "h": 2560,
+   "alt": "Our Numbers Speak for Themselves by Pristine Interno, photo 5"
+  },
+  {
+   "id": "m020",
+   "src": "/media/m020.webp",
+   "w": 960,
+   "h": 1280,
+   "alt": "Our Numbers Speak for Themselves by Pristine Interno, photo 6"
+  },
+  {
+   "id": "m021",
+   "src": "/media/m021.webp",
+   "w": 1920,
+   "h": 2560,
+   "alt": "Our Numbers Speak for Themselves by Pristine Interno, photo 7"
+  },
+  {
+   "id": "m022",
+   "src": "/media/m022.webp",
+   "w": 960,
+   "h": 1280,
+   "alt": "Our Numbers Speak for Themselves by Pristine Interno, photo 8"
+  },
+  {
+   "id": "m023",
+   "src": "/media/m023.webp",
+   "w": 960,
+   "h": 1280,
+   "alt": "Our Numbers Speak for Themselves by Pristine Interno, photo 9"
+  },
+  {
+   "id": "m024",
+   "src": "/media/m024.webp",
+   "w": 960,
+   "h": 1280,
+   "alt": "Our Numbers Speak for Themselves by Pristine Interno, photo 10"
+  },
+  {
+   "id": "m025",
+   "src": "/media/m025.webp",
+   "w": 1280,
+   "h": 960,
+   "alt": "Our Numbers Speak for Themselves by Pristine Interno, photo 11"
+  },
+  {
+   "id": "m026",
+   "src": "/media/m026.webp",
+   "w": 1920,
+   "h": 2560,
+   "alt": "Our Numbers Speak for Themselves by Pristine Interno, photo 12"
+  },
+  {
+   "id": "m027",
+   "src": "/media/m027.webp",
+   "w": 975,
+   "h": 550,
+   "alt": "Testimonials by Pristine Interno, photo 1"
+  },
+  {
+   "id": "m028",
+   "src": "/media/m028.webp",
+   "w": 612,
+   "h": 408,
+   "alt": "Our Numbers Speak for Themselves by Pristine Interno, photo 13"
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "from": "/",
+   "label": "Home",
+   "kind": "home"
+  },
+  {
+   "path": "/index",
+   "from": "/index",
+   "label": "Index",
+   "kind": "page",
+   "ref": "index"
+  }
+ ],
+ "menu": [
+  {
+   "label": "Home",
+   "path": "/",
+   "children": []
+  },
+  {
+   "label": "Index",
+   "path": "/index",
+   "children": []
+  }
+ ],
+ "extraPages": [
+  {
+   "id": "index",
+   "title": "Index",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Enhance Your Home Style",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m001",
+      "m002"
+     ]
+    },
+    {
+     "heading": "Pristine Interno: Creating Beautiful and Functional Spaces for You.",
+     "paragraphs": [
+      "Welcome to Pristine Interno, a leading interior design company that is dedicated to creating beautiful, functional and unique spaces that reflect your style and personality. We specialize in providing personalized design solutions that cater to your specific needs and budget.",
+      "Our team of experienced designers and decorators have the expertise to transform any space into a beautiful and functional area that suits your lifestyle. From concept to completion, we work closely with our clients to ensure that every detail is tailored to their individual preferences.",
+      "Our commitment to exceptional customer service sets us apart from other interior design companies. We pride ourselves on delivering projects on time and within budget, and our goal is to exceed your expectations at every stage of the design process."
+     ],
+     "list": [],
+     "images": [
+      "m003"
+     ]
+    },
+    {
+     "heading": "Our Company",
+     "paragraphs": [
+      "Creative Outlet",
+      "Mounika",
+      "As a Creative Designer, I transform spaces into stunning experiences, blending civil engineering with innovative interior design. I understand clients' dreams and use the latest tools to bring them to life, managing every detail with care. My eco-friendly, stylish designs create lasting, life-improving spaces. Driven by excellence, I exceed expectations, staying ahead of trends to craft unique, inspiring solutions.",
+      "Visionary",
+      "Smita",
+      "Growing up, I embraced independence and a belief in destiny, which guided me to the teaching field. But, my passion for design led me to start Pristine Interno, where I specialize in creating personalized interiors that blend beauty with functionality. Through my studio, I aim to make sophisticated, artfully designed homes accessible, transforming everyday living spaces into unique environments. My vision is to blend innovation with tradition, weaving textures, colors, and concepts with soulful elegance to craft inspiring living spaces."
+     ],
+     "list": [],
+     "images": [
+      "m004",
+      "m005"
+     ]
+    },
+    {
+     "heading": "Creating Inspiring and Functional Spaces",
+     "paragraphs": [
+      "Our goal is to create inspiring and functional spaces that exceed our clients' expectations while reflecting their unique style and personality."
+     ],
+     "list": [],
+     "images": [
+      "m007",
+      "m008",
+      "m009",
+      "m010",
+      "m011"
+     ]
+    },
+    {
+     "heading": "Exceptional Customer Service",
+     "paragraphs": [
+      "Our goal is to provide exceptional customer service by working closely with our clients and delivering projects on time and within budget."
+     ],
+     "list": [],
+     "images": [
+      "m012"
+     ]
+    },
+    {
+     "heading": "Affordable Design Solutions",
+     "paragraphs": [
+      "Our goal is to provide affordable design solutions without compromising on quality, making good design accessible to everyone."
+     ],
+     "list": [],
+     "images": [
+      "m013"
+     ]
+    },
+    {
+     "heading": "Services",
+     "paragraphs": [
+      "CHECK OUR SERVICES"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Residential Interior Design - Transforming Your Home",
+     "paragraphs": [
+      "Our designers work closely with you to create a personalized and functional interior that reflects your unique style and preferences"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Commercial Interior Design - Innovative Solutions for Your Business",
+     "paragraphs": [
+      "We specialize in designing commercial spaces that are both functional and visually appealing, helping businesses stand out from the competition."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Space Planning and Design - Maximize Your Space",
+     "paragraphs": [
+      "Our experts create custom layouts that maximize the use of your space and enhance the flow of your interior."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Interior Decoration - Elevate Your Space",
+     "paragraphs": [
+      "From selecting the right colors and textures to choosing furniture and accessories, we create visually stunning interiors that reflect your personality."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Home Styling and Staging - Preparing Your Home for Sale",
+     "paragraphs": [
+      "Our home styling and staging services help homeowners showcase their property in the best possible light, enhancing its appeal to potential buyers."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Need to chat?",
+     "paragraphs": [
+      "Looking to transform your space into a beautiful and functional environment? Let us bring your vision to life. Contact us today to discuss your interior design needs with our experts and schedule a consultation.",
+      "Contact Us Now"
+     ],
+     "list": [],
+     "images": [
+      "m014"
+     ]
+    },
+    {
+     "heading": "Portfolio",
+     "paragraphs": [
+      "CHECK OUR PORTFOLIO"
+     ],
+     "list": [
+      "ALL",
+      "KITCHEN",
+      "BEDROOMS AND LIVING ROOMS",
+      "OTHERS"
+     ],
+     "images": []
+    },
+    {
+     "heading": "Our Numbers Speak for Themselves",
+     "paragraphs": [
+      "Our commitment to quality and customer satisfaction has earned us a reputation as one of the leading interior design firms in the industry. We believe that our work should speak for itself, which is why we have created a dedicated section on our website to showcase some of our key achievements. From the number of projects completed to our client satisfaction rate, our numbers demonstrate our expertise and dedication to our craft.",
+      "Trusted by a Diverse Range of Clients",
+      "Our years of experience and exceptional customer service have earned us the trust of a diverse range of clients.",
+      "Award-Winning Interior Design",
+      "Our innovative and visually stunning designs have been recognized with several prestigious awards.",
+      "Ongoing Projects - Creating Beautiful Spaces",
+      "We are currently working on a number of exciting projects, creating beautiful and functional spaces for our clients.",
+      "Years of Experience - Expert Interior Design",
+      "With years of experience in the industry, our team of experts is dedicated to providing personalized and innovative interior design solutions."
+     ],
+     "list": [],
+     "images": [
+      "m015",
+      "m016",
+      "m017",
+      "m018",
+      "m019",
+      "m020",
+      "m021",
+      "m022",
+      "m023",
+      "m024",
+      "m025",
+      "m026",
+      "m028"
+     ]
+    },
+    {
+     "heading": "Testimonials",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m027"
+     ]
+    },
+    {
+     "heading": "Our customers say it all",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Soundarya",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Vishakapatnam",
+     "paragraphs": [
+      "We never imagined we'd be able to create a beautiful, quiet home out of those concrete walls when I bought my flat. We think of it as a stroke of luck that Pristine Interno was able to colour our dreams. We had a very tight budget, yet Pristine Interno planned everything to perfection, down to the smallest details. It's the 4th anniversary of our housewarming, and we're still getting positive comments on the ambience inside. Pristine Interno deserves all of the credit for making it our dream home."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Abdul Razi",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Hyderabad",
+     "paragraphs": [
+      "Pristine Interno is, without a doubt, the top interior design agency in the city, with the best team of designers. They were in charge of both the design and the execution of my home's interiors. I still receive envious looks and praises after all these years. The after-sale service is also outstanding. Pristine Interno is a company with a remarkable level of integrity and honesty, and they have always kept their commitments. A truly wonderful experience!! Without hesitation, I give five stars."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Ajay Reddy",
+     "paragraphs": [
+      "Pristine Interno completed the interior design work at my apartment in the stipulated allotted time without any delay. They've done a fantastic job. We suggest Pristine to all our friends and acquaintances for proper planning and execution of work. They stayed on track throughout the project, from conception to completion, and they were always available at every beck and call. Keep up the excellent work!"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Kumar",
+     "paragraphs": [
+      "Even though we were stationed abroad, Pristine Interno made it incredibly easy for us to carry out our interior designing project. Pristine Interno proved their significant expertise in coordinating efficiently with the civil contractor and others involved with the project. All the detail-oriented discussions and their willingness to pay attention to all our suggestions are indeed praiseworthy. We couldn't have asked for more. We strongly would recommend Pristine Interno for future projects."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  }
+ ]
+}

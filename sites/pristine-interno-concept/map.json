@@ -1,0 +1,277 @@
+{
+ "business": {
+  "phones": [
+   "+91 98480 32330"
+  ],
+  "emails": [
+   "pristineinterno@gmail.com"
+  ]
+ },
+ "description": [
+  "/",
+  5
+ ],
+ "hero": {
+  "heading": [
+   "/",
+   2
+  ],
+  "sub": [
+   "/",
+   19
+  ],
+  "image": "m017",
+  "ctas": [
+   "Call Now",
+   "Contact Us Now"
+  ]
+ },
+ "intro": {
+  "eyebrow": "About",
+  "heading": [
+   "/",
+   4
+  ],
+  "paragraphs": [
+   [
+    "/",
+    5
+   ],
+   [
+    "/",
+    6
+   ],
+   [
+    "/",
+    7
+   ]
+  ],
+  "image": "m019",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": [
+   "/",
+   26
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     28
+    ],
+    "text": [
+     "/",
+     29
+    ]
+   },
+   {
+    "title": [
+     "/",
+     30
+    ],
+    "text": [
+     "/",
+     31
+    ]
+   },
+   {
+    "title": [
+     "/",
+     32
+    ],
+    "text": [
+     "/",
+     33
+    ]
+   },
+   {
+    "title": [
+     "/",
+     34
+    ],
+    "text": [
+     "/",
+     35
+    ]
+   },
+   {
+    "title": [
+     "/",
+     36
+    ],
+    "text": [
+     "/",
+     37
+    ]
+   }
+  ]
+ },
+ "featured": {
+  "heading": [
+   "/",
+   42
+  ],
+  "images": [
+   "m021",
+   "m026",
+   "m002",
+   "m017",
+   "m018",
+   "m001",
+   "m010",
+   "m015"
+  ]
+ },
+ "testimonials": {
+  "heading": [
+   "/index",
+   57
+  ],
+  "intro": [
+   "/index",
+   58
+  ],
+  "items": [
+   [
+    [
+     "/index",
+     61
+    ],
+    [
+     "/index",
+     59
+    ],
+    [
+     "/index",
+     60
+    ]
+   ],
+   [
+    [
+     "/index",
+     64
+    ],
+    [
+     "/index",
+     62
+    ],
+    [
+     "/index",
+     63
+    ]
+   ],
+   [
+    [
+     "/index",
+     66
+    ],
+    [
+     "/index",
+     65
+    ],
+    null
+   ],
+   [
+    [
+     "/index",
+     68
+    ],
+    [
+     "/index",
+     67
+    ],
+    null
+   ]
+  ]
+ },
+ "team": {
+  "heading": [
+   "/",
+   8
+  ],
+  "members": [
+   {
+    "name": [
+     "/",
+     11
+    ],
+    "role": [
+     "/",
+     10
+    ],
+    "paragraphs": [
+     [
+      "/",
+      12
+     ]
+    ],
+    "image": "m005"
+   },
+   {
+    "name": [
+     "/",
+     15
+    ],
+    "role": [
+     "/",
+     14
+    ],
+    "paragraphs": [
+     [
+      "/",
+      16
+     ]
+    ]
+   }
+  ]
+ },
+ "contact": {
+  "heading": [
+   "/",
+   39
+  ],
+  "intro": [
+   "/",
+   40
+  ]
+ },
+ "labels": {
+  "about": "About",
+  "services": "Services",
+  "gallery": "Portfolio",
+  "team": "Team",
+  "contact": "Contact"
+ },
+ "footer": {
+  "about": [
+   "/",
+   5
+  ],
+  "services": [
+   [
+    "/",
+    28
+   ],
+   [
+    "/",
+    30
+   ],
+   [
+    "/",
+    32
+   ],
+   [
+    "/",
+    34
+   ],
+   [
+    "/",
+    36
+   ]
+  ]
+ },
+ "decorative": [
+  "m006"
+ ]
+}
