@@ -1,0 +1,936 @@
+{
+ "business": {
+  "name": "Vamshi interiors",
+  "tagline": "",
+  "description": "Best Interior Solutions",
+  "website": "https://www.vamshiinteriors.com/",
+  "phones": [
+   "+91 70023 10025",
+   "+91 92523 67498",
+   "+91 92462 65566",
+   "+91 78427 75566"
+  ],
+  "emails": [],
+  "whatsapp": "917842775566",
+  "address": "VAMSHI INTERIORS, Lanco Hills Rd, Manikonda, Hyderabad, Telangana 500104",
+  "hours": "",
+  "socials": {
+   "facebook": "https://www.facebook.com/vamshiinteriors/",
+   "instagram": "https://www.instagram.com/vamshiinteriors.vkk?igsh=MWlrbW56bjAyYWZqbg==",
+   "youtube": "https://www.youtube.com/channel/UCR7drBaFbX50-6pLD2zR5fA"
+  },
+  "map": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d15228.358183045211!2d78.3830862!3d17.4074898!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x4fab14b7f4dfb3dd!2sAbhinandana%20Jewel!5e0!3m2!1sen!2sin!4v1668238689643!5m2!1sen!2sin",
+  "city": "Hyderabad"
+ },
+ "logo": "/media/logo.webp",
+ "hero": {
+  "heading": "Vamshi interiors",
+  "sub": "Best Interior Solutions",
+  "image": "m006",
+  "ctas": [
+   "Call Now",
+   "Get Free Consultation"
+  ]
+ },
+ "intro": {
+  "eyebrow": "About",
+  "heading": "Best Interior Solutions",
+  "paragraphs": [
+   "Vamshi interiors was established in 2015 in Hyderabad. We at Vamshi interiors deal with all kinds of interior designs,home decors,commercial designing.vamshi interiors are one of the best home interior designers but we are also the best office interior designers & modular kitchen designers in hyderabad.vamshi interiors strive to transform your living space into the most beautiful place of your life.",
+   "vamshi interiors use latest Designs, with updated Technology available in the market to fullfil customer interior design needs. Adapting new requirements with comitted timelines,offering a budget friendly interior design solutions is our speciality."
+  ],
+  "image": "m057",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": "Our Services",
+  "items": [
+   {
+    "title": "Design & Planning",
+    "text": "",
+    "image": "m085"
+   },
+   {
+    "title": "Cupboards Design",
+    "text": "",
+    "image": "m086"
+   },
+   {
+    "title": "Modular kitchen Design",
+    "text": "",
+    "image": "m087"
+   },
+   {
+    "title": "Flase Ceiling",
+    "text": "",
+    "image": "m054"
+   },
+   {
+    "title": "Painting",
+    "text": "",
+    "image": "m089"
+   },
+   {
+    "title": "Rework and Renovation Old Flats",
+    "text": "",
+    "image": "m062"
+   }
+  ]
+ },
+ "featured": {
+  "heading": "Residential Interior Design",
+  "images": [
+   "m007",
+   "m008",
+   "m009",
+   "m010",
+   "m012",
+   "m015",
+   "m016",
+   "m018"
+  ]
+ },
+ "aboutPage": {
+  "heading": "About Us",
+  "intro": [
+   "Best Interior Solutions"
+  ],
+  "sections": [
+   {
+    "heading": "Best Interior Solutions",
+    "paragraphs": [
+     "Vamshi interiors was established in 2015 in Hyderabad. We at Vamshi interiors deal with all kinds of interior designs,home decors,commercial designing.vamshi interiors are one of the best home interior designers but we are also the best office interior designers & modular kitchen designers in hyderabad.vamshi interiors strive to transform your living space into the most beautiful place of your life.",
+     "vamshi interiors use latest Designs, with updated Technology available in the market to fullfil customer interior design needs. Adapting new requirements with comitted timelines,offering a budget friendly interior design solutions is our speciality."
+    ]
+   }
+  ],
+  "images": [
+   "m074"
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": "Photo Gallery",
+    "images": [
+     "m046",
+     "m047",
+     "m048",
+     "m049",
+     "m050",
+     "m051",
+     "m052",
+     "m053",
+     "m054",
+     "m055",
+     "m056",
+     "m057",
+     "m058",
+     "m059",
+     "m060",
+     "m061",
+     "m062",
+     "m063",
+     "m064",
+     "m070",
+     "m071",
+     "m072",
+     "m073",
+     "m074",
+     "m075",
+     "m077",
+     "m078",
+     "m079",
+     "m080",
+     "m081",
+     "m088",
+     "m002",
+     "m090"
+    ]
+   }
+  ]
+ },
+ "contact": {
+  "heading": "Get in Touch",
+  "intro": "Have a question or Need to set up your Your Home or Commercial Space"
+ },
+ "labels": {
+  "gallery": "Portfolio",
+  "about": "About Us",
+  "services": "Our Services",
+  "contact": "Contact Us"
+ },
+ "footer": {
+  "about": "",
+  "services": []
+ },
+ "images": [
+  {
+   "id": "m002",
+   "src": "/media/m002.webp",
+   "w": 1920,
+   "h": 515,
+   "alt": "Interior by Vamshi interiors, photo 1"
+  },
+  {
+   "id": "m006",
+   "src": "/media/m006.webp",
+   "w": 1920,
+   "h": 635,
+   "alt": "Residential Interior Design by Vamshi interiors"
+  },
+  {
+   "id": "m007",
+   "src": "/media/m007.webp",
+   "w": 370,
+   "h": 250,
+   "alt": "Residential Interiors by Vamshi interiors, photo 1"
+  },
+  {
+   "id": "m008",
+   "src": "/media/m008.webp",
+   "w": 370,
+   "h": 250,
+   "alt": "Residential Interiors by Vamshi interiors, photo 2"
+  },
+  {
+   "id": "m009",
+   "src": "/media/m009.webp",
+   "w": 370,
+   "h": 250,
+   "alt": "Residential Interiors by Vamshi interiors, photo 3"
+  },
+  {
+   "id": "m010",
+   "src": "/media/m010.webp",
+   "w": 370,
+   "h": 250,
+   "alt": "Residential Interiors by Vamshi interiors, photo 4"
+  },
+  {
+   "id": "m012",
+   "src": "/media/m012.webp",
+   "w": 370,
+   "h": 250,
+   "alt": "Residential Interiors by Vamshi interiors, photo 5"
+  },
+  {
+   "id": "m015",
+   "src": "/media/m015.webp",
+   "w": 370,
+   "h": 250,
+   "alt": "Residential Interiors by Vamshi interiors, photo 6"
+  },
+  {
+   "id": "m016",
+   "src": "/media/m016.webp",
+   "w": 370,
+   "h": 250,
+   "alt": "Residential Interiors by Vamshi interiors, photo 7"
+  },
+  {
+   "id": "m018",
+   "src": "/media/m018.webp",
+   "w": 356,
+   "h": 244,
+   "alt": "Residential Interiors by Vamshi interiors, photo 8"
+  },
+  {
+   "id": "m019",
+   "src": "/media/m019.webp",
+   "w": 370,
+   "h": 250,
+   "alt": "Office Interiors by Vamshi interiors, photo 1"
+  },
+  {
+   "id": "m020",
+   "src": "/media/m020.webp",
+   "w": 370,
+   "h": 250,
+   "alt": "Office Interiors by Vamshi interiors, photo 2"
+  },
+  {
+   "id": "m022",
+   "src": "/media/m022.webp",
+   "w": 370,
+   "h": 250,
+   "alt": "Office Interiors by Vamshi interiors, photo 3"
+  },
+  {
+   "id": "m024",
+   "src": "/media/m024.webp",
+   "w": 370,
+   "h": 250,
+   "alt": "Office Interiors by Vamshi interiors, photo 4"
+  },
+  {
+   "id": "m025",
+   "src": "/media/m025.webp",
+   "w": 370,
+   "h": 250,
+   "alt": "Office Interiors by Vamshi interiors, photo 5"
+  },
+  {
+   "id": "m026",
+   "src": "/media/m026.webp",
+   "w": 370,
+   "h": 250,
+   "alt": "Office Interiors by Vamshi interiors, photo 6"
+  },
+  {
+   "id": "m027",
+   "src": "/media/m027.webp",
+   "w": 370,
+   "h": 250,
+   "alt": "Office Interiors by Vamshi interiors, photo 7"
+  },
+  {
+   "id": "m028",
+   "src": "/media/m028.webp",
+   "w": 370,
+   "h": 250,
+   "alt": "Office Interiors by Vamshi interiors, photo 8"
+  },
+  {
+   "id": "m029",
+   "src": "/media/m029.webp",
+   "w": 370,
+   "h": 250,
+   "alt": "Office Interiors by Vamshi interiors, photo 9"
+  },
+  {
+   "id": "m030",
+   "src": "/media/m030.webp",
+   "w": 370,
+   "h": 250,
+   "alt": "Office Interiors by Vamshi interiors, photo 10"
+  },
+  {
+   "id": "m031",
+   "src": "/media/m031.webp",
+   "w": 370,
+   "h": 250,
+   "alt": "Commercial Interiors by Vamshi interiors, photo 1"
+  },
+  {
+   "id": "m032",
+   "src": "/media/m032.webp",
+   "w": 370,
+   "h": 250,
+   "alt": "Commercial Interiors by Vamshi interiors, photo 2"
+  },
+  {
+   "id": "m034",
+   "src": "/media/m034.webp",
+   "w": 370,
+   "h": 250,
+   "alt": "Commercial Interiors by Vamshi interiors, photo 3"
+  },
+  {
+   "id": "m036",
+   "src": "/media/m036.webp",
+   "w": 370,
+   "h": 250,
+   "alt": "Commercial Interiors by Vamshi interiors, photo 4"
+  },
+  {
+   "id": "m037",
+   "src": "/media/m037.webp",
+   "w": 370,
+   "h": 250,
+   "alt": "Commercial Interiors by Vamshi interiors, photo 5"
+  },
+  {
+   "id": "m038",
+   "src": "/media/m038.webp",
+   "w": 370,
+   "h": 250,
+   "alt": "Commercial Interiors by Vamshi interiors, photo 6"
+  },
+  {
+   "id": "m039",
+   "src": "/media/m039.webp",
+   "w": 370,
+   "h": 250,
+   "alt": "Commercial Interiors by Vamshi interiors, photo 7"
+  },
+  {
+   "id": "m040",
+   "src": "/media/m040.webp",
+   "w": 370,
+   "h": 250,
+   "alt": "Commercial Interiors by Vamshi interiors, photo 8"
+  },
+  {
+   "id": "m041",
+   "src": "/media/m041.webp",
+   "w": 370,
+   "h": 250,
+   "alt": "Commercial Interiors by Vamshi interiors, photo 9"
+  },
+  {
+   "id": "m042",
+   "src": "/media/m042.webp",
+   "w": 370,
+   "h": 250,
+   "alt": "Commercial Interiors by Vamshi interiors, photo 10"
+  },
+  {
+   "id": "m043",
+   "src": "/media/m043.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Our Works by Vamshi interiors, photo 1"
+  },
+  {
+   "id": "m046",
+   "src": "/media/m046.webp",
+   "w": 1040,
+   "h": 585,
+   "alt": "Photo Gallery by Vamshi interiors, photo 1"
+  },
+  {
+   "id": "m047",
+   "src": "/media/m047.webp",
+   "w": 1032,
+   "h": 581,
+   "alt": "Photo Gallery by Vamshi interiors, photo 2"
+  },
+  {
+   "id": "m048",
+   "src": "/media/m048.webp",
+   "w": 1040,
+   "h": 493,
+   "alt": "Photo Gallery by Vamshi interiors, photo 3"
+  },
+  {
+   "id": "m049",
+   "src": "/media/m049.webp",
+   "w": 720,
+   "h": 1280,
+   "alt": "Photo Gallery by Vamshi interiors, photo 4"
+  },
+  {
+   "id": "m050",
+   "src": "/media/m050.webp",
+   "w": 528,
+   "h": 1152,
+   "alt": "Photo Gallery by Vamshi interiors, photo 5"
+  },
+  {
+   "id": "m051",
+   "src": "/media/m051.webp",
+   "w": 1153,
+   "h": 2560,
+   "alt": "Photo Gallery by Vamshi interiors, photo 6"
+  },
+  {
+   "id": "m052",
+   "src": "/media/m052.webp",
+   "w": 606,
+   "h": 1280,
+   "alt": "Photo Gallery by Vamshi interiors, photo 7"
+  },
+  {
+   "id": "m053",
+   "src": "/media/m053.webp",
+   "w": 607,
+   "h": 1280,
+   "alt": "Photo Gallery by Vamshi interiors, photo 8"
+  },
+  {
+   "id": "m054",
+   "src": "/media/m054.webp",
+   "w": 1074,
+   "h": 806,
+   "alt": "Photo Gallery by Vamshi interiors, photo 9"
+  },
+  {
+   "id": "m055",
+   "src": "/media/m055.webp",
+   "w": 606,
+   "h": 1280,
+   "alt": "Photo Gallery by Vamshi interiors, photo 10"
+  },
+  {
+   "id": "m056",
+   "src": "/media/m056.webp",
+   "w": 607,
+   "h": 1280,
+   "alt": "Photo Gallery by Vamshi interiors, photo 11"
+  },
+  {
+   "id": "m057",
+   "src": "/media/m057.webp",
+   "w": 1015,
+   "h": 1280,
+   "alt": "Photo Gallery by Vamshi interiors, photo 12"
+  },
+  {
+   "id": "m058",
+   "src": "/media/m058.webp",
+   "w": 1280,
+   "h": 607,
+   "alt": "Photo Gallery by Vamshi interiors, photo 13"
+  },
+  {
+   "id": "m059",
+   "src": "/media/m059.webp",
+   "w": 607,
+   "h": 1280,
+   "alt": "Photo Gallery by Vamshi interiors, photo 14"
+  },
+  {
+   "id": "m060",
+   "src": "/media/m060.webp",
+   "w": 607,
+   "h": 1280,
+   "alt": "Photo Gallery by Vamshi interiors, photo 15"
+  },
+  {
+   "id": "m061",
+   "src": "/media/m061.webp",
+   "w": 1280,
+   "h": 607,
+   "alt": "Photo Gallery by Vamshi interiors, photo 16"
+  },
+  {
+   "id": "m062",
+   "src": "/media/m062.webp",
+   "w": 1040,
+   "h": 780,
+   "alt": "Photo Gallery by Vamshi interiors, photo 17"
+  },
+  {
+   "id": "m063",
+   "src": "/media/m063.webp",
+   "w": 1040,
+   "h": 780,
+   "alt": "Photo Gallery by Vamshi interiors, photo 18"
+  },
+  {
+   "id": "m064",
+   "src": "/media/m064.webp",
+   "w": 680,
+   "h": 317,
+   "alt": "Photo Gallery by Vamshi interiors, photo 19"
+  },
+  {
+   "id": "m070",
+   "src": "/media/m070.webp",
+   "w": 238,
+   "h": 510,
+   "alt": "Photo Gallery by Vamshi interiors, photo 20"
+  },
+  {
+   "id": "m071",
+   "src": "/media/m071.webp",
+   "w": 238,
+   "h": 510,
+   "alt": "Photo Gallery by Vamshi interiors, photo 21"
+  },
+  {
+   "id": "m072",
+   "src": "/media/m072.webp",
+   "w": 238,
+   "h": 510,
+   "alt": "Photo Gallery by Vamshi interiors, photo 22"
+  },
+  {
+   "id": "m073",
+   "src": "/media/m073.webp",
+   "w": 238,
+   "h": 510,
+   "alt": "Photo Gallery by Vamshi interiors, photo 23"
+  },
+  {
+   "id": "m074",
+   "src": "/media/m074.webp",
+   "w": 393,
+   "h": 510,
+   "alt": "Photo Gallery by Vamshi interiors, photo 24"
+  },
+  {
+   "id": "m075",
+   "src": "/media/m075.webp",
+   "w": 680,
+   "h": 314,
+   "alt": "Photo Gallery by Vamshi interiors, photo 25"
+  },
+  {
+   "id": "m077",
+   "src": "/media/m077.webp",
+   "w": 238,
+   "h": 510,
+   "alt": "Photo Gallery by Vamshi interiors, photo 26"
+  },
+  {
+   "id": "m078",
+   "src": "/media/m078.webp",
+   "w": 680,
+   "h": 314,
+   "alt": "Photo Gallery by Vamshi interiors, photo 27"
+  },
+  {
+   "id": "m079",
+   "src": "/media/m079.webp",
+   "w": 680,
+   "h": 314,
+   "alt": "Photo Gallery by Vamshi interiors, photo 28"
+  },
+  {
+   "id": "m080",
+   "src": "/media/m080.webp",
+   "w": 680,
+   "h": 314,
+   "alt": "Photo Gallery by Vamshi interiors, photo 29"
+  },
+  {
+   "id": "m081",
+   "src": "/media/m081.webp",
+   "w": 680,
+   "h": 317,
+   "alt": "Photo Gallery by Vamshi interiors, photo 30"
+  },
+  {
+   "id": "m083",
+   "src": "/media/m083.webp",
+   "w": 1920,
+   "h": 837,
+   "alt": "Contact us by Vamshi interiors, photo 1"
+  },
+  {
+   "id": "m084",
+   "src": "/media/m084.webp",
+   "w": 640,
+   "h": 395,
+   "alt": "Contact us by Vamshi interiors, photo 2"
+  },
+  {
+   "id": "m085",
+   "src": "/media/m085.webp",
+   "w": 869,
+   "h": 640,
+   "alt": "Interior by Vamshi interiors, photo 64"
+  },
+  {
+   "id": "m086",
+   "src": "/media/m086.webp",
+   "w": 1280,
+   "h": 720,
+   "alt": "Interior by Vamshi interiors, photo 65"
+  },
+  {
+   "id": "m087",
+   "src": "/media/m087.webp",
+   "w": 496,
+   "h": 360,
+   "alt": "Interior by Vamshi interiors, photo 66"
+  },
+  {
+   "id": "m088",
+   "src": "/media/m088.webp",
+   "w": 564,
+   "h": 307,
+   "alt": "Interior by Vamshi interiors, photo 67"
+  },
+  {
+   "id": "m089",
+   "src": "/media/m089.webp",
+   "w": 290,
+   "h": 174,
+   "alt": "Interior by Vamshi interiors, photo 68"
+  },
+  {
+   "id": "m090",
+   "src": "/media/m090.webp",
+   "w": 750,
+   "h": 500,
+   "alt": "Interior by Vamshi interiors, photo 69"
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "from": "/",
+   "label": "Home",
+   "kind": "home"
+  },
+  {
+   "path": "/about",
+   "from": "/about",
+   "label": "About",
+   "kind": "about",
+   "more": "about-more"
+  },
+  {
+   "path": "/residential",
+   "from": "/residential",
+   "label": "Residential Interior Design",
+   "kind": "page",
+   "ref": "residential"
+  },
+  {
+   "path": "/office",
+   "from": "/office",
+   "label": "Office Interior Design",
+   "kind": "page",
+   "ref": "office"
+  },
+  {
+   "path": "/commercial",
+   "from": "/commercial",
+   "label": "Commercial Interior Designs",
+   "kind": "page",
+   "ref": "commercial"
+  },
+  {
+   "path": "/gallery",
+   "from": "/gallery",
+   "label": "Our Works",
+   "kind": "gallery",
+   "more": "gallery-more"
+  },
+  {
+   "path": "/contact",
+   "from": "/contact",
+   "label": "Contact us",
+   "kind": "contact",
+   "more": "contact-more"
+  },
+  {
+   "path": "/services",
+   "from": "/services",
+   "label": "Our Services",
+   "kind": "services",
+   "more": "services-more"
+  }
+ ],
+ "menu": [
+  {
+   "label": "Home",
+   "path": "/",
+   "children": []
+  },
+  {
+   "label": "About",
+   "path": "/about",
+   "children": []
+  },
+  {
+   "label": "Services",
+   "path": null,
+   "children": [
+    {
+     "label": "Residential Interior Design",
+     "path": "/residential"
+    },
+    {
+     "label": "Office Interior Design",
+     "path": "/office"
+    },
+    {
+     "label": "Commercial Interior Designs",
+     "path": "/commercial"
+    }
+   ]
+  },
+  {
+   "label": "Our Works",
+   "path": "/gallery",
+   "children": []
+  },
+  {
+   "label": "Contact us",
+   "path": "/contact",
+   "children": []
+  },
+  {
+   "label": "Our Services",
+   "path": "/services",
+   "children": []
+  }
+ ],
+ "extraPages": [
+  {
+   "id": "about-more",
+   "title": "About",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [
+      "Call to ask any question +91 9246265566",
+      "Call us TODAY for a FREE Quote - Your Home or Commercial project : +91 9000456232"
+     ],
+     "list": [
+      "Home"
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "residential",
+   "title": "Residential Interior Design",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Residential Interiors",
+     "paragraphs": [
+      "The Vamshi interior designing company offers excellent residential interior design in Hyderabad. The vamshi interior designing company designs a home that enhances the dynamic ways the world adapts. We create effective Solutions for Home Interiors from concept to completion, offering modern interiors.",
+      "We create each design is structured with a correct review of the resident culture and lifestyle in Hyderabad. Owning a house is an ambition that each human wants in his lifespan. Vamshi interior designing company offers residential interior designing includes an expert in transforming spaces into luxurious homes as assign developers and individual clients.",
+      "Our team provides complete design will always exceed your expectations & highly skilled professionals who will completely change the looks of your home with their expertise and knowledge. we provide residential design includes a lot of comparable living room, modular kitchen, bedroom, wash area, Dinning area,wall designs then on. Vamshi interior designing company main aim is to deliver their thoughts & desires. Our top priority to make a livable space that's pleasant and usable for Households."
+     ],
+     "list": [],
+     "images": [
+      "m007",
+      "m008",
+      "m009",
+      "m010",
+      "m012",
+      "m015",
+      "m016",
+      "m018"
+     ]
+    }
+   ],
+   "faq": [],
+   "image": "m006"
+  },
+  {
+   "id": "office",
+   "title": "Office Interior Design",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Office Interiors",
+     "paragraphs": [
+      "We design your office to reflect your unique brand. A well-designed office may require some investment, but it is absolutely worth it as it reflects the brand.",
+      "We can ensure making your office modern and automated with the latest access control system, digital surveillance, hybrid data wiring and lots more.",
+      "We can provide a complete corporate office interior design with the perfect working station, director cabin, reception, meeting room, training room, lounge, cafeteria, storage room etc. giving staff different environments for different tasks, and making them excited about being in the office, and invigorate your workforce. That’s not all, we go even further with our service by taking care of the execution of the design finalized by the client."
+     ],
+     "list": [],
+     "images": [
+      "m019",
+      "m020",
+      "m022",
+      "m024",
+      "m025",
+      "m026",
+      "m027",
+      "m028",
+      "m029",
+      "m030"
+     ]
+    }
+   ],
+   "faq": [],
+   "image": "m006"
+  },
+  {
+   "id": "commercial",
+   "title": "Commercial Interior Designs",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Commercial Interiors",
+     "paragraphs": [
+      "Vamshi Interiors service range includes Turnkey Solutions for Commercial Interior Designing Services such as Retail Interior Designing services, Front Offices Interior Designing services, Restaurant Interior Designing services , Salons & Spa Designing Service,Departmental Store Designing and much more.",
+      "Vamshi Interiors is among the most sought-after offering Showroom Interior Design Service to the clients. The offered range is fully equipped with functional components that are class certified by quality controllers. This product is thoroughly checked before the primary dispatch to the client on varied quality parameters so on remove any quite possible defect.",
+      "We try to produce comprehensive and individualized interior style & fit-out solution—enhancing each ambiance and quality while minimizing price and maintenance. Customer satisfaction plays a key role in all sides of our business also because the post-delivery maintenance that we provide . This will be to create sure continuous mechanical phenomenon towards achieving this satisfaction."
+     ],
+     "list": [],
+     "images": [
+      "m031",
+      "m032",
+      "m034",
+      "m036",
+      "m037",
+      "m038",
+      "m039",
+      "m040",
+      "m041",
+      "m042"
+     ]
+    }
+   ],
+   "faq": [],
+   "image": "m006"
+  },
+  {
+   "id": "gallery-more",
+   "title": "Our Works",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m043"
+     ]
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "contact-more",
+   "title": "Contact us",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [
+      "Give us a call and our experienced and friendly staff would be happy to assist you."
+     ],
+     "list": [
+      "Home",
+      "+91 9246265566",
+      "vamshi.vkk@gmail.com"
+     ],
+     "images": [
+      "m083",
+      "m084"
+     ]
+    },
+    {
+     "heading": "Customer Support",
+     "paragraphs": [],
+     "list": [
+      "Monday - Sunday 09:00 - 18:00"
+     ],
+     "images": []
+    },
+    {
+     "heading": "Send Message",
+     "paragraphs": [
+      "Have a query? Submit to us here.",
+      "Call us TODAY for a FREE Quote - Your Home or Commercial Space : +91 9246265566"
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "services-more",
+   "title": "Our Services",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [
+      "Home",
+      "What We Do"
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  }
+ ]
+}

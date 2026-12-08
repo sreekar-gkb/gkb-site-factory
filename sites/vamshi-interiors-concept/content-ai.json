@@ -1,0 +1,153 @@
+{
+ "photos": {
+  "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
+  "hero": "m006",
+  "intro": "m051",
+  "featured": [
+   "m020",
+   "m022",
+   "m030",
+   "m037",
+   "m047",
+   "m052",
+   "m058",
+   "m090"
+  ],
+  "logos": [
+   "m001",
+   "m005",
+   "m007"
+  ],
+  "people": [
+   "m054",
+   "m087"
+  ],
+  "decorative": [
+   "m003",
+   "m004",
+   "m011",
+   "m013",
+   "m014",
+   "m017",
+   "m021",
+   "m023",
+   "m033",
+   "m035",
+   "m044",
+   "m045",
+   "m065",
+   "m066",
+   "m067",
+   "m068",
+   "m069",
+   "m076",
+   "m082",
+   "m089"
+  ],
+  "notes": "Most photos are sharp and of good quality, but some have text overlays or watermarks."
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+   "problems": [
+    "hero: no block /#0 (that page has 0 blocks)",
+    "intro: text pointer must be [page, block] or a string, got 4",
+    "highlights: Cannot read properties of undefined (reading 'map')",
+    "stats: Cannot read properties of undefined (reading 'map')",
+    "testimonials: Cannot read properties of undefined (reading 'map')",
+    "aboutPage: text pointer must be [page, block] or a string, got 3",
+    "products: Cannot read properties of undefined (reading 'map')",
+    "process: Cannot read properties of undefined (reading 'map')",
+    "team: Cannot read properties of undefined (reading 'map')",
+    "news: Cannot read properties of undefined (reading 'map')",
+    "careers: no harvested page \"undefined\" (pages: /, /about, /residential, /office, /commercial, /gallery, /contact, /services)",
+    "blog: Cannot read properties of undefined (reading 'map')"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 2,
+   "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+   "problems": [
+    "intro: text pointer must be [page, block] or a string, got 4",
+    "stats: Cannot read properties of undefined (reading 'map')",
+    "aboutPage: text pointer must be [page, block] or a string, got 3",
+    "careers: no harvested page \"\" (pages: /, /about, /residential, /office, /commercial, /gallery, /contact, /services)"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 3,
+   "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+   "problems": [
+    "intro: text pointer must be [page, block] or a string, got 4",
+    "aboutPage: text pointer must be [page, block] or a string, got 3",
+    "careers: no harvested page \"/careers-page-path\" (pages: /, /about, /residential, /office, /commercial, /gallery, /contact, /services)"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 4,
+   "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+   "problems": [
+    "careers: no harvested page \"undefined\" (pages: /, /about, /residential, /office, /commercial, /gallery, /contact, /services)"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  }
+ ],
+ "salvaged": {
+  "left": [
+   "careers"
+  ],
+  "note": "no clean map after 4 rounds: the newest map was used without these optional sections"
+ },
+ "result": {
+  "dropped": [
+   "hero.heading \"ABOUT US\" replaced by \"Vamshi interiors\"",
+   "servicePages: no service has text or photos",
+   "highlights: no items",
+   "stats: no numbers",
+   "testimonials: no reviews",
+   "products: no groups",
+   "blog: no posts",
+   "process: fewer than 2 steps",
+   "clients: no names or logos",
+   "team: no members",
+   "news: no items"
+  ],
+  "photos": "69/90",
+  "sections": [
+   "hero",
+   "intro",
+   "services",
+   "featured",
+   "aboutPage",
+   "gallery",
+   "video",
+   "contact"
+  ],
+  "unused": 0,
+  "pages": [
+   "/ (home)",
+   "/about (about + more)",
+   "/residential (page)",
+   "/office (page)",
+   "/commercial (page)",
+   "/gallery (gallery + more)",
+   "/contact (contact + more)",
+   "/services (services + more)"
+  ],
+  "pageNotes": [
+   "menu: / (\"Home\") repeats a menu entry: left out of the menu"
+  ]
+ }
+}

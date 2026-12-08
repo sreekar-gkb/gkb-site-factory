@@ -1,0 +1,194 @@
+{
+ "palette": {
+  "bg": "#18120e",
+  "surface": "#241a14",
+  "raised": "#31231c",
+  "ink": "#f2ece9",
+  "muted": "#afa6a1",
+  "accent": "#0000ee",
+  "accentInk": "#ffffff",
+  "accentText": "#8383ff",
+  "paper": "#f0f0f8",
+  "paperInk": "#211812",
+  "paperMuted": "#675f5c",
+  "paperAccent": "#0000ee"
+ },
+ "fonts": {
+  "display": "Arimo",
+  "body": "Arimo",
+  "css": "https://fonts.googleapis.com/css2?family=Arimo:wght@400;600&display=swap",
+  "weight": 600
+ },
+ "motion": "editorial",
+ "radius": "soft",
+ "home": "showcase",
+ "pageImages": {
+  "about": "m001",
+  "products": "m001",
+  "services": "m001",
+  "process": "m001",
+  "careers": "m001",
+  "gallery": "m001",
+  "clients": "m001",
+  "team": "m001",
+  "news": "m001",
+  "blog": "m001",
+  "contact": "m001"
+ },
+ "fontPair": "own-arimo",
+ "ground": "espresso",
+ "brandAccent": "#0000ee",
+ "mode": "light",
+ "rhythm": "ground-first",
+ "shape": "arch",
+ "cards": "glass",
+ "buttons": "soft",
+ "heads": "italic",
+ "eyebrow": "line",
+ "texture": "grain",
+ "recipe": {
+  "hero": "panorama",
+  "about": "badge",
+  "services": "cards",
+  "highlights": "icons",
+  "projects": "grid",
+  "stats": "inline",
+  "process": "zigzag",
+  "reviews": "carousel",
+  "logos": "marquee",
+  "cta": "photo",
+  "pageHero": "mosaic",
+  "footer": "panel"
+ },
+ "params": {
+  "hero": {
+   "flip": "no",
+   "ratio": "wide",
+   "orn": "line",
+   "align": "start"
+  },
+  "about": {
+   "flip": "no",
+   "ratio": "wide",
+   "orn": "grid"
+  },
+  "services": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "highlights": {
+   "orn": "ring"
+  },
+  "projects": {
+   "ratio": "wide",
+   "orn": "line",
+   "plane": "flat"
+  },
+  "stats": {
+   "orn": "none",
+   "align": "start"
+  },
+  "process": {
+   "flip": "no",
+   "orn": "line",
+   "plane": "flat"
+  },
+  "reviews": {
+   "orn": "none",
+   "plane": "flat"
+  },
+  "logos": {
+   "orn": "none"
+  },
+  "cta": {
+   "ratio": "wide",
+   "align": "center"
+  },
+  "pageHero": {
+   "flip": "no",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "footer": {
+   "orn": "none",
+   "align": "center",
+   "plane": "layered"
+  },
+  "motion": {
+   "reveal": "scale",
+   "pace": "even"
+  }
+ },
+ "layout": {
+  "hero": {
+   "variant": "panorama",
+   "params": {
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "line",
+    "align": "start"
+   }
+  },
+  "about": {
+   "variant": "badge",
+   "params": {
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "grid"
+   }
+  },
+  "services": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "highlights": null,
+  "projects": {
+   "variant": "grid",
+   "params": {
+    "ratio": "wide",
+    "orn": "line",
+    "plane": "flat"
+   }
+  },
+  "stats": null,
+  "process": null,
+  "reviews": null,
+  "logos": null,
+  "cta": {
+   "variant": "photo",
+   "params": {
+    "ratio": "wide",
+    "align": "center"
+   }
+  },
+  "pageHero": {
+   "variant": "mosaic",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "footer": {
+   "variant": "panel",
+   "params": {
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   }
+  },
+  "motion": {
+   "variant": "editorial",
+   "params": {
+    "reveal": "scale",
+    "pace": "even"
+   }
+  }
+ },
+ "note": "The light mode with arch shapes and glass cards creates a premium, airy residential feel that complements their 2013 heritage and commitment to meaningful dialogue, while the editorial motion and grain texture add a crafted, timeless quality. (chosen by qwen/qwen3.8-27b; brand colours #0000ee, #116dff)"
+}

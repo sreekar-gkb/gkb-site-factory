@@ -1,0 +1,585 @@
+{
+ "business": {
+  "name": "Lucky interiors",
+  "tagline": "Lucky Interiors,Home Interior Designing Firm located in Nallagandla,Serlingampally,Hyderabad , Get Amazing Interior Designing Services for your Home at",
+  "description": "Lucky Home Interiors was created in 2013. Since then, we have grown into a family of creative and innovative interior designers who are committed to excellence and unparalleled design. We believe creative designs are the result of meaningful dialogue and trust between the interior designer and client. In every project, we strive to fully understand our clients’ needs and apply their feedback and ideas into our designs. We do, however, use our expertise to ensure that the end result is professional and satisfactory to the client . Contact us today to see how we can get you started.",
+  "website": "https://www.luckyinteriorshyd.com/",
+  "phones": [
+   "+91 99890 10288",
+   "+91 99595 34368"
+  ],
+  "emails": [
+   "luckyinteriorshome@gmail.com"
+  ],
+  "whatsapp": "",
+  "address": "7-1/92/B/HIG,Nallangadla,Opp.Aparna Sarovar,Serlingampally,Hyderabad-500019.",
+  "hours": "",
+  "socials": {
+   "facebook": "https://www.facebook.com/luckyinteriorshome/",
+   "instagram": "https://www.instagram.com/luckyinteriorshyd/",
+   "youtube": "https://www.youtube.com/channel/UCMilSjaxvBvGI8sSJBWhFHg?view_as=subscriber"
+  },
+  "map": "",
+  "city": "Hyderabad",
+  "geo": {
+   "lat": 17.4796,
+   "lng": 78.320888
+  }
+ },
+ "logo": null,
+ "hero": {
+  "heading": "Lucky Interiors",
+  "sub": "The Design You Always Dreamed Of",
+  "image": "m001",
+  "ctas": [
+   "Call Now",
+   "Get in Touch"
+  ]
+ },
+ "intro": {
+  "eyebrow": "Our Story",
+  "heading": "Our Story",
+  "paragraphs": [
+   "Lucky Home Interiors was created in 2013. Since then, we have grown into a family of creative and innovative interior designers who are committed to excellence and unparalleled design. We believe creative designs are the result of meaningful dialogue and trust between the interior designer and client. In every project, we strive to fully understand our clients’ needs and apply their feedback and ideas into our designs. We do, however, use our expertise to ensure that the end result is professional and satisfactory to the client . Contact us today to see how we can get you started."
+  ],
+  "image": "m010",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": "Services We Offer",
+  "items": [
+   {
+    "title": "Spatial Planning",
+    "text": "Our Spatial Planning services suit each client’s specific needs, requirements and taste. Our interior designers do everything to reflect our client’s desires and translate those into a design that hits all the right notes. Contact us today to see what we are able to do to transform your space.",
+    "image": "m011"
+   },
+   {
+    "title": "Pre-Designing Consultation",
+    "text": "Sometimes the little things make all the difference. With our Pre-Designing Consultation services, we’ll be able to visit your space and illustrate the project. Whatever your interior design needs may be, our team of experts and designers are here to make sure you feel at home in the space you live or work in. Contact us today and get started."
+   },
+   {
+    "title": "Lighting Design Consultation",
+    "text": "From furnishings and material selection to interior architectural planning, we imbue each space with the owner’s unique style and personality. Brighten up your space with our decorative and functional Lighting Design Consultation that meet the needs of each area. Get in touch with us today to start benefiting from our outstanding services."
+   }
+  ]
+ },
+ "featured": {
+  "heading": "Our Projects",
+  "images": [
+   "m017",
+   "m030",
+   "m065"
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": "Kitcheninteriors",
+    "images": [
+     "m061",
+     "m062",
+     "m063",
+     "m064"
+    ]
+   },
+   {
+    "title": "Bedroominteriors",
+    "images": [
+     "m065",
+     "m066",
+     "m067",
+     "m068",
+     "m069",
+     "m070",
+     "m071",
+     "m072"
+    ]
+   }
+  ]
+ },
+ "blog": {
+  "intro": [],
+  "posts": [
+   {
+    "image": "m073",
+    "title": "Choosing the best TV unit design for your living room is a very important decision when it comes to designing interiors for your home as it is a stand out element . TV stand/unit designs are of various kinds and unusual angles , henceforth it becomes difficult in choosing the right TV unit design , these pictures are from our latest project Aparna Silver Oaks Hyderabad .",
+    "text": "TV unit"
+   }
+  ]
+ },
+ "contact": {
+  "heading": "Contact us",
+  "intro": ""
+ },
+ "labels": {
+  "gallery": "Portfolio"
+ },
+ "footer": {
+  "about": "",
+  "services": []
+ },
+ "images": [
+  {
+   "id": "m001",
+   "src": "/media/m001.webp",
+   "w": 1280,
+   "h": 800,
+   "alt": "Interior by Lucky interiors, photo 1"
+  },
+  {
+   "id": "m010",
+   "src": "/media/m010.webp",
+   "w": 803,
+   "h": 602,
+   "alt": "Interior by Lucky interiors, photo 2"
+  },
+  {
+   "id": "m011",
+   "src": "/media/m011.webp",
+   "w": 300,
+   "h": 418,
+   "alt": "Interior by Lucky interiors, photo 3"
+  },
+  {
+   "id": "m016",
+   "src": "/media/m016.webp",
+   "w": 909,
+   "h": 438,
+   "alt": "Aparna Silver Oaks Project by Lucky interiors, photo 1"
+  },
+  {
+   "id": "m017",
+   "src": "/media/m017.webp",
+   "w": 925,
+   "h": 541,
+   "alt": "Interior by Lucky interiors, photo 5"
+  },
+  {
+   "id": "m018",
+   "src": "/media/m018.webp",
+   "w": 925,
+   "h": 541,
+   "alt": "Western Exotica Project by Lucky interiors, photo 1"
+  },
+  {
+   "id": "m019",
+   "src": "/media/m019.webp",
+   "w": 925,
+   "h": 541,
+   "alt": "Western Exotica Project by Lucky interiors, photo 2"
+  },
+  {
+   "id": "m024",
+   "src": "/media/m024.webp",
+   "w": 925,
+   "h": 541,
+   "alt": "Western Exotica Project by Lucky interiors, photo 3"
+  },
+  {
+   "id": "m025",
+   "src": "/media/m025.webp",
+   "w": 925,
+   "h": 541,
+   "alt": "Western Exotica Project by Lucky interiors, photo 4"
+  },
+  {
+   "id": "m030",
+   "src": "/media/m030.webp",
+   "w": 855,
+   "h": 520,
+   "alt": "Interior by Lucky interiors, photo 10"
+  },
+  {
+   "id": "m041",
+   "src": "/media/m041.webp",
+   "w": 909,
+   "h": 438,
+   "alt": "Western Exotica Project by Lucky interiors, photo 5"
+  },
+  {
+   "id": "m061",
+   "src": "/media/m061.webp",
+   "w": 671,
+   "h": 503,
+   "alt": "Kitcheninteriors by Lucky interiors, photo 1"
+  },
+  {
+   "id": "m062",
+   "src": "/media/m062.webp",
+   "w": 756,
+   "h": 503,
+   "alt": "Kitcheninteriors by Lucky interiors, photo 2"
+  },
+  {
+   "id": "m063",
+   "src": "/media/m063.webp",
+   "w": 756,
+   "h": 503,
+   "alt": "Kitcheninteriors by Lucky interiors, photo 3"
+  },
+  {
+   "id": "m064",
+   "src": "/media/m064.webp",
+   "w": 756,
+   "h": 503,
+   "alt": "Kitcheninteriors by Lucky interiors, photo 4"
+  },
+  {
+   "id": "m065",
+   "src": "/media/m065.webp",
+   "w": 897,
+   "h": 504,
+   "alt": "Bedroominteriors by Lucky interiors, photo 1"
+  },
+  {
+   "id": "m066",
+   "src": "/media/m066.webp",
+   "w": 897,
+   "h": 504,
+   "alt": "Bedroominteriors by Lucky interiors, photo 2"
+  },
+  {
+   "id": "m067",
+   "src": "/media/m067.webp",
+   "w": 883,
+   "h": 504,
+   "alt": "Bedroominteriors by Lucky interiors, photo 3"
+  },
+  {
+   "id": "m068",
+   "src": "/media/m068.webp",
+   "w": 689,
+   "h": 504,
+   "alt": "Bedroominteriors by Lucky interiors, photo 4"
+  },
+  {
+   "id": "m069",
+   "src": "/media/m069.webp",
+   "w": 673,
+   "h": 504,
+   "alt": "Bedroominteriors by Lucky interiors, photo 5"
+  },
+  {
+   "id": "m070",
+   "src": "/media/m070.webp",
+   "w": 757,
+   "h": 504,
+   "alt": "Bedroominteriors by Lucky interiors, photo 6"
+  },
+  {
+   "id": "m071",
+   "src": "/media/m071.webp",
+   "w": 757,
+   "h": 504,
+   "alt": "Bedroominteriors by Lucky interiors, photo 7"
+  },
+  {
+   "id": "m072",
+   "src": "/media/m072.webp",
+   "w": 757,
+   "h": 504,
+   "alt": "Bedroominteriors by Lucky interiors, photo 8"
+  },
+  {
+   "id": "m073",
+   "src": "/media/m073.webp",
+   "w": 454,
+   "h": 341,
+   "alt": "Interior by Lucky interiors, photo 24"
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "from": "/",
+   "label": "Home",
+   "kind": "home"
+  },
+  {
+   "path": "/portfolio",
+   "from": "/portfolio",
+   "label": "Portfolio",
+   "kind": "gallery",
+   "more": "portfolio-more"
+  },
+  {
+   "path": "/gallery",
+   "from": "/gallery",
+   "label": "Gallery",
+   "kind": "page",
+   "ref": "gallery"
+  },
+  {
+   "path": "/livingroominteriors",
+   "from": "/livingroominteriors",
+   "label": "Livingroom",
+   "kind": "gallery",
+   "ref": "0"
+  },
+  {
+   "path": "/kitcheninteriors",
+   "from": "/kitcheninteriors",
+   "label": "Kitchen",
+   "kind": "gallery",
+   "ref": "1"
+  },
+  {
+   "path": "/bedroominteriors",
+   "from": "/bedroominteriors",
+   "label": "Bedroom",
+   "kind": "page",
+   "ref": "bedroominteriors"
+  },
+  {
+   "path": "/brands",
+   "from": "/brands",
+   "label": "Brands",
+   "kind": "page",
+   "ref": "brands"
+  },
+  {
+   "path": "/blog",
+   "from": "/blog",
+   "label": "Blog",
+   "kind": "blog"
+  },
+  {
+   "path": "/post/amazing-ways-to-design-your-tv-unit-for-living-room",
+   "from": "/post/amazing-ways-to-design-your-tv-unit-for-living-room",
+   "label": "Amazing ways to design your TV unit for",
+   "kind": "page",
+   "ref": "post-amazing-ways-to-design-your-tv-unit-for-living-room"
+  },
+  {
+   "path": "/tribondply",
+   "from": "/tribondply",
+   "label": "Tribondply Plywood & Block Board",
+   "kind": "page",
+   "ref": "tribondply"
+  }
+ ],
+ "menu": [
+  {
+   "label": "Home",
+   "path": "/",
+   "children": []
+  },
+  {
+   "label": "Portfolio",
+   "path": "/portfolio",
+   "children": []
+  },
+  {
+   "label": "Gallery",
+   "path": "/gallery",
+   "children": [
+    {
+     "label": "Livingroom",
+     "path": "/livingroominteriors"
+    },
+    {
+     "label": "Kitchen",
+     "path": "/kitcheninteriors"
+    },
+    {
+     "label": "Bedroom",
+     "path": "/bedroominteriors"
+    }
+   ]
+  },
+  {
+   "label": "Brands",
+   "path": "/brands",
+   "children": []
+  },
+  {
+   "label": "Blog",
+   "path": "/blog",
+   "children": []
+  },
+  {
+   "label": "Amazing ways to design your TV unit for",
+   "path": "/post/amazing-ways-to-design-your-tv-unit-for-living-room",
+   "children": []
+  },
+  {
+   "label": "Tribondply Plywood & Block Board",
+   "path": "/tribondply",
+   "children": []
+  }
+ ],
+ "extraPages": [
+  {
+   "id": "portfolio-more",
+   "title": "Portfolio",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Complete Home Interiors",
+     "paragraphs": [
+      "Lucky Interiors is one among the Best Interior Designing Companies in Kukatpally Hyderabad. We offer complete home interior services which majorly include Living room interiors , Kitchen Interiors , Bedroom Interiors , and also design other areas of the home, we specialize in designing customized doors,wardrobes,partitions,pooja mandirs, and designing your balcony or lawn space beautifully. Ceiling adds a lot of depth and intensity to the the interior of your home, we provide enormous amazing ceiling designs as per the requirement to the home."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Aparna Silver Oaks Project",
+     "paragraphs": [
+      "Lucky Interiors has designed multiple projects in Aparna Silver Oaks in which one of our project is of Mr Princy Samuel , the end product has been very well appreciated by our client and his family , thank you for making us allow to design your dream home."
+     ],
+     "list": [],
+     "images": [
+      "m016"
+     ]
+    },
+    {
+     "heading": "Western Exotica Project",
+     "paragraphs": [
+      "Lucky Interiors has designed this projects in Western Exotica, Kondapur . The main Agenda for this project was to keep the interiors classy, the color palette chosen was brown and its contrast colors , we received a good feedback from our customers :) .",
+      "Lucky Interiors has designed multiple projects in Aparna Silver Oaks in which one of our project is of Mr Venkata Ramana , the end product has been very well appreciated by our client and his family , thank you for making us allow to design your dream home."
+     ],
+     "list": [],
+     "images": [
+      "m018",
+      "m019",
+      "m024",
+      "m025",
+      "m041"
+     ]
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "gallery",
+   "title": "Gallery",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Designing Ideas For Your House",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "bedroominteriors",
+   "title": "Bedroom",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m065",
+      "m066",
+      "m067",
+      "m068",
+      "m069",
+      "m070",
+      "m071",
+      "m072"
+     ]
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "brands",
+   "title": "Brands",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Association With",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "19 MM Thick I.S.I 710 'BWP' Grade \"TRIBONDPLY\" Plywood",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Kitchen Beneath Platform ( 19 MM Thick I.S.I 710 'BWP' Grade \"GREEN PLY\" Plywood",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Inside the car case 0.8 thick. Half white Laminate",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "External Texture/ Glossy Laminates",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Adhesives",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "And Also",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "post-amazing-ways-to-design-your-tv-unit-for-living-room",
+   "title": "Amazing ways to design your TV unit for",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [
+      "Choosing the best TV unit design for your living room is a very important decision when it comes to designing interiors for your home as it is a stand out element . TV stand/unit designs are of various kinds and unusual angles , henceforth it becomes difficult in choosing the right TV unit design , these pictures are from our latest project Aparna Silver Oaks Hyderabad ."
+     ],
+     "list": [
+      "TV unit",
+      "TV unit design for Living room",
+      "Living Room Interiors",
+      "TV unit Interiors",
+      "Artifacts for TV unit"
+     ],
+     "images": []
+    },
+    {
+     "heading": "Comments",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "tribondply",
+   "title": "Tribondply Plywood & Block Board",
+   "intro": [
+    "Plywood is majorly needed where one requires higher quality, high strength sheet material. It must resist cracking, breaking,bending, warping and twisting. Tribondply is a trusted plywood company ensuring all the key details. Tribondply has been developed suiting all parameters of IS:710.It comes with 10 year warranty. It is Borer-termite proof and is available at a very affordable price."
+   ],
+   "sections": [
+    {
+     "heading": "About",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  }
+ ]
+}

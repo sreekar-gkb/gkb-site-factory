@@ -1,0 +1,256 @@
+{
+ "decorative": [
+  "m003",
+  "m004",
+  "m005",
+  "m011",
+  "m013",
+  "m014",
+  "m017",
+  "m021",
+  "m023",
+  "m033",
+  "m035",
+  "m044",
+  "m045",
+  "m065",
+  "m066",
+  "m067",
+  "m068",
+  "m069",
+  "m076",
+  "m082",
+  "m089"
+ ],
+ "business": {
+  "phones": [
+   "+700-231-0025",
+   "925-236-7498",
+   "+91 9246265566",
+   "+91 7842775566"
+  ],
+  "emails": [],
+  "address": [
+   "/contact",
+   8
+  ]
+ },
+ "description": [
+  "/about",
+  3
+ ],
+ "hero": {
+  "heading": [
+   "/about",
+   1
+  ],
+  "sub": [
+   "/about",
+   3
+  ],
+  "image": "m006",
+  "ctas": [
+   "Call Now",
+   "Get Free Consultation"
+  ]
+ },
+ "stats": {
+  "items": []
+ },
+ "intro": {
+  "eyebrow": "About",
+  "heading": [
+   "/about",
+   3
+  ],
+  "paragraphs": [
+   [
+    "/about",
+    4
+   ],
+   [
+    "/about",
+    5
+   ]
+  ],
+  "image": "m051",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": [
+   "/services",
+   1
+  ],
+  "items": [
+   {
+    "title": [
+     "/services",
+     4
+    ],
+    "image": "m085"
+   },
+   {
+    "title": [
+     "/services",
+     6
+    ],
+    "image": "m086"
+   },
+   {
+    "title": [
+     "/services",
+     8
+    ],
+    "image": "m087"
+   },
+   {
+    "title": [
+     "/services",
+     10
+    ],
+    "image": "m088"
+   },
+   {
+    "title": [
+     "/services",
+     12
+    ],
+    "image": "m089"
+   },
+   {
+    "title": [
+     "/services",
+     14
+    ],
+    "image": "m090"
+   }
+  ]
+ },
+ "servicePages": [],
+ "highlights": {
+  "heading": "",
+  "items": []
+ },
+ "featured": {
+  "heading": [
+   "/residential",
+   1
+  ],
+  "images": [
+   "m007",
+   "m008",
+   "m009",
+   "m010",
+   "m011",
+   "m012",
+   "m013",
+   "m014",
+   "m015",
+   "m016",
+   "m017",
+   "m018"
+  ]
+ },
+ "testimonials": {
+  "heading": "",
+  "intro": "",
+  "items": []
+ },
+ "process": {
+  "heading": "",
+  "steps": []
+ },
+ "clients": {
+  "heading": "",
+  "names": [],
+  "logos": []
+ },
+ "team": {
+  "heading": "",
+  "members": []
+ },
+ "news": {
+  "heading": "",
+  "items": []
+ },
+ "aboutPage": {
+  "heading": [
+   "/about",
+   1
+  ],
+  "intro": [
+   [
+    "/about",
+    3
+   ]
+  ],
+  "sections": [
+   {
+    "heading": [
+     "/about",
+     3
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      4
+     ],
+     [
+      "/about",
+      5
+     ]
+    ]
+   }
+  ],
+  "images": [
+   "m002",
+   "m003",
+   "m004",
+   "m005"
+  ]
+ },
+ "products": {
+  "heading": "",
+  "groups": []
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": [
+     "/gallery",
+     1
+    ],
+    "images": [
+     [
+      "/gallery",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ "blog": {
+  "posts": []
+ },
+ "video": {
+  "title": "",
+  "youtube": ""
+ },
+ "contact": {
+  "heading": [
+   "/contact",
+   1
+  ],
+  "intro": [
+   "/contact",
+   4
+  ]
+ },
+ "labels": {
+  "gallery": "Portfolio",
+  "about": "About Us",
+  "services": "Our Services",
+  "contact": "Contact Us"
+ },
+ "pages": {}
+}

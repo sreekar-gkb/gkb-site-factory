@@ -1,0 +1,128 @@
+{
+ "started": "2026-12-08T08:35:34.490Z",
+ "steps": [
+  {
+   "name": "Pick the next business",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Harvest their website (slow, polite)",
+   "ok": true,
+   "seconds": 212,
+   "exit": 0
+  },
+  {
+   "name": "Screenshot their current site",
+   "ok": true,
+   "seconds": 401,
+   "exit": 0
+  },
+  {
+   "name": "AI content map",
+   "ok": true,
+   "seconds": 272,
+   "exit": 0
+  },
+  {
+   "name": "AI design spec",
+   "ok": true,
+   "seconds": 9,
+   "exit": 0
+  },
+  {
+   "name": "Build the site",
+   "ok": true,
+   "seconds": 29,
+   "exit": 0
+  },
+  {
+   "name": "Verify (16 checks)",
+   "ok": false,
+   "seconds": 357,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 1 (16 checks)",
+   "ok": true,
+   "seconds": 429,
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 1 (16 checks))",
+   "ok": true,
+   "seconds": 29,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 1 (16 checks)",
+   "ok": false,
+   "seconds": 286,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 2 (16 checks)",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 2 (16 checks))",
+   "ok": true,
+   "seconds": 20,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 2 (16 checks)",
+   "ok": false,
+   "seconds": 283,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 3 (16 checks)",
+   "ok": false,
+   "seconds": 0,
+   "exit": 3
+  },
+  {
+   "name": "Side-by-side comparison",
+   "ok": true,
+   "seconds": 34,
+   "exit": 0
+  }
+ ],
+ "attempts": [
+  {
+   "name": "Vamshi interiors",
+   "website": "https://www.vamshiinteriors.com/",
+   "outcome": "failed",
+   "why": "verification failed",
+   "minutes": 36
+  },
+  {
+   "name": "Lucky interiors",
+   "website": "https://www.luckyinteriorshyd.com/",
+   "outcome": "failed",
+   "why": "verification failed",
+   "minutes": 75
+  }
+ ],
+ "target": {
+  "slug": "042-lucky-interiors",
+  "name": "Lucky interiors",
+  "website": "https://www.luckyinteriorshyd.com/",
+  "score": 59.4,
+  "reach": 64.5,
+  "rank": 31,
+  "project": "lucky-interiors-concept",
+  "gate": {
+   "pages": 1,
+   "words": 394,
+   "photos": 13
+  }
+ },
+ "outcome": "failed",
+ "why": "verification failed",
+ "finished": "2026-12-08T09:50:55.769Z"
+}

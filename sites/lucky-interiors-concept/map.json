@@ -1,0 +1,281 @@
+{
+ "decorative": [
+  "m002",
+  "m003",
+  "m004",
+  "m005",
+  "m006",
+  "m007",
+  "m008",
+  "m009",
+  "m011",
+  "m012",
+  "m013",
+  "m014",
+  "m015",
+  "m020",
+  "m021",
+  "m022",
+  "m023",
+  "m026",
+  "m027",
+  "m028",
+  "m029",
+  "m031",
+  "m032",
+  "m033",
+  "m034",
+  "m035",
+  "m036",
+  "m037",
+  "m038",
+  "m039",
+  "m040",
+  "m042",
+  "m043",
+  "m044",
+  "m045",
+  "m046",
+  "m047",
+  "m048",
+  "m049",
+  "m050",
+  "m051",
+  "m052",
+  "m053",
+  "m054",
+  "m055",
+  "m056",
+  "m057",
+  "m058",
+  "m059",
+  "m060",
+  "m073"
+ ],
+ "business": {
+  "phones": [
+   "+91 9989010288",
+   "9959534368"
+  ],
+  "emails": [
+   "luckyinteriorshome@gmail.com"
+  ],
+  "address": [
+   "/",
+   36
+  ]
+ },
+ "description": [
+  "/",
+  20
+ ],
+ "hero": {
+  "heading": [
+   "/",
+   1
+  ],
+  "sub": [
+   "/",
+   2
+  ],
+  "image": "m001",
+  "ctas": [
+   "Call Now",
+   "Get in Touch"
+  ]
+ },
+ "intro": {
+  "eyebrow": "Our Story",
+  "heading": [
+   "/",
+   16
+  ],
+  "paragraphs": [
+   [
+    "/",
+    20
+   ]
+  ],
+  "image": "m010",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": [
+   "/",
+   22
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     25
+    ],
+    "text": [
+     "/",
+     27
+    ],
+    "image": "m011"
+   },
+   {
+    "title": [
+     "/",
+     28
+    ],
+    "text": [
+     "/",
+     30
+    ],
+    "image": null
+   },
+   {
+    "title": [
+     "/",
+     31
+    ],
+    "text": [
+     "/",
+     33
+    ],
+    "image": null
+   }
+  ]
+ },
+ "servicePages": [],
+ "highlights": {
+  "heading": null,
+  "items": []
+ },
+ "featured": {
+  "heading": [
+   "/",
+   4
+  ],
+  "images": [
+   "m014",
+   "m017",
+   "m030",
+   "m044",
+   "m055",
+   "m065"
+  ]
+ },
+ "process": {
+  "heading": null,
+  "steps": []
+ },
+ "clients": {
+  "heading": null,
+  "names": [],
+  "logos": []
+ },
+ "team": {
+  "heading": [
+   "/",
+   17
+  ],
+  "members": [
+   {
+    "name": [
+     "/",
+     18
+    ],
+    "role": [
+     "/",
+     19
+    ],
+    "paragraphs": [],
+    "image": null
+   },
+   {
+    "name": [
+     "/",
+     19
+    ],
+    "role": [
+     "/",
+     18
+    ],
+    "paragraphs": [],
+    "image": null
+   }
+  ]
+ },
+ "news": {
+  "heading": null,
+  "items": []
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": [
+     "/livingroominteriors",
+     0
+    ],
+    "images": [
+     [
+      "/livingroominteriors",
+      0
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/kitcheninteriors",
+     0
+    ],
+    "images": [
+     [
+      "/kitcheninteriors",
+      0
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/bedroominteriors",
+     0
+    ],
+    "images": [
+     [
+      "/bedroominteriors",
+      0
+     ]
+    ]
+   }
+  ]
+ },
+ "blog": {
+  "posts": [
+   [
+    "m073",
+    [
+     "/post/amazing-ways-to-design-your-tv-unit-for-living-room",
+     0
+    ],
+    [
+     "/post/amazing-ways-to-design-your-tv-unit-for-living-room",
+     1,
+     0
+    ]
+   ]
+  ]
+ },
+ "video": {
+  "title": null,
+  "youtube": null
+ },
+ "contact": {
+  "heading": [
+   "/",
+   35
+  ],
+  "intro": [
+   "/",
+   36
+  ]
+ },
+ "labels": {
+  "gallery": "Portfolio"
+ },
+ "pages": {}
+}
