@@ -86,7 +86,9 @@ for (const check of failed) {
       else if (SMALLER[s]) setSlot(s, SMALLER[s].filter(v => v !== spec.recipe[s]), {}, 'photos stretched: a layout that shows them smaller') || otherVariant(s, 'photos stretched: a layout that shows them smaller');
       else otherVariant(s, 'photos stretched: a layout that shows them smaller');
     }
-    for (const s of slotsIn(d, /hard: (\w+):/g).filter(x => !soft.includes(x) && !sharper.slots.includes(x))) {
+    // Every section named in a "cropped too hard: a: x (..), b: y (..)" list, not only the first after "hard:"
+    // (ISHERA run 58: "about: m017 (..), highlights: m028 (..)" fixed the about photo and never the highlights).
+    for (const s of slotsIn(d, /(\w+): [\w-]+\.\w+ \(\d+x\d+ in a/g).filter(x => !soft.includes(x) && !sharper.slots.includes(x))) {
       const m = new RegExp(`${s}: \\S+ \\((\\d+)x(\\d+) in a`).exec(d);
       const want = m ? { ratio: +m[1] >= +m[2] * 1.15 ? 'wide' : +m[2] >= +m[1] * 1.15 ? 'tall' : 'square' } : { ratio: 'auto' };
       setSlot(s, [spec.recipe[s]], want, 'photos cropped: frames follow the photos\' shape', true) || setSlot(s, L.variants(s).filter(v => v !== spec.recipe[s]), want, 'photos cropped: frames follow the photos\' shape', true) || otherVariant(s, 'photos stretched or cropped');
