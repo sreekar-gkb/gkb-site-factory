@@ -19,6 +19,7 @@ import { createRequire } from 'node:module';
 import { chromium } from 'playwright';
 import { isErrorPage, isTheirPage } from './lib/map.mjs';
 import { uiChecks } from './ui-checks.mjs';
+import { eachPage } from './lib/parallel.mjs';
 
 const require = createRequire(import.meta.url);
 const AXE = fs.readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
@@ -101,9 +102,11 @@ let allText = '';
 const imgSeen = new Map();
 const links = new Set();
 const gkbFails = [], loadFails = [];
-for (const p of paths) {
+// Every page, several tabs at once (lib/parallel.mjs); each page's findings are gathered in page order.
+const loaded = await eachPage(paths, async () => { const c = await browser.newContext({ viewport: { width: 1440, height: 900 } }); const pg = await c.newPage(); watch(pg, 'desktop'); return { c, pg }; }, async (p, _i, { pg: page }) => {
+  const gkbFails = [], loadFails = [];
   const r = await page.goto(BASE + p, { waitUntil: 'load' }).catch(e => null);
-  if (!r || r.status() !== 200) { loadFails.push(`${p} (${r ? r.status() : 'no response'})`); continue; }
+  if (!r || r.status() !== 200) { loadFails.push(`${p} (${r ? r.status() : 'no response'})`); return { gkbFails, loadFails }; }
   await scrollAll(page);
   await page.waitForTimeout(1800); // let count-up numbers finish
   const d = await page.evaluate(() => {
@@ -128,7 +131,9 @@ for (const p of paths) {
   allText += ' ' + d.text;
   d.imgs.forEach(i => imgSeen.set(i.src, (imgSeen.get(i.src) || false) || i.ok));
   d.links.forEach(l => links.add(l.split('#')[0]));
-}
+  return { gkbFails, loadFails };
+}, t => t.c.close());
+for (const x of loaded) { gkbFails.push(...x.gkbFails); loadFails.push(...x.loadFails); }
 add(`all ${paths.length} pages load`, !loadFails.length, loadFails.join(', '));
 add('noindex, GKB strip, watermark and credit band on every page', !gkbFails.length, gkbFails.slice(0, 6).join('; '));
 
@@ -227,8 +232,8 @@ add('3D moment loads and responds', threeD, threeWhy);
 {
   const notShown = [];
   // A fresh tab per page: a reused tab restores its old scroll position on reload and would skip sections.
-  const rc = await browser.newContext({ viewport: { width: 1440, height: 900 } });
-  for (const p of paths) {
+  // Several pages at once (lib/parallel.mjs), each in its own context.
+  const seen = await eachPage(paths, () => browser.newContext({ viewport: { width: 1440, height: 900 } }), async (p, _i, rc) => {
     const rp = await rc.newPage();
     await rp.goto(BASE + p, { waitUntil: 'load' }); await rp.waitForTimeout(400);
     await rp.mouse.move(700, 450);
@@ -238,10 +243,10 @@ add('3D moment loads and responds', threeD, threeWhy);
     const hidden = await rp.evaluate(() => [...document.querySelectorAll('[data-reveal]')].filter(e => {
       const t = e.dataset.reveal === 'stagger' ? e.firstElementChild : e; return t && Number(getComputedStyle(t).opacity) < 0.9 && e.getBoundingClientRect().height > 0;
     }).map(e => `${e.tagName.toLowerCase()}.${String(e.className).split(' ')[0]}`));
-    if (hidden.length) notShown.push(`${p}: ${hidden.slice(0, 3).join(', ')}`);
     await rp.close();
-  }
-  await rc.close();
+    return hidden.length ? `${p}: ${hidden.slice(0, 3).join(', ')}` : null;
+  }, rc => rc.close());
+  notShown.push(...seen.filter(Boolean));
   add('every section appears when scrolled to', !notShown.length, notShown.slice(0, 5).join('; '));
 }
 

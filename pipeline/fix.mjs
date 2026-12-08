@@ -80,7 +80,7 @@ for (const check of failed) {
       if (s === 'hero') setSlot('hero', ['split', 'frame', 'columns', 'arch', 'stack', 'mosaic'].filter(v => v !== spec.recipe.hero), {}, 'photos stretched: a hero that shows its photo smaller') || otherVariant(s, 'photos stretched: a layout that shows them smaller');
       else otherVariant(s, 'photos stretched: a layout that shows them smaller');
     }
-    for (const s of slotsIn(d, /hard: (\w+):/g).filter(x => !soft.includes(x))) {
+    for (const s of slotsIn(d, /hard: (\w+):/g).filter(x => !soft.includes(x) && !sharper.slots.includes(x))) {
       const m = new RegExp(`${s}: \\S+ \\((\\d+)x(\\d+) in a`).exec(d);
       const want = m ? { ratio: +m[1] >= +m[2] * 1.15 ? 'wide' : +m[2] >= +m[1] * 1.15 ? 'tall' : 'square' } : { ratio: 'auto' };
       setSlot(s, [spec.recipe[s]], want, 'photos cropped: frames follow the photos\' shape', true) || setSlot(s, L.variants(s).filter(v => v !== spec.recipe[s]), want, 'photos cropped: frames follow the photos\' shape', true) || otherVariant(s, 'photos stretched or cropped');

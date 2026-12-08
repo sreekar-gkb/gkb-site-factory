@@ -15,6 +15,7 @@
 //   page weight and shifts   phone, every page: layout shift (CLS) under 0.1, no photo far larger than shown,
 //                            under 1.6 MB loaded before scrolling
 import fs from 'node:fs';
+import { eachPage } from './lib/parallel.mjs';
 
 const GKB_PHONE = '7595022726';
 const digits = s => String(s || '').replace(/\D/g, '').slice(-10);
@@ -35,10 +36,12 @@ export async function uiChecks({ browser, BASE, paths, site, add, watch }) {
   // ---------- 1. content in every frame, and photos shown well ----------
   {
     const fails = [], shown = [];
+    const outerFails = fails, outerShown = shown;
     for (const [dev, opts] of [['phone', phone], ['desktop', desk]]) {
-      const ctx = await browser.newContext(opts); const pg = await ctx.newPage(); watch(pg, `content ${dev}`);
-      for (const p of paths) {
-        if (!(await pg.goto(BASE + p, { waitUntil: 'load' }).catch(() => null))) { fails.push(`${dev} ${p}: did not load`); continue; }
+      // Several pages at once (lib/parallel.mjs); findings gathered in page order.
+      const per = await eachPage(paths, async () => { const ctx = await browser.newContext(opts); const pg = await ctx.newPage(); watch(pg, `content ${dev}`); return { ctx, pg }; }, async (p, _i, { pg }) => {
+        const fails = [], shown = [];
+        if (!(await pg.goto(BASE + p, { waitUntil: 'load' }).catch(() => null))) { fails.push(`${dev} ${p}: did not load`); return { fails, shown }; }
         await settle(pg);
         const r = await pg.evaluate(isHome => {
           const vis = el => { const b = el.getBoundingClientRect(), s = getComputedStyle(el); return b.width > 0 && b.height > 0 && s.visibility !== 'hidden' && s.display !== 'none' && +s.opacity > 0.05; };
@@ -150,8 +153,9 @@ export async function uiChecks({ browser, BASE, paths, site, add, watch }) {
         if (r.emptySections.length) fails.push(`${dev} ${p}: empty sections: ${r.emptySections.join(', ')}`);
         if (r.h1 !== 1) fails.push(`${dev} ${p}: ${r.h1} h1 headings (want exactly one)`);
         if (r.hero === false) fails.push(`${dev} /: the hero shows no photo or scene`);
-      }
-      await ctx.close();
+        return { fails, shown };
+      }, t => t.ctx.close());
+      for (const x of per) { outerFails.push(...x.fails); outerShown.push(...x.shown); }
     }
     add('every photo, frame and section has its content (phone and desktop, every page)', !fails.length, fails.slice(0, 8).join(' | '));
     add('photos shown well: not stretched, not cropped away, not repeated, no overlapping sections', !shown.length, shown.slice(0, 8).join(' | '));
@@ -217,9 +221,10 @@ export async function uiChecks({ browser, BASE, paths, site, add, watch }) {
     const fails = [], ran = new Set();
     const ctx = await browser.newContext({ ...desk, reducedMotion: 'no-preference' }); const pg = await ctx.newPage(); watch(pg, 'components');
     pg.setDefaultTimeout(10000);
-    let step = '';
     const faqName = d => d.locator('summary').innerText().then(t => t.trim().slice(0, 50)).catch(() => '?');
-    const offsite = []; pg.on('request', r => { if (r.frame() === pg.mainFrame() && r.method() === 'POST' && !r.url().startsWith(BASE)) offsite.push(r.url()); });
+    const offsite = [];
+    const noPostsAway = pg => pg.on('request', r => { if (r.frame() === pg.mainFrame() && r.method() === 'POST' && !r.url().startsWith(BASE)) offsite.push(r.url()); });
+    noPostsAway(pg);
     // Dropdowns: hover opens the panel, its first link leads to a page.
     await pg.goto(BASE + '/', { waitUntil: 'load' }); await pg.waitForTimeout(500);
     for (const dd of await pg.locator('header .nav__dd').all()) {
@@ -237,8 +242,15 @@ export async function uiChecks({ browser, BASE, paths, site, add, watch }) {
       if (!href || !paths.includes(href.replace(/\/$/, '') || '/')) fails.push(`menu "${label}": first entry leads to ${href}, not a page of the site`);
       await pg.mouse.move(5, 600);
     }
-    for (const p of paths) {
-      await pg.goto(BASE + p, { waitUntil: 'load' }).catch(() => {}); await settle(pg); step = '';
+    await ctx.close();
+    const outerFails = fails;
+    // Every page's components, several pages at once (lib/parallel.mjs), each tab like the one above.
+    const per = await eachPage(paths, async () => {
+      const c = await browser.newContext({ ...desk, reducedMotion: 'no-preference' }); const pg = await c.newPage(); watch(pg, 'components');
+      pg.setDefaultTimeout(10000); noPostsAway(pg); return { c, pg };
+    }, async (p, _i, { pg }) => {
+      const fails = []; let step = '';
+      await pg.goto(BASE + p, { waitUntil: 'load' }).catch(() => {}); await settle(pg);
       const has = s => pg.locator(s).count();
       try {
         // Carousel: next moves it (dots or scroll position change).
@@ -352,9 +364,10 @@ export async function uiChecks({ browser, BASE, paths, site, add, watch }) {
           if (!(await f.locator('[data-demo-note]').isVisible().catch(() => false))) fails.push(`${p}: the enquiry form shows no confirmation after sending`);
         }
       } catch (e) { fails.push(`${p}: ${step ? `${step}: ` : ''}${String(e.message).split('\n')[0].slice(0, 140)}`); }
-    }
+      return fails;
+    }, t => t.c.close());
+    for (const x of per) outerFails.push(...x);
     if (offsite.length) fails.push(`the demo form sent data to ${offsite[0]}`);
-    await ctx.close();
     add(`components work (${[...ran].filter(x => !x.startsWith('lightbox ')).join(', ') || 'none on this site'})`, !fails.length, fails.slice(0, 8).join(' | '));
   }
 
@@ -396,7 +409,10 @@ export async function uiChecks({ browser, BASE, paths, site, add, watch }) {
   // ---------- 7. page weight and layout shift on a phone, every page ----------
   {
     const fails = [], worst = [];
-    for (const p of paths) {
+    const outerFails = fails;
+    // Several pages at once (lib/parallel.mjs), each in a fresh context as before.
+    const per = await eachPage(paths, async () => null, async p => {
+      const fails = [];
       const ctx = await browser.newContext(phone); const pg = await ctx.newPage();
       let bytes = 0; pg.on('response', async res => { const n = Number(res.headers()['content-length'] || 0) || (await res.body().catch(() => Buffer.alloc(0))).length; bytes += n; });
       await pg.addInitScript(() => { window.__cls = 0; new PerformanceObserver(l => { for (const e of l.getEntries()) if (!e.hadRecentInput) window.__cls += e.value; }).observe({ type: 'layout-shift', buffered: true }); });
@@ -408,7 +424,9 @@ export async function uiChecks({ browser, BASE, paths, site, add, watch }) {
       if (before > 1.6e6) fails.push(`${p}: ${(before / 1048576).toFixed(1)} MB before scrolling`);
       worst.push([before, p]);
       await ctx.close();
-    }
+      return fails;
+    });
+    for (const x of per) outerFails.push(...x);
     worst.sort((a, b) => b[0] - a[0]);
     add('every page on a phone: no layout shift, right-sized photos, light first load', !fails.length, fails.length ? fails.slice(0, 6).join(' | ') : `heaviest: ${worst[0] ? `${worst[0][1]} ${(worst[0][0] / 1024).toFixed(0)} KB` : '-'}`);
   }

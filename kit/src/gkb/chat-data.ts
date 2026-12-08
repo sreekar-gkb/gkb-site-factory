@@ -21,7 +21,13 @@ type Kind = Parameters<typeof route>[0];
 const page = (kind: Kind, text: string): Link[] => { const href = route(kind); return href ? [{ text, href }] : []; };
 // Words that identify a service in a question ("ceiling", "blinds", "kitchen"); generic words are dropped.
 const STOP = new Set(['and', 'the', 'for', 'with', 'works', 'work', 'services', 'service', 'design', 'designs', 'interior', 'interiors', 'false', 'systems', 'system', 'ward']);
-const keysOf = (t: string) => t.toLowerCase().split(/[^a-z]+/).filter(w => w.length > 3 && !STOP.has(w));
+// A service named only with generic words ("Designs", "Interior Works") keeps those words: without keys it could never
+// be asked about (SN Space, run 48: its one service "Designs" had none, and the chat check failed).
+const keysOf = (t: string) => {
+  const all = t.toLowerCase().split(/[^a-z]+/).filter(w => w.length > 3);
+  const own = all.filter(w => !STOP.has(w));
+  return own.length ? own : all;
+};
 
 const CHIPS = ['What do you do?', 'See projects', 'Where are you?', 'Phone number'];
 const contact: Link[] = page('contact', label('contact', 'Contact'));

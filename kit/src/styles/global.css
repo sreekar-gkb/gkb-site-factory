@@ -252,6 +252,11 @@ html.js-motion [data-reveal]:not([data-reveal="stagger"]):not([data-reveal="clip
   transition: opacity var(--rv-d, .6s) cubic-bezier(.2,.7,.2,1), transform var(--rv-d, .6s) cubic-bezier(.2,.7,.2,1);
 }
 html.js-motion [data-reveal="stagger"]:not(.rv-done) > * { transition-delay: calc(var(--i, 0) * var(--rv-s, 80ms)); }
+/* A block still arriving (invisible, or partway through its rise) must never sit over a link and take its click:
+   Nestova's about text, rising 44 px from below, covered its "Know more" link until it settled. The block itself lets
+   clicks through until its reveal is done; links, buttons and fields inside it always take them. Nothing looks different. */
+html.js-motion [data-reveal]:not(.rv-done):not(a):not(button), html.js-motion [data-reveal="stagger"]:not(.rv-done) > :not(a):not(button) { pointer-events: none; }
+html.js-motion [data-reveal]:not(.rv-done) :is(a, button, input, select, textarea, summary, label, [tabindex]) { pointer-events: auto; }
 /* Same selector weight as the hiding rule above, plus .is-in: otherwise the hiding rule wins and a block stays invisible until .rv-done. */
 html.js-motion [data-reveal].is-in:not([data-reveal="stagger"]):not([data-reveal="clip"]):not([data-reveal="words"]):not(.rv-done), html.js-motion [data-reveal="stagger"].is-in:not(.rv-done) > * { opacity: 1; transform: none; }
 html.js-motion [data-reveal="clip"]:not(.rv-done) { clip-path: inset(100% 0 0 0); transition: clip-path .8s cubic-bezier(.7,0,.2,1); }

@@ -129,7 +129,31 @@ export function swapStretched(site, spec, details) {
       let skip = new Set();
       if (slot === 'hero' && site.hero?.image === id) { site.hero.image = pick.id; skip = new Set([site.hero]); }
       else if (slot === 'pageHero') {
-        const kind = (site.pages || []).find(p => p.path === page)?.kind || page.replace(/^\//, '');
+        const pg = (site.pages || []).find(p => p.path === page);
+        const kind = pg?.kind || page.replace(/^\//, '');
+        // Where this page's banner really comes from (kit/src/pages/[...route].astro): a service page shows its first
+        // photo, a gallery page its first group's first photo, a project or other page its own banner photo (else its
+        // first photo); only the remaining pages use spec.pageImages. Before 7 Dec 2026 every banner fix went to
+        // spec.pageImages, which those pages never read: SN Space (run 48) "fixed" the same three banners every round.
+        const svc = kind === 'service' ? site.servicePages?.find(s => s.slug === pg?.ref) : null;
+        const gal = kind === 'gallery' && pg?.ref ? site.gallery?.groups[+String(pg.ref).split(',')[0]] : null;
+        const extra = kind === 'page' || kind === 'faq' ? site.extraPages?.find(x => x.id === pg?.ref) : null;
+        const own = svc?.images || gal?.images;
+        if (own) {
+          // A sharper photo of the page's own comes first (it trades places); none: nothing changes here, and the
+          // caller moves the banner to a layout that shows it smaller.
+          const p2 = own[0] === id && (best(own.filter(x => x !== id).map(x => byId.get(x)).filter(Boolean), need) || best(own.filter(x => x !== id).map(x => byId.get(x)).filter(Boolean), need, cur));
+          if (!p2) continue;
+          const k = own.indexOf(p2.id); [own[0], own[k]] = [own[k], own[0]];
+          changed.push(`pageHero on ${page}: its own ${p2.id} (${p2.w} px) comes first, before ${id} (${cur.w} px)`); slots.add(slot);
+          continue;
+        }
+        if (extra) {
+          // Its own banner photo (a banner may repeat a photo the page shows); its photos below stay as they are.
+          extra.image = pick.id;
+          changed.push(`pageHero on ${page}: ${id} (${cur.w} px, shown ${shownW} px) -> ${pick.id} (${pick.w} px)`); slots.add(slot);
+          continue;
+        }
         spec.pageImages = { ...(spec.pageImages || {}) };
         const keys = Object.keys(spec.pageImages).filter(k => spec.pageImages[k] === id);
         if (keys.length) keys.forEach(k => { spec.pageImages[k] = pick.id; }); else spec.pageImages[kind] = pick.id;
@@ -143,6 +167,23 @@ export function swapStretched(site, spec, details) {
       }
       const kept = keepShown(site, id, pick.id, skip);
       changed.push(`${slot}${page !== '/' ? ` on ${page}` : ''}: ${id} (${cur.w} px, shown ${shownW} px) -> ${pick.id} (${pick.w} px)${kept}`);
+      slots.add(slot);
+    }
+    // Cropped too hard ("services: m005.webp (358x269 in a 358x480 frame)"): a photo of theirs shaped like the frame
+    // and large enough for it takes that place, and the layout stays. SN Space (run 48): one service, so no other
+    // services layout fit, and a landscape photo in a 4:5 card failed every round.
+    for (const m of part.matchAll(/(\w+): ([\w-]+)\.\w+ \((\d+)x(\d+) in a (\d+)x(\d+) frame\)/g)) {
+      const [, slot, id, , , fw, fh] = m, cur = byId.get(id);
+      const root = slot === 'projects' ? site.featured : slot === 'about' ? { a: site.intro, b: site.aboutPage } : slot === 'services' ? site.services : null;
+      if (!cur || !root || slots.has(slot)) continue;
+      const frame = { w: +fw, h: +fh }, need = Math.ceil(+fw / MARGIN);
+      if (close(cur, frame, 1.25)) continue; // already close in shape: the crop is the variant's, not the photo's
+      const used = page === '/' ? usedIds({ images: site.images, hero: site.hero, intro: site.intro, featured: site.featured, services: site.services, highlights: site.highlights, clients: site.clients }) : usedIds(site);
+      const pick = best(all.filter(i => i.id !== id && !used.has(i.id)), need, frame);
+      if (!pick || !close(pick, frame, 1.25)) continue;
+      if (!replaceIn(root, id, pick.id)) continue;
+      const kept = keepShown(site, id, pick.id, new Set(Object.values(root === site.featured || root === site.services ? { r: root } : root).filter(Boolean)));
+      changed.push(`${slot}${page !== '/' ? ` on ${page}` : ''}: ${id} (${cur.w}x${cur.h}, cropped in a ${fw}x${fh} frame) -> ${pick.id} (${pick.w}x${pick.h})${kept}`);
       slots.add(slot);
     }
   }
