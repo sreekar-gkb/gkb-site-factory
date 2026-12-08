@@ -165,8 +165,11 @@ for (let n = 1; n <= MAX_BUSINESSES && !stopAll; n++) {
     // Resumed past the check (compare, review, deploy): the earlier run passed it, and its look check too (it ran
     // before the comparison). Neither is run again: before 7 Dec 2026 the look check ran on a resume without the
     // check's screenshots, crashed, and the crash was taken for a look-alike, which threw the passed design away.
-    const passedBefore = skip('verify');
-    let verified = passedBefore ? read('out/build/verify.json', {}).passed === true : verifyRepaired(' (16 checks)');
+    // Resumed with a saved result that is not a pass (a failed Cloudflare check rewrites verify.json): the checks run
+    // again on this build. Before 8 Dec 2026 such a resume stopped at once ("verification failed", run 54), so a site
+    // whose Cloudflare check had failed could never be finished by the retry runs, even after the fix had landed.
+    const passedBefore = skip('verify') && read('out/build/verify.json', {}).passed === true;
+    let verified = passedBefore || verifyRepaired(' (16 checks)');
     // Looks different: the finished home page is compared with every earlier site's look (pipeline/looks.mjs, no
     // model calls). Too alike: the design is moved away from those sites (spec-ai LOOKS_AVOID, every look-alike so far),
     // rebuilt and re-checked, up to twice (BnB needed more than one move away from Nestova).

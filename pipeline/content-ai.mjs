@@ -11,7 +11,7 @@
 import fs from 'node:fs';
 import sharp from 'sharp';
 import { ask, jsonOf } from '../build/llm.mjs';
-import { applyMap, blocksText, looksLikeAddress } from './lib/map.mjs';
+import { applyMap, blocksText, looksLikeAddress, normalizeMap } from './lib/map.mjs';
 
 const H = JSON.parse(fs.readFileSync('out/build/site/site.json', 'utf8'));
 const T = JSON.parse(fs.readFileSync('out/build/target.json', 'utf8'));
@@ -250,6 +250,19 @@ Write the map for THIS business.`;
         return { M, applied };
       } catch (e) {
         const keys = [...new Set(e.message.split(' | ').map(x => x.split(':')[0].split('.')[0].trim()))];
+        // Services (required) with a few entries pointing past the page's last block or at a photo group: those
+        // entries are left out and the rest kept. SRI AARADHYA (run 54, 8 Dec 2026): one of 31 services pointed to
+        // /services#33..#41 in every round, so the whole business failed.
+        if (keys.includes('services') && M.services?.items?.length) {
+          const N = normalizeMap(H, structuredClone(M));
+          const good = (N.services?.items || []).filter(it => [it.title, it.text].every(p => textPtrOk(p)));
+          const head = textPtrOk(N.services?.heading);
+          if (good.length && (good.length < N.services.items.length || !head)) {
+            M.services = { ...N.services, items: good, ...(head ? {} : { heading: undefined }) };
+            left.push(`services: ${N.services.items.length - good.length} entries${head ? '' : ' and the heading'}`);
+            continue;
+          }
+        }
         const optional = keys.filter(k => !REQUIRED.has(k) && k in M);
         if (!optional.length || keys.some(k => REQUIRED.has(k))) break; // a required part is wrong: try an older map
         optional.forEach(k => { delete M[k]; left.push(k); });
@@ -257,6 +270,15 @@ Write the map for THIS business.`;
     }
   }
   throw new Error('No usable content map after 4 rounds: business, hero or services never pointed to real content (see out/build/content-ai.json)');
+}
+
+// A text pointer that resolves to a text block (or list item) of the harvest; no pointer or literal text is fine.
+function textPtrOk(p) {
+  if (p == null || typeof p === 'string') return true;
+  if (!Array.isArray(p)) return false;
+  const b = H.pages.find(x => x.path === p[0])?.blocks[p[1]];
+  if (!b || b.t === 'img') return false;
+  return b.t !== 'list' || (p[2] != null && b.items[p[2]] != null);
 }
 
 const roles = await photoRoles();
