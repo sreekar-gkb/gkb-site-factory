@@ -72,6 +72,36 @@ export function fit(slot: string, v: string): string {
 const chosen = { ...PRESETS[spec.home], ...(spec.recipe as Record<string, string>) };
 export const recipe = Object.fromEntries(SLOTS.map(s => [s, fit(s, chosen[s])])) as Record<string, string>;
 
+/**
+ * The photos a home section borrows (the highlights, stats and reviews photo, about's extra photos): no two sections
+ * get the same one, and photos the home page does not already show come first. Each section used to take the pool's
+ * first photo, so about and highlights showed the same project photo twice on one page (Vemanachary, run 66, 8 Dec
+ * 2026: a one-page site whose ten photos were all on the home page already).
+ * Sections that need a photo choose first; when fresh ones run out the hero photo comes next (its banner showing is
+ * not a repeat for the "photos shown well" check), then a repeat, which pipeline/fix.mjs repairs by moving that section
+ * to a layout that borrows no photo. About's extra photos are optional: only fresh ones.
+ */
+let lent: Map<string, string[]> | undefined;
+export function borrowed(slot: string, n = 1): string[] {
+  if (!lent) {
+    const want: [string, number, boolean][] = [
+      ['highlights', recipe.highlights === 'photo' ? 1 : 0, true],
+      ['stats', (recipe.stats === 'band' || recipe.stats === 'split') && !site.stats?.image ? 1 : 0, true],
+      ['reviews', recipe.reviews === 'split' ? 1 : 0, true],
+      ['about', recipe.about === 'stack' ? 1 : recipe.about === 'statement' || recipe.about === 'layers' ? 2 : 0, false],
+    ];
+    const shown = new Set([site.hero.image, site.intro?.image, ctaPhoto(), ...(site.featured?.images || []), ...site.services.items.map(s => s.image)].filter(Boolean));
+    const pool = photoPool([site.hero.image, site.intro?.image ?? '']);
+    // The hero photo is a safe second showing only when no section below the hero shows it already.
+    const below = new Set([site.intro?.image, ...(site.featured?.images || []), ...site.services.items.map(s => s.image)].filter(Boolean));
+    const fresh = pool.filter(id => !shown.has(id)), repeat = [...(below.has(site.hero.image) ? [] : [site.hero.image]), ...pool.filter(id => shown.has(id))];
+    const taken = new Set<string>();
+    const take = (list: string[], k: number) => list.filter(id => !taken.has(id)).slice(0, k).map(id => (taken.add(id), id));
+    lent = new Map(want.map(([s, k, need]) => [s, need ? take([...fresh, ...repeat], k) : take(fresh, k)]));
+  }
+  return (lent.get(slot) ?? []).slice(0, n);
+}
+
 /** Parameters of a slot that its variant honours (catalog.json "params"), defaults left out. */
 export function params(slot: string): Record<string, string> {
   const allowed = CATALOG[slot][recipe[slot]]?.params ?? [];

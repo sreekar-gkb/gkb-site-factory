@@ -310,7 +310,9 @@ if (target) try {
   await page.waitForTimeout(1200);
   transOk = new URL(page.url()).pathname.replace(/\/$/, '') === target.replace(/\/$/, '') && (await page.locator('h1').count()) > 0 && errors.length === before;
 } catch (e) { transWhy = `could not click it: ${String(e.message).split('\n')[0].slice(0, 120)}`; }
-add('page transition (nav click) works', transOk, transOk ? `ok (${target})` : transWhy || `url ${page.url()}, wanted ${target}`);
+// A one-page site (their site has only a home page: Vemanachary, run 66, 8 Dec 2026) has no page to move to.
+if (!target && !paths.some(p => p !== '/')) add('page transition (nav click) works', true, 'one-page site: no inner page to move to');
+else add('page transition (nav click) works', transOk, transOk ? `ok (${target})` : transWhy || `url ${page.url()}, wanted ${target || 'an inner page in the menu'}`);
 
 // Navigation reads well (Rainbow went live with "wpr-mega-menu-item-14", "use-of-equipment.jpg (1024×683)", two
 // "Home" and two "Projects" links, and labels wrapping onto three lines): at every desktop width the bar shows,

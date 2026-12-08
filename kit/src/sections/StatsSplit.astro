@@ -3,10 +3,10 @@
 import Img from '../components/Img.astro';
 import Orn from '../components/Orn.astro';
 import { site } from '../lib/site';
-import { isYear, photoPool, P } from '../lib/recipe';
+import { isYear, borrowed, P } from '../lib/recipe';
 const { tone = 't-base' } = Astro.props as { tone?: string };
 const s = site.stats!;
-const photo = s.image ?? photoPool([site.hero.image])[1] ?? site.hero.image;
+const photo = s.image ?? borrowed('stats')[0] ?? site.hero.image;
 ---
 <section class:list={['section', tone]} {...P('stats')}>
   <Orn />

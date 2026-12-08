@@ -5,7 +5,7 @@ import Img from '../components/Img.astro';
 import Icon from '../components/Icon.astro';
 import { site, links } from '../lib/site';
 import Orn from '../components/Orn.astro';
-import { photoPool, P } from '../lib/recipe';
+import { borrowed, P } from '../lib/recipe';
 const { tone = 't-alt' } = Astro.props as { tone?: string };
 const i = site.intro!;
 // The large statement is their opening sentence(s), up to ~180 characters; the rest of that paragraph and the
@@ -14,7 +14,7 @@ const first = i.paragraphs[0];
 const cut = first.length <= 200 ? first.length : (first.slice(0, 200).match(/^[\s\S]*[.!?]["”’]?(?=\s)/)?.[0].length ?? first.length);
 const lead = first.slice(0, cut).trim();
 const rest = [first.slice(cut).trim(), ...i.paragraphs.slice(1)].filter(Boolean);
-const strip = [i.image, ...photoPool([site.hero.image, i.image])].slice(0, 3);
+const strip = [i.image, ...borrowed('about', 2)].slice(0, 3);
 ---
 <section class:list={['section', tone]} id="intro" {...P('about')}>
   <Orn />

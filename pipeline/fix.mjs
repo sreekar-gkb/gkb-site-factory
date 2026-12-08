@@ -88,6 +88,12 @@ for (const check of failed) {
     }
     // Every section named in a "cropped too hard: a: x (..), b: y (..)" list, not only the first after "hard:"
     // (ISHERA run 58: "about: m017 (..), highlights: m028 (..)" fixed the about photo and never the highlights).
+    // A photo shown twice by a section that borrows one (kit/src/lib/recipe.ts borrowed: about's extra photos, the
+    // highlights, stats and reviews photo) when the home page already shows all of theirs (Vemanachary, run 66, 8 Dec
+    // 2026, a one-page site): that section moves to a layout that borrows no photo.
+    const BORROWS = { about: ['stack', 'statement', 'layers'], highlights: ['photo'], stats: ['band', 'split'], reviews: ['split'] };
+    for (const s of new Set([...d.matchAll(/[\w-]+\.\w+ x\d+ \(([\w, ]+)\)/g)].flatMap(m => m[1].split(/,\s*/))))
+      if (BORROWS[s]?.includes(spec.recipe[s])) setSlot(s, L.variants(s).filter(v => !BORROWS[s].includes(v)), {}, 'a photo shown twice: a layout that borrows no photo');
     for (const s of slotsIn(d, /(\w+): [\w-]+\.\w+ \(\d+x\d+ in a/g).filter(x => !soft.includes(x) && !sharper.slots.includes(x))) {
       const m = new RegExp(`${s}: \\S+ \\((\\d+)x(\\d+) in a`).exec(d);
       const want = m ? { ratio: +m[1] >= +m[2] * 1.15 ? 'wide' : +m[2] >= +m[1] * 1.15 ? 'tall' : 'square' } : { ratio: 'auto' };

@@ -227,6 +227,17 @@ export function applyMap(H, T, M0) {
   if (site.stats) site.stats.items = site.stats.items.filter(i => filled(i.value) && filled(i.label) && !/^[\d\s+%.,]+$/.test(i.label));
   // A service "title" that is only a number is their list numbering, not a service.
   if (site.services) site.services.items = site.services.items.filter(i => !/^[\d\s.)#-]+$/.test(i.title));
+  // A service photo is that service's own: one photo given to several services, or an icon-sized one (under 300 px),
+  // is left out and the card shows its text instead (Tejas Interiors, run 66, 8 Dec 2026: one 128 px icon on all 14
+  // service cards, then one photo 14 times once the repair swapped a sharper photo in).
+  const offCards = new Set();
+  if (site.services) {
+    const wOf = new Map(H.images.map(i => [i.id, i.w || 0])), uses = new Map();
+    for (const i of site.services.items) if (i.image) uses.set(i.image, (uses.get(i.image) || 0) + 1);
+    for (const i of site.services.items) if (i.image && (uses.get(i.image) > 1 || (wOf.get(i.image) ?? 999) < 300)) { offCards.add(i.image); delete i.image; }
+  }
+  // The intro's photo is not also one of the project photos on the same home page (Tejas, run 66: m003 shown twice).
+  if (site.featured && site.intro?.image && site.featured.images.length > 3) site.featured.images = site.featured.images.filter(id => id !== site.intro.image);
   if (site.testimonials) site.testimonials.items = site.testimonials.items.filter(i => filled(i.quote) && filled(i.name));
   if (site.aboutPage) site.aboutPage.sections = site.aboutPage.sections.filter(s => filled(s.heading) && s.paragraphs.length);
   if (site.aboutPage && !site.aboutPage.intro.length && site.aboutPage.sections.length) site.aboutPage.intro = site.aboutPage.sections.shift().paragraphs;
@@ -272,6 +283,9 @@ export function applyMap(H, T, M0) {
     if (x.image && !where.has(x.image)) where.set(x.image, `${x.title} by ${bare}`);
     x.sections.forEach(sec => { tag(sec.images, sec.heading || x.title); sec.tiles?.forEach(t => where.has(t.image) || where.set(t.image, t.title)); });
   });
+  // A photo taken off the service cards is not listed unless something else still shows it.
+  const shownIds = JSON.stringify(site);
+  for (const id of offCards) if (!shownIds.includes(`"${id}"`)) used.delete(id);
   site.images = H.images.filter(i => used.has(i.id)).map((i, k) => ({ ...i, alt: (M.alt?.[i.id]) || where.get(i.id) || `Interior by ${bare}, photo ${k + 1}` }));
 
   // Coverage: substantial harvested text the map did not use (a model is asked to place it or say why not).

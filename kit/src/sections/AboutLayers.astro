@@ -5,10 +5,10 @@ import Img from '../components/Img.astro';
 import Icon from '../components/Icon.astro';
 import Orn from '../components/Orn.astro';
 import { site, links } from '../lib/site';
-import { photoPool, P } from '../lib/recipe';
+import { borrowed, P } from '../lib/recipe';
 const { tone = 't-alt' } = Astro.props as { tone?: string };
 const i = site.intro!;
-const shots = [...new Set([i.image, ...(site.aboutPage?.images ?? []), ...photoPool([site.hero.image])])].slice(0, 3);
+const shots = [...new Set([i.image, ...(site.aboutPage?.images ?? []), ...borrowed('about', 2)])].slice(0, 3);
 ---
 <section class:list={['section', tone]} id="intro" {...P('about')}>
   <Orn />

@@ -5,10 +5,10 @@ import Img from '../components/Img.astro';
 import SectionHead from '../components/SectionHead.astro';
 import Orn from '../components/Orn.astro';
 import { site } from '../lib/site';
-import { photoPool, P } from '../lib/recipe';
+import { borrowed, P } from '../lib/recipe';
 const { tone = 't-alt' } = Astro.props as { tone?: string };
 const h = site.highlights!;
-const shot = photoPool([site.hero.image])[0] ?? site.hero.image;
+const shot = borrowed('highlights')[0] ?? site.hero.image;
 ---
 <section class:list={['section', tone]} {...P('highlights')}>
   <Orn />

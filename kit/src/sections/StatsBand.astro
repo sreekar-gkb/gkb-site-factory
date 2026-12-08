@@ -2,9 +2,9 @@
 // Stats "band": their numbers counting up over one of their photos that moves slower than the page (parallax).
 import Img from '../components/Img.astro';
 import { site } from '../lib/site';
-import { isYear, photoPool, P } from '../lib/recipe';
+import { isYear, borrowed, P } from '../lib/recipe';
 const s = site.stats!;
-const photo = s.image ?? photoPool([site.hero.image])[1] ?? site.hero.image;
+const photo = s.image ?? borrowed('stats')[0] ?? site.hero.image;
 ---
 <section class="sb t-dark" {...P('stats')}>
   <div class="sb__img" data-parallax="0.25"><Img id={photo} sizes="100vw" alt="" /></div>

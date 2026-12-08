@@ -4,11 +4,10 @@
 import Img from '../components/Img.astro';
 import Orn from '../components/Orn.astro';
 import { site } from '../lib/site';
-import { photoPool, P } from '../lib/recipe';
+import { borrowed, P } from '../lib/recipe';
 const { tone = 't-alt' } = Astro.props as { tone?: string };
 const t = site.testimonials!;
-const pool = photoPool();
-const photo = pool[3] ?? pool[pool.length - 1] ?? site.hero.image;
+const photo = borrowed('reviews')[0] ?? site.hero.image;
 ---
 <section class:list={['section', tone]} {...P('reviews')}>
   <Orn />

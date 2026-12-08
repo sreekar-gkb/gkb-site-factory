@@ -120,7 +120,7 @@ export async function uiChecks({ browser, BASE, paths, site, add, watch }) {
           const vis = el => { const b = el.getBoundingClientRect(), s = getComputedStyle(el); return b.width > 0 && b.height > 0 && s.visibility !== 'hidden' && s.display !== 'none'; };
           const slotOf = el => el.closest('[data-slot]')?.getAttribute('data-slot') || 'page';
           const dpr = 1, out = { stretched: [], cropped: [], dupes: [], overlap: [] };
-          const seen = new Map();
+          const seen = new Map(), slotsOf = new Map();
           for (const i of document.images) {
             if (!vis(i) || !i.naturalWidth || i.closest('nav,footer,[data-gkb],[data-menu],.pswp')) continue;
             const b = i.getBoundingClientRect(); if (b.width < 160) continue;
@@ -137,9 +137,10 @@ export async function uiChecks({ browser, BASE, paths, site, add, watch }) {
             }
             // A banner (hero, page banner, closing call to action) reusing one of the page's photos is a design choice; a photo
             // twice in the content is not.
-            if (!i.closest('[data-carousel],[data-rail],[data-slot="logos"],[data-slot="hero"],[data-slot="pageHero"],[data-slot="cta"],[class*="marquee"],[class*="ticker"],[class*="phero"],[class*="page-hero"]')) { seen.set(name, (seen.get(name) || 0) + 1); }
+            if (!i.closest('[data-carousel],[data-rail],[data-slot="logos"],[data-slot="hero"],[data-slot="pageHero"],[data-slot="cta"],[class*="marquee"],[class*="ticker"],[class*="phero"],[class*="page-hero"]')) { seen.set(name, (seen.get(name) || 0) + 1); slotsOf.set(name, [...new Set([...(slotsOf.get(name) || []), slot])]); }
           }
-          for (const [n, c] of seen) if (c > 1) out.dupes.push(`${n} x${c}`);
+          // The sections showing it, so pipeline/fix.mjs knows which one to change: "m004.webp x2 (projects, about)".
+          for (const [n, c] of seen) if (c > 1) out.dupes.push(`${n} x${c} (${slotsOf.get(n).join(', ')})`);
           const secs = [...document.querySelectorAll('main [data-slot], body > main > section')].filter(vis).map(s => ({ s: s.getAttribute('data-slot') || 'section', b: s.getBoundingClientRect() }));
           for (let k = 1; k < secs.length; k++) { const a = secs[k - 1], c = secs[k]; if (a.b.bottom - c.b.top > 120 && c.b.left < a.b.right && a.b.left < c.b.right) out.overlap.push(`${a.s} overlaps ${c.s} by ${Math.round(a.b.bottom - c.b.top)}px`); }
           return out;
