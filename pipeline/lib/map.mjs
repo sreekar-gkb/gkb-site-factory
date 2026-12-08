@@ -536,13 +536,19 @@ function planPages(H, M, site, C) {
       // A second copy of a page their menu already has ("/page-22" titled Home, "/projects-2" titled Projects) or a
       // page named after the business is not a menu entry: two "Home" links read as a bug. The page itself stays.
       if (labels().has(norm(p.label)) || extra.some(x => norm(x.entry.label) === norm(p.label))) { notes.push(`menu: ${p.from} ("${p.label}") repeats a menu entry: left out of the menu`); continue; }
+      // A blog post or news article is reached from their blog, never from the menu (Lucky Interiors, run 64, 8 Dec
+      // 2026: "Amazing ways to design your TV unit for" became a top-level menu entry and failed the label check).
+      if (/\/(posts?|blogs?|news|articles?|stories)\/[^/]+|\/\d{4}\/\d{2}\//i.test(p.from)) { notes.push(`menu: ${p.from} is a post: reached from their blog, not the menu`); continue; }
       extra.push({ at, entry: { label: p.label, path: p.path, children: [] } });
     }
     // At most 7 top-level entries fit one row next to the logo and the call button: pages beyond that go under
-    // "More" instead of squeezing the bar until the labels wrap.
-    const MAX_TOP = 7;
-    if (menu.length + extra.length <= MAX_TOP) [...extra].reverse().forEach(x => menu.splice(x.at, 0, x.entry));
-    else if (extra.length) menu.push({ label: 'More', path: null, children: extra.map(x => ({ label: x.entry.label, path: x.entry.path })) });
+    // "More" instead of squeezing the bar until the labels wrap. A page title longer than a menu word (over 28
+    // characters, pipeline/verify.mjs) also goes under "More", where longer page names read well.
+    const MAX_TOP = 7, short = x => x.entry.label.length <= 28;
+    const fits = menu.length + extra.filter(short).length <= MAX_TOP;
+    const top = fits ? extra.filter(short) : [], under = fits ? extra.filter(x => !short(x)) : extra;
+    [...top].reverse().forEach(x => menu.splice(x.at, 0, x.entry));
+    if (under.length) menu.push({ label: 'More', path: null, children: under.map(x => ({ label: x.entry.label, path: x.entry.path })) });
     // Their "Home" can point at a copy of the home page (Rainbow: /page-22): Home is the home page.
     for (const m of menu) if (/^home$/i.test(m.label) && !m.children.length) m.path = '/';
     if (!menu.some(m => m.path === '/')) menu.unshift({ label: 'Home', path: '/', children: [] });

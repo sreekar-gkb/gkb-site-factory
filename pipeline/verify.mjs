@@ -147,7 +147,9 @@ const missingImg = need.filter(s => !imgSeen.has(s)), brokenImg = need.filter(s 
 add(`all ${need.length} photos appear and load`, !missingImg.length && !brokenImg.length, `missing ${missingImg.length} ${missingImg.slice(0, 6).join(' ')}; broken ${brokenImg.length} ${brokenImg.slice(0, 6).join(' ')}`);
 
 // Every piece of text in the content file must appear on some page (photo ids, links and icon names excluded).
-const SKIP = new Set(['pages', 'menu', 'map', 'src', 'alt', 'id', 'slug', 'logos', 'youtube', 'labels', 'about', 'description', 'image', 'images', 'icon', 'website', 'socials', 'city', 'logo', 'ctas', 'eyebrow', 'link', 'whatsapp']);
+// business.tagline, like description, is their meta description: the kit puts it in meta tags only, never on a page
+// (Lucky Interiors, run 64: a cut-off tagline failed this check in every round).
+const SKIP = new Set(['pages', 'menu', 'map', 'src', 'alt', 'id', 'slug', 'logos', 'youtube', 'labels', 'about', 'description', 'tagline', 'image', 'images', 'icon', 'website', 'socials', 'city', 'logo', 'ctas', 'eyebrow', 'link', 'whatsapp']);
 const texts = [];
 (function walk(v, k) {
   if (SKIP.has(k)) return;
