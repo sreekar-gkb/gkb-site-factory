@@ -7,7 +7,7 @@
 //   3. every verify check except the timed ones (VERIFY_SKIP_TIMED=1: LCP, smooth scrolling, Lighthouse measure the
 //      runner as much as the site)
 //   4. design kept: the layout of every slot, fonts, accent and mode equal the registry's (registry/kit-sites.json)
-//   5. look kept: the photo-free home page still looks like the look saved when it went live (pipeline/looks.mjs self)
+//   5. look kept: the photo-free home page still looks like the LIVE site's, shot the same way (pipeline/looks.mjs self)
 // No repair round: a check that only passes after a repair is a regression too.
 // Usage: node pipeline/regress.mjs <project> [harvest.tar.gz]
 //   The harvest comes from the given file, else out/harvests/<project>.tar.gz, else the "harvests" release (gh).
@@ -101,7 +101,7 @@ try {
   if (fs.existsSync('out/build/shots/home-1440-plain.png')) {
     r = run('Looks like its live version', ['pipeline/looks.mjs', 'self'], 5);
     const lk = read('out/build/looks-self.json');
-    check('looks like its live version (photo-free home page)', r.ok, lk ? (lk.note || `desktop ${JSON.stringify(lk.desktop)}, phone ${JSON.stringify(lk.phone)}, limit ${JSON.stringify(lk.limit)}`) : `exit ${r.exit}`);
+    check('looks like its live version (photo-free home page)', r.ok, lk ? (lk.note || `against ${lk.against}: desktop ${JSON.stringify(lk.desktop)}, phone ${JSON.stringify(lk.phone)}, limit ${JSON.stringify(lk.limit)}`) : `exit ${r.exit}`);
   } else check('looks like its live version (photo-free home page)', false, 'verify took no home-page shots');
 } catch (e) { check('regression run', false, e.message); }
 finish();

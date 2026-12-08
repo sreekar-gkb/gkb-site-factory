@@ -9,7 +9,7 @@
 // Usage: node pipeline/looks.mjs check        writes out/build/looks.json; exit 1 when too alike
 //        node pipeline/looks.mjs save         stores this site's thumbnails in registry/looks/ (after it goes live)
 //        node pipeline/looks.mjs matrix       prints every pair of stored sites (for calibrating the limits)
-//        node pipeline/looks.mjs self         this build against its OWN stored look (pipeline/regress.mjs: a rebuild of a
+//        node pipeline/looks.mjs self         this build against the LIVE site's home page (pipeline/regress.mjs: a rebuild of a
 //                                             live site must still look like it); writes out/build/looks-self.json, exit 1 when not
 import fs from 'node:fs';
 import path from 'node:path';
@@ -90,18 +90,46 @@ if (mode === 'save') {
     : `TOO ALIKE: ${alike.map(r => `${r.site} ${JSON.stringify(r.desktop)}`).join('; ')}`);
   process.exit(out.passed ? 0 : 1);
 } else if (mode === 'self') {
-  // A rebuild of a live site against the look saved when it went live (photo-free shots, so new photos do not count).
-  // Below these on desktop or phone = the design changed. Calibrated 8 Dec 2026 (see SELF_LIMIT below).
-  const T = JSON.parse(fs.readFileSync('out/build/target.json', 'utf8')), out = { project: T.project, limit: SELF_LIMIT };
-  if (!fs.existsSync(path.join(LOOKS, `${T.project}-desktop.jpg`))) { out.passed = true; out.note = 'no stored look for this site'; }
+  // A rebuild of a live site against the LIVE site itself (pipeline/regress.mjs): both home pages shot the way verify.mjs
+  // shoots them (every section revealed, every photo hidden), so only the design counts. Below SELF_LIMIT on desktop
+  // or phone = this code would change how the live site looks. When the live site cannot be shot, the thumbnails
+  // saved when it went live are used instead (they can be older than the live site: a restyle does not always save).
+  const T = JSON.parse(fs.readFileSync('out/build/target.json', 'utf8'));
+  const live = (process.env.LOOKS_LIVE_URL || JSON.parse(fs.readFileSync('registry/kit-sites.json', 'utf8')).find(r => r.project === T.project)?.url || '').replace(/\/+$/, '');
+  const out = { project: T.project, limit: SELF_LIMIT, against: null };
+  let refs = null;
+  if (live) try {
+    const { chromium } = await import('playwright');
+    const b = await chromium.launch({ headless: true, args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', ...(process.env.VERIFY_NO_GPU === '1' ? ['--disable-gpu'] : [])] });
+    try {
+      refs = {};
+      for (const [k, w] of [['desktop', 1440], ['phone', 390]]) {
+        const c = await b.newContext({ viewport: { width: w, height: w < 768 ? 800 : 900 }, isMobile: w < 768, hasTouch: w < 768 });
+        const pg = await c.newPage();
+        await pg.goto(live + '/', { waitUntil: 'load', timeout: 90000 });
+        await pg.evaluate(async () => { for (let y = 0; y < document.documentElement.scrollHeight; y += 400) { scrollTo(0, y); await new Promise(r => setTimeout(r, 40)); } });
+        await pg.evaluate(() => document.querySelectorAll('[data-reveal]').forEach(e => e.classList.add('is-in', 'rv-done')));
+        await pg.waitForTimeout(300);
+        await pg.addStyleTag({ content: 'img,video,canvas,iframe{opacity:0!important}' }); await pg.waitForTimeout(200);
+        const f = path.join('out/build/shots', `live-home-${w}-plain.png`);
+        await pg.screenshot({ path: f, fullPage: true });
+        refs[k] = await features(await thumb(f, VIEWS[k]));
+        await c.close();
+      }
+      out.against = live;
+    } finally { await b.close(); }
+  } catch (e) { refs = null; out.liveError = String(e.message || e).split('\n')[0].slice(0, 200); console.log(`Could not shoot the live site (${out.liveError}): using the saved look`); }
+  if (!refs && fs.existsSync(path.join(LOOKS, `${T.project}-desktop.jpg`))) {
+    refs = {};
+    for (const k of Object.keys(VIEWS)) { const f = path.join(LOOKS, `${T.project}-${k}.jpg`); if (fs.existsSync(f)) refs[k] = await features(fs.readFileSync(f)); }
+    out.against = `saved look (${LOOKS})`;
+  }
+  if (!refs) { out.passed = true; out.note = 'no live site or saved look to compare with'; }
   else {
-    for (const [k, v] of Object.entries(VIEWS)) {
-      const ref = path.join(LOOKS, `${T.project}-${k}.jpg`); if (!fs.existsSync(ref)) continue;
-      out[k] = compare(await features(await thumb(path.join('out/build/shots', v.shot), v)), await features(fs.readFileSync(ref)));
-    }
+    for (const [k, v] of Object.entries(VIEWS)) if (refs[k]) out[k] = compare(await features(await thumb(path.join('out/build/shots', v.shot), v)), refs[k]);
     out.passed = ['desktop', 'phone'].every(k => !out[k] || (out[k].structure >= SELF_LIMIT.structure && out[k].colour >= SELF_LIMIT.colour));
   }
   fs.writeFileSync('out/build/looks-self.json', JSON.stringify(out, null, 1));
-  console.log(`${out.passed ? 'Looks like its live version' : 'LOOKS DIFFERENT from its live version'}: ${JSON.stringify({ desktop: out.desktop, phone: out.phone })}`);
+  console.log(`${out.passed ? 'Looks like' : 'LOOKS DIFFERENT from'} ${out.against || 'nothing'}: ${JSON.stringify({ desktop: out.desktop, phone: out.phone })}`);
   process.exit(out.passed ? 0 : 1);
 } else { console.error('Usage: node pipeline/looks.mjs check | save | matrix | self'); process.exit(2); }
