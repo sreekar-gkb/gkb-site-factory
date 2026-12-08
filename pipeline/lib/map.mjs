@@ -544,9 +544,13 @@ function planPages(H, M, site, C) {
     // At most 7 top-level entries fit one row next to the logo and the call button: pages beyond that go under
     // "More" instead of squeezing the bar until the labels wrap. A page title longer than a menu word (over 28
     // characters, pipeline/verify.mjs) also goes under "More", where longer page names read well.
+    // "More" is an entry too: short titles stay in the row only when they and "More" (if any title needs it) fit;
+    // otherwise every extra page goes under "More", so one family of pages is never split between the row and "More"
+    // (Tanmaya, regression check 8 Dec 2026: 2 short titles in the row plus "More" made 9 entries).
     const MAX_TOP = 7, short = x => x.entry.label.length <= 28;
-    const fits = menu.length + extra.filter(short).length <= MAX_TOP;
-    const top = fits ? extra.filter(short) : [], under = fits ? extra.filter(x => !short(x)) : extra;
+    const shorts = extra.filter(short), longs = extra.length - shorts.length;
+    const fits = menu.length + shorts.length + (longs ? 1 : 0) <= MAX_TOP;
+    const top = fits ? shorts : [], under = fits ? extra.filter(x => !short(x)) : extra;
     [...top].reverse().forEach(x => menu.splice(x.at, 0, x.entry));
     if (under.length) menu.push({ label: 'More', path: null, children: under.map(x => ({ label: x.entry.label, path: x.entry.path })) });
     // Their "Home" can point at a copy of the home page (Rainbow: /page-22): Home is the home page.
