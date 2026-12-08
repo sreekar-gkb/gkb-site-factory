@@ -6,8 +6,7 @@ name: Check live sites
 # checks repaired first, day 2 the Issue asks a person (a live design is never redesigned automatically). Each deploys only when every check
 # passes on the Cloudflare preview and on production. A pass closes the Issue.
 on:
-  schedule:
-    - cron: '0 3 * * *'   # 08:30 IST, after the day's run
+  # No GitHub schedule: the Cloudflare Worker in scheduler/ starts this at 08:30 IST (03:00 UTC).
   workflow_dispatch:
     inputs:
       project:

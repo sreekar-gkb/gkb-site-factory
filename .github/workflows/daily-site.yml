@@ -4,9 +4,8 @@ name: Daily site (one business, queue to live link)
 # an Issue with the live link and an email draft. Nothing is emailed: the draft waits for approval.
 # When fewer than 7 businesses are left in the queue, it starts a refill (discover -> audit -> content gate).
 on:
-  schedule:
-    - cron: '30 0 * * *'          # 06:00 IST: the day's run (off-peak: GitHub starts busy-hour schedules late)
-    - cron: '30 2-22/2 * * *'     # retries every 2 hours: resume a failed run the same day (see "Decide what this run does")
+  # No GitHub schedule: it dropped most runs (7-8 Dec 2026). The Cloudflare Worker in scheduler/ starts the 06:00 IST
+  # run and the 2-hourly retries through workflow_dispatch with input trigger=daily/retry (seen working 8 Dec 06:30 UTC).
   workflow_dispatch:
     inputs:
       slug:
