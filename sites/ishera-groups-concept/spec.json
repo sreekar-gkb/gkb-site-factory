@@ -5,13 +5,13 @@
   "raised": "#292624",
   "ink": "#f2ede9",
   "muted": "#afa8a1",
-  "accent": "#d86030",
-  "accentInk": "#141312",
-  "accentText": "#dc7045",
-  "paper": "#f8f2f0",
+  "accent": "#c04020",
+  "accentInk": "#ffffff",
+  "accentText": "#e26d50",
+  "paper": "#f8f1f0",
   "paperInk": "#1c1917",
   "paperMuted": "#6a635e",
-  "paperAccent": "#a64620"
+  "paperAccent": "#af3a1d"
  },
  "fonts": {
   "display": "Rubik",
@@ -19,8 +19,8 @@
   "css": "https://fonts.googleapis.com/css2?family=Rubik:wght@400;600&display=swap",
   "weight": 600
  },
- "motion": "editorial",
- "radius": "sharp",
+ "motion": "drift",
+ "radius": "soft",
  "home": "practice",
  "pageImages": {
   "about": "m007",
@@ -37,40 +37,41 @@
  },
  "fontPair": "own-rubik",
  "ground": "neutral",
- "brandAccent": "#d86030",
+ "brandAccent": "#c04020",
  "mode": "light",
  "rhythm": "ground-first",
- "shape": "rect",
- "cards": "solid",
- "buttons": "square",
+ "shape": "pill",
+ "cards": "glass",
+ "buttons": "pill",
  "heads": "caps",
- "eyebrow": "index",
- "texture": "grain",
+ "eyebrow": "dot",
+ "texture": "none",
  "recipe": {
-  "hero": "frame",
-  "about": "badge",
+  "hero": "columns",
+  "about": "quote",
   "services": "rail",
-  "highlights": "photo",
-  "projects": "wall",
-  "stats": "inline",
-  "process": "zigzag",
-  "reviews": "grid",
-  "logos": "marquee",
-  "cta": "band",
+  "highlights": "icons",
+  "projects": "grid",
+  "stats": "band",
+  "process": "cards",
+  "reviews": "carousel",
+  "logos": "cards",
+  "cta": "minimal",
   "pageHero": "split",
-  "footer": "stacked"
+  "footer": "centered"
  },
  "params": {
   "hero": {
    "flip": "no",
+   "ratio": "auto",
    "orn": "none",
-   "align": "start",
    "plane": "layered"
   },
   "about": {
    "flip": "no",
-   "ratio": "wide",
-   "orn": "grid"
+   "ratio": "auto",
+   "orn": "none",
+   "align": "start"
   },
   "services": {
    "ratio": "wide",
@@ -78,33 +79,29 @@
    "plane": "flat"
   },
   "highlights": {
-   "flip": "no",
-   "ratio": "auto",
-   "orn": "line",
-   "plane": "flat"
+   "orn": "none"
   },
   "projects": {
    "ratio": "auto",
    "orn": "none",
-   "align": "start",
    "plane": "flat"
   },
   "stats": {
-   "orn": "none",
-   "align": "start"
+   "align": "center"
   },
   "process": {
-   "flip": "no",
-   "orn": "line",
-   "plane": "flat"
+   "orn": "none",
+   "align": "start",
+   "plane": "layered"
   },
   "reviews": {
    "orn": "none",
-   "align": "start",
    "plane": "flat"
   },
   "logos": {
-   "orn": "none"
+   "orn": "none",
+   "align": "start",
+   "plane": "layered"
   },
   "cta": {
    "orn": "none",
@@ -118,29 +115,30 @@
   },
   "footer": {
    "orn": "none",
-   "align": "start"
+   "plane": "layered"
   },
   "motion": {
-   "reveal": "scale",
+   "reveal": "fade",
    "pace": "even"
   }
  },
  "layout": {
   "hero": {
-   "variant": "frame",
+   "variant": "columns",
    "params": {
     "flip": "no",
+    "ratio": "auto",
     "orn": "none",
-    "align": "start",
     "plane": "layered"
    }
   },
   "about": {
-   "variant": "badge",
+   "variant": "quote",
    "params": {
     "flip": "no",
-    "ratio": "wide",
-    "orn": "grid"
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start"
    }
   },
   "services": {
@@ -152,36 +150,31 @@
    }
   },
   "highlights": {
-   "variant": "photo",
+   "variant": "icons",
    "params": {
-    "flip": "no",
-    "ratio": "auto",
-    "orn": "line",
-    "plane": "flat"
+    "orn": "none"
    }
   },
   "projects": {
-   "variant": "wall",
+   "variant": "grid",
    "params": {
     "ratio": "auto",
     "orn": "none",
-    "align": "start",
     "plane": "flat"
    }
   },
   "stats": null,
   "process": null,
   "reviews": {
-   "variant": "grid",
+   "variant": "carousel",
    "params": {
     "orn": "none",
-    "align": "start",
     "plane": "flat"
    }
   },
   "logos": null,
   "cta": {
-   "variant": "band",
+   "variant": "minimal",
    "params": {
     "orn": "none",
     "align": "center"
@@ -197,19 +190,19 @@
    }
   },
   "footer": {
-   "variant": "stacked",
+   "variant": "centered",
    "params": {
     "orn": "none",
-    "align": "start"
+    "plane": "layered"
    }
   },
   "motion": {
-   "variant": "editorial",
+   "variant": "drift",
    "params": {
-    "reveal": "scale",
+    "reveal": "fade",
     "pace": "even"
    }
   }
  },
- "note": "A dramatic dark espresso ground with terracotta accents and sharp architectural geometry elevates their promise of 'excellence and quality' into a premium, crafted studio identity. (chosen by qwen/qwen3.8-27b; brand colours #d86030, #c06048, #f04818, #007bff, #ff4d06)"
+ "note": "A premium, modern palette with soft pill shapes, glass cards and bold caps headings highlights ISHERA GROUPS' commitment to quality and elegance while staying true to their vibrant brand colors. (chosen by openai/gpt-oss-120b; brand colours #d86030, #c06048, #f04818, #007bff, #ff4d06)"
 }

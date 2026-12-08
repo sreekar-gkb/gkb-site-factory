@@ -1,5 +1,5 @@
 {
- "started": "2026-12-08T07:03:12.420Z",
+ "started": "2026-12-08T07:18:21.776Z",
  "steps": [
   {
    "name": "Pick the next business",
@@ -28,19 +28,19 @@
   {
    "name": "AI design spec",
    "ok": true,
-   "seconds": 10,
+   "seconds": 6,
    "exit": 0
   },
   {
    "name": "Build the site",
    "ok": true,
-   "seconds": 24,
+   "seconds": 21,
    "exit": 0
   },
   {
    "name": "Verify (16 checks)",
    "ok": false,
-   "seconds": 237,
+   "seconds": 218,
    "exit": 1
   },
   {
@@ -52,13 +52,13 @@
   {
    "name": "Build the site (fix 1 (16 checks))",
    "ok": true,
-   "seconds": 20,
+   "seconds": 19,
    "exit": 0
   },
   {
    "name": "Verify after fix 1 (16 checks)",
    "ok": false,
-   "seconds": 222,
+   "seconds": 203,
    "exit": 1
   },
   {
@@ -70,19 +70,19 @@
   {
    "name": "Build the site (fix 2 (16 checks))",
    "ok": true,
-   "seconds": 20,
+   "seconds": 18,
    "exit": 0
   },
   {
    "name": "Verify after fix 2 (16 checks)",
    "ok": false,
-   "seconds": 218,
+   "seconds": 199,
    "exit": 1
   },
   {
    "name": "Side-by-side comparison",
    "ok": true,
-   "seconds": 12,
+   "seconds": 11,
    "exit": 0
   }
  ],
@@ -93,7 +93,7 @@
    "website": "https://ishera.in/",
    "outcome": "failed",
    "why": "verification failed",
-   "minutes": 13
+   "minutes": 12
   }
  ],
  "target": {
@@ -112,5 +112,5 @@
  },
  "outcome": "failed",
  "why": "verification failed",
- "finished": "2026-12-08T07:15:56.159Z"
+ "finished": "2026-12-08T07:29:57.323Z"
 }
