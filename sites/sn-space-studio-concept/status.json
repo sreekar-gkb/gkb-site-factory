@@ -1,5 +1,5 @@
 {
- "started": "2026-12-08T04:35:56.708Z",
+ "started": "2026-12-08T05:33:28.256Z",
  "steps": [
   {
    "name": "Pick the next business",
@@ -34,7 +34,7 @@
   {
    "name": "Build the site",
    "ok": true,
-   "seconds": 39,
+   "seconds": 36,
    "exit": 0
   },
   {
@@ -42,18 +42,6 @@
    "ok": true,
    "seconds": 0,
    "reused": true
-  },
-  {
-   "name": "AI design review",
-   "ok": true,
-   "seconds": 0,
-   "reused": true
-  },
-  {
-   "name": "Deploy to Cloudflare Pages (checked there, repaired if needed)",
-   "ok": false,
-   "seconds": 3344,
-   "exit": 2
   }
  ],
  "resumedFrom": "deploy",
@@ -62,8 +50,8 @@
    "name": "SN Space Studio",
    "website": "https://snspacestudio.com/",
    "outcome": "failed",
-   "why": "failed its checks on Cloudflare and could not be repaired automatically",
-   "minutes": 56
+   "why": "verification failed",
+   "minutes": 1
   }
  ],
  "target": {
@@ -81,6 +69,6 @@
   }
  },
  "outcome": "failed",
- "why": "failed its checks on Cloudflare and could not be repaired automatically",
- "finished": "2026-12-08T05:32:19.318Z"
+ "why": "verification failed",
+ "finished": "2026-12-08T05:34:04.474Z"
 }

@@ -1,0 +1,76 @@
+{
+ "photos": {
+  "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
+  "hero": "m001",
+  "intro": "m045",
+  "featured": [
+   "m010",
+   "m030",
+   "m046",
+   "m047",
+   "m052",
+   "m054",
+   "m056"
+  ],
+  "logos": [
+   "m017"
+  ],
+  "people": [
+   "m012",
+   "m014",
+   "m024",
+   "m042"
+  ],
+  "decorative": [
+   "m005",
+   "m007",
+   "m016",
+   "m021",
+   "m033",
+   "m035"
+  ],
+  "notes": "Most photos are sharp and of good quality, but some have text overlays or are too small."
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+   "problems": [
+    "services: no block /services#33 (that page has 31 blocks)",
+    "highlights: [\"/about\",10] is a photo group, not text",
+    "team: [\"/about\",0] is a photo group, not text",
+    "gallery: no block /gallery#1 (that page has 1 blocks)"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 2,
+   "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+   "problems": [
+    "services: no block /services#37 (that page has 31 blocks)"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 3,
+   "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+   "problems": [
+    "services: no block /services#41 (that page has 31 blocks)",
+    "highlights: [\"/about\",10] is a photo group, not text",
+    "team: no harvested page \"about\" (pages: /, /about, /services, /gallery, /testimonials, /contact, /privacy-policy, /hello-world, /sample-page, /projects, /category/uncategorized)"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 4,
+   "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+   "error": "Expected ',' or ']' after array element in JSON at position 399 (line 16 column 36)"
+  }
+ ]
+}
