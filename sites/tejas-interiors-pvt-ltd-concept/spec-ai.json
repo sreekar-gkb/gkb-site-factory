@@ -1,0 +1,576 @@
+{
+ "brandTheme": {
+  "fonts": "Poppins + Roboto (theirs: {\"heading\":\"Poppins, sans-serif\",\"body\":\"Roboto, sans-serif\"})",
+  "mode": "light",
+  "ground": "(model)",
+  "measured": {
+   "mode": "light",
+   "light": 1,
+   "main": "#ffffff",
+   "dark": ""
+  }
+ },
+ "brandColours": [
+  "#a8d818",
+  "#c0d860",
+  "#d8d890",
+  "#dc3545"
+ ],
+ "round1": {
+  "choice": {
+   "accent": "#7a9e10",
+   "ground": "olive",
+   "fontPair": "own-poppins-roboto",
+   "motion": "calm",
+   "radius": "soft",
+   "mode": "light",
+   "rhythm": "ground-first",
+   "shape": "soft",
+   "cards": "lifted",
+   "buttons": "soft",
+   "heads": "normal",
+   "eyebrow": "line",
+   "texture": "none",
+   "recipe": {
+    "hero": "split",
+    "about": "stack",
+    "services": "bento",
+    "highlights": "tiles",
+    "projects": "wall",
+    "stats": "cards",
+    "process": "accordion",
+    "reviews": "grid",
+    "logos": "marquee",
+    "cta": "band",
+    "pageHero": "framed",
+    "footer": "panel"
+   },
+   "params": {
+    "hero": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "line",
+     "plane": "layered"
+    },
+    "about": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "flat"
+    },
+    "services": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    },
+    "highlights": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    },
+    "projects": {
+     "ratio": "auto",
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    },
+    "stats": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    },
+    "process": {
+     "flip": "no",
+     "orn": "none",
+     "align": "start"
+    },
+    "reviews": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    },
+    "logos": {
+     "flip": "no",
+     "orn": "none"
+    },
+    "cta": {
+     "orn": "none",
+     "align": "center"
+    },
+    "pageHero": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "flat"
+    },
+    "footer": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    },
+    "motion": {
+     "reveal": "rise",
+     "pace": "brisk"
+    }
+   },
+   "why": "A fresh, airy light design with a deep olive ground and refined lime accent that elevates their existing brand colors, using soft shapes and lifted cards to create a premium, residential feel distinct from their competitors.",
+   "model": "qwen/qwen3.8-27b"
+  },
+  "problems": []
+ },
+ "layouts": {
+  "hero": {
+   "variant": "split",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "line",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "about": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "services": {
+   "variant": "bento",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "highlights": {
+   "variant": "tiles",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "projects": {
+   "variant": "wall",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "stats": {
+   "variant": "cards",
+   "shown": false
+  },
+  "process": {
+   "variant": "accordion",
+   "shown": false
+  },
+  "reviews": {
+   "variant": "grid",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "why": "marquee is used by rainbow-home-renovation-concept"
+  },
+  "logos": {
+   "variant": "marquee",
+   "shown": false
+  },
+  "cta": {
+   "variant": "band",
+   "params": {
+    "orn": "none",
+    "align": "center"
+   },
+   "why": "model"
+  },
+  "pageHero": {
+   "variant": "framed",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "footer": {
+   "variant": "panel",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "motion": {
+   "variant": "calm",
+   "params": {
+    "reveal": "rise",
+    "pace": "brisk"
+   },
+   "why": "model variant, parameters changed"
+  }
+ },
+ "capacity": {
+  "hero": {
+   "variants": 9,
+   "unusedVariants": 0,
+   "layouts": 324,
+   "usedLayouts": 10,
+   "unusedLayouts": 314
+  },
+  "about": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 312,
+   "usedLayouts": 8,
+   "unusedLayouts": 304
+  },
+  "services": {
+   "variants": 8,
+   "unusedVariants": 3,
+   "layouts": 352,
+   "usedLayouts": 10,
+   "unusedLayouts": 342
+  },
+  "highlights": {
+   "variants": 7,
+   "unusedVariants": 1,
+   "layouts": 156,
+   "usedLayouts": 7,
+   "unusedLayouts": 149
+  },
+  "projects": {
+   "variants": 8,
+   "unusedVariants": 2,
+   "layouts": 352,
+   "usedLayouts": 7,
+   "unusedLayouts": 345
+  },
+  "stats": {
+   "variants": 6,
+   "unusedVariants": 3,
+   "layouts": 114,
+   "usedLayouts": 5,
+   "unusedLayouts": 109
+  },
+  "process": {
+   "variants": 6,
+   "unusedVariants": 3,
+   "layouts": 88,
+   "usedLayouts": 3,
+   "unusedLayouts": 85
+  },
+  "reviews": {
+   "variants": 6,
+   "unusedVariants": 1,
+   "layouts": 128,
+   "usedLayouts": 5,
+   "unusedLayouts": 123
+  },
+  "logos": {
+   "variants": 6,
+   "unusedVariants": 4,
+   "layouts": 64,
+   "usedLayouts": 2,
+   "unusedLayouts": 62
+  },
+  "cta": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 88,
+   "usedLayouts": 10,
+   "unusedLayouts": 78
+  },
+  "pageHero": {
+   "variants": 7,
+   "unusedVariants": 1,
+   "layouts": 154,
+   "usedLayouts": 9,
+   "unusedLayouts": 145
+  },
+  "footer": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 56,
+   "usedLayouts": 9,
+   "unusedLayouts": 47
+  },
+  "motion": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 48,
+   "usedLayouts": 10,
+   "unusedLayouts": 38
+  }
+ },
+ "spec": {
+  "palette": {
+   "bg": "#151710",
+   "surface": "#1f2117",
+   "raised": "#2a2d1f",
+   "ink": "#eff2e9",
+   "muted": "#acafa1",
+   "accent": "#7a9e10",
+   "accentInk": "#151710",
+   "accentText": "#7ea310",
+   "paper": "#f6f8f0",
+   "paperInk": "#1c1e15",
+   "paperMuted": "#63675c",
+   "paperAccent": "#56700b"
+  },
+  "fonts": {
+   "display": "Poppins",
+   "body": "Roboto",
+   "css": "https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Roboto:wght@400;600&display=swap",
+   "weight": 600
+  },
+  "motion": "calm",
+  "radius": "soft",
+  "home": "showcase",
+  "pageImages": {
+   "about": "m021",
+   "products": "m037",
+   "services": "m029",
+   "process": "m022",
+   "careers": "m023",
+   "gallery": "m027",
+   "clients": "m024",
+   "team": "m025",
+   "news": "m007",
+   "blog": "m020",
+   "contact": "m026"
+  },
+  "fontPair": "own-poppins-roboto",
+  "ground": "olive",
+  "brandAccent": "#7a9e10",
+  "mode": "light",
+  "rhythm": "ground-first",
+  "shape": "soft",
+  "cards": "lifted",
+  "buttons": "soft",
+  "heads": "normal",
+  "eyebrow": "line",
+  "texture": "none",
+  "recipe": {
+   "hero": "split",
+   "about": "stack",
+   "services": "bento",
+   "highlights": "tiles",
+   "projects": "wall",
+   "stats": "cards",
+   "process": "accordion",
+   "reviews": "grid",
+   "logos": "marquee",
+   "cta": "band",
+   "pageHero": "framed",
+   "footer": "panel"
+  },
+  "params": {
+   "hero": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "line",
+    "plane": "layered"
+   },
+   "about": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "services": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "highlights": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "projects": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "stats": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "process": {
+    "flip": "no",
+    "orn": "none",
+    "align": "start"
+   },
+   "reviews": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "logos": {
+    "orn": "none"
+   },
+   "cta": {
+    "orn": "none",
+    "align": "center"
+   },
+   "pageHero": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "footer": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "motion": {
+    "reveal": "rise",
+    "pace": "brisk"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "split",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "line",
+     "plane": "layered"
+    }
+   },
+   "about": {
+    "variant": "stack",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "services": {
+    "variant": "bento",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "highlights": {
+    "variant": "tiles",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "projects": {
+    "variant": "wall",
+    "params": {
+     "ratio": "auto",
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "stats": null,
+   "process": null,
+   "reviews": {
+    "variant": "grid",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "logos": null,
+   "cta": {
+    "variant": "band",
+    "params": {
+     "orn": "none",
+     "align": "center"
+    }
+   },
+   "pageHero": {
+    "variant": "framed",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "footer": {
+    "variant": "panel",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "motion": {
+    "variant": "calm",
+    "params": {
+     "reveal": "rise",
+     "pace": "brisk"
+    }
+   }
+  },
+  "note": "A fresh, airy light design with a deep olive ground and refined lime accent that elevates their existing brand colors, using soft shapes and lifted cards to create a premium, residential feel distinct from their competitors. (chosen by qwen/qwen3.8-27b; brand colours #a8d818, #c0d860, #d8d890, #dc3545)"
+ },
+ "contrast": [
+  {
+   "pair": "ink on bg",
+   "ratio": 15.96
+  },
+  {
+   "pair": "muted on bg",
+   "ratio": 8.09
+  },
+  {
+   "pair": "muted on surface",
+   "ratio": 7.3
+  },
+  {
+   "pair": "accentText on bg",
+   "ratio": 6.14
+  },
+  {
+   "pair": "accentText on surface",
+   "ratio": 5.54
+  },
+  {
+   "pair": "accentInk on accent",
+   "ratio": 5.79
+  },
+  {
+   "pair": "paperInk on paper",
+   "ratio": 15.73
+  },
+  {
+   "pair": "paperMuted on paper",
+   "ratio": 5.41
+  },
+  {
+   "pair": "paperAccent on paper",
+   "ratio": 5.27
+  },
+  {
+   "pair": "paperMuted on paperSurface",
+   "ratio": 4.73
+  },
+  {
+   "pair": "paperAccent on paperSurface",
+   "ratio": 4.61
+  }
+ ]
+}

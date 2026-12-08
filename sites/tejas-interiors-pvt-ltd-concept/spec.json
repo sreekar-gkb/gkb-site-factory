@@ -1,0 +1,213 @@
+{
+ "palette": {
+  "bg": "#151710",
+  "surface": "#1f2117",
+  "raised": "#2a2d1f",
+  "ink": "#eff2e9",
+  "muted": "#acafa1",
+  "accent": "#7a9e10",
+  "accentInk": "#151710",
+  "accentText": "#7ea310",
+  "paper": "#f6f8f0",
+  "paperInk": "#1c1e15",
+  "paperMuted": "#63675c",
+  "paperAccent": "#56700b"
+ },
+ "fonts": {
+  "display": "Poppins",
+  "body": "Roboto",
+  "css": "https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Roboto:wght@400;600&display=swap",
+  "weight": 600
+ },
+ "motion": "calm",
+ "radius": "soft",
+ "home": "showcase",
+ "pageImages": {
+  "about": "m021",
+  "products": "m037",
+  "services": "m029",
+  "process": "m022",
+  "careers": "m023",
+  "gallery": "m027",
+  "clients": "m024",
+  "team": "m025",
+  "news": "m007",
+  "blog": "m020",
+  "contact": "m026"
+ },
+ "fontPair": "own-poppins-roboto",
+ "ground": "olive",
+ "brandAccent": "#7a9e10",
+ "mode": "light",
+ "rhythm": "ground-first",
+ "shape": "soft",
+ "cards": "lifted",
+ "buttons": "soft",
+ "heads": "normal",
+ "eyebrow": "line",
+ "texture": "none",
+ "recipe": {
+  "hero": "frame",
+  "about": "badge",
+  "services": "list",
+  "highlights": "tiles",
+  "projects": "wall",
+  "stats": "cards",
+  "process": "accordion",
+  "reviews": "grid",
+  "logos": "marquee",
+  "cta": "band",
+  "pageHero": "framed",
+  "footer": "panel"
+ },
+ "params": {
+  "hero": {
+   "flip": "no",
+   "orn": "none",
+   "align": "start",
+   "plane": "layered"
+  },
+  "about": {
+   "flip": "no",
+   "ratio": "wide",
+   "orn": "grid"
+  },
+  "services": {
+   "flip": "no",
+   "ratio": "wide",
+   "orn": "ring"
+  },
+  "highlights": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "projects": {
+   "ratio": "auto",
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "stats": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "process": {
+   "flip": "no",
+   "orn": "none",
+   "align": "start"
+  },
+  "reviews": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "logos": {
+   "orn": "none"
+  },
+  "cta": {
+   "orn": "none",
+   "align": "center"
+  },
+  "pageHero": {
+   "flip": "no",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "footer": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "motion": {
+   "reveal": "rise",
+   "pace": "brisk"
+  }
+ },
+ "layout": {
+  "hero": {
+   "variant": "frame",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   }
+  },
+  "about": {
+   "variant": "badge",
+   "params": {
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "grid"
+   }
+  },
+  "services": {
+   "variant": "list",
+   "params": {
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "ring"
+   }
+  },
+  "highlights": null,
+  "projects": {
+   "variant": "wall",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "stats": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "process": null,
+  "reviews": {
+   "variant": "spotlight",
+   "params": {
+    "orn": "none",
+    "align": "start"
+   }
+  },
+  "logos": null,
+  "cta": {
+   "variant": "band",
+   "params": {
+    "orn": "none",
+    "align": "center"
+   }
+  },
+  "pageHero": {
+   "variant": "framed",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "footer": {
+   "variant": "panel",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "motion": {
+   "variant": "calm",
+   "params": {
+    "reveal": "rise",
+    "pace": "brisk"
+   }
+  }
+ },
+ "note": "A fresh, airy light design with a deep olive ground and refined lime accent that elevates their existing brand colors, using soft shapes and lifted cards to create a premium, residential feel distinct from their competitors. (chosen by qwen/qwen3.8-27b; brand colours #a8d818, #c0d860, #d8d890, #dc3545)"
+}

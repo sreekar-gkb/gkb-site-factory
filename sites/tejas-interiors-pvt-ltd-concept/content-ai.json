@@ -1,0 +1,62 @@
+{
+ "photos": {
+  "source": "size rules (no vision model)",
+  "hero": "m019",
+  "intro": "m020",
+  "featured": [
+   "m021",
+   "m037",
+   "m029",
+   "m022",
+   "m023",
+   "m027",
+   "m024",
+   "m025"
+  ],
+  "logos": [],
+  "people": [],
+  "decorative": [
+   "m001",
+   "m002",
+   "m010",
+   "m011",
+   "m012"
+  ]
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "model": "openai/gpt-oss-120b",
+   "problems": [],
+   "unused": 5,
+   "bigUnused": 0,
+   "dropped": []
+  }
+ ],
+ "result": {
+  "dropped": [],
+  "photos": "33/38",
+  "sections": [
+   "hero",
+   "intro",
+   "services",
+   "featured",
+   "stats",
+   "testimonials",
+   "aboutPage",
+   "contact"
+  ],
+  "unused": 5,
+  "pages": [
+   "/ (home)",
+   "/about (about + more)",
+   "/renders (page)",
+   "/modular-factory (page)",
+   "/completed-projects (page)",
+   "/contact (contact + more)"
+  ],
+  "pageNotes": [
+   "menu: / (\"Home\") repeats a menu entry: left out of the menu"
+  ]
+ }
+}

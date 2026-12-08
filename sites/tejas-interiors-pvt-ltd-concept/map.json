@@ -1,0 +1,352 @@
+{
+ "decorative": [
+  "m001",
+  "m002",
+  "m010",
+  "m011",
+  "m012"
+ ],
+ "business": {
+  "phones": [
+   "9877609511",
+   "7993837700",
+   "9573555510"
+  ],
+  "emails": [
+   "tejasinteriorspvtltd@gmail.com"
+  ],
+  "address": [
+   "/contact",
+   12
+  ]
+ },
+ "description": [
+  "/",
+  18
+ ],
+ "hero": {
+  "heading": [
+   "/",
+   12
+  ],
+  "sub": [
+   "/",
+   18
+  ],
+  "image": "m003",
+  "ctas": [
+   "Call Now",
+   "Get Free Quote"
+  ]
+ },
+ "stats": {
+  "items": [
+   [
+    "1855+",
+    [
+     "/",
+     4
+    ]
+   ],
+   [
+    "16+",
+    [
+     "/",
+     6
+    ]
+   ],
+   [
+    "3850+",
+    [
+     "/",
+     8
+    ]
+   ],
+   [
+    "270+",
+    [
+     "/",
+     10
+    ]
+   ]
+  ]
+ },
+ "intro": {
+  "eyebrow": "About",
+  "heading": [
+   "/",
+   3
+  ],
+  "paragraphs": [
+   [
+    "/",
+    18
+   ],
+   [
+    "/",
+    20
+   ]
+  ],
+  "image": "m003",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": [
+   "/",
+   12
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     61
+    ],
+    "image": "m010"
+   },
+   {
+    "title": [
+     "/",
+     63
+    ],
+    "image": "m010"
+   },
+   {
+    "title": [
+     "/",
+     65
+    ],
+    "image": "m010"
+   },
+   {
+    "title": [
+     "/",
+     67
+    ],
+    "image": "m010"
+   },
+   {
+    "title": [
+     "/",
+     69
+    ],
+    "image": "m010"
+   },
+   {
+    "title": [
+     "/",
+     71
+    ],
+    "image": "m010"
+   },
+   {
+    "title": [
+     "/",
+     73
+    ],
+    "image": "m010"
+   },
+   {
+    "title": [
+     "/",
+     75
+    ],
+    "image": "m010"
+   },
+   {
+    "title": [
+     "/",
+     77
+    ],
+    "image": "m010"
+   },
+   {
+    "title": [
+     "/",
+     79
+    ],
+    "image": "m010"
+   },
+   {
+    "title": [
+     "/",
+     81
+    ],
+    "image": "m010"
+   },
+   {
+    "title": [
+     "/",
+     83
+    ],
+    "image": "m010"
+   },
+   {
+    "title": [
+     "/",
+     85
+    ],
+    "image": "m010"
+   },
+   {
+    "title": [
+     "/",
+     87
+    ],
+    "image": "m010"
+   }
+  ]
+ },
+ "featured": {
+  "heading": [
+   "/",
+   13
+  ],
+  "images": [
+   "m003",
+   "m004",
+   "m005",
+   "m006",
+   "m007",
+   "m008",
+   "m009"
+  ]
+ },
+ "testimonials": {
+  "heading": [
+   "/",
+   19
+  ],
+  "intro": [
+   "/",
+   20
+  ],
+  "items": [
+   [
+    [
+     "/",
+     26
+    ],
+    [
+     "/",
+     21
+    ],
+    null
+   ]
+  ]
+ },
+ "aboutPage": {
+  "heading": [
+   "/about",
+   1
+  ],
+  "intro": [
+   [
+    "/about",
+    4
+   ],
+   [
+    "/about",
+    7
+   ]
+  ],
+  "sections": [
+   {
+    "heading": [
+     "/about",
+     5
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      7
+     ],
+     [
+      "/about",
+      8
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about",
+     10
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      11
+     ],
+     [
+      "/about",
+      12
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about",
+     13
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      14
+     ]
+    ]
+   }
+  ],
+  "images": [
+   "m015",
+   "m016",
+   "m017",
+   "m018"
+  ]
+ },
+ "contact": {
+  "heading": [
+   "/contact",
+   1
+  ],
+  "intro": [
+   "/contact",
+   6
+  ]
+ },
+ "labels": {
+  "about": "About Us",
+  "services": "Our Services",
+  "contact": "Contact Us"
+ },
+ "footer": {
+  "about": [
+   "/",
+   1
+  ],
+  "services": [
+   [
+    "/",
+    61
+   ],
+   [
+    "/",
+    63
+   ],
+   [
+    "/",
+    65
+   ],
+   [
+    "/",
+    67
+   ],
+   [
+    "/",
+    69
+   ],
+   [
+    "/",
+    71
+   ]
+  ]
+ }
+}

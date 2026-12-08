@@ -1,0 +1,95 @@
+{
+ "photos": {
+  "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
+  "hero": "m001",
+  "intro": "m003",
+  "featured": [
+   "m002",
+   "m005",
+   "m007",
+   "m008",
+   "m009",
+   "m010",
+   "m011"
+  ],
+  "logos": [
+   "m014",
+   "m015"
+  ],
+  "people": [],
+  "decorative": [
+   "m012",
+   "m013"
+  ],
+  "notes": "Photos are generally sharp and of good quality, but some have text overlays or are too small."
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "model": "@cf/openai/gpt-oss-120b",
+   "problems": [
+    "highlights: [\"/\",12] is a list: add an item index",
+    "testimonials: no block /#null (that page has 63 blocks)"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 2,
+   "model": "@cf/openai/gpt-oss-120b",
+   "problems": [
+    "testimonials: no block /#null (that page has 63 blocks)"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 3,
+   "model": "@cf/openai/gpt-oss-120b",
+   "problems": [
+    "testimonials: no block /#null (that page has 63 blocks)"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 4,
+   "model": "@cf/openai/gpt-oss-120b",
+   "problems": [
+    "testimonials: no block /#null (that page has 63 blocks)"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  }
+ ],
+ "salvaged": {
+  "left": [
+   "testimonials"
+  ],
+  "note": "no clean map after 4 rounds: the newest map was used without these optional sections"
+ },
+ "result": {
+  "dropped": [],
+  "photos": "10/15",
+  "sections": [
+   "hero",
+   "intro",
+   "services",
+   "highlights",
+   "featured",
+   "stats",
+   "contact"
+  ],
+  "unused": 15,
+  "pages": [
+   "/ (home)"
+  ],
+  "pageNotes": [
+   "contact: their site has no page for it, so it is shown on the home page"
+  ]
+ }
+}

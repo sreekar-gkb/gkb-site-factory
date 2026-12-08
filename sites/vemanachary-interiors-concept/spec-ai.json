@@ -1,0 +1,580 @@
+{
+ "brandTheme": {
+  "fonts": "Saira Condensed + Roboto (theirs: {\"heading\":\"\\\"Saira Condensed\\\", sans-serif\",\"body\":\"Roboto, sans-serif\"})",
+  "mode": "light",
+  "ground": "(model)",
+  "measured": {
+   "mode": "light",
+   "light": 0.98,
+   "main": "#eae5e0",
+   "dark": ""
+  }
+ },
+ "brandColours": [
+  "#08f0f0",
+  "#836b55",
+  "#dfd4c9"
+ ],
+ "round1": {
+  "choice": {
+   "accent": "#836b55",
+   "ground": "warm",
+   "fontPair": "own-saira-condensed-roboto",
+   "motion": "calm",
+   "radius": "soft",
+   "mode": "light",
+   "rhythm": "ground-first",
+   "shape": "arch",
+   "cards": "lifted",
+   "buttons": "soft",
+   "heads": "normal",
+   "eyebrow": "line",
+   "texture": "grain",
+   "recipe": {
+    "hero": "arch",
+    "about": "stack",
+    "services": "bento",
+    "highlights": "photo",
+    "projects": "wall",
+    "stats": "cards",
+    "process": "zigzag",
+    "reviews": "spotlight",
+    "logos": "wall",
+    "cta": "card",
+    "pageHero": "framed",
+    "footer": "panel"
+   },
+   "params": {
+    "hero": {
+     "flip": "no",
+     "orn": "line",
+     "plane": "layered"
+    },
+    "about": {
+     "flip": "yes",
+     "orn": "none",
+     "plane": "flat"
+    },
+    "services": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    },
+    "highlights": {
+     "flip": "no",
+     "ratio": "wide",
+     "orn": "none",
+     "plane": "flat"
+    },
+    "projects": {
+     "ratio": "square",
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    },
+    "stats": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    },
+    "process": {
+     "flip": "no",
+     "orn": "line",
+     "plane": "flat"
+    },
+    "reviews": {
+     "orn": "none",
+     "align": "start"
+    },
+    "logos": {
+     "orn": "none"
+    },
+    "cta": {
+     "flip": "no",
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    },
+    "pageHero": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "flat"
+    },
+    "footer": {
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    },
+    "motion": {
+     "reveal": "rise",
+     "pace": "brisk"
+    }
+   },
+   "why": "The warm light mode with arched shapes and grain texture reflects the residential elegance of Vemanachary Interiors, while the earthy accent color grounds the premium feel.",
+   "model": "qwen/qwen3.8-27b"
+  },
+  "problems": []
+ },
+ "layouts": {
+  "hero": {
+   "variant": "arch",
+   "params": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "about": {
+   "variant": "stack",
+   "params": {
+    "flip": "yes",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "services": {
+   "variant": "bento",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "highlights": {
+   "variant": "photo",
+   "params": {
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "projects": {
+   "variant": "wall",
+   "params": {
+    "ratio": "square",
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "why": "collage is used by rainbow-home-renovation-concept"
+  },
+  "stats": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "why": "split is used by rainbow-home-renovation-concept"
+  },
+  "process": {
+   "variant": "zigzag",
+   "shown": false
+  },
+  "reviews": {
+   "variant": "spotlight",
+   "shown": false
+  },
+  "logos": {
+   "variant": "wall",
+   "shown": false
+  },
+  "cta": {
+   "variant": "card",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "pageHero": {
+   "variant": "framed",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "footer": {
+   "variant": "panel",
+   "params": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "motion": {
+   "variant": "calm",
+   "params": {
+    "reveal": "rise",
+    "pace": "brisk"
+   },
+   "why": "model variant, parameters changed"
+  }
+ },
+ "capacity": {
+  "hero": {
+   "variants": 9,
+   "unusedVariants": 0,
+   "layouts": 324,
+   "usedLayouts": 10,
+   "unusedLayouts": 314
+  },
+  "about": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 312,
+   "usedLayouts": 8,
+   "unusedLayouts": 304
+  },
+  "services": {
+   "variants": 8,
+   "unusedVariants": 3,
+   "layouts": 352,
+   "usedLayouts": 10,
+   "unusedLayouts": 342
+  },
+  "highlights": {
+   "variants": 7,
+   "unusedVariants": 1,
+   "layouts": 156,
+   "usedLayouts": 7,
+   "unusedLayouts": 149
+  },
+  "projects": {
+   "variants": 8,
+   "unusedVariants": 2,
+   "layouts": 352,
+   "usedLayouts": 7,
+   "unusedLayouts": 345
+  },
+  "stats": {
+   "variants": 6,
+   "unusedVariants": 2,
+   "layouts": 114,
+   "usedLayouts": 6,
+   "unusedLayouts": 108
+  },
+  "process": {
+   "variants": 6,
+   "unusedVariants": 3,
+   "layouts": 88,
+   "usedLayouts": 3,
+   "unusedLayouts": 85
+  },
+  "reviews": {
+   "variants": 6,
+   "unusedVariants": 2,
+   "layouts": 128,
+   "usedLayouts": 4,
+   "unusedLayouts": 124
+  },
+  "logos": {
+   "variants": 6,
+   "unusedVariants": 4,
+   "layouts": 64,
+   "usedLayouts": 2,
+   "unusedLayouts": 62
+  },
+  "cta": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 88,
+   "usedLayouts": 10,
+   "unusedLayouts": 78
+  },
+  "pageHero": {
+   "variants": 7,
+   "unusedVariants": 1,
+   "layouts": 154,
+   "usedLayouts": 9,
+   "unusedLayouts": 145
+  },
+  "footer": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 56,
+   "usedLayouts": 9,
+   "unusedLayouts": 47
+  },
+  "motion": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 48,
+   "usedLayouts": 10,
+   "unusedLayouts": 38
+  }
+ },
+ "spec": {
+  "palette": {
+   "bg": "#161310",
+   "surface": "#211c18",
+   "raised": "#2c2620",
+   "ink": "#f2ede9",
+   "muted": "#afa8a1",
+   "accent": "#836b55",
+   "accentInk": "#ffffff",
+   "accentText": "#a58c75",
+   "paper": "#f6f3f1",
+   "paperInk": "#1e1915",
+   "paperMuted": "#6a635e",
+   "paperAccent": "#77604d"
+  },
+  "fonts": {
+   "display": "Saira Condensed",
+   "body": "Roboto",
+   "css": "https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600&family=Roboto:wght@400;600&display=swap",
+   "weight": 600
+  },
+  "motion": "calm",
+  "radius": "soft",
+  "home": "practice",
+  "pageImages": {
+   "about": "m002",
+   "products": "m005",
+   "services": "m007",
+   "process": "m008",
+   "careers": "m010",
+   "gallery": "m011",
+   "clients": "m003",
+   "team": "m004",
+   "news": "m002",
+   "blog": "m005",
+   "contact": "m007"
+  },
+  "fontPair": "own-saira-condensed-roboto",
+  "ground": "warm",
+  "brandAccent": "#836b55",
+  "mode": "light",
+  "rhythm": "ground-first",
+  "shape": "arch",
+  "cards": "lifted",
+  "buttons": "soft",
+  "heads": "normal",
+  "eyebrow": "line",
+  "texture": "grain",
+  "recipe": {
+   "hero": "arch",
+   "about": "stack",
+   "services": "bento",
+   "highlights": "photo",
+   "projects": "wall",
+   "stats": "cards",
+   "process": "zigzag",
+   "reviews": "spotlight",
+   "logos": "wall",
+   "cta": "card",
+   "pageHero": "framed",
+   "footer": "panel"
+  },
+  "params": {
+   "hero": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "layered"
+   },
+   "about": {
+    "flip": "yes",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "services": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "highlights": {
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "projects": {
+    "ratio": "square",
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "stats": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "process": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "flat"
+   },
+   "reviews": {
+    "orn": "none",
+    "align": "start"
+   },
+   "logos": {
+    "orn": "none"
+   },
+   "cta": {
+    "flip": "no",
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "pageHero": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "footer": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "motion": {
+    "reveal": "rise",
+    "pace": "brisk"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "arch",
+    "params": {
+     "flip": "no",
+     "orn": "line",
+     "plane": "layered"
+    }
+   },
+   "about": {
+    "variant": "stack",
+    "params": {
+     "flip": "yes",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "services": {
+    "variant": "bento",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "highlights": {
+    "variant": "photo",
+    "params": {
+     "flip": "no",
+     "ratio": "wide",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "projects": {
+    "variant": "wall",
+    "params": {
+     "ratio": "square",
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "stats": {
+    "variant": "cards",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "process": null,
+   "reviews": null,
+   "logos": null,
+   "cta": {
+    "variant": "card",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    }
+   },
+   "pageHero": {
+    "variant": "framed",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "footer": {
+    "variant": "panel",
+    "params": {
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    }
+   },
+   "motion": {
+    "variant": "calm",
+    "params": {
+     "reveal": "rise",
+     "pace": "brisk"
+    }
+   }
+  },
+  "note": "The warm light mode with arched shapes and grain texture reflects the residential elegance of Vemanachary Interiors, while the earthy accent color grounds the premium feel. (chosen by qwen/qwen3.8-27b; brand colours #08f0f0, #836b55, #dfd4c9)"
+ },
+ "contrast": [
+  {
+   "pair": "ink on bg",
+   "ratio": 15.92
+  },
+  {
+   "pair": "muted on bg",
+   "ratio": 7.88
+  },
+  {
+   "pair": "muted on surface",
+   "ratio": 7.19
+  },
+  {
+   "pair": "accentText on bg",
+   "ratio": 5.82
+  },
+  {
+   "pair": "accentText on surface",
+   "ratio": 5.31
+  },
+  {
+   "pair": "accentInk on accent",
+   "ratio": 5
+  },
+  {
+   "pair": "paperInk on paper",
+   "ratio": 15.77
+  },
+  {
+   "pair": "paperMuted on paper",
+   "ratio": 5.34
+  },
+  {
+   "pair": "paperAccent on paper",
+   "ratio": 5.33
+  },
+  {
+   "pair": "paperMuted on paperSurface",
+   "ratio": 4.66
+  },
+  {
+   "pair": "paperAccent on paperSurface",
+   "ratio": 4.65
+  }
+ ]
+}

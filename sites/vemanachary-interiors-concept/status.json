@@ -1,0 +1,103 @@
+{
+ "started": "2026-12-08T11:00:08.964Z",
+ "steps": [
+  {
+   "name": "Pick the next business",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Harvest their website (slow, polite)",
+   "ok": true,
+   "seconds": 23,
+   "exit": 0
+  },
+  {
+   "name": "Screenshot their current site",
+   "ok": true,
+   "seconds": 24,
+   "exit": 0
+  },
+  {
+   "name": "AI content map",
+   "ok": true,
+   "seconds": 508,
+   "exit": 0
+  },
+  {
+   "name": "AI design spec",
+   "ok": true,
+   "seconds": 9,
+   "exit": 0
+  },
+  {
+   "name": "Build the site",
+   "ok": true,
+   "seconds": 18,
+   "exit": 0
+  },
+  {
+   "name": "Verify (16 checks)",
+   "ok": false,
+   "seconds": 131,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 1 (16 checks)",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 1 (16 checks))",
+   "ok": true,
+   "seconds": 20,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 1 (16 checks)",
+   "ok": false,
+   "seconds": 124,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 2 (16 checks)",
+   "ok": false,
+   "seconds": 0,
+   "exit": 3
+  },
+  {
+   "name": "Side-by-side comparison",
+   "ok": true,
+   "seconds": 14,
+   "exit": 0
+  }
+ ],
+ "attempts": [
+  {
+   "name": "Vemanachary Interiors",
+   "website": "https://vemanacharyinteriors.in/",
+   "outcome": "failed",
+   "why": "verification failed",
+   "minutes": 15
+  }
+ ],
+ "target": {
+  "slug": "182-vemanachary-interiors",
+  "name": "Vemanachary Interiors",
+  "website": "https://vemanacharyinteriors.in/",
+  "score": 60.3,
+  "reach": 46.1,
+  "rank": 4,
+  "project": "vemanachary-interiors-concept",
+  "gate": {
+   "pages": 1,
+   "words": 578,
+   "photos": 12
+  }
+ },
+ "outcome": "failed",
+ "why": "verification failed",
+ "finished": "2026-12-08T11:14:44.358Z"
+}
