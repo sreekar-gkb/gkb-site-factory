@@ -1,5 +1,5 @@
 {
- "started": "2026-12-08T07:18:21.776Z",
+ "started": "2026-12-08T07:31:56.262Z",
  "steps": [
   {
    "name": "Pick the next business",
@@ -28,19 +28,19 @@
   {
    "name": "AI design spec",
    "ok": true,
-   "seconds": 6,
-   "exit": 0
+   "seconds": 0,
+   "reused": true
   },
   {
    "name": "Build the site",
    "ok": true,
-   "seconds": 21,
+   "seconds": 23,
    "exit": 0
   },
   {
    "name": "Verify (16 checks)",
    "ok": false,
-   "seconds": 218,
+   "seconds": 212,
    "exit": 1
   },
   {
@@ -52,13 +52,13 @@
   {
    "name": "Build the site (fix 1 (16 checks))",
    "ok": true,
-   "seconds": 19,
+   "seconds": 20,
    "exit": 0
   },
   {
    "name": "Verify after fix 1 (16 checks)",
    "ok": false,
-   "seconds": 203,
+   "seconds": 205,
    "exit": 1
   },
   {
@@ -70,30 +70,96 @@
   {
    "name": "Build the site (fix 2 (16 checks))",
    "ok": true,
-   "seconds": 18,
+   "seconds": 20,
    "exit": 0
   },
   {
    "name": "Verify after fix 2 (16 checks)",
+   "ok": true,
+   "seconds": 204,
+   "exit": 0
+  },
+  {
+   "name": "Looks different from earlier sites",
    "ok": false,
-   "seconds": 199,
+   "seconds": 0,
    "exit": 1
+  },
+  {
+   "name": "AI design spec, moved away from look-alikes (1)",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Build the site again (1)",
+   "ok": true,
+   "seconds": 20,
+   "exit": 0
+  },
+  {
+   "name": "Verify (look-alike 1)",
+   "ok": false,
+   "seconds": 222,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 1 (look-alike 1)",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 1 (look-alike 1))",
+   "ok": true,
+   "seconds": 20,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 1 (look-alike 1)",
+   "ok": false,
+   "seconds": 204,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 2 (look-alike 1)",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 2 (look-alike 1))",
+   "ok": true,
+   "seconds": 20,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 2 (look-alike 1)",
+   "ok": false,
+   "seconds": 206,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 3 (look-alike 1)",
+   "ok": false,
+   "seconds": 0,
+   "exit": 3
   },
   {
    "name": "Side-by-side comparison",
    "ok": true,
-   "seconds": 11,
+   "seconds": 10,
    "exit": 0
   }
  ],
- "resumedFrom": "spec",
+ "resumedFrom": "build",
  "attempts": [
   {
    "name": "ISHERA GROUPS",
    "website": "https://ishera.in/",
    "outcome": "failed",
    "why": "verification failed",
-   "minutes": 12
+   "minutes": 23
   }
  ],
  "target": {
@@ -112,5 +178,5 @@
  },
  "outcome": "failed",
  "why": "verification failed",
- "finished": "2026-12-08T07:29:57.323Z"
+ "finished": "2026-12-08T07:55:03.987Z"
 }

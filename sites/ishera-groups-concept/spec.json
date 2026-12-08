@@ -1,16 +1,16 @@
 {
  "palette": {
-  "bg": "#141312",
-  "surface": "#1e1c1a",
-  "raised": "#292624",
-  "ink": "#f2ede9",
-  "muted": "#afa8a1",
+  "bg": "#18120e",
+  "surface": "#241a14",
+  "raised": "#31231c",
+  "ink": "#f2ece9",
+  "muted": "#afa6a1",
   "accent": "#c04020",
   "accentInk": "#ffffff",
   "accentText": "#e26d50",
   "paper": "#f8f1f0",
-  "paperInk": "#1c1917",
-  "paperMuted": "#6a635e",
+  "paperInk": "#211812",
+  "paperMuted": "#6a625e",
   "paperAccent": "#af3a1d"
  },
  "fonts": {
@@ -36,7 +36,7 @@
   "contact": "m014"
  },
  "fontPair": "own-rubik",
- "ground": "neutral",
+ "ground": "espresso",
  "brandAccent": "#c04020",
  "mode": "light",
  "rhythm": "ground-first",
@@ -47,7 +47,7 @@
  "eyebrow": "dot",
  "texture": "none",
  "recipe": {
-  "hero": "columns",
+  "hero": "frame",
   "about": "quote",
   "services": "rail",
   "highlights": "icons",
@@ -63,8 +63,8 @@
  "params": {
   "hero": {
    "flip": "no",
-   "ratio": "auto",
    "orn": "none",
+   "align": "start",
    "plane": "layered"
   },
   "about": {
@@ -82,9 +82,9 @@
    "orn": "none"
   },
   "projects": {
-   "ratio": "auto",
+   "ratio": "wide",
    "orn": "none",
-   "plane": "flat"
+   "plane": "layered"
   },
   "stats": {
    "align": "center"
@@ -124,11 +124,11 @@
  },
  "layout": {
   "hero": {
-   "variant": "columns",
+   "variant": "frame",
    "params": {
     "flip": "no",
-    "ratio": "auto",
     "orn": "none",
+    "align": "start",
     "plane": "layered"
    }
   },
@@ -158,9 +158,9 @@
   "projects": {
    "variant": "grid",
    "params": {
-    "ratio": "auto",
+    "ratio": "wide",
     "orn": "none",
-    "plane": "flat"
+    "plane": "layered"
    }
   },
   "stats": null,

@@ -1,18 +1,18 @@
 {
  "passed": false,
- "at": "2026-12-08T07:29:46.679Z",
+ "at": "2026-12-08T07:54:53.446Z",
  "lighthouse": {
-  "perf": 94,
+  "perf": 95,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 2.7,
+  "lcp_s": 2.6,
   "cls": 0,
-  "tbt_ms": 0,
-  "weight_kb": 562,
+  "tbt_ms": 1,
+  "weight_kb": 409,
   "runs": [
-   94,
-   94,
-   95
+   92,
+   95,
+   96
   ]
  },
  "results": [
@@ -84,7 +84,7 @@
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 0.63 s, 503 KB loaded before scrolling (175 KB JS)"
+   "details": "LCP 0.64 s, 363 KB loaded before scrolling (64 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
@@ -98,8 +98,8 @@
   },
   {
    "check": "photos shown well: not stretched, not cropped away, not repeated, no overlapping sections",
-   "pass": false,
-   "details": "phone /: cropped too hard: projects: m028.webp (186x105 in a 186x248 frame)"
+   "pass": true,
+   "details": ""
   },
   {
    "check": "contact map pins the business (phone and desktop)",
@@ -113,8 +113,8 @@
   },
   {
    "check": "components work (dropdowns, lightbox, carousels, cards and links, rails, forms, accordions)",
-   "pass": true,
-   "details": ""
+   "pass": false,
+   "details": "/: the review carousel does not move on \"next\""
   },
   {
    "check": "every call, email and WhatsApp link is theirs",
@@ -139,12 +139,12 @@
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "294 frames, 95th percentile 16.7 ms, 0 over 50 ms"
+   "details": "316 frames, 95th percentile 16.7 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":94,\"a11y\":100,\"bp\":100,\"lcp_s\":2.7,\"cls\":0,\"tbt_ms\":0,\"weight_kb\":562,\"runs\":[94,94,95]}"
+   "details": "{\"perf\":95,\"a11y\":100,\"bp\":100,\"lcp_s\":2.6,\"cls\":0,\"tbt_ms\":1,\"weight_kb\":409,\"runs\":[92,95,96]}"
   }
  ]
 }
