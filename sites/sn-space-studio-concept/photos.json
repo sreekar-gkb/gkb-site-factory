@@ -1,26 +1,18 @@
 {
- "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
+ "source": "size rules (no vision model)",
  "hero": "m452",
- "intro": "m019",
+ "intro": "m452",
  "featured": [
+  "m453",
   "m012",
-  "m020",
-  "m030",
-  "m042",
-  "m047",
-  "m050",
-  "m054",
-  "m060"
+  "m201",
+  "m271",
+  "m272",
+  "m090",
+  "m157",
+  "m158"
  ],
- "logos": [
-  "m004"
- ],
- "people": [
-  "m002",
-  "m013"
- ],
- "decorative": [
-  "m003"
- ],
- "notes": "Most photos are sharp and of high quality, but some have text or watermarks."
+ "logos": [],
+ "people": [],
+ "decorative": []
 }

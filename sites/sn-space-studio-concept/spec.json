@@ -14,51 +14,50 @@
   "paperAccent": "#9a4f0b"
  },
  "fonts": {
-  "display": "Josefin Sans",
-  "body": "Josefin Sans",
-  "css": "https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600&display=swap",
-  "weight": 600
+  "display": "Marcellus",
+  "body": "Jost",
+  "css": "https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@400;600&display=swap",
+  "weight": 400
  },
- "motion": "calm",
- "radius": "soft",
- "home": "showcase",
+ "motion": "editorial",
+ "radius": "sharp",
+ "home": "practice",
  "pageImages": {
-  "about": "m012",
-  "products": "m020",
-  "services": "m452",
-  "process": "m042",
-  "careers": "m047",
-  "gallery": "m050",
-  "clients": "m054",
-  "team": "m060",
-  "news": "m452",
-  "blog": "m453",
-  "contact": "m157",
-  "page": "m452"
+  "about": "m453",
+  "products": "m012",
+  "services": "m201",
+  "process": "m271",
+  "careers": "m272",
+  "gallery": "m090",
+  "clients": "m157",
+  "team": "m452",
+  "news": "m171",
+  "blog": "m174",
+  "contact": "m176"
  },
- "fontPair": "own-josefin-sans",
+ "fontPair": "marcellus-jost",
  "ground": "navy",
  "brandAccent": "#ef8221",
  "mode": "light",
  "rhythm": "ground-first",
- "shape": "soft",
- "cards": "lifted",
- "buttons": "soft",
+ "shape": "rect",
+ "cards": "solid",
+ "buttons": "square",
  "heads": "normal",
  "eyebrow": "line",
  "texture": "none",
  "recipe": {
   "hero": "editorial",
-  "about": "quote",
+  "about": "panel",
   "services": "list",
-  "highlights": "icons",
-  "projects": "grid",
+  "highlights": "statement",
+  "projects": "feature",
   "stats": "inline",
-  "process": "steps",
+  "process": "zigzag",
   "reviews": "spotlight",
-  "logos": "wall",
+  "logos": "band",
   "cta": "card",
-  "pageHero": "framed",
+  "pageHero": "split",
   "footer": "panel"
  },
  "params": {
@@ -67,9 +66,9 @@
   },
   "about": {
    "flip": "no",
-   "ratio": "auto",
+   "ratio": "wide",
    "orn": "line",
-   "align": "start"
+   "plane": "layered"
   },
   "services": {
    "flip": "no",
@@ -77,15 +76,17 @@
    "orn": "grid"
   },
   "highlights": {
-   "orn": "none"
+   "orn": "none",
+   "align": "center"
   },
   "projects": {
+   "flip": "no",
    "ratio": "wide",
-   "orn": "none",
+   "orn": "line",
    "plane": "flat"
   },
   "stats": {
-   "orn": "none",
+   "orn": "line",
    "align": "start"
   },
   "process": {
@@ -94,31 +95,34 @@
    "plane": "flat"
   },
   "reviews": {
-   "orn": "none",
+   "orn": "line",
    "align": "start"
   },
   "logos": {
-   "orn": "none"
+   "flip": "no",
+   "orn": "none",
+   "align": "start"
   },
   "cta": {
    "flip": "no",
-   "orn": "none",
+   "orn": "line",
    "align": "start",
-   "plane": "flat"
+   "plane": "layered"
   },
   "pageHero": {
    "flip": "no",
-   "orn": "none",
+   "ratio": "auto",
+   "orn": "line",
    "plane": "flat"
   },
   "footer": {
-   "orn": "none",
+   "orn": "line",
    "align": "start",
    "plane": "flat"
   },
   "motion": {
-   "reveal": "rise",
-   "pace": "brisk"
+   "reveal": "fade",
+   "pace": "even"
   }
  },
  "layout": {
@@ -129,12 +133,12 @@
    }
   },
   "about": {
-   "variant": "quote",
+   "variant": "panel",
    "params": {
     "flip": "no",
-    "ratio": "auto",
+    "ratio": "wide",
     "orn": "line",
-    "align": "start"
+    "plane": "layered"
    }
   },
   "services": {
@@ -145,14 +149,23 @@
     "orn": "grid"
    }
   },
-  "highlights": {
-   "variant": "icons",
+  "highlights": null,
+  "projects": {
+   "variant": "feature",
    "params": {
-    "orn": "none"
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "line",
+    "plane": "flat"
    }
   },
-  "projects": null,
-  "stats": null,
+  "stats": {
+   "variant": "inline",
+   "params": {
+    "orn": "line",
+    "align": "start"
+   }
+  },
   "process": null,
   "reviews": null,
   "logos": null,
@@ -160,34 +173,35 @@
    "variant": "card",
    "params": {
     "flip": "no",
-    "orn": "none",
+    "orn": "line",
     "align": "start",
-    "plane": "flat"
+    "plane": "layered"
    }
   },
   "pageHero": {
-   "variant": "framed",
+   "variant": "split",
    "params": {
     "flip": "no",
-    "orn": "none",
+    "ratio": "auto",
+    "orn": "line",
     "plane": "flat"
    }
   },
   "footer": {
    "variant": "panel",
    "params": {
-    "orn": "none",
+    "orn": "line",
     "align": "start",
     "plane": "flat"
    }
   },
   "motion": {
-   "variant": "calm",
+   "variant": "editorial",
    "params": {
-    "reveal": "rise",
-    "pace": "brisk"
+    "reveal": "fade",
+    "pace": "even"
    }
   }
  },
- "note": "A clean, light, and airy design with soft shapes and a calm motion profile reflects the firm's commitment to quality and client expectations, using their brand orange as a warm accent against a professional navy ground. (chosen by qwen/qwen3.8-27b; brand colours #184878, #486078, #304878, #ef8221, #25d366)"
+ "note": "A clean, architectural light-mode design with sharp edges and a confident navy ground, using the brand's orange accent to highlight their practical, high-quality renovation services. (chosen by qwen/qwen3.8-27b; brand colours #184878, #486078, #304878, #ef8221, #25d366)"
 }

@@ -1,9 +1,9 @@
 {
  "project": "sn-space-studio-concept",
- "at": "2026-12-07T08:13:21.387Z",
+ "at": "2026-12-08T04:58:17.592Z",
  "stage": "preview",
- "preview": "https://d8c991d8.sn-space-studio-concept.pages.dev",
+ "preview": "https://f5801256.sn-space-studio-concept.pages.dev",
  "failed": [
-  "the check crashed (exit 1): }  Node.js v22.23.5"
+  "photos shown well: not stretched, not cropped away, not repeated, no overlapping sections: desktop /: stretched or blurry: cta: m045.webp 540px shown 1440px wide | desktop /about: stretched or blurry: cta: m045.webp 540px shown 1440px wide | desktop /project: stretched or blurry: cta: m045."
  ]
 }

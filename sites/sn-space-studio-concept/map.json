@@ -1,18 +1,11 @@
 {
- "decorative": [
-  "m002",
-  "m003"
- ],
  "business": {
   "phones": [
-   "7330855560"
+   "7330855560",
+   "7288972777"
   ],
   "emails": [
    "snspacestudio@gmail.com"
-  ],
-  "address": [
-   "/contact",
-   2
   ]
  },
  "description": [
@@ -21,88 +14,209 @@
  ],
  "hero": {
   "heading": [
-   "/",
+   "/about",
    1
   ],
   "sub": [
-   "/",
-   3
+   "/about",
+   2
   ],
-  "image": "m001",
+  "image": "m452",
   "ctas": [
    "Call Now",
-   "Get in Touch"
+   "Contact Us"
+  ]
+ },
+ "stats": {
+  "items": [
+   [
+    "2020",
+    "Established"
+   ]
   ]
  },
  "intro": {
-  "eyebrow": "Welcome",
+  "eyebrow": "About Us",
   "heading": [
-   "/",
-   1
+   "/about",
+   0
   ],
   "paragraphs": [
    [
     "/about",
     2
+   ],
+   [
+    "/about",
+    3
    ]
   ],
-  "image": "m019",
+  "image": "m452",
   "link": "Read more"
  },
  "services": {
   "heading": [
+   "/project-detail-seo-newproject7",
+   2
+  ],
+  "items": [
+   {
+    "title": [
+     "/project-detail-seo-villa-renovation-project",
+     1
+    ],
+    "image": "m008"
+   },
+   {
+    "title": [
+     "/project-detail-seo-kitchenrenovationhyderabad",
+     1
+    ],
+    "image": "m031"
+   },
+   {
+    "title": [
+     "/project-detail-seo-blue-grey-home",
+     1
+    ],
+    "image": "m017"
+   },
+   {
+    "title": [
+     "/project-detail-seo-newproject5-2",
+     1
+    ],
+    "image": "m015"
+   },
+   {
+    "title": [
+     "/project-detail-seo-showroom",
+     1
+    ],
+    "image": "m037"
+   },
+   {
+    "title": [
+     "/project-detail-seo-dentalclinicatkompally",
+     1
+    ],
+    "image": "m026"
+   }
+  ]
+ },
+ "featured": {
+  "heading": [
    "/project",
    0
   ],
-  "items": [
+  "images": [
+   "m453",
+   "m012",
+   "m201",
+   "m271",
+   "m272",
+   "m090",
+   "m157",
+   "m158"
+  ]
+ },
+ "team": {
+  "heading": [
+   "/about",
+   4
+  ],
+  "members": [
+   {
+    "name": [
+     "/about",
+     7
+    ],
+    "role": null,
+    "paragraphs": [
+     [
+      "/about",
+      5
+     ]
+    ],
+    "image": "m002"
+   },
+   {
+    "name": [
+     "/about",
+     9
+    ],
+    "role": null,
+    "paragraphs": [
+     [
+      "/about",
+      5
+     ]
+    ],
+    "image": "m003"
+   }
+  ]
+ },
+ "aboutPage": {
+  "heading": [
+   "/about",
+   0
+  ],
+  "intro": [
+   [
+    "/about",
+    2
+   ],
+   [
+    "/about",
+    3
+   ]
+  ],
+  "sections": [
+   {
+    "heading": [
+     "/about",
+     4
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      5
+     ]
+    ]
+   }
+  ],
+  "images": [
+   "m452",
+   "m453"
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": [
+     "/project",
+     0
+    ],
+    "images": [
+     [
+      "/project",
+      1
+     ]
+    ]
+   },
    {
     "title": [
      "/project",
      2
     ],
-    "image": "m005"
-   },
-   {
-    "title": [
-     "/project-detail-seo-newproject7",
-     1
-    ],
-    "image": "m012"
-   },
-   {
-    "title": [
-     "/project-detail-seo-newproject6",
-     1
-    ],
-    "image": "m006"
-   }
-  ]
- },
- "highlights": {
-  "heading": [
-   "/about",
-   0
-  ],
-  "items": [
-   {
-    "title": [
-     "/about",
-     1
-    ],
-    "text": [
-     "/about",
-     1
+    "images": [
+     [
+      "/project",
+      3
+     ]
     ]
    }
   ]
- },
- "clients": {
-  "heading": [
-   "/contact",
-   0
-  ],
-  "names": [],
-  "logos": []
  },
  "contact": {
   "heading": [
@@ -111,22 +225,45 @@
   ],
   "intro": [
    "/contact",
-   2
+   1
   ]
  },
  "labels": {
   "about": "About",
-  "services": "Services",
-  "gallery": "Portfolio",
-  "clients": "Clients",
+  "gallery": "Projects",
   "contact": "Contact Us"
  },
- "pages": {
-  "/contact": "contact",
-  "/about": "about",
-  "/project": "page",
-  "/project-detail-seo-newproject7": "page",
-  "/project-detail-seo-newproject6": "page",
-  "/project-detail-seo-newproject5": "page"
- }
+ "footer": {
+  "about": [
+   "/about",
+   2
+  ],
+  "services": [
+   [
+    "/project-detail-seo-villa-renovation-project",
+    1
+   ],
+   [
+    "/project-detail-seo-kitchenrenovationhyderabad",
+    1
+   ],
+   [
+    "/project-detail-seo-blue-grey-home",
+    1
+   ],
+   [
+    "/project-detail-seo-newproject5-2",
+    1
+   ],
+   [
+    "/project-detail-seo-showroom",
+    1
+   ],
+   [
+    "/project-detail-seo-dentalclinicatkompally",
+    1
+   ]
+  ]
+ },
+ "decorative": []
 }
