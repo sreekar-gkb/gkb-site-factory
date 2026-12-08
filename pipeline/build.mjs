@@ -113,9 +113,19 @@ fs.cpSync(KIT, DIR, { recursive: true, filter: s => !/[\\/](node_modules|dist|\.
 // src/content and src/design are empty in the kit (git does not keep empty folders): create them.
 for (const d of ['src/content', 'src/design']) fs.mkdirSync(`${DIR}/${d}`, { recursive: true });
 // A gallery lists each photo once (the "All" view showed a photo filed under two groups twice).
+// Gallery pages point at groups by number (pages[].ref "20" or "3,5"): a group left empty is dropped and the numbers
+// renumbered, and a page whose groups all emptied points at the groups now holding their photos (Inspace, run 69,
+// 8 Dec 2026: "/vistara is a gallery page (20), but site.json has no content for it" stopped the build).
 if (site.gallery?.groups) {
-  const seenG = new Set();
-  for (const g of site.gallery.groups) g.images = g.images.filter(id => !seenG.has(id) && seenG.add(id));
+  const owner = new Map(), before = site.gallery.groups.map(g => [...g.images]);
+  site.gallery.groups.forEach((g, k) => { g.images = g.images.filter(id => !owner.has(id) && owner.set(id, k)); });
+  const newIdx = new Map(); let n = 0;
+  site.gallery.groups.forEach((g, k) => { if (g.images.length) newIdx.set(k, n++); });
+  const remap = k => newIdx.has(k) ? [newIdx.get(k)] : [...new Set(before[k].map(id => newIdx.get(owner.get(id))).filter(x => x != null))];
+  for (const p of site.pages || []) if (p.kind === 'gallery' && p.ref) {
+    const idx = [...new Set(String(p.ref).split(',').flatMap(x => remap(+x)))].sort((a, b) => a - b);
+    if (idx.length) p.ref = idx.join(','); else delete p.ref;
+  }
   site.gallery.groups = site.gallery.groups.filter(g => g.images.length);
 }
 fs.writeFileSync(`${DIR}/src/content/site.json`, JSON.stringify(site, null, 1));

@@ -108,6 +108,9 @@ export function prefit(site, spec) {
  */
 export function swapStretched(site, spec, details) {
   const changed = [], slots = new Set(), all = pool(site), byId = new Map(all.map(i => [i.id, i]));
+  // A photo traded once this round, or itself shown blurry, is not traded again: two small project photos each took
+  // the one sharp photo's place in turn, so it went back where it came from, three rounds running (Roiretni, run 69).
+  const traded = new Set(String(details).match(/[\w-]+(?=\.\w+ \d+px shown)/g) || []);
   // Every frame each section showed a cropped photo in, on every device: a section's frame often differs between
   // phone and desktop (172x160 vs 927x245), and a photo fitted to one was cropped on the other (8 Dec 2026, run 63:
   // the services and about photos were swapped every round). A replacement must suit all of them.
@@ -127,8 +130,8 @@ export function swapStretched(site, spec, details) {
       // 1. Projects (and the about photos): a sharper photo already in the same list trades places with it.
       const list = slot === 'projects' ? site.featured?.images : slot === 'about' ? site.aboutPage?.images : null;
       if (list?.includes(id)) {
-        const pick = best(list.filter(x => x !== id).map(x => byId.get(x)).filter(Boolean), need, cur);
-        if (pick) { const a = list.indexOf(id), b = list.indexOf(pick.id); [list[a], list[b]] = [list[b], list[a]]; changed.push(`${slot}: ${id} and ${pick.id} (${pick.w} px) trade places`); slots.add(slot); continue; }
+        const pick = best(list.filter(x => x !== id && !traded.has(x)).map(x => byId.get(x)).filter(Boolean), need, cur);
+        if (pick) { traded.add(pick.id); const a = list.indexOf(id), b = list.indexOf(pick.id); [list[a], list[b]] = [list[b], list[a]]; changed.push(`${slot}: ${id} and ${pick.id} (${pick.w} px) trade places`); slots.add(slot); continue; }
       }
       // 2. Banners may show any of their photos (the check lets a banner repeat one); other sections take one the
       //    site does not show yet, so no photo appears twice.

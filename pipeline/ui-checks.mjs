@@ -328,6 +328,10 @@ export async function uiChecks({ browser, BASE, paths, site, add, watch }) {
           // Click when the photo is really under the pointer, as a person does once they see it (up to 5 s); one that is still
           // covered then fails as covered.
           const cx = bx.x + bx.width / 2, cy = bx.y + bx.height / 2;
+          // A tile the rail has moved sideways off the screen (a pinned, scroll-driven projects rail): reached through the
+          // rail, which the rails check covers; nothing is under an off-screen point (Roiretni, run 69: "covered by nothing").
+          const vw = await pg.evaluate(() => innerWidth);
+          if ((cx < 0 || cx > vw) && await a.evaluate(el => !!el.closest('[data-rail], [data-rail-viewport], [data-car-track]'))) continue;
           const reachable = await pg.waitForFunction(([el, x, y]) => { const t = document.elementFromPoint(x, y); return !!t && (t === el || el.contains(t)); }, [await a.elementHandle(), cx, cy], { timeout: 5000 }).then(() => true).catch(() => false);
           if (!reachable) { const top = await pg.evaluate(([x, y]) => { const t = document.elementFromPoint(x, y); return t ? `${t.tagName.toLowerCase()}.${[...t.classList].join('.')}` : 'nothing'; }, [cx, cy]); fails.push(`${p}: photo ${k + 1} (${want}) is covered by ${top} and cannot be clicked`); continue; }
           await pg.mouse.click(cx, cy);
