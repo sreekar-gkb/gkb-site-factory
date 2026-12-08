@@ -1,18 +1,18 @@
 {
  "passed": false,
- "at": "2026-12-08T06:58:35.965Z",
+ "at": "2026-12-08T07:15:43.645Z",
  "lighthouse": {
   "perf": 95,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 2.7,
+  "lcp_s": 2.6,
   "cls": 0,
-  "tbt_ms": 0,
-  "weight_kb": 564,
+  "tbt_ms": 8,
+  "weight_kb": 406,
   "runs": [
+   93,
    95,
-   95,
-   95
+   96
   ]
  },
  "results": [
@@ -84,7 +84,7 @@
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 0.61 s, 504 KB loaded before scrolling (175 KB JS)"
+   "details": "LCP 0.65 s, 344 KB loaded before scrolling (64 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
@@ -99,7 +99,7 @@
   {
    "check": "photos shown well: not stretched, not cropped away, not repeated, no overlapping sections",
    "pass": false,
-   "details": "desktop /about-company: stretched or blurry: pageHero: m007.webp 370px shown 1440px wide | desktop /architectural-services: stretched or blurry: pageHero: m046.webp 770px shown 1440px wide | desktop /commercial-interiors: stretched or blurry: pageHero: m040.webp 770px shown 1440px wide | desktop /corporate-interiors: stretched or blurry: pageHero: m034.webp 770px shown 1440px wide | desktop /get-a-quote: stretched or blurry: pageHero: m014.webp 405px shown 1440px wide | desktop /hospitality-interiors: stretched or blurry: pageHero: m054.webp 770px shown 1440px wide | desktop /our-projects: stretched or blurry: pageHero: m030.webp 770px shown 1440px wide | desktop /residential-interiors: stretched or blurry: pageHero: m028.webp 770px shown 1440px wide"
+   "details": "phone /: cropped too hard: highlights: m029.webp (358x202 in a 358x448 frame) | desktop /: cropped too hard: highlights: m029.webp (676x381 in a 676x845 frame)"
   },
   {
    "check": "contact map pins the business (phone and desktop)",
@@ -112,9 +112,9 @@
    "details": ""
   },
   {
-   "check": "components work (dropdowns, lightbox, carousels, rails, cards and links, forms, accordions)",
-   "pass": false,
-   "details": "/: the review carousel does not move on \"next\""
+   "check": "components work (dropdowns, lightbox, rails, cards and links, forms, accordions)",
+   "pass": true,
+   "details": ""
   },
   {
    "check": "every call, email and WhatsApp link is theirs",
@@ -129,7 +129,7 @@
   {
    "check": "every page on a phone: no layout shift, right-sized photos, light first load",
    "pass": true,
-   "details": "heaviest: /get-a-quote 811 KB"
+   "details": "heaviest: /get-a-quote 699 KB"
   },
   {
    "check": "no console or network errors",
@@ -139,12 +139,12 @@
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "296 frames, 95th percentile 16.8 ms, 0 over 50 ms"
+   "details": "294 frames, 95th percentile 16.8 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":95,\"a11y\":100,\"bp\":100,\"lcp_s\":2.7,\"cls\":0,\"tbt_ms\":0,\"weight_kb\":564,\"runs\":[95,95,95]}"
+   "details": "{\"perf\":95,\"a11y\":100,\"bp\":100,\"lcp_s\":2.6,\"cls\":0,\"tbt_ms\":8,\"weight_kb\":406,\"runs\":[93,95,96]}"
   }
  ]
 }
