@@ -52,7 +52,10 @@ function setSlot(slot, variants, want = {}, why, strict = false) {
 const detailsOf = check => String((verify.results || []).find(r => r.check === check)?.details || '');
 const slotsIn = (text, re) => [...new Set([...text.matchAll(re)].map(m => m[1]).filter(s => spec.recipe?.[s]))];
 // Variants that show a banner's photo smaller than full width, sharpest-looking first (kit/src/design/catalog.json).
-const SMALLER = { pageHero: ['split', 'mosaic', 'minimal', 'type'], cta: ['split', 'columns', 'band', 'accent', 'minimal'] };
+// "type" is a full-width photo strip, not smaller. A photo too small even for a half-width frame (under 340 px: Roiretni,
+// run 67, 8 Dec 2026, a 232 px photo still blown up in "split") goes to a layout with a small round photo or none.
+const SMALLER = { pageHero: ['split', 'mosaic', 'minimal'], cta: ['split', 'columns', 'band', 'accent', 'minimal'] };
+const TINY = { pageHero: ['minimal'], cta: ['minimal', 'columns'] };
 const otherVariant = (slot, why, want = {}) => setSlot(slot, L.variants(slot).filter(v => v !== spec.recipe[slot]), want, why);
 for (const check of failed) {
   if (/every photo, frame and section has its content/.test(check)) {
@@ -83,7 +86,10 @@ for (const check of failed) {
       // Banners: only layouts that really show the photo smaller (catalog.json). Any other variant could be the
       // full-width one: ISHERA (run 56, 8 Dec 2026) went from "framed" to "photo", which blew the banners up to
       // 1440 px, and the second repair round was spent undoing that.
-      else if (SMALLER[s]) setSlot(s, SMALLER[s].filter(v => v !== spec.recipe[s]), {}, 'photos stretched: a layout that shows them smaller') || otherVariant(s, 'photos stretched: a layout that shows them smaller');
+      else if (SMALLER[s]) {
+        const tiny = [...d.matchAll(new RegExp(String.raw`${s}(?: on \S+)?: [\w-]+\.\w+ (\d+)px shown`, 'g'))].some(m => +m[1] < 340);
+        setSlot(s, (tiny ? TINY : SMALLER)[s].filter(v => v !== spec.recipe[s]), {}, 'photos stretched: a layout that shows them smaller') || otherVariant(s, 'photos stretched: a layout that shows them smaller');
+      }
       else otherVariant(s, 'photos stretched: a layout that shows them smaller');
     }
     // Every section named in a "cropped too hard: a: x (..), b: y (..)" list, not only the first after "hard:"

@@ -238,6 +238,16 @@ export function applyMap(H, T, M0) {
   }
   // The intro's photo is not also one of the project photos on the same home page (Tejas, run 66: m003 shown twice).
   if (site.featured && site.intro?.image && site.featured.images.length > 3) site.featured.images = site.featured.images.filter(id => id !== site.intro.image);
+  // A team portrait that is also the intro photo shows once, in the intro (Roiretni, run 67: the founder's photo twice).
+  for (const m of site.team?.members || []) if (m.image && m.image === site.intro?.image) delete m.image;
+  // Nor is a service card's photo (Vemanachary, run 67: three service photos were project photos too, and a one-page
+  // site had no other photo to swap in). The projects keep at least 3; else those service cards show their text.
+  if (site.featured && site.services) {
+    const onCards = new Set(site.services.items.map(i => i.image).filter(Boolean));
+    const rest = site.featured.images.filter(id => !onCards.has(id));
+    if (rest.length >= 3) site.featured.images = rest;
+    else for (const i of site.services.items) if (i.image && site.featured.images.includes(i.image)) { offCards.add(i.image); delete i.image; }
+  }
   if (site.testimonials) site.testimonials.items = site.testimonials.items.filter(i => filled(i.quote) && filled(i.name));
   if (site.aboutPage) site.aboutPage.sections = site.aboutPage.sections.filter(s => filled(s.heading) && s.paragraphs.length);
   if (site.aboutPage && !site.aboutPage.intro.length && site.aboutPage.sections.length) site.aboutPage.intro = site.aboutPage.sections.shift().paragraphs;
