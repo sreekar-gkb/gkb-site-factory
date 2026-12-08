@@ -162,8 +162,11 @@ export function swapStretched(site, spec, details) {
         }
         if (extra) {
           // Its own banner photo (a banner may repeat a photo the page shows); its photos below stay as they are.
-          extra.image = pick.id;
-          changed.push(`pageHero on ${page}: ${id} (${cur.w} px, shown ${shownW} px) -> ${pick.id} (${pick.w} px)`); slots.add(slot);
+          // Every page with that same banner photo at once: the check's report names a few pages only, so 30 blog posts
+          // sharing one 200 px banner took more rounds than there are (Elaan, run 72, 8 Dec 2026).
+          const same = (site.extraPages || []).filter(x => x.image === id);
+          for (const x of same.length ? same : [extra]) x.image = pick.id;
+          changed.push(`pageHero on ${page}${same.length > 1 ? ` and ${same.length - 1} more pages` : ''}: ${id} (${cur.w} px, shown ${shownW} px) -> ${pick.id} (${pick.w} px)`); slots.add(slot);
           continue;
         }
         spec.pageImages = { ...(spec.pageImages || {}) };

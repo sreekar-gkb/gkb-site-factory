@@ -336,7 +336,9 @@ export async function uiChecks({ browser, BASE, paths, site, add, watch }) {
           if (!reachable) { const top = await pg.evaluate(([x, y]) => { const t = document.elementFromPoint(x, y); return t ? `${t.tagName.toLowerCase()}.${[...t.classList].join('.')}` : 'nothing'; }, [cx, cy]); fails.push(`${p}: photo ${k + 1} (${want}) is covered by ${top} and cannot be clicked`); continue; }
           await pg.mouse.click(cx, cy);
           // The open slide and its preloaded neighbours: the clicked photo must be among the loaded full photos.
-          const got = await pg.waitForFunction(() => { const im = [...document.querySelectorAll('.pswp--open .pswp__img:not(.pswp__img--placeholder)')].filter(i => i.complete && i.naturalWidth > 200); return im.length ? im.map(i => i.currentSrc || i.src).join(' ') : false; }, null, { timeout: 6000 }).then(h => h.jsonValue()).catch(() => '');
+          // Any loaded full photo from 120 px up (placeholders are left out by class): a 200 px photo of theirs opened and
+          // was not counted under the old "over 200 px" rule (Elaan, run 72: "m052 does not open" on every page).
+          const got = await pg.waitForFunction(() => { const im = [...document.querySelectorAll('.pswp--open .pswp__img:not(.pswp__img--placeholder)')].filter(i => i.complete && i.naturalWidth >= 120); return im.length ? im.map(i => i.currentSrc || i.src).join(' ') : false; }, null, { timeout: 6000 }).then(h => h.jsonValue()).catch(() => '');
           if (!got) fails.push(`${p}: photo ${k + 1} (${want}) does not open in the lightbox`);
           else if (want && !String(got).includes(want)) fails.push(`${p}: photo ${k + 1} opens another photo (${want} -> ${String(got).split(' ')[0].split('/').pop()})`);
           await pg.keyboard.press('Escape');

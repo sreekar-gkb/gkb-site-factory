@@ -217,6 +217,18 @@ for (const d of designed.filter(d => AVOID.has(d.project))) {
   }
   (log.uniqueness ||= []).push(`looked too much like ${d.name}: now ${c.mode} mode, ${c.ground} ground, ${c.recipe.hero} hero, ${DIMS.length - DIMS.filter(k => flat(c)[k] === d[k]).length} of ${DIMS.length} choices differ`);
 }
+// The design just built (out/build/spec.json) is what looked alike: its hero and band rhythm change too, whatever the
+// moves above did. When those sites already differed on paper (hero, ground) nothing moved, and every try rebuilt the
+// same design (Pristine Interno, run 72, 8 Dec 2026: three tries of one design, 0.90 / 0.95 like Nestova).
+if (AVOID.size) {
+  let built = null; try { built = JSON.parse(fs.readFileSync('out/build/spec.json', 'utf8')); } catch { /* first design not built */ }
+  if (built?.recipe) {
+    const avoidHeroes = new Set([built.recipe.hero, ...designed.filter(d => AVOID.has(d.project)).map(d => d.hero)]);
+    if (c.recipe.hero === built.recipe.hero) { const h = least('hero', L.variants('hero').filter(o => !avoidHeroes.has(o) && L.fits(site, 'hero', o))); if (h) c.recipe.hero = h; }
+    if ((c.rhythm || 'band-first') === (built.rhythm || 'band-first')) c.rhythm = (built.rhythm || 'band-first') === 'band-first' ? 'ground-first' : 'band-first';
+    (log.uniqueness ||= []).push(`the built design looked alike: hero ${built.recipe.hero} -> ${c.recipe.hero}, rhythm ${built.rhythm || 'band-first'} -> ${c.rhythm}`);
+  }
+}
 if (AVOID.size) fit(); // the moves above must still suit their content
 
 // ---------- no layout reuse (variant + parameters), slot by slot and for motion ----------
