@@ -1,5 +1,5 @@
 {
- "started": "2026-12-08T07:31:56.262Z",
+ "started": "2026-12-08T08:08:07.094Z",
  "steps": [
   {
    "name": "Pick the next business",
@@ -34,13 +34,13 @@
   {
    "name": "Build the site",
    "ok": true,
-   "seconds": 23,
+   "seconds": 17,
    "exit": 0
   },
   {
    "name": "Verify (16 checks)",
    "ok": false,
-   "seconds": 212,
+   "seconds": 177,
    "exit": 1
   },
   {
@@ -52,31 +52,13 @@
   {
    "name": "Build the site (fix 1 (16 checks))",
    "ok": true,
-   "seconds": 20,
+   "seconds": 11,
    "exit": 0
   },
   {
    "name": "Verify after fix 1 (16 checks)",
-   "ok": false,
-   "seconds": 205,
-   "exit": 1
-  },
-  {
-   "name": "Automatic fix 2 (16 checks)",
    "ok": true,
-   "seconds": 0,
-   "exit": 0
-  },
-  {
-   "name": "Build the site (fix 2 (16 checks))",
-   "ok": true,
-   "seconds": 20,
-   "exit": 0
-  },
-  {
-   "name": "Verify after fix 2 (16 checks)",
-   "ok": true,
-   "seconds": 204,
+   "seconds": 176,
    "exit": 0
   },
   {
@@ -94,13 +76,13 @@
   {
    "name": "Build the site again (1)",
    "ok": true,
-   "seconds": 20,
+   "seconds": 11,
    "exit": 0
   },
   {
    "name": "Verify (look-alike 1)",
    "ok": false,
-   "seconds": 222,
+   "seconds": 185,
    "exit": 1
   },
   {
@@ -112,13 +94,13 @@
   {
    "name": "Build the site (fix 1 (look-alike 1))",
    "ok": true,
-   "seconds": 20,
+   "seconds": 11,
    "exit": 0
   },
   {
    "name": "Verify after fix 1 (look-alike 1)",
    "ok": false,
-   "seconds": 204,
+   "seconds": 174,
    "exit": 1
   },
   {
@@ -130,25 +112,49 @@
   {
    "name": "Build the site (fix 2 (look-alike 1))",
    "ok": true,
-   "seconds": 20,
+   "seconds": 12,
    "exit": 0
   },
   {
    "name": "Verify after fix 2 (look-alike 1)",
-   "ok": false,
-   "seconds": 206,
-   "exit": 1
+   "ok": true,
+   "seconds": 177,
+   "exit": 0
   },
   {
-   "name": "Automatic fix 3 (look-alike 1)",
-   "ok": false,
+   "name": "Looks different from earlier sites (try 2)",
+   "ok": true,
    "seconds": 0,
-   "exit": 3
+   "exit": 0
   },
   {
    "name": "Side-by-side comparison",
    "ok": true,
-   "seconds": 10,
+   "seconds": 9,
+   "exit": 0
+  },
+  {
+   "name": "AI design review",
+   "ok": true,
+   "seconds": 326,
+   "exit": 0
+  },
+  {
+   "name": "Deploy to Cloudflare Pages (checked there, repaired if needed)",
+   "ok": true,
+   "seconds": 244,
+   "exit": 0
+  },
+  {
+   "name": "Draft the email (not sent)",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Save its look for future comparisons",
+   "ok": true,
+   "seconds": 0,
    "exit": 0
   }
  ],
@@ -157,9 +163,9 @@
   {
    "name": "ISHERA GROUPS",
    "website": "https://ishera.in/",
-   "outcome": "failed",
-   "why": "verification failed",
-   "minutes": 23
+   "outcome": "live",
+   "why": "",
+   "minutes": 26
   }
  ],
  "target": {
@@ -176,7 +182,8 @@
    "photos": 40
   }
  },
- "outcome": "failed",
- "why": "verification failed",
- "finished": "2026-12-08T07:55:03.987Z"
+ "live": "https://ishera-groups-concept.pages.dev",
+ "outcome": "live",
+ "why": "",
+ "finished": "2026-12-08T08:33:37.736Z"
 }

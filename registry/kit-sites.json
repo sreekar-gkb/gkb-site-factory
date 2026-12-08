@@ -1419,5 +1419,182 @@
    }
   },
   "built": "2026-12-08"
+ },
+ {
+  "project": "ishera-groups-concept",
+  "slug": "075-ishera-groups",
+  "name": "ISHERA GROUPS",
+  "url": "https://ishera-groups-concept.pages.dev",
+  "fontPair": "own-rubik",
+  "ground": "espresso",
+  "accent": "#c04020",
+  "mode": "light",
+  "shape": "pill",
+  "cards": "glass",
+  "buttons": "pill",
+  "heads": "caps",
+  "eyebrow": "dot",
+  "texture": "none",
+  "rhythm": "band-first",
+  "recipe": {
+   "hero": "columns",
+   "about": "quote",
+   "services": "rail",
+   "highlights": "icons",
+   "projects": "grid",
+   "stats": "band",
+   "process": "cards",
+   "reviews": "carousel",
+   "logos": "cards",
+   "cta": "minimal",
+   "pageHero": "split",
+   "footer": "centered"
+  },
+  "motion": "drift",
+  "params": {
+   "hero": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "about": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start"
+   },
+   "services": {
+    "ratio": "wide",
+    "orn": "line",
+    "plane": "flat"
+   },
+   "highlights": {
+    "orn": "none"
+   },
+   "projects": {
+    "ratio": "wide",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "stats": {
+    "align": "center"
+   },
+   "process": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "reviews": {
+    "orn": "none",
+    "plane": "flat"
+   },
+   "logos": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "cta": {
+    "orn": "none",
+    "align": "center"
+   },
+   "pageHero": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "grid",
+    "plane": "flat"
+   },
+   "footer": {
+    "orn": "none",
+    "plane": "layered"
+   },
+   "motion": {
+    "reveal": "fade",
+    "pace": "even"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "columns",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "layered"
+    }
+   },
+   "about": {
+    "variant": "quote",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "align": "start"
+    }
+   },
+   "services": {
+    "variant": "rail",
+    "params": {
+     "ratio": "wide",
+     "orn": "line",
+     "plane": "flat"
+    }
+   },
+   "highlights": {
+    "variant": "icons",
+    "params": {
+     "orn": "none"
+    }
+   },
+   "projects": {
+    "variant": "grid",
+    "params": {
+     "ratio": "wide",
+     "orn": "none",
+     "plane": "layered"
+    }
+   },
+   "stats": null,
+   "process": null,
+   "reviews": {
+    "variant": "carousel",
+    "params": {
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "logos": null,
+   "cta": {
+    "variant": "minimal",
+    "params": {
+     "orn": "none",
+     "align": "center"
+    }
+   },
+   "pageHero": {
+    "variant": "split",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "grid",
+     "plane": "flat"
+    }
+   },
+   "footer": {
+    "variant": "centered",
+    "params": {
+     "orn": "none",
+     "plane": "layered"
+    }
+   },
+   "motion": {
+    "variant": "drift",
+    "params": {
+     "reveal": "fade",
+     "pace": "even"
+    }
+   }
+  },
+  "built": "2026-12-08"
  }
 ]

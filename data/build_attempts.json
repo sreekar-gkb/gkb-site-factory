@@ -57,9 +57,9 @@
  },
  "075-ishera-groups": {
   "failed": 4,
-  "passed": 0,
+  "passed": 1,
   "last": "2026-12-08",
-  "lastOutcome": "verification failed",
+  "lastOutcome": "live",
   "requeued": "7 Dec 2026: run 47 failed on pipeline faults (orphaned swapped photo, titles-only services layout, crop fix), fixed"
  }
 }

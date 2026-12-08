@@ -39,7 +39,7 @@
  "ground": "espresso",
  "brandAccent": "#c04020",
  "mode": "light",
- "rhythm": "ground-first",
+ "rhythm": "band-first",
  "shape": "pill",
  "cards": "glass",
  "buttons": "pill",
@@ -47,7 +47,7 @@
  "eyebrow": "dot",
  "texture": "none",
  "recipe": {
-  "hero": "frame",
+  "hero": "columns",
   "about": "quote",
   "services": "rail",
   "highlights": "icons",
@@ -63,8 +63,8 @@
  "params": {
   "hero": {
    "flip": "no",
+   "ratio": "auto",
    "orn": "none",
-   "align": "start",
    "plane": "layered"
   },
   "about": {
@@ -124,11 +124,11 @@
  },
  "layout": {
   "hero": {
-   "variant": "frame",
+   "variant": "columns",
    "params": {
     "flip": "no",
+    "ratio": "auto",
     "orn": "none",
-    "align": "start",
     "plane": "layered"
    }
   },

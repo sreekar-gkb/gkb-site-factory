@@ -114,7 +114,7 @@
   "model": "openai/gpt-oss-120b"
  },
  "uniqueness": [
-  "looked too much like B & B Associates: now light mode, espresso ground, columns hero, 21 of 23 choices differ"
+  "looked too much like SN Space Studio: now light mode, espresso ground, columns hero, 21 of 23 choices differ"
  ],
  "layouts": {
   "hero": {
@@ -350,7 +350,7 @@
   "ground": "espresso",
   "brandAccent": "#c04020",
   "mode": "light",
-  "rhythm": "ground-first",
+  "rhythm": "band-first",
   "shape": "pill",
   "cards": "glass",
   "buttons": "pill",

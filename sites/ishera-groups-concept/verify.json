@@ -1,19 +1,15 @@
 {
- "passed": false,
- "at": "2026-12-08T07:54:53.446Z",
+ "passed": true,
+ "at": "2026-12-08T08:23:58.239Z",
  "lighthouse": {
-  "perf": 95,
+  "perf": 98,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 2.6,
+  "lcp_s": 2.2,
   "cls": 0,
-  "tbt_ms": 1,
-  "weight_kb": 409,
-  "runs": [
-   92,
-   95,
-   96
-  ]
+  "tbt_ms": 0,
+  "weight_kb": 361,
+  "url": "https://ishera-groups-concept.pages.dev"
  },
  "results": [
   {
@@ -84,7 +80,7 @@
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 0.64 s, 363 KB loaded before scrolling (64 KB JS)"
+   "details": "LCP 0.56 s, 503 KB loaded before scrolling (175 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
@@ -113,8 +109,8 @@
   },
   {
    "check": "components work (dropdowns, lightbox, carousels, cards and links, rails, forms, accordions)",
-   "pass": false,
-   "details": "/: the review carousel does not move on \"next\""
+   "pass": true,
+   "details": ""
   },
   {
    "check": "every call, email and WhatsApp link is theirs",
@@ -139,12 +135,26 @@
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "316 frames, 95th percentile 16.7 ms, 0 over 50 ms"
+   "details": "295 frames, 95th percentile 16.7 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":95,\"a11y\":100,\"bp\":100,\"lcp_s\":2.6,\"cls\":0,\"tbt_ms\":1,\"weight_kb\":409,\"runs\":[92,95,96]}"
+   "details": "{\"perf\":95,\"a11y\":100,\"bp\":100,\"lcp_s\":2.7,\"cls\":0,\"tbt_ms\":0,\"weight_kb\":562,\"runs\":[95,95,95]}"
   }
- ]
+ ],
+ "lighthouse_local": {
+  "perf": 95,
+  "a11y": 100,
+  "bp": 100,
+  "lcp_s": 2.7,
+  "cls": 0,
+  "tbt_ms": 0,
+  "weight_kb": 562,
+  "runs": [
+   95,
+   95,
+   95
+  ]
+ }
 }

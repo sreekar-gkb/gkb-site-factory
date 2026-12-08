@@ -1,5 +1,5 @@
 {
- "passed": false,
+ "passed": true,
  "limit": {
   "structure": 0.85,
   "colour": 0.9
@@ -7,43 +7,41 @@
  "compared": 8,
  "closest": [
   {
-   "site": "bnb-associates-concept",
+   "site": "green-oak-interio-concept",
    "desktop": {
-    "structure": 0.902,
-    "colour": 0.932
+    "structure": 0.935,
+    "colour": 0.844
    },
    "phone": {
-    "structure": 0.652,
-    "colour": 0.588
-   },
-   "tooAlike": true
-  },
-  {
-   "site": "idesign-interiors-and-decors-concept",
-   "desktop": {
-    "structure": 0.679,
-    "colour": 0.737
-   },
-   "phone": {
-    "structure": 0.63,
-    "colour": 0.823
+    "structure": 0.426,
+    "colour": 0.484
    },
    "tooAlike": false
   },
   {
-   "site": "green-oak-interio-concept",
+   "site": "rainbow-home-renovation-concept",
    "desktop": {
-    "structure": 0.583,
-    "colour": 0.806
+    "structure": 0.674,
+    "colour": 0.748
    },
    "phone": {
-    "structure": 0.915,
-    "colour": 0.8
+    "structure": 0.673,
+    "colour": 0.682
+   },
+   "tooAlike": false
+  },
+  {
+   "site": "bnb-associates-concept",
+   "desktop": {
+    "structure": 0.501,
+    "colour": 0.899
+   },
+   "phone": {
+    "structure": 0.75,
+    "colour": 0.916
    },
    "tooAlike": false
   }
  ],
- "alike": [
-  "bnb-associates-concept"
- ]
+ "alike": []
 }
