@@ -1,163 +1,64 @@
 {
  "photos": {
-  "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
+  "source": "size rules (no vision model)",
   "hero": "m001",
-  "intro": "m010",
+  "intro": "m005",
   "featured": [
-   "m016",
    "m017",
    "m018",
    "m019",
-   "m024",
-   "m025",
-   "m030",
-   "m041"
+   "m020",
+   "m021",
+   "m022",
+   "m023",
+   "m024"
   ],
   "logos": [
    "m012"
   ],
   "people": [],
-  "decorative": [
-   "m002",
-   "m003",
-   "m004",
-   "m005",
-   "m006",
-   "m007",
-   "m008",
-   "m009",
-   "m011",
-   "m012",
-   "m013",
-   "m014",
-   "m015",
-   "m020",
-   "m021",
-   "m022",
-   "m023",
-   "m026",
-   "m027",
-   "m028",
-   "m029",
-   "m031",
-   "m032",
-   "m033",
-   "m034",
-   "m035",
-   "m036",
-   "m037",
-   "m038",
-   "m039",
-   "m040",
-   "m042",
-   "m043",
-   "m044",
-   "m045",
-   "m046",
-   "m047",
-   "m048",
-   "m049",
-   "m050",
-   "m051",
-   "m052",
-   "m053",
-   "m054",
-   "m055",
-   "m056",
-   "m057",
-   "m058",
-   "m059",
-   "m060",
-   "m073"
-  ],
-  "notes": "Most photos are clear and of good quality, but some have watermarks or are too small."
+  "decorative": []
  },
  "rounds": [
   {
    "round": 1,
-   "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
-   "problems": [
-    "testimonials: no block /#/ (that page has 47 blocks)",
-    "blog: [\"/post/amazing-ways-to-design-your-tv-unit-for-living-room\",1] is a list: add an item index"
-   ],
-   "unused": null,
-   "bigUnused": 0,
-   "dropped": []
-  },
-  {
-   "round": 2,
-   "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
-   "problems": [
-    "testimonials: no block /#/ (that page has 47 blocks)"
-   ],
-   "unused": null,
-   "bigUnused": 0,
-   "dropped": []
-  },
-  {
-   "round": 3,
-   "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
-   "problems": [
-    "testimonials: no block /#/ (that page has 47 blocks)"
-   ],
-   "unused": null,
-   "bigUnused": 0,
-   "dropped": []
-  },
-  {
-   "round": 4,
-   "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
-   "problems": [
-    "testimonials: no block /#/ (that page has 47 blocks)"
-   ],
-   "unused": null,
+   "model": "openai/gpt-oss-120b",
+   "problems": [],
+   "unused": 3,
    "bigUnused": 0,
    "dropped": []
   }
  ],
- "salvaged": {
-  "left": [
-   "testimonials"
-  ],
-  "note": "no clean map after 4 rounds: the newest map was used without these optional sections"
- },
  "result": {
-  "dropped": [
-   "servicePages: no service has text or photos",
-   "highlights: no items",
-   "process: fewer than 2 steps",
-   "clients: no names or logos",
-   "team: no members",
-   "news: no items"
-  ],
-  "photos": "24/73",
+  "dropped": [],
+  "photos": "62/73",
   "sections": [
    "hero",
    "intro",
    "services",
    "featured",
-   "gallery",
-   "blog",
-   "video",
+   "stats",
+   "testimonials",
    "contact"
   ],
-  "unused": 4,
+  "unused": 3,
   "pages": [
    "/ (home)",
-   "/portfolio (gallery + more)",
+   "/portfolio (page)",
    "/gallery (page)",
-   "/livingroominteriors (gallery)",
-   "/kitcheninteriors (gallery)",
+   "/livingroominteriors (page)",
+   "/kitcheninteriors (page)",
    "/bedroominteriors (page)",
    "/brands (page)",
-   "/blog (blog)",
+   "/blog (page)",
    "/post/amazing-ways-to-design-your-tv-unit-for-living-room (page)",
    "/tribondply (page)"
   ],
   "pageNotes": [
    "pages: /gallery has headings only on their site",
    "pages: /brands has headings only on their site",
-   "contact: their site has no page for it, so it is shown on the home page"
+   "contact: their site has no page for it, so it is shown on the home page",
+   "menu: /post/amazing-ways-to-design-your-tv-unit-for-living-room is a post: reached from their blog, not the menu"
   ]
  }
 }

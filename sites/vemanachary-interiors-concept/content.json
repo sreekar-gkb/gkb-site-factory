@@ -21,7 +21,7 @@
  "hero": {
   "heading": "TRANSFORM WITH TRUSTED INTERIOR DESIGNERS IN HYDERABAD",
   "sub": "From modular kitchens to full home interiors – we design, build and deliver interiors that last for years.",
-  "image": "m002",
+  "image": "m004",
   "ctas": [
    "Call Now",
    "REQUEST YOUR SERVICE"
@@ -33,7 +33,7 @@
   "paragraphs": [
    "Vemanachary Interiors is one of the most trusted interior designers in Hyderabad, delivering premium residential and commercial interior solutions since 2010. We specialize in plywood, PVC, and WPC interior works, offering complete design, execution, and turnkey interior solutions tailored to your space, lifestyle, and budget. With an experienced in-house team, transparent pricing, and quality materials, we have become a reliable interior design company in Hyderabad for homes, apartments, villas, offices, and commercial spaces."
   ],
-  "image": "m003",
+  "image": "m001",
   "link": "Read more"
  },
  "services": {
@@ -53,6 +53,21 @@
     "title": "Bedroom, Living Room & TV Unit Designs",
     "text": "We create customized interiors for bedrooms, living rooms, TV units, and wardrobes, blending aesthetics with smart space utilization.",
     "image": "m008"
+   },
+   {
+    "title": "Turnkey & Full Home Interior Solutions",
+    "text": "Our turnkey interior solutions in Hyderabad cover everything from design planning to final handover, ensuring a hassle-free interior experience.",
+    "image": "m009"
+   },
+   {
+    "title": "Modular Kitchen Interiors",
+    "text": "Modern and functional modular kitchen designs in Hyderabad using high-quality plywood, PVC, and WPC materials. Our kitchens are waterproof, termite-resistant, space-efficient, and customized to match your cooking needs and lifestyle.",
+    "image": "m010"
+   },
+   {
+    "title": "Commercial Interior Works",
+    "text": "Office, showroom, and shop interiors designed for functionality, branding, and durability with professional execution.",
+    "image": "m011"
    }
   ]
  },
@@ -60,39 +75,28 @@
   "heading": "Why Choose Us?",
   "items": [
    {
-    "title": "Premium Interior Materials",
-    "text": "We use trusted plywood, PVC & WPC materials to deliver durable, waterproof, and termite-resistant interiors designed for long-lasting performance in Hyderabad homes."
+    "title": "Tailored solutions crafted to reflect your unique style and needs.",
+    "text": "Tailored solutions crafted to reflect your unique style and needs."
    },
    {
-    "title": "Experienced Interior Execution",
-    "text": "With 10+ years of hands-on experience, our in-house team ensures precise interior execution for modular kitchens, wardrobes, living rooms, and full home interiors."
+    "title": "Seamless process from consultation to delivery and installation.",
+    "text": "Seamless process from consultation to delivery and installation."
    },
    {
-    "title": "Warranty & Reliable Support",
-    "text": "Our interior works come with clear warranty coverage and dependable after-service support, ensuring peace of mind even after project completion."
-   },
-   {
-    "title": "Smart & Sustainable Interiors",
-    "text": "We follow modern, eco-conscious interior practices using low-maintenance, long-life materials that are safe, practical, and cost-effective for everyday living."
+    "title": "Dedicated to creating durable, functional, and elegant designs.",
+    "text": "Dedicated to creating durable, functional, and elegant designs."
    }
-  ]
- },
- "featured": {
-  "heading": "Expert Interior & Carpentry Works Built to Last",
-  "images": [
-   "m004",
-   "m006",
-   "m001",
-   "m007",
-   "m008",
-   "m005"
   ]
  },
  "stats": {
   "items": [
    {
     "value": "10+",
-    "label": "Years of Experience"
+    "label": "INTERIOR DESIGNERS IN HYDERABAD WITH 10+ YEARS OF EXPERIENCE"
+   },
+   {
+    "value": "2010",
+    "label": "Vemanachary Interiors is one of the most trusted interior designers in Hyderabad, delivering premium residential and commercial interior solutions since 2010. We specialize in plywood, PVC, and WPC interior works, offering complete design, execution, and turnkey interior solutions tailored to your space, lifestyle, and budget. With an experienced in-house team, transparent pricing, and quality materials, we have become a reliable interior design company in Hyderabad for homes, apartments, villas, offices, and commercial spaces."
    }
   ]
  },
@@ -101,17 +105,19 @@
   "intro": "Delivering durable, waterproof & termite-resistant interiors using plywood, PVC and WPC – trusted in Hyderabad since 2010."
  },
  "labels": {
-  "about": "About",
+  "about": "About Us",
   "services": "Our Services",
-  "gallery": "Portfolio",
-  "contact": "Contact"
+  "contact": "Contact Us"
  },
  "footer": {
   "about": "Vemanachary Interiors is one of the most trusted interior designers in Hyderabad, delivering premium residential and commercial interior solutions since 2010. We specialize in plywood, PVC, and WPC interior works, offering complete design, execution, and turnkey interior solutions tailored to your space, lifestyle, and budget. With an experienced in-house team, transparent pricing, and quality materials, we have become a reliable interior design company in Hyderabad for homes, apartments, villas, offices, and commercial spaces.",
   "services": [
    "PVC Interior Works",
    "Cabinetry and Storage",
-   "Bedroom, Living Room & TV Unit Designs"
+   "Bedroom, Living Room & TV Unit Designs",
+   "Turnkey & Full Home Interior Solutions",
+   "Modular Kitchen Interiors",
+   "Commercial Interior Works"
   ]
  },
  "images": [
@@ -123,52 +129,52 @@
    "alt": "Interior by Vemanachary Interiors, photo 1"
   },
   {
-   "id": "m002",
-   "src": "/media/m002.webp",
-   "w": 1920,
-   "h": 1296,
-   "alt": "Interior by Vemanachary Interiors, photo 2"
-  },
-  {
-   "id": "m003",
-   "src": "/media/m003.webp",
-   "w": 1920,
-   "h": 1280,
-   "alt": "Interior by Vemanachary Interiors, photo 3"
-  },
-  {
    "id": "m004",
    "src": "/media/m004.webp",
    "w": 1920,
    "h": 1280,
-   "alt": "Interior by Vemanachary Interiors, photo 4"
-  },
-  {
-   "id": "m005",
-   "src": "/media/m005.webp",
-   "w": 1920,
-   "h": 1280,
-   "alt": "Interior by Vemanachary Interiors, photo 5"
+   "alt": "Interior by Vemanachary Interiors, photo 2"
   },
   {
    "id": "m006",
    "src": "/media/m006.webp",
    "w": 736,
    "h": 552,
-   "alt": "Interior by Vemanachary Interiors, photo 6"
+   "alt": "Interior by Vemanachary Interiors, photo 3"
   },
   {
    "id": "m007",
    "src": "/media/m007.webp",
    "w": 1024,
    "h": 768,
-   "alt": "Interior by Vemanachary Interiors, photo 7"
+   "alt": "Interior by Vemanachary Interiors, photo 4"
   },
   {
    "id": "m008",
    "src": "/media/m008.webp",
    "w": 1024,
    "h": 768,
+   "alt": "Interior by Vemanachary Interiors, photo 5"
+  },
+  {
+   "id": "m009",
+   "src": "/media/m009.webp",
+   "w": 1024,
+   "h": 768,
+   "alt": "Interior by Vemanachary Interiors, photo 6"
+  },
+  {
+   "id": "m010",
+   "src": "/media/m010.webp",
+   "w": 1024,
+   "h": 768,
+   "alt": "Interior by Vemanachary Interiors, photo 7"
+  },
+  {
+   "id": "m011",
+   "src": "/media/m011.webp",
+   "w": 1024,
+   "h": 681,
    "alt": "Interior by Vemanachary Interiors, photo 8"
   }
  ],

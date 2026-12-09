@@ -71,17 +71,17 @@
   "note": "reset 2026-12-08: failures were pipeline bugs (content map, menu, photos, gallery refs), fixed"
  },
  "042-lucky-interiors": {
-  "failed": 0,
+  "failed": 1,
   "passed": 0,
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "lastOutcome": "verification failed",
   "note": "reset 2026-12-08: failures were pipeline bugs (content map, menu, photos, gallery refs), fixed"
  },
  "182-vemanachary-interiors": {
-  "failed": 0,
+  "failed": 1,
   "passed": 0,
-  "last": "2026-12-08",
-  "lastOutcome": "verification failed",
+  "last": "2026-12-09",
+  "lastOutcome": "still looks like bnb-associates-concept",
   "note": "reset 2026-12-08: failures were pipeline bugs (content map, menu, photos, gallery refs), fixed"
  },
  "181-tejas-interiors-pvt-ltd": {

@@ -19,19 +19,19 @@
   "css": "https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600&family=Roboto:wght@400;600&display=swap",
   "weight": 600
  },
- "motion": "editorial",
+ "motion": "calm",
  "radius": "sharp",
- "home": "showcase",
+ "home": "practice",
  "pageImages": {
-  "about": "m004",
-  "products": "m005",
+  "about": "m001",
+  "products": "m001",
   "services": "m001",
   "process": "m001",
   "careers": "m001",
   "gallery": "m001",
-  "clients": "m003",
-  "team": "m004",
-  "news": "m005",
+  "clients": "m001",
+  "team": "m001",
+  "news": "m001",
   "blog": "m001",
   "contact": "m001"
  },
@@ -41,58 +41,56 @@
  "mode": "light",
  "rhythm": "ground-first",
  "shape": "rect",
- "cards": "outline",
+ "cards": "solid",
  "buttons": "square",
  "heads": "caps",
- "eyebrow": "index",
+ "eyebrow": "none",
  "texture": "grain",
  "recipe": {
-  "hero": "frame",
+  "hero": "panorama",
   "about": "badge",
-  "services": "tiles",
-  "highlights": "photo",
-  "projects": "wall",
-  "stats": "cards",
-  "process": "zigzag",
+  "services": "rail",
+  "highlights": "tiles",
+  "projects": "grid",
+  "stats": "split",
+  "process": "steps",
   "reviews": "spotlight",
-  "logos": "grid",
+  "logos": "wall",
   "cta": "band",
-  "pageHero": "framed",
-  "footer": "stacked"
+  "pageHero": "mosaic",
+  "footer": "columns"
  },
  "params": {
   "hero": {
    "flip": "no",
-   "orn": "grid",
-   "align": "start",
-   "plane": "layered"
+   "ratio": "auto",
+   "orn": "none",
+   "align": "start"
   },
   "about": {
    "flip": "no",
    "ratio": "wide",
-   "orn": "grid"
+   "orn": "ring"
   },
   "services": {
-   "ratio": "square",
-   "orn": "none",
-   "align": "start",
+   "ratio": "wide",
+   "orn": "grid",
    "plane": "flat"
   },
   "highlights": {
-   "flip": "no",
+   "orn": "line",
+   "align": "start",
+   "plane": "flat"
+  },
+  "projects": {
    "ratio": "wide",
    "orn": "none",
    "plane": "flat"
   },
-  "projects": {
-   "ratio": "auto",
-   "orn": "none",
-   "align": "start",
-   "plane": "flat"
-  },
   "stats": {
-   "orn": "none",
-   "align": "start",
+   "flip": "no",
+   "ratio": "wide",
+   "orn": "line",
    "plane": "flat"
   },
   "process": {
@@ -102,12 +100,10 @@
   },
   "reviews": {
    "orn": "none",
-   "align": "start"
+   "align": "center"
   },
   "logos": {
-   "orn": "none",
-   "align": "start",
-   "plane": "flat"
+   "orn": "none"
   },
   "cta": {
    "orn": "none",
@@ -115,26 +111,26 @@
   },
   "pageHero": {
    "flip": "no",
-   "orn": "none",
+   "orn": "line",
    "plane": "flat"
   },
   "footer": {
    "orn": "none",
-   "align": "start"
+   "align": "center"
   },
   "motion": {
-   "reveal": "scale",
-   "pace": "even"
+   "reveal": "rise",
+   "pace": "brisk"
   }
  },
  "layout": {
   "hero": {
-   "variant": "frame",
+   "variant": "panorama",
    "params": {
     "flip": "no",
-    "orn": "grid",
-    "align": "start",
-    "plane": "layered"
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start"
    }
   },
   "about": {
@@ -142,41 +138,32 @@
    "params": {
     "flip": "no",
     "ratio": "wide",
-    "orn": "grid"
+    "orn": "ring"
    }
   },
   "services": {
-   "variant": "tiles",
+   "variant": "rail",
    "params": {
-    "ratio": "square",
-    "orn": "none",
-    "align": "start",
+    "ratio": "wide",
+    "orn": "grid",
     "plane": "flat"
    }
   },
   "highlights": {
-   "variant": "photo",
+   "variant": "tiles",
+   "params": {
+    "orn": "line",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "projects": null,
+  "stats": {
+   "variant": "split",
    "params": {
     "flip": "no",
     "ratio": "wide",
-    "orn": "none",
-    "plane": "flat"
-   }
-  },
-  "projects": {
-   "variant": "wall",
-   "params": {
-    "ratio": "auto",
-    "orn": "none",
-    "align": "start",
-    "plane": "flat"
-   }
-  },
-  "stats": {
-   "variant": "cards",
-   "params": {
-    "orn": "none",
-    "align": "start",
+    "orn": "line",
     "plane": "flat"
    }
   },
@@ -191,27 +178,27 @@
    }
   },
   "pageHero": {
-   "variant": "framed",
+   "variant": "mosaic",
    "params": {
     "flip": "no",
-    "orn": "none",
+    "orn": "line",
     "plane": "flat"
    }
   },
   "footer": {
-   "variant": "stacked",
+   "variant": "columns",
    "params": {
     "orn": "none",
-    "align": "start"
+    "align": "center"
    }
   },
   "motion": {
-   "variant": "editorial",
+   "variant": "calm",
    "params": {
-    "reveal": "scale",
-    "pace": "even"
+    "reveal": "rise",
+    "pace": "brisk"
    }
   }
  },
- "note": "A refined, gallery-like light theme with sharp architectural edges and warm taupe accents that reflects the brand's premium, durable interior design ethos. (rules completed the design) (chosen by qwen/qwen3.8-27b + rules; brand colours #08f0f0, #836b55, #dfd4c9)"
+ "note": "The design uses a warm, light ground with sharp architectural shapes and a muted bronze accent to reflect the brand's promise of durable, premium, and timeless interiors. (chosen by qwen/qwen3.8-27b; brand colours #08f0f0, #836b55, #dfd4c9)"
 }

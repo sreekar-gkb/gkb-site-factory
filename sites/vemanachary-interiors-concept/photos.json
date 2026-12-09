@@ -1,18 +1,23 @@
 {
- "source": "size rules (no vision model)",
- "hero": "m002",
- "intro": "m003",
+ "source": "meta/muse-ember-1.1:free",
+ "hero": "m004",
+ "intro": "m001",
  "featured": [
-  "m004",
+  "m002",
+  "m003",
   "m005",
-  "m001",
   "m007",
   "m008",
-  "m006"
+  "m010",
+  "m011"
  ],
- "logos": [],
+ "logos": [
+  "m014"
+ ],
  "people": [],
  "decorative": [
-  "m011"
- ]
+  "m012",
+  "m015"
+ ],
+ "notes": "Most interiors are sharp, bright and wide at 1920px, with a few smaller 1024px project shots and two low-resolution logo graphics."
 }

@@ -1,10 +1,11 @@
 {
  "decorative": [
-  "m011"
+  "m012",
+  "m015"
  ],
  "business": {
   "phones": [
-   "919177903035"
+   "9177903035"
   ],
   "emails": [
    "info@vemanacharyinteriors.in"
@@ -23,7 +24,7 @@
    "/",
    2
   ],
-  "image": "m002",
+  "image": "m004",
   "ctas": [
    "Call Now",
    "REQUEST YOUR SERVICE"
@@ -33,7 +34,17 @@
   "items": [
    [
     "10+",
-    "Years of Experience"
+    [
+     "/",
+     13
+    ]
+   ],
+   [
+    "2010",
+    [
+     "/",
+     14
+    ]
    ]
   ]
  },
@@ -49,7 +60,7 @@
     14
    ]
   ],
-  "image": "m003",
+  "image": "m001",
   "link": "Read more"
  },
  "services": {
@@ -90,6 +101,39 @@
      30
     ],
     "image": "m008"
+   },
+   {
+    "title": [
+     "/",
+     32
+    ],
+    "text": [
+     "/",
+     33
+    ],
+    "image": "m009"
+   },
+   {
+    "title": [
+     "/",
+     35
+    ],
+    "text": [
+     "/",
+     36
+    ],
+    "image": "m010"
+   },
+   {
+    "title": [
+     "/",
+     38
+    ],
+    "text": [
+     "/",
+     39
+    ],
+    "image": "m011"
    }
   ]
  },
@@ -103,85 +147,66 @@
    {
     "title": [
      "/",
-     4
+     15,
+     0
     ],
     "text": [
      "/",
-     5
+     15,
+     0
     ]
    },
    {
     "title": [
      "/",
-     6
+     15,
+     1
     ],
     "text": [
      "/",
-     7
+     15,
+     1
     ]
    },
    {
     "title": [
      "/",
-     8
+     15,
+     2
     ],
     "text": [
      "/",
-     9
-    ]
-   },
-   {
-    "title": [
-     "/",
-     10
-    ],
-    "text": [
-     "/",
-     11
+     15,
+     2
     ]
    }
-  ]
- },
- "featured": {
-  "heading": [
-   "/",
-   32
-  ],
-  "images": [
-   "m004",
-   "m005",
-   "m001",
-   "m007",
-   "m008",
-   "m006"
   ]
  },
  "testimonials": {
   "heading": [
    "/",
-   51
+   60
   ],
   "intro": [
    "/",
-   52
+   61
   ],
   "items": []
  },
  "contact": {
   "heading": [
    "/",
-   32
+   41
   ],
   "intro": [
    "/",
-   33
+   42
   ]
  },
  "labels": {
-  "about": "About",
+  "about": "About Us",
   "services": "Our Services",
-  "gallery": "Portfolio",
-  "contact": "Contact"
+  "contact": "Contact Us"
  },
  "footer": {
   "about": [
@@ -200,6 +225,18 @@
    [
     "/",
     29
+   ],
+   [
+    "/",
+    32
+   ],
+   [
+    "/",
+    35
+   ],
+   [
+    "/",
+    38
    ]
   ]
  }

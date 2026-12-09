@@ -1,28 +1,34 @@
 {
  "photos": {
-  "source": "size rules (no vision model)",
-  "hero": "m002",
-  "intro": "m003",
+  "source": "meta/muse-ember-1.1:free",
+  "hero": "m004",
+  "intro": "m001",
   "featured": [
-   "m004",
+   "m002",
+   "m003",
    "m005",
-   "m001",
    "m007",
    "m008",
-   "m006"
+   "m010",
+   "m011"
   ],
-  "logos": [],
+  "logos": [
+   "m014"
+  ],
   "people": [],
   "decorative": [
-   "m011"
-  ]
+   "m012",
+   "m015"
+  ],
+  "notes": "Most interiors are sharp, bright and wide at 1920px, with a few smaller 1024px project shots and two low-resolution logo graphics."
  },
  "rounds": [
   {
    "round": 1,
    "model": "openai/gpt-oss-120b",
    "problems": [
-    "testimonials: no block /#null (that page has 54 blocks)"
+    "highlights: [\"/\",12] is a list: add an item index",
+    "testimonials: [\"/\",59] is a list: add an item index"
    ],
    "unused": null,
    "bigUnused": 0,
@@ -32,7 +38,7 @@
    "round": 2,
    "model": "qwen/qwen3.8-27b",
    "problems": [
-    "testimonials: Cannot read properties of undefined (reading 'map')"
+    "testimonials: no block /#null (that page has 63 blocks)"
    ],
    "unused": null,
    "bigUnused": 0,
@@ -42,8 +48,8 @@
    "round": 3,
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
    "problems": [],
-   "unused": 8,
-   "bigUnused": 2,
+   "unused": 11,
+   "bigUnused": 1,
    "dropped": [
     "testimonials: no reviews"
    ]
@@ -53,17 +59,16 @@
   "dropped": [
    "testimonials: no reviews"
   ],
-  "photos": "8/12",
+  "photos": "8/15",
   "sections": [
    "hero",
    "intro",
    "services",
    "highlights",
-   "featured",
    "stats",
    "contact"
   ],
-  "unused": 8,
+  "unused": 11,
   "pages": [
    "/ (home)"
   ],

@@ -1,5 +1,4 @@
 {
- "decorative": [],
  "business": {
   "phones": [
    "9989010288",
@@ -29,14 +28,15 @@
   "image": "m001",
   "ctas": [
    "Call Now",
-   "Get Inspired by our work"
+   "Contact Us"
   ]
  },
  "stats": {
   "items": [
    [
     "2013",
-    "Founded"
+    "/",
+    20
    ]
   ]
  },
@@ -52,7 +52,7 @@
     20
    ]
   ],
-  "image": "m005",
+  "image": "m002",
   "link": "Read more"
  },
  "services": {
@@ -69,8 +69,7 @@
     "text": [
      "/",
      27
-    ],
-    "image": "m011"
+    ]
    },
    {
     "title": [
@@ -80,96 +79,12 @@
     "text": [
      "/",
      30
-    ],
-    "image": "m012"
+    ]
    },
    {
     "title": [
      "/",
      31
-    ],
-    "text": [
-     "/",
-     33
-    ],
-    "image": "m013"
-   }
-  ]
- },
- "servicePages": [
-  {
-   "slug": "livingroominteriors",
-   "title": [
-    "/",
-    13
-   ],
-   "paragraphs": [],
-   "images": [
-    [
-     "/livingroominteriors",
-     0
-    ]
-   ]
-  },
-  {
-   "slug": "kitcheninteriors",
-   "title": [
-    "/",
-    7
-   ],
-   "paragraphs": [],
-   "images": [
-    [
-     "/kitcheninteriors",
-     0
-    ]
-   ]
-  },
-  {
-   "slug": "bedroominteriors",
-   "title": [
-    "/",
-    10
-   ],
-   "paragraphs": [],
-   "images": [
-    [
-     "/bedroominteriors",
-     0
-    ]
-   ]
-  }
- ],
- "highlights": {
-  "heading": [
-   "/",
-   23
-  ],
-  "items": [
-   {
-    "title": [
-     "/",
-     26
-    ],
-    "text": [
-     "/",
-     27
-    ]
-   },
-   {
-    "title": [
-     "/",
-     29
-    ],
-    "text": [
-     "/",
-     30
-    ]
-   },
-   {
-    "title": [
-     "/",
-     32
     ],
     "text": [
      "/",
@@ -189,15 +104,17 @@
    "m019",
    "m020",
    "m021",
-   "m022",
-   "m023",
-   "m024"
+   "m022"
   ]
  },
  "testimonials": {
   "heading": [
    "/",
    43
+  ],
+  "intro": [
+   "/",
+   44
   ],
   "items": [
    [
@@ -213,129 +130,6 @@
    ]
   ]
  },
- "gallery": {
-  "groups": [
-   {
-    "title": [
-     "/portfolio",
-     0
-    ],
-    "images": [
-     [
-      "/portfolio",
-      3
-     ],
-     [
-      "/portfolio",
-      6
-     ],
-     [
-      "/portfolio",
-      9
-     ],
-     [
-      "/portfolio",
-      11
-     ]
-    ]
-   },
-   {
-    "title": [
-     "/",
-     13
-    ],
-    "images": [
-     [
-      "/livingroominteriors",
-      0
-     ]
-    ]
-   },
-   {
-    "title": [
-     "/",
-     7
-    ],
-    "images": [
-     [
-      "/kitcheninteriors",
-      0
-     ]
-    ]
-   },
-   {
-    "title": [
-     "/",
-     10
-    ],
-    "images": [
-     [
-      "/bedroominteriors",
-      0
-     ]
-    ]
-   }
-  ]
- },
- "aboutPage": {
-  "heading": [
-   "/",
-   16
-  ],
-  "intro": [
-   [
-    "/",
-    20
-   ]
-  ],
-  "sections": [
-   {
-    "heading": [
-     "/",
-     17
-    ],
-    "paragraphs": []
-   }
-  ],
-  "images": [
-   "m007",
-   "m008",
-   "m009",
-   "m010"
-  ]
- },
- "team": {
-  "heading": [
-   "/",
-   17
-  ],
-  "members": [
-   {
-    "name": [
-     "/",
-     18
-    ],
-    "role": [
-     "/",
-     17
-    ],
-    "paragraphs": [],
-    "image": "m007"
-   },
-   {
-    "name": [
-     "/",
-     19
-    ],
-    "role": [
-     "/",
-     17
-    ],
-    "paragraphs": [],
-    "image": "m008"
-   }
-  ]
- },
  "contact": {
   "heading": [
    "/",
@@ -343,14 +137,13 @@
   ],
   "intro": [
    "/",
-   38
+   36
   ]
  },
  "labels": {
-  "about": "Our Story",
-  "services": "Services We Offer",
-  "gallery": "Portfolio",
-  "contact": "Contact us"
+  "about": "About Us",
+  "services": "Services",
+  "contact": "Contact Us"
  },
  "footer": {
   "about": [
@@ -371,5 +164,6 @@
     31
    ]
   ]
- }
+ },
+ "decorative": []
 }
