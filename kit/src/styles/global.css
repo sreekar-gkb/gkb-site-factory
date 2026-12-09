@@ -33,7 +33,9 @@ html[data-mode="light"], .t-light, html[data-mode="light"] .t-base, html[data-mo
 }
 .t-accent {
   --bg: var(--accent); --surface: color-mix(in srgb, var(--accent) 86%, #000); --raised: color-mix(in srgb, var(--accent) 80%, #000);
-  --ink: var(--accent-ink); --muted: color-mix(in srgb, var(--accent-ink) 82%, var(--accent)); --accent-text: var(--accent-ink);
+  /* Muted text is the full ink here: the band's ink only just reads on a mid-tone accent (gold, run 89, 9 Dec 2026), so
+     any mix toward the accent fell under 4.5:1. */
+  --ink: var(--accent-ink); --muted: var(--accent-ink); --accent-text: var(--accent-ink);
   --line: color-mix(in srgb, var(--accent-ink) 22%, transparent);
 }
 .t-base, .t-alt, .t-dark, .t-light, .t-accent, .on-paper { background: var(--bg); color: var(--ink); }
