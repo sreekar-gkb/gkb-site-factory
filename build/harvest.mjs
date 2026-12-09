@@ -72,7 +72,9 @@ function extract() {
   const bestSrc = img => {
     const set = img.getAttribute('srcset') || img.getAttribute('data-srcset') || '';
     let best = null, bw = 0;
-    for (const part of set.split(',')) { const [u, w] = part.trim().split(/\s+/); const n = parseInt(w) || 0; if (u && n >= bw) { best = u; bw = n; } }
+    // Candidates are split at a comma followed by a space or a new URL, never at the commas inside one (Wix:
+    // ".../fill/w_20,h_20,al_c,q_85/x.png"; Roiretni, run 80, 9 Dec 2026: their logo and 6 photos became 404s).
+    for (const part of set.split(/,(?=\s|(?:https?:)?\/\/|\/)/)) { const [u, w] = part.trim().split(/\s+/); const n = parseInt(w) || 0; if (u && n >= bw) { best = u; bw = n; } }
     return abs(best || img.getAttribute('data-src') || img.getAttribute('data-lazy-src') || img.getAttribute('data-original') || img.currentSrc || img.src);
   };
 
@@ -137,7 +139,27 @@ function extract() {
   const footEl = document.querySelector('footer, [role="contentinfo"]');
   const footer = footEl ? walk(footEl, false) : [];
   const headerEl = document.querySelector('header, [role="banner"]') || document.body;
-  const logoEl = [...headerEl.querySelectorAll('img')].find(i => /logo/i.test(i.src + i.alt + i.className + (i.parentElement?.className || ''))) || headerEl.querySelector('img');
+  // The logo: an <img> or an inline <svg> (Wix vector logos; Roiretni, run 80, 9 Dec 2026) named "logo" or inside the
+  // link to their home page. Never a social or chat icon, and never a tiny one: "the first image in the header" picked
+  // Roiretni's Instagram icon.
+  const SOCIAL = /instagram|facebook|linkedin|youtube|twitter|x\.com|pinterest|wa\.me|whatsapp|tel:|mailto:/i;
+  const home = u => { try { const x = new URL(u, location.href); return x.host === location.host && /^\/?(index\.\w+|home\/?)?$/i.test(x.pathname.replace(/^\//, '')); } catch { return false; } };
+  const logoCands = [...headerEl.querySelectorAll('img, svg')].filter(el => !el.parentElement?.closest('svg')).filter(el => {
+    const a = el.closest('a[href]'); if (a && SOCIAL.test(a.getAttribute('href'))) return false;
+    const r = el.getBoundingClientRect(); return Math.max(r.width, r.height) >= 28 && r.width > 0 && r.height > 0;
+  });
+  const named = el => /logo/i.test((el.getAttribute('src') || '') + (el.getAttribute('alt') || '') + (el.getAttribute('class') || '') + (el.parentElement?.className || '') + (el.closest('a')?.className || ''));
+  const logoEl = logoCands.find(named) || logoCands.find(el => home(el.closest('a[href]')?.getAttribute('href') || 'x:')) || logoCands.find(el => el.tagName === 'IMG');
+  const logoOf = el => {
+    if (!el) return null;
+    if (el.tagName === 'IMG') return { url: bestSrc(el), alt: el.alt };
+    // An inline SVG: its markup with the colour it is drawn in (currentColor and unfilled paths take the page's colour).
+    const c = el.cloneNode(true), r = el.getBoundingClientRect(), col = getComputedStyle(el).color, fill = getComputedStyle(el.querySelector('path, circle, rect, polygon') || el).fill;
+    c.setAttribute('xmlns', 'http://www.w3.org/2000/svg'); c.setAttribute('width', Math.round(r.width * 4)); c.setAttribute('height', Math.round(r.height * 4));
+    const ink = fill && fill !== 'none' && !/^url/.test(fill) ? fill : col; // Roiretni: black paths inside a link-blue <a>
+    if (!c.getAttribute('fill')) c.setAttribute('fill', ink);
+    return { svg: c.outerHTML.replace(/currentColor/g, ink), alt: el.closest('a')?.getAttribute('aria-label') || '' };
+  };
   // The main menu as the visitor sees it: the header/nav block with the most links, top-level items in order,
   // sub-menu links (nested lists) as children. Hidden dropdowns count (they open on hover).
   const menu = (() => {
@@ -182,13 +204,16 @@ function extract() {
   })();
   const links = [...document.querySelectorAll('a[href]')].map(a => ({ href: abs(a.getAttribute('href')), text: clean(a.innerText).slice(0, 40), nav: !!a.closest('header, nav, [role="navigation"]') }));
   const colorCount = {};
-  const addC = c => { const m = c && c.match(/rgba?\((\d+),\s*(\d+),\s*(\d+)(?:,\s*([\d.]+))?/); if (!m || (m[4] !== undefined && +m[4] < 0.5)) return; const [r, g, b] = [+m[1], +m[2], +m[3]]; if (Math.max(r, g, b) - Math.min(r, g, b) < 18) return; const hex = '#' + [r, g, b].map(x => x.toString(16).padStart(2, '0')).join(''); colorCount[hex] = (colorCount[hex] || 0) + 1; };
-  document.querySelectorAll('header, nav, footer, a, button, h1, h2, h3, [class*="btn"], [class*="button"]').forEach(el => { const s = getComputedStyle(el); addC(s.backgroundColor); addC(s.color); addC(s.borderTopColor); });
+  const addC = c => { const m = c && c.match(/rgba?\((\d+),\s*(\d+),\s*(\d+)(?:,\s*([\d.]+))?/); if (!m || (m[4] !== undefined && +m[4] < 0.5)) return; const [r, g, b] = [+m[1], +m[2], +m[3]]; if (Math.max(r, g, b) - Math.min(r, g, b) < 18) return; const hex = '#' + [r, g, b].map(x => x.toString(16).padStart(2, '0')).join(''); if (DEFAULT_LINK.has(hex)) return; colorCount[hex] = (colorCount[hex] || 0) + 1; };
+  // Only what a visitor sees: hidden builder chrome (Wix's #116dff) and the browser's own link blue/purple on unstyled
+  // links are not their brand (Roiretni, run 80, 9 Dec 2026: an all-grey site came out blue).
+  const DEFAULT_LINK = new Set(['#0000ee', '#0000ff', '#551a8b', '#ee0000']);
+  document.querySelectorAll('header, nav, footer, a, button, h1, h2, h3, [class*="btn"], [class*="button"]').forEach(el => { if (!vis(el)) return; const s = getComputedStyle(el); addC(s.backgroundColor); addC(s.color); addC(s.borderTopColor); });
   const h1 = document.querySelector('h1, h2');
   return {
     title: document.title, metaDesc: document.querySelector('meta[name="description"]')?.content || '',
     body, footer, links, menu, theme,
-    logo: logoEl ? { url: bestSrc(logoEl), alt: logoEl.alt } : null,
+    logo: logoOf(logoEl),
     text: document.body.innerText,
     tel: [...document.querySelectorAll('a[href^="tel:"]')].map(a => a.getAttribute('href').slice(4)),
     // Their own Google Maps embed (often their exact listing, e.g. /maps/embed?pb=...!2sTheir+Name).
@@ -303,8 +328,8 @@ for (const url of allImgUrls.slice(0, MAX_IMAGES)) {
 if (allImgUrls.length > MAX_IMAGES) report.images.truncated = `${allImgUrls.length} images found; first ${MAX_IMAGES} processed`;
 
 let logo = null;
-if (logoUrl) {
-  try { const buf = await download(logoUrl); await sharp(buf).resize({ height: 160, withoutEnlargement: true }).webp({ quality: 90 }).toFile(`${OUT}/media/logo.webp`); logo = '/media/logo.webp'; }
+if (logoUrl || pages[0]?.logo?.svg) {
+  try { const buf = logoUrl ? await download(logoUrl) : Buffer.from(pages[0].logo.svg); await sharp(buf).resize({ height: 160, withoutEnlargement: true }).webp({ quality: 90 }).toFile(`${OUT}/media/logo.webp`); logo = '/media/logo.webp'; }
   catch (e) { report.errors.push(`logo: ${e.message}`); }
 }
 

@@ -26,6 +26,7 @@ import { ask, jsonOf } from '../build/llm.mjs';
 import { buildPalette, paletteReport, GROUNDS, hslOf, hueDistance } from './lib/color.mjs';
 import * as L from './lib/layouts.mjs';
 import { ownFonts, themeMode, groundFor } from './lib/brand-theme.mjs';
+import { brandColours, NEUTRAL_ACCENT } from './lib/brand-colours.mjs';
 
 const site = JSON.parse(fs.readFileSync('out/build/content.json', 'utf8'));
 const brand = fs.existsSync('out/build/brand.json') ? JSON.parse(fs.readFileSync('out/build/brand.json', 'utf8')) : { colors: [], fonts: {} };
@@ -45,21 +46,8 @@ const OWN = await ownFonts(brand);
 const MODE = themeMode(brand.theme), GROUND = MODE ? groundFor(brand.theme) : null;
 log.brandTheme = { fonts: OWN ? `${OWN.note} (theirs: ${JSON.stringify(brand.fonts)})` : 'not found: a catalog pair is used', mode: MODE || 'not measured', ground: GROUND || '(model)', measured: brand.theme || null };
 
-// Brand colours: from their CSS (harvest) and from their logo's strongest colours.
-async function logoColours() {
-  if (!site.logo) return [];
-  try {
-    const { data, info } = await sharp('out/build/site' + site.logo).resize(48, 48, { fit: 'inside' }).removeAlpha().raw().toBuffer({ resolveWithObject: true });
-    const bins = new Map();
-    for (let i = 0; i < data.length; i += info.channels) {
-      const hex = '#' + [data[i], data[i + 1], data[i + 2]].map(v => (Math.round(v / 24) * 24).toString(16).padStart(2, '0').slice(-2)).join('');
-      const [, s, l] = hslOf(hex); if (s < 0.25 || l < 0.15 || l > 0.85) continue; // skip greys, black, white
-      bins.set(hex, (bins.get(hex) || 0) + 1);
-    }
-    return [...bins.entries()].sort((a, b) => b[1] - a[1]).slice(0, 3).map(([h]) => h);
-  } catch { return []; }
-}
-const candidates = [...new Set([...(await logoColours()), ...(brand.colors || [])])].filter(c => /^#[0-9a-f]{6}$/i.test(c)).filter(c => { const [, s, l] = hslOf(c); return s > 0.2 && l > 0.15 && l < 0.85; }).slice(0, 6);
+// Brand colours: their logo's strongest colours, then their CSS's (lib/brand-colours.mjs); none for a black-and-white brand.
+const candidates = await brandColours(brand, site.logo ? 'out/build/site' + site.logo : null);
 log.brandColours = candidates;
 
 // The kit's design catalog: tokens (mode, shape, cards, ...), one variant per section (recipe) with its parameters, motion.
@@ -90,7 +78,7 @@ async function choose(feedback = '') {
     system: 'You are the art director of a web studio redesigning an interior design company\'s website. You choose a design direction that grows out of THEIR brand and feels premium. Answer with JSON only.',
     user: `Business: ${site.business.name} (${site.business.city}). They say: "${(site.business.description || site.hero.sub || '').slice(0, 300)}"
 Services: ${site.services.items.map(s => s.title).slice(0, 12).join(', ')}
-Their brand colours (from their logo and CSS): ${candidates.join(', ') || 'none found'}
+Their brand colours (from their logo and CSS): ${candidates.join(', ') || 'NONE: their logo and site are black, white and grey. Keep that: the accent is a deep charcoal, ink or a muted stone/taupe (saturation under 20%), never an invented bright colour, and the ground is neutral'}
 Their current fonts: ${JSON.stringify(brand.fonts)}
 ${OWN ? `Fonts: THEIR OWN, fixed by code: ${OWN.note} (answer "fontPair": "${OWN.id}")` : `Font pairs you may use (id: display + body, mood): ${FONTS.filter(f => !usedFonts.has(f.id)).map(f => `${f.id}: ${f.display} + ${f.body} (${f.mood})`).join('; ')}`}
 ${MODE ? `Their site is ${MODE}: "mode" is fixed to ${MODE}${GROUND ? `, "ground" to ${GROUND}` : ''} (their own theme).` : ''}
@@ -114,6 +102,7 @@ Return JSON: {"accent": "#hex (one of their brand colours, or a richer/deeper ve
 function check(c) {
   const problems = [];
   if (!/^#[0-9a-f]{6}$/i.test(c.accent || '')) problems.push('accent must be a #rrggbb colour');
+  else if (!candidates.length && hslOf(c.accent)[1] > 0.25) problems.push(`accent ${c.accent} is a bright colour, but their brand is black, white and grey: use a deep charcoal, ink or muted stone (saturation under 20%)`);
   if (!GROUNDS[c.ground]) problems.push(`ground must be one of ${Object.keys(GROUNDS).join(', ')}`);
   if (OWN) c.fontPair = OWN.id; if (MODE) c.mode = MODE; if (GROUND) c.ground = GROUND; // theirs: not the model's to change
   if (OWN) { /* their own fonts */ } else if (!FONTS.some(f => f.id === c.fontPair)) problems.push('fontPair must be an id from the list');
@@ -124,7 +113,7 @@ function check(c) {
   const mine = flat({ ...c, recipe: c.recipe });
   for (const d of designed) { const n = diff(mine, d).length; if (n < MIN_DIFF) problems.push(`too similar to ${d.name}: differs on only ${n} of ${DIMS.length} (needs ${MIN_DIFF}); change some of: ${DIMS.filter(k => mine[k] === d[k]).join(', ')}`); }
   // Their own ground and brand colour are theirs even when another business shares them.
-  if (!GROUND) for (const r of others) if (r.accent && (r.ground || 'neutral') === c.ground && hueDistance(r.accent, c.accent) < 30)
+  if (!GROUND) for (const r of others) if (r.accent && (r.ground || 'neutral') === c.ground && hslOf(c.accent)[1] > 0.2 && hueDistance(r.accent, c.accent) < 30)
     problems.push(`accent ${c.accent} with ground ${c.ground} is too close to ${r.name} (${r.accent}, same ground): pick a different brand colour or ground`);
   return problems;
 }
@@ -158,9 +147,9 @@ if (!c || problems.length) {
   const free = FONTS.filter(f => !usedFonts.has(f.id));
   // Their brand colour stays when it can: the chosen one (else their strongest), on a ground no earlier site pairs
   // with a close hue.
-  const accent = /^#[0-9a-f]{6}$/i.test(c?.accent || '') ? c.accent : candidates[0] || '#b0703c';
+  const accent = /^#[0-9a-f]{6}$/i.test(c?.accent || '') ? c.accent : candidates[0] || NEUTRAL_ACCENT; // no brand colour: a warm charcoal, like their black-and-white site
   const clash = g => others.some(r => (r.ground || 'neutral') === g && r.accent && hueDistance(r.accent, accent) < 30);
-  const ground = GROUND || (GROUNDS[c?.ground] && !clash(c.ground) ? c.ground : Object.keys(GROUNDS).find(g => !clash(g)) || 'neutral');
+  const ground = GROUND || (!candidates.length && !c?.ground ? 'neutral' : null) || (GROUNDS[c?.ground] && !clash(c.ground) ? c.ground : Object.keys(GROUNDS).find(g => !clash(g)) || 'neutral');
   const fontOk = c && FONTS.some(f => f.id === c.fontPair) && !usedFonts.has(c.fontPair);
   c = { ...(c || {}), accent, ground, fontPair: OWN ? OWN.id : fontOk ? c.fontPair : free[0].id, ...(MODE ? { mode: MODE } : {}), motion: c?.motion || 'calm', radius: c?.radius || 'soft',
     why: (c?.why ? c.why + ' ' : '') + '(rules completed the design)', model: c?.model ? c.model + ' + rules' : 'rules' };

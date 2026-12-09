@@ -10,6 +10,8 @@
 //   photos.json) and its records from sites/<project>/ (target.json, map.json, spec.json); the workflow puts them there.
 // Usage: node pipeline/restyle.mjs <change>
 //   rebuild              same design, current kit and content code (fixes, page parity, maps...)
+//   brand                same design, with their logo and brand colours read from their site now (pipeline/rebrand.mjs):
+//                        corrects a site whose harvest missed its logo or took a colour that is not theirs
 //   own-theme            their own fonts and light/dark theme (pipeline/retheme.mjs), layouts kept
 //   redesign             a new design by the design step (free models; no layout any other site has)
 //   redesign-new         the same, and nothing of the current design kept (its layouts, font pair, accent): for a disliked site
@@ -30,15 +32,16 @@ const status = { started: new Date().toISOString(), project: T?.project, change,
 // steps change no layout and move no photo; only content, menu, map and kit fixes). Any change of design (redesign,
 // redesign-new, own-theme, slot=variant) needs a person's explicit choice: DESIGN_UNLOCK=yes (restyle-site.yml input
 // "unlock_design"), which nothing automatic ever sets (pipeline/live-repair.mjs starts rebuilds only).
-if (change === 'rebuild') process.env.LOCK_DESIGN = '1';
+// "brand" keeps every layout too: only their logo and accent colour are corrected from their own site.
+if (change === 'rebuild' || change === 'brand') process.env.LOCK_DESIGN = '1';
 else if (process.env.DESIGN_UNLOCK !== 'yes') {
   console.error(`"${change}" would change the design of a live site, which is final once deployed. Only a person can allow it: start "Restyle a live site" by hand with unlock_design = yes.`);
   process.exit(1);
 }
 const save = () => fs.writeFileSync('out/build/status.json', JSON.stringify(status, null, 1));
-function step(name, cmd, args, { allowFail = false, env = {} } = {}) {
+function step(name, cmd, args, { allowFail = false, env = {}, cwd } = {}) {
   const t0 = Date.now(); console.log(`\n=== ${name}`);
-  const r = spawnSync(cmd, args, { stdio: 'inherit', env: { ...process.env, ...env }, timeout: 75 * 60000 }); // 75: deploying with two repair rounds
+  const r = spawnSync(cmd, args, { stdio: 'inherit', env: { ...process.env, ...env }, cwd, timeout: 75 * 60000 }); // 75: deploying with two repair rounds
   const s = { name, ok: r.status === 0, seconds: Math.round((Date.now() - t0) / 1000) };
   status.steps.push(s); save();
   if (!s.ok && !allowFail) throw new Error(`${name} failed`);
@@ -68,6 +71,14 @@ const verify = () => {
 try {
   if (!T || !fs.existsSync('out/build/site/site.json') || !fs.existsSync('out/build/map.json') || !fs.existsSync('out/build/spec.json'))
     throw new Error('out/build needs target.json, map.json, spec.json and the kept harvest (site/site.json)');
+  // Their logo and brand colours as their site shows them now: a fresh harvest in a separate folder, of which only the
+  // logo and colours are taken (photos and text stay the kept harvest's, so the map still fits).
+  if (change === 'brand') {
+    const dir = fs.mkdtempSync('/tmp/rebrand-'); fs.mkdirSync(`${dir}/out/build`, { recursive: true });
+    fs.copyFileSync('out/build/target.json', `${dir}/out/build/target.json`);
+    step('Fresh look at their site (logo and colours)', 'node', [`${process.cwd()}/build/harvest.mjs`], { cwd: dir });
+    step('Their logo and brand colours', 'node', ['pipeline/rebrand.mjs', dir]);
+  }
   // Content: their kept harvest through the current content code (page plan, repairs) with their reviewed map.
   step('Content from their map', 'node', ['pipeline/map-apply.mjs', 'out/build/map.json']);
   // A repair started by the daily live check (pipeline/live-repair.mjs): the checks that failed on the live site

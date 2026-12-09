@@ -10,7 +10,7 @@ on:
         description: 'Project, e.g. nestova-interiors-concept (registry/kit-sites.json); "all" = every live site'
         required: true
       change:
-        description: 'rebuild | own-theme | redesign | redesign-new (disliked: nothing of the current design kept) | slot=variant (e.g. stats=rings; several: stats=rings,cta=minimal)'
+        description: 'rebuild | brand (their logo and colours read again from their site, design kept) | own-theme | redesign | redesign-new (disliked: nothing of the current design kept) | slot=variant (e.g. stats=rings; several: stats=rings,cta=minimal)'
         default: rebuild
       deploy:
         description: 'Deploy when every check passes (no = check only)'
@@ -96,6 +96,11 @@ jobs:
             tar -xzf "out/restyle/$P.tar.gz" -C out/build
             for f in target.json map.json spec.json; do cp "sites/$P/$f" out/build/ || true; done
             node pipeline/restyle.mjs "$CHANGE" || FAIL=1
+            # A corrected logo and colours are kept with the harvest, so a later rebuild keeps them.
+            if [ "$CHANGE" = brand ] && node -e "process.exit(require('./out/build/status.json').outcome==='live'?0:1)" 2>/dev/null; then
+              FILES="site"; for f in brand.json sources.json photos.json; do [ -f "out/build/$f" ] && FILES="$FILES $f"; done
+              tar -czf "/tmp/$P.tar.gz" -C out/build $FILES && gh release upload harvests "/tmp/$P.tar.gz" --clobber
+            fi
             cp out/build/summary.md "out/restyle/$P.md" 2>/dev/null || echo "$P: stopped before a summary" > "out/restyle/$P.md"
             mkdir -p "out/restyle/$P" && cp -r out/build/shots out/build/*.json "out/restyle/$P/" 2>/dev/null || true
           done

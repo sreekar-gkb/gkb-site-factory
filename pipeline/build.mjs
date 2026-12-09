@@ -130,11 +130,16 @@ if (site.gallery?.groups) {
 }
 // A page of theirs rebuilt from its blocks shows each photo once: their page can repeat one in two sections (Lucky,
 // run 78, 9 Dec 2026: /portfolio showed m016 twice, and no repair changes their own page's photos).
+// Nor does it show a photo too small for its tiles (about 300 px wide): Tejas (run 80, 9 Dec 2026) had two 128 px
+// images on every page of theirs, blurry at 300 px, and no repair changes their own page's photos.
+const widthOf = new Map((site.images || []).map(im => [im.id, im.w || 0]));
+const tooSmall = id => widthOf.has(id) && widthOf.get(id) < 260;
 for (const x of site.extraPages || []) {
   const seenX = new Set();
   for (const sec of x.sections || []) {
-    sec.images = (sec.images || []).filter(id => !seenX.has(id) && seenX.add(id));
+    sec.images = (sec.images || []).filter(id => !tooSmall(id) && !seenX.has(id) && seenX.add(id));
     if (sec.tiles) sec.tiles = sec.tiles.filter(t => !t.image || (!seenX.has(t.image) && seenX.add(t.image)));
+    if (sec.tiles) for (const t of sec.tiles) if (t.image && tooSmall(t.image)) delete t.image;
   }
 }
 fs.writeFileSync(`${DIR}/src/content/site.json`, JSON.stringify(site, null, 1));
