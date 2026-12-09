@@ -121,11 +121,11 @@
   "lastOutcome": "still looks like bnb-associates-concept"
  },
  "113-sakae-studio-pvt-ltd": {
-  "failed": 3,
+  "failed": 0,
   "passed": 0,
   "last": "2026-12-09",
   "lastOutcome": "verification failed",
-  "note": "reset 2026-12-09: failures were pipeline bugs (Hostinger page wrapper harvested as hidden, team heading not shown, sentence in the footer service list), fixed"
+  "note": "reset 2026-12-09 again: failures were pipeline bugs (lightbox styles, photo crops with mixed photo shapes), fixed"
  },
  "170-hygge-interiors": {
   "failed": 0,

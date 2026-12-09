@@ -222,6 +222,19 @@ function setup() {
     io.observe(credit); ac.signal.addEventListener('abort', () => io.disconnect());
   }
 
+  // Photos far from their frame's shape are shown whole (global.css .is-whole), on every screen size: phone and desktop
+  // frames differ. Banners (hero, page banner, call to action) and client logos keep their crop.
+  const wholePhotos = () => document.querySelectorAll<HTMLImageElement>('main img').forEach(img => {
+    if (img.closest('[data-slot="hero"], [data-slot="pageHero"], [data-slot="cta"], [data-slot="logos"], .pswp, [data-gkb]')) return;
+    const w = +(img.getAttribute('width') || 0) || img.naturalWidth, h = +(img.getAttribute('height') || 0) || img.naturalHeight;
+    const b = img.getBoundingClientRect(); if (!w || !h || b.width < 80 || b.height < 80) return;
+    const fr = b.width / b.height, nr = w / h, far = Math.max(fr, nr) / Math.min(fr, nr) > 1.6, par = img.parentElement!;
+    if (far && (img.classList.contains('is-whole') || getComputedStyle(img).objectFit === 'cover')) {
+      img.classList.add('is-whole'); par.classList.add('has-whole'); if (getComputedStyle(img).position === 'static') img.style.position = 'relative'; if (getComputedStyle(par).position === 'static') par.style.position = 'relative'; par.style.setProperty('--whole-bg', `url("${img.currentSrc || img.src}")`);
+    } else if (!far && img.classList.contains('is-whole')) { img.classList.remove('is-whole'); par.classList.remove('has-whole'); }
+  });
+  wholePhotos(); on(window, 'resize', wholePhotos, { passive: true }); addEventListener('load', wholePhotos, { once: true });
+
   document.addEventListener('astro:before-swap', () => { ac.abort(); document.body.style.overflow = ''; }, { once: true });
 }
 document.addEventListener('astro:page-load', setup);
