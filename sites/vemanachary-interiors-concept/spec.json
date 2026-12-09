@@ -1,17 +1,17 @@
 {
  "palette": {
-  "bg": "#161310",
-  "surface": "#211c18",
-  "raised": "#2c2620",
-  "ink": "#f2ede9",
-  "muted": "#afa8a1",
-  "accent": "#836b55",
+  "bg": "#0d1819",
+  "surface": "#142324",
+  "raised": "#1b3032",
+  "ink": "#e9f1f2",
+  "muted": "#a1aeaf",
+  "accent": "#045f5f",
   "accentInk": "#ffffff",
-  "accentText": "#a58c75",
-  "paper": "#f6f3f1",
-  "paperInk": "#1e1915",
-  "paperMuted": "#6a635e",
-  "paperAccent": "#77604d"
+  "accentText": "#07a8a8",
+  "paper": "#f0f8f8",
+  "paperInk": "#122021",
+  "paperMuted": "#5e686a",
+  "paperAccent": "#045f5f"
  },
  "fonts": {
   "display": "Saira Condensed",
@@ -19,8 +19,8 @@
   "css": "https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600&family=Roboto:wght@400;600&display=swap",
   "weight": 600
  },
- "motion": "calm",
- "radius": "sharp",
+ "motion": "drift",
+ "radius": "soft",
  "home": "practice",
  "pageImages": {
   "about": "m001",
@@ -36,36 +36,35 @@
   "contact": "m001"
  },
  "fontPair": "own-saira-condensed-roboto",
- "ground": "warm",
- "brandAccent": "#836b55",
+ "ground": "teal",
+ "brandAccent": "#045f5f",
  "mode": "light",
  "rhythm": "ground-first",
- "shape": "rect",
- "cards": "solid",
- "buttons": "square",
- "heads": "caps",
+ "shape": "arch",
+ "cards": "glass",
+ "buttons": "pill",
+ "heads": "italic",
  "eyebrow": "none",
- "texture": "grain",
+ "texture": "none",
  "recipe": {
-  "hero": "panorama",
+  "hero": "arch",
   "about": "badge",
   "services": "rail",
   "highlights": "tiles",
   "projects": "grid",
   "stats": "split",
-  "process": "steps",
+  "process": "zigzag",
   "reviews": "spotlight",
-  "logos": "wall",
-  "cta": "band",
+  "logos": "cards",
+  "cta": "accent",
   "pageHero": "mosaic",
-  "footer": "columns"
+  "footer": "panel"
  },
  "params": {
   "hero": {
    "flip": "no",
-   "ratio": "auto",
    "orn": "none",
-   "align": "start"
+   "plane": "flat"
   },
   "about": {
    "flip": "no",
@@ -78,12 +77,12 @@
    "plane": "flat"
   },
   "highlights": {
-   "orn": "line",
+   "orn": "none",
    "align": "start",
    "plane": "flat"
   },
   "projects": {
-   "ratio": "wide",
+   "ratio": "auto",
    "orn": "none",
    "plane": "flat"
   },
@@ -95,15 +94,17 @@
   },
   "process": {
    "flip": "no",
-   "orn": "line",
+   "orn": "none",
    "plane": "flat"
   },
   "reviews": {
    "orn": "none",
-   "align": "center"
+   "align": "start"
   },
   "logos": {
-   "orn": "none"
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
   },
   "cta": {
    "orn": "none",
@@ -111,26 +112,26 @@
   },
   "pageHero": {
    "flip": "no",
-   "orn": "line",
+   "orn": "none",
    "plane": "flat"
   },
   "footer": {
    "orn": "none",
-   "align": "center"
+   "align": "start",
+   "plane": "layered"
   },
   "motion": {
-   "reveal": "rise",
-   "pace": "brisk"
+   "reveal": "slide",
+   "pace": "even"
   }
  },
  "layout": {
   "hero": {
-   "variant": "panorama",
+   "variant": "arch",
    "params": {
     "flip": "no",
-    "ratio": "auto",
     "orn": "none",
-    "align": "start"
+    "plane": "flat"
    }
   },
   "about": {
@@ -152,7 +153,7 @@
   "highlights": {
    "variant": "tiles",
    "params": {
-    "orn": "line",
+    "orn": "none",
     "align": "start",
     "plane": "flat"
    }
@@ -171,7 +172,7 @@
   "reviews": null,
   "logos": null,
   "cta": {
-   "variant": "band",
+   "variant": "accent",
    "params": {
     "orn": "none",
     "align": "center"
@@ -181,24 +182,25 @@
    "variant": "mosaic",
    "params": {
     "flip": "no",
-    "orn": "line",
+    "orn": "none",
     "plane": "flat"
    }
   },
   "footer": {
-   "variant": "columns",
+   "variant": "panel",
    "params": {
     "orn": "none",
-    "align": "center"
+    "align": "start",
+    "plane": "layered"
    }
   },
   "motion": {
-   "variant": "calm",
+   "variant": "drift",
    "params": {
-    "reveal": "rise",
-    "pace": "brisk"
+    "reveal": "slide",
+    "pace": "even"
    }
   }
  },
- "note": "The design uses a warm, light ground with sharp architectural shapes and a muted bronze accent to reflect the brand's promise of durable, premium, and timeless interiors. (chosen by qwen/qwen3.8-27b; brand colours #08f0f0, #836b55, #dfd4c9)"
+ "note": "A dark, premium palette with teal ground and deep‑teal accent highlights Vemanachary’s lasting, high‑end interiors while the modern glass cards, pill buttons and italic headings convey sophistication and trust. (chosen by openai/gpt-oss-120b; brand colours #08f0f0, #836b55, #dfd4c9)"
 }

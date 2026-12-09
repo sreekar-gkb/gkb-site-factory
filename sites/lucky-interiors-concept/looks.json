@@ -1,0 +1,49 @@
+{
+ "passed": false,
+ "limit": {
+  "structure": 0.85,
+  "colour": 0.9
+ },
+ "compared": 10,
+ "closest": [
+  {
+   "site": "bnb-associates-concept",
+   "desktop": {
+    "structure": 0.886,
+    "colour": 0.94
+   },
+   "phone": {
+    "structure": 0.868,
+    "colour": 0.767
+   },
+   "tooAlike": true
+  },
+  {
+   "site": "green-oak-interio-concept",
+   "desktop": {
+    "structure": 0.59,
+    "colour": 0.793
+   },
+   "phone": {
+    "structure": 0.758,
+    "colour": 0.604
+   },
+   "tooAlike": false
+  },
+  {
+   "site": "tanmaya-interiors-concept",
+   "desktop": {
+    "structure": 0.615,
+    "colour": 0.757
+   },
+   "phone": {
+    "structure": 0.748,
+    "colour": 0.655
+   },
+   "tooAlike": false
+  }
+ ],
+ "alike": [
+  "bnb-associates-concept"
+ ]
+}

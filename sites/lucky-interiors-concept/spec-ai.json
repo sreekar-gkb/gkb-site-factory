@@ -14,113 +14,119 @@
   "#0000ee",
   "#116dff"
  ],
- "round1": {
-  "choice": {
-   "accent": "#116dff",
-   "ground": "espresso",
-   "fontPair": "own-arimo",
-   "motion": "calm",
-   "radius": "sharp",
-   "mode": "light",
-   "rhythm": "ground-first",
-   "shape": "rect",
-   "cards": "outline",
-   "buttons": "square",
-   "heads": "italic",
-   "eyebrow": "none",
-   "texture": "grain",
-   "recipe": {
-    "hero": "split",
-    "about": "stack",
-    "services": "cards",
-    "highlights": "statement",
-    "projects": "wall",
-    "stats": "rings",
-    "process": "zigzag",
-    "reviews": "split",
-    "logos": "band",
-    "cta": "band",
-    "pageHero": "mosaic",
-    "footer": "columns"
-   },
-   "params": {
-    "hero": {
-     "flip": "no",
-     "ratio": "wide",
-     "orn": "line",
-     "plane": "flat"
-    },
-    "about": {
-     "flip": "no",
-     "orn": "none",
-     "plane": "layered"
-    },
-    "services": {
-     "orn": "line",
-     "align": "start",
-     "plane": "flat"
-    },
-    "highlights": {
-     "orn": "line",
-     "align": "start"
-    },
-    "projects": {
-     "ratio": "wide",
-     "orn": "none",
-     "align": "start",
-     "plane": "flat"
-    },
-    "stats": {
-     "orn": "none",
-     "align": "center"
-    },
-    "process": {
-     "flip": "no",
-     "orn": "line",
-     "plane": "flat"
-    },
-    "reviews": {
-     "flip": "no",
-     "ratio": "auto",
-     "orn": "none",
-     "plane": "flat"
-    },
-    "logos": {
-     "flip": "no",
-     "orn": "line",
-     "align": "start"
-    },
-    "cta": {
-     "orn": "line",
-     "align": "start"
-    },
-    "pageHero": {
-     "flip": "no",
-     "orn": "line",
-     "plane": "flat"
-    },
-    "footer": {
-     "orn": "line",
-     "align": "start"
-    },
-    "motion": {
-     "reveal": "fade",
-     "pace": "even"
-    }
-   },
-   "why": "The design uses a light, airy base with sharp architectural lines and a refined italic serif to reflect the firm's commitment to 'unparalleled design' and meaningful dialogue, avoiding the clutter of the neon blue in favor of a sophisticated, premium presentation.",
-   "model": "qwen/qwen3.8-27b"
-  },
+ "reusedChoice": {
+  "from": "spec-ai.json",
   "problems": []
  },
+ "choice": {
+  "accent": "#116dff",
+  "ground": "espresso",
+  "fontPair": "own-arimo",
+  "motion": "editorial",
+  "radius": "sharp",
+  "mode": "light",
+  "rhythm": "ground-first",
+  "shape": "rect",
+  "cards": "solid",
+  "buttons": "square",
+  "heads": "italic",
+  "eyebrow": "none",
+  "texture": "grain",
+  "recipe": {
+   "hero": "panorama",
+   "about": "stack",
+   "services": "cards",
+   "highlights": "statement",
+   "projects": "rail",
+   "stats": "cards",
+   "process": "steps",
+   "reviews": "split",
+   "logos": "band",
+   "cta": "minimal",
+   "pageHero": "mosaic",
+   "footer": "columns"
+  },
+  "params": {
+   "hero": {
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "line",
+    "align": "start"
+   },
+   "about": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "flat"
+   },
+   "services": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "highlights": {
+    "orn": "none",
+    "align": "start"
+   },
+   "projects": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "stats": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "process": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "flat"
+   },
+   "reviews": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "logos": {
+    "flip": "no",
+    "orn": "none",
+    "align": "start"
+   },
+   "cta": {
+    "orn": "grid",
+    "align": "start"
+   },
+   "pageHero": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "footer": {
+    "orn": "none",
+    "align": "center"
+   },
+   "motion": {
+    "reveal": "slide",
+    "pace": "even"
+   }
+  },
+  "why": "The design uses a light, airy ground with sharp architectural rectangles and a deep blue accent to reflect the firm's established, professional, and dialogue-driven approach to interior design.",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "uniqueness": [
+  "looked too much like B & B Associates: now light mode, espresso ground, panorama hero, 18 of 23 choices differ",
+  "looked too much like Home Swarga: now light mode, espresso ground, panorama hero, 19 of 23 choices differ",
+  "the built design looked alike: hero fullbleed -> panorama, rhythm band-first -> ground-first"
+ ],
  "layouts": {
   "hero": {
-   "variant": "split",
+   "variant": "panorama",
    "params": {
     "flip": "no",
     "ratio": "wide",
     "orn": "line",
-    "plane": "flat"
+    "align": "start"
    },
    "why": "model"
   },
@@ -128,40 +134,44 @@
    "variant": "stack",
    "params": {
     "flip": "no",
-    "orn": "none",
-    "plane": "layered"
+    "orn": "line",
+    "plane": "flat"
    },
-   "why": "panel is used by sn-space-studio-concept"
+   "why": "model"
   },
   "services": {
    "variant": "cards",
    "params": {
-    "orn": "line",
+    "orn": "none",
     "align": "start",
-    "plane": "flat"
+    "plane": "layered"
    },
-   "why": "accordion is used by rainbow-home-renovation-concept"
+   "why": "model"
   },
   "highlights": {
    "variant": "statement",
    "shown": false
   },
   "projects": {
-   "variant": "wall",
+   "variant": "rail",
    "params": {
-    "ratio": "wide",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "stats": {
+   "variant": "cards",
+   "params": {
     "orn": "none",
     "align": "start",
     "plane": "flat"
    },
    "why": "model"
   },
-  "stats": {
-   "variant": "rings",
-   "shown": false
-  },
   "process": {
-   "variant": "zigzag",
+   "variant": "steps",
    "shown": false
   },
   "reviews": {
@@ -172,16 +182,16 @@
     "orn": "none",
     "plane": "flat"
    },
-   "why": "spotlight is used by home-swarga-concept"
+   "why": "model"
   },
   "logos": {
    "variant": "band",
    "shown": false
   },
   "cta": {
-   "variant": "band",
+   "variant": "minimal",
    "params": {
-    "orn": "line",
+    "orn": "grid",
     "align": "start"
    },
    "why": "model"
@@ -190,23 +200,23 @@
    "variant": "mosaic",
    "params": {
     "flip": "no",
-    "orn": "line",
+    "orn": "none",
     "plane": "flat"
    },
-   "why": "framed is used by vamshi-interiors-concept"
+   "why": "model"
   },
   "footer": {
    "variant": "columns",
    "params": {
-    "orn": "line",
-    "align": "start"
+    "orn": "none",
+    "align": "center"
    },
    "why": "model"
   },
   "motion": {
-   "variant": "calm",
+   "variant": "editorial",
    "params": {
-    "reveal": "fade",
+    "reveal": "slide",
     "pace": "even"
    },
    "why": "model"
@@ -250,10 +260,10 @@
   },
   "stats": {
    "variants": 6,
-   "unusedVariants": 3,
+   "unusedVariants": 2,
    "layouts": 114,
-   "usedLayouts": 6,
-   "unusedLayouts": 108
+   "usedLayouts": 7,
+   "unusedLayouts": 107
   },
   "process": {
    "variants": 6,
@@ -326,7 +336,7 @@
    "css": "https://fonts.googleapis.com/css2?family=Arimo:wght@400;600&display=swap",
    "weight": 600
   },
-  "motion": "calm",
+  "motion": "editorial",
   "radius": "sharp",
   "home": "showcase",
   "pageImages": {
@@ -348,22 +358,22 @@
   "mode": "light",
   "rhythm": "ground-first",
   "shape": "rect",
-  "cards": "outline",
+  "cards": "solid",
   "buttons": "square",
   "heads": "italic",
   "eyebrow": "none",
   "texture": "grain",
   "recipe": {
-   "hero": "split",
+   "hero": "panorama",
    "about": "stack",
    "services": "cards",
    "highlights": "statement",
-   "projects": "wall",
-   "stats": "rings",
-   "process": "zigzag",
+   "projects": "rail",
+   "stats": "cards",
+   "process": "steps",
    "reviews": "split",
    "logos": "band",
-   "cta": "band",
+   "cta": "minimal",
    "pageHero": "mosaic",
    "footer": "columns"
   },
@@ -372,31 +382,30 @@
     "flip": "no",
     "ratio": "wide",
     "orn": "line",
-    "plane": "flat"
+    "align": "start"
    },
    "about": {
     "flip": "no",
-    "orn": "none",
-    "plane": "layered"
-   },
-   "services": {
     "orn": "line",
-    "align": "start",
     "plane": "flat"
    },
+   "services": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
    "highlights": {
-    "orn": "line",
+    "orn": "none",
     "align": "start"
    },
    "projects": {
-    "ratio": "wide",
+    "ratio": "auto",
     "orn": "none",
-    "align": "start",
     "plane": "flat"
    },
    "stats": {
     "orn": "none",
-    "align": "center",
+    "align": "start",
     "plane": "flat"
    },
    "process": {
@@ -412,64 +421,70 @@
    },
    "logos": {
     "flip": "no",
-    "orn": "line",
+    "orn": "none",
     "align": "start"
    },
    "cta": {
-    "orn": "line",
+    "orn": "grid",
     "align": "start"
    },
    "pageHero": {
     "flip": "no",
-    "orn": "line",
+    "orn": "none",
     "plane": "flat"
    },
    "footer": {
-    "orn": "line",
-    "align": "start"
+    "orn": "none",
+    "align": "center"
    },
    "motion": {
-    "reveal": "fade",
+    "reveal": "slide",
     "pace": "even"
    }
   },
   "layout": {
    "hero": {
-    "variant": "split",
+    "variant": "panorama",
     "params": {
      "flip": "no",
      "ratio": "wide",
      "orn": "line",
-     "plane": "flat"
+     "align": "start"
     }
    },
    "about": {
     "variant": "stack",
     "params": {
      "flip": "no",
-     "orn": "none",
-     "plane": "layered"
+     "orn": "line",
+     "plane": "flat"
     }
    },
    "services": {
     "variant": "cards",
     "params": {
-     "orn": "line",
+     "orn": "none",
      "align": "start",
-     "plane": "flat"
+     "plane": "layered"
     }
    },
    "highlights": null,
    "projects": {
-    "variant": "wall",
+    "variant": "rail",
     "params": {
-     "ratio": "wide",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "stats": {
+    "variant": "cards",
+    "params": {
      "orn": "none",
      "align": "start",
      "plane": "flat"
     }
    },
-   "stats": null,
    "process": null,
    "reviews": {
     "variant": "split",
@@ -482,9 +497,9 @@
    },
    "logos": null,
    "cta": {
-    "variant": "band",
+    "variant": "minimal",
     "params": {
-     "orn": "line",
+     "orn": "grid",
      "align": "start"
     }
    },
@@ -492,26 +507,26 @@
     "variant": "mosaic",
     "params": {
      "flip": "no",
-     "orn": "line",
+     "orn": "none",
      "plane": "flat"
     }
    },
    "footer": {
     "variant": "columns",
     "params": {
-     "orn": "line",
-     "align": "start"
+     "orn": "none",
+     "align": "center"
     }
    },
    "motion": {
-    "variant": "calm",
+    "variant": "editorial",
     "params": {
-     "reveal": "fade",
+     "reveal": "slide",
      "pace": "even"
     }
    }
   },
-  "note": "The design uses a light, airy base with sharp architectural lines and a refined italic serif to reflect the firm's commitment to 'unparalleled design' and meaningful dialogue, avoiding the clutter of the neon blue in favor of a sophisticated, premium presentation. (chosen by qwen/qwen3.8-27b; brand colours #0000ee, #116dff)"
+  "note": "The design uses a light, airy ground with sharp architectural rectangles and a deep blue accent to reflect the firm's established, professional, and dialogue-driven approach to interior design. (chosen by qwen/qwen3.8-27b; brand colours #0000ee, #116dff)"
  },
  "contrast": [
   {

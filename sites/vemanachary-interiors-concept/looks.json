@@ -1,5 +1,5 @@
 {
- "passed": false,
+ "passed": true,
  "limit": {
   "structure": 0.85,
   "colour": 0.9
@@ -9,41 +9,39 @@
   {
    "site": "bnb-associates-concept",
    "desktop": {
-    "structure": 0.887,
-    "colour": 0.906
+    "structure": 0.872,
+    "colour": 0.889
    },
    "phone": {
-    "structure": 0.746,
-    "colour": 0.709
+    "structure": 0.581,
+    "colour": 0.553
    },
-   "tooAlike": true
+   "tooAlike": false
   },
   {
    "site": "green-oak-interio-concept",
    "desktop": {
-    "structure": 0.602,
-    "colour": 0.822
+    "structure": 0.597,
+    "colour": 0.85
    },
    "phone": {
-    "structure": 0.88,
-    "colour": 0.672
+    "structure": 0.859,
+    "colour": 0.805
    },
    "tooAlike": false
   },
   {
    "site": "tanmaya-interiors-concept",
    "desktop": {
-    "structure": 0.603,
-    "colour": 0.797
+    "structure": 0.598,
+    "colour": 0.796
    },
    "phone": {
-    "structure": 0.583,
-    "colour": 0.6
+    "structure": 0.496,
+    "colour": 0.445
    },
    "tooAlike": false
   }
  ],
- "alike": [
-  "bnb-associates-concept"
- ]
+ "alike": []
 }

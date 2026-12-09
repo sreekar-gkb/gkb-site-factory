@@ -19,7 +19,7 @@
   "css": "https://fonts.googleapis.com/css2?family=Arimo:wght@400;600&display=swap",
   "weight": 600
  },
- "motion": "calm",
+ "motion": "editorial",
  "radius": "sharp",
  "home": "showcase",
  "pageImages": {
@@ -41,50 +41,49 @@
  "mode": "light",
  "rhythm": "ground-first",
  "shape": "rect",
- "cards": "outline",
+ "cards": "solid",
  "buttons": "square",
  "heads": "italic",
  "eyebrow": "none",
  "texture": "grain",
  "recipe": {
   "hero": "panorama",
-  "about": "stack",
+  "about": "badge",
   "services": "cards",
   "highlights": "statement",
-  "projects": "wall",
+  "projects": "rail",
   "stats": "band",
-  "process": "zigzag",
-  "reviews": "carousel",
+  "process": "steps",
+  "reviews": "split",
   "logos": "band",
-  "cta": "band",
+  "cta": "minimal",
   "pageHero": "mosaic",
   "footer": "columns"
  },
  "params": {
   "hero": {
    "flip": "no",
-   "ratio": "auto",
-   "orn": "none",
+   "ratio": "wide",
+   "orn": "line",
    "align": "start"
   },
   "about": {
    "flip": "no",
-   "orn": "none",
-   "plane": "layered"
+   "ratio": "wide",
+   "orn": "ring"
   },
   "services": {
-   "orn": "line",
+   "orn": "none",
    "align": "start",
-   "plane": "flat"
+   "plane": "layered"
   },
   "highlights": {
-   "orn": "line",
+   "orn": "none",
    "align": "start"
   },
   "projects": {
-   "ratio": "wide",
+   "ratio": "auto",
    "orn": "none",
-   "align": "start",
    "plane": "flat"
   },
   "stats": {
@@ -96,29 +95,31 @@
    "plane": "flat"
   },
   "reviews": {
+   "flip": "no",
+   "ratio": "wide",
    "orn": "none",
-   "plane": "layered"
+   "plane": "flat"
   },
   "logos": {
    "flip": "no",
-   "orn": "line",
+   "orn": "none",
    "align": "start"
   },
   "cta": {
-   "orn": "line",
+   "orn": "grid",
    "align": "start"
   },
   "pageHero": {
    "flip": "no",
-   "orn": "line",
+   "orn": "none",
    "plane": "flat"
   },
   "footer": {
-   "orn": "line",
-   "align": "start"
+   "orn": "none",
+   "align": "center"
   },
   "motion": {
-   "reveal": "fade",
+   "reveal": "slide",
    "pace": "even"
   }
  },
@@ -127,34 +128,33 @@
    "variant": "panorama",
    "params": {
     "flip": "no",
-    "ratio": "auto",
-    "orn": "none",
+    "ratio": "wide",
+    "orn": "line",
     "align": "start"
    }
   },
   "about": {
-   "variant": "stack",
+   "variant": "badge",
    "params": {
     "flip": "no",
-    "orn": "none",
-    "plane": "layered"
+    "ratio": "wide",
+    "orn": "ring"
    }
   },
   "services": {
    "variant": "cards",
    "params": {
-    "orn": "line",
+    "orn": "none",
     "align": "start",
-    "plane": "flat"
+    "plane": "layered"
    }
   },
   "highlights": null,
   "projects": {
-   "variant": "wall",
+   "variant": "rail",
    "params": {
-    "ratio": "wide",
+    "ratio": "auto",
     "orn": "none",
-    "align": "start",
     "plane": "flat"
    }
   },
@@ -166,17 +166,19 @@
   },
   "process": null,
   "reviews": {
-   "variant": "carousel",
+   "variant": "split",
    "params": {
+    "flip": "no",
+    "ratio": "wide",
     "orn": "none",
-    "plane": "layered"
+    "plane": "flat"
    }
   },
   "logos": null,
   "cta": {
-   "variant": "band",
+   "variant": "minimal",
    "params": {
-    "orn": "line",
+    "orn": "grid",
     "align": "start"
    }
   },
@@ -184,24 +186,24 @@
    "variant": "mosaic",
    "params": {
     "flip": "no",
-    "orn": "line",
+    "orn": "none",
     "plane": "flat"
    }
   },
   "footer": {
    "variant": "columns",
    "params": {
-    "orn": "line",
-    "align": "start"
+    "orn": "none",
+    "align": "center"
    }
   },
   "motion": {
-   "variant": "calm",
+   "variant": "editorial",
    "params": {
-    "reveal": "fade",
+    "reveal": "slide",
     "pace": "even"
    }
   }
  },
- "note": "The design uses a light, airy base with sharp architectural lines and a refined italic serif to reflect the firm's commitment to 'unparalleled design' and meaningful dialogue, avoiding the clutter of the neon blue in favor of a sophisticated, premium presentation. (chosen by qwen/qwen3.8-27b; brand colours #0000ee, #116dff)"
+ "note": "The design uses a light, airy ground with sharp architectural rectangles and a deep blue accent to reflect the firm's established, professional, and dialogue-driven approach to interior design. (chosen by qwen/qwen3.8-27b; brand colours #0000ee, #116dff)"
 }

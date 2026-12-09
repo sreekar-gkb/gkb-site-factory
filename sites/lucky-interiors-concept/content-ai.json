@@ -24,6 +24,26 @@
    "round": 1,
    "model": "openai/gpt-oss-120b",
    "problems": [],
+   "unused": 6,
+   "bigUnused": 3,
+   "dropped": []
+  },
+  {
+   "round": 2,
+   "model": "qwen/qwen3.8-27b",
+   "problems": [
+    "section highlights: no items: point to the right blocks, or leave the section out"
+   ],
+   "unused": 3,
+   "bigUnused": 0,
+   "dropped": [
+    "highlights: no items"
+   ]
+  },
+  {
+   "round": 3,
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "problems": [],
    "unused": 3,
    "bigUnused": 0,
    "dropped": []
@@ -31,7 +51,7 @@
  ],
  "result": {
   "dropped": [],
-  "photos": "62/73",
+  "photos": "65/73",
   "sections": [
    "hero",
    "intro",
@@ -39,23 +59,23 @@
    "featured",
    "stats",
    "testimonials",
+   "gallery",
    "contact"
   ],
   "unused": 3,
   "pages": [
    "/ (home)",
-   "/portfolio (page)",
-   "/gallery (page)",
-   "/livingroominteriors (page)",
-   "/kitcheninteriors (page)",
-   "/bedroominteriors (page)",
+   "/portfolio (gallery + more)",
+   "/gallery (gallery)",
+   "/livingroominteriors (gallery)",
+   "/kitcheninteriors (gallery)",
+   "/bedroominteriors (gallery)",
    "/brands (page)",
    "/blog (page)",
    "/post/amazing-ways-to-design-your-tv-unit-for-living-room (page)",
    "/tribondply (page)"
   ],
   "pageNotes": [
-   "pages: /gallery has headings only on their site",
    "pages: /brands has headings only on their site",
    "contact: their site has no page for it, so it is shown on the home page",
    "menu: /post/amazing-ways-to-design-your-tv-unit-for-living-room is a post: reached from their blog, not the menu"

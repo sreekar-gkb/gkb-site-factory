@@ -71,17 +71,17 @@
   "note": "reset 2026-12-08: failures were pipeline bugs (content map, menu, photos, gallery refs), fixed"
  },
  "042-lucky-interiors": {
-  "failed": 1,
-  "passed": 0,
-  "last": "2026-12-09",
-  "lastOutcome": "verification failed",
-  "note": "reset 2026-12-08: failures were pipeline bugs (content map, menu, photos, gallery refs), fixed"
- },
- "182-vemanachary-interiors": {
-  "failed": 1,
+  "failed": 2,
   "passed": 0,
   "last": "2026-12-09",
   "lastOutcome": "still looks like bnb-associates-concept",
+  "note": "reset 2026-12-08: failures were pipeline bugs (content map, menu, photos, gallery refs), fixed"
+ },
+ "182-vemanachary-interiors": {
+  "failed": 2,
+  "passed": 0,
+  "last": "2026-12-09",
+  "lastOutcome": "design review says hold: Worse than their site: home-desktop (second model: home-desktop). Both reviewers flagged: home-desktop.",
   "note": "reset 2026-12-08: failures were pipeline bugs (content map, menu, photos, gallery refs), fixed"
  },
  "181-tejas-interiors-pvt-ltd": {

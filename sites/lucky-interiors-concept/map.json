@@ -1,4 +1,5 @@
 {
+ "decorative": [],
  "business": {
   "phones": [
    "9989010288",
@@ -35,8 +36,7 @@
   "items": [
    [
     "2013",
-    "/",
-    20
+    "Founded"
    ]
   ]
  },
@@ -52,7 +52,7 @@
     20
    ]
   ],
-  "image": "m002",
+  "image": "m007",
   "link": "Read more"
  },
  "services": {
@@ -69,7 +69,8 @@
     "text": [
      "/",
      27
-    ]
+    ],
+    "image": "m011"
    },
    {
     "title": [
@@ -79,7 +80,8 @@
     "text": [
      "/",
      30
-    ]
+    ],
+    "image": "m012"
    },
    {
     "title": [
@@ -89,14 +91,15 @@
     "text": [
      "/",
      33
-    ]
+    ],
+    "image": "m013"
    }
   ]
  },
  "featured": {
   "heading": [
    "/",
-   4
+   3
   ],
   "images": [
    "m017",
@@ -104,7 +107,9 @@
    "m019",
    "m020",
    "m021",
-   "m022"
+   "m022",
+   "m023",
+   "m024"
   ]
  },
  "testimonials": {
@@ -130,6 +135,70 @@
    ]
   ]
  },
+ "gallery": {
+  "groups": [
+   {
+    "title": [
+     "/",
+     7
+    ],
+    "images": [
+     [
+      "/kitcheninteriors",
+      0
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/",
+     10
+    ],
+    "images": [
+     [
+      "/bedroominteriors",
+      0
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/",
+     13
+    ],
+    "images": [
+     [
+      "/livingroominteriors",
+      0
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/portfolio",
+     4
+    ],
+    "images": [
+     [
+      "/portfolio",
+      6
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/portfolio",
+     7
+    ],
+    "images": [
+     [
+      "/portfolio",
+      9
+     ]
+    ]
+   }
+  ]
+ },
  "contact": {
   "heading": [
    "/",
@@ -141,9 +210,15 @@
   ]
  },
  "labels": {
-  "about": "About Us",
+  "about": "About",
   "services": "Services",
-  "contact": "Contact Us"
+  "contact": "Contact",
+  "gallery": "Portfolio",
+  "team": "Team",
+  "news": "News",
+  "process": "Process",
+  "clients": "Clients",
+  "galleryMore": "View more"
  },
  "footer": {
   "about": [
@@ -164,6 +239,5 @@
     31
    ]
   ]
- },
- "decorative": []
+ }
 }

@@ -1,5 +1,5 @@
 {
- "started": "2026-12-09T02:31:05.280Z",
+ "started": "2026-12-09T04:31:19.848Z",
  "steps": [
   {
    "name": "Pick the next business",
@@ -10,25 +10,25 @@
   {
    "name": "Harvest their website (slow, polite)",
    "ok": true,
-   "seconds": 205,
+   "seconds": 203,
    "exit": 0
   },
   {
    "name": "Screenshot their current site",
    "ok": true,
-   "seconds": 1225,
+   "seconds": 1277,
    "exit": 0
   },
   {
    "name": "AI content map",
    "ok": true,
-   "seconds": 104,
+   "seconds": 121,
    "exit": 0
   },
   {
    "name": "AI design spec",
    "ok": true,
-   "seconds": 5,
+   "seconds": 9,
    "exit": 0
   },
   {
@@ -40,7 +40,7 @@
   {
    "name": "Verify (16 checks)",
    "ok": false,
-   "seconds": 203,
+   "seconds": 259,
    "exit": 1
   },
   {
@@ -52,65 +52,121 @@
   {
    "name": "Build the site (fix 1 (16 checks))",
    "ok": true,
-   "seconds": 11,
+   "seconds": 12,
    "exit": 0
   },
   {
    "name": "Verify after fix 1 (16 checks)",
+   "ok": true,
+   "seconds": 262,
+   "exit": 0
+  },
+  {
+   "name": "Looks different from earlier sites",
    "ok": false,
-   "seconds": 205,
+   "seconds": 0,
    "exit": 1
   },
   {
-   "name": "Automatic fix 2 (16 checks)",
+   "name": "AI design spec, moved away from look-alikes (1)",
    "ok": true,
    "seconds": 0,
    "exit": 0
   },
   {
-   "name": "Build the site (fix 2 (16 checks))",
+   "name": "Build the site again (1)",
    "ok": true,
    "seconds": 12,
    "exit": 0
   },
   {
-   "name": "Verify after fix 2 (16 checks)",
+   "name": "Verify (look-alike 1)",
    "ok": false,
-   "seconds": 212,
+   "seconds": 273,
    "exit": 1
   },
   {
-   "name": "Automatic fix 3 (16 checks)",
+   "name": "Automatic fix 1 (look-alike 1)",
    "ok": true,
    "seconds": 0,
    "exit": 0
   },
   {
-   "name": "Build the site (fix 3 (16 checks))",
+   "name": "Build the site (fix 1 (look-alike 1))",
    "ok": true,
    "seconds": 12,
    "exit": 0
   },
   {
-   "name": "Verify after fix 3 (16 checks)",
+   "name": "Verify after fix 1 (look-alike 1)",
+   "ok": true,
+   "seconds": 271,
+   "exit": 0
+  },
+  {
+   "name": "Looks different from earlier sites (try 2)",
    "ok": false,
-   "seconds": 212,
+   "seconds": 0,
    "exit": 1
   },
   {
-   "name": "Side-by-side comparison",
+   "name": "AI design spec, moved away from look-alikes (2)",
    "ok": true,
-   "seconds": 29,
+   "seconds": 0,
    "exit": 0
+  },
+  {
+   "name": "Build the site again (2)",
+   "ok": true,
+   "seconds": 12,
+   "exit": 0
+  },
+  {
+   "name": "Verify (look-alike 2)",
+   "ok": false,
+   "seconds": 257,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 1 (look-alike 2)",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 1 (look-alike 2))",
+   "ok": true,
+   "seconds": 12,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 1 (look-alike 2)",
+   "ok": true,
+   "seconds": 259,
+   "exit": 0
+  },
+  {
+   "name": "Looks different from earlier sites (try 3)",
+   "ok": false,
+   "seconds": 0,
+   "exit": 1
   }
  ],
+ "resumedFrom": "spec",
  "attempts": [
+  {
+   "name": "Vemanachary Interiors",
+   "website": "https://vemanacharyinteriors.in/",
+   "outcome": "failed",
+   "why": "design review says hold: Worse than their site: home-desktop (second model: home-desktop). Both reviewers flagged: home-desktop.",
+   "minutes": 8
+  },
   {
    "name": "Lucky interiors",
    "website": "https://www.luckyinteriorshyd.com/",
    "outcome": "failed",
-   "why": "verification failed",
-   "minutes": 41
+   "why": "still looks like bnb-associates-concept",
+   "minutes": 63
   }
  ],
  "target": {
@@ -128,6 +184,6 @@
   }
  },
  "outcome": "failed",
- "why": "verification failed",
- "finished": "2026-12-09T03:12:03.340Z"
+ "why": "still looks like bnb-associates-concept",
+ "finished": "2026-12-09T05:33:51.182Z"
 }

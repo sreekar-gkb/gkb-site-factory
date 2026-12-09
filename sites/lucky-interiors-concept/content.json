@@ -42,7 +42,7 @@
   "paragraphs": [
    "Lucky Home Interiors was created in 2013. Since then, we have grown into a family of creative and innovative interior designers who are committed to excellence and unparalleled design. We believe creative designs are the result of meaningful dialogue and trust between the interior designer and client. In every project, we strive to fully understand our clients’ needs and apply their feedback and ideas into our designs. We do, however, use our expertise to ensure that the end result is professional and satisfactory to the client . Contact us today to see how we can get you started."
   ],
-  "image": "m002",
+  "image": "m007",
   "link": "Read more"
  },
  "services": {
@@ -50,34 +50,39 @@
   "items": [
    {
     "title": "Spatial Planning",
-    "text": "Our Spatial Planning services suit each client’s specific needs, requirements and taste. Our interior designers do everything to reflect our client’s desires and translate those into a design that hits all the right notes. Contact us today to see what we are able to do to transform your space."
+    "text": "Our Spatial Planning services suit each client’s specific needs, requirements and taste. Our interior designers do everything to reflect our client’s desires and translate those into a design that hits all the right notes. Contact us today to see what we are able to do to transform your space.",
+    "image": "m011"
    },
    {
     "title": "Pre-Designing Consultation",
-    "text": "Sometimes the little things make all the difference. With our Pre-Designing Consultation services, we’ll be able to visit your space and illustrate the project. Whatever your interior design needs may be, our team of experts and designers are here to make sure you feel at home in the space you live or work in. Contact us today and get started."
+    "text": "Sometimes the little things make all the difference. With our Pre-Designing Consultation services, we’ll be able to visit your space and illustrate the project. Whatever your interior design needs may be, our team of experts and designers are here to make sure you feel at home in the space you live or work in. Contact us today and get started.",
+    "image": "m012"
    },
    {
     "title": "Lighting Design Consultation",
-    "text": "From furnishings and material selection to interior architectural planning, we imbue each space with the owner’s unique style and personality. Brighten up your space with our decorative and functional Lighting Design Consultation that meet the needs of each area. Get in touch with us today to start benefiting from our outstanding services."
+    "text": "From furnishings and material selection to interior architectural planning, we imbue each space with the owner’s unique style and personality. Brighten up your space with our decorative and functional Lighting Design Consultation that meet the needs of each area. Get in touch with us today to start benefiting from our outstanding services.",
+    "image": "m013"
    }
   ]
  },
  "featured": {
-  "heading": "Our Projects",
+  "heading": "Portfolio",
   "images": [
    "m017",
    "m018",
    "m019",
    "m020",
    "m021",
-   "m022"
+   "m022",
+   "m023",
+   "m024"
   ]
  },
  "stats": {
   "items": [
    {
     "value": "2013",
-    "label": "/"
+    "label": "Founded"
    }
   ]
  },
@@ -92,14 +97,97 @@
    }
   ]
  },
+ "gallery": {
+  "groups": [
+   {
+    "title": "Kitchen",
+    "images": [
+     "m055",
+     "m056",
+     "m057",
+     "m058",
+     "m059",
+     "m060",
+     "m061",
+     "m062",
+     "m063",
+     "m064"
+    ]
+   },
+   {
+    "title": "Bedroom",
+    "images": [
+     "m065",
+     "m066",
+     "m067",
+     "m068",
+     "m069",
+     "m070",
+     "m071",
+     "m072"
+    ]
+   },
+   {
+    "title": "Living room",
+    "images": [
+     "m044",
+     "m045",
+     "m046",
+     "m047",
+     "m048",
+     "m049",
+     "m050",
+     "m051",
+     "m014",
+     "m052",
+     "m053",
+     "m054"
+    ]
+   },
+   {
+    "title": "Aparna Silver Oaks Project",
+    "images": [
+     "m017",
+     "m018",
+     "m019",
+     "m020",
+     "m021",
+     "m022",
+     "m023",
+     "m024",
+     "m025",
+     "m026",
+     "m027",
+     "m028",
+     "m029"
+    ]
+   },
+   {
+    "title": "Western Exotica Project",
+    "images": [
+     "m030",
+     "m031",
+     "m032",
+     "m033",
+     "m034"
+    ]
+   }
+  ]
+ },
  "contact": {
   "heading": "Contact us",
   "intro": ""
  },
  "labels": {
-  "about": "About Us",
+  "about": "About",
   "services": "Services",
-  "contact": "Contact Us"
+  "contact": "Contact",
+  "gallery": "Portfolio",
+  "team": "Team",
+  "news": "News",
+  "process": "Process",
+  "clients": "Clients",
+  "galleryMore": "View more"
  },
  "footer": {
   "about": "Lucky Home Interiors was created in 2013. Since then, we have grown into a family of creative and innovative interior designers who are committed to excellence and unparalleled design. We believe creative designs are the result of meaningful dialogue and trust between the interior designer and client. In every project, we strive to fully understand our clients’ needs and apply their feedback and ideas into our designs. We do, however, use our expertise to ensure that the end result is professional and satisfactory to the client . Contact us today to see how we can get you started.",
@@ -118,298 +206,319 @@
    "alt": "Interior by Lucky interiors, photo 1"
   },
   {
-   "id": "m002",
-   "src": "/media/m002.webp",
-   "w": 307,
-   "h": 615,
+   "id": "m007",
+   "src": "/media/m007.webp",
+   "w": 803,
+   "h": 602,
    "alt": "Interior by Lucky interiors, photo 2"
+  },
+  {
+   "id": "m011",
+   "src": "/media/m011.webp",
+   "w": 300,
+   "h": 418,
+   "alt": "Interior by Lucky interiors, photo 3"
+  },
+  {
+   "id": "m012",
+   "src": "/media/m012.webp",
+   "w": 300,
+   "h": 418,
+   "alt": "Interior by Lucky interiors, photo 4"
+  },
+  {
+   "id": "m013",
+   "src": "/media/m013.webp",
+   "w": 300,
+   "h": 418,
+   "alt": "Interior by Lucky interiors, photo 5"
   },
   {
    "id": "m014",
    "src": "/media/m014.webp",
    "w": 774,
    "h": 515,
-   "alt": "Aparna Silver Oaks Project by Lucky interiors, photo 1"
+   "alt": "Living room by Lucky interiors, photo 9"
   },
   {
    "id": "m015",
    "src": "/media/m015.webp",
    "w": 371,
    "h": 360,
-   "alt": "Aparna Silver Oaks Project by Lucky interiors, photo 2"
+   "alt": "Complete Home Interiors by Lucky interiors, photo 1"
   },
   {
    "id": "m016",
    "src": "/media/m016.webp",
    "w": 909,
    "h": 438,
-   "alt": "Aparna Silver Oaks Project by Lucky interiors, photo 3"
+   "alt": "Complete Home Interiors by Lucky interiors, photo 2"
   },
   {
    "id": "m017",
    "src": "/media/m017.webp",
    "w": 925,
    "h": 541,
-   "alt": "Western Exotica Project by Lucky interiors, photo 1"
+   "alt": "Aparna Silver Oaks Project by Lucky interiors, photo 1"
   },
   {
    "id": "m018",
    "src": "/media/m018.webp",
    "w": 925,
    "h": 541,
-   "alt": "Western Exotica Project by Lucky interiors, photo 2"
+   "alt": "Aparna Silver Oaks Project by Lucky interiors, photo 2"
   },
   {
    "id": "m019",
    "src": "/media/m019.webp",
    "w": 925,
    "h": 541,
-   "alt": "Western Exotica Project by Lucky interiors, photo 3"
+   "alt": "Aparna Silver Oaks Project by Lucky interiors, photo 3"
   },
   {
    "id": "m020",
    "src": "/media/m020.webp",
    "w": 925,
    "h": 541,
-   "alt": "Western Exotica Project by Lucky interiors, photo 4"
+   "alt": "Aparna Silver Oaks Project by Lucky interiors, photo 4"
   },
   {
    "id": "m021",
    "src": "/media/m021.webp",
    "w": 925,
    "h": 541,
-   "alt": "Western Exotica Project by Lucky interiors, photo 5"
+   "alt": "Aparna Silver Oaks Project by Lucky interiors, photo 5"
   },
   {
    "id": "m022",
    "src": "/media/m022.webp",
    "w": 925,
    "h": 541,
-   "alt": "Western Exotica Project by Lucky interiors, photo 6"
+   "alt": "Aparna Silver Oaks Project by Lucky interiors, photo 6"
   },
   {
    "id": "m023",
    "src": "/media/m023.webp",
    "w": 925,
    "h": 541,
-   "alt": "Western Exotica Project by Lucky interiors, photo 7"
+   "alt": "Aparna Silver Oaks Project by Lucky interiors, photo 7"
   },
   {
    "id": "m024",
    "src": "/media/m024.webp",
    "w": 925,
    "h": 541,
-   "alt": "Western Exotica Project by Lucky interiors, photo 8"
+   "alt": "Aparna Silver Oaks Project by Lucky interiors, photo 8"
   },
   {
    "id": "m025",
    "src": "/media/m025.webp",
    "w": 925,
    "h": 541,
-   "alt": "Western Exotica Project by Lucky interiors, photo 9"
+   "alt": "Aparna Silver Oaks Project by Lucky interiors, photo 9"
   },
   {
    "id": "m026",
    "src": "/media/m026.webp",
    "w": 925,
    "h": 541,
-   "alt": "Western Exotica Project by Lucky interiors, photo 10"
+   "alt": "Aparna Silver Oaks Project by Lucky interiors, photo 10"
   },
   {
    "id": "m027",
    "src": "/media/m027.webp",
    "w": 925,
    "h": 541,
-   "alt": "Western Exotica Project by Lucky interiors, photo 11"
+   "alt": "Aparna Silver Oaks Project by Lucky interiors, photo 11"
   },
   {
    "id": "m028",
    "src": "/media/m028.webp",
    "w": 925,
    "h": 541,
-   "alt": "Western Exotica Project by Lucky interiors, photo 12"
+   "alt": "Aparna Silver Oaks Project by Lucky interiors, photo 12"
   },
   {
    "id": "m029",
    "src": "/media/m029.webp",
    "w": 925,
    "h": 541,
-   "alt": "Western Exotica Project by Lucky interiors, photo 13"
+   "alt": "Aparna Silver Oaks Project by Lucky interiors, photo 13"
   },
   {
    "id": "m030",
    "src": "/media/m030.webp",
    "w": 855,
    "h": 520,
-   "alt": "Western Exotica Project by Lucky interiors, photo 14"
+   "alt": "Western Exotica Project by Lucky interiors, photo 1"
   },
   {
    "id": "m031",
    "src": "/media/m031.webp",
    "w": 855,
    "h": 520,
-   "alt": "Western Exotica Project by Lucky interiors, photo 15"
+   "alt": "Western Exotica Project by Lucky interiors, photo 2"
   },
   {
    "id": "m032",
    "src": "/media/m032.webp",
    "w": 855,
    "h": 520,
-   "alt": "Western Exotica Project by Lucky interiors, photo 16"
+   "alt": "Western Exotica Project by Lucky interiors, photo 3"
   },
   {
    "id": "m033",
    "src": "/media/m033.webp",
    "w": 855,
    "h": 520,
-   "alt": "Western Exotica Project by Lucky interiors, photo 17"
+   "alt": "Western Exotica Project by Lucky interiors, photo 4"
   },
   {
    "id": "m034",
    "src": "/media/m034.webp",
    "w": 855,
    "h": 520,
-   "alt": "Western Exotica Project by Lucky interiors, photo 18"
+   "alt": "Western Exotica Project by Lucky interiors, photo 5"
   },
   {
    "id": "m035",
    "src": "/media/m035.webp",
    "w": 909,
    "h": 438,
-   "alt": "Western Exotica Project by Lucky interiors, photo 19"
+   "alt": "Complete Home Interiors by Lucky interiors, photo 3"
   },
   {
    "id": "m036",
    "src": "/media/m036.webp",
    "w": 909,
    "h": 438,
-   "alt": "Western Exotica Project by Lucky interiors, photo 20"
+   "alt": "Complete Home Interiors by Lucky interiors, photo 4"
   },
   {
    "id": "m037",
    "src": "/media/m037.webp",
    "w": 909,
    "h": 438,
-   "alt": "Western Exotica Project by Lucky interiors, photo 21"
+   "alt": "Complete Home Interiors by Lucky interiors, photo 5"
   },
   {
    "id": "m038",
    "src": "/media/m038.webp",
    "w": 909,
    "h": 438,
-   "alt": "Western Exotica Project by Lucky interiors, photo 22"
+   "alt": "Complete Home Interiors by Lucky interiors, photo 6"
   },
   {
    "id": "m039",
    "src": "/media/m039.webp",
    "w": 909,
    "h": 438,
-   "alt": "Western Exotica Project by Lucky interiors, photo 23"
+   "alt": "Complete Home Interiors by Lucky interiors, photo 7"
   },
   {
    "id": "m040",
    "src": "/media/m040.webp",
    "w": 909,
    "h": 438,
-   "alt": "Western Exotica Project by Lucky interiors, photo 25"
+   "alt": "Complete Home Interiors by Lucky interiors, photo 8"
   },
   {
    "id": "m041",
    "src": "/media/m041.webp",
    "w": 909,
    "h": 438,
-   "alt": "Western Exotica Project by Lucky interiors, photo 26"
+   "alt": "Complete Home Interiors by Lucky interiors, photo 9"
   },
   {
    "id": "m042",
    "src": "/media/m042.webp",
    "w": 909,
    "h": 438,
-   "alt": "Western Exotica Project by Lucky interiors, photo 27"
+   "alt": "Complete Home Interiors by Lucky interiors, photo 10"
   },
   {
    "id": "m043",
    "src": "/media/m043.webp",
    "w": 909,
    "h": 438,
-   "alt": "Western Exotica Project by Lucky interiors, photo 28"
+   "alt": "Complete Home Interiors by Lucky interiors, photo 11"
   },
   {
    "id": "m044",
    "src": "/media/m044.webp",
    "w": 451,
    "h": 516,
-   "alt": "Livingroom by Lucky interiors, photo 1"
+   "alt": "Living room by Lucky interiors, photo 1"
   },
   {
    "id": "m045",
    "src": "/media/m045.webp",
    "w": 750,
    "h": 516,
-   "alt": "Livingroom by Lucky interiors, photo 2"
+   "alt": "Living room by Lucky interiors, photo 2"
   },
   {
    "id": "m046",
    "src": "/media/m046.webp",
    "w": 688,
    "h": 516,
-   "alt": "Livingroom by Lucky interiors, photo 3"
+   "alt": "Living room by Lucky interiors, photo 3"
   },
   {
    "id": "m047",
    "src": "/media/m047.webp",
    "w": 688,
    "h": 516,
-   "alt": "Livingroom by Lucky interiors, photo 4"
+   "alt": "Living room by Lucky interiors, photo 4"
   },
   {
    "id": "m048",
    "src": "/media/m048.webp",
    "w": 917,
    "h": 515,
-   "alt": "Livingroom by Lucky interiors, photo 5"
+   "alt": "Living room by Lucky interiors, photo 5"
   },
   {
    "id": "m049",
    "src": "/media/m049.webp",
    "w": 916,
    "h": 515,
-   "alt": "Livingroom by Lucky interiors, photo 6"
+   "alt": "Living room by Lucky interiors, photo 6"
   },
   {
    "id": "m050",
    "src": "/media/m050.webp",
    "w": 343,
    "h": 516,
-   "alt": "Livingroom by Lucky interiors, photo 7"
+   "alt": "Living room by Lucky interiors, photo 7"
   },
   {
    "id": "m051",
    "src": "/media/m051.webp",
    "w": 387,
    "h": 516,
-   "alt": "Livingroom by Lucky interiors, photo 8"
+   "alt": "Living room by Lucky interiors, photo 8"
   },
   {
    "id": "m052",
    "src": "/media/m052.webp",
    "w": 774,
    "h": 515,
-   "alt": "Livingroom by Lucky interiors, photo 10"
+   "alt": "Living room by Lucky interiors, photo 10"
   },
   {
    "id": "m053",
    "src": "/media/m053.webp",
    "w": 774,
    "h": 515,
-   "alt": "Livingroom by Lucky interiors, photo 11"
+   "alt": "Living room by Lucky interiors, photo 11"
   },
   {
    "id": "m054",
    "src": "/media/m054.webp",
    "w": 774,
    "h": 515,
-   "alt": "Livingroom by Lucky interiors, photo 12"
+   "alt": "Living room by Lucky interiors, photo 12"
   },
   {
    "id": "m055",
@@ -556,36 +665,36 @@
    "path": "/portfolio",
    "from": "/portfolio",
    "label": "Portfolio",
-   "kind": "page",
-   "ref": "portfolio"
+   "kind": "gallery",
+   "ref": "3,4",
+   "more": "portfolio-more"
   },
   {
    "path": "/gallery",
    "from": "/gallery",
    "label": "Gallery",
-   "kind": "page",
-   "ref": "gallery"
+   "kind": "gallery"
   },
   {
    "path": "/livingroominteriors",
    "from": "/livingroominteriors",
    "label": "Livingroom",
-   "kind": "page",
-   "ref": "livingroominteriors"
+   "kind": "gallery",
+   "ref": "2"
   },
   {
    "path": "/kitcheninteriors",
    "from": "/kitcheninteriors",
    "label": "Kitchen",
-   "kind": "page",
-   "ref": "kitcheninteriors"
+   "kind": "gallery",
+   "ref": "0"
   },
   {
    "path": "/bedroominteriors",
    "from": "/bedroominteriors",
    "label": "Bedroom",
-   "kind": "page",
-   "ref": "bedroominteriors"
+   "kind": "gallery",
+   "ref": "1"
   },
   {
    "path": "/brands",
@@ -668,155 +777,31 @@
  ],
  "extraPages": [
   {
-   "id": "portfolio",
+   "id": "portfolio-more",
    "title": "Portfolio",
    "intro": [],
    "sections": [
     {
      "heading": "Complete Home Interiors",
      "paragraphs": [
-      "Lucky Interiors is one among the Best Interior Designing Companies in Kukatpally Hyderabad. We offer complete home interior services which majorly include Living room interiors , Kitchen Interiors , Bedroom Interiors , and also design other areas of the home, we specialize in designing customized doors,wardrobes,partitions,pooja mandirs, and designing your balcony or lawn space beautifully. Ceiling adds a lot of depth and intensity to the the interior of your home, we provide enormous amazing ceiling designs as per the requirement to the home."
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "Aparna Silver Oaks Project",
-     "paragraphs": [
-      "Lucky Interiors has designed multiple projects in Aparna Silver Oaks in which one of our project is of Mr Princy Samuel , the end product has been very well appreciated by our client and his family , thank you for making us allow to design your dream home."
-     ],
-     "list": [],
-     "images": [
-      "m014",
-      "m015",
-      "m016"
-     ]
-    },
-    {
-     "heading": "Western Exotica Project",
-     "paragraphs": [
+      "Lucky Interiors is one among the Best Interior Designing Companies in Kukatpally Hyderabad. We offer complete home interior services which majorly include Living room interiors , Kitchen Interiors , Bedroom Interiors , and also design other areas of the home, we specialize in designing customized doors,wardrobes,partitions,pooja mandirs, and designing your balcony or lawn space beautifully. Ceiling adds a lot of depth and intensity to the the interior of your home, we provide enormous amazing ceiling designs as per the requirement to the home.",
+      "Lucky Interiors has designed multiple projects in Aparna Silver Oaks in which one of our project is of Mr Princy Samuel , the end product has been very well appreciated by our client and his family , thank you for making us allow to design your dream home.",
       "Lucky Interiors has designed this projects in Western Exotica, Kondapur . The main Agenda for this project was to keep the interiors classy, the color palette chosen was brown and its contrast colors , we received a good feedback from our customers :) .",
       "Lucky Interiors has designed multiple projects in Aparna Silver Oaks in which one of our project is of Mr Venkata Ramana , the end product has been very well appreciated by our client and his family , thank you for making us allow to design your dream home."
      ],
      "list": [],
      "images": [
-      "m017",
-      "m018",
-      "m019",
-      "m020",
-      "m021",
-      "m022",
-      "m023",
-      "m024",
-      "m025",
-      "m026",
-      "m027",
-      "m028",
-      "m029",
-      "m030",
-      "m031",
-      "m032",
-      "m033",
-      "m034",
+      "m015",
+      "m016",
       "m035",
       "m036",
       "m037",
       "m038",
       "m039",
-      "m016",
       "m040",
       "m041",
       "m042",
       "m043"
-     ]
-    }
-   ],
-   "faq": []
-  },
-  {
-   "id": "gallery",
-   "title": "Gallery",
-   "intro": [],
-   "sections": [
-    {
-     "heading": "Designing Ideas For Your House",
-     "paragraphs": [],
-     "list": [],
-     "images": []
-    }
-   ],
-   "faq": []
-  },
-  {
-   "id": "livingroominteriors",
-   "title": "Livingroom",
-   "intro": [],
-   "sections": [
-    {
-     "heading": "",
-     "paragraphs": [],
-     "list": [],
-     "images": [
-      "m044",
-      "m045",
-      "m046",
-      "m047",
-      "m048",
-      "m049",
-      "m050",
-      "m051",
-      "m014",
-      "m052",
-      "m053",
-      "m054"
-     ]
-    }
-   ],
-   "faq": []
-  },
-  {
-   "id": "kitcheninteriors",
-   "title": "Kitchen",
-   "intro": [],
-   "sections": [
-    {
-     "heading": "",
-     "paragraphs": [],
-     "list": [],
-     "images": [
-      "m055",
-      "m056",
-      "m057",
-      "m058",
-      "m059",
-      "m060",
-      "m061",
-      "m062",
-      "m063",
-      "m064"
-     ]
-    }
-   ],
-   "faq": []
-  },
-  {
-   "id": "bedroominteriors",
-   "title": "Bedroom",
-   "intro": [],
-   "sections": [
-    {
-     "heading": "",
-     "paragraphs": [],
-     "list": [],
-     "images": [
-      "m065",
-      "m066",
-      "m067",
-      "m068",
-      "m069",
-      "m070",
-      "m071",
-      "m072"
      ]
     }
    ],
