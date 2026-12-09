@@ -1,23 +1,23 @@
 {
  "passed": false,
- "at": "2026-12-09T12:05:26.877Z",
+ "at": "2026-12-09T12:30:34.549Z",
  "lighthouse": {
-  "perf": 93,
+  "perf": 92,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 2.9,
+  "lcp_s": 3.1,
   "cls": 0,
-  "tbt_ms": 23,
-  "weight_kb": 493,
+  "tbt_ms": 17,
+  "weight_kb": 908,
   "runs": [
-   93,
-   93,
-   93
+   92,
+   92,
+   92
   ]
  },
  "results": [
   {
-   "check": "all 5 pages load",
+   "check": "all 7 pages load",
    "pass": true,
    "details": ""
   },
@@ -27,19 +27,19 @@
    "details": ""
   },
   {
-   "check": "all 14 photos appear and load",
+   "check": "all 21 photos appear and load",
    "pass": true,
    "details": "missing 0 ; broken 0 "
   },
   {
-   "check": "all 157 text blocks and contact facts present",
+   "check": "all 275 text blocks and contact facts present",
    "pass": true,
    "details": ""
   },
   {
-   "check": "every page of their site has a page here (5 pages)",
+   "check": "every page of their site has a page here (7 pages)",
    "pass": true,
-   "details": "/, /start-project, /portfolio, /services, /blog"
+   "details": "/, /start-project, /portfolio, /services, /blog, /page-5, /blog-2"
   },
   {
    "check": "no broken internal links",
@@ -63,8 +63,8 @@
   },
   {
    "check": "accessibility: no serious/critical axe issues",
-   "pass": true,
-   "details": ""
+   "pass": false,
+   "details": "/ color-contrast (1): p[data-astro-cid-oinse2cb=\"\"]; /services color-contrast (1): .p-text > p; /blog color-contrast (1): .p-text > p"
   },
   {
    "check": "demo chat assistant opens and answers from site facts",
@@ -84,12 +84,12 @@
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 1.27 s, 414 KB loaded before scrolling (157 KB JS)"
+   "details": "LCP 1.00 s, 833 KB loaded before scrolling (158 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
    "pass": true,
-   "details": "1105 chars"
+   "details": "1129 chars"
   },
   {
    "check": "every photo, frame and section has its content (phone and desktop, every page)",
@@ -98,8 +98,8 @@
   },
   {
    "check": "photos shown well: not stretched, not cropped away, not repeated, no overlapping sections",
-   "pass": false,
-   "details": "phone /: cropped too hard: about: m004.webp (358x199 in a 358x448 frame), projects: m001.webp (186x103 in a 186x233 frame) | desktop /: cropped too hard: about: m004.webp (511x285 in a 511x639 frame), projects: m001.webp (471x263 in a 472x590 frame)"
+   "pass": true,
+   "details": ""
   },
   {
    "check": "contact map pins the business (phone and desktop)",
@@ -129,7 +129,7 @@
   {
    "check": "every page on a phone: no layout shift, right-sized photos, light first load",
    "pass": true,
-   "details": "heaviest: /start-project 782 KB"
+   "details": "heaviest: / 903 KB"
   },
   {
    "check": "no console or network errors",
@@ -139,12 +139,12 @@
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "334 frames, 95th percentile 16.8 ms, 0 over 50 ms"
+   "details": "371 frames, 95th percentile 16.7 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":93,\"a11y\":100,\"bp\":100,\"lcp_s\":2.9,\"cls\":0,\"tbt_ms\":23,\"weight_kb\":493,\"runs\":[93,93,93]}"
+   "details": "{\"perf\":92,\"a11y\":100,\"bp\":100,\"lcp_s\":3.1,\"cls\":0,\"tbt_ms\":17,\"weight_kb\":908,\"runs\":[92,92,92]}"
   }
  ]
 }

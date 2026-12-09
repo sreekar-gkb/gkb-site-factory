@@ -30,70 +30,44 @@
  "hero": {
   "heading": "Luxury Defined by Detail",
   "sub": "Every material, every light, every surface — curated for a life of refined elegance.",
-  "image": "m001",
+  "image": "m008",
   "ctas": [
    "Call Now",
-   "Start Project"
+   "Discover our approach"
   ]
  },
  "intro": {
   "eyebrow": "About",
-  "heading": "About Sakae Studio",
+  "heading": "Designed to be felt, not just seen.",
   "paragraphs": [
-   "Sakae Studio Private Limited is a premier architectural and engineering consultancy delivering bespoke solutions for high-end residential, commercial, and urban design projects. We specialize in luxury architecture blended with precise execution.",
-   "As a subsidiary of Technocrats with 34+ years of industry leadership, we inherit deep expertise in civil engineering and project execution. Led by Ar. Sameed Ahmed Khan, our team combines creative vision with technical prowess."
+   "Light, material and proportion come together to make every space feel unmistakably yours—from the first sketch to the final detail.",
+   "Sakae Studio Private Limited is a premier architectural and engineering consultancy delivering bespoke solutions for high-end residential, commercial, and urban design projects. We specialize in luxury architecture blended with precise execution."
   ],
-  "image": "m004",
+  "image": "m015",
   "link": "Read more"
  },
  "services": {
-  "heading": "10 / Our expertise",
+  "heading": "Our Services",
   "items": [
    {
     "title": "Architectural Design & Execution",
-    "text": ""
-   },
-   {
-    "title": "Interior Design & Turnkey Solutions",
-    "text": ""
-   },
-   {
-    "title": "Visualisation & Technology Integration",
-    "text": "",
-    "image": "m004"
-   },
-   {
-    "title": "Renovation & Outdoor Design",
-    "text": ""
-   },
-   {
-    "title": "Hospitality Design",
-    "text": "",
-    "image": "m020"
-   },
-   {
-    "title": "Retail Design",
-    "text": "",
-    "image": "m021"
-   },
-   {
-    "title": "Healthcare Facility Design",
-    "text": "",
-    "image": "m022"
-   },
-   {
-    "title": "Educational Facility Design",
-    "text": "",
-    "image": "m023"
-   },
-   {
-    "title": "Commercial Space Planning",
-    "text": "",
+    "text": "End-to-end building solutions from concept to construction.",
     "image": "m005"
    },
    {
-    "title": "Residential Architecture",
-    "text": ""
+    "title": "Interior Design & Turnkey Solutions",
+    "text": "Bespoke interior solutions crafted to reflect opulent living.",
+    "image": "m006"
+   },
+   {
+    "title": "0 3 / Expertise",
+    "text": "0 3 / Expertise",
+    "image": "m004"
+   },
+   {
+    "title": "0 4 / Expertise",
+    "text": "Hospitality & Boutique Design",
+    "image": "m007"
    }
   ]
  },
@@ -129,26 +103,37 @@
  "featured": {
   "heading": "Our Portfolio",
   "images": [
-   "m001",
-   "m002",
-   "m003"
+   "m016",
+   "m008",
+   "m009",
+   "m021",
+   "m023",
+   "m002"
   ]
  },
  "stats": {
   "items": [
    {
     "value": "34+",
-    "label": "years of industry leadership"
+    "label": "Years of industry leadership"
    },
    {
     "value": "10",
-    "label": "disciplines"
+    "label": "Design disciplines"
+   },
+   {
+    "value": "6",
+    "label": "Core distinctions"
+   },
+   {
+    "value": "8",
+    "label": "Specialized services"
    }
   ]
  },
  "testimonials": {
   "heading": "What Our Customers Say",
-  "intro": "What Our Customers Say",
+  "intro": "MORE CLIENT EXPERIENCES / GOOGLE REVIEWS",
   "items": [
    {
     "quote": "Excellent use of space, their design is modern as well as practical, their dedication towards work and details is truly praiseworthy sakae studio best architects",
@@ -187,8 +172,201 @@
    },
    {
     "quote": "Good staff and fast service\"Excellent experience from start to finish! The team demonstrated outstanding professionalism, creativity, and attention to detail throughout the entire project. Their architectural designs were innovative, practical, and perfectly aligned with our vision. The construction work was completed with high-quality craftsmanship, on schedule, and within budget. Communication was clear and transparent at every stage, making the process smooth and stress-free. I highly recommend this company to anyone looking for reliable architectural and construction services.",
-    "name": "Shahzaib Aliii",
+    "name": "5 months ago",
     "role": ""
+   }
+  ]
+ },
+ "aboutPage": {
+  "heading": "About Sakae Studio",
+  "intro": [
+   "Architecture with intent. Execution with precision.",
+   "Sakae Studio Private Limited is a premier architectural and engineering consultancy offering bespoke, end-to-end solutions for luxury residential, commercial, and urban design projects. With a commitment to innovation, quality, and trust, we blend opulent architecture with precise execution. Our portfolio spans India and international markets, creating contextually rich spaces that push design boundaries."
+  ],
+  "sections": [
+   {
+    "heading": "Redefining Architectural Excellence",
+    "paragraphs": [
+     "Sakae Studio Private Limited is a premier architectural and engineering consultancy offering bespoke, end-to-end solutions for luxury residential, commercial, and urban design projects. With a commitment to innovation, quality, and trust, we blend opulent architecture with precise execution. Our portfolio spans India and international markets, creating contextually rich spaces that push design boundaries."
+    ]
+   },
+   {
+    "heading": "A Legacy of Engineering Excellence",
+    "paragraphs": [
+     "As a subsidiary of Technocrats—a trusted name with 34+ years in architectural and civil engineering consultancy—Sakae benefits from a deep legacy of structural expertise. We deliver design-build solutions that marry architectural creativity with engineering integrity, offering timeless designs that are both elegant and technically sound.",
+     "As a subsidiary of Technocrats with 34+ years of industry leadership, we inherit deep expertise in civil engineering and project execution. Led by Ar. Sameed Ahmed Khan, our team combines creative vision with technical prowess."
+    ]
+   },
+   {
+    "heading": "End-to-End Design & Execution",
+    "paragraphs": [
+     "From concept and approvals to visualization, execution, and post-completion management, our turnkey approach ensures seamless coordination across all stages. Whether it’s a bespoke villa, commercial space, or large-scale urban development, we deliver refined, purposeful spaces that stand the test of time."
+    ]
+   },
+   {
+    "heading": "Innovative Methodologies",
+    "paragraphs": [
+     "We stay at the forefront of technology, using Building Information Modeling (BIM) and Virtual Reality walkthroughs for precision and immersive client experiences. Our sustainability team focuses on green building certifications and energy-efficient solutions, backed by a multi-stage quality assurance system that ensures every project meets our exacting standards."
+    ]
+   },
+   {
+    "heading": "Our Offices",
+    "paragraphs": [
+     "Banjara Hills Studio",
+     "10-5-2/F/G/7,8,9, Sarda Sadan, Opp. Balaji Grand Bazaar, Road No.1, Banjara Hills, Hyderabad – 500034 Phone: +91 40 1234 5678",
+     "Head Office – Vidyanagar",
+     "Technocrats Residency, Vidyanagar, Hyderabad – 500044 Phone: +91 40 2345 6789 Email: info@sakaestudio.com"
+    ]
+   }
+  ],
+  "images": [
+   "m005",
+   "m024",
+   "m014",
+   "m026",
+   "m025"
+  ]
+ },
+ "servicePages": [
+  {
+   "slug": "architectural-design-and-execution",
+   "title": "Architectural Design & Execution",
+   "paragraphs": [
+    "End-to-end building solutions from concept to construction"
+   ],
+   "list": [
+    "Concept Design",
+    "Sanction Drawings",
+    "Construction Detailing",
+    "Project Management Consultancy"
+   ],
+   "images": [
+    "m009"
+   ]
+  },
+  {
+   "slug": "interior-design-and-turnkey-solutions",
+   "title": "Interior Design & Turnkey Solutions",
+   "paragraphs": [
+    "From layout to execution, personalized interiors that speak your style"
+   ],
+   "list": [],
+   "images": [
+    "m006"
+   ]
+  },
+  {
+   "slug": "visualisation-and-technology-integration",
+   "title": "Visualisation & Technology Integration",
+   "paragraphs": [
+    "Visualize your space with tech-enhanced solutions"
+   ],
+   "list": [
+    "3D Renders & Animated Walkthroughs",
+    "VR Presentations",
+    "BIM Modeling",
+    "Smart Home Automation"
+   ],
+   "images": [
+    "m004"
+   ]
+  },
+  {
+   "slug": "renovation-and-outdoor-design",
+   "title": "Renovation & Outdoor Design",
+   "paragraphs": [
+    "Reimagine existing spaces inside and out"
+   ],
+   "list": [
+    "Renovations",
+    "Landscape Design",
+    "Outdoor Planning"
+   ],
+   "images": [
+    "m009"
+   ]
+  },
+  {
+   "slug": "hospitality-design",
+   "title": "Hospitality Design",
+   "paragraphs": [
+    "Immersive design for luxury and comfort"
+   ],
+   "list": [
+    "Hotels & Villas",
+    "Service Apartments",
+    "Guest-Centric Design"
+   ],
+   "images": [
+    "m020"
+   ]
+  },
+  {
+   "slug": "retail-design",
+   "title": "Retail Design",
+   "paragraphs": [
+    "Brand-focused environments that sell"
+   ],
+   "list": [
+    "Experience Centers",
+    "Pop-Ups",
+    "Visual Merchandising"
+   ],
+   "images": [
+    "m021"
+   ]
+  },
+  {
+   "slug": "healthcare-facility-design",
+   "title": "Healthcare Facility Design",
+   "paragraphs": [
+    "Designing patient-first healthcare spaces"
+   ],
+   "list": [
+    "Clinics & Labs",
+    "Hospital Design",
+    "Wellness Centers"
+   ],
+   "images": [
+    "m022"
+   ]
+  },
+  {
+   "slug": "educational-facility-design",
+   "title": "Educational Facility Design",
+   "paragraphs": [
+    "Inspiring learning spaces for the future"
+   ],
+   "list": [
+    "School & Campus Design",
+    "Skill Centers",
+    "Flexible Classrooms"
+   ],
+   "images": [
+    "m023"
+   ]
+  }
+ ],
+ "team": {
+  "heading": "Board of Directors",
+  "members": [
+   {
+    "name": "M. A. Moeed Khan",
+    "role": "Chairman",
+    "paragraphs": [
+     "B.Tech (Civil), D.Arch, MBA",
+     "With over three decades of experience in architecture, engineering, and construction, M. A. Moeed Khan brings unmatched depth and leadership to Sakae Studio. His portfolio spans private and government sector projects across all scales, showcasing a refined balance between technical expertise and visionary design thinking. As Chairman, Mr. Khan leads with a commitment to integrity, precision, and timeless design. His background in civil engineering, architecture, and management allows him to orchestrate complex developments with strategic insight and operational excellence."
+    ],
+    "image": "m014"
+   },
+   {
+    "name": "Sameed Ahmed Khan",
+    "role": "Founder & Managing Director",
+    "paragraphs": [
+     "B.Arch, M.Arch (Urban Design), BIM",
+     "Sameed Ahmed Khan is the Founder and Managing Director of Sakae Studio Pvt. Ltd., leading the firm's vision of delivering opulent, context-driven, and technologically advanced design solutions. With academic credentials in Architecture, Urban Design, and BIM, he brings a multidisciplinary approach that blends creative vision with technical depth. Sameed plays a pivotal role in driving the studio's growth across luxury residences, commercial developments, urban design projects, and strategic master planning."
+    ],
+    "image": "m026"
    }
   ]
  },
@@ -197,7 +375,14 @@
    {
     "title": "Our Portfolio",
     "images": [
-     "m019"
+     "m016",
+     "m008",
+     "m005",
+     "m006",
+     "m009",
+     "m021",
+     "m023",
+     "m002"
     ]
    }
   ]
@@ -208,20 +393,20 @@
  },
  "labels": {
   "about": "About",
-  "services": "Our Services",
+  "services": "Services",
   "gallery": "Portfolio",
   "contact": "Start Project",
-  "blog": "Blog"
+  "team": "Team"
  },
  "footer": {
-  "about": "About Sakae Studio",
+  "about": "Sakae Studio Private Limited is a premier architectural and engineering consultancy delivering bespoke solutions for high-end residential, commercial, and urban design projects. We specialize in luxury architecture blended with precise execution.",
   "services": [
    "Architectural Design & Execution",
    "Interior Design & Turnkey Solutions",
-   "Visualisation & Technology Integration",
-   "Renovation & Outdoor Design",
-   "Hospitality Design",
-   "Retail Design"
+   "0 4 / Expertise",
+   "Architectural Design & Execution",
+   "Interior Design & Turnkey Solutions",
+   "Visualisation & Technology Integration"
   ]
  },
  "images": [
@@ -230,42 +415,84 @@
    "src": "/media/m001.webp",
    "w": 1376,
    "h": 768,
-   "alt": "Interior by sakae studio pvt ltd, photo 1"
+   "alt": "Luxury Defined by Detail by sakae studio pvt ltd, photo 1"
   },
   {
    "id": "m002",
    "src": "/media/m002.webp",
    "w": 1536,
    "h": 1024,
-   "alt": "Interior by sakae studio pvt ltd, photo 2"
+   "alt": "Our Portfolio by sakae studio pvt ltd, photo 8"
   },
   {
    "id": "m003",
    "src": "/media/m003.webp",
    "w": 1376,
    "h": 768,
-   "alt": "Interior by sakae studio pvt ltd, photo 3"
+   "alt": "Luxury Defined by Detail by sakae studio pvt ltd, photo 3"
   },
   {
    "id": "m004",
    "src": "/media/m004.webp",
    "w": 1376,
    "h": 768,
-   "alt": "Interior by sakae studio pvt ltd, photo 4"
+   "alt": "Visualisation & Technology Integration by sakae studio pvt ltd, photo 1"
   },
   {
    "id": "m005",
    "src": "/media/m005.webp",
    "w": 1920,
    "h": 1279,
-   "alt": "About by sakae studio pvt ltd, photo 1"
+   "alt": "Our Portfolio by sakae studio pvt ltd, photo 3"
+  },
+  {
+   "id": "m006",
+   "src": "/media/m006.webp",
+   "w": 1920,
+   "h": 1279,
+   "alt": "Interior Design & Turnkey Solutions by sakae studio pvt ltd, photo 1"
   },
   {
    "id": "m007",
    "src": "/media/m007.webp",
    "w": 1376,
    "h": 768,
-   "alt": "Services by sakae studio pvt ltd, photo 1"
+   "alt": "Interior Design & Turnkey Solutions by sakae studio pvt ltd, photo 2"
+  },
+  {
+   "id": "m008",
+   "src": "/media/m008.webp",
+   "w": 1920,
+   "h": 1280,
+   "alt": "Our Portfolio by sakae studio pvt ltd, photo 2"
+  },
+  {
+   "id": "m009",
+   "src": "/media/m009.webp",
+   "w": 1920,
+   "h": 1278,
+   "alt": "Architectural Design & Execution by sakae studio pvt ltd, photo 1"
+  },
+  {
+   "id": "m014",
+   "src": "/media/m014.webp",
+   "w": 1810,
+   "h": 2560,
+   "alt": "Hospitality & Boutique Design by sakae studio pvt ltd, photo 3"
+  },
+  {
+   "id": "m015",
+   "src": "/media/m015.webp",
+   "w": 1810,
+   "h": 2560,
+   "alt": "Hospitality & Boutique Design by sakae studio pvt ltd, photo 4"
+  },
+  {
+   "id": "m016",
+   "src": "/media/m016.webp",
+   "w": 1810,
+   "h": 2560,
+   "alt": "Our Portfolio by sakae studio pvt ltd, photo 1"
   },
   {
    "id": "m018",
@@ -279,49 +506,56 @@
    "src": "/media/m019.webp",
    "w": 1536,
    "h": 1024,
-   "alt": "Our Portfolio by sakae studio pvt ltd, photo 1"
+   "alt": "Portfolio by sakae studio pvt ltd, photo 1"
   },
   {
    "id": "m020",
    "src": "/media/m020.webp",
    "w": 1280,
    "h": 587,
-   "alt": "Interior by sakae studio pvt ltd, photo 9"
+   "alt": "Hospitality Design by sakae studio pvt ltd, photo 1"
   },
   {
    "id": "m021",
    "src": "/media/m021.webp",
    "w": 1500,
    "h": 1239,
-   "alt": "Interior by sakae studio pvt ltd, photo 10"
+   "alt": "Retail Design by sakae studio pvt ltd, photo 1"
   },
   {
    "id": "m022",
    "src": "/media/m022.webp",
    "w": 1500,
    "h": 900,
-   "alt": "Interior by sakae studio pvt ltd, photo 11"
+   "alt": "Healthcare Facility Design by sakae studio pvt ltd, photo 1"
   },
   {
    "id": "m023",
    "src": "/media/m023.webp",
    "w": 1620,
    "h": 1080,
-   "alt": "Interior by sakae studio pvt ltd, photo 12"
+   "alt": "Educational Facility Design by sakae studio pvt ltd, photo 1"
+  },
+  {
+   "id": "m024",
+   "src": "/media/m024.webp",
+   "w": 1280,
+   "h": 861,
+   "alt": "Interior by sakae studio pvt ltd, photo 19"
   },
   {
    "id": "m025",
    "src": "/media/m025.webp",
    "w": 768,
    "h": 1152,
-   "alt": "Head Office – Vidyanagar by sakae studio pvt ltd, photo 1"
+   "alt": "M. A. Moeed Khan, Chairman"
   },
   {
    "id": "m026",
    "src": "/media/m026.webp",
    "w": 768,
    "h": 1152,
-   "alt": "Head Office – Vidyanagar by sakae studio pvt ltd, photo 2"
+   "alt": "Sameed Ahmed Khan, Founder & Managing Director"
   }
  ],
  "pages": [
@@ -349,15 +583,30 @@
    "path": "/services",
    "from": "/services",
    "label": "Services",
-   "kind": "services",
+   "kind": "service",
+   "ref": "architectural-design-and-execution",
    "more": "services-more"
   },
   {
    "path": "/blog",
    "from": "/blog",
    "label": "About",
+   "kind": "team",
+   "more": "blog-more"
+  },
+  {
+   "path": "/page-5",
+   "from": "/page-5",
+   "label": "Luxury Defined by Detail",
    "kind": "page",
-   "ref": "blog"
+   "ref": "page-5"
+  },
+  {
+   "path": "/blog-2",
+   "from": "/blog-2",
+   "label": "About",
+   "kind": "about",
+   "more": "blog-2-more"
   }
  ],
  "menu": [
@@ -384,6 +633,11 @@
   {
    "label": "About",
    "path": "/blog",
+   "children": []
+  },
+  {
+   "label": "Luxury Defined by Detail",
+   "path": "/page-5",
    "children": []
   }
  ],
@@ -447,10 +701,18 @@
   {
    "id": "portfolio-more",
    "title": "Portfolio",
-   "intro": [
-    "A curated collection of meticulously crafted spaces — where opulence meets precision"
-   ],
+   "intro": [],
    "sections": [
+    {
+     "heading": "",
+     "paragraphs": [
+      "A curated collection of meticulously crafted spaces — where opulence meets precision"
+     ],
+     "list": [],
+     "images": [
+      "m019"
+     ]
+    },
     {
      "heading": "Office Architecture by Sakae Studio",
      "paragraphs": [
@@ -521,81 +783,158 @@
   {
    "id": "services-more",
    "title": "Services",
-   "intro": [],
+   "intro": [
+    "FROM A FIRST IDEA TO THE FINAL DETAIL",
+    "Architecture, interiors and execution—considered together, from the first sketch to the final handover."
+   ],
    "sections": [
-    {
-     "heading": "",
-     "paragraphs": [
-      "FROM A FIRST IDEA TO THE FINAL DETAIL",
-      "Architecture, interiors and execution—considered together, from the first sketch to the final handover."
-     ],
-     "list": [],
-     "images": [
-      "m007"
-     ]
-    },
     {
      "heading": "Our expertise, in detail",
      "paragraphs": [
-      "Comprehensive architectural and design solutions for all your project needs",
-      "End-to-end building solutions from concept to construction",
-      "From layout to execution, personalized interiors that speak your style",
-      "Visualize your space with tech-enhanced solutions",
-      "Reimagine existing spaces inside and out",
-      "Immersive design for luxury and comfort",
-      "Inspiring learning spaces for the future",
-      "Custom living environments crafted for you"
+      "Comprehensive architectural and design solutions for all your project needs"
      ],
-     "list": [
-      "Concept Design",
-      "Sanction Drawings",
-      "Construction Detailing",
-      "Project Management Consultancy",
-      "Bespoke Styling",
-      "Modular Furniture",
-      "Turnkey Execution",
-      "3D Renders & Animated Walkthroughs",
-      "VR Presentations",
-      "BIM Modeling",
-      "Smart Home Automation",
-      "Renovations",
-      "Landscape Design",
-      "Outdoor Planning",
-      "Hotels & Villas",
-      "Service Apartments",
-      "Guest-Centric Design",
-      "Experience Centers",
-      "Pop-Ups",
-      "Visual Merchandising",
-      "Clinics & Labs",
-      "Hospital Design",
-      "Wellness Centers",
-      "School & Campus Design",
-      "Skill Centers",
-      "Flexible Classrooms",
-      "Open Plan Layouts",
-      "Reception & Waiting",
-      "Studio Planning",
-      "Villas & Flats",
-      "Weekend Homes",
-      "Gated Communities"
-     ],
+     "list": [],
      "images": []
     }
    ],
    "faq": []
   },
   {
-   "id": "blog",
+   "id": "blog-more",
    "title": "About",
+   "intro": [
+    "THE PEOPLE. THE PRACTICE. THE PURPOSE."
+   ],
+   "sections": [],
+   "faq": []
+  },
+  {
+   "id": "page-5",
+   "title": "Luxury Defined by Detail",
    "intro": [],
    "sections": [
     {
      "heading": "",
      "paragraphs": [
-      "THE PEOPLE. THE PRACTICE. THE PURPOSE.",
-      "OPULENT ARCHITECTURE | PRECISION EXECUTION",
-      "Architecture with intent. Execution with precision."
+      "INTERIOR EXCELLENCE",
+      "Every material, every light, every surface — curated for a life of refined elegance.",
+      "THE SAKAE POINT OF VIEW"
+     ],
+     "list": [],
+     "images": [
+      "m001",
+      "m002",
+      "m003",
+      "m004"
+     ]
+    },
+    {
+     "heading": "Designed to be felt, not just seen.",
+     "paragraphs": [
+      "Light, material and proportion come together to make every space feel unmistakably yours—from the first sketch to the final detail.",
+      "Discover our approach",
+      "SAKAE STUDIO — HYDERABAD, INDIA",
+      "Studio / 01",
+      "FEATURED RENDERS & PROJECTS"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Our Portfolio",
+     "paragraphs": [
+      "Discover our latest interior design projects and 3D spatial transformations",
+      "OPULENT ARCHITECTURE • PRECISION EXECUTION"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "About Sakae Studio",
+     "paragraphs": [
+      "Sakae Studio Private Limited is a premier architectural and engineering consultancy delivering bespoke solutions for high-end residential, commercial, and urban design projects. We specialize in luxury architecture blended with precise execution.",
+      "As a subsidiary of Technocrats with 34+ years of industry leadership, we inherit deep expertise in civil engineering and project execution. Led by Ar. Sameed Ahmed Khan, our team combines creative vision with technical prowess.",
+      "From concept to completion, we deliver turnkey solutions covering master planning, approvals, photorealistic 3D visualization, execution, and post-completion management.",
+      "Luxury Architecture",
+      "Turnkey Solutions",
+      "3D Spatial Visualization",
+      "Project Management",
+      "Sakae Design Studio",
+      "Where opulent concepts turn into enduring spatial realities.",
+      "Years Legacy",
+      "Decades of trusted engineering & architectural leadership",
+      "Projects Delivered",
+      "Successfully completed luxury residential & commercial landmarks",
+      "Turnkey Execution",
+      "Complete end-to-end design, planning, & project management",
+      "THE SAKAE DISTINCTION"
+     ],
+     "list": [],
+     "images": [
+      "m004"
+     ]
+    },
+    {
+     "heading": "Why Choose Sakae Studio?",
+     "paragraphs": [
+      "At Sakae – Opulent Architecture, we do more than design—we craft lifestyle experiences through spatial innovation and precision execution.",
+      "0 1"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Comprehensive & Specialized Services",
+     "paragraphs": [
+      "From luxury residences to commercial hubs and hospitality spaces—our multidisciplinary team delivers expert solutions across every sector, all under one roof.",
+      "0 2"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Tailored Design Approach",
+     "paragraphs": [
+      "Every project is unique. We listen, understand, and design with intent—balancing function, aesthetics, and your aspirations to create spaces that truly resonate.",
+      "0 3"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "End-to-End Turnkey Execution",
+     "paragraphs": [
+      "From concept development to final handover, we manage the entire journey with PMC and Turnkey solutions for a seamless, stress-free experience.",
+      "0 4"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "3D Spatial Visualization & VR",
+     "paragraphs": [
+      "Visualize your space before construction begins through photorealistic 3D renders, animated walkthroughs, VR presentations, and BIM modeling integration.",
+      "0 5"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Precision in Craftsmanship",
+     "paragraphs": [
+      "Our commitment to detail, material quality, and rigorous on-site supervision results in flawless execution—bringing luxury and longevity to every space.",
+      "0 6"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Transformative Renovation & Landscape",
+     "paragraphs": [
+      "We don’t just build—we reimagine. Whether revitalizing interior layouts or enhancing outdoor landscapes, we breathe new life into existing environments.",
+      "OUR CAPABILITIES",
+      "From initial concept and architectural planning to photorealistic 3D visualization and turnkey execution.",
+      "0 1 / Expertise"
      ],
      "list": [],
      "images": [
@@ -603,63 +942,97 @@
      ]
     },
     {
-     "heading": "Redefining Architectural Excellence",
+     "heading": "Architectural Design & Execution",
      "paragraphs": [
-      "Sakae Studio Private Limited is a premier architectural and engineering consultancy offering bespoke, end-to-end solutions for luxury residential, commercial, and urban design projects. With a commitment to innovation, quality, and trust, we blend opulent architecture with precise execution. Our portfolio spans India and international markets, creating contextually rich spaces that push design boundaries."
+      "End-to-end building solutions from concept to construction.",
+      "0 2 / Expertise"
      ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "A Legacy of Engineering Excellence",
-     "paragraphs": [
-      "As a subsidiary of Technocrats—a trusted name with 34+ years in architectural and civil engineering consultancy—Sakae benefits from a deep legacy of structural expertise. We deliver design-build solutions that marry architectural creativity with engineering integrity, offering timeless designs that are both elegant and technically sound."
+     "list": [
+      "Concept Design",
+      "Sanction Drawings",
+      "Construction Detailing",
+      "PMC Consultancy"
      ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "End-to-End Design & Execution",
-     "paragraphs": [
-      "From concept and approvals to visualization, execution, and post-completion management, our turnkey approach ensures seamless coordination across all stages. Whether it’s a bespoke villa, commercial space, or large-scale urban development, we deliver refined, purposeful spaces that stand the test of time."
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "Innovative Methodologies",
-     "paragraphs": [
-      "We stay at the forefront of technology, using Building Information Modeling (BIM) and Virtual Reality walkthroughs for precision and immersive client experiences. Our sustainability team focuses on green building certifications and energy-efficient solutions, backed by a multi-stage quality assurance system that ensures every project meets our exacting standards."
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "Our Offices",
-     "paragraphs": [],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "Banjara Hills Studio",
-     "paragraphs": [
-      "10-5-2/F/G/7,8,9, Sarda Sadan, Opp. Balaji Grand Bazaar, Road No.1, Banjara Hills, Hyderabad – 500034 Phone: +91 40 1234 5678"
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "Head Office – Vidyanagar",
-     "paragraphs": [
-      "Technocrats Residency, Vidyanagar, Hyderabad – 500044 Phone: +91 40 2345 6789 Email: info@sakaestudio.com"
-     ],
-     "list": [],
      "images": [
-      "m025",
-      "m026"
+      "m006"
+     ]
+    },
+    {
+     "heading": "Interior Design & Turnkey Solutions",
+     "paragraphs": [
+      "Bespoke interior solutions crafted to reflect opulent living.",
+      "0 3 / Expertise",
+      "Immersive 3D renders, VR walkthroughs, and BIM modeling.",
+      "0 4 / Expertise"
+     ],
+     "list": [
+      "3D Renders & Walkthroughs",
+      "VR Presentations",
+      "BIM Modeling",
+      "Smart Automation"
+     ],
+     "images": [
+      "m004",
+      "m007"
+     ]
+    },
+    {
+     "heading": "Hospitality & Boutique Design",
+     "paragraphs": [
+      "Immersive guest experiences for hotels, resorts, & lounges.",
+      "Explore all services",
+      "MORE CLIENT EXPERIENCES / GOOGLE REVIEWS",
+      "What Our Customers Say",
+      "Shamshir Pathan",
+      "1 month ago",
+      "Excellent use of space, their design is modern as well as practical, their dedication towards work and details is truly praiseworthy sakae studio best architects",
+      "Excellent use of space, their design is modern as well as practical, their dedication towar…",
+      "Read more",
+      "NAMDHARI ACOVISION",
+      "4 months ago",
+      "The best in business, thank you for your support .",
+      "Syed Khader",
+      "Good experience about this place service and everything is auspicious",
+      "Abdul Rahman",
+      "I rarely write reviews, but exceptional work deserves recognition. The level of creativity, precision, and professionalism demonstrated in every project is truly outstanding. Every design reflects a perfect balance of aesthetics, functionality, and attention to detail. It’s evident that each project is approached with passion, dedication, and a deep understanding of architecture. If you’re looking for innovative designs, reliable service, and uncompromising quality, I can confidently say you’re in the right hands. Highly recommended to anyone seeking architectural excellence.",
+      "I rarely write reviews, but exceptional work deserves recognition. The level of creativ…",
+      "Abdul Rehman",
+      "Thank you for transforming the space into something elegant and beautiful.",
+      "amjad pasha",
+      "Best architect & interior",
+      "Siddiqui Hijama",
+      "I had a great experience with Sakae Studio Private Limited. Their team is professional, creative, and highly dedicated to delivering quality work. They have a great eye for detail and a modern approach to architecture and interior design. The entire process was smooth, and their commitment to excellence was truly impressive. I highly recommend Sakae Studio to anyone looking for professional and reliable architectural and design services.",
+      "I had a great experience with Sakae Studio Private Limited. Their team is professional, crea…",
+      "Shahzaib Aliii",
+      "5 months ago",
+      "Good staff and fast service\"Excellent experience from start to finish! The team demonstrated outstanding professionalism, creativity, and attention to detail throughout the entire project. Their architectural designs were innovative, practical, and perfectly aligned with our vision. The construction work was completed with high-quality craftsmanship, on schedule, and within budget. Communication was clear and transparent at every stage, making the process smooth and stress-free. I highly recommend this company to anyone looking for reliable architectural and construction services.",
+      "Good staff and fast service\"Excellent experience from start to finish! The team d…",
+      "Free Google Reviews Widget",
+      "EXPLORE @SAKAE.IN ON INSTAGRAM"
+     ],
+     "list": [
+      "Hotels & Resorts",
+      "Luxury Lounges",
+      "Guest-Centric Design"
+     ],
+     "images": [
+      "m008",
+      "m009",
+      "m014",
+      "m015",
+      "m016"
      ]
     }
    ],
+   "faq": []
+  },
+  {
+   "id": "blog-2-more",
+   "title": "About",
+   "intro": [
+    "THE PEOPLE. THE PRACTICE. THE PURPOSE."
+   ],
+   "sections": [],
    "faq": []
   }
  ]

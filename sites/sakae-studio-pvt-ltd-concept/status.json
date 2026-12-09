@@ -1,5 +1,5 @@
 {
- "started": "2026-12-09T11:41:48.958Z",
+ "started": "2026-12-09T12:11:00.157Z",
  "steps": [
   {
    "name": "Pick the next business",
@@ -10,37 +10,37 @@
   {
    "name": "Harvest their website (slow, polite)",
    "ok": true,
-   "seconds": 65,
+   "seconds": 97,
    "exit": 0
   },
   {
    "name": "Screenshot their current site",
    "ok": true,
-   "seconds": 98,
+   "seconds": 136,
    "exit": 0
   },
   {
    "name": "AI content map",
    "ok": true,
-   "seconds": 177,
+   "seconds": 520,
    "exit": 0
   },
   {
    "name": "AI design spec",
    "ok": true,
-   "seconds": 10,
+   "seconds": 7,
    "exit": 0
   },
   {
    "name": "Build the site",
    "ok": true,
-   "seconds": 30,
+   "seconds": 26,
    "exit": 0
   },
   {
    "name": "Verify (16 checks)",
    "ok": false,
-   "seconds": 183,
+   "seconds": 187,
    "exit": 1
   },
   {
@@ -52,55 +52,25 @@
   {
    "name": "Build the site (fix 1 (16 checks))",
    "ok": true,
-   "seconds": 22,
+   "seconds": 16,
    "exit": 0
   },
   {
    "name": "Verify after fix 1 (16 checks)",
    "ok": false,
-   "seconds": 179,
-   "exit": 1
-  },
-  {
-   "name": "Automatic fix 2 (16 checks)",
-   "ok": true,
-   "seconds": 0,
-   "exit": 0
-  },
-  {
-   "name": "Build the site (fix 2 (16 checks))",
-   "ok": true,
-   "seconds": 22,
-   "exit": 0
-  },
-  {
-   "name": "Verify after fix 2 (16 checks)",
-   "ok": false,
    "seconds": 184,
    "exit": 1
   },
   {
-   "name": "Automatic fix 3 (16 checks)",
-   "ok": true,
-   "seconds": 234,
-   "exit": 0
-  },
-  {
-   "name": "Build the site (fix 3 (16 checks))",
-   "ok": true,
-   "seconds": 28,
-   "exit": 0
-  },
-  {
-   "name": "Verify after fix 3 (16 checks)",
+   "name": "Automatic fix 2 (16 checks)",
    "ok": false,
-   "seconds": 183,
-   "exit": 1
+   "seconds": 0,
+   "exit": 3
   },
   {
    "name": "Side-by-side comparison",
    "ok": true,
-   "seconds": 40,
+   "seconds": 32,
    "exit": 0
   }
  ],
@@ -110,7 +80,7 @@
    "website": "https://sakae.in/",
    "outcome": "failed",
    "why": "verification failed",
-   "minutes": 24
+   "minutes": 20
   }
  ],
  "target": {
@@ -129,5 +99,5 @@
  },
  "outcome": "failed",
  "why": "verification failed",
- "finished": "2026-12-09T12:06:06.859Z"
+ "finished": "2026-12-09T12:31:06.973Z"
 }

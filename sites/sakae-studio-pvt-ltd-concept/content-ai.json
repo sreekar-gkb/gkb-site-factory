@@ -1,48 +1,33 @@
 {
  "photos": {
-  "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
+  "source": "size rules (no vision model)",
   "hero": "m008",
-  "intro": "m007",
+  "intro": "m015",
   "featured": [
+   "m016",
+   "m008",
    "m005",
    "m006",
-   "m014",
-   "m015",
-   "m016",
-   "m018",
-   "m019"
-  ],
-  "logos": [
-   "m012",
-   "m011",
-   "m010"
-  ],
-  "people": [
-   "m013",
-   "m025",
-   "m026"
-  ],
-  "decorative": [
-   "m011",
-   "m012",
-   "m010",
-   "m024",
-   "m023",
-   "m022",
+   "m009",
    "m021",
-   "m020",
-   "m017"
+   "m023",
+   "m002"
   ],
-  "notes": "Photos are generally sharp and of good quality, but some have text overlays or watermarks."
+  "logos": [],
+  "people": [],
+  "decorative": [
+   "m010",
+   "m011",
+   "m012",
+   "m013"
+  ]
  },
  "rounds": [
   {
    "round": 1,
-   "model": "@cf/openai/gpt-oss-120b",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
    "problems": [
-    "blog: no block /blog#/blog (that page has 20 blocks)",
-    "services.items[6].title points to a sentence (\"Every project is unique. We listen, understand, an...\"): point to the service's heading and put the sentence in text",
-    "services.items[9].title points to a sentence (\"From initial concept and architectural planning to...\"): point to the service's heading and put the sentence in text"
+    "team: no block /blog#21 (that page has 21 blocks)"
    ],
    "unused": null,
    "bigUnused": 0,
@@ -50,47 +35,24 @@
   },
   {
    "round": 2,
-   "model": "@cf/openai/gpt-oss-120b",
-   "problems": [
-    "no block /services#58 (that page has 58 blocks)"
-   ],
-   "unused": null,
-   "bigUnused": 0,
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "problems": [],
+   "unused": 26,
+   "bigUnused": 5,
    "dropped": []
   },
   {
    "round": 3,
-   "model": "@cf/openai/gpt-oss-120b",
-   "problems": [
-    "services: unknown photo \"/services,75\"",
-    "stats: [\"/\",4] is a photo group, not text",
-    "testimonials: text pointer must be [page, block] or a string, got [[\"/\",82]]",
-    "blog: no block /blog#/blog (that page has 20 blocks)"
-   ],
-   "unused": null,
-   "bigUnused": 0,
-   "dropped": []
-  },
-  {
-   "round": 4,
-   "model": "@cf/openai/gpt-oss-120b",
-   "problems": [
-    "blog: no block /blog#/blog (that page has 20 blocks)"
-   ],
-   "unused": null,
-   "bigUnused": 0,
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "problems": [],
+   "unused": 24,
+   "bigUnused": 4,
    "dropped": []
   }
  ],
- "salvaged": {
-  "left": [
-   "blog"
-  ],
-  "note": "no clean map after 4 rounds: the newest map was used without these optional sections"
- },
  "result": {
   "dropped": [],
-  "photos": "14/26",
+  "photos": "21/26",
   "sections": [
    "hero",
    "intro",
@@ -99,20 +61,24 @@
    "featured",
    "stats",
    "testimonials",
+   "aboutPage",
+   "servicePages",
+   "team",
    "gallery",
    "contact"
   ],
-  "unused": 13,
+  "unused": 24,
   "pages": [
    "/ (home)",
    "/start-project (contact + more)",
    "/portfolio (gallery + more)",
-   "/services (services + more)",
-   "/blog (page)"
+   "/services (service + more)",
+   "/blog (team + more)",
+   "/page-5 (page)",
+   "/blog-2 (about + more)"
   ],
   "pageNotes": [
-   "pages: / is not one of their pages (ignored)",
-   "pages: \"blog\" does not fit /blog (ignored)"
+   "menu: /blog-2 (\"About\") repeats a menu entry: left out of the menu"
   ]
  }
 }

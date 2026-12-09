@@ -20,39 +20,38 @@
  ],
  "round1": {
   "choice": {
-   "accent": "#d4af37",
+   "accent": "#b08c2f",
    "ground": "green",
    "fontPair": "own-cormorant-garamond-inter",
    "motion": "drift",
    "radius": "sharp",
    "mode": "dark",
    "rhythm": "ground-first",
-   "shape": "rect",
-   "cards": "outline",
-   "buttons": "square",
-   "heads": "caps",
-   "eyebrow": "none",
-   "texture": "grain",
+   "shape": "pill",
+   "cards": "glass",
+   "buttons": "pill",
+   "heads": "italic",
+   "eyebrow": "dot",
+   "texture": "none",
    "recipe": {
-    "hero": "panorama",
+    "hero": "arch",
     "about": "stack",
-    "services": "stack",
+    "services": "tiles",
     "highlights": "photo",
-    "projects": "mosaic",
+    "projects": "wall",
     "stats": "band",
-    "process": "zigzag",
+    "process": "cards",
     "reviews": "grid",
-    "logos": "wall",
-    "cta": "photo",
-    "pageHero": "framed",
-    "footer": "stacked"
+    "logos": "grid",
+    "cta": "accent",
+    "pageHero": "centered",
+    "footer": "centered"
    },
    "params": {
     "hero": {
      "flip": "no",
-     "ratio": "wide",
      "orn": "line",
-     "align": "center"
+     "plane": "layered"
     },
     "about": {
      "flip": "no",
@@ -60,18 +59,19 @@
      "plane": "layered"
     },
     "services": {
-     "flip": "no",
-     "ratio": "auto",
-     "orn": "grid",
-     "plane": "flat"
+     "ratio": "square",
+     "orn": "none",
+     "align": "center",
+     "plane": "layered"
     },
     "highlights": {
      "flip": "no",
      "ratio": "auto",
      "orn": "none",
-     "plane": "flat"
+     "plane": "layered"
     },
     "projects": {
+     "ratio": "auto",
      "orn": "none",
      "align": "center",
      "plane": "layered"
@@ -80,9 +80,9 @@
      "align": "center"
     },
     "process": {
-     "flip": "no",
      "orn": "line",
-     "plane": "flat"
+     "align": "start",
+     "plane": "layered"
     },
     "reviews": {
      "orn": "none",
@@ -90,39 +90,40 @@
      "plane": "flat"
     },
     "logos": {
-     "orn": "none"
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
     },
     "cta": {
-     "ratio": "auto",
+     "orn": "none",
      "align": "center"
     },
     "pageHero": {
-     "flip": "no",
-     "orn": "line",
-     "plane": "layered"
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
     },
     "footer": {
-     "orn": "none",
-     "align": "start"
+     "orn": "grid",
+     "plane": "flat"
     },
     "motion": {
      "reveal": "rise",
      "pace": "even"
     }
    },
-   "why": "The design leverages the brand's deep green and gold palette with a sharp, architectural structure and slow, drifting motion to convey the precision and luxury of a high-end architectural consultancy.",
-   "model": "qwen/qwen3.8-27b"
+   "why": "A dark, premium layout with pill‑shaped elements and gold accent highlights Sakae Studio’s luxury architecture and engineering expertise.",
+   "model": "openai/gpt-oss-120b"
   },
   "problems": []
  },
  "layouts": {
   "hero": {
-   "variant": "panorama",
+   "variant": "arch",
    "params": {
     "flip": "no",
-    "ratio": "wide",
     "orn": "line",
-    "align": "center"
+    "plane": "layered"
    },
    "why": "model"
   },
@@ -136,14 +137,14 @@
    "why": "model"
   },
   "services": {
-   "variant": "stack",
+   "variant": "tiles",
    "params": {
-    "flip": "no",
-    "ratio": "auto",
-    "orn": "grid",
-    "plane": "flat"
+    "ratio": "square",
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
    },
-   "why": "index is used by nestova-interiors-concept"
+   "why": "model"
   },
   "highlights": {
    "variant": "photo",
@@ -151,13 +152,14 @@
     "flip": "no",
     "ratio": "auto",
     "orn": "none",
-    "plane": "flat"
+    "plane": "layered"
    },
-   "why": "ribbon is used by rainbow-home-renovation-concept"
+   "why": "model"
   },
   "projects": {
-   "variant": "mosaic",
+   "variant": "wall",
    "params": {
+    "ratio": "auto",
     "orn": "none",
     "align": "center",
     "plane": "layered"
@@ -172,7 +174,7 @@
    "why": "model"
   },
   "process": {
-   "variant": "zigzag",
+   "variant": "cards",
    "shown": false
   },
   "reviews": {
@@ -185,33 +187,33 @@
    "why": "model"
   },
   "logos": {
-   "variant": "wall",
+   "variant": "grid",
    "shown": false
   },
   "cta": {
-   "variant": "photo",
+   "variant": "accent",
    "params": {
-    "ratio": "auto",
+    "orn": "none",
     "align": "center"
    },
-   "why": "model variant, parameters changed"
+   "why": "model"
   },
   "pageHero": {
-   "variant": "framed",
+   "variant": "centered",
    "params": {
-    "flip": "no",
-    "orn": "line",
-    "plane": "layered"
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
    },
    "why": "model"
   },
   "footer": {
-   "variant": "stacked",
+   "variant": "centered",
    "params": {
-    "orn": "none",
-    "align": "start"
+    "orn": "grid",
+    "plane": "flat"
    },
-   "why": "model"
+   "why": "model variant, parameters changed"
   },
   "motion": {
    "variant": "drift",
@@ -219,7 +221,7 @@
     "reveal": "rise",
     "pace": "even"
    },
-   "why": "model"
+   "why": "model variant, parameters changed"
   }
  },
  "capacity": {
@@ -322,13 +324,13 @@
    "raised": "#1f2e26",
    "ink": "#e9f2ed",
    "muted": "#a1afa8",
-   "accent": "#d4af37",
+   "accent": "#b08c2f",
    "accentInk": "#0f1713",
-   "accentText": "#d4af37",
-   "paper": "#f8f6f0",
+   "accentText": "#b48f30",
+   "paper": "#f8f5f0",
    "paperInk": "#141f1a",
    "paperMuted": "#5c6760",
-   "paperAccent": "#776119"
+   "paperAccent": "#785f20"
   },
   "fonts": {
    "display": "Cormorant Garamond",
@@ -340,49 +342,48 @@
   "radius": "sharp",
   "home": "practice",
   "pageImages": {
-   "about": "m001",
-   "products": "m002",
-   "services": "m009",
-   "process": "m014",
-   "careers": "m015",
-   "gallery": "m016",
-   "clients": "m018",
-   "team": "m005",
-   "news": "m007",
-   "blog": "m001",
-   "contact": "m002"
+   "about": "m016",
+   "products": "m008",
+   "services": "m005",
+   "process": "m006",
+   "careers": "m009",
+   "gallery": "m021",
+   "clients": "m023",
+   "team": "m002",
+   "news": "m018",
+   "blog": "m019",
+   "contact": "m022"
   },
   "fontPair": "own-cormorant-garamond-inter",
   "ground": "green",
-  "brandAccent": "#d4af37",
+  "brandAccent": "#b08c2f",
   "mode": "dark",
   "rhythm": "ground-first",
-  "shape": "rect",
-  "cards": "outline",
-  "buttons": "square",
-  "heads": "caps",
-  "eyebrow": "none",
-  "texture": "grain",
+  "shape": "pill",
+  "cards": "glass",
+  "buttons": "pill",
+  "heads": "italic",
+  "eyebrow": "dot",
+  "texture": "none",
   "recipe": {
-   "hero": "panorama",
+   "hero": "arch",
    "about": "stack",
-   "services": "stack",
+   "services": "tiles",
    "highlights": "photo",
-   "projects": "mosaic",
+   "projects": "wall",
    "stats": "band",
-   "process": "zigzag",
+   "process": "cards",
    "reviews": "grid",
-   "logos": "wall",
-   "cta": "photo",
-   "pageHero": "framed",
-   "footer": "stacked"
+   "logos": "grid",
+   "cta": "accent",
+   "pageHero": "centered",
+   "footer": "centered"
   },
   "params": {
    "hero": {
     "flip": "no",
-    "ratio": "wide",
     "orn": "line",
-    "align": "center"
+    "plane": "layered"
    },
    "about": {
     "flip": "no",
@@ -390,18 +391,19 @@
     "plane": "layered"
    },
    "services": {
-    "flip": "no",
-    "ratio": "auto",
-    "orn": "grid",
-    "plane": "flat"
+    "ratio": "square",
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
    },
    "highlights": {
     "flip": "no",
     "ratio": "auto",
     "orn": "none",
-    "plane": "flat"
+    "plane": "layered"
    },
    "projects": {
+    "ratio": "auto",
     "orn": "none",
     "align": "center",
     "plane": "layered"
@@ -410,9 +412,9 @@
     "align": "center"
    },
    "process": {
-    "flip": "no",
     "orn": "line",
-    "plane": "flat"
+    "align": "start",
+    "plane": "layered"
    },
    "reviews": {
     "orn": "none",
@@ -420,20 +422,22 @@
     "plane": "flat"
    },
    "logos": {
-    "orn": "none"
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
    },
    "cta": {
-    "ratio": "auto",
+    "orn": "none",
     "align": "center"
    },
    "pageHero": {
-    "flip": "no",
-    "orn": "line",
-    "plane": "layered"
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
    },
    "footer": {
-    "orn": "none",
-    "align": "start"
+    "orn": "grid",
+    "plane": "flat"
    },
    "motion": {
     "reveal": "rise",
@@ -442,12 +446,11 @@
   },
   "layout": {
    "hero": {
-    "variant": "panorama",
+    "variant": "arch",
     "params": {
      "flip": "no",
-     "ratio": "wide",
      "orn": "line",
-     "align": "center"
+     "plane": "layered"
     }
    },
    "about": {
@@ -459,12 +462,12 @@
     }
    },
    "services": {
-    "variant": "stack",
+    "variant": "tiles",
     "params": {
-     "flip": "no",
-     "ratio": "auto",
-     "orn": "grid",
-     "plane": "flat"
+     "ratio": "square",
+     "orn": "none",
+     "align": "center",
+     "plane": "layered"
     }
    },
    "highlights": {
@@ -473,12 +476,13 @@
      "flip": "no",
      "ratio": "auto",
      "orn": "none",
-     "plane": "flat"
+     "plane": "layered"
     }
    },
    "projects": {
-    "variant": "mosaic",
+    "variant": "wall",
     "params": {
+     "ratio": "auto",
      "orn": "none",
      "align": "center",
      "plane": "layered"
@@ -501,25 +505,25 @@
    },
    "logos": null,
    "cta": {
-    "variant": "photo",
+    "variant": "accent",
     "params": {
-     "ratio": "auto",
+     "orn": "none",
      "align": "center"
     }
    },
    "pageHero": {
-    "variant": "framed",
+    "variant": "centered",
     "params": {
-     "flip": "no",
-     "orn": "line",
-     "plane": "layered"
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
     }
    },
    "footer": {
-    "variant": "stacked",
+    "variant": "centered",
     "params": {
-     "orn": "none",
-     "align": "start"
+     "orn": "grid",
+     "plane": "flat"
     }
    },
    "motion": {
@@ -530,7 +534,7 @@
     }
    }
   },
-  "note": "The design leverages the brand's deep green and gold palette with a sharp, architectural structure and slow, drifting motion to convey the precision and luxury of a high-end architectural consultancy. (chosen by qwen/qwen3.8-27b; brand colours #604830, #786048, #786030, #fbbf24, #d4af37, #e8c96a)"
+  "note": "A dark, premium layout with pill‑shaped elements and gold accent highlights Sakae Studio’s luxury architecture and engineering expertise. (chosen by openai/gpt-oss-120b; brand colours #604830, #786048, #786030, #fbbf24, #d4af37, #e8c96a)"
  },
  "contrast": [
   {
@@ -547,35 +551,35 @@
   },
   {
    "pair": "accentText on bg",
-   "ratio": 8.67
+   "ratio": 6
   },
   {
    "pair": "accentText on surface",
-   "ratio": 7.8
+   "ratio": 5.4
   },
   {
    "pair": "accentInk on accent",
-   "ratio": 8.67
+   "ratio": 5.76
   },
   {
    "pair": "paperInk on paper",
-   "ratio": 15.66
+   "ratio": 15.56
   },
   {
    "pair": "paperMuted on paper",
-   "ratio": 5.45
+   "ratio": 5.42
   },
   {
    "pair": "paperAccent on paper",
-   "ratio": 5.54
+   "ratio": 5.59
   },
   {
    "pair": "paperMuted on paperSurface",
-   "ratio": 4.76
+   "ratio": 4.72
   },
   {
    "pair": "paperAccent on paperSurface",
-   "ratio": 4.83
+   "ratio": 4.87
   }
  ]
 }
