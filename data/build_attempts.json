@@ -109,9 +109,9 @@
   "at": "2026-12-08T16:48:48.496Z"
  },
  "246-elaan-interiors": {
-  "failed": 1,
+  "failed": 2,
   "passed": 0,
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "lastOutcome": "verification failed"
  },
  "11-pristine-interno": {

@@ -1,169 +1,66 @@
 {
  "photos": {
-  "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
-  "hero": "m010",
-  "intro": "m020",
+  "source": "size rules (no vision model)",
+  "hero": "m008",
+  "intro": "m008",
   "featured": [
+   "m007",
+   "m009",
+   "m010",
    "m011",
    "m012",
+   "m013",
    "m014",
-   "m015",
-   "m016",
-   "m018",
-   "m041",
-   "m042"
+   "m015"
   ],
-  "logos": [
-   "m052",
-   "m055"
-  ],
+  "logos": [],
   "people": [],
   "decorative": [
-   "m022",
-   "m023",
-   "m024",
-   "m025",
-   "m026",
-   "m027",
-   "m028",
-   "m029",
-   "m030",
-   "m031",
-   "m032",
-   "m033",
-   "m034",
-   "m035",
-   "m036",
-   "m037",
-   "m038",
-   "m039",
-   "m040",
-   "m043",
-   "m044",
-   "m045",
-   "m046",
-   "m047",
-   "m048",
-   "m049",
-   "m050",
-   "m051",
-   "m053",
-   "m054",
-   "m056",
-   "m057",
-   "m058",
-   "m059",
-   "m060",
-   "m061",
-   "m062",
-   "m063",
-   "m064",
-   "m065",
-   "m066",
-   "m067",
-   "m068",
-   "m069",
-   "m070",
-   "m071",
-   "m072",
-   "m073",
-   "m074",
-   "m075",
-   "m076",
-   "m077",
-   "m078",
-   "m079",
-   "m080",
-   "m081",
-   "m082",
-   "m083",
-   "m084",
-   "m085",
-   "m086",
-   "m087",
-   "m088",
-   "m089",
-   "m090",
-   "m091",
-   "m092",
-   "m093",
-   "m094",
-   "m095",
-   "m096",
-   "m097",
-   "m098",
-   "m099",
-   "m100",
-   "m101",
-   "m102",
-   "m103",
-   "m104",
-   "m105",
-   "m106",
-   "m107",
-   "m108",
-   "m109"
-  ],
-  "notes": "Some photos have low resolution or text overlays."
+   "m052"
+  ]
  },
  "rounds": [
   {
    "round": 1,
-   "model": "@cf/openai/gpt-oss-120b",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
    "problems": [
-    "news: no harvested page \"Designing Success: 5 Key Elements to Know About Commercial Interior Design\" (pages: /, /about-us, /best-premium-interior-designers-in-hyderabad, /luxury-interior-designers-in-hyderabad, /job-openings, /blogs, /contact-us, /2019/03/04/maintaining-furniture-ensure-long-life, /2022/03/28/extend-your-personality-your-interiors, /2019/03/11/how-luxurious-home-decor-defining-new-age-homes-2022, /2022/04/22/summer-decor-trends-make-your-house-look-cool, /2022/04/28/reasons-why-interior-design-important-your-home, /2022/04/28/how-make-your-living-space-better, /2022/05/09/how-to-use-hollow-elements-in-home-architecture, /2022/05/20/high-end-decorating-luxury-home, /2022/06/30/commercial-interior-designers-in-hyderabad, /2022/06/30/residential-interior-designers-in-hyderabad, /2022/06/30/office-interior-designers-in-hyderabad, /2022/08/25/here-are-the-six-best-wall-paper-trends, /2022/08/25/here-are-the-details-of-the-interior-designing-trends-over-the-decades, /2022/08/25/guide-to-use-textures-in-interior-designing, /2022/08/25/the-ultimate-guide-to-luxury-interior-lighting, /2022/10/07/top-modern-luxury-villa-design-ideas-that-will-transform-your-interiors, /2023/05/03/ideas-for-minimalist-interior-design-the-traditional-method-of-decorating-a-small-space, /2023/05/03/creating-interiors-for-hyderabad-villas, /2023/05/03/how-interior-designers-can-customize-your-homes-interior-to-make-a-big-impact, /2023/11/14/premium-interior-designing-company-in-hyderabad, /2023/11/14/luxury-interior-designing-company-in-hyderabad, /2023/11/23/reasons-why-interior-design-is-important-for-you-home, /2023/11/23/how-interior-design-encourages-family-wellness, /2023/12/27/everything-you-need-to-know-living-room-interior-designing-trends-in-2024, /2023/12/27/5-key-elements-to-know-about-commercial-interior-desgin, /2022/04/20/the-allure-of-hublot-sang-bleu-replica-watches, /2016/07/15/transform-your-space-the-art-of-interior-design-in-hyderabad-with-elaan-interiors, /2016/07/15/transforming-spaces-the-art-of-interior-design-in-hyderabad-with-elaan-interiors, /2016/07/15/elevating-home-decor-in-hyderabad-a-dive-into-premium-interior-design-with-elaan-interiors, /2016/07/15/transforming-spaces-the-excellence-of-interior-design-in-hyderabad-with-elaan-interiors, /2016/07/15/exploring-the-world-of-premium-interior-design-in-hyderabad-with-elaan-interiors, /2016/07/15/transform-your-home-with-premium-interior-design-in-hyderabad-a-glimpse-into-elaan-interiors, /2016/07/15/transform-your-space-the-elegance-of-premium-interior-design-in-hyderabad-with-elaan-interiors)",
-    "news.items[0][0][0] is written text (\"Designing Success: 5 Key Elements to Know About Co...\"): point to their text with [\"/page\", block] instead",
-    "news.items[1][0][0] is written text (\"Everything You Need to Know About Living Room Inte...\"): point to their text with [\"/page\", block] instead"
+    "services.items[3].title points to a sentence (\"ELAAN is your go-to for luxury interior design in ...\"): point to the service's heading and put the sentence in text"
    ],
-   "unused": null,
-   "bigUnused": 0,
+   "unused": 33,
+   "bigUnused": 3,
    "dropped": []
   },
   {
    "round": 2,
-   "model": "@cf/openai/gpt-oss-120b",
-   "problems": [
-    "the about text has only 36 words while their site has paragraphs of 166 words: point intro.paragraphs / aboutPage.intro to their full about paragraphs",
-    "section featured: fewer than 3 photos: point to the right blocks, or leave the section out"
-   ],
-   "unused": 30,
-   "bigUnused": 3,
-   "dropped": [
-    "featured: fewer than 3 photos"
-   ]
-  },
-  {
-   "round": 3,
-   "model": "@cf/openai/gpt-oss-120b",
-   "problems": [
-    "news: text pointer must be [page, block] or a string, got [[\"/blogs\",4]]"
-   ],
-   "unused": null,
-   "bigUnused": 0,
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "problems": [],
+   "unused": 31,
+   "bigUnused": 1,
    "dropped": []
   },
   {
-   "round": 4,
-   "model": "@cf/openai/gpt-oss-120b",
-   "error": "Unexpected non-whitespace character after JSON at position 3718 (line 137 column 1)"
+   "round": 3,
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "problems": [],
+   "unused": 31,
+   "bigUnused": 1,
+   "dropped": []
   }
  ],
- "salvaged": {
-  "left": [
-   "news"
-  ],
-  "note": "no clean map after 4 rounds: the newest map was used without these optional sections"
- },
  "result": {
   "dropped": [],
-  "photos": "20/109",
+  "photos": "98/109",
   "sections": [
    "hero",
    "intro",
    "services",
    "highlights",
+   "featured",
+   "stats",
    "aboutPage",
    "servicePages",
+   "gallery",
+   "blog",
    "contact"
   ],
   "unused": 31,
@@ -171,9 +68,9 @@
    "/ (home)",
    "/about-us (about + more)",
    "/best-premium-interior-designers-in-hyderabad (page)",
-   "/luxury-interior-designers-in-hyderabad (service + more)",
+   "/luxury-interior-designers-in-hyderabad (service)",
    "/job-openings (page)",
-   "/blogs (page)",
+   "/blogs (blog + more)",
    "/contact-us (contact)",
    "/2019/03/04/maintaining-furniture-ensure-long-life (page)",
    "/2022/03/28/extend-your-personality-your-interiors (page)",
@@ -210,6 +107,7 @@
    "/2016/07/15/transform-your-space-the-elegance-of-premium-interior-design-in-hyderabad-with-elaan-interiors (page)"
   ],
   "pageNotes": [
+   "pages: \"careers\" does not fit /job-openings (ignored)",
    "menu: /2019/03/04/maintaining-furniture-ensure-long-life is a post: reached from their blog, not the menu",
    "menu: /2022/03/28/extend-your-personality-your-interiors is a post: reached from their blog, not the menu",
    "menu: /2019/03/11/how-luxurious-home-decor-defining-new-age-homes-2022 is a post: reached from their blog, not the menu",

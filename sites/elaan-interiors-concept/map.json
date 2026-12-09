@@ -1,7 +1,10 @@
 {
+ "decorative": [
+  "m052"
+ ],
  "business": {
   "phones": [
-   "917780280463"
+   "+917780280463"
   ],
   "emails": [
    "marketing@elaan-interior.com",
@@ -32,6 +35,18 @@
    "Request a Call Back"
   ]
  },
+ "stats": {
+  "items": [
+   [
+    "25",
+    "Years of Designing Residential Projects"
+   ],
+   [
+    "600+",
+    "Projects Designed and Executed World-wide"
+   ]
+  ]
+ },
  "intro": {
   "eyebrow": "About",
   "heading": [
@@ -40,16 +55,12 @@
   ],
   "paragraphs": [
    [
-    "/",
-    8
-   ],
-   [
-    "/",
-    9
+    "/about-us",
+    4
    ],
    [
     "/about-us",
-    17
+    5
    ],
    [
     "/about-us",
@@ -58,6 +69,14 @@
    [
     "/about-us",
     19
+   ],
+   [
+    "/about-us",
+    20
+   ],
+   [
+    "/",
+    9
    ]
   ],
   "image": "m055",
@@ -73,31 +92,38 @@
     "title": [
      "/",
      2
-    ]
+    ],
+    "image": "m082"
    },
    {
     "title": [
      "/",
      3
-    ]
+    ],
+    "image": "m062"
    },
    {
     "title": [
      "/",
      4
-    ]
+    ],
+    "image": "m088"
    },
    {
     "title": [
      "/",
      5
-    ]
+    ],
+    "text": [
+     "/",
+     8
+    ],
+    "image": "m007"
    }
   ]
  },
  "servicePages": [
   {
-   "slug": "residential-interior-designers",
    "title": [
     "/luxury-interior-designers-in-hyderabad",
     2
@@ -105,7 +131,7 @@
    "paragraphs": [
     [
      "/luxury-interior-designers-in-hyderabad",
-     1
+     3
     ]
    ],
    "images": [
@@ -116,15 +142,14 @@
    ]
   },
   {
-   "slug": "commercial-interior-designers",
    "title": [
     "/luxury-interior-designers-in-hyderabad",
-    7
+    6
    ],
    "paragraphs": [
     [
      "/luxury-interior-designers-in-hyderabad",
-     6
+     8
     ]
    ],
    "images": [
@@ -135,15 +160,14 @@
    ]
   },
   {
-   "slug": "hospitality-interior-designers",
    "title": [
     "/luxury-interior-designers-in-hyderabad",
-    11
+    10
    ],
    "paragraphs": [
     [
      "/luxury-interior-designers-in-hyderabad",
-     10
+     12
     ]
    ],
    "images": [
@@ -202,14 +226,299 @@
    }
   ]
  },
- "contact": {
+ "featured": {
   "heading": [
-   "/contact-us",
-   0
-  ],
-  "intro": [
-   "/contact-us",
+   "/luxury-interior-designers-in-hyderabad",
    2
+  ],
+  "images": [
+   "m062",
+   "m063",
+   "m064",
+   "m065",
+   "m066",
+   "m067",
+   "m068",
+   "m069"
+  ]
+ },
+ "blog": {
+  "posts": [
+   [
+    "m027",
+    [
+     "/blogs",
+     3
+    ],
+    [
+     "/blogs",
+     6
+    ]
+   ],
+   [
+    "m028",
+    [
+     "/blogs",
+     8
+    ],
+    [
+     "/blogs",
+     10
+    ]
+   ],
+   [
+    "m029",
+    [
+     "/blogs",
+     12
+    ],
+    [
+     "/blogs",
+     15
+    ]
+   ],
+   [
+    "m030",
+    [
+     "/blogs",
+     17
+    ],
+    [
+     "/blogs",
+     19
+    ]
+   ],
+   [
+    "m031",
+    [
+     "/blogs",
+     21
+    ],
+    [
+     "/blogs",
+     24
+    ]
+   ],
+   [
+    "m032",
+    [
+     "/blogs",
+     26
+    ],
+    [
+     "/blogs",
+     28
+    ]
+   ],
+   [
+    "m033",
+    [
+     "/blogs",
+     30
+    ],
+    [
+     "/blogs",
+     33
+    ]
+   ],
+   [
+    "m034",
+    [
+     "/blogs",
+     35
+    ],
+    [
+     "/blogs",
+     37
+    ]
+   ],
+   [
+    "m035",
+    [
+     "/blogs",
+     39
+    ],
+    [
+     "/blogs",
+     41
+    ]
+   ],
+   [
+    "m036",
+    [
+     "/blogs",
+     43
+    ],
+    [
+     "/blogs",
+     46
+    ]
+   ],
+   [
+    "m037",
+    [
+     "/blogs",
+     48
+    ],
+    [
+     "/blogs",
+     51
+    ]
+   ],
+   [
+    "m038",
+    [
+     "/blogs",
+     53
+    ],
+    [
+     "/blogs",
+     55
+    ]
+   ],
+   [
+    "m039",
+    [
+     "/blogs",
+     57
+    ],
+    [
+     "/blogs",
+     59
+    ]
+   ],
+   [
+    "m040",
+    [
+     "/blogs",
+     61
+    ],
+    [
+     "/blogs",
+     63
+    ]
+   ],
+   [
+    "m041",
+    [
+     "/blogs",
+     65
+    ],
+    [
+     "/blogs",
+     68
+    ]
+   ],
+   [
+    "m042",
+    [
+     "/blogs",
+     70
+    ],
+    [
+     "/blogs",
+     72
+    ]
+   ],
+   [
+    "m043",
+    [
+     "/blogs",
+     74
+    ],
+    [
+     "/blogs",
+     76
+    ]
+   ],
+   [
+    "m044",
+    [
+     "/blogs",
+     78
+    ],
+    [
+     "/blogs",
+     81
+    ]
+   ],
+   [
+    "m045",
+    [
+     "/blogs",
+     83
+    ],
+    [
+     "/blogs",
+     86
+    ]
+   ],
+   [
+    "m046",
+    [
+     "/blogs",
+     88
+    ],
+    [
+     "/blogs",
+     91
+    ]
+   ],
+   [
+    "m047",
+    [
+     "/blogs",
+     93
+    ],
+    [
+     "/blogs",
+     95
+    ]
+   ],
+   [
+    "m048",
+    [
+     "/blogs",
+     97
+    ],
+    [
+     "/blogs",
+     100
+    ]
+   ],
+   [
+    "m049",
+    [
+     "/blogs",
+     105
+    ],
+    [
+     "/blogs",
+     108
+    ]
+   ],
+   [
+    "m050",
+    [
+     "/blogs",
+     110
+    ],
+    [
+     "/blogs",
+     113
+    ]
+   ],
+   [
+    "m051",
+    [
+     "/blogs",
+     115
+    ],
+    [
+     "/blogs",
+     118
+    ]
+   ]
   ]
  },
  "aboutPage": {
@@ -220,101 +529,106 @@
   "intro": [
    [
     "/about-us",
-    17
+    4
    ],
    [
     "/about-us",
-    18
-   ],
-   [
-    "/about-us",
-    19
+    5
    ]
   ],
   "sections": [
    {
     "heading": [
-     "/",
-     12
+     "/about-us",
+     3
     ],
     "paragraphs": [
      [
-      "/",
-      14
-     ],
-     [
-      "/",
-      16
-     ],
-     [
-      "/",
+      "/about-us",
       18
      ],
      [
-      "/",
+      "/about-us",
+      19
+     ],
+     [
+      "/about-us",
       20
-     ],
-     [
-      "/",
-      22
-     ],
-     [
-      "/",
-      24
-     ],
-     [
-      "/",
-      26
-     ],
-     [
-      "/",
-      28
-     ],
-     [
-      "/",
-      30
-     ],
-     [
-      "/",
-      32
-     ],
-     [
-      "/",
-      34
-     ],
-     [
-      "/",
-      36
-     ],
-     [
-      "/",
-      38
-     ],
-     [
-      "/",
-      40
-     ],
-     [
-      "/",
-      42
      ]
     ]
    }
   ],
   "images": [
    "m055",
-   "m052"
+   "m053",
+   "m054",
+   "m056",
+   "m057",
+   "m058",
+   "m059",
+   "m060"
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": [
+     "/luxury-interior-designers-in-hyderabad",
+     0,
+     0
+    ],
+    "images": [
+     [
+      "/luxury-interior-designers-in-hyderabad",
+      4
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/luxury-interior-designers-in-hyderabad",
+     0,
+     1
+    ],
+    "images": [
+     [
+      "/luxury-interior-designers-in-hyderabad",
+      9
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/luxury-interior-designers-in-hyderabad",
+     0,
+     2
+    ],
+    "images": [
+     [
+      "/luxury-interior-designers-in-hyderabad",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ "contact": {
+  "heading": [
+   "/contact-us",
+   0
+  ],
+  "intro": [
+   "/contact-us",
+   2
   ]
  },
  "labels": {
   "about": "About Us",
   "services": "Our Services",
-  "process": "Process",
   "gallery": "Portfolio",
-  "clients": "Clients",
-  "team": "Team",
-  "news": "News",
-  "contact": "Contact Us"
+  "blog": "Blogs",
+  "contact": "Contact Us",
+  "careers": "Jobs"
  },
  "footer": {
   "about": [
@@ -337,101 +651,11 @@
    [
     "/",
     5
-   ],
-   [
-    "/",
-    2
-   ],
-   [
-    "/",
-    3
    ]
   ]
  },
- "decorative": [
-  "m022",
-  "m023",
-  "m024",
-  "m025",
-  "m026",
-  "m027",
-  "m028",
-  "m029",
-  "m030",
-  "m031",
-  "m032",
-  "m033",
-  "m034",
-  "m035",
-  "m036",
-  "m037",
-  "m038",
-  "m039",
-  "m040",
-  "m043",
-  "m044",
-  "m045",
-  "m046",
-  "m047",
-  "m048",
-  "m049",
-  "m050",
-  "m051",
-  "m053",
-  "m054",
-  "m056",
-  "m057",
-  "m058",
-  "m059",
-  "m060",
-  "m061",
-  "m062",
-  "m063",
-  "m064",
-  "m065",
-  "m066",
-  "m067",
-  "m068",
-  "m069",
-  "m070",
-  "m071",
-  "m072",
-  "m073",
-  "m074",
-  "m075",
-  "m076",
-  "m077",
-  "m078",
-  "m079",
-  "m080",
-  "m081",
-  "m082",
-  "m083",
-  "m084",
-  "m085",
-  "m086",
-  "m087",
-  "m088",
-  "m089",
-  "m090",
-  "m091",
-  "m092",
-  "m093",
-  "m094",
-  "m095",
-  "m096",
-  "m097",
-  "m098",
-  "m099",
-  "m100",
-  "m101",
-  "m102",
-  "m103",
-  "m104",
-  "m105",
-  "m106",
-  "m107",
-  "m108",
-  "m109"
- ]
+ "pages": {
+  "/job-openings": "careers",
+  "/blogs": "blog"
+ }
 }

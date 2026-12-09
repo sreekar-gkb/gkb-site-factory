@@ -3,11 +3,11 @@
  "hero": "m023",
  "intro": "m007",
  "featured": [
+  "m009",
   "m022",
   "m024",
-  "m025",
   "m026",
-  "m027",
+  "m029",
   "m036",
   "m037"
  ],
@@ -31,5 +31,5 @@
   "m021",
   "m038"
  ],
- "notes": "Excellent collection of sharp, high-resolution interior project visualizations and finished spaces across living rooms, bedrooms, and modular kitchens."
+ "notes": "Features clean, high-resolution interior renders and photos alongside factory machinery shots, architectural elevation drawings, and stock graphics."
 }

@@ -1,18 +1,18 @@
 {
  "passed": false,
- "at": "2026-12-08T17:54:34.183Z",
+ "at": "2026-12-09T08:40:04.789Z",
  "lighthouse": {
-  "perf": 95,
+  "perf": 93,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 2.7,
-  "cls": 0,
-  "tbt_ms": 17,
-  "weight_kb": 286,
+  "lcp_s": 2.8,
+  "cls": 0.005,
+  "tbt_ms": 48,
+  "weight_kb": 464,
   "runs": [
-   95,
-   95,
-   95
+   92,
+   93,
+   93
   ]
  },
  "results": [
@@ -27,12 +27,12 @@
    "details": ""
   },
   {
-   "check": "all 20 photos appear and load",
+   "check": "all 98 photos appear and load",
    "pass": true,
    "details": "missing 0 ; broken 0 "
   },
   {
-   "check": "all 1018 text blocks and contact facts present",
+   "check": "all 988 text blocks and contact facts present",
    "pass": true,
    "details": ""
   },
@@ -63,8 +63,8 @@
   },
   {
    "check": "accessibility: no serious/critical axe issues",
-   "pass": true,
-   "details": ""
+   "pass": false,
+   "details": "/ scrollable-region-focusable (1): .sx__tile.p-plane[data-astro-cid-6zw4dihk=\"\"]:nth-child(4) > .sx__flip[href$=\"contact-us\"][data-astro-cid-6zw4dihk=\"\"] > .sx__back.t-accent.p-text"
   },
   {
    "check": "demo chat assistant opens and answers from site facts",
@@ -83,13 +83,13 @@
   },
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
-   "pass": true,
-   "details": "LCP 0.86 s, 226 KB loaded before scrolling (46 KB JS)"
+   "pass": false,
+   "details": "LCP 3.54 s, 417 KB loaded before scrolling (157 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
    "pass": true,
-   "details": "1097 chars"
+   "details": "1365 chars"
   },
   {
    "check": "every photo, frame and section has its content (phone and desktop, every page)",
@@ -99,7 +99,7 @@
   {
    "check": "photos shown well: not stretched, not cropped away, not repeated, no overlapping sections",
    "pass": false,
-   "details": "phone /2022/08/25/here-are-the-details-of-the-interior-designing-trends-over-the-decades: stretched or blurry: pageHero: m052.webp 200px shown 355px wide | phone /2022/08/25/here-are-the-six-best-wall-paper-trends: stretched or blurry: pageHero: m052.webp 200px shown 355px wide | phone /2022/08/25/the-ultimate-guide-to-luxury-interior-lighting: stretched or blurry: pageHero: m052.webp 200px shown 355px wide | phone /2022/10/07/top-modern-luxury-villa-design-ideas-that-will-transform-your-interiors: stretched or blurry: pageHero: m052.webp 200px shown 355px wide | phone /2023/05/03/creating-interiors-for-hyderabad-villas: stretched or blurry: pageHero: m052.webp 200px shown 355px wide | phone /2023/05/03/how-interior-designers-can-customize-your-homes-interior-to-make-a-big-impact: stretched or blurry: pageHero: m052.webp 200px shown 355px wide | phone /2023/05/03/ideas-for-minimalist-interior-design-the-traditional-method-of-decorating-a-small-space: stretched or blurry: pageHero: m052.webp 200px shown 355px wide | phone /2023/11/14/luxury-interior-designing-company-in-hyderabad: stretched or blurry: pageHero: m052.webp 200px shown 355px wide"
+   "details": "phone /: the same photo twice: m083.webp x3 (about, page), m082.webp x3 (services, page), m062.webp x2 (services, page) | desktop /: stretched or blurry: projects: m069.webp 300px shown 602px wide | desktop /: cropped too hard: projects: m069.webp (300x212 in a 602x230 frame) | desktop /: the same photo twice: m083.webp x3 (about, page), m082.webp x3 (services, page), m062.webp x2 (services, page)"
   },
   {
    "check": "contact map pins the business (phone and desktop)",
@@ -112,9 +112,9 @@
    "details": ""
   },
   {
-   "check": "components work (lightbox, cards and links, forms)",
-   "pass": false,
-   "details": "/: photo 1 (m052) does not open in the lightbox | /2016/07/15/elevating-home-decor-in-hyderabad-a-dive-into-premium-interior-design-with-elaan-interiors: photo 1 (m052) does not open in the lightbox | /2016/07/15/exploring-the-world-of-premium-interior-design-in-hyderabad-with-elaan-interiors: photo 1 (m052) does not open in the lightbox | /2016/07/15/transform-your-home-with-premium-interior-design-in-hyderabad-a-glimpse-into-elaan-interiors: photo 1 (m052) does not open in the lightbox | /2016/07/15/transform-your-space-the-art-of-interior-design-in-hyderabad-with-elaan-interiors: photo 1 (m052) does not open in the lightbox | /2016/07/15/transform-your-space-the-elegance-of-premium-interior-design-in-hyderabad-with-elaan-interiors: photo 1 (m052) does not open in the lightbox | /2016/07/15/transforming-spaces-the-art-of-interior-design-in-hyderabad-with-elaan-interiors: photo 1 (m052) does not open in the lightbox | /2016/07/15/transforming-spaces-the-excellence-of-interior-design-in-hyderabad-with-elaan-interiors: photo 1 (m052) does not open in the lightbox"
+   "check": "components work (filters, cards and links, lightbox, forms)",
+   "pass": true,
+   "details": ""
   },
   {
    "check": "every call, email and WhatsApp link is theirs",
@@ -129,7 +129,7 @@
   {
    "check": "every page on a phone: no layout shift, right-sized photos, light first load",
    "pass": true,
-   "details": "heaviest: /contact-us 805 KB"
+   "details": "heaviest: /contact-us 697 KB"
   },
   {
    "check": "no console or network errors",
@@ -139,12 +139,12 @@
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "319 frames, 95th percentile 16.7 ms, 0 over 50 ms"
+   "details": "315 frames, 95th percentile 16.7 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":95,\"a11y\":100,\"bp\":100,\"lcp_s\":2.7,\"cls\":0,\"tbt_ms\":17,\"weight_kb\":286,\"runs\":[95,95,95]}"
+   "details": "{\"perf\":93,\"a11y\":100,\"bp\":100,\"lcp_s\":2.8,\"cls\":0.005,\"tbt_ms\":48,\"weight_kb\":464,\"runs\":[92,93,93]}"
   }
  ]
 }

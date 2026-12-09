@@ -4,11 +4,11 @@
   "hero": "m023",
   "intro": "m007",
   "featured": [
+   "m009",
    "m022",
    "m024",
-   "m025",
    "m026",
-   "m027",
+   "m029",
    "m036",
    "m037"
   ],
@@ -32,36 +32,30 @@
    "m021",
    "m038"
   ],
-  "notes": "Excellent collection of sharp, high-resolution interior project visualizations and finished spaces across living rooms, bedrooms, and modular kitchens."
+  "notes": "Features clean, high-resolution interior renders and photos alongside factory machinery shots, architectural elevation drawings, and stock graphics."
  },
  "rounds": [
   {
    "round": 1,
    "model": "openai/gpt-oss-120b",
    "problems": [
-    "clients: [\"/\",21] is not a list",
-    "stats.items[0] label is only a number: point the label to the words that say what the number counts",
-    "hero.image m003 is a decorative image: use m023"
+    "hero.image m003 is a decorative image: use m023",
+    "the about text has only 24 words while their site has paragraphs of 61 words: point intro.paragraphs / aboutPage.intro to their full about paragraphs"
    ],
-   "unused": null,
+   "unused": 5,
    "bigUnused": 0,
    "dropped": []
   },
   {
    "round": 2,
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "problems": [
-    "clients: [\"/\",21] is not a list"
-   ],
-   "unused": null,
-   "bigUnused": 0,
-   "dropped": []
+   "error": "Expected ',' or ']' after array element in JSON at position 2646 (line 1 column 2647)"
   },
   {
    "round": 3,
    "model": "openai/gpt-oss-120b",
    "problems": [
-    "clients: [\"/\",21] is not a list"
+    "contact: no block /contact#91 (that page has 26 blocks)"
    ],
    "unused": null,
    "bigUnused": 0,
@@ -73,16 +67,12 @@
    "problems": [],
    "unused": 2,
    "bigUnused": 0,
-   "dropped": [
-    "clients: no names or logos"
-   ]
+   "dropped": []
   }
  ],
  "result": {
-  "dropped": [
-   "clients: no names or logos"
-  ],
-  "photos": "21/38",
+  "dropped": [],
+  "photos": "23/38",
   "sections": [
    "hero",
    "intro",
@@ -91,24 +81,20 @@
    "featured",
    "stats",
    "testimonials",
-   "process",
+   "aboutPage",
    "gallery",
-   "video",
    "contact"
   ],
   "unused": 2,
   "pages": [
    "/ (home)",
-   "/about (page)",
-   "/renders (gallery + more)",
-   "/modular-factory (gallery + more)",
+   "/about (about)",
+   "/renders (gallery)",
+   "/modular-factory (gallery)",
    "/completed-projects (gallery)",
    "/contact (contact + more)"
   ],
   "pageNotes": [
-   "pages: / is not one of their pages (ignored)",
-   "pages: \"about\" does not fit /about (ignored)",
-   "process: their site has no page for it, so it is shown on the home page",
    "menu: / (\"Home\") repeats a menu entry: left out of the menu"
   ]
  }
