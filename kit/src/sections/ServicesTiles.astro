@@ -44,8 +44,11 @@ const { tone = 't-base' } = Astro.props as { tone?: string };
   .sx__icon { color: var(--accent-text); }
   .sx h3 { position: absolute; z-index: 1; left: 20px; right: 20px; bottom: 18px; margin: 0; font-size: clamp(1.2rem, .6vw + 1rem, 1.6rem); color: #fff; }
   .sx__front:not(:has(img)) h3 { color: var(--ink); }
-  .sx__back { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; gap: 12px; padding: 28px; overflow: auto; border-radius: var(--r-lg); transform: rotateY(180deg); backface-visibility: hidden; }
-  .sx__back p { margin: 0; font-size: .95rem; line-height: 1.6; }
+  .sx__back { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; gap: 12px; padding: 28px; overflow: hidden; border-radius: var(--r-lg); transform: rotateY(180deg); backface-visibility: hidden; }
+  /* The back never scrolls: the whole tile is one link (to the service), so a scrolling back would be a region no
+     keyboard can reach (axe scrollable-region-focusable; Elaan, run 82). Long text is cut after six lines; the full
+     text is on the service's page. */
+  .sx__back p { margin: 0; font-size: .95rem; line-height: 1.6; display: -webkit-box; -webkit-line-clamp: 6; -webkit-box-orient: vertical; overflow: hidden; }
   .sx__back .link-arrow { margin-top: 4px; align-self: flex-start; }
   :global([data-align="center"]) .sx__back { align-items: center; }
   :global([data-align="center"]) .sx__back .link-arrow { align-self: center; }

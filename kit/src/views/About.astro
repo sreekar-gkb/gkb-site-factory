@@ -2,14 +2,16 @@
 import Img from '../components/Img.astro';
 import PhotoLink from '../components/PhotoLink.astro';
 import { site } from '../lib/site';
+import { notOnHome } from '../lib/recipe';
 // embedded: shown on the home page because their site has no About page of its own; the opening block is left out
 // when it repeats the home page's intro word for word.
 const { embedded = false } = Astro.props as { embedded?: boolean };
-const a = site.aboutPage!;
+// Embedded, it leaves out the photos the home page shows already (the intro photo is usually one).
+const a = embedded ? { ...site.aboutPage!, images: notOnHome(site.aboutPage!.images) } : site.aboutPage!;
 const [lead, ...rest] = a.intro;
 const dup = embedded && !!site.intro && a.intro.every(p => site.intro!.paragraphs.includes(p));
 // Duplicates removed first: the intro photo is often also their first About photo (it pushed a photo off the page).
-const sidePhotos = dup ? [] : [...new Set((site.intro ? [site.intro.image] : []).concat(a.images))].slice(0, 2);
+const sidePhotos = dup ? [] : [...new Set((site.intro && !embedded ? [site.intro.image] : []).concat(a.images))].slice(0, 2);
 // Every other About photo goes in the band below (never dropped); one or two get wide frames instead of squares.
 const stripPhotos = a.images.filter(id => !sidePhotos.includes(id));
 ---

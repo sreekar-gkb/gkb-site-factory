@@ -2,11 +2,12 @@
 // Gallery grouped by room, like the business's own gallery, with filter chips and the lightbox.
 import PhotoLink from '../components/PhotoLink.astro';
 import { site, pages } from '../lib/site';
-import { sharpLast } from '../lib/recipe';
+import { sharpLast, notOnHome } from '../lib/recipe';
 // ref = which of their gallery groups this page shows ("2" or "0,3": their own gallery pages per category);
 // without one, every group, with filter chips and a link to each group's own page where their site has one.
-const { ref } = Astro.props as { ref?: string };
-const all = site.gallery!.groups;
+// onHome: shown on the home page (their site has no gallery page): photos the home page shows already are left out.
+const { ref, onHome = false } = Astro.props as { ref?: string; onHome?: boolean };
+const all = onHome ? site.gallery!.groups.map(g => ({ ...g, images: notOnHome(g.images) })).filter(g => g.images.length) : site.gallery!.groups;
 const pick = ref ? ref.split(',').map(Number).filter(n => all[n]) : [];
 const groups = pick.length ? pick.map(n => all[n]) : all;
 const pageOf = (k: number) => pages.find(p => p.kind === 'gallery' && p.ref && p.ref.split(',').map(Number).includes(k) && p.ref !== ref)?.path;

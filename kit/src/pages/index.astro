@@ -68,9 +68,9 @@ const left = {
   {site.video && <section class:list={['section--tight', tone()]}><div class="wrap" style="max-width:1040px"><Video /></div></section>}
   {left.about && <About embedded />}
   {left.process && <Process />}
-  {svcLeft.map(s => <Service slug={s.slug} />)}
+  {svcLeft.map(s => <Service slug={s.slug} onHome />)}
   {left.products && <Products />}
-  {left.gallery && <Gallery />}
+  {left.gallery && <Gallery onHome />}
   {left.team && <Team />}
   {left.news && <News />}
   {left.blog && <Blog />}

@@ -103,6 +103,19 @@ export function borrowed(slot: string, n = 1): string[] {
 }
 
 /** Parameters of a slot that its variant honours (catalog.json "params"), defaults left out. */
+/**
+ * Photos the home page's own sections show (hero, intro, services, projects, call to action and every borrowed one).
+ * Content of a page their site does not have is shown on the home page below them (About, a service, the gallery):
+ * there it leaves these photos out, so the home page shows each photo once (Elaan, run 82, 9 Dec 2026: the intro
+ * photo and two service photos came back in the embedded About and service sections, three times each).
+ */
+export function homeShown(): Set<string> {
+  for (const s of ['highlights', 'stats', 'reviews', 'about']) borrowed(s, 0);
+  return new Set([site.hero.image, site.intro?.image, ctaPhoto(), ...(site.featured?.images || []), ...site.services.items.map(s => s.image),
+    (site as any).stats?.image, ...[...(lent?.values() ?? [])].flat()].filter(Boolean) as string[]);
+}
+export const notOnHome = (ids: string[]) => { const h = homeShown(); return ids.filter(id => !h.has(id)); };
+
 export function params(slot: string): Record<string, string> {
   const allowed = CATALOG[slot][recipe[slot]]?.params ?? [];
   const P = CAT.params as Record<string, Record<string, string>>;
