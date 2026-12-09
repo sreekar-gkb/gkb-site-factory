@@ -1,15 +1,17 @@
 {
  "decorative": [
-  "m002",
-  "m010",
-  "m011",
-  "m012",
-  "m013",
   "m014",
   "m015",
   "m016",
   "m017",
-  "m024"
+  "m011",
+  "m012",
+  "m010",
+  "m024",
+  "m023",
+  "m022",
+  "m021",
+  "m020"
  ],
  "business": {
   "phones": [
@@ -40,58 +42,51 @@
   ],
   "image": "m001",
   "ctas": [
-   "Start Your Project",
-   "Our Portfolio"
+   "Call Now",
+   "Start Project"
   ]
  },
  "stats": {
   "items": [
    [
     "34+",
-    [
-     "/",
-     26
-    ]
+    "years of industry leadership"
+   ],
+   [
+    "10",
+    "disciplines"
    ]
   ]
  },
  "intro": {
-  "eyebrow": "The Sakae Point of View",
+  "eyebrow": "About",
   "heading": [
    "/",
-   6
+   15
   ],
   "paragraphs": [
    [
     "/",
-    7
+    16
    ],
    [
     "/",
     17
-   ],
-   [
-    "/",
-    18
    ]
   ],
-  "image": "m019",
-  "link": "Discover our approach"
+  "image": "m004",
+  "link": "Read more"
  },
  "services": {
   "heading": [
    "/services",
-   6
+   54
   ],
   "items": [
    {
     "title": [
      "/services",
      10
-    ],
-    "text": [
-     "/services",
-     11
     ],
     "image": "m009"
    },
@@ -100,18 +95,10 @@
      "/services",
      15
     ],
-    "text": [
-     "/services",
-     16
-    ],
     "image": "m006"
    },
    {
     "title": [
-     "/services",
-     19
-    ],
-    "text": [
      "/services",
      20
     ],
@@ -120,20 +107,12 @@
    {
     "title": [
      "/services",
-     24
-    ],
-    "text": [
-     "/services",
      25
     ],
     "image": "m009"
    },
    {
     "title": [
-     "/services",
-     29
-    ],
-    "text": [
      "/services",
      30
     ],
@@ -142,20 +121,12 @@
    {
     "title": [
      "/services",
-     34
-    ],
-    "text": [
-     "/services",
      35
     ],
     "image": "m021"
    },
    {
     "title": [
-     "/services",
-     39
-    ],
-    "text": [
      "/services",
      40
     ],
@@ -164,10 +135,6 @@
    {
     "title": [
      "/services",
-     44
-    ],
-    "text": [
-     "/services",
      45
     ],
     "image": "m023"
@@ -175,20 +142,12 @@
    {
     "title": [
      "/services",
-     49
-    ],
-    "text": [
-     "/services",
      50
     ],
     "image": "m005"
    },
    {
     "title": [
-     "/services",
-     54
-    ],
-    "text": [
      "/services",
      55
     ],
@@ -270,26 +229,58 @@
    12
   ],
   "images": [
-   "m018",
-   "m003",
-   "m004",
-   "m007",
-   "m008",
-   "m021",
-   "m022",
-   "m023"
+   "m001",
+   "m002",
+   "m003"
   ]
  },
  "testimonials": {
   "heading": [
    "/",
-   87
+   78
+  ],
+  "intro": [
+   "/",
+   78
   ],
   "items": [
    [
     [
      "/",
-     91
+     82
+    ],
+    [
+     "/",
+     80
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     86
+    ],
+    [
+     "/",
+     84
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     88
+    ],
+    [
+     "/",
+     87
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     90
     ],
     [
      "/",
@@ -300,7 +291,18 @@
    [
     [
      "/",
-     96
+     92
+    ],
+    [
+     "/",
+     91
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     95
     ],
     [
      "/",
@@ -311,140 +313,25 @@
    [
     [
      "/",
+     98
+    ],
+    [
+     "/",
+     97
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     102
+    ],
+    [
+     "/",
      100
     ],
-    [
-     "/",
-     99
-    ],
-    null
-   ],
-   [
-    [
-     "/",
-     109
-    ],
-    [
-     "/",
-     108
-    ],
-    null
-   ],
-   [
-    [
-     "/",
-     114
-    ],
-    [
-     "/",
-     112
-    ],
     null
    ]
-  ]
- },
- "aboutPage": {
-  "heading": [
-   "/blog",
-   1
-  ],
-  "intro": [
-   [
-    "/blog",
-    6
-   ]
-  ],
-  "sections": [
-   {
-    "heading": [
-     "/blog",
-     7
-    ],
-    "paragraphs": [
-     [
-      "/blog",
-      8
-     ]
-    ]
-   },
-   {
-    "heading": [
-     "/blog",
-     9
-    ],
-    "paragraphs": [
-     [
-      "/blog",
-      10
-     ]
-    ]
-   },
-   {
-    "heading": [
-     "/blog",
-     12
-    ],
-    "paragraphs": [
-     [
-      "/blog",
-      13
-     ]
-    ]
-   }
-  ],
-  "images": [
-   "m005",
-   "m024"
-  ]
- },
- "team": {
-  "heading": [
-   "/blog",
-   19
-  ],
-  "members": [
-   {
-    "name": [
-     "/blog",
-     21
-    ],
-    "role": [
-     "/blog",
-     22
-    ],
-    "paragraphs": [
-     [
-      "/blog",
-      23
-     ],
-     [
-      "/blog",
-      24
-     ]
-    ],
-    "image": "m025"
-   },
-   {
-    "name": [
-     "/blog",
-     26
-    ],
-    "role": [
-     "/blog",
-     27
-    ],
-    "paragraphs": [
-     [
-      "/blog",
-      28
-     ],
-     [
-      "/blog",
-      29
-     ]
-    ],
-    "image": "m026"
-   }
   ]
  },
  "gallery": {
@@ -455,13 +342,7 @@
      2
     ],
     "images": [
-     "m018",
-     "m019",
-     "m007",
-     "m008",
-     "m021",
-     "m022",
-     "m023"
+     "m019"
     ]
    }
   ]
@@ -478,21 +359,22 @@
  },
  "labels": {
   "about": "About",
-  "services": "Services",
+  "services": "Our Services",
   "gallery": "Portfolio",
-  "team": "Leadership",
-  "contact": "Start Project"
+  "contact": "Start Project",
+  "blog": "Blog"
  },
  "pages": {
-  "/blog": "about",
+  "/": "page",
+  "/services": "services",
   "/portfolio": "gallery",
   "/start-project": "contact",
-  "/services-2": "services"
+  "/blog": "blog"
  },
  "footer": {
   "about": [
    "/",
-   16
+   15
   ],
   "services": [
    [
@@ -505,19 +387,19 @@
    ],
    [
     "/services",
-    19
+    20
    ],
    [
     "/services",
-    29
+    25
    ],
    [
     "/services",
-    39
+    30
    ],
    [
     "/services",
-    54
+    35
    ]
   ]
  }

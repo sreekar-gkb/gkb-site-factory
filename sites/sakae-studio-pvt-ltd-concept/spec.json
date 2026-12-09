@@ -23,17 +23,17 @@
  "radius": "sharp",
  "home": "practice",
  "pageImages": {
-  "about": "m018",
-  "products": "m003",
-  "services": "m004",
-  "process": "m007",
-  "careers": "m008",
-  "gallery": "m021",
-  "clients": "m022",
-  "team": "m023",
-  "news": "m005",
-  "blog": "m006",
-  "contact": "m009"
+  "about": "m001",
+  "products": "m002",
+  "services": "m005",
+  "process": "m005",
+  "careers": "m005",
+  "gallery": "m005",
+  "clients": "m018",
+  "team": "m005",
+  "news": "m007",
+  "blog": "m001",
+  "contact": "m002"
  },
  "fontPair": "own-cormorant-garamond-inter",
  "ground": "green",
@@ -50,44 +50,40 @@
   "hero": "panorama",
   "about": "badge",
   "services": "stack",
-  "highlights": "photo",
-  "projects": "wall",
+  "highlights": "icons",
+  "projects": "grid",
   "stats": "inline",
   "process": "zigzag",
-  "reviews": "spotlight",
-  "logos": "marquee",
+  "reviews": "grid",
+  "logos": "wall",
   "cta": "band",
   "pageHero": "framed",
-  "footer": "wordmark"
+  "footer": "stacked"
  },
  "params": {
   "hero": {
    "flip": "no",
    "ratio": "wide",
-   "orn": "grid",
-   "align": "start"
+   "orn": "line",
+   "align": "center"
   },
   "about": {
    "flip": "no",
-   "ratio": "wide",
-   "orn": "ring"
+   "ratio": "auto",
+   "orn": "line"
   },
   "services": {
    "flip": "no",
-   "ratio": "wide",
-   "orn": "none",
+   "ratio": "auto",
+   "orn": "grid",
    "plane": "flat"
   },
   "highlights": {
-   "flip": "no",
-   "ratio": "wide",
-   "orn": "none",
-   "plane": "flat"
+   "orn": "line"
   },
   "projects": {
-   "ratio": "auto",
+   "ratio": "tall",
    "orn": "none",
-   "align": "start",
    "plane": "flat"
   },
   "stats": {
@@ -101,7 +97,8 @@
   },
   "reviews": {
    "orn": "none",
-   "align": "center"
+   "align": "start",
+   "plane": "flat"
   },
   "logos": {
    "orn": "none"
@@ -112,12 +109,12 @@
   },
   "pageHero": {
    "flip": "no",
-   "orn": "none",
-   "plane": "flat"
+   "orn": "line",
+   "plane": "layered"
   },
   "footer": {
    "orn": "none",
-   "align": "center"
+   "align": "start"
   },
   "motion": {
    "reveal": "rise",
@@ -130,42 +127,38 @@
    "params": {
     "flip": "no",
     "ratio": "wide",
-    "orn": "grid",
-    "align": "start"
+    "orn": "line",
+    "align": "center"
    }
   },
   "about": {
    "variant": "badge",
    "params": {
     "flip": "no",
-    "ratio": "wide",
-    "orn": "ring"
+    "ratio": "auto",
+    "orn": "line"
    }
   },
   "services": {
    "variant": "stack",
    "params": {
     "flip": "no",
-    "ratio": "wide",
-    "orn": "none",
+    "ratio": "auto",
+    "orn": "grid",
     "plane": "flat"
    }
   },
   "highlights": {
-   "variant": "photo",
+   "variant": "icons",
    "params": {
-    "flip": "no",
-    "ratio": "wide",
-    "orn": "none",
-    "plane": "flat"
+    "orn": "line"
    }
   },
   "projects": {
-   "variant": "wall",
+   "variant": "grid",
    "params": {
-    "ratio": "auto",
+    "ratio": "tall",
     "orn": "none",
-    "align": "start",
     "plane": "flat"
    }
   },
@@ -178,10 +171,11 @@
   },
   "process": null,
   "reviews": {
-   "variant": "spotlight",
+   "variant": "grid",
    "params": {
     "orn": "none",
-    "align": "center"
+    "align": "start",
+    "plane": "flat"
    }
   },
   "logos": null,
@@ -196,15 +190,15 @@
    "variant": "framed",
    "params": {
     "flip": "no",
-    "orn": "none",
-    "plane": "flat"
+    "orn": "line",
+    "plane": "layered"
    }
   },
   "footer": {
-   "variant": "wordmark",
+   "variant": "stacked",
    "params": {
     "orn": "none",
-    "align": "center"
+    "align": "start"
    }
   },
   "motion": {
@@ -215,5 +209,5 @@
    }
   }
  },
- "note": "The deep green ground and gold accents reflect the studio's earthy brand palette, while the architectural grid textures and sharp rectangular shapes mirror their precise engineering consultancy identity. (chosen by qwen/qwen3.8-27b; brand colours #604830, #786048, #786030, #fbbf24, #d4af37, #e8c96a)"
+ "note": "The design leverages the brand's deep green and gold palette with a sharp, architectural structure and slow, drifting motion to convey the precision and luxury of a high-end architectural consultancy. (chosen by qwen/qwen3.8-27b; brand colours #604830, #786048, #786030, #fbbf24, #d4af37, #e8c96a)"
 }

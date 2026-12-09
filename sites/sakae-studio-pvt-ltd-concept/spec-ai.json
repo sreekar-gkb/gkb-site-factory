@@ -38,31 +38,31 @@
     "about": "stack",
     "services": "stack",
     "highlights": "photo",
-    "projects": "wall",
+    "projects": "mosaic",
     "stats": "band",
     "process": "zigzag",
-    "reviews": "split",
-    "logos": "marquee",
-    "cta": "card",
+    "reviews": "grid",
+    "logos": "wall",
+    "cta": "photo",
     "pageHero": "framed",
-    "footer": "wordmark"
+    "footer": "stacked"
    },
    "params": {
     "hero": {
      "flip": "no",
      "ratio": "wide",
-     "orn": "grid",
-     "align": "start"
+     "orn": "line",
+     "align": "center"
     },
     "about": {
      "flip": "no",
-     "orn": "line",
+     "orn": "none",
      "plane": "layered"
     },
     "services": {
      "flip": "no",
-     "ratio": "tall",
-     "orn": "none",
+     "ratio": "auto",
+     "orn": "grid",
      "plane": "flat"
     },
     "highlights": {
@@ -72,10 +72,9 @@
      "plane": "flat"
     },
     "projects": {
-     "ratio": "auto",
      "orn": "none",
-     "align": "start",
-     "plane": "flat"
+     "align": "center",
+     "plane": "layered"
     },
     "stats": {
      "align": "center"
@@ -86,36 +85,32 @@
      "plane": "flat"
     },
     "reviews": {
-     "flip": "no",
-     "ratio": "tall",
      "orn": "none",
+     "align": "start",
      "plane": "flat"
     },
     "logos": {
-     "flip": "no",
      "orn": "none"
     },
     "cta": {
-     "flip": "no",
-     "orn": "none",
-     "align": "start",
-     "plane": "layered"
+     "ratio": "auto",
+     "align": "center"
     },
     "pageHero": {
      "flip": "no",
-     "orn": "none",
-     "plane": "flat"
+     "orn": "line",
+     "plane": "layered"
     },
     "footer": {
      "orn": "none",
-     "align": "center"
+     "align": "start"
     },
     "motion": {
      "reveal": "rise",
      "pace": "even"
     }
    },
-   "why": "The deep green ground and gold accents reflect the studio's earthy brand palette, while the architectural grid textures and sharp rectangular shapes mirror their precise engineering consultancy identity.",
+   "why": "The design leverages the brand's deep green and gold palette with a sharp, architectural structure and slow, drifting motion to convey the precision and luxury of a high-end architectural consultancy.",
    "model": "qwen/qwen3.8-27b"
   },
   "problems": []
@@ -126,8 +121,8 @@
    "params": {
     "flip": "no",
     "ratio": "wide",
-    "orn": "grid",
-    "align": "start"
+    "orn": "line",
+    "align": "center"
    },
    "why": "model"
   },
@@ -135,7 +130,7 @@
    "variant": "stack",
    "params": {
     "flip": "no",
-    "orn": "line",
+    "orn": "none",
     "plane": "layered"
    },
    "why": "model"
@@ -144,8 +139,8 @@
    "variant": "stack",
    "params": {
     "flip": "no",
-    "ratio": "tall",
-    "orn": "none",
+    "ratio": "auto",
+    "orn": "grid",
     "plane": "flat"
    },
    "why": "index is used by nestova-interiors-concept"
@@ -161,12 +156,11 @@
    "why": "ribbon is used by rainbow-home-renovation-concept"
   },
   "projects": {
-   "variant": "wall",
+   "variant": "mosaic",
    "params": {
-    "ratio": "auto",
     "orn": "none",
-    "align": "start",
-    "plane": "flat"
+    "align": "center",
+    "plane": "layered"
    },
    "why": "model"
   },
@@ -182,45 +176,42 @@
    "shown": false
   },
   "reviews": {
-   "variant": "split",
+   "variant": "grid",
    "params": {
-    "flip": "no",
-    "ratio": "tall",
     "orn": "none",
+    "align": "start",
     "plane": "flat"
    },
    "why": "model"
   },
   "logos": {
-   "variant": "marquee",
+   "variant": "wall",
    "shown": false
   },
   "cta": {
-   "variant": "card",
+   "variant": "photo",
    "params": {
-    "flip": "no",
-    "orn": "none",
-    "align": "start",
-    "plane": "layered"
+    "ratio": "auto",
+    "align": "center"
    },
-   "why": "model"
+   "why": "model variant, parameters changed"
   },
   "pageHero": {
    "variant": "framed",
    "params": {
     "flip": "no",
-    "orn": "none",
-    "plane": "flat"
+    "orn": "line",
+    "plane": "layered"
    },
-   "why": "model variant, parameters changed"
+   "why": "model"
   },
   "footer": {
-   "variant": "wordmark",
+   "variant": "stacked",
    "params": {
     "orn": "none",
-    "align": "center"
+    "align": "start"
    },
-   "why": "model variant, parameters changed"
+   "why": "model"
   },
   "motion": {
    "variant": "drift",
@@ -228,7 +219,7 @@
     "reveal": "rise",
     "pace": "even"
    },
-   "why": "model variant, parameters changed"
+   "why": "model"
   }
  },
  "capacity": {
@@ -349,17 +340,17 @@
   "radius": "sharp",
   "home": "practice",
   "pageImages": {
-   "about": "m018",
-   "products": "m003",
-   "services": "m004",
-   "process": "m007",
-   "careers": "m008",
-   "gallery": "m021",
-   "clients": "m022",
-   "team": "m023",
-   "news": "m005",
-   "blog": "m006",
-   "contact": "m009"
+   "about": "m001",
+   "products": "m002",
+   "services": "m009",
+   "process": "m014",
+   "careers": "m015",
+   "gallery": "m016",
+   "clients": "m018",
+   "team": "m005",
+   "news": "m007",
+   "blog": "m001",
+   "contact": "m002"
   },
   "fontPair": "own-cormorant-garamond-inter",
   "ground": "green",
@@ -377,31 +368,31 @@
    "about": "stack",
    "services": "stack",
    "highlights": "photo",
-   "projects": "wall",
+   "projects": "mosaic",
    "stats": "band",
    "process": "zigzag",
-   "reviews": "split",
-   "logos": "marquee",
-   "cta": "card",
+   "reviews": "grid",
+   "logos": "wall",
+   "cta": "photo",
    "pageHero": "framed",
-   "footer": "wordmark"
+   "footer": "stacked"
   },
   "params": {
    "hero": {
     "flip": "no",
     "ratio": "wide",
-    "orn": "grid",
-    "align": "start"
+    "orn": "line",
+    "align": "center"
    },
    "about": {
     "flip": "no",
-    "orn": "line",
+    "orn": "none",
     "plane": "layered"
    },
    "services": {
     "flip": "no",
-    "ratio": "tall",
-    "orn": "none",
+    "ratio": "auto",
+    "orn": "grid",
     "plane": "flat"
    },
    "highlights": {
@@ -411,10 +402,9 @@
     "plane": "flat"
    },
    "projects": {
-    "ratio": "auto",
     "orn": "none",
-    "align": "start",
-    "plane": "flat"
+    "align": "center",
+    "plane": "layered"
    },
    "stats": {
     "align": "center"
@@ -425,28 +415,25 @@
     "plane": "flat"
    },
    "reviews": {
-    "flip": "no",
-    "ratio": "tall",
     "orn": "none",
+    "align": "start",
     "plane": "flat"
    },
    "logos": {
     "orn": "none"
    },
    "cta": {
-    "flip": "no",
-    "orn": "none",
-    "align": "start",
-    "plane": "layered"
+    "ratio": "auto",
+    "align": "center"
    },
    "pageHero": {
     "flip": "no",
-    "orn": "none",
-    "plane": "flat"
+    "orn": "line",
+    "plane": "layered"
    },
    "footer": {
     "orn": "none",
-    "align": "center"
+    "align": "start"
    },
    "motion": {
     "reveal": "rise",
@@ -459,15 +446,15 @@
     "params": {
      "flip": "no",
      "ratio": "wide",
-     "orn": "grid",
-     "align": "start"
+     "orn": "line",
+     "align": "center"
     }
    },
    "about": {
     "variant": "stack",
     "params": {
      "flip": "no",
-     "orn": "line",
+     "orn": "none",
      "plane": "layered"
     }
    },
@@ -475,8 +462,8 @@
     "variant": "stack",
     "params": {
      "flip": "no",
-     "ratio": "tall",
-     "orn": "none",
+     "ratio": "auto",
+     "orn": "grid",
      "plane": "flat"
     }
    },
@@ -490,12 +477,11 @@
     }
    },
    "projects": {
-    "variant": "wall",
+    "variant": "mosaic",
     "params": {
-     "ratio": "auto",
      "orn": "none",
-     "align": "start",
-     "plane": "flat"
+     "align": "center",
+     "plane": "layered"
     }
    },
    "stats": {
@@ -506,37 +492,34 @@
    },
    "process": null,
    "reviews": {
-    "variant": "split",
+    "variant": "grid",
     "params": {
-     "flip": "no",
-     "ratio": "tall",
      "orn": "none",
+     "align": "start",
      "plane": "flat"
     }
    },
    "logos": null,
    "cta": {
-    "variant": "card",
+    "variant": "photo",
     "params": {
-     "flip": "no",
-     "orn": "none",
-     "align": "start",
-     "plane": "layered"
+     "ratio": "auto",
+     "align": "center"
     }
    },
    "pageHero": {
     "variant": "framed",
     "params": {
      "flip": "no",
-     "orn": "none",
-     "plane": "flat"
+     "orn": "line",
+     "plane": "layered"
     }
    },
    "footer": {
-    "variant": "wordmark",
+    "variant": "stacked",
     "params": {
      "orn": "none",
-     "align": "center"
+     "align": "start"
     }
    },
    "motion": {
@@ -547,7 +530,7 @@
     }
    }
   },
-  "note": "The deep green ground and gold accents reflect the studio's earthy brand palette, while the architectural grid textures and sharp rectangular shapes mirror their precise engineering consultancy identity. (chosen by qwen/qwen3.8-27b; brand colours #604830, #786048, #786030, #fbbf24, #d4af37, #e8c96a)"
+  "note": "The design leverages the brand's deep green and gold palette with a sharp, architectural structure and slow, drifting motion to convey the precision and luxury of a high-end architectural consultancy. (chosen by qwen/qwen3.8-27b; brand colours #604830, #786048, #786030, #fbbf24, #d4af37, #e8c96a)"
  },
  "contrast": [
   {
