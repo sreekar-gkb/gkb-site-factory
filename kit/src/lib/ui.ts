@@ -14,6 +14,9 @@
 //   img[loading=lazy]       start downloading about two screens ahead (native lazy loading starts too late inside
 //                           CSS columns and sideways rails, so photos landed after they were already on screen)
 //   GKB watermark + chat    hide while the footer credit band is on screen (an open chat stays)
+// The lightbox's styles load with the page (all CSS is inlined, astro.config.mjs): loaded on first click they were a
+// file that no longer exists (Sakae, run 88, 9 Dec 2026: no photo opened).
+import 'photoswipe/style.css';
 let ahead: IntersectionObserver | null = null;
 function loadAhead() {
   ahead?.disconnect();
@@ -76,7 +79,7 @@ function setup() {
     e.preventDefault();
     const g = a.dataset.group;
     const list = [...document.querySelectorAll<HTMLAnchorElement>(g ? `[data-lightbox][data-group="${g}"]` : '[data-lightbox]')].filter(x => x.offsetParent !== null);
-    const [{ default: PhotoSwipe }] = await Promise.all([import('photoswipe'), import('photoswipe/style.css')]);
+    const { default: PhotoSwipe } = await import('photoswipe');
     new PhotoSwipe({
       dataSource: list.map(x => ({ src: x.href, width: Number(x.dataset.w) || 1600, height: Number(x.dataset.h) || 1200, alt: x.querySelector('img')?.alt || '' })),
       index: Math.max(0, list.indexOf(a)), bgOpacity: 0.94, showHideAnimationType: 'fade', wheelToZoom: true,
