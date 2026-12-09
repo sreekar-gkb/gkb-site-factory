@@ -288,8 +288,9 @@ add('accessibility: no serious/critical axe issues', !axeIssues.length, axeIssue
     const svc = site.services.items[0].title;
     const svcAns = await ask(`tell me about ${svc.toLowerCase()}`);
     const priceAns = await ask('how much does it cost?');
-    const ph = (site.business.phones[0] || '').replace(/\D/g, '').slice(-6);
-    chatOk = (!ph || phoneAns.replace(/\D/g, '').includes(ph)) && svcAns.toLowerCase().includes(svc.toLowerCase().slice(0, 12)) && !/₹|rs\.?\s?\d|\d+\s?lakh/i.test(priceAns);
+    // Any of their numbers (SRI AARADHYA, run 77, 9 Dec 2026: it answered with their second number, every round).
+    const phs = (site.business.phones || []).map(x => String(x).replace(/\D/g, '').slice(-6)).filter(Boolean);
+    chatOk = (!phs.length || phs.some(ph => phoneAns.replace(/\D/g, '').includes(ph))) && svcAns.toLowerCase().includes(svc.toLowerCase().slice(0, 12)) && !/₹|rs\.?\s?\d|\d+\s?lakh/i.test(priceAns);
     why = chatOk ? 'ok' : `phone: "${phoneAns.slice(0, 80)}" | service: "${svcAns.slice(0, 80)}" | price: "${priceAns.slice(0, 80)}"`;
   }
   add('demo chat assistant opens and answers from site facts', chatOk, why);

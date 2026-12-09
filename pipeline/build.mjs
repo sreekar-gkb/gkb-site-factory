@@ -128,6 +128,15 @@ if (site.gallery?.groups) {
   }
   site.gallery.groups = site.gallery.groups.filter(g => g.images.length);
 }
+// A page of theirs rebuilt from its blocks shows each photo once: their page can repeat one in two sections (Lucky,
+// run 78, 9 Dec 2026: /portfolio showed m016 twice, and no repair changes their own page's photos).
+for (const x of site.extraPages || []) {
+  const seenX = new Set();
+  for (const sec of x.sections || []) {
+    sec.images = (sec.images || []).filter(id => !seenX.has(id) && seenX.add(id));
+    if (sec.tiles) sec.tiles = sec.tiles.filter(t => !t.image || (!seenX.has(t.image) && seenX.add(t.image)));
+  }
+}
 fs.writeFileSync(`${DIR}/src/content/site.json`, JSON.stringify(site, null, 1));
 // Fonts are self-hosted: one less outside server for phones to reach, and the site never depends on Google.
 // Only the latin subsets are kept (Google serves one file per subset per weight).

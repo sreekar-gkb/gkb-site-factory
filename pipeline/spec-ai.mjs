@@ -217,16 +217,37 @@ for (const d of designed.filter(d => AVOID.has(d.project))) {
   }
   (log.uniqueness ||= []).push(`looked too much like ${d.name}: now ${c.mode} mode, ${c.ground} ground, ${c.recipe.hero} hero, ${DIMS.length - DIMS.filter(k => flat(c)[k] === d[k]).length} of ${DIMS.length} choices differ`);
 }
-// The design just built (out/build/spec.json) is what looked alike: its hero and band rhythm change too, whatever the
-// moves above did. When those sites already differed on paper (hero, ground) nothing moved, and every try rebuilt the
-// same design (Pristine Interno, run 72, 8 Dec 2026: three tries of one design, 0.90 / 0.95 like Nestova).
+// Every design already built for this business looked alike (out/build/spec.json now, earlier tries kept in
+// out/build/looks-tried.json): the new one moves away from ALL of them, not only from the earlier sites. Moving away
+// from the sites alone changed nothing when they already differed on paper (Pristine Interno, run 72: three tries of
+// one design); moving away from the last build alone swung back to the first (SRI AARADHYA and Vemanachary, runs 77
+// and 78, 9 Dec 2026: try 3 scored exactly what try 1 did).
+const lookAvoid = {}; // slot -> variants a look-alike retry must not pick again (the layout rule below honours it)
 if (AVOID.size) {
-  let built = null; try { built = JSON.parse(fs.readFileSync('out/build/spec.json', 'utf8')); } catch { /* first design not built */ }
+  const TRIED = 'out/build/looks-tried.json';
+  let tried = [], built = null;
+  try { const t = JSON.parse(fs.readFileSync(TRIED, 'utf8')); if (t.project === T.project) tried = t.designs; } catch { /* first look-alike retry */ }
+  try { built = JSON.parse(fs.readFileSync('out/build/spec.json', 'utf8')); } catch { /* first design not built */ }
   if (built?.recipe) {
-    const avoidHeroes = new Set([built.recipe.hero, ...designed.filter(d => AVOID.has(d.project)).map(d => d.hero)]);
-    if (c.recipe.hero === built.recipe.hero) { const h = least('hero', L.variants('hero').filter(o => !avoidHeroes.has(o) && L.fits(site, 'hero', o))); if (h) c.recipe.hero = h; }
-    if ((c.rhythm || 'band-first') === (built.rhythm || 'band-first')) c.rhythm = (built.rhythm || 'band-first') === 'band-first' ? 'ground-first' : 'band-first';
-    (log.uniqueness ||= []).push(`the built design looked alike: hero ${built.recipe.hero} -> ${c.recipe.hero}, rhythm ${built.rhythm || 'band-first'} -> ${c.rhythm}`);
+    const b = Object.fromEntries(DIMS.map(k => [k, flat(built)[k]]));
+    if (!tried.some(t => DIMS.every(k => t[k] === b[k]))) tried.push(b);
+    fs.writeFileSync(TRIED, JSON.stringify({ project: T.project, designs: tried }, null, 1));
+  }
+  if (tried.length) {
+    const avoidHeroes = new Set([...tried.map(t => t.hero), ...designed.filter(d => AVOID.has(d.project)).map(d => d.hero)]);
+    lookAvoid.hero = avoidHeroes;
+    if (avoidHeroes.has(c.recipe.hero)) { const h = least('hero', L.variants('hero').filter(o => !avoidHeroes.has(o) && L.fits(site, 'hero', o))); if (h) c.recipe.hero = h; }
+    const last = tried.at(-1);
+    if ((c.rhythm || 'band-first') === (last.rhythm || 'band-first')) c.rhythm = (last.rhythm || 'band-first') === 'band-first' ? 'ground-first' : 'band-first';
+    // And at least MIN_DIFF choices apart from each earlier try (sections and style tokens; the hero is set above).
+    for (const d of tried) for (let guard = 0; guard < 20; guard++) {
+      const mine = flat(c), same = DIMS.filter(k => mine[k] === d[k] && !FIXED.has(k) && k !== 'hero' && k !== 'rhythm');
+      if (DIMS.length - DIMS.filter(k => mine[k] === d[k]).length >= MIN_DIFF || !same.length) break;
+      const k = same[0], opts = (TOKENS.includes(k) ? Object.keys(CAT.tokens[k]) : L.variants(k)).filter(o => o !== mine[k] && (TOKENS.includes(k) || L.fits(site, k, o)));
+      if (!opts.length) break;
+      if (TOKENS.includes(k)) c[k] = least(k, opts); else if (k === 'motion') c.motion = least(k, opts); else c.recipe[k] = least(k, opts);
+    }
+    (log.uniqueness ||= []).push(`${tried.length} design(s) of theirs looked alike: now hero ${c.recipe.hero}, rhythm ${c.rhythm}; heroes tried ${[...avoidHeroes].join(', ')}`);
   }
 }
 if (AVOID.size) fit(); // the moves above must still suit their content
@@ -243,11 +264,15 @@ for (const slot of L.LAYOUT_SLOTS) {
   // Slots their site does not show (no reviews, no numbers...) take no layout away from later sites.
   if (!isMotion && !L.isShown(site, slot, c.recipe)) { log.layouts[slot] = { variant: chosen, shown: false }; continue; }
   const taken = usedLayouts[slot];
-  const fresh = fitting.filter(v => unusedVariant(slot, v));
+  // A look-alike retry never goes back to a hero already tried: the one unused hero variant was picked every try
+  // (9 Dec 2026), so the retry rebuilt the same first screen. Only when no other variant suits their content.
+  const notTried = fitting.filter(v => !lookAvoid[slot]?.has(v));
+  const fresh = (notTried.length ? notTried : fitting).filter(v => unusedVariant(slot, v));
   // 1. A variant no site has used: the model's, if it is one; otherwise another one, in this business's own order.
   let order = fresh.includes(chosen) ? [chosen] : rotate(fresh, slot);
   // 2. Only when no unused variant suits their content: used variants (the model's first), with an unused parameter set.
   if (!order.length) order = [chosen, ...rotate(fitting.filter(v => v !== chosen), slot)].filter(v => fitting.includes(v));
+  if (lookAvoid[slot] && order.some(v => !lookAvoid[slot].has(v))) order = [...order.filter(v => !lookAvoid[slot].has(v)), ...order.filter(v => lookAvoid[slot].has(v))];
   let pickV = null, pickP = null;
   for (const v of order) {
     const want = c.params[slot] || {};
