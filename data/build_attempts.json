@@ -85,12 +85,12 @@
   "note": "reset 2026-12-08: failures were pipeline bugs (content map, menu, photos, gallery refs), fixed"
  },
  "181-tejas-interiors-pvt-ltd": {
-  "failed": 0,
+  "failed": 2,
   "passed": 0,
   "last": "2026-12-09",
   "lastOutcome": "verification failed",
   "unreachable": "Timeout 20000ms exceeded.",
-  "at": "2026-12-08T12:26:33.122Z",
+  "at": "2026-12-09T09:16:20.385Z",
   "note": "reset 2026-12-08: failures were pipeline bugs (content map, menu, photos, gallery refs), fixed"
  },
  "220-roiretni-interior": {
@@ -119,5 +119,17 @@
   "passed": 0,
   "last": "2026-12-09",
   "lastOutcome": "still looks like bnb-associates-concept"
+ },
+ "113-sakae-studio-pvt-ltd": {
+  "failed": 1,
+  "passed": 0,
+  "last": "2026-12-09",
+  "lastOutcome": "verification failed"
+ },
+ "170-hygge-interiors": {
+  "failed": 1,
+  "passed": 0,
+  "last": "2026-12-09",
+  "lastOutcome": "Harvest their website (slow, polite) failed (exit 2)"
  }
 }

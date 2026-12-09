@@ -1,0 +1,63 @@
+{
+ "photos": {
+  "source": "size rules (no vision model)",
+  "hero": "m008",
+  "intro": "m015",
+  "featured": [
+   "m016",
+   "m008",
+   "m005",
+   "m006",
+   "m009",
+   "m021",
+   "m023",
+   "m002"
+  ],
+  "logos": [],
+  "people": [],
+  "decorative": [
+   "m010",
+   "m011",
+   "m012",
+   "m013"
+  ]
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "model": "gemini-3.8-flash",
+   "problems": [],
+   "unused": 19,
+   "bigUnused": 0,
+   "dropped": []
+  }
+ ],
+ "result": {
+  "dropped": [],
+  "photos": "18/26",
+  "sections": [
+   "hero",
+   "intro",
+   "services",
+   "highlights",
+   "featured",
+   "stats",
+   "testimonials",
+   "aboutPage",
+   "team",
+   "contact"
+  ],
+  "unused": 19,
+  "pages": [
+   "/ (home)",
+   "/start-project (contact + more)",
+   "/portfolio (page)",
+   "/services (services + more)",
+   "/blog (about + more)"
+  ],
+  "pageNotes": [
+   "pages: \"gallery\" does not fit /portfolio (ignored)",
+   "team: their site has no page for it, so it is shown on the home page"
+  ]
+ }
+}

@@ -1,0 +1,579 @@
+{
+ "brandTheme": {
+  "fonts": "Cormorant Garamond + Inter (theirs: {\"heading\":\"\\\"Cormorant Garamond\\\", Georgia, serif\",\"body\":\"Inter, system-ui, sans-serif\"})",
+  "mode": "dark",
+  "ground": "green",
+  "measured": {
+   "mode": "dark",
+   "light": 0,
+   "main": "#021810",
+   "dark": "#021810"
+  }
+ },
+ "brandColours": [
+  "#604830",
+  "#786048",
+  "#786030",
+  "#fbbf24",
+  "#d4af37",
+  "#e8c96a"
+ ],
+ "round1": {
+  "choice": {
+   "accent": "#d4af37",
+   "ground": "green",
+   "fontPair": "own-cormorant-garamond-inter",
+   "motion": "cinematic",
+   "radius": "round",
+   "mode": "dark",
+   "rhythm": "ground-first",
+   "shape": "pill",
+   "cards": "glass",
+   "buttons": "pill",
+   "heads": "italic",
+   "eyebrow": "dot",
+   "texture": "none",
+   "recipe": {
+    "hero": "editorial",
+    "about": "stack",
+    "services": "stack",
+    "highlights": "photo",
+    "projects": "wall",
+    "stats": "band",
+    "process": "accordion",
+    "reviews": "grid",
+    "logos": "grid",
+    "cta": "accent",
+    "pageHero": "framed",
+    "footer": "panel"
+   },
+   "params": {
+    "hero": {
+     "align": "center"
+    },
+    "about": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "flat"
+    },
+    "services": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    },
+    "highlights": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    },
+    "projects": {
+     "ratio": "auto",
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    },
+    "stats": {
+     "align": "center"
+    },
+    "process": {
+     "flip": "no",
+     "orn": "none",
+     "align": "start"
+    },
+    "reviews": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    },
+    "logos": {
+     "orn": "none"
+    },
+    "cta": {
+     "orn": "none",
+     "align": "center"
+    },
+    "pageHero": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "flat"
+    },
+    "footer": {
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    },
+    "motion": {
+     "reveal": "rise",
+     "pace": "brisk"
+    }
+   },
+   "why": "The premium dark‑green canvas, elegant pill‑shaped accents and italic typography amplify Sakae Studio’s luxury architecture ethos while delivering a fresh, distinctive visual language.",
+   "model": "openai/gpt-oss-120b"
+  },
+  "problems": []
+ },
+ "layouts": {
+  "hero": {
+   "variant": "editorial",
+   "params": {
+    "align": "center"
+   },
+   "why": "model"
+  },
+  "about": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "services": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "highlights": {
+   "variant": "photo",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "projects": {
+   "variant": "wall",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "stats": {
+   "variant": "band",
+   "params": {
+    "align": "center"
+   },
+   "why": "model"
+  },
+  "process": {
+   "variant": "accordion",
+   "shown": false
+  },
+  "reviews": {
+   "variant": "grid",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "logos": {
+   "variant": "grid",
+   "shown": false
+  },
+  "cta": {
+   "variant": "accent",
+   "params": {
+    "orn": "none",
+    "align": "center"
+   },
+   "why": "model"
+  },
+  "pageHero": {
+   "variant": "framed",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "footer": {
+   "variant": "panel",
+   "params": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "motion": {
+   "variant": "cinematic",
+   "params": {
+    "reveal": "rise",
+    "pace": "brisk"
+   },
+   "why": "model variant, parameters changed"
+  }
+ },
+ "capacity": {
+  "hero": {
+   "variants": 9,
+   "unusedVariants": 0,
+   "layouts": 324,
+   "usedLayouts": 12,
+   "unusedLayouts": 312
+  },
+  "about": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 312,
+   "usedLayouts": 10,
+   "unusedLayouts": 302
+  },
+  "services": {
+   "variants": 8,
+   "unusedVariants": 1,
+   "layouts": 352,
+   "usedLayouts": 12,
+   "unusedLayouts": 340
+  },
+  "highlights": {
+   "variants": 7,
+   "unusedVariants": 1,
+   "layouts": 156,
+   "usedLayouts": 7,
+   "unusedLayouts": 149
+  },
+  "projects": {
+   "variants": 8,
+   "unusedVariants": 2,
+   "layouts": 352,
+   "usedLayouts": 7,
+   "unusedLayouts": 345
+  },
+  "stats": {
+   "variants": 6,
+   "unusedVariants": 2,
+   "layouts": 114,
+   "usedLayouts": 8,
+   "unusedLayouts": 106
+  },
+  "process": {
+   "variants": 6,
+   "unusedVariants": 3,
+   "layouts": 88,
+   "usedLayouts": 3,
+   "unusedLayouts": 85
+  },
+  "reviews": {
+   "variants": 6,
+   "unusedVariants": 1,
+   "layouts": 128,
+   "usedLayouts": 5,
+   "unusedLayouts": 123
+  },
+  "logos": {
+   "variants": 6,
+   "unusedVariants": 4,
+   "layouts": 64,
+   "usedLayouts": 2,
+   "unusedLayouts": 62
+  },
+  "cta": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 88,
+   "usedLayouts": 12,
+   "unusedLayouts": 76
+  },
+  "pageHero": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 154,
+   "usedLayouts": 11,
+   "unusedLayouts": 143
+  },
+  "footer": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 56,
+   "usedLayouts": 11,
+   "unusedLayouts": 45
+  },
+  "motion": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 48,
+   "usedLayouts": 12,
+   "unusedLayouts": 36
+  }
+ },
+ "spec": {
+  "palette": {
+   "bg": "#0f1713",
+   "surface": "#16221c",
+   "raised": "#1f2e26",
+   "ink": "#e9f2ed",
+   "muted": "#a1afa8",
+   "accent": "#d4af37",
+   "accentInk": "#0f1713",
+   "accentText": "#d4af37",
+   "paper": "#f8f6f0",
+   "paperInk": "#141f1a",
+   "paperMuted": "#5c6760",
+   "paperAccent": "#776119"
+  },
+  "fonts": {
+   "display": "Cormorant Garamond",
+   "body": "Inter",
+   "css": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Inter:wght@400;600&display=swap",
+   "weight": 600
+  },
+  "motion": "cinematic",
+  "radius": "round",
+  "home": "practice",
+  "pageImages": {
+   "about": "m003",
+   "products": "m004",
+   "services": "m007",
+   "process": "m008",
+   "careers": "m019",
+   "gallery": "m021",
+   "clients": "m023",
+   "team": "m005",
+   "news": "m006",
+   "blog": "m009",
+   "contact": "m018"
+  },
+  "fontPair": "own-cormorant-garamond-inter",
+  "ground": "green",
+  "brandAccent": "#d4af37",
+  "mode": "dark",
+  "rhythm": "ground-first",
+  "shape": "pill",
+  "cards": "glass",
+  "buttons": "pill",
+  "heads": "italic",
+  "eyebrow": "dot",
+  "texture": "none",
+  "recipe": {
+   "hero": "editorial",
+   "about": "stack",
+   "services": "stack",
+   "highlights": "photo",
+   "projects": "wall",
+   "stats": "band",
+   "process": "accordion",
+   "reviews": "grid",
+   "logos": "grid",
+   "cta": "accent",
+   "pageHero": "framed",
+   "footer": "panel"
+  },
+  "params": {
+   "hero": {
+    "align": "center"
+   },
+   "about": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "services": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "highlights": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "projects": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "stats": {
+    "align": "center"
+   },
+   "process": {
+    "flip": "no",
+    "orn": "none",
+    "align": "start"
+   },
+   "reviews": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "logos": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "cta": {
+    "orn": "none",
+    "align": "center"
+   },
+   "pageHero": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "footer": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "motion": {
+    "reveal": "rise",
+    "pace": "brisk"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "editorial",
+    "params": {
+     "align": "center"
+    }
+   },
+   "about": {
+    "variant": "stack",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "services": {
+    "variant": "stack",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "highlights": {
+    "variant": "photo",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "projects": {
+    "variant": "wall",
+    "params": {
+     "ratio": "auto",
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    }
+   },
+   "stats": {
+    "variant": "band",
+    "params": {
+     "align": "center"
+    }
+   },
+   "process": null,
+   "reviews": {
+    "variant": "grid",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "logos": null,
+   "cta": {
+    "variant": "accent",
+    "params": {
+     "orn": "none",
+     "align": "center"
+    }
+   },
+   "pageHero": {
+    "variant": "framed",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "footer": {
+    "variant": "panel",
+    "params": {
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    }
+   },
+   "motion": {
+    "variant": "cinematic",
+    "params": {
+     "reveal": "rise",
+     "pace": "brisk"
+    }
+   }
+  },
+  "note": "The premium dark‑green canvas, elegant pill‑shaped accents and italic typography amplify Sakae Studio’s luxury architecture ethos while delivering a fresh, distinctive visual language. (chosen by openai/gpt-oss-120b; brand colours #604830, #786048, #786030, #fbbf24, #d4af37, #e8c96a)"
+ },
+ "contrast": [
+  {
+   "pair": "ink on bg",
+   "ratio": 15.96
+  },
+  {
+   "pair": "muted on bg",
+   "ratio": 8
+  },
+  {
+   "pair": "muted on surface",
+   "ratio": 7.2
+  },
+  {
+   "pair": "accentText on bg",
+   "ratio": 8.67
+  },
+  {
+   "pair": "accentText on surface",
+   "ratio": 7.8
+  },
+  {
+   "pair": "accentInk on accent",
+   "ratio": 8.67
+  },
+  {
+   "pair": "paperInk on paper",
+   "ratio": 15.66
+  },
+  {
+   "pair": "paperMuted on paper",
+   "ratio": 5.45
+  },
+  {
+   "pair": "paperAccent on paper",
+   "ratio": 5.54
+  },
+  {
+   "pair": "paperMuted on paperSurface",
+   "ratio": 4.76
+  },
+  {
+   "pair": "paperAccent on paperSurface",
+   "ratio": 4.83
+  }
+ ]
+}

@@ -1,0 +1,219 @@
+{
+ "palette": {
+  "bg": "#0f1713",
+  "surface": "#16221c",
+  "raised": "#1f2e26",
+  "ink": "#e9f2ed",
+  "muted": "#a1afa8",
+  "accent": "#d4af37",
+  "accentInk": "#0f1713",
+  "accentText": "#d4af37",
+  "paper": "#f8f6f0",
+  "paperInk": "#141f1a",
+  "paperMuted": "#5c6760",
+  "paperAccent": "#776119"
+ },
+ "fonts": {
+  "display": "Cormorant Garamond",
+  "body": "Inter",
+  "css": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Inter:wght@400;600&display=swap",
+  "weight": 600
+ },
+ "motion": "cinematic",
+ "radius": "round",
+ "home": "practice",
+ "pageImages": {
+  "about": "m005",
+  "products": "m004",
+  "services": "m007",
+  "process": "m008",
+  "careers": "m019",
+  "gallery": "m021",
+  "clients": "m023",
+  "team": "m005",
+  "news": "m006",
+  "blog": "m009",
+  "contact": "m018"
+ },
+ "fontPair": "own-cormorant-garamond-inter",
+ "ground": "green",
+ "brandAccent": "#d4af37",
+ "mode": "dark",
+ "rhythm": "ground-first",
+ "shape": "pill",
+ "cards": "glass",
+ "buttons": "pill",
+ "heads": "italic",
+ "eyebrow": "dot",
+ "texture": "none",
+ "recipe": {
+  "hero": "editorial",
+  "about": "stack",
+  "services": "stack",
+  "highlights": "photo",
+  "projects": "wall",
+  "stats": "inline",
+  "process": "accordion",
+  "reviews": "grid",
+  "logos": "grid",
+  "cta": "accent",
+  "pageHero": "framed",
+  "footer": "panel"
+ },
+ "params": {
+  "hero": {
+   "align": "center"
+  },
+  "about": {
+   "flip": "no",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "services": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "highlights": {
+   "flip": "no",
+   "ratio": "wide",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "projects": {
+   "ratio": "auto",
+   "orn": "none",
+   "align": "center",
+   "plane": "flat"
+  },
+  "stats": {
+   "orn": "ring",
+   "align": "start"
+  },
+  "process": {
+   "flip": "no",
+   "orn": "none",
+   "align": "start"
+  },
+  "reviews": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "logos": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "cta": {
+   "orn": "none",
+   "align": "center"
+  },
+  "pageHero": {
+   "flip": "no",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "footer": {
+   "orn": "none",
+   "align": "center",
+   "plane": "flat"
+  },
+  "motion": {
+   "reveal": "rise",
+   "pace": "brisk"
+  }
+ },
+ "layout": {
+  "hero": {
+   "variant": "editorial",
+   "params": {
+    "align": "center"
+   }
+  },
+  "about": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "services": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "highlights": {
+   "variant": "photo",
+   "params": {
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "projects": {
+   "variant": "wall",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   }
+  },
+  "stats": {
+   "variant": "inline",
+   "params": {
+    "orn": "ring",
+    "align": "start"
+   }
+  },
+  "process": null,
+  "reviews": {
+   "variant": "grid",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "logos": null,
+  "cta": {
+   "variant": "accent",
+   "params": {
+    "orn": "none",
+    "align": "center"
+   }
+  },
+  "pageHero": {
+   "variant": "framed",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "footer": {
+   "variant": "panel",
+   "params": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   }
+  },
+  "motion": {
+   "variant": "cinematic",
+   "params": {
+    "reveal": "rise",
+    "pace": "brisk"
+   }
+  }
+ },
+ "note": "The premium dark‑green canvas, elegant pill‑shaped accents and italic typography amplify Sakae Studio’s luxury architecture ethos while delivering a fresh, distinctive visual language. (chosen by openai/gpt-oss-120b; brand colours #604830, #786048, #786030, #fbbf24, #d4af37, #e8c96a)"
+}
