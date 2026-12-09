@@ -92,7 +92,7 @@ try {
   else if (change === 'redesign') step('New design (no layout reuse)', 'node', ['pipeline/spec-ai.mjs']);
   // Asked for because the design was disliked: nothing of the current design is kept (layouts, fonts, accent).
   else if (change === 'redesign-new') step('New design, nothing of the current one kept', 'node', ['pipeline/spec-ai.mjs'], { env: { AWAY_FROM_CURRENT: '1' } });
-  else if (change !== 'rebuild') {
+  else if (change !== 'rebuild' && change !== 'brand') {
     const spec = read('out/build/spec.json'), site = read('out/build/content.json');
     const used = L.used(read('registry/kit-sites.json', []), T.project);
     for (const pair of change.split(',')) {
@@ -113,7 +113,7 @@ try {
   // A rebuild is a repair: the site keeps its design (it was unique when it went live and its look is recorded), so
   // the look-alike gate does not apply and nothing is restyled. A change of design (redesign, own-theme, a slot) must
   // still look different from every other site: moved away automatically, up to twice, avoiding every look-alike so far.
-  if (ok && change !== 'rebuild' && !step('Looks different from the other sites', 'node', ['pipeline/looks.mjs', 'check'], { allowFail: true })) {
+  if (ok && change !== 'rebuild' && change !== 'brand' && !step('Looks different from the other sites', 'node', ['pipeline/looks.mjs', 'check'], { allowFail: true })) {
     const avoid = new Set(read('out/build/looks.json', {}).alike || []);
     let different = false;
     for (let t = 1; t <= 2 && ok && !different; t++) {

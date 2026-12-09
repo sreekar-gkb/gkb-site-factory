@@ -142,6 +142,12 @@ for (const x of site.extraPages || []) {
     if (sec.tiles) for (const t of sec.tiles) if (t.image && tooSmall(t.image)) delete t.image;
   }
 }
+// A small photo now shown nowhere is left out of the site's photo list (verify: every listed photo appears; Vamshi,
+// regression check, 9 Dec 2026: m003 was only on an extra page).
+{
+  const { images, ...rest } = site; const shownAnywhere = JSON.stringify(rest);
+  site.images = (images || []).filter(im => !tooSmall(im.id) || shownAnywhere.includes(`"${im.id}"`));
+}
 fs.writeFileSync(`${DIR}/src/content/site.json`, JSON.stringify(site, null, 1));
 // Fonts are self-hosted: one less outside server for phones to reach, and the site never depends on Google.
 // Only the latin subsets are kept (Google serves one file per subset per weight).
