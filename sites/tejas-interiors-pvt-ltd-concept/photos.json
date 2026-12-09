@@ -1,24 +1,35 @@
 {
- "source": "size rules (no vision model)",
- "hero": "m019",
- "intro": "m020",
+ "source": "gemini-3.8-flash",
+ "hero": "m023",
+ "intro": "m007",
  "featured": [
-  "m021",
-  "m037",
-  "m029",
   "m022",
-  "m023",
-  "m027",
   "m024",
-  "m025"
+  "m025",
+  "m026",
+  "m027",
+  "m036",
+  "m037"
  ],
  "logos": [],
- "people": [],
+ "people": [
+  "m015"
+ ],
  "decorative": [
   "m001",
   "m002",
+  "m003",
   "m010",
   "m011",
-  "m012"
- ]
+  "m012",
+  "m013",
+  "m016",
+  "m017",
+  "m018",
+  "m019",
+  "m020",
+  "m021",
+  "m038"
+ ],
+ "notes": "Excellent collection of sharp, high-resolution interior project visualizations and finished spaces across living rooms, bedrooms, and modular kitchens."
 }

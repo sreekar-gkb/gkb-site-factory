@@ -2,13 +2,22 @@
  "decorative": [
   "m001",
   "m002",
+  "m003",
   "m010",
   "m011",
-  "m012"
+  "m012",
+  "m013",
+  "m016",
+  "m017",
+  "m018",
+  "m019",
+  "m020",
+  "m021",
+  "m038"
  ],
  "business": {
   "phones": [
-   "9877609511",
+   "918977609511",
    "7993837700",
    "9573555510"
   ],
@@ -31,9 +40,9 @@
   ],
   "sub": [
    "/",
-   18
+   13
   ],
-  "image": "m003",
+  "image": "m023",
   "ctas": [
    "Call Now",
    "Get Free Quote"
@@ -74,20 +83,36 @@
  "intro": {
   "eyebrow": "About",
   "heading": [
-   "/",
-   3
+   "/about",
+   1
   ],
   "paragraphs": [
    [
-    "/",
-    18
+    "/about",
+    4
    ],
    [
-    "/",
-    20
+    "/about",
+    7
+   ],
+   [
+    "/about",
+    8
+   ],
+   [
+    "/about",
+    11
+   ],
+   [
+    "/about",
+    12
+   ],
+   [
+    "/about",
+    14
    ]
   ],
-  "image": "m003",
+  "image": "m007",
   "link": "Read more"
  },
  "services": {
@@ -143,7 +168,7 @@
      "/",
      73
     ],
-    "image": "m010"
+    "image": "m011"
    },
    {
     "title": [
@@ -193,22 +218,67 @@
      87
     ],
     "image": "m010"
+   },
+   {
+    "title": [
+     "/",
+     89
+    ],
+    "image": "m012"
+   }
+  ]
+ },
+ "highlights": {
+  "heading": [
+   "/",
+   3
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     12
+    ],
+    "text": [
+     "/",
+     13
+    ]
+   },
+   {
+    "title": [
+     "/",
+     14
+    ],
+    "text": [
+     "/",
+     15
+    ]
+   },
+   {
+    "title": [
+     "/",
+     16
+    ],
+    "text": [
+     "/",
+     17
+    ]
    }
   ]
  },
  "featured": {
   "heading": [
    "/",
-   13
+   30
   ],
   "images": [
-   "m003",
-   "m004",
-   "m005",
-   "m006",
-   "m007",
-   "m008",
-   "m009"
+   "m022",
+   "m024",
+   "m025",
+   "m026",
+   "m027",
+   "m036",
+   "m037"
   ]
  },
  "testimonials": {
@@ -224,83 +294,131 @@
    [
     [
      "/",
-     26
+     23
     ],
     [
      "/",
      21
     ],
+    [
+     "/",
+     22
+    ]
+   ],
+   [
+    [
+     "/",
+     26
+    ],
+    [
+     "/",
+     24
+    ],
+    [
+     "/",
+     25
+    ]
+   ],
+   [
+    [
+     "/",
+     29
+    ],
+    [
+     "/",
+     27
+    ],
+    [
+     "/",
+     28
+    ]
+   ],
+   [
+    [
+     "/",
+     33
+    ],
+    [
+     "/",
+     31
+    ],
+    [
+     "/",
+     32
+    ]
+   ],
+   [
+    [
+     "/",
+     36
+    ],
+    [
+     "/",
+     34
+    ],
+    [
+     "/",
+     35
+    ]
+   ],
+   [
+    [
+     "/",
+     39
+    ],
+    [
+     "/",
+     37
+    ],
+    [
+     "/",
+     38
+    ]
+   ]
+  ]
+ },
+ "process": {
+  "heading": [
+   "/",
+   12
+  ],
+  "steps": [
+   [
+    [
+     "/",
+     13
+    ],
+    [
+     "/",
+     14
+    ]
+   ],
+   [
+    [
+     "/",
+     15
+    ],
+    [
+     "/",
+     16
+    ]
+   ],
+   [
+    [
+     "/",
+     17
+    ],
     null
    ]
   ]
  },
- "aboutPage": {
+ "clients": {
   "heading": [
-   "/about",
-   1
+   "/",
+   19
   ],
-  "intro": [
-   [
-    "/about",
-    4
-   ],
-   [
-    "/about",
-    7
-   ]
-  ],
-  "sections": [
-   {
-    "heading": [
-     "/about",
-     5
-    ],
-    "paragraphs": [
-     [
-      "/about",
-      7
-     ],
-     [
-      "/about",
-      8
-     ]
-    ]
-   },
-   {
-    "heading": [
-     "/about",
-     10
-    ],
-    "paragraphs": [
-     [
-      "/about",
-      11
-     ],
-     [
-      "/about",
-      12
-     ]
-    ]
-   },
-   {
-    "heading": [
-     "/about",
-     13
-    ],
-    "paragraphs": [
-     [
-      "/about",
-      14
-     ]
-    ]
-   }
-  ],
-  "images": [
-   "m015",
-   "m016",
-   "m017",
-   "m018"
-  ]
+  "names": [],
+  "logos": []
  },
  "contact": {
   "heading": [
@@ -315,12 +433,25 @@
  "labels": {
   "about": "About Us",
   "services": "Our Services",
+  "process": "Our Process",
+  "gallery": "Portfolio",
+  "clients": "Clients",
+  "team": "Our Team",
+  "news": "News",
   "contact": "Contact Us"
+ },
+ "pages": {
+  "/": "page",
+  "/about": "about",
+  "/contact": "contact",
+  "/completed-projects": "gallery",
+  "/renders": "gallery",
+  "/modular-factory": "gallery"
  },
  "footer": {
   "about": [
-   "/",
-   1
+   "/about",
+   4
   ],
   "services": [
    [
@@ -348,5 +479,9 @@
     71
    ]
   ]
+ },
+ "video": {
+  "title": "Tejas Interiors",
+  "youtube": ""
  }
 }

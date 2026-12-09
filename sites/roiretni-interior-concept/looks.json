@@ -1,0 +1,47 @@
+{
+ "passed": true,
+ "limit": {
+  "structure": 0.85,
+  "colour": 0.9
+ },
+ "compared": 10,
+ "closest": [
+  {
+   "site": "bnb-associates-concept",
+   "desktop": {
+    "structure": 0.885,
+    "colour": 0.843
+   },
+   "phone": {
+    "structure": 0.656,
+    "colour": 0.592
+   },
+   "tooAlike": false
+  },
+  {
+   "site": "tanmaya-interiors-concept",
+   "desktop": {
+    "structure": 0.627,
+    "colour": 0.617
+   },
+   "phone": {
+    "structure": 0.536,
+    "colour": 0.485
+   },
+   "tooAlike": false
+  },
+  {
+   "site": "idesign-interiors-and-decors-concept",
+   "desktop": {
+    "structure": 0.672,
+    "colour": 0.559
+   },
+   "phone": {
+    "structure": 0.718,
+    "colour": 0.846
+   },
+   "tooAlike": false
+  }
+ ],
+ "alike": []
+}

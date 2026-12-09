@@ -15,57 +15,150 @@
   "#116dff"
  ],
  "round1": {
-  "error": "All models failed for design spec: openai/gpt-oss-120b: 400 Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details. | qwen/qwen3.8-27b: rate-limited | openai/gpt-"
+  "choice": {
+   "accent": "#0a4bb8",
+   "ground": "espresso",
+   "fontPair": "own-arimo",
+   "motion": "cinematic",
+   "radius": "sharp",
+   "mode": "light",
+   "rhythm": "ground-first",
+   "shape": "angled",
+   "cards": "glass",
+   "buttons": "soft",
+   "heads": "caps",
+   "eyebrow": "line",
+   "texture": "grain",
+   "recipe": {
+    "hero": "panorama",
+    "about": "stack",
+    "services": "cards",
+    "highlights": "icons",
+    "projects": "grid",
+    "stats": "band",
+    "process": "cards",
+    "reviews": "spotlight",
+    "logos": "cards",
+    "cta": "card",
+    "pageHero": "mosaic",
+    "footer": "centered"
+   },
+   "params": {
+    "hero": {
+     "flip": "no",
+     "ratio": "wide",
+     "orn": "none",
+     "align": "center"
+    },
+    "about": {
+     "flip": "no",
+     "orn": "line",
+     "plane": "layered"
+    },
+    "services": {
+     "orn": "grid",
+     "align": "center",
+     "plane": "layered"
+    },
+    "highlights": {
+     "orn": "line",
+     "align": "start",
+     "plane": "flat"
+    },
+    "projects": {
+     "ratio": "wide",
+     "orn": "none",
+     "plane": "layered"
+    },
+    "stats": {
+     "align": "center"
+    },
+    "process": {
+     "orn": "grid",
+     "align": "start",
+     "plane": "flat"
+    },
+    "reviews": {
+     "orn": "line",
+     "align": "start",
+     "plane": "flat"
+    },
+    "logos": {
+     "orn": "grid",
+     "align": "center",
+     "plane": "layered"
+    },
+    "cta": {
+     "flip": "no",
+     "orn": "none",
+     "align": "center",
+     "plane": "layered"
+    },
+    "pageHero": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "layered"
+    },
+    "footer": {
+     "orn": "line",
+     "plane": "flat"
+    },
+    "motion": {
+     "reveal": "rise",
+     "pace": "even"
+    }
+   },
+   "why": "A dark, angled‑layout with premium glass cards and refined typography highlights Roiretni’s bespoke luxury ethos while staying distinct from peer studios.",
+   "model": "openai/gpt-oss-120b"
+  },
+  "problems": []
  },
- "fallback": true,
  "layouts": {
   "hero": {
-   "variant": "fullbleed",
+   "variant": "panorama",
    "params": {
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "none",
     "align": "center"
    },
-   "why": "model variant, parameters changed"
+   "why": "model"
   },
   "about": {
    "variant": "stack",
    "params": {
     "flip": "no",
-    "orn": "none",
-    "plane": "flat"
+    "orn": "line",
+    "plane": "layered"
    },
    "why": "model"
   },
   "services": {
    "variant": "cards",
    "params": {
-    "orn": "none",
-    "align": "start",
-    "plane": "flat"
+    "orn": "grid",
+    "align": "center",
+    "plane": "layered"
    },
    "why": "model"
   },
   "highlights": {
    "variant": "icons",
-   "params": {
-    "orn": "line"
-   },
-   "why": "model variant, parameters changed"
+   "shown": false
   },
   "projects": {
-   "variant": "rail",
+   "variant": "grid",
+   "shown": false
+  },
+  "stats": {
+   "variant": "band",
    "params": {
-    "ratio": "auto",
-    "orn": "none",
-    "plane": "flat"
+    "align": "center"
    },
    "why": "model"
   },
-  "stats": {
-   "variant": "inline",
-   "shown": false
-  },
   "process": {
-   "variant": "accordion",
+   "variant": "cards",
    "shown": false
   },
   "reviews": {
@@ -73,41 +166,43 @@
    "shown": false
   },
   "logos": {
-   "variant": "grid",
+   "variant": "cards",
    "shown": false
   },
   "cta": {
-   "variant": "band",
-   "params": {
-    "orn": "none",
-    "align": "center"
-   },
-   "why": "model variant, parameters changed"
-  },
-  "pageHero": {
-   "variant": "framed",
+   "variant": "card",
    "params": {
     "flip": "no",
     "orn": "none",
-    "plane": "flat"
+    "align": "center",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "pageHero": {
+   "variant": "mosaic",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "layered"
    },
    "why": "model"
   },
   "footer": {
-   "variant": "wordmark",
+   "variant": "centered",
    "params": {
-    "orn": "none",
-    "align": "center"
+    "orn": "line",
+    "plane": "flat"
    },
    "why": "model variant, parameters changed"
   },
   "motion": {
-   "variant": "calm",
+   "variant": "cinematic",
    "params": {
     "reveal": "rise",
-    "pace": "brisk"
+    "pace": "even"
    },
-   "why": "model variant, parameters changed"
+   "why": "model"
   }
  },
  "capacity": {
@@ -115,43 +210,43 @@
    "variants": 9,
    "unusedVariants": 0,
    "layouts": 324,
-   "usedLayouts": 10,
-   "unusedLayouts": 314
+   "usedLayouts": 11,
+   "unusedLayouts": 313
   },
   "about": {
    "variants": 7,
    "unusedVariants": 0,
    "layouts": 312,
-   "usedLayouts": 8,
-   "unusedLayouts": 304
+   "usedLayouts": 9,
+   "unusedLayouts": 303
   },
   "services": {
    "variants": 8,
-   "unusedVariants": 3,
+   "unusedVariants": 2,
    "layouts": 352,
-   "usedLayouts": 10,
-   "unusedLayouts": 342
+   "usedLayouts": 11,
+   "unusedLayouts": 341
   },
   "highlights": {
    "variants": 7,
    "unusedVariants": 2,
    "layouts": 156,
-   "usedLayouts": 7,
-   "unusedLayouts": 149
+   "usedLayouts": 6,
+   "unusedLayouts": 150
   },
   "projects": {
    "variants": 8,
-   "unusedVariants": 2,
+   "unusedVariants": 3,
    "layouts": 352,
-   "usedLayouts": 7,
-   "unusedLayouts": 345
+   "usedLayouts": 6,
+   "unusedLayouts": 346
   },
   "stats": {
    "variants": 6,
-   "unusedVariants": 3,
+   "unusedVariants": 2,
    "layouts": 114,
-   "usedLayouts": 5,
-   "unusedLayouts": 109
+   "usedLayouts": 7,
+   "unusedLayouts": 107
   },
   "process": {
    "variants": 6,
@@ -178,45 +273,45 @@
    "variants": 7,
    "unusedVariants": 0,
    "layouts": 88,
-   "usedLayouts": 10,
-   "unusedLayouts": 78
+   "usedLayouts": 11,
+   "unusedLayouts": 77
   },
   "pageHero": {
    "variants": 7,
-   "unusedVariants": 1,
+   "unusedVariants": 0,
    "layouts": 154,
-   "usedLayouts": 9,
-   "unusedLayouts": 145
+   "usedLayouts": 10,
+   "unusedLayouts": 144
   },
   "footer": {
    "variants": 6,
    "unusedVariants": 0,
    "layouts": 56,
-   "usedLayouts": 9,
-   "unusedLayouts": 47
+   "usedLayouts": 10,
+   "unusedLayouts": 46
   },
   "motion": {
    "variants": 6,
    "unusedVariants": 0,
    "layouts": 48,
-   "usedLayouts": 10,
-   "unusedLayouts": 38
+   "usedLayouts": 11,
+   "unusedLayouts": 37
   }
  },
  "spec": {
   "palette": {
-   "bg": "#141312",
-   "surface": "#1e1c1a",
-   "raised": "#292624",
-   "ink": "#f2ede9",
-   "muted": "#afa8a1",
-   "accent": "#0000ee",
+   "bg": "#18120e",
+   "surface": "#241a14",
+   "raised": "#31231c",
+   "ink": "#f2ece9",
+   "muted": "#afa6a1",
+   "accent": "#0a4bb8",
    "accentInk": "#ffffff",
-   "accentText": "#8383ff",
-   "paper": "#f0f0f8",
-   "paperInk": "#1c1917",
-   "paperMuted": "#67605c",
-   "paperAccent": "#0000ee"
+   "accentText": "#518ff6",
+   "paper": "#f0f3f8",
+   "paperInk": "#211812",
+   "paperMuted": "#6a625e",
+   "paperAccent": "#0a4bb8"
   },
   "fonts": {
    "display": "Arimo",
@@ -224,8 +319,8 @@
    "css": "https://fonts.googleapis.com/css2?family=Arimo:wght@400;600&display=swap",
    "weight": 600
   },
-  "motion": "calm",
-  "radius": "soft",
+  "motion": "cinematic",
+  "radius": "sharp",
   "home": "showcase",
   "pageImages": {
    "about": "m003",
@@ -241,92 +336,99 @@
    "contact": "m003"
   },
   "fontPair": "own-arimo",
-  "ground": "neutral",
-  "brandAccent": "#0000ee",
+  "ground": "espresso",
+  "brandAccent": "#0a4bb8",
   "mode": "light",
   "rhythm": "ground-first",
   "shape": "angled",
-  "cards": "lifted",
-  "buttons": "pill",
-  "heads": "italic",
-  "eyebrow": "index",
-  "texture": "none",
+  "cards": "glass",
+  "buttons": "soft",
+  "heads": "caps",
+  "eyebrow": "line",
+  "texture": "grain",
   "recipe": {
-   "hero": "fullbleed",
+   "hero": "panorama",
    "about": "stack",
    "services": "cards",
    "highlights": "icons",
-   "projects": "rail",
-   "stats": "inline",
-   "process": "accordion",
+   "projects": "grid",
+   "stats": "band",
+   "process": "cards",
    "reviews": "spotlight",
-   "logos": "grid",
-   "cta": "band",
-   "pageHero": "framed",
-   "footer": "wordmark"
+   "logos": "cards",
+   "cta": "card",
+   "pageHero": "mosaic",
+   "footer": "centered"
   },
   "params": {
    "hero": {
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "none",
     "align": "center"
    },
    "about": {
     "flip": "no",
-    "orn": "none",
-    "plane": "flat"
+    "orn": "line",
+    "plane": "layered"
    },
    "services": {
-    "orn": "none",
-    "align": "start",
-    "plane": "flat"
+    "orn": "grid",
+    "align": "center",
+    "plane": "layered"
    },
    "highlights": {
     "orn": "line"
    },
    "projects": {
-    "ratio": "auto",
+    "ratio": "wide",
     "orn": "none",
-    "plane": "flat"
+    "plane": "layered"
    },
    "stats": {
-    "orn": "none",
-    "align": "start"
+    "align": "center"
    },
    "process": {
-    "flip": "no",
-    "orn": "none",
-    "align": "start"
-   },
-   "reviews": {
-    "orn": "none",
-    "align": "start"
-   },
-   "logos": {
-    "orn": "none",
+    "orn": "grid",
     "align": "start",
     "plane": "flat"
    },
+   "reviews": {
+    "orn": "line",
+    "align": "start"
+   },
+   "logos": {
+    "orn": "grid",
+    "align": "center",
+    "plane": "layered"
+   },
    "cta": {
+    "flip": "no",
     "orn": "none",
-    "align": "center"
+    "align": "center",
+    "plane": "layered"
    },
    "pageHero": {
     "flip": "no",
     "orn": "none",
-    "plane": "flat"
+    "plane": "layered"
    },
    "footer": {
-    "orn": "none",
-    "align": "center"
+    "orn": "line",
+    "plane": "flat"
    },
    "motion": {
     "reveal": "rise",
-    "pace": "brisk"
+    "pace": "even"
    }
   },
   "layout": {
    "hero": {
-    "variant": "fullbleed",
+    "variant": "panorama",
     "params": {
+     "flip": "no",
+     "ratio": "wide",
+     "orn": "none",
      "align": "center"
     }
    },
@@ -334,112 +436,107 @@
     "variant": "stack",
     "params": {
      "flip": "no",
-     "orn": "none",
-     "plane": "flat"
+     "orn": "line",
+     "plane": "layered"
     }
    },
    "services": {
     "variant": "cards",
     "params": {
-     "orn": "none",
-     "align": "start",
-     "plane": "flat"
+     "orn": "grid",
+     "align": "center",
+     "plane": "layered"
     }
    },
-   "highlights": {
-    "variant": "icons",
+   "highlights": null,
+   "projects": null,
+   "stats": {
+    "variant": "band",
     "params": {
-     "orn": "line"
+     "align": "center"
     }
    },
-   "projects": {
-    "variant": "rail",
-    "params": {
-     "ratio": "auto",
-     "orn": "none",
-     "plane": "flat"
-    }
-   },
-   "stats": null,
    "process": null,
    "reviews": null,
    "logos": null,
    "cta": {
-    "variant": "band",
-    "params": {
-     "orn": "none",
-     "align": "center"
-    }
-   },
-   "pageHero": {
-    "variant": "framed",
+    "variant": "card",
     "params": {
      "flip": "no",
      "orn": "none",
-     "plane": "flat"
+     "align": "center",
+     "plane": "layered"
+    }
+   },
+   "pageHero": {
+    "variant": "mosaic",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "layered"
     }
    },
    "footer": {
-    "variant": "wordmark",
+    "variant": "centered",
     "params": {
-     "orn": "none",
-     "align": "center"
+     "orn": "line",
+     "plane": "flat"
     }
    },
    "motion": {
-    "variant": "calm",
+    "variant": "cinematic",
     "params": {
      "reveal": "rise",
-     "pace": "brisk"
+     "pace": "even"
     }
    }
   },
-  "note": "(rules completed the design) (chosen by rules; brand colours #0000ee, #116dff)"
+  "note": "A dark, angled‑layout with premium glass cards and refined typography highlights Roiretni’s bespoke luxury ethos while staying distinct from peer studios. (chosen by openai/gpt-oss-120b; brand colours #0000ee, #116dff)"
  },
  "contrast": [
   {
    "pair": "ink on bg",
-   "ratio": 15.96
+   "ratio": 15.86
   },
   {
    "pair": "muted on bg",
-   "ratio": 7.9
+   "ratio": 7.77
   },
   {
    "pair": "muted on surface",
-   "ratio": 7.23
+   "ratio": 7.13
   },
   {
    "pair": "accentText on bg",
-   "ratio": 5.88
+   "ratio": 5.84
   },
   {
    "pair": "accentText on surface",
-   "ratio": 5.38
+   "ratio": 5.36
   },
   {
    "pair": "accentInk on accent",
-   "ratio": 9.4
+   "ratio": 7.74
   },
   {
    "pair": "paperInk on paper",
-   "ratio": 15.43
+   "ratio": 15.68
   },
   {
    "pair": "paperMuted on paper",
-   "ratio": 5.44
+   "ratio": 5.36
   },
   {
    "pair": "paperAccent on paper",
-   "ratio": 8.29
+   "ratio": 6.96
   },
   {
    "pair": "paperMuted on paperSurface",
-   "ratio": 4.74
+   "ratio": 4.68
   },
   {
    "pair": "paperAccent on paperSurface",
-   "ratio": 7.22
+   "ratio": 6.08
   }
  ]
 }

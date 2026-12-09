@@ -1,5 +1,5 @@
 {
- "source": "size rules (no vision model)",
+ "source": "meta/muse-ember-1.1:free",
  "hero": "m001",
  "intro": "m002",
  "featured": [
@@ -9,6 +9,15 @@
   "m006",
   "m009"
  ],
- "people": [],
- "decorative": []
+ "people": [
+  "m005",
+  "m007"
+ ],
+ "decorative": [
+  "m004",
+  "m006",
+  "m008",
+  "m009"
+ ],
+ "notes": "Only three sharp usable interior photos; the rest are small duplicate stock shots of bulbs, blueprints, and a construction worker."
 }

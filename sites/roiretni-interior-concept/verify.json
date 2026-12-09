@@ -1,19 +1,15 @@
 {
- "passed": false,
- "at": "2026-12-08T13:49:21.879Z",
+ "passed": true,
+ "at": "2026-12-09T06:24:18.989Z",
  "lighthouse": {
-  "perf": 94,
+  "perf": 96,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 2.8,
+  "lcp_s": 2.7,
   "cls": 0,
   "tbt_ms": 0,
-  "weight_kb": 322,
-  "runs": [
-   93,
-   94,
-   96
-  ]
+  "weight_kb": 297,
+  "url": "https://roiretni-interior-concept.pages.dev"
  },
  "results": [
   {
@@ -27,12 +23,12 @@
    "details": ""
   },
   {
-   "check": "all 9 photos appear and load",
+   "check": "all 5 photos appear and load",
    "pass": true,
    "details": "missing 0 ; broken 0 "
   },
   {
-   "check": "all 67 text blocks and contact facts present",
+   "check": "all 68 text blocks and contact facts present",
    "pass": true,
    "details": ""
   },
@@ -74,7 +70,7 @@
   {
    "check": "page transition (nav click) works",
    "pass": true,
-   "details": "ok (/book-online)"
+   "details": "ok (/service-page/pre-construction-consultation)"
   },
   {
    "check": "navigation reads well (one row, no overlaps, no repeats, real labels)",
@@ -84,12 +80,12 @@
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 2.07 s, 259 KB loaded before scrolling (64 KB JS)"
+   "details": "LCP 0.65 s, 348 KB loaded before scrolling (157 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
    "pass": true,
-   "details": "2314 chars"
+   "details": "2378 chars"
   },
   {
    "check": "every photo, frame and section has its content (phone and desktop, every page)",
@@ -98,8 +94,8 @@
   },
   {
    "check": "photos shown well: not stretched, not cropped away, not repeated, no overlapping sections",
-   "pass": false,
-   "details": "desktop /: stretched or blurry: projects: m004.webp 232px shown 640px wide, projects: m006.webp 232px shown 640px wide"
+   "pass": true,
+   "details": ""
   },
   {
    "check": "contact map pins the business (phone and desktop)",
@@ -112,9 +108,9 @@
    "details": ""
   },
   {
-   "check": "components work (lightbox, rails, cards and links, forms)",
-   "pass": false,
-   "details": "/: photo 1 (m001) is covered by nothing and cannot be clicked"
+   "check": "components work (lightbox, cards and links, forms)",
+   "pass": true,
+   "details": ""
   },
   {
    "check": "every call, email and WhatsApp link is theirs",
@@ -129,7 +125,7 @@
   {
    "check": "every page on a phone: no layout shift, right-sized photos, light first load",
    "pass": true,
-   "details": "heaviest: / 307 KB"
+   "details": "heaviest: / 447 KB"
   },
   {
    "check": "no console or network errors",
@@ -139,12 +135,26 @@
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "315 frames, 95th percentile 16.7 ms, 0 over 50 ms"
+   "details": "295 frames, 95th percentile 16.8 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":94,\"a11y\":100,\"bp\":100,\"lcp_s\":2.8,\"cls\":0,\"tbt_ms\":0,\"weight_kb\":322,\"runs\":[93,94,96]}"
+   "details": "{\"perf\":92,\"a11y\":100,\"bp\":100,\"lcp_s\":3.1,\"cls\":0,\"tbt_ms\":0,\"weight_kb\":477,\"runs\":[92,92,92]}"
   }
- ]
+ ],
+ "lighthouse_local": {
+  "perf": 92,
+  "a11y": 100,
+  "bp": 100,
+  "lcp_s": 3.1,
+  "cls": 0,
+  "tbt_ms": 0,
+  "weight_kb": 477,
+  "runs": [
+   92,
+   92,
+   92
+  ]
+ }
 }

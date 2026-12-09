@@ -1,6 +1,6 @@
 {
  "photos": {
-  "source": "size rules (no vision model)",
+  "source": "meta/muse-ember-1.1:free",
   "hero": "m001",
   "intro": "m002",
   "featured": [
@@ -10,8 +10,17 @@
    "m006",
    "m009"
   ],
-  "people": [],
-  "decorative": []
+  "people": [
+   "m005",
+   "m007"
+  ],
+  "decorative": [
+   "m004",
+   "m006",
+   "m008",
+   "m009"
+  ],
+  "notes": "Only three sharp usable interior photos; the rest are small duplicate stock shots of bulbs, blueprints, and a construction worker."
  },
  "rounds": [
   {
@@ -28,8 +37,7 @@
    "round": 2,
    "model": "qwen/qwen3.8-27b",
    "problems": [
-    "clients: [\"/\",32] is not a list",
-    "careers: no harvested page \"null\" (pages: /, /service-page/lighting-design-consultation, /service-page/pre-construction-consultation, /service-page/spatial-planning, /book-online, /booking-calendar/pre-construction-consultation, /booking-calendar/lighting-design-consultation, /booking-calendar/spatial-planning)"
+    "clients: [\"/\",32] is not a list"
    ],
    "unused": null,
    "bigUnused": 0,
@@ -38,55 +46,47 @@
   {
    "round": 3,
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "problems": [
-    "clients: [\"/\",32] is not a list"
-   ],
-   "unused": null,
-   "bigUnused": 0,
-   "dropped": []
-  },
-  {
-   "round": 4,
-   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
    "problems": [],
    "unused": 3,
    "bigUnused": 3,
    "dropped": [
+    "featured: fewer than 3 photos",
     "clients: no names or logos"
    ]
   }
  ],
  "result": {
   "dropped": [
+   "featured: fewer than 3 photos",
    "clients: no names or logos"
   ],
-  "photos": "9/9",
+  "photos": "5/9",
   "sections": [
    "hero",
    "intro",
    "services",
-   "highlights",
-   "featured",
-   "aboutPage",
+   "stats",
    "servicePages",
    "team",
+   "gallery",
    "contact"
   ],
   "unused": 3,
   "pages": [
    "/ (home)",
    "/service-page/lighting-design-consultation (service + more)",
-   "/service-page/pre-construction-consultation (service)",
+   "/service-page/pre-construction-consultation (services)",
    "/service-page/spatial-planning (service)",
-   "/book-online (services + more)",
+   "/book-online (page)",
    "/booking-calendar/pre-construction-consultation (page)",
    "/booking-calendar/lighting-design-consultation (page)",
    "/booking-calendar/spatial-planning (page)"
   ],
   "pageNotes": [
+   "pages: / is not one of their pages (ignored)",
+   "pages: /contact is not one of their pages (ignored)",
    "pages: /booking-calendar/lighting-design-consultation has headings only on their site",
    "pages: /booking-calendar/spatial-planning has headings only on their site",
-   "aboutPage: their site has no page for it, so it is shown on the home page",
    "team: their site has no page for it, so it is shown on the home page",
    "contact: their site has no page for it, so it is shown on the home page"
   ]

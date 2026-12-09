@@ -5,7 +5,7 @@
   "description": "At Tejas Interiors, we are committed to transforming your dream home or workspace into reality. With 13+ years of experience and 840+ satisfied clients, we offer end-to-end interior design solutions across Hyderabad — including areas like Banjara Hills, Mehdipatnam, Kompally, Kukatpally, Madhapur, Gachibowli, Secunderabad, Uppal, and beyond. Our process is transparent, professional, and hassle-free, ensuring you enjoy a stress-free interior journey.",
   "website": "http://tejasinteriors.com/",
   "phones": [
-   "+91 98776 09511",
+   "+91 89776 09511",
    "+91 79938 37700",
    "+91 95735 55510"
   ],
@@ -22,8 +22,8 @@
  "logo": "/media/logo.webp",
  "hero": {
   "heading": "Design, Production & Execution All Under One Roof",
-  "sub": "At Tejas Interiors, we are committed to transforming your dream home or workspace into reality. With 13+ years of experience and 840+ satisfied clients, we offer end-to-end interior design solutions across Hyderabad — including areas like Banjara Hills, Mehdipatnam, Kompally, Kukatpally, Madhapur, Gachibowli, Secunderabad, Uppal, and beyond. Our process is transparent, professional, and hassle-free, ensuring you enjoy a stress-free interior journey.",
-  "image": "m003",
+  "sub": "Meet Our Designer & Get a Quote",
+  "image": "m023",
   "ctas": [
    "Call Now",
    "Get Free Quote"
@@ -31,12 +31,16 @@
  },
  "intro": {
   "eyebrow": "About",
-  "heading": "Why Choose Us",
+  "heading": "About Us",
   "paragraphs": [
-   "At Tejas Interiors, we are committed to transforming your dream home or workspace into reality. With 13+ years of experience and 840+ satisfied clients, we offer end-to-end interior design solutions across Hyderabad — including areas like Banjara Hills, Mehdipatnam, Kompally, Kukatpally, Madhapur, Gachibowli, Secunderabad, Uppal, and beyond. Our process is transparent, professional, and hassle-free, ensuring you enjoy a stress-free interior journey.",
-   "Book A Free Consultation"
+   "Welcome To Tejas Interiors, Amazing Interior Design Services. It is Regularly Profiled In National And International Magazines, Books, Television, Radio And Other Media Outlets.",
+   "At Tejas Interiors Pvt. Ltd, our mission is to craft spaces that seamlessly combine creativity, functionality, and durability. We are dedicated to delivering high-quality, innovative, and cost-effective interior solutions that enhance lifestyles and improve work environments.",
+   "With on-time project delivery, transparent pricing, and professional execution, we strive to build interiors that inspire, uplift, and add long-term value for every client we serve.",
+   "The vision of Tejas Interiors Pvt. Ltd is to be recognized as one of India�s most trusted and innovative interior design companies, admired for our commitment to excellence, quality craftsmanship, and customer satisfaction.",
+   "We aim to consistently embrace modern technologies and global design trends, while keeping affordability, sustainability, and functionality at the heart of every project. Our goal is to deliver interiors that not only reflect timeless elegance but also create meaningful experiences for the people who live and work in them.",
+   "At Tejas Interiors, we believe every home and office should be a perfect balance of style and functionality. Our expert team creates spaces that reflect your personality while ensuring comfort, elegance, and timeless design. From planning to execution, we take care of everything—so you can enjoy a hassle-free interior journey."
   ],
-  "image": "m003",
+  "image": "m007",
   "link": "Read more"
  },
  "services": {
@@ -44,86 +48,93 @@
   "items": [
    {
     "title": "Modular Kitchen",
-    "text": "",
-    "image": "m033"
+    "text": ""
    },
    {
     "title": "Storage and wardrobe",
-    "text": "",
-    "image": "m033"
+    "text": ""
    },
    {
     "title": "Crockery Units",
-    "text": "",
-    "image": "m033"
+    "text": ""
    },
    {
     "title": "Space Saving Furniture",
-    "text": "",
-    "image": "m033"
+    "text": ""
    },
    {
     "title": "TV Units",
-    "text": "",
-    "image": "m033"
+    "text": ""
    },
    {
     "title": "Study Tables",
-    "text": "",
-    "image": "m033"
+    "text": ""
    },
    {
     "title": "False Ceiling",
-    "text": "",
-    "image": "m033"
+    "text": ""
    },
    {
     "title": "Lights",
-    "text": "",
-    "image": "m033"
+    "text": ""
    },
    {
     "title": "Wallpaper",
-    "text": "",
-    "image": "m033"
+    "text": ""
    },
    {
     "title": "Wall Paint",
-    "text": "",
-    "image": "m033"
+    "text": ""
    },
    {
     "title": "Bathroom",
-    "text": "",
-    "image": "m033"
+    "text": ""
    },
    {
     "title": "Pooja Unit",
-    "text": "",
-    "image": "m033"
+    "text": ""
    },
    {
     "title": "Foyer Designs",
-    "text": "",
-    "image": "m033"
+    "text": ""
    },
    {
     "title": "Movable furniture",
-    "text": "",
-    "image": "m033"
+    "text": ""
+   },
+   {
+    "title": "Kids Bedroom",
+    "text": ""
+   }
+  ]
+ },
+ "highlights": {
+  "heading": "Why Choose Us",
+  "items": [
+   {
+    "title": "Design, Production & Execution All Under One Roof",
+    "text": "Meet Our Designer & Get a Quote"
+   },
+   {
+    "title": "Detailed Drawings & Final Approval",
+    "text": "Production at Our Own Facilities"
+   },
+   {
+    "title": "Material Delivery & Site Execution",
+    "text": "On-Time Project Hand Over"
    }
   ]
  },
  "featured": {
-  "heading": "Meet Our Designer & Get a Quote",
+  "heading": "Latest Projects",
   "images": [
-   "m003",
-   "m004",
-   "m005",
-   "m006",
-   "m009",
-   "m008",
-   "m007"
+   "m022",
+   "m024",
+   "m025",
+   "m026",
+   "m027",
+   "m036",
+   "m037"
   ]
  },
  "stats": {
@@ -151,45 +162,71 @@
   "intro": "Book A Free Consultation",
   "items": [
    {
-    "quote": "Tejas Interiors Customer Review | ⭐️ Dream Home Delivered!\"",
+    "quote": "3BHK Modular Interiors at Aparna Yellow Bells by Tejas Interiors",
     "name": "Mr. Pradeep Garu & Family",
-    "role": ""
+    "role": "Yellow Bells, Hyderabad"
+   },
+   {
+    "quote": "Tejas Interiors Customer Review | ⭐️ Dream Home Delivered!\"",
+    "name": "Jamindar & Vijaylakshmi",
+    "role": "EIPL Cornerstone, Hyderabad"
+   },
+   {
+    "quote": "End to End Interiors Customer Review",
+    "name": "Mr. Bharath",
+    "role": "vijayawada"
+   },
+   {
+    "quote": "Fully Luxury 4BHK Interiors in Fortune One | Banjara Hills",
+    "name": "Mr. Ranjith",
+    "role": "Banjara Hills, Hyderabad"
+   },
+   {
+    "quote": "Stylish Fully Furnished 3BHK Modular Interiors I Gothic Pentagon",
+    "name": "Mr. Abhilash",
+    "role": "Bachupally, Hyderabad"
+   },
+   {
+    "quote": "End to End Interiors",
+    "name": "Mr. Suresh",
+    "role": "My Space Makuta 2 Hyderabad"
    }
   ]
  },
- "aboutPage": {
-  "heading": "About Us",
-  "intro": [
-   "Welcome To Tejas Interiors, Amazing Interior Design Services. It is Regularly Profiled In National And International Magazines, Books, Television, Radio And Other Media Outlets.",
-   "At Tejas Interiors Pvt. Ltd, our mission is to craft spaces that seamlessly combine creativity, functionality, and durability. We are dedicated to delivering high-quality, innovative, and cost-effective interior solutions that enhance lifestyles and improve work environments."
-  ],
-  "sections": [
+ "process": {
+  "heading": "Design, Production & Execution All Under One Roof",
+  "intro": "",
+  "steps": [
    {
-    "heading": "Our Mission",
-    "paragraphs": [
-     "At Tejas Interiors Pvt. Ltd, our mission is to craft spaces that seamlessly combine creativity, functionality, and durability. We are dedicated to delivering high-quality, innovative, and cost-effective interior solutions that enhance lifestyles and improve work environments.",
-     "With on-time project delivery, transparent pricing, and professional execution, we strive to build interiors that inspire, uplift, and add long-term value for every client we serve."
+    "title": "Meet Our Designer & Get a Quote",
+    "text": "Detailed Drawings & Final Approval"
+   },
+   {
+    "title": "Production at Our Own Facilities",
+    "text": "Material Delivery & Site Execution"
+   }
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": "Completed Projects",
+    "images": [
+     "m034",
+     "m002",
+     "m014",
+     "m034",
+     "m001",
+     "m033"
     ]
    },
    {
-    "heading": "Our Vision",
-    "paragraphs": [
-     "The vision of Tejas Interiors Pvt. Ltd is to be recognized as one of India�s most trusted and innovative interior design companies, admired for our commitment to excellence, quality craftsmanship, and customer satisfaction.",
-     "We aim to consistently embrace modern technologies and global design trends, while keeping affordability, sustainability, and functionality at the heart of every project. Our goal is to deliver interiors that not only reflect timeless elegance but also create meaningful experiences for the people who live and work in them."
-    ]
-   },
-   {
-    "heading": "We design thoughtful, livable spaces.",
-    "paragraphs": [
-     "At Tejas Interiors, we believe every home and office should be a perfect balance of style and functionality. Our expert team creates spaces that reflect your personality while ensuring comfort, elegance, and timeless design. From planning to execution, we take care of everything—so you can enjoy a hassle-free interior journey."
+    "title": "Images Gallery",
+    "images": [
+     "m036",
+     "m037"
     ]
    }
-  ],
-  "images": [
-   "m015",
-   "m016",
-   "m017",
-   "m018"
   ]
  },
  "contact": {
@@ -199,10 +236,15 @@
  "labels": {
   "about": "About Us",
   "services": "Our Services",
+  "process": "Our Process",
+  "gallery": "Portfolio",
+  "clients": "Clients",
+  "team": "Our Team",
+  "news": "News",
   "contact": "Contact Us"
  },
  "footer": {
-  "about": "Discover More",
+  "about": "Welcome To Tejas Interiors, Amazing Interior Design Services. It is Regularly Profiled In National And International Magazines, Books, Television, Radio And Other Media Outlets.",
   "services": [
    "Modular Kitchen",
    "Storage and wardrobe",
@@ -214,214 +256,137 @@
  },
  "images": [
   {
-   "id": "m003",
-   "src": "/media/m003.webp",
-   "w": 1862,
-   "h": 845,
-   "alt": "Interior by Tejas Interiors Pvt Ltd, photo 1"
+   "id": "m001",
+   "src": "/media/m001.webp",
+   "w": 128,
+   "h": 128,
+   "alt": "Completed Projects by Tejas Interiors Pvt Ltd, photo 1"
   },
   {
-   "id": "m004",
-   "src": "/media/m004.webp",
-   "w": 940,
-   "h": 564,
-   "alt": "Interior by Tejas Interiors Pvt Ltd, photo 2"
-  },
-  {
-   "id": "m005",
-   "src": "/media/m005.webp",
-   "w": 940,
-   "h": 564,
-   "alt": "Interior by Tejas Interiors Pvt Ltd, photo 3"
-  },
-  {
-   "id": "m006",
-   "src": "/media/m006.webp",
-   "w": 735,
-   "h": 441,
-   "alt": "Interior by Tejas Interiors Pvt Ltd, photo 4"
+   "id": "m002",
+   "src": "/media/m002.webp",
+   "w": 128,
+   "h": 128,
+   "alt": "Completed Projects by Tejas Interiors Pvt Ltd, photo 2"
   },
   {
    "id": "m007",
    "src": "/media/m007.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Interior by Tejas Interiors Pvt Ltd, photo 5"
-  },
-  {
-   "id": "m008",
-   "src": "/media/m008.webp",
-   "w": 940,
-   "h": 564,
-   "alt": "Interior by Tejas Interiors Pvt Ltd, photo 6"
-  },
-  {
-   "id": "m009",
-   "src": "/media/m009.webp",
-   "w": 800,
-   "h": 500,
-   "alt": "Interior by Tejas Interiors Pvt Ltd, photo 7"
-  },
-  {
-   "id": "m010",
-   "src": "/media/m010.webp",
-   "w": 128,
-   "h": 128,
-   "alt": "Interior by Tejas Interiors Pvt Ltd, photo 8"
+   "alt": "Interior by Tejas Interiors Pvt Ltd, photo 3"
   },
   {
    "id": "m014",
    "src": "/media/m014.webp",
    "w": 1280,
    "h": 350,
-   "alt": "About Us by Tejas Interiors Pvt Ltd, photo 1"
+   "alt": "Completed Projects by Tejas Interiors Pvt Ltd, photo 3"
   },
   {
    "id": "m015",
    "src": "/media/m015.webp",
    "w": 700,
    "h": 566,
-   "alt": "Interior by Tejas Interiors Pvt Ltd, photo 10"
-  },
-  {
-   "id": "m016",
-   "src": "/media/m016.webp",
-   "w": 1200,
-   "h": 750,
-   "alt": "Interior by Tejas Interiors Pvt Ltd, photo 11"
-  },
-  {
-   "id": "m017",
-   "src": "/media/m017.webp",
-   "w": 1000,
-   "h": 596,
-   "alt": "Interior by Tejas Interiors Pvt Ltd, photo 12"
-  },
-  {
-   "id": "m018",
-   "src": "/media/m018.webp",
-   "w": 952,
-   "h": 593,
-   "alt": "Interior by Tejas Interiors Pvt Ltd, photo 13"
-  },
-  {
-   "id": "m019",
-   "src": "/media/m019.webp",
-   "w": 1920,
-   "h": 1437,
-   "alt": "3D Designs by Tejas Interiors Pvt Ltd, photo 1"
-  },
-  {
-   "id": "m020",
-   "src": "/media/m020.webp",
-   "w": 1920,
-   "h": 1437,
-   "alt": "3D Designs by Tejas Interiors Pvt Ltd, photo 2"
-  },
-  {
-   "id": "m021",
-   "src": "/media/m021.webp",
-   "w": 1920,
-   "h": 1437,
-   "alt": "3D Designs by Tejas Interiors Pvt Ltd, photo 3"
+   "alt": "About Us by Tejas Interiors Pvt Ltd, photo 4"
   },
   {
    "id": "m022",
    "src": "/media/m022.webp",
    "w": 1920,
    "h": 1282,
-   "alt": "3D Designs by Tejas Interiors Pvt Ltd, photo 4"
+   "alt": "Interior by Tejas Interiors Pvt Ltd, photo 6"
   },
   {
    "id": "m023",
    "src": "/media/m023.webp",
    "w": 1920,
    "h": 1280,
-   "alt": "3D Designs by Tejas Interiors Pvt Ltd, photo 5"
+   "alt": "Interior by Tejas Interiors Pvt Ltd, photo 7"
   },
   {
    "id": "m024",
    "src": "/media/m024.webp",
    "w": 1920,
    "h": 1279,
-   "alt": "3D Designs by Tejas Interiors Pvt Ltd, photo 6"
+   "alt": "Interior by Tejas Interiors Pvt Ltd, photo 8"
   },
   {
    "id": "m025",
    "src": "/media/m025.webp",
    "w": 1920,
    "h": 1279,
-   "alt": "3D Designs by Tejas Interiors Pvt Ltd, photo 7"
+   "alt": "Interior by Tejas Interiors Pvt Ltd, photo 9"
   },
   {
    "id": "m026",
    "src": "/media/m026.webp",
    "w": 1920,
    "h": 1279,
-   "alt": "3D Designs by Tejas Interiors Pvt Ltd, photo 8"
+   "alt": "Interior by Tejas Interiors Pvt Ltd, photo 10"
   },
   {
    "id": "m027",
    "src": "/media/m027.webp",
    "w": 1920,
    "h": 1280,
-   "alt": "3D Designs by Tejas Interiors Pvt Ltd, photo 9"
+   "alt": "Interior by Tejas Interiors Pvt Ltd, photo 11"
   },
   {
    "id": "m028",
    "src": "/media/m028.webp",
    "w": 1920,
    "h": 1279,
-   "alt": "3D Designs by Tejas Interiors Pvt Ltd, photo 10"
+   "alt": "3D Designs by Tejas Interiors Pvt Ltd, photo 1"
   },
   {
    "id": "m029",
    "src": "/media/m029.webp",
    "w": 1920,
    "h": 1345,
-   "alt": "3D Designs by Tejas Interiors Pvt Ltd, photo 11"
+   "alt": "3D Designs by Tejas Interiors Pvt Ltd, photo 2"
   },
   {
    "id": "m030",
    "src": "/media/m030.webp",
    "w": 1920,
    "h": 1081,
-   "alt": "Modular Factory by Tejas Interiors Pvt Ltd, photo 2"
+   "alt": "Modular Factory by Tejas Interiors Pvt Ltd, photo 1"
   },
   {
    "id": "m031",
    "src": "/media/m031.webp",
    "w": 1920,
    "h": 1081,
-   "alt": "Modular Factory by Tejas Interiors Pvt Ltd, photo 3"
+   "alt": "Modular Factory by Tejas Interiors Pvt Ltd, photo 2"
   },
   {
    "id": "m032",
    "src": "/media/m032.webp",
    "w": 1654,
    "h": 918,
-   "alt": "Modular Factory by Tejas Interiors Pvt Ltd, photo 4"
+   "alt": "Modular Factory by Tejas Interiors Pvt Ltd, photo 3"
   },
   {
    "id": "m033",
    "src": "/media/m033.webp",
    "w": 815,
    "h": 679,
-   "alt": "Modular Factory by Tejas Interiors Pvt Ltd, photo 5"
+   "alt": "Modular Factory by Tejas Interiors Pvt Ltd, photo 4"
   },
   {
    "id": "m034",
    "src": "/media/m034.webp",
    "w": 1016,
    "h": 840,
-   "alt": "Modular Factory by Tejas Interiors Pvt Ltd, photo 6"
+   "alt": "Modular Factory by Tejas Interiors Pvt Ltd, photo 5"
   },
   {
    "id": "m035",
    "src": "/media/m035.webp",
    "w": 1142,
    "h": 918,
-   "alt": "Modular Factory by Tejas Interiors Pvt Ltd, photo 7"
+   "alt": "Modular Factory by Tejas Interiors Pvt Ltd, photo 6"
   },
   {
    "id": "m036",
@@ -436,13 +401,6 @@
    "w": 1920,
    "h": 1399,
    "alt": "Images Gallery by Tejas Interiors Pvt Ltd, photo 2"
-  },
-  {
-   "id": "m038",
-   "src": "/media/m038.webp",
-   "w": 1878,
-   "h": 835,
-   "alt": "Happy to answer all your questions by Tejas Interiors Pvt Ltd, photo 1"
   }
  ],
  "pages": [
@@ -456,29 +414,28 @@
    "path": "/about",
    "from": "/about",
    "label": "About Us",
-   "kind": "about",
-   "more": "about-more"
+   "kind": "page",
+   "ref": "about"
   },
   {
    "path": "/renders",
    "from": "/renders",
    "label": "Renders",
-   "kind": "page",
-   "ref": "renders"
+   "kind": "gallery",
+   "more": "renders-more"
   },
   {
    "path": "/modular-factory",
    "from": "/modular-factory",
    "label": "Modular Factory",
-   "kind": "page",
-   "ref": "modular-factory"
+   "kind": "gallery",
+   "more": "modular-factory-more"
   },
   {
    "path": "/completed-projects",
    "from": "/completed-projects",
    "label": "Completed Projects",
-   "kind": "page",
-   "ref": "completed-projects"
+   "kind": "gallery"
   },
   {
    "path": "/contact",
@@ -522,56 +479,77 @@
  ],
  "extraPages": [
   {
-   "id": "about-more",
+   "id": "about",
    "title": "About Us",
    "intro": [],
    "sections": [
     {
      "heading": "",
-     "paragraphs": [],
-     "list": [],
-     "images": [
-      "m014"
-     ]
-    }
-   ],
-   "faq": []
-  },
-  {
-   "id": "renders",
-   "title": "Renders",
-   "intro": [],
-   "sections": [
-    {
-     "heading": "",
      "paragraphs": [
-      "Home Renders"
+      "Home About Us",
+      "Welcome To Tejas Interiors, Amazing Interior Design Services. It is Regularly Profiled In National And International Magazines, Books, Television, Radio And Other Media Outlets."
      ],
      "list": [],
      "images": [
-      "m014"
+      "m034",
+      "m002",
+      "m014",
+      "m015"
      ]
     },
     {
-     "heading": "2D Designs",
+     "heading": "Our Mission",
+     "paragraphs": [
+      "At Tejas Interiors Pvt. Ltd, our mission is to craft spaces that seamlessly combine creativity, functionality, and durability. We are dedicated to delivering high-quality, innovative, and cost-effective interior solutions that enhance lifestyles and improve work environments.",
+      "With on-time project delivery, transparent pricing, and professional execution, we strive to build interiors that inspire, uplift, and add long-term value for every client we serve."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Our Vision",
+     "paragraphs": [
+      "The vision of Tejas Interiors Pvt. Ltd is to be recognized as one of India�s most trusted and innovative interior design companies, admired for our commitment to excellence, quality craftsmanship, and customer satisfaction.",
+      "We aim to consistently embrace modern technologies and global design trends, while keeping affordability, sustainability, and functionality at the heart of every project. Our goal is to deliver interiors that not only reflect timeless elegance but also create meaningful experiences for the people who live and work in them."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "We design thoughtful, livable spaces.",
+     "paragraphs": [
+      "At Tejas Interiors, we believe every home and office should be a perfect balance of style and functionality. Our expert team creates spaces that reflect your personality while ensuring comfort, elegance, and timeless design. From planning to execution, we take care of everything—so you can enjoy a hassle-free interior journey.",
+      "0 %"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Client Satisfaction",
      "paragraphs": [],
      "list": [],
      "images": []
     },
     {
+     "heading": "On-Time Project Delivery",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": [],
+   "image": "m007"
+  },
+  {
+   "id": "renders-more",
+   "title": "Renders",
+   "intro": [],
+   "sections": [
+    {
      "heading": "3D Designs",
      "paragraphs": [],
      "list": [],
      "images": [
-      "m019",
-      "m020",
-      "m021",
-      "m022",
-      "m023",
-      "m024",
-      "m025",
-      "m026",
-      "m027",
       "m028",
       "m029"
      ]
@@ -580,58 +558,21 @@
    "faq": []
   },
   {
-   "id": "modular-factory",
+   "id": "modular-factory-more",
    "title": "Modular Factory",
    "intro": [],
    "sections": [
     {
      "heading": "",
-     "paragraphs": [
-      "Home Modular Factory"
-     ],
+     "paragraphs": [],
      "list": [],
      "images": [
-      "m014",
       "m030",
       "m031",
       "m032",
-      "m033",
       "m034",
-      "m035",
-      "m010"
-     ]
-    }
-   ],
-   "faq": []
-  },
-  {
-   "id": "completed-projects",
-   "title": "Completed Projects",
-   "intro": [],
-   "sections": [
-    {
-     "heading": "",
-     "paragraphs": [
-      "Home Completed Projects"
-     ],
-     "list": [],
-     "images": [
-      "m014"
-     ]
-    },
-    {
-     "heading": "Videos Gallery",
-     "paragraphs": [],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "Images Gallery",
-     "paragraphs": [],
-     "list": [],
-     "images": [
-      "m036",
-      "m037"
+      "m034",
+      "m035"
      ]
     }
    ],
@@ -642,14 +583,6 @@
    "title": "Contact Us",
    "intro": [],
    "sections": [
-    {
-     "heading": "Happy to answer all your questions",
-     "paragraphs": [],
-     "list": [],
-     "images": [
-      "m038"
-     ]
-    },
     {
      "heading": "6 Branches. 3 States. One Interior Expert.",
      "paragraphs": [

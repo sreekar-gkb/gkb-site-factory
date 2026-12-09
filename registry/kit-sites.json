@@ -1762,5 +1762,171 @@
    }
   },
   "built": "2026-12-08"
+ },
+ {
+  "project": "roiretni-interior-concept",
+  "slug": "220-roiretni-interior",
+  "name": "Roiretni Interior",
+  "url": "https://roiretni-interior-concept.pages.dev",
+  "fontPair": "own-arimo",
+  "ground": "espresso",
+  "accent": "#0a4bb8",
+  "mode": "light",
+  "shape": "angled",
+  "cards": "glass",
+  "buttons": "soft",
+  "heads": "caps",
+  "eyebrow": "line",
+  "texture": "grain",
+  "rhythm": "ground-first",
+  "recipe": {
+   "hero": "panorama",
+   "about": "badge",
+   "services": "cards",
+   "highlights": "icons",
+   "projects": "grid",
+   "stats": "inline",
+   "process": "cards",
+   "reviews": "spotlight",
+   "logos": "cards",
+   "cta": "card",
+   "pageHero": "mosaic",
+   "footer": "centered"
+  },
+  "motion": "cinematic",
+  "params": {
+   "hero": {
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "none",
+    "align": "center"
+   },
+   "about": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none"
+   },
+   "services": {
+    "orn": "grid",
+    "align": "center",
+    "plane": "layered"
+   },
+   "highlights": {
+    "orn": "line"
+   },
+   "projects": {
+    "ratio": "wide",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "stats": {
+    "orn": "grid",
+    "align": "start"
+   },
+   "process": {
+    "orn": "grid",
+    "align": "start",
+    "plane": "flat"
+   },
+   "reviews": {
+    "orn": "line",
+    "align": "start"
+   },
+   "logos": {
+    "orn": "grid",
+    "align": "center",
+    "plane": "layered"
+   },
+   "cta": {
+    "flip": "no",
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   },
+   "pageHero": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "footer": {
+    "orn": "line",
+    "plane": "flat"
+   },
+   "motion": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "panorama",
+    "params": {
+     "flip": "no",
+     "ratio": "wide",
+     "orn": "none",
+     "align": "center"
+    }
+   },
+   "about": {
+    "variant": "badge",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none"
+    }
+   },
+   "services": {
+    "variant": "cards",
+    "params": {
+     "orn": "grid",
+     "align": "center",
+     "plane": "layered"
+    }
+   },
+   "highlights": null,
+   "projects": null,
+   "stats": {
+    "variant": "inline",
+    "params": {
+     "orn": "grid",
+     "align": "start"
+    }
+   },
+   "process": null,
+   "reviews": null,
+   "logos": null,
+   "cta": {
+    "variant": "card",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "align": "center",
+     "plane": "layered"
+    }
+   },
+   "pageHero": {
+    "variant": "mosaic",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "layered"
+    }
+   },
+   "footer": {
+    "variant": "centered",
+    "params": {
+     "orn": "line",
+     "plane": "flat"
+    }
+   },
+   "motion": {
+    "variant": "cinematic",
+    "params": {
+     "reveal": "rise",
+     "pace": "even"
+    }
+   }
+  },
+  "built": "2026-12-09"
  }
 ]

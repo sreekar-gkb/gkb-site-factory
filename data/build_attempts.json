@@ -87,7 +87,7 @@
  "181-tejas-interiors-pvt-ltd": {
   "failed": 0,
   "passed": 0,
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "lastOutcome": "verification failed",
   "unreachable": "Timeout 20000ms exceeded.",
   "at": "2026-12-08T12:26:33.122Z",
@@ -95,9 +95,9 @@
  },
  "220-roiretni-interior": {
   "failed": 0,
-  "passed": 0,
-  "last": "2026-12-08",
-  "lastOutcome": "verification failed",
+  "passed": 1,
+  "last": "2026-12-09",
+  "lastOutcome": "live",
   "note": "reset 2026-12-08: failures were pipeline bugs (content map, menu, photos, gallery refs), fixed"
  },
  "118-inspace-projects": {

@@ -1,61 +1,114 @@
 {
  "photos": {
-  "source": "size rules (no vision model)",
-  "hero": "m019",
-  "intro": "m020",
+  "source": "gemini-3.8-flash",
+  "hero": "m023",
+  "intro": "m007",
   "featured": [
-   "m021",
-   "m037",
-   "m029",
    "m022",
-   "m023",
-   "m027",
    "m024",
-   "m025"
+   "m025",
+   "m026",
+   "m027",
+   "m036",
+   "m037"
   ],
   "logos": [],
-  "people": [],
+  "people": [
+   "m015"
+  ],
   "decorative": [
    "m001",
    "m002",
+   "m003",
    "m010",
    "m011",
-   "m012"
-  ]
+   "m012",
+   "m013",
+   "m016",
+   "m017",
+   "m018",
+   "m019",
+   "m020",
+   "m021",
+   "m038"
+  ],
+  "notes": "Excellent collection of sharp, high-resolution interior project visualizations and finished spaces across living rooms, bedrooms, and modular kitchens."
  },
  "rounds": [
   {
    "round": 1,
    "model": "openai/gpt-oss-120b",
-   "problems": [],
-   "unused": 5,
+   "problems": [
+    "clients: [\"/\",21] is not a list",
+    "stats.items[0] label is only a number: point the label to the words that say what the number counts",
+    "hero.image m003 is a decorative image: use m023"
+   ],
+   "unused": null,
    "bigUnused": 0,
    "dropped": []
+  },
+  {
+   "round": 2,
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "problems": [
+    "clients: [\"/\",21] is not a list"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 3,
+   "model": "openai/gpt-oss-120b",
+   "problems": [
+    "clients: [\"/\",21] is not a list"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 4,
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "problems": [],
+   "unused": 2,
+   "bigUnused": 0,
+   "dropped": [
+    "clients: no names or logos"
+   ]
   }
  ],
  "result": {
-  "dropped": [],
-  "photos": "33/38",
+  "dropped": [
+   "clients: no names or logos"
+  ],
+  "photos": "21/38",
   "sections": [
    "hero",
    "intro",
    "services",
+   "highlights",
    "featured",
    "stats",
    "testimonials",
-   "aboutPage",
+   "process",
+   "gallery",
+   "video",
    "contact"
   ],
-  "unused": 5,
+  "unused": 2,
   "pages": [
    "/ (home)",
-   "/about (about + more)",
-   "/renders (page)",
-   "/modular-factory (page)",
-   "/completed-projects (page)",
+   "/about (page)",
+   "/renders (gallery + more)",
+   "/modular-factory (gallery + more)",
+   "/completed-projects (gallery)",
    "/contact (contact + more)"
   ],
   "pageNotes": [
+   "pages: / is not one of their pages (ignored)",
+   "pages: \"about\" does not fit /about (ignored)",
+   "process: their site has no page for it, so it is shown on the home page",
    "menu: / (\"Home\") repeats a menu entry: left out of the menu"
   ]
  }

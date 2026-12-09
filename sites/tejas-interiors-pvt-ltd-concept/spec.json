@@ -5,13 +5,13 @@
   "raised": "#2a2d1f",
   "ink": "#eff2e9",
   "muted": "#acafa1",
-  "accent": "#7a9e10",
+  "accent": "#a0b800",
   "accentInk": "#151710",
-  "accentText": "#7ea310",
+  "accentText": "#a0b800",
   "paper": "#f6f8f0",
   "paperInk": "#1c1e15",
   "paperMuted": "#63675c",
-  "paperAccent": "#56700b"
+  "paperAccent": "#5d6c00"
  },
  "fonts": {
   "display": "Poppins",
@@ -19,63 +19,62 @@
   "css": "https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Roboto:wght@400;600&display=swap",
   "weight": 600
  },
- "motion": "calm",
- "radius": "soft",
+ "motion": "drift",
+ "radius": "sharp",
  "home": "showcase",
  "pageImages": {
-  "about": "m021",
-  "products": "m037",
-  "services": "m029",
-  "process": "m022",
-  "careers": "m023",
-  "gallery": "m027",
-  "clients": "m024",
-  "team": "m025",
-  "news": "m007",
-  "blog": "m020",
-  "contact": "m026"
+  "about": "m022",
+  "products": "m024",
+  "services": "m025",
+  "process": "m026",
+  "careers": "m027",
+  "gallery": "m007",
+  "clients": "m037",
+  "team": "m007",
+  "news": "m028",
+  "blog": "m029",
+  "contact": "m030"
  },
  "fontPair": "own-poppins-roboto",
  "ground": "olive",
- "brandAccent": "#7a9e10",
+ "brandAccent": "#a0b800",
  "mode": "light",
  "rhythm": "ground-first",
- "shape": "soft",
- "cards": "lifted",
- "buttons": "soft",
- "heads": "normal",
- "eyebrow": "line",
- "texture": "none",
+ "shape": "angled",
+ "cards": "glass",
+ "buttons": "pill",
+ "heads": "italic",
+ "eyebrow": "dot",
+ "texture": "grain",
  "recipe": {
-  "hero": "frame",
+  "hero": "arch",
   "about": "badge",
-  "services": "list",
+  "services": "cards",
   "highlights": "tiles",
-  "projects": "wall",
-  "stats": "cards",
-  "process": "accordion",
+  "projects": "grid",
+  "stats": "split",
+  "process": "zigzag",
   "reviews": "grid",
-  "logos": "marquee",
-  "cta": "band",
-  "pageHero": "framed",
-  "footer": "panel"
+  "logos": "cards",
+  "cta": "accent",
+  "pageHero": "mosaic",
+  "footer": "wordmark"
  },
  "params": {
   "hero": {
    "flip": "no",
    "orn": "none",
-   "align": "start",
-   "plane": "layered"
+   "plane": "flat"
   },
   "about": {
    "flip": "no",
    "ratio": "wide",
-   "orn": "grid"
+   "orn": "ring"
   },
   "services": {
-   "flip": "no",
-   "ratio": "wide",
-   "orn": "ring"
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
   },
   "highlights": {
    "orn": "none",
@@ -83,20 +82,20 @@
    "plane": "flat"
   },
   "projects": {
-   "ratio": "auto",
-   "orn": "none",
-   "align": "start",
+   "ratio": "wide",
+   "orn": "line",
    "plane": "flat"
   },
   "stats": {
-   "orn": "none",
-   "align": "start",
+   "flip": "no",
+   "ratio": "wide",
+   "orn": "line",
    "plane": "flat"
   },
   "process": {
    "flip": "no",
    "orn": "none",
-   "align": "start"
+   "plane": "flat"
   },
   "reviews": {
    "orn": "none",
@@ -104,7 +103,9 @@
    "plane": "flat"
   },
   "logos": {
-   "orn": "none"
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
   },
   "cta": {
    "orn": "none",
@@ -117,22 +118,20 @@
   },
   "footer": {
    "orn": "none",
-   "align": "start",
-   "plane": "flat"
+   "align": "center"
   },
   "motion": {
    "reveal": "rise",
-   "pace": "brisk"
+   "pace": "even"
   }
  },
  "layout": {
   "hero": {
-   "variant": "frame",
+   "variant": "arch",
    "params": {
     "flip": "no",
     "orn": "none",
-    "align": "start",
-    "plane": "layered"
+    "plane": "flat"
    }
   },
   "about": {
@@ -140,28 +139,10 @@
    "params": {
     "flip": "no",
     "ratio": "wide",
-    "orn": "grid"
-   }
-  },
-  "services": {
-   "variant": "list",
-   "params": {
-    "flip": "no",
-    "ratio": "wide",
     "orn": "ring"
    }
   },
-  "highlights": null,
-  "projects": {
-   "variant": "wall",
-   "params": {
-    "ratio": "auto",
-    "orn": "none",
-    "align": "start",
-    "plane": "flat"
-   }
-  },
-  "stats": {
+  "services": {
    "variant": "cards",
    "params": {
     "orn": "none",
@@ -169,24 +150,57 @@
     "plane": "flat"
    }
   },
-  "process": null,
-  "reviews": {
-   "variant": "spotlight",
+  "highlights": {
+   "variant": "tiles",
    "params": {
     "orn": "none",
-    "align": "start"
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "projects": {
+   "variant": "grid",
+   "params": {
+    "ratio": "wide",
+    "orn": "line",
+    "plane": "flat"
+   }
+  },
+  "stats": {
+   "variant": "split",
+   "params": {
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "line",
+    "plane": "flat"
+   }
+  },
+  "process": {
+   "variant": "zigzag",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "reviews": {
+   "variant": "grid",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
    }
   },
   "logos": null,
   "cta": {
-   "variant": "band",
+   "variant": "accent",
    "params": {
     "orn": "none",
     "align": "center"
    }
   },
   "pageHero": {
-   "variant": "framed",
+   "variant": "mosaic",
    "params": {
     "flip": "no",
     "orn": "none",
@@ -194,20 +208,19 @@
    }
   },
   "footer": {
-   "variant": "panel",
+   "variant": "wordmark",
    "params": {
     "orn": "none",
-    "align": "start",
-    "plane": "flat"
+    "align": "center"
    }
   },
   "motion": {
-   "variant": "calm",
+   "variant": "drift",
    "params": {
     "reveal": "rise",
-    "pace": "brisk"
+    "pace": "even"
    }
   }
  },
- "note": "A fresh, airy light design with a deep olive ground and refined lime accent that elevates their existing brand colors, using soft shapes and lifted cards to create a premium, residential feel distinct from their competitors. (chosen by qwen/qwen3.8-27b; brand colours #a8d818, #c0d860, #d8d890, #dc3545)"
+ "note": "A premium, olive‑grounded design with angled geometry and glass cards highlights Tejas Interiors’ modern, green‑centric brand while feeling distinct from competitor layouts. (chosen by openai/gpt-oss-120b; brand colours #a8d818, #c0d860, #d8d890, #dc3545)"
 }
