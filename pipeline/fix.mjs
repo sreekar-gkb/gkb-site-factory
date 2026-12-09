@@ -101,8 +101,13 @@ for (const check of failed) {
     for (const s of new Set([...d.matchAll(/[\w-]+\.\w+ x\d+ \(([\w, ]+)\)/g)].flatMap(m => m[1].split(/,\s*/))))
       if (BORROWS[s]?.includes(spec.recipe[s])) setSlot(s, L.variants(s).filter(v => !BORROWS[s].includes(v)), {}, 'a photo shown twice: a layout that borrows no photo');
     for (const s of slotsIn(d, /(\w+): [\w-]+\.\w+ \(\d+x\d+ in a/g).filter(x => !soft.includes(x) && !sharper.slots.includes(x))) {
-      const m = new RegExp(`${s}: \\S+ \\((\\d+)x(\\d+) in a`).exec(d);
-      const want = m ? { ratio: +m[1] >= +m[2] * 1.15 ? 'wide' : +m[2] >= +m[1] * 1.15 ? 'tall' : 'square' } : { ratio: 'auto' };
+      // Every cropped photo of that section counts, not only the first: a mix of tall and wide photos goes in square
+      // frames, which crop neither too hard (Sakae, run 87, 9 Dec 2026: its projects went auto -> tall -> wide, each
+      // shape cropping the other photos).
+      const shapes = [...d.matchAll(new RegExp(`${s}: \\S+ \\((\\d+)x(\\d+) in a`, 'g'))].map(m => +m[1] >= +m[2] * 1.15 ? 'wide' : +m[2] >= +m[1] * 1.15 ? 'tall' : 'square');
+      // The check lists only the first two, so frames already set to the other shape in an earlier round also mean a mix.
+      const had = spec.params?.[s]?.ratio, flip = (had === 'tall' && shapes[0] === 'wide') || (had === 'wide' && shapes[0] === 'tall');
+      const want = !shapes.length ? { ratio: 'auto' } : { ratio: new Set(shapes).size > 1 || flip ? 'square' : shapes[0] };
       setSlot(s, [spec.recipe[s]], want, 'photos cropped: frames follow the photos\' shape', true) || setSlot(s, L.variants(s).filter(v => v !== spec.recipe[s]), want, 'photos cropped: frames follow the photos\' shape', true) || otherVariant(s, 'photos stretched or cropped');
     }
     continue;

@@ -19,6 +19,10 @@ const close = (a, b, k = 1.6) => Math.abs(Math.log(ratio(a) / ratio(b))) <= Math
 const landscape = i => ratio(i) >= 1.1 && ratio(i) <= 2.8;
 
 /** Every photo id the content uses (not the images list itself, not client logos). */
+// What the home page can show: its own sections and the team, About, stats and reviews content it may show below them
+// when their site has no page for it (Sakae, run 87, 9 Dec 2026: the intro took a team portrait shown on the home page).
+const homeContent = site => ({ images: site.images, hero: site.hero, intro: site.intro, featured: site.featured, services: site.services,
+  highlights: site.highlights, clients: site.clients, team: site.team, aboutPage: site.aboutPage, stats: site.stats, testimonials: site.testimonials });
 export function usedIds(site) {
   const ids = new Set((site.images || []).map(i => i.id)), out = new Set(), logos = new Set(site.clients?.logos || []);
   const walk = (o, top) => {
@@ -121,7 +125,7 @@ export function swapStretched(site, spec, details) {
     for (const m of part.matchAll(/(\w+): ([\w-]+)\.\w+ (\d+)px shown (\d+)px wide/g)) {
       const [, slot, id, , shownW] = m, need = Math.ceil(+shownW / MARGIN), cur = byId.get(id);
       // Photos already on that page: the home page's own sections; for other pages (not known here) every photo used.
-      const used = page === '/' ? usedIds({ images: site.images, hero: site.hero, intro: site.intro, featured: site.featured, services: site.services, highlights: site.highlights, clients: site.clients }) : usedIds(site);
+      const used = page === '/' ? usedIds(homeContent(site)) : usedIds(site);
       if (!cur || cur.w >= need) continue;
       // The call-to-action band already takes the widest suitable photo the site has (ctaPhoto, kit/src/lib/recipe.ts):
       // renaming photos cannot make it sharper, so nothing changes here and the caller moves it to a smaller layout.
@@ -193,7 +197,7 @@ export function swapStretched(site, spec, details) {
       if (!cur || !root || slots.has(slot)) continue;
       const frame = { w: +fw, h: +fh }, need = Math.ceil(+fw / MARGIN);
       if (close(cur, frame, 1.25)) continue; // already close in shape: the crop is the variant's, not the photo's
-      const used = page === '/' ? usedIds({ images: site.images, hero: site.hero, intro: site.intro, featured: site.featured, services: site.services, highlights: site.highlights, clients: site.clients }) : usedIds(site);
+      const used = page === '/' ? usedIds(homeContent(site)) : usedIds(site);
       const pick = best(all.filter(i => i.id !== id && !used.has(i.id)), need, frame);
       if (!pick || !(framesOf[slot] || [frame]).every(fr => close(pick, fr, 1.25))) continue;
       if (!replaceIn(root, id, pick.id)) continue;
