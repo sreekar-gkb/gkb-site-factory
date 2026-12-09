@@ -1,0 +1,382 @@
+{
+ "decorative": [],
+ "business": {
+  "phones": [
+   "9533111163"
+  ],
+  "emails": [
+   "aaradhyainteriors99@gmail.com"
+  ],
+  "address": [
+   "/contact",
+   6
+  ]
+ },
+ "description": [
+  "/",
+  10
+ ],
+ "hero": {
+  "heading": [
+   "/",
+   1
+  ],
+  "sub": [
+   "/",
+   2
+  ],
+  "image": "m007",
+  "ctas": [
+   "Call Now",
+   "Read More"
+  ]
+ },
+ "stats": {
+  "items": [
+   [
+    "100+",
+    [
+     "/",
+     3,
+     0
+    ]
+   ],
+   [
+    "100+",
+    [
+     "/",
+     3,
+     1
+    ]
+   ]
+  ]
+ },
+ "intro": {
+  "eyebrow": "About",
+  "heading": [
+   "/about",
+   1
+  ],
+  "paragraphs": [
+   [
+    "/about",
+    12
+   ],
+   [
+    "/about",
+    4
+   ]
+  ],
+  "image": "m002",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": [
+   "/services",
+   1
+  ],
+  "items": [
+   {
+    "title": [
+     "/services",
+     9
+    ],
+    "text": [
+     "/services",
+     10
+    ],
+    "image": "m004"
+   },
+   {
+    "title": [
+     "/services",
+     13
+    ],
+    "text": [
+     "/services",
+     14
+    ],
+    "image": "m005"
+   },
+   {
+    "title": [
+     "/services",
+     17
+    ],
+    "text": [
+     "/services",
+     18
+    ],
+    "image": "m006"
+   },
+   {
+    "title": [
+     "/services",
+     21
+    ],
+    "text": [
+     "/services",
+     22
+    ],
+    "image": "m012"
+   },
+   {
+    "title": [
+     "/services",
+     25
+    ],
+    "text": [
+     "/services",
+     26
+    ],
+    "image": "m013"
+   },
+   {
+    "title": [
+     "/services",
+     29
+    ],
+    "text": [
+     "/services",
+     30
+    ],
+    "image": "m014"
+   }
+  ]
+ },
+ "featured": {
+  "heading": [
+   "/",
+   28
+  ],
+  "images": [
+   "m010",
+   "m003",
+   "m007",
+   "m011",
+   "m045",
+   "m046",
+   "m047",
+   "m048"
+  ]
+ },
+ "testimonials": {
+  "heading": [
+   "/testimonials",
+   1
+  ],
+  "intro": [
+   "/testimonials",
+   2
+  ],
+  "items": [
+   [
+    [
+     "/testimonials",
+     6
+    ],
+    [
+     "/testimonials",
+     5
+    ],
+    null
+   ],
+   [
+    [
+     "/testimonials",
+     8
+    ],
+    [
+     "/testimonials",
+     7
+    ],
+    null
+   ],
+   [
+    [
+     "/testimonials",
+     10
+    ],
+    [
+     "/testimonials",
+     9
+    ],
+    null
+   ]
+  ]
+ },
+ "contact": {
+  "heading": [
+   "/contact",
+   0
+  ],
+  "intro": [
+   "/contact",
+   1
+  ]
+ },
+ "labels": {
+  "about": "About",
+  "services": "Services",
+  "gallery": "Portfolio",
+  "testimonials": "Testimonials",
+  "contact": "Contact"
+ },
+ "footer": {
+  "about": [
+   "/",
+   10
+  ],
+  "services": [
+   [
+    "/services",
+    9
+   ],
+   [
+    "/services",
+    13
+   ],
+   [
+    "/services",
+    17
+   ],
+   [
+    "/services",
+    21
+   ],
+   [
+    "/services",
+    25
+   ],
+   [
+    "/services",
+    29
+   ]
+  ]
+ },
+ "aboutPage": {
+  "heading": [
+   "/about",
+   1
+  ],
+  "intro": [
+   [
+    "/about",
+    12
+   ],
+   [
+    "/about",
+    4
+   ]
+  ],
+  "sections": [
+   {
+    "heading": [
+     "/about",
+     8
+    ],
+    "paragraphs": []
+   },
+   {
+    "heading": [
+     "/about",
+     9
+    ],
+    "paragraphs": []
+   },
+   {
+    "heading": [
+     "/about",
+     11
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      12
+     ]
+    ]
+   }
+  ],
+  "images": [
+   "m007",
+   "m008",
+   "m004",
+   "m009"
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": [
+     "/projects",
+     3
+    ],
+    "images": [
+     [
+      "/projects",
+      5
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/projects",
+     6
+    ],
+    "images": [
+     [
+      "/projects",
+      7
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/projects",
+     8
+    ],
+    "images": [
+     [
+      "/projects",
+      9
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/projects",
+     10
+    ],
+    "images": [
+     [
+      "/projects",
+      11
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/projects",
+     12
+    ],
+    "images": [
+     [
+      "/projects",
+      13
+     ]
+    ]
+   }
+  ]
+ },
+ "pages": {
+  "/about": "about",
+  "/services": "services",
+  "/gallery": "gallery",
+  "/projects": "gallery",
+  "/testimonials": "testimonials",
+  "/contact": "contact",
+  "/privacy-policy": "page",
+  "/hello-world": "page",
+  "/sample-page": "page"
+ }
+}

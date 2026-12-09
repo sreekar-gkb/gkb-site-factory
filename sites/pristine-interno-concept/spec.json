@@ -1,16 +1,16 @@
 {
  "palette": {
-  "bg": "#18120e",
-  "surface": "#241a14",
-  "raised": "#31231c",
-  "ink": "#f2ece9",
-  "muted": "#afa6a1",
+  "bg": "#0f1713",
+  "surface": "#16221c",
+  "raised": "#1f2e26",
+  "ink": "#e9f2ed",
+  "muted": "#a1afa8",
   "accent": "#006600",
   "accentInk": "#ffffff",
-  "accentText": "#00a800",
+  "accentText": "#00ad00",
   "paper": "#f0f8f0",
-  "paperInk": "#211812",
-  "paperMuted": "#6d6460",
+  "paperInk": "#141f1a",
+  "paperMuted": "#5c6760",
   "paperAccent": "#006600"
  },
  "fonts": {
@@ -20,7 +20,7 @@
   "weight": 600
  },
  "motion": "drift",
- "radius": "sharp",
+ "radius": "soft",
  "home": "practice",
  "pageImages": {
   "about": "m021",
@@ -36,33 +36,35 @@
   "contact": "m017"
  },
  "fontPair": "own-poppins-roboto",
- "ground": "espresso",
+ "ground": "green",
  "brandAccent": "#006600",
  "mode": "light",
- "rhythm": "band-first",
- "shape": "angled",
+ "rhythm": "ground-first",
+ "shape": "pill",
  "cards": "glass",
  "buttons": "pill",
  "heads": "caps",
  "eyebrow": "dot",
- "texture": "none",
+ "texture": "grain",
  "recipe": {
-  "hero": "fullbleed",
+  "hero": "arch",
   "about": "stack",
-  "services": "stack",
-  "highlights": "icons",
+  "services": "cards",
+  "highlights": "cards",
   "projects": "wall",
-  "stats": "cards",
+  "stats": "inline",
   "process": "cards",
   "reviews": "grid",
   "logos": "cards",
-  "cta": "minimal",
-  "pageHero": "framed",
+  "cta": "photo",
+  "pageHero": "mosaic",
   "footer": "panel"
  },
  "params": {
   "hero": {
-   "align": "center"
+   "flip": "no",
+   "orn": "line",
+   "plane": "layered"
   },
   "about": {
    "flip": "no",
@@ -70,13 +72,14 @@
    "plane": "flat"
   },
   "services": {
-   "flip": "no",
-   "ratio": "auto",
    "orn": "none",
+   "align": "start",
    "plane": "flat"
   },
   "highlights": {
-   "orn": "none"
+   "orn": "none",
+   "align": "start",
+   "plane": "layered"
   },
   "projects": {
    "ratio": "auto",
@@ -86,11 +89,10 @@
   },
   "stats": {
    "orn": "none",
-   "align": "start",
-   "plane": "flat"
+   "align": "start"
   },
   "process": {
-   "orn": "none",
+   "orn": "line",
    "align": "start",
    "plane": "flat"
   },
@@ -105,7 +107,7 @@
    "plane": "flat"
   },
   "cta": {
-   "orn": "grid",
+   "ratio": "tall",
    "align": "start"
   },
   "pageHero": {
@@ -116,7 +118,7 @@
   "footer": {
    "orn": "none",
    "align": "start",
-   "plane": "flat"
+   "plane": "layered"
   },
   "motion": {
    "reveal": "rise",
@@ -125,9 +127,11 @@
  },
  "layout": {
   "hero": {
-   "variant": "fullbleed",
+   "variant": "arch",
    "params": {
-    "align": "center"
+    "flip": "no",
+    "orn": "line",
+    "plane": "layered"
    }
   },
   "about": {
@@ -139,11 +143,10 @@
    }
   },
   "services": {
-   "variant": "stack",
+   "variant": "cards",
    "params": {
-    "flip": "no",
-    "ratio": "auto",
     "orn": "none",
+    "align": "start",
     "plane": "flat"
    }
   },
@@ -169,14 +172,14 @@
   },
   "logos": null,
   "cta": {
-   "variant": "minimal",
+   "variant": "photo",
    "params": {
-    "orn": "grid",
+    "ratio": "tall",
     "align": "start"
    }
   },
   "pageHero": {
-   "variant": "framed",
+   "variant": "mosaic",
    "params": {
     "flip": "no",
     "orn": "none",
@@ -188,7 +191,7 @@
    "params": {
     "orn": "none",
     "align": "start",
-    "plane": "flat"
+    "plane": "layered"
    }
   },
   "motion": {
@@ -199,5 +202,5 @@
    }
   }
  },
- "note": " (chosen by openai/gpt-oss-120b; brand colours #08f008)"
+ "note": "A premium, soft‑rounded design anchored in a deep green accent and layered glass elements showcases Pristine Interno’s modern, high‑end interior expertise while staying distinct from existing portfolios. (chosen by openai/gpt-oss-120b; brand colours #08f008)"
 }

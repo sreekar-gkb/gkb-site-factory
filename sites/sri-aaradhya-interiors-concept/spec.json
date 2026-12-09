@@ -1,0 +1,211 @@
+{
+ "palette": {
+  "bg": "#141312",
+  "surface": "#1e1c1a",
+  "raised": "#292624",
+  "ink": "#f2ede9",
+  "muted": "#afa8a1",
+  "accent": "#c09030",
+  "accentInk": "#141312",
+  "accentText": "#c09030",
+  "paper": "#f8f5f0",
+  "paperInk": "#1c1917",
+  "paperMuted": "#6a635e",
+  "paperAccent": "#7f5f20"
+ },
+ "fonts": {
+  "display": "Arimo",
+  "body": "Raleway",
+  "css": "https://fonts.googleapis.com/css2?family=Arimo:wght@600&family=Raleway:wght@400;600&display=swap",
+  "weight": 600
+ },
+ "motion": "drift",
+ "radius": "soft",
+ "home": "showcase",
+ "pageImages": {
+  "about": "m010",
+  "products": "m003",
+  "services": "m007",
+  "process": "m007",
+  "careers": "m007",
+  "gallery": "m007",
+  "clients": "m007",
+  "team": "m007",
+  "news": "m010",
+  "blog": "m003",
+  "contact": "m007"
+ },
+ "fontPair": "own-arimo-raleway",
+ "ground": "neutral",
+ "brandAccent": "#c09030",
+ "mode": "light",
+ "rhythm": "ground-first",
+ "shape": "arch",
+ "cards": "lifted",
+ "buttons": "soft",
+ "heads": "normal",
+ "eyebrow": "line",
+ "texture": "grain",
+ "recipe": {
+  "hero": "frame",
+  "about": "badge",
+  "services": "cards",
+  "highlights": "statement",
+  "projects": "grid",
+  "stats": "inline",
+  "process": "zigzag",
+  "reviews": "split",
+  "logos": "wall",
+  "cta": "photo",
+  "pageHero": "mosaic",
+  "footer": "panel"
+ },
+ "params": {
+  "hero": {
+   "flip": "no",
+   "orn": "none",
+   "align": "center",
+   "plane": "flat"
+  },
+  "about": {
+   "flip": "no",
+   "ratio": "wide",
+   "orn": "ring"
+  },
+  "services": {
+   "orn": "none",
+   "align": "start",
+   "plane": "layered"
+  },
+  "highlights": {
+   "orn": "none",
+   "align": "center"
+  },
+  "projects": {
+   "ratio": "wide",
+   "orn": "line",
+   "plane": "flat"
+  },
+  "stats": {
+   "orn": "grid",
+   "align": "start"
+  },
+  "process": {
+   "flip": "no",
+   "orn": "line",
+   "plane": "flat"
+  },
+  "reviews": {
+   "flip": "yes",
+   "ratio": "wide",
+   "orn": "none",
+   "plane": "layered"
+  },
+  "logos": {
+   "orn": "grid"
+  },
+  "cta": {
+   "ratio": "square",
+   "align": "start"
+  },
+  "pageHero": {
+   "flip": "no",
+   "orn": "line",
+   "plane": "flat"
+  },
+  "footer": {
+   "orn": "none",
+   "align": "start",
+   "plane": "layered"
+  },
+  "motion": {
+   "reveal": "rise",
+   "pace": "even"
+  }
+ },
+ "layout": {
+  "hero": {
+   "variant": "frame",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   }
+  },
+  "about": {
+   "variant": "badge",
+   "params": {
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "ring"
+   }
+  },
+  "services": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   }
+  },
+  "highlights": null,
+  "projects": {
+   "variant": "grid",
+   "params": {
+    "ratio": "wide",
+    "orn": "line",
+    "plane": "flat"
+   }
+  },
+  "stats": {
+   "variant": "inline",
+   "params": {
+    "orn": "grid",
+    "align": "start"
+   }
+  },
+  "process": null,
+  "reviews": {
+   "variant": "split",
+   "params": {
+    "flip": "yes",
+    "ratio": "wide",
+    "orn": "none",
+    "plane": "layered"
+   }
+  },
+  "logos": null,
+  "cta": {
+   "variant": "photo",
+   "params": {
+    "ratio": "square",
+    "align": "start"
+   }
+  },
+  "pageHero": {
+   "variant": "mosaic",
+   "params": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "flat"
+   }
+  },
+  "footer": {
+   "variant": "panel",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   }
+  },
+  "motion": {
+   "variant": "drift",
+   "params": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  }
+ },
+ "note": "The design leverages the brand's warm gold accents and elegant arch shapes to create a premium, residential feel that highlights the founder's personalized approach and extensive portfolio. (chosen by qwen/qwen3.8-27b; brand colours #c09030, #c0a878, #d8a848)"
+}

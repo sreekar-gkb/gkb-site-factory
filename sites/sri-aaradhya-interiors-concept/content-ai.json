@@ -20,7 +20,63 @@
  "rounds": [
   {
    "round": 1,
-   "error": "All models failed for content map 1: @cf/openai/gpt-oss-120b: rate-limited | @cf/meta/llama-4-scout-17b-16e-instruct: rate-limited | @cf/google/gemma-4-26b-a4b-it: rate-limited | openai/gpt-oss-120b: 413 Request too large for model `openai/gpt-oss-120b` in organization `org_01m36mqbscepcsjcbkmse7yae"
+   "model": "openai/gpt-oss-120b",
+   "problems": [
+    "intro: text pointer must be [page, block] or a string, got [[\"/about\",4]]",
+    "testimonials: text pointer must be [page, block] or a string, got [[\"/testimonials\",6]]"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 2,
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "problems": [
+    "the about text has only 24 words while their site has paragraphs of 87 words: point intro.paragraphs / aboutPage.intro to their full about paragraphs"
+   ],
+   "unused": 5,
+   "bigUnused": 3,
+   "dropped": []
+  },
+  {
+   "round": 3,
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "problems": [],
+   "unused": 5,
+   "bigUnused": 3,
+   "dropped": []
   }
- ]
+ ],
+ "result": {
+  "dropped": [],
+  "photos": "59/60",
+  "sections": [
+   "hero",
+   "intro",
+   "services",
+   "featured",
+   "stats",
+   "testimonials",
+   "aboutPage",
+   "gallery",
+   "contact"
+  ],
+  "unused": 5,
+  "pages": [
+   "/ (home)",
+   "/about (about)",
+   "/services (services + more)",
+   "/gallery (gallery + more)",
+   "/testimonials (page)",
+   "/contact (contact)",
+   "/privacy-policy (page)",
+   "/hello-world (page)",
+   "/sample-page (page)",
+   "/projects (gallery + more)"
+  ],
+  "pageNotes": [
+   "pages: \"testimonials\" does not fit /testimonials (ignored)"
+  ]
+ }
 }

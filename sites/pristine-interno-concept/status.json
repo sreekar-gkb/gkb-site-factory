@@ -1,46 +1,64 @@
 {
- "started": "2026-12-08T16:48:08.035Z",
+ "started": "2026-12-09T00:31:55.554Z",
  "steps": [
   {
    "name": "Pick the next business",
    "ok": true,
    "seconds": 0,
-   "exit": 0
+   "reused": true
   },
   {
    "name": "Harvest their website (slow, polite)",
    "ok": true,
-   "seconds": 30,
-   "exit": 0
+   "seconds": 0,
+   "reused": true
   },
   {
    "name": "Screenshot their current site",
    "ok": true,
-   "seconds": 77,
-   "exit": 0
+   "seconds": 0,
+   "reused": true
   },
   {
-   "name": "AI content map",
+   "name": "Content from the earlier map",
    "ok": true,
-   "seconds": 447,
+   "seconds": 0,
    "exit": 0
   },
   {
    "name": "AI design spec",
    "ok": true,
-   "seconds": 8,
+   "seconds": 6,
    "exit": 0
   },
   {
    "name": "Build the site",
    "ok": true,
-   "seconds": 27,
+   "seconds": 19,
    "exit": 0
   },
   {
    "name": "Verify (16 checks)",
+   "ok": false,
+   "seconds": 170,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 1 (16 checks)",
    "ok": true,
-   "seconds": 195,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 1 (16 checks))",
+   "ok": true,
+   "seconds": 15,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 1 (16 checks)",
+   "ok": true,
+   "seconds": 168,
    "exit": 0
   },
   {
@@ -58,13 +76,31 @@
   {
    "name": "Build the site again (1)",
    "ok": true,
-   "seconds": 21,
+   "seconds": 15,
    "exit": 0
   },
   {
    "name": "Verify (look-alike 1)",
+   "ok": false,
+   "seconds": 176,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 1 (look-alike 1)",
    "ok": true,
-   "seconds": 199,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 1 (look-alike 1))",
+   "ok": true,
+   "seconds": 16,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 1 (look-alike 1)",
+   "ok": true,
+   "seconds": 182,
    "exit": 0
   },
   {
@@ -82,13 +118,31 @@
   {
    "name": "Build the site again (2)",
    "ok": true,
-   "seconds": 21,
+   "seconds": 16,
    "exit": 0
   },
   {
    "name": "Verify (look-alike 2)",
+   "ok": false,
+   "seconds": 169,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 1 (look-alike 2)",
    "ok": true,
-   "seconds": 199,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 1 (look-alike 2))",
+   "ok": true,
+   "seconds": 16,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 1 (look-alike 2)",
+   "ok": true,
+   "seconds": 170,
    "exit": 0
   },
   {
@@ -98,20 +152,14 @@
    "exit": 1
   }
  ],
+ "resumedFrom": "spec",
  "attempts": [
-  {
-   "name": "Elaan Interiors",
-   "website": "https://elaan-interior.com/",
-   "outcome": "failed",
-   "why": "verification failed",
-   "minutes": 67
-  },
   {
    "name": "Pristine Interno",
    "website": "https://pristineinterno.com/",
    "outcome": "failed",
-   "why": "still looks like nestova-interiors-concept",
-   "minutes": 87
+   "why": "still looks like bnb-associates-concept",
+   "minutes": 19
   }
  ],
  "target": {
@@ -128,14 +176,7 @@
    "photos": 21
   }
  },
- "skipped": [
-  {
-   "name": "Inspace Projects",
-   "website": "https://www.inspaceprojects.com/",
-   "why": "Timeout 20000ms exceeded."
-  }
- ],
  "outcome": "failed",
- "why": "still looks like nestova-interiors-concept",
- "finished": "2026-12-08T18:15:13.240Z"
+ "why": "still looks like bnb-associates-concept",
+ "finished": "2026-12-09T00:50:55.655Z"
 }
