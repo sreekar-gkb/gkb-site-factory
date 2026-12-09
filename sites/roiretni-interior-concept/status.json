@@ -1,135 +1,45 @@
 {
- "started": "2026-12-09T05:35:24.867Z",
+ "started": "2026-12-09T08:42:30.497Z",
+ "project": "roiretni-interior-concept",
+ "change": "brand",
  "steps": [
   {
-   "name": "Pick the next business",
+   "name": "Fresh look at their site (logo and colours)",
    "ok": true,
-   "seconds": 0,
-   "exit": 0
+   "seconds": 120
   },
   {
-   "name": "Harvest their website (slow, polite)",
+   "name": "Their logo and brand colours",
    "ok": true,
-   "seconds": 124,
-   "exit": 0
+   "seconds": 0
   },
   {
-   "name": "Screenshot their current site",
+   "name": "Content from their map",
    "ok": true,
-   "seconds": 1022,
-   "exit": 0
+   "seconds": 0
   },
   {
-   "name": "AI content map",
+   "name": "Build",
    "ok": true,
-   "seconds": 105,
-   "exit": 0
+   "seconds": 21
   },
   {
-   "name": "AI design spec",
+   "name": "Verify",
    "ok": true,
-   "seconds": 6,
-   "exit": 0
-  },
-  {
-   "name": "Build the site",
-   "ok": true,
-   "seconds": 18,
-   "exit": 0
-  },
-  {
-   "name": "Verify (16 checks)",
-   "ok": false,
-   "seconds": 156,
-   "exit": 1
-  },
-  {
-   "name": "Automatic fix 1 (16 checks)",
-   "ok": true,
-   "seconds": 0,
-   "exit": 0
-  },
-  {
-   "name": "Build the site (fix 1 (16 checks))",
-   "ok": true,
-   "seconds": 17,
-   "exit": 0
-  },
-  {
-   "name": "Verify after fix 1 (16 checks)",
-   "ok": true,
-   "seconds": 151,
-   "exit": 0
-  },
-  {
-   "name": "Looks different from earlier sites",
-   "ok": true,
-   "seconds": 0,
-   "exit": 0
-  },
-  {
-   "name": "Side-by-side comparison",
-   "ok": true,
-   "seconds": 21,
-   "exit": 0
-  },
-  {
-   "name": "AI design review",
-   "ok": true,
-   "seconds": 132,
-   "exit": 0
+   "seconds": 167
   },
   {
    "name": "Deploy to Cloudflare Pages (checked there, repaired if needed)",
    "ok": true,
-   "seconds": 164,
-   "exit": 0
-  },
-  {
-   "name": "Draft the email (not sent)",
-   "ok": true,
-   "seconds": 0,
-   "exit": 0
+   "seconds": 41
   },
   {
    "name": "Save its look for future comparisons",
    "ok": true,
-   "seconds": 0,
-   "exit": 0
+   "seconds": 0
   }
  ],
- "attempts": [
-  {
-   "name": "Tejas Interiors Pvt Ltd",
-   "website": "http://tejasinteriors.com/",
-   "outcome": "failed",
-   "why": "verification failed",
-   "minutes": 22
-  },
-  {
-   "name": "Roiretni Interior",
-   "website": "https://www.roiretni.in/",
-   "outcome": "live",
-   "why": "",
-   "minutes": 54
-  }
- ],
- "target": {
-  "slug": "220-roiretni-interior",
-  "name": "Roiretni Interior",
-  "website": "https://www.roiretni.in/",
-  "score": 60.5,
-  "reach": 65.2,
-  "rank": 33,
-  "project": "roiretni-interior-concept",
-  "gate": {
-   "pages": 1,
-   "words": 721,
-   "photos": 9
-  }
- },
  "outcome": "live",
- "why": "",
- "finished": "2026-12-09T06:29:36.600Z",
+ "sharedLayouts": [],
  "live": "https://roiretni-interior-concept.pages.dev"
 }

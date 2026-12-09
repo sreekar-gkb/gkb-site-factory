@@ -1769,8 +1769,8 @@
   "name": "Roiretni Interior",
   "url": "https://roiretni-interior-concept.pages.dev",
   "fontPair": "own-arimo",
-  "ground": "espresso",
-  "accent": "#0a4bb8",
+  "ground": "neutral",
+  "accent": "#3d3a36",
   "mode": "light",
   "shape": "angled",
   "cards": "glass",
@@ -1927,6 +1927,7 @@
     }
    }
   },
-  "built": "2026-12-09"
+  "built": "2026-12-09",
+  "restyled": "2026-12-09"
  }
 ]

@@ -1,17 +1,17 @@
 {
  "palette": {
-  "bg": "#18120e",
-  "surface": "#241a14",
-  "raised": "#31231c",
-  "ink": "#f2ece9",
-  "muted": "#afa6a1",
-  "accent": "#0a4bb8",
+  "bg": "#141312",
+  "surface": "#1e1c1a",
+  "raised": "#292624",
+  "ink": "#f2ede9",
+  "muted": "#afa8a1",
+  "accent": "#3d3a36",
   "accentInk": "#ffffff",
-  "accentText": "#518ff6",
-  "paper": "#f0f3f8",
-  "paperInk": "#211812",
-  "paperMuted": "#6a625e",
-  "paperAccent": "#0a4bb8"
+  "accentText": "#958f87",
+  "paper": "#f4f4f3",
+  "paperInk": "#1c1917",
+  "paperMuted": "#6a635e",
+  "paperAccent": "#3d3a36"
  },
  "fonts": {
   "display": "Arimo",
@@ -36,8 +36,8 @@
   "contact": "m001"
  },
  "fontPair": "own-arimo",
- "ground": "espresso",
- "brandAccent": "#0a4bb8",
+ "ground": "neutral",
+ "brandAccent": "#3d3a36",
  "mode": "light",
  "rhythm": "ground-first",
  "shape": "angled",
@@ -193,5 +193,5 @@
    }
   }
  },
- "note": "A dark, angled‑layout with premium glass cards and refined typography highlights Roiretni’s bespoke luxury ethos while staying distinct from peer studios. (chosen by openai/gpt-oss-120b; brand colours #0000ee, #116dff)"
+ "note": "A dark, angled‑layout with premium glass cards and refined typography highlights Roiretni’s bespoke luxury ethos while staying distinct from peer studios. (chosen by openai/gpt-oss-120b; brand colours #0000ee, #116dff) Brand corrected: accent #3d3a36 (their brand is black, white and grey)."
 }
