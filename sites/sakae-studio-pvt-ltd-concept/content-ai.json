@@ -27,7 +27,7 @@
    "round": 1,
    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
    "problems": [
-    "team: no block /blog#21 (that page has 21 blocks)"
+    "testimonials: [\"/\",88] is a photo group, not text"
    ],
    "unused": null,
    "bigUnused": 0,
@@ -35,21 +35,15 @@
   },
   {
    "round": 2,
-   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "problems": [],
-   "unused": 26,
-   "bigUnused": 5,
-   "dropped": []
-  },
-  {
-   "round": 3,
-   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "problems": [],
-   "unused": 24,
-   "bigUnused": 4,
-   "dropped": []
+   "error": "All models failed for content map 2: @cf/openai/gpt-oss-120b: rate-limited | @cf/meta/llama-4-scout-17b-16e-instruct: rate-limited | @cf/google/gemma-4-26b-a4b-it: rate-limited"
   }
  ],
+ "salvaged": {
+  "left": [
+   "testimonials"
+  ],
+  "note": "no clean map after 4 rounds: the newest map was used without these optional sections"
+ },
  "result": {
   "dropped": [],
   "photos": "21/26",
@@ -60,25 +54,21 @@
    "highlights",
    "featured",
    "stats",
-   "testimonials",
    "aboutPage",
-   "servicePages",
    "team",
-   "gallery",
    "contact"
   ],
-  "unused": 24,
+  "unused": 27,
   "pages": [
    "/ (home)",
    "/start-project (contact + more)",
-   "/portfolio (gallery + more)",
-   "/services (service + more)",
-   "/blog (team + more)",
-   "/page-5 (page)",
-   "/blog-2 (about + more)"
+   "/portfolio (page)",
+   "/services (services + more)",
+   "/blog (about + more)",
+   "/page-5 (page)"
   ],
   "pageNotes": [
-   "menu: /blog-2 (\"About\") repeats a menu entry: left out of the menu"
+   "team: their site has no page for it, so it is shown on the home page"
   ]
  }
 }
