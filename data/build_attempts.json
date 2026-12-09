@@ -1,137 +1,137 @@
 {
-  "101-nestova-interiors": {
-    "failed": 5,
-    "passed": 0,
-    "last": "2026-11-23"
-  },
-  "209-green-oak-interio": {
-    "failed": 0,
-    "passed": 1,
-    "last": "2026-11-30",
-    "lastOutcome": "live",
-    "note": "reset 2026-11-30: earlier failures were pipeline bugs (fixed)"
-  },
-  "091-my-house-interiors--renova": {
-    "failed": 2,
-    "passed": 0,
-    "last": "2026-12-01",
-    "lastOutcome": "Harvest their website (slow, polite) failed (exit 2)"
-  },
-  "049-idesign-interiors-and-deco": {
-    "failed": 1,
-    "passed": 1,
-    "last": "2026-12-01",
-    "lastOutcome": "live"
-  },
-  "043-home-swarga": {
-    "failed": 1,
-    "passed": 1,
-    "last": "2026-12-01",
-    "lastOutcome": "live"
-  },
-  "085-tanmaya-interiors": {
-    "failed": 0,
-    "passed": 1,
-    "last": "2026-12-03",
-    "lastOutcome": "live",
-    "note": "reset 2026-12-03: both failures were pipeline bugs (dead YouTube video; video with no id), fixed"
-  },
-  "072-rainbow-home-renovation": {
-    "failed": 2,
-    "passed": 1,
-    "last": "2026-12-03",
-    "lastOutcome": "live"
-  },
-  "190-sn-space-studio": {
-    "failed": 2,
-    "passed": 1,
-    "last": "2026-12-08",
-    "lastOutcome": "live",
-    "requeued": "7 Dec 2026: run 46 failed on pipeline faults (check time limit, look check on resume), not on the site"
-  },
-  "165-sri-aaradhya-interiors": {
-    "failed": 2,
-    "passed": 0,
-    "last": "2026-12-09",
-    "lastOutcome": "verification failed",
-    "note": "reset 2026-12-08: failures were pipeline bugs (content map, menu, photos, gallery refs), fixed"
-  },
-  "075-ishera-groups": {
-    "failed": 4,
-    "passed": 1,
-    "last": "2026-12-08",
-    "lastOutcome": "live",
-    "requeued": "7 Dec 2026: run 47 failed on pipeline faults (orphaned swapped photo, titles-only services layout, crop fix), fixed"
-  },
-  "15-vamshi-interiors": {
-    "failed": 0,
-    "passed": 1,
-    "last": "2026-12-08",
-    "lastOutcome": "live",
-    "note": "reset 2026-12-08: failures were pipeline bugs (content map, menu, photos, gallery refs), fixed"
-  },
-  "042-lucky-interiors": {
-    "failed": 2,
-    "passed": 0,
-    "last": "2026-12-09",
-    "lastOutcome": "still looks like bnb-associates-concept",
-    "note": "reset 2026-12-08: failures were pipeline bugs (content map, menu, photos, gallery refs), fixed"
-  },
-  "182-vemanachary-interiors": {
-    "failed": 2,
-    "passed": 0,
-    "last": "2026-12-09",
-    "lastOutcome": "design review says hold: Worse than their site: home-desktop (second model: home-desktop). Both reviewers flagged: home-desktop.",
-    "note": "reset 2026-12-08: failures were pipeline bugs (content map, menu, photos, gallery refs), fixed"
-  },
-  "181-tejas-interiors-pvt-ltd": {
-    "failed": 2,
-    "passed": 0,
-    "last": "2026-12-09",
-    "lastOutcome": "verification failed",
-    "unreachable": "Timeout 20000ms exceeded.",
-    "at": "2026-12-09T09:16:20.385Z",
-    "note": "reset 2026-12-08: failures were pipeline bugs (content map, menu, photos, gallery refs), fixed"
-  },
-  "220-roiretni-interior": {
-    "failed": 0,
-    "passed": 1,
-    "last": "2026-12-09",
-    "lastOutcome": "live",
-    "note": "reset 2026-12-08: failures were pipeline bugs (content map, menu, photos, gallery refs), fixed"
-  },
-  "118-inspace-projects": {
-    "failed": 2,
-    "passed": 0,
-    "last": "2026-12-08",
-    "lastOutcome": "Build the site failed (exit 1)",
-    "unreachable": "Timeout 20000ms exceeded.",
-    "at": "2026-12-08T16:48:48.496Z"
-  },
-  "246-elaan-interiors": {
-    "failed": 2,
-    "passed": 0,
-    "last": "2026-12-09",
-    "lastOutcome": "verification failed"
-  },
-  "11-pristine-interno": {
-    "failed": 2,
-    "passed": 0,
-    "last": "2026-12-09",
-    "lastOutcome": "still looks like bnb-associates-concept"
-  },
-  "113-sakae-studio-pvt-ltd": {
-    "failed": 0,
-    "passed": 0,
-    "last": "2026-12-09",
-    "lastOutcome": "verification failed",
-    "note": "reset 2026-12-09: failures were pipeline bugs (Hostinger page wrapper harvested as hidden, team heading not shown, sentence in the footer service list), fixed"
-  },
-  "170-hygge-interiors": {
-    "failed": 0,
-    "passed": 0,
-    "last": "2026-12-09",
-    "lastOutcome": "verification failed",
-    "note": "reset 2026-12-09: failures were pipeline bugs (Hostinger page wrapper harvested as hidden, team heading not shown, sentence in the footer service list), fixed"
-  }
+ "101-nestova-interiors": {
+  "failed": 5,
+  "passed": 0,
+  "last": "2026-11-23"
+ },
+ "209-green-oak-interio": {
+  "failed": 0,
+  "passed": 1,
+  "last": "2026-11-30",
+  "lastOutcome": "live",
+  "note": "reset 2026-11-30: earlier failures were pipeline bugs (fixed)"
+ },
+ "091-my-house-interiors--renova": {
+  "failed": 2,
+  "passed": 0,
+  "last": "2026-12-01",
+  "lastOutcome": "Harvest their website (slow, polite) failed (exit 2)"
+ },
+ "049-idesign-interiors-and-deco": {
+  "failed": 1,
+  "passed": 1,
+  "last": "2026-12-01",
+  "lastOutcome": "live"
+ },
+ "043-home-swarga": {
+  "failed": 1,
+  "passed": 1,
+  "last": "2026-12-01",
+  "lastOutcome": "live"
+ },
+ "085-tanmaya-interiors": {
+  "failed": 0,
+  "passed": 1,
+  "last": "2026-12-03",
+  "lastOutcome": "live",
+  "note": "reset 2026-12-03: both failures were pipeline bugs (dead YouTube video; video with no id), fixed"
+ },
+ "072-rainbow-home-renovation": {
+  "failed": 2,
+  "passed": 1,
+  "last": "2026-12-03",
+  "lastOutcome": "live"
+ },
+ "190-sn-space-studio": {
+  "failed": 2,
+  "passed": 1,
+  "last": "2026-12-08",
+  "lastOutcome": "live",
+  "requeued": "7 Dec 2026: run 46 failed on pipeline faults (check time limit, look check on resume), not on the site"
+ },
+ "165-sri-aaradhya-interiors": {
+  "failed": 2,
+  "passed": 0,
+  "last": "2026-12-09",
+  "lastOutcome": "verification failed",
+  "note": "reset 2026-12-08: failures were pipeline bugs (content map, menu, photos, gallery refs), fixed"
+ },
+ "075-ishera-groups": {
+  "failed": 4,
+  "passed": 1,
+  "last": "2026-12-08",
+  "lastOutcome": "live",
+  "requeued": "7 Dec 2026: run 47 failed on pipeline faults (orphaned swapped photo, titles-only services layout, crop fix), fixed"
+ },
+ "15-vamshi-interiors": {
+  "failed": 0,
+  "passed": 1,
+  "last": "2026-12-08",
+  "lastOutcome": "live",
+  "note": "reset 2026-12-08: failures were pipeline bugs (content map, menu, photos, gallery refs), fixed"
+ },
+ "042-lucky-interiors": {
+  "failed": 2,
+  "passed": 0,
+  "last": "2026-12-09",
+  "lastOutcome": "still looks like bnb-associates-concept",
+  "note": "reset 2026-12-08: failures were pipeline bugs (content map, menu, photos, gallery refs), fixed"
+ },
+ "182-vemanachary-interiors": {
+  "failed": 2,
+  "passed": 0,
+  "last": "2026-12-09",
+  "lastOutcome": "design review says hold: Worse than their site: home-desktop (second model: home-desktop). Both reviewers flagged: home-desktop.",
+  "note": "reset 2026-12-08: failures were pipeline bugs (content map, menu, photos, gallery refs), fixed"
+ },
+ "181-tejas-interiors-pvt-ltd": {
+  "failed": 2,
+  "passed": 0,
+  "last": "2026-12-09",
+  "lastOutcome": "verification failed",
+  "unreachable": "Timeout 20000ms exceeded.",
+  "at": "2026-12-09T09:16:20.385Z",
+  "note": "reset 2026-12-08: failures were pipeline bugs (content map, menu, photos, gallery refs), fixed"
+ },
+ "220-roiretni-interior": {
+  "failed": 0,
+  "passed": 1,
+  "last": "2026-12-09",
+  "lastOutcome": "live",
+  "note": "reset 2026-12-08: failures were pipeline bugs (content map, menu, photos, gallery refs), fixed"
+ },
+ "118-inspace-projects": {
+  "failed": 2,
+  "passed": 0,
+  "last": "2026-12-08",
+  "lastOutcome": "Build the site failed (exit 1)",
+  "unreachable": "Timeout 20000ms exceeded.",
+  "at": "2026-12-08T16:48:48.496Z"
+ },
+ "246-elaan-interiors": {
+  "failed": 2,
+  "passed": 0,
+  "last": "2026-12-09",
+  "lastOutcome": "verification failed"
+ },
+ "11-pristine-interno": {
+  "failed": 2,
+  "passed": 0,
+  "last": "2026-12-09",
+  "lastOutcome": "still looks like bnb-associates-concept"
+ },
+ "113-sakae-studio-pvt-ltd": {
+  "failed": 1,
+  "passed": 0,
+  "last": "2026-12-09",
+  "lastOutcome": "verification failed",
+  "note": "reset 2026-12-09: failures were pipeline bugs (Hostinger page wrapper harvested as hidden, team heading not shown, sentence in the footer service list), fixed"
+ },
+ "170-hygge-interiors": {
+  "failed": 0,
+  "passed": 0,
+  "last": "2026-12-09",
+  "lastOutcome": "verification failed",
+  "note": "reset 2026-12-09: failures were pipeline bugs (Hostinger page wrapper harvested as hidden, team heading not shown, sentence in the footer service list), fixed"
+ }
 }

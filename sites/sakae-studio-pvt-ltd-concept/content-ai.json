@@ -1,48 +1,80 @@
 {
  "photos": {
-  "source": "size rules (no vision model)",
-  "hero": "m008",
-  "intro": "m015",
+  "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
+  "hero": "m005",
+  "intro": "m007",
   "featured": [
-   "m016",
+   "m001",
+   "m002",
    "m008",
-   "m005",
-   "m006",
    "m009",
-   "m021",
-   "m023",
-   "m002"
+   "m014",
+   "m015",
+   "m016",
+   "m018"
   ],
-  "logos": [],
-  "people": [],
-  "decorative": [
-   "m010",
-   "m011",
+  "logos": [
    "m012",
-   "m013"
-  ]
+   "m011",
+   "m010"
+  ],
+  "people": [
+   "m013",
+   "m026",
+   "m025"
+  ],
+  "decorative": [
+   "m011",
+   "m010",
+   "m012",
+   "m024",
+   "m023",
+   "m022",
+   "m021",
+   "m020",
+   "m019",
+   "m017",
+   "m006",
+   "m003",
+   "m004"
+  ],
+  "notes": "Photos are mostly sharp and of good quality, but some have text overlays or watermarks."
  },
  "rounds": [
   {
    "round": 1,
-   "model": "gemini-3.8-flash",
-   "problems": [],
-   "unused": 21,
-   "bigUnused": 4,
+   "model": "@cf/openai/gpt-oss-120b",
+   "problems": [
+    "services: [\"/services\",12] is a list: add an item index",
+    "team: [\"/blog\",20] is a photo group, not text"
+   ],
+   "unused": null,
+   "bigUnused": 0,
    "dropped": []
   },
   {
    "round": 2,
-   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "problems": [],
-   "unused": 17,
+   "model": "@cf/openai/gpt-oss-120b",
+   "problems": [
+    "testimonials: text pointer must be [page, block] or a string, got [[\"/page-5\",91],[\"/page-5\",89],null]",
+    "team: [\"/blog\",25] is a photo group, not text"
+   ],
+   "unused": null,
    "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 3,
+   "model": "gemini-3.8-flash",
+   "problems": [],
+   "unused": 23,
+   "bigUnused": 1,
    "dropped": []
   }
  ],
  "result": {
   "dropped": [],
-  "photos": "21/26",
+  "photos": "18/26",
   "sections": [
    "hero",
    "intro",
@@ -53,21 +85,20 @@
    "testimonials",
    "aboutPage",
    "team",
-   "gallery",
    "contact"
   ],
-  "unused": 17,
+  "unused": 23,
   "pages": [
    "/ (home)",
    "/start-project (contact + more)",
-   "/portfolio (gallery + more)",
+   "/portfolio (page)",
    "/services (services + more)",
    "/blog (about + more)",
-   "/page-5 (page)",
-   "/blog-2 (team + more)"
+   "/page-5 (page)"
   ],
   "pageNotes": [
-   "menu: /blog-2 (\"About\") repeats a menu entry: left out of the menu"
+   "pages: \"gallery\" does not fit /portfolio (ignored)",
+   "team: their site has no page for it, so it is shown on the home page"
   ]
  }
 }

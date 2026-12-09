@@ -5,13 +5,13 @@
   "raised": "#1f2e26",
   "ink": "#e9f2ed",
   "muted": "#a1afa8",
-  "accent": "#d4af37",
-  "accentInk": "#0f1713",
-  "accentText": "#d4af37",
-  "paper": "#f8f6f0",
+  "accent": "#786048",
+  "accentInk": "#ffffff",
+  "accentText": "#aa8e72",
+  "paper": "#f6f4f1",
   "paperInk": "#141f1a",
-  "paperMuted": "#5c6760",
-  "paperAccent": "#776119"
+  "paperMuted": "#5b6861",
+  "paperAccent": "#786048"
  },
  "fonts": {
   "display": "Cormorant Garamond",
@@ -20,111 +20,104 @@
   "weight": 600
  },
  "motion": "drift",
- "radius": "sharp",
+ "radius": "soft",
  "home": "practice",
  "pageImages": {
-  "about": "m016",
-  "products": "m008",
-  "services": "m005",
-  "process": "m006",
-  "careers": "m009",
-  "gallery": "m021",
-  "clients": "m023",
-  "team": "m002",
-  "news": "m018",
-  "blog": "m019",
-  "contact": "m022"
+  "about": "m001",
+  "products": "m002",
+  "services": "m008",
+  "process": "m009",
+  "careers": "m014",
+  "gallery": "m015",
+  "clients": "m016",
+  "team": "m018",
+  "news": "m007",
+  "blog": "m001",
+  "contact": "m002"
  },
  "fontPair": "own-cormorant-garamond-inter",
  "ground": "green",
- "brandAccent": "#d4af37",
+ "brandAccent": "#786048",
  "mode": "dark",
  "rhythm": "ground-first",
- "shape": "rect",
+ "shape": "soft",
  "cards": "outline",
- "buttons": "square",
+ "buttons": "pill",
  "heads": "caps",
- "eyebrow": "index",
+ "eyebrow": "dot",
  "texture": "grain",
  "recipe": {
-  "hero": "panorama",
+  "hero": "editorial",
   "about": "badge",
   "services": "stack",
-  "highlights": "photo",
-  "projects": "wall",
-  "stats": "split",
-  "process": "zigzag",
-  "reviews": "split",
-  "logos": "band",
+  "highlights": "tiles",
+  "projects": "rail",
+  "stats": "cards",
+  "process": "cards",
+  "reviews": "grid",
+  "logos": "cards",
   "cta": "card",
   "pageHero": "framed",
   "footer": "panel"
  },
  "params": {
   "hero": {
-   "flip": "no",
-   "ratio": "wide",
-   "orn": "grid",
-   "align": "start"
+   "align": "center"
   },
   "about": {
    "flip": "no",
-   "ratio": "wide",
-   "orn": "ring"
+   "ratio": "auto",
+   "orn": "line"
   },
   "services": {
    "flip": "no",
-   "ratio": "wide",
+   "ratio": "auto",
    "orn": "grid",
    "plane": "flat"
   },
   "highlights": {
-   "flip": "no",
-   "ratio": "wide",
-   "orn": "line",
-   "plane": "flat"
-  },
-  "projects": {
-   "ratio": "auto",
    "orn": "none",
    "align": "start",
    "plane": "flat"
   },
-  "stats": {
-   "flip": "no",
+  "projects": {
    "ratio": "wide",
    "orn": "line",
+   "plane": "flat"
+  },
+  "stats": {
+   "orn": "none",
+   "align": "start",
    "plane": "flat"
   },
   "process": {
-   "flip": "no",
-   "orn": "line",
+   "orn": "none",
+   "align": "start",
    "plane": "flat"
   },
   "reviews": {
-   "flip": "no",
-   "ratio": "wide",
    "orn": "none",
+   "align": "start",
    "plane": "flat"
   },
   "logos": {
-   "flip": "no",
    "orn": "none",
-   "align": "start"
+   "align": "start",
+   "plane": "flat"
   },
   "cta": {
    "flip": "no",
    "orn": "none",
-   "align": "start",
-   "plane": "layered"
+   "align": "center",
+   "plane": "flat"
   },
   "pageHero": {
-   "flip": "no",
-   "orn": "grid",
+   "flip": "yes",
+   "orn": "line",
    "plane": "flat"
   },
   "footer": {
-   "orn": "line",
+   "orn": "none",
    "align": "start",
    "plane": "layered"
   },
@@ -135,65 +128,58 @@
  },
  "layout": {
   "hero": {
-   "variant": "panorama",
+   "variant": "editorial",
    "params": {
-    "flip": "no",
-    "ratio": "wide",
-    "orn": "grid",
-    "align": "start"
+    "align": "center"
    }
   },
   "about": {
    "variant": "badge",
    "params": {
     "flip": "no",
-    "ratio": "wide",
-    "orn": "ring"
+    "ratio": "auto",
+    "orn": "line"
    }
   },
   "services": {
    "variant": "stack",
    "params": {
     "flip": "no",
-    "ratio": "wide",
+    "ratio": "auto",
     "orn": "grid",
     "plane": "flat"
    }
   },
   "highlights": {
-   "variant": "photo",
+   "variant": "tiles",
    "params": {
-    "flip": "no",
-    "ratio": "wide",
-    "orn": "line",
-    "plane": "flat"
-   }
-  },
-  "projects": {
-   "variant": "wall",
-   "params": {
-    "ratio": "auto",
     "orn": "none",
     "align": "start",
     "plane": "flat"
    }
   },
-  "stats": {
-   "variant": "split",
+  "projects": {
+   "variant": "rail",
    "params": {
-    "flip": "no",
     "ratio": "wide",
     "orn": "line",
     "plane": "flat"
    }
   },
+  "stats": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
   "process": null,
   "reviews": {
-   "variant": "split",
+   "variant": "grid",
    "params": {
-    "flip": "no",
-    "ratio": "wide",
     "orn": "none",
+    "align": "start",
     "plane": "flat"
    }
   },
@@ -203,22 +189,22 @@
    "params": {
     "flip": "no",
     "orn": "none",
-    "align": "start",
-    "plane": "layered"
+    "align": "center",
+    "plane": "flat"
    }
   },
   "pageHero": {
    "variant": "framed",
    "params": {
-    "flip": "no",
-    "orn": "grid",
+    "flip": "yes",
+    "orn": "line",
     "plane": "flat"
    }
   },
   "footer": {
    "variant": "panel",
    "params": {
-    "orn": "line",
+    "orn": "none",
     "align": "start",
     "plane": "layered"
    }
@@ -231,5 +217,5 @@
    }
   }
  },
- "note": "The design leverages the brand's existing dark green ground and gold accents with a strict, architectural 'rect' shape and 'caps' typography to reflect the firm's 'precise execution' and 'luxury architecture' positioning, using a 'drift' motion to create a calm, premium atmosphere. (chosen by qwen/qwen3.8-27b; brand colours #604830, #786048, #786030, #fbbf24, #d4af37, #e8c96a)"
+ "note": "The design direction chosen for Sakae Studio Private Limited embodies luxury and sophistication, reflecting the company's premium architectural and engineering services, with a dark olive ground tone and soft shapes that evoke a sense of refinement and elegance. (chosen by @cf/meta/llama-4-scout-17b-16e-instruct; brand colours #604830, #786048, #786030, #fbbf24, #d4af37, #e8c96a)"
 }

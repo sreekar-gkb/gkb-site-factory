@@ -1,5 +1,5 @@
 {
- "started": "2026-12-09T09:40:24.045Z",
+ "started": "2026-12-09T10:42:16.531Z",
  "steps": [
   {
    "name": "Pick the next business",
@@ -10,25 +10,25 @@
   {
    "name": "Harvest their website (slow, polite)",
    "ok": true,
-   "seconds": 105,
+   "seconds": 104,
    "exit": 0
   },
   {
    "name": "Screenshot their current site",
    "ok": true,
-   "seconds": 143,
+   "seconds": 124,
    "exit": 0
   },
   {
    "name": "AI content map",
    "ok": true,
-   "seconds": 436,
+   "seconds": 449,
    "exit": 0
   },
   {
    "name": "AI design spec",
    "ok": true,
-   "seconds": 11,
+   "seconds": 123,
    "exit": 0
   },
   {
@@ -40,7 +40,7 @@
   {
    "name": "Verify (16 checks)",
    "ok": false,
-   "seconds": 230,
+   "seconds": 200,
    "exit": 1
   },
   {
@@ -52,13 +52,13 @@
   {
    "name": "Build the site (fix 1 (16 checks))",
    "ok": true,
-   "seconds": 22,
+   "seconds": 18,
    "exit": 0
   },
   {
    "name": "Verify after fix 1 (16 checks)",
    "ok": false,
-   "seconds": 231,
+   "seconds": 204,
    "exit": 1
   },
   {
@@ -70,13 +70,13 @@
   {
    "name": "Build the site (fix 2 (16 checks))",
    "ok": true,
-   "seconds": 22,
+   "seconds": 18,
    "exit": 0
   },
   {
    "name": "Verify after fix 2 (16 checks)",
    "ok": false,
-   "seconds": 224,
+   "seconds": 213,
    "exit": 1
   },
   {
@@ -88,19 +88,19 @@
   {
    "name": "Build the site (fix 3 (16 checks))",
    "ok": true,
-   "seconds": 22,
+   "seconds": 19,
    "exit": 0
   },
   {
    "name": "Verify after fix 3 (16 checks)",
    "ok": false,
-   "seconds": 225,
+   "seconds": 201,
    "exit": 1
   },
   {
    "name": "Side-by-side comparison",
    "ok": true,
-   "seconds": 42,
+   "seconds": 40,
    "exit": 0
   }
  ],
@@ -129,5 +129,5 @@
  },
  "outcome": "failed",
  "why": "verification failed",
- "finished": "2026-12-09T10:09:22.926Z"
+ "finished": "2026-12-09T11:11:16.509Z"
 }
