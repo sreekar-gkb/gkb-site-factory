@@ -1,0 +1,189 @@
+{
+ "decorative": [
+  "m008",
+  "m009",
+  "m011"
+ ],
+ "business": {
+  "phones": [
+   "63034 94834"
+  ],
+  "emails": [
+   "info@hyggeinteriors.in"
+  ],
+  "address": [
+   "/contact-us",
+   7
+  ]
+ },
+ "description": [
+  "/",
+  2
+ ],
+ "hero": {
+  "heading": [
+   "/",
+   1
+  ],
+  "sub": [
+   "/",
+   2
+  ],
+  "image": "m003",
+  "ctas": [
+   "Call Now",
+   "Get in Touch"
+  ]
+ },
+ "stats": {
+  "items": [
+   [
+    "4+",
+    "Years of experience"
+   ],
+   [
+    "100+",
+    "Sites completed"
+   ]
+  ]
+ },
+ "intro": {
+  "eyebrow": "About Us",
+  "heading": [
+   "/",
+   6
+  ],
+  "paragraphs": [
+   [
+    "/",
+    4
+   ],
+   [
+    "/",
+    5
+   ]
+  ],
+  "image": "m005"
+ },
+ "services": {
+  "heading": [
+   "/services",
+   1
+  ],
+  "items": [
+   {
+    "title": [
+     "/services",
+     3
+    ],
+    "text": [
+     "/services",
+     4
+    ]
+   },
+   {
+    "title": [
+     "/services",
+     5
+    ],
+    "text": [
+     "/services",
+     6
+    ],
+    "image": "m010"
+   },
+   {
+    "title": [
+     "/services",
+     8
+    ],
+    "text": [
+     "/services",
+     9
+    ]
+   },
+   {
+    "title": [
+     "/services",
+     11
+    ],
+    "text": [
+     "/services",
+     12
+    ],
+    "image": "m012"
+   }
+  ]
+ },
+ "featured": {
+  "heading": [
+   "/portfolio",
+   1
+  ],
+  "images": [
+   "m002",
+   "m004",
+   "m006",
+   "m030",
+   "m043",
+   "m056",
+   "m061",
+   "m063"
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": [
+     "/portfolio",
+     1
+    ],
+    "images": [
+     [
+      "/portfolio",
+      0
+     ]
+    ]
+   }
+  ]
+ },
+ "contact": {
+  "heading": [
+   "/contact-us",
+   1
+  ],
+  "intro": [
+   "/contact-us",
+   9
+  ]
+ },
+ "labels": {
+  "services": "Services",
+  "gallery": "Portfolio",
+  "contact": "Contact Us"
+ },
+ "footer": {
+  "about": [
+   "/",
+   2
+  ],
+  "services": [
+   [
+    "/services",
+    3
+   ],
+   [
+    "/services",
+    5
+   ],
+   [
+    "/services",
+    8
+   ],
+   [
+    "/services",
+    11
+   ]
+  ]
+ }
+}

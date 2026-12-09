@@ -1,0 +1,574 @@
+{
+ "brandTheme": {
+  "fonts": "DM Sans (theirs: {\"heading\":\"\",\"body\":\"\\\"DM Sans\\\", sans-serif\"})",
+  "mode": "light",
+  "ground": "espresso",
+  "measured": {
+   "mode": "light",
+   "light": 0.96,
+   "main": "#ffffff",
+   "dark": "#820606"
+  }
+ },
+ "brandColours": [
+  "#487848",
+  "#f008f0",
+  "#a8d8a8",
+  "#fdc56c"
+ ],
+ "round1": {
+  "choice": {
+   "accent": "#487848",
+   "ground": "espresso",
+   "fontPair": "own-dm-sans",
+   "motion": "drift",
+   "radius": "soft",
+   "mode": "light",
+   "rhythm": "ground-first",
+   "shape": "soft",
+   "cards": "lifted",
+   "buttons": "soft",
+   "heads": "normal",
+   "eyebrow": "none",
+   "texture": "grain",
+   "recipe": {
+    "hero": "arch",
+    "about": "stack",
+    "services": "tiles",
+    "highlights": "cards",
+    "projects": "rail",
+    "stats": "cards",
+    "process": "zigzag",
+    "reviews": "split",
+    "logos": "grid",
+    "cta": "card",
+    "pageHero": "framed",
+    "footer": "panel"
+   },
+   "params": {
+    "hero": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "layered"
+    },
+    "about": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "layered"
+    },
+    "services": {
+     "ratio": "square",
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    },
+    "highlights": {
+     "flip": "no",
+     "ratio": "wide",
+     "orn": "line",
+     "plane": "flat"
+    },
+    "projects": {
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "layered"
+    },
+    "stats": {
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    },
+    "process": {
+     "flip": "no",
+     "orn": "line",
+     "plane": "flat"
+    },
+    "reviews": {
+     "flip": "no",
+     "ratio": "tall",
+     "orn": "none",
+     "plane": "flat"
+    },
+    "logos": {
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    },
+    "cta": {
+     "flip": "no",
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    },
+    "pageHero": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "flat"
+    },
+    "footer": {
+     "orn": "none",
+     "align": "center",
+     "plane": "layered"
+    },
+    "motion": {
+     "reveal": "rise",
+     "pace": "even"
+    }
+   },
+   "why": "The design embraces the 'Hygge' concept of cozy comfort and warmth through a light, airy layout with soft arches and grain textures, using the brand's natural green to create a premium, residential sanctuary.",
+   "model": "qwen/qwen3.8-27b"
+  },
+  "problems": []
+ },
+ "layouts": {
+  "hero": {
+   "variant": "arch",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "about": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "services": {
+   "variant": "tiles",
+   "params": {
+    "ratio": "square",
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "highlights": {
+   "variant": "cards",
+   "shown": false
+  },
+  "projects": {
+   "variant": "rail",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "why": "collage is used by rainbow-home-renovation-concept"
+  },
+  "stats": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "why": "rings is used by nestova-interiors-concept"
+  },
+  "process": {
+   "variant": "zigzag",
+   "shown": false
+  },
+  "reviews": {
+   "variant": "split",
+   "shown": false
+  },
+  "logos": {
+   "variant": "grid",
+   "shown": false
+  },
+  "cta": {
+   "variant": "card",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "pageHero": {
+   "variant": "framed",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "footer": {
+   "variant": "panel",
+   "params": {
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "motion": {
+   "variant": "drift",
+   "params": {
+    "reveal": "rise",
+    "pace": "even"
+   },
+   "why": "model variant, parameters changed"
+  }
+ },
+ "capacity": {
+  "hero": {
+   "variants": 9,
+   "unusedVariants": 0,
+   "layouts": 324,
+   "usedLayouts": 12,
+   "unusedLayouts": 312
+  },
+  "about": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 312,
+   "usedLayouts": 10,
+   "unusedLayouts": 302
+  },
+  "services": {
+   "variants": 8,
+   "unusedVariants": 1,
+   "layouts": 352,
+   "usedLayouts": 12,
+   "unusedLayouts": 340
+  },
+  "highlights": {
+   "variants": 7,
+   "unusedVariants": 2,
+   "layouts": 156,
+   "usedLayouts": 6,
+   "unusedLayouts": 150
+  },
+  "projects": {
+   "variants": 8,
+   "unusedVariants": 2,
+   "layouts": 352,
+   "usedLayouts": 7,
+   "unusedLayouts": 345
+  },
+  "stats": {
+   "variants": 6,
+   "unusedVariants": 2,
+   "layouts": 114,
+   "usedLayouts": 8,
+   "unusedLayouts": 106
+  },
+  "process": {
+   "variants": 6,
+   "unusedVariants": 3,
+   "layouts": 88,
+   "usedLayouts": 3,
+   "unusedLayouts": 85
+  },
+  "reviews": {
+   "variants": 6,
+   "unusedVariants": 2,
+   "layouts": 128,
+   "usedLayouts": 4,
+   "unusedLayouts": 124
+  },
+  "logos": {
+   "variants": 6,
+   "unusedVariants": 4,
+   "layouts": 64,
+   "usedLayouts": 2,
+   "unusedLayouts": 62
+  },
+  "cta": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 88,
+   "usedLayouts": 12,
+   "unusedLayouts": 76
+  },
+  "pageHero": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 154,
+   "usedLayouts": 11,
+   "unusedLayouts": 143
+  },
+  "footer": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 56,
+   "usedLayouts": 11,
+   "unusedLayouts": 45
+  },
+  "motion": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 48,
+   "usedLayouts": 12,
+   "unusedLayouts": 36
+  }
+ },
+ "spec": {
+  "palette": {
+   "bg": "#18120e",
+   "surface": "#241a14",
+   "raised": "#31231c",
+   "ink": "#f2ece9",
+   "muted": "#afa6a1",
+   "accent": "#487848",
+   "accentInk": "#ffffff",
+   "accentText": "#5f9e5f",
+   "paper": "#f1f6f1",
+   "paperInk": "#211812",
+   "paperMuted": "#6a625e",
+   "paperAccent": "#426e42"
+  },
+  "fonts": {
+   "display": "DM Sans",
+   "body": "DM Sans",
+   "css": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&display=swap",
+   "weight": 600
+  },
+  "motion": "drift",
+  "radius": "soft",
+  "home": "practice",
+  "pageImages": {
+   "about": "m002",
+   "products": "m004",
+   "services": "m005",
+   "process": "m006",
+   "careers": "m008",
+   "gallery": "m009",
+   "clients": "m011",
+   "team": "m014",
+   "news": "m010",
+   "blog": "m002",
+   "contact": "m004"
+  },
+  "fontPair": "own-dm-sans",
+  "ground": "espresso",
+  "brandAccent": "#487848",
+  "mode": "light",
+  "rhythm": "ground-first",
+  "shape": "soft",
+  "cards": "lifted",
+  "buttons": "soft",
+  "heads": "normal",
+  "eyebrow": "none",
+  "texture": "grain",
+  "recipe": {
+   "hero": "arch",
+   "about": "stack",
+   "services": "tiles",
+   "highlights": "cards",
+   "projects": "rail",
+   "stats": "cards",
+   "process": "zigzag",
+   "reviews": "split",
+   "logos": "grid",
+   "cta": "card",
+   "pageHero": "framed",
+   "footer": "panel"
+  },
+  "params": {
+   "hero": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "about": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "services": {
+    "ratio": "square",
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "highlights": {
+    "orn": "line",
+    "align": "start",
+    "plane": "flat"
+   },
+   "projects": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "stats": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "process": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "flat"
+   },
+   "reviews": {
+    "flip": "no",
+    "ratio": "tall",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "logos": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "cta": {
+    "flip": "no",
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "pageHero": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "footer": {
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   },
+   "motion": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "arch",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "layered"
+    }
+   },
+   "about": {
+    "variant": "stack",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "layered"
+    }
+   },
+   "services": {
+    "variant": "tiles",
+    "params": {
+     "ratio": "square",
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    }
+   },
+   "highlights": null,
+   "projects": {
+    "variant": "rail",
+    "params": {
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "layered"
+    }
+   },
+   "stats": {
+    "variant": "cards",
+    "params": {
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    }
+   },
+   "process": null,
+   "reviews": null,
+   "logos": null,
+   "cta": {
+    "variant": "card",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    }
+   },
+   "pageHero": {
+    "variant": "framed",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "footer": {
+    "variant": "panel",
+    "params": {
+     "orn": "none",
+     "align": "center",
+     "plane": "layered"
+    }
+   },
+   "motion": {
+    "variant": "drift",
+    "params": {
+     "reveal": "rise",
+     "pace": "even"
+    }
+   }
+  },
+  "note": "The design embraces the 'Hygge' concept of cozy comfort and warmth through a light, airy layout with soft arches and grain textures, using the brand's natural green to create a premium, residential sanctuary. (chosen by qwen/qwen3.8-27b; brand colours #487848, #f008f0, #a8d8a8, #fdc56c)"
+ },
+ "contrast": [
+  {
+   "pair": "ink on bg",
+   "ratio": 15.86
+  },
+  {
+   "pair": "muted on bg",
+   "ratio": 7.77
+  },
+  {
+   "pair": "muted on surface",
+   "ratio": 7.13
+  },
+  {
+   "pair": "accentText on bg",
+   "ratio": 5.78
+  },
+  {
+   "pair": "accentText on surface",
+   "ratio": 5.31
+  },
+  {
+   "pair": "accentInk on accent",
+   "ratio": 5.18
+  },
+  {
+   "pair": "paperInk on paper",
+   "ratio": 15.94
+  },
+  {
+   "pair": "paperMuted on paper",
+   "ratio": 5.45
+  },
+  {
+   "pair": "paperAccent on paper",
+   "ratio": 5.42
+  },
+  {
+   "pair": "paperMuted on paperSurface",
+   "ratio": 4.73
+  },
+  {
+   "pair": "paperAccent on paperSurface",
+   "ratio": 4.7
+  }
+ ]
+}

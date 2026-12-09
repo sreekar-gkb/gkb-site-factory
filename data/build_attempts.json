@@ -121,15 +121,15 @@
   "lastOutcome": "still looks like bnb-associates-concept"
  },
  "113-sakae-studio-pvt-ltd": {
-  "failed": 1,
+  "failed": 2,
   "passed": 0,
   "last": "2026-12-09",
   "lastOutcome": "verification failed"
  },
  "170-hygge-interiors": {
-  "failed": 1,
+  "failed": 2,
   "passed": 0,
   "last": "2026-12-09",
-  "lastOutcome": "Harvest their website (slow, polite) failed (exit 2)"
+  "lastOutcome": "verification failed"
  }
 }

@@ -1,0 +1,56 @@
+{
+ "photos": {
+  "source": "gemini-3.7-flash",
+  "hero": "m003",
+  "intro": "m005",
+  "featured": [
+   "m002",
+   "m004",
+   "m006",
+   "m030",
+   "m043",
+   "m056",
+   "m061",
+   "m063"
+  ],
+  "logos": [],
+  "people": [],
+  "decorative": [
+   "m008",
+   "m009",
+   "m011"
+  ],
+  "notes": "Features high-resolution design renders alongside real completed residential interior and cabinetry projects."
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "model": "gemini-3.8-flash",
+   "problems": [],
+   "unused": 0,
+   "bigUnused": 0,
+   "dropped": []
+  }
+ ],
+ "result": {
+  "dropped": [],
+  "photos": "69/73",
+  "sections": [
+   "hero",
+   "intro",
+   "services",
+   "featured",
+   "stats",
+   "gallery",
+   "contact"
+  ],
+  "unused": 0,
+  "pages": [
+   "/ (home)",
+   "/services (services)",
+   "/portfolio (gallery)",
+   "/contact-us (contact)"
+  ],
+  "pageNotes": []
+ }
+}

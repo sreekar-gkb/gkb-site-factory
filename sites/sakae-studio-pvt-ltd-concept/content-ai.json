@@ -27,14 +27,22 @@
    "round": 1,
    "model": "gemini-3.8-flash",
    "problems": [],
-   "unused": 19,
+   "unused": 21,
+   "bigUnused": 4,
+   "dropped": []
+  },
+  {
+   "round": 2,
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "problems": [],
+   "unused": 17,
    "bigUnused": 0,
    "dropped": []
   }
  ],
  "result": {
   "dropped": [],
-  "photos": "18/26",
+  "photos": "21/26",
   "sections": [
    "hero",
    "intro",
@@ -45,19 +53,21 @@
    "testimonials",
    "aboutPage",
    "team",
+   "gallery",
    "contact"
   ],
-  "unused": 19,
+  "unused": 17,
   "pages": [
    "/ (home)",
    "/start-project (contact + more)",
-   "/portfolio (page)",
+   "/portfolio (gallery + more)",
    "/services (services + more)",
-   "/blog (about + more)"
+   "/blog (about + more)",
+   "/page-5 (page)",
+   "/blog-2 (team + more)"
   ],
   "pageNotes": [
-   "pages: \"gallery\" does not fit /portfolio (ignored)",
-   "team: their site has no page for it, so it is shown on the home page"
+   "menu: /blog-2 (\"About\") repeats a menu entry: left out of the menu"
   ]
  }
 }

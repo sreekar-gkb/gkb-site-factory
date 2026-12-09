@@ -1,0 +1,23 @@
+{
+ "source": "gemini-3.7-flash",
+ "hero": "m003",
+ "intro": "m005",
+ "featured": [
+  "m002",
+  "m004",
+  "m006",
+  "m030",
+  "m043",
+  "m056",
+  "m061",
+  "m063"
+ ],
+ "logos": [],
+ "people": [],
+ "decorative": [
+  "m008",
+  "m009",
+  "m011"
+ ],
+ "notes": "Features high-resolution design renders alongside real completed residential interior and cabinetry projects."
+}
