@@ -19,40 +19,40 @@
   "#e8c96a"
  ],
  "round1": {
-  "error": "Expected ',' or '}' after property value in JSON at position 1361 (line 71 column 6)"
- },
- "round2": {
   "choice": {
-   "accent": "#786048",
+   "accent": "#d4af37",
    "ground": "green",
    "fontPair": "own-cormorant-garamond-inter",
    "motion": "drift",
-   "radius": "soft",
+   "radius": "sharp",
    "mode": "dark",
    "rhythm": "ground-first",
-   "shape": "soft",
+   "shape": "rect",
    "cards": "outline",
-   "buttons": "pill",
+   "buttons": "square",
    "heads": "caps",
-   "eyebrow": "dot",
+   "eyebrow": "none",
    "texture": "grain",
    "recipe": {
-    "hero": "editorial",
+    "hero": "panorama",
     "about": "stack",
     "services": "stack",
-    "highlights": "tiles",
-    "projects": "rail",
-    "stats": "cards",
-    "process": "cards",
-    "reviews": "grid",
-    "logos": "cards",
+    "highlights": "photo",
+    "projects": "wall",
+    "stats": "band",
+    "process": "zigzag",
+    "reviews": "split",
+    "logos": "marquee",
     "cta": "card",
     "pageHero": "framed",
-    "footer": "panel"
+    "footer": "wordmark"
    },
    "params": {
     "hero": {
-     "align": "center"
+     "flip": "no",
+     "ratio": "wide",
+     "orn": "grid",
+     "align": "start"
     },
     "about": {
      "flip": "no",
@@ -61,67 +61,73 @@
     },
     "services": {
      "flip": "no",
-     "ratio": "auto",
-     "orn": "grid",
+     "ratio": "tall",
+     "orn": "none",
      "plane": "flat"
     },
     "highlights": {
+     "flip": "no",
+     "ratio": "auto",
      "orn": "none",
-     "align": "start",
      "plane": "flat"
     },
     "projects": {
      "ratio": "auto",
-     "orn": "line",
+     "orn": "none",
+     "align": "start",
      "plane": "flat"
     },
     "stats": {
-     "orn": "none",
-     "align": "start",
-     "plane": "flat"
+     "align": "center"
     },
     "process": {
-     "orn": "none"
+     "flip": "no",
+     "orn": "line",
+     "plane": "flat"
     },
     "reviews": {
+     "flip": "no",
+     "ratio": "tall",
      "orn": "none",
-     "align": "start",
      "plane": "flat"
     },
     "logos": {
+     "flip": "no",
      "orn": "none"
     },
     "cta": {
      "flip": "no",
      "orn": "none",
-     "align": "center",
-     "plane": "flat"
+     "align": "start",
+     "plane": "layered"
     },
     "pageHero": {
-     "flip": "yes",
-     "orn": "line",
+     "flip": "no",
+     "orn": "none",
      "plane": "flat"
     },
     "footer": {
      "orn": "none",
-     "align": "start",
-     "plane": "layered"
+     "align": "center"
     },
     "motion": {
      "reveal": "rise",
      "pace": "even"
     }
    },
-   "why": "The design direction chosen for Sakae Studio Private Limited embodies luxury and sophistication, reflecting the company's premium architectural and engineering services, with a dark olive ground tone and soft shapes that evoke a sense of refinement and elegance.",
-   "model": "@cf/meta/llama-4-scout-17b-16e-instruct"
+   "why": "The deep green ground and gold accents reflect the studio's earthy brand palette, while the architectural grid textures and sharp rectangular shapes mirror their precise engineering consultancy identity.",
+   "model": "qwen/qwen3.8-27b"
   },
   "problems": []
  },
  "layouts": {
   "hero": {
-   "variant": "editorial",
+   "variant": "panorama",
    "params": {
-    "align": "center"
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "grid",
+    "align": "start"
    },
    "why": "model"
   },
@@ -132,60 +138,61 @@
     "orn": "line",
     "plane": "layered"
    },
-   "why": "layers is used by nestova-interiors-concept"
+   "why": "model"
   },
   "services": {
    "variant": "stack",
    "params": {
     "flip": "no",
-    "ratio": "auto",
-    "orn": "grid",
+    "ratio": "tall",
+    "orn": "none",
     "plane": "flat"
    },
-   "why": "bento is used by vamshi-interiors-concept"
+   "why": "index is used by nestova-interiors-concept"
   },
   "highlights": {
-   "variant": "tiles",
+   "variant": "photo",
    "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "ribbon is used by rainbow-home-renovation-concept"
+  },
+  "projects": {
+   "variant": "wall",
+   "params": {
+    "ratio": "auto",
     "orn": "none",
     "align": "start",
     "plane": "flat"
    },
    "why": "model"
   },
-  "projects": {
-   "variant": "rail",
-   "params": {
-    "ratio": "auto",
-    "orn": "line",
-    "plane": "flat"
-   },
-   "why": "masonry is used by nestova-interiors-concept"
-  },
   "stats": {
-   "variant": "cards",
+   "variant": "band",
    "params": {
-    "orn": "none",
-    "align": "start",
-    "plane": "flat"
+    "align": "center"
    },
    "why": "model"
   },
   "process": {
-   "variant": "cards",
+   "variant": "zigzag",
    "shown": false
   },
   "reviews": {
-   "variant": "grid",
+   "variant": "split",
    "params": {
+    "flip": "no",
+    "ratio": "tall",
     "orn": "none",
-    "align": "start",
     "plane": "flat"
    },
    "why": "model"
   },
   "logos": {
-   "variant": "cards",
+   "variant": "marquee",
    "shown": false
   },
   "cta": {
@@ -193,26 +200,25 @@
    "params": {
     "flip": "no",
     "orn": "none",
-    "align": "center",
-    "plane": "flat"
+    "align": "start",
+    "plane": "layered"
    },
    "why": "model"
   },
   "pageHero": {
    "variant": "framed",
    "params": {
-    "flip": "yes",
-    "orn": "line",
+    "flip": "no",
+    "orn": "none",
     "plane": "flat"
    },
-   "why": "model"
+   "why": "model variant, parameters changed"
   },
   "footer": {
-   "variant": "panel",
+   "variant": "wordmark",
    "params": {
     "orn": "none",
-    "align": "start",
-    "plane": "layered"
+    "align": "center"
    },
    "why": "model variant, parameters changed"
   },
@@ -222,7 +228,7 @@
     "reveal": "rise",
     "pace": "even"
    },
-   "why": "model"
+   "why": "model variant, parameters changed"
   }
  },
  "capacity": {
@@ -325,13 +331,13 @@
    "raised": "#1f2e26",
    "ink": "#e9f2ed",
    "muted": "#a1afa8",
-   "accent": "#786048",
-   "accentInk": "#ffffff",
-   "accentText": "#aa8e72",
-   "paper": "#f6f4f1",
+   "accent": "#d4af37",
+   "accentInk": "#0f1713",
+   "accentText": "#d4af37",
+   "paper": "#f8f6f0",
    "paperInk": "#141f1a",
-   "paperMuted": "#5b6861",
-   "paperAccent": "#786048"
+   "paperMuted": "#5c6760",
+   "paperAccent": "#776119"
   },
   "fonts": {
    "display": "Cormorant Garamond",
@@ -340,49 +346,52 @@
    "weight": 600
   },
   "motion": "drift",
-  "radius": "soft",
+  "radius": "sharp",
   "home": "practice",
   "pageImages": {
-   "about": "m001",
-   "products": "m002",
-   "services": "m008",
-   "process": "m009",
-   "careers": "m014",
-   "gallery": "m015",
-   "clients": "m016",
-   "team": "m018",
-   "news": "m007",
-   "blog": "m001",
-   "contact": "m002"
+   "about": "m018",
+   "products": "m003",
+   "services": "m004",
+   "process": "m007",
+   "careers": "m008",
+   "gallery": "m021",
+   "clients": "m022",
+   "team": "m023",
+   "news": "m005",
+   "blog": "m006",
+   "contact": "m009"
   },
   "fontPair": "own-cormorant-garamond-inter",
   "ground": "green",
-  "brandAccent": "#786048",
+  "brandAccent": "#d4af37",
   "mode": "dark",
   "rhythm": "ground-first",
-  "shape": "soft",
+  "shape": "rect",
   "cards": "outline",
-  "buttons": "pill",
+  "buttons": "square",
   "heads": "caps",
-  "eyebrow": "dot",
+  "eyebrow": "none",
   "texture": "grain",
   "recipe": {
-   "hero": "editorial",
+   "hero": "panorama",
    "about": "stack",
    "services": "stack",
-   "highlights": "tiles",
-   "projects": "rail",
-   "stats": "cards",
-   "process": "cards",
-   "reviews": "grid",
-   "logos": "cards",
+   "highlights": "photo",
+   "projects": "wall",
+   "stats": "band",
+   "process": "zigzag",
+   "reviews": "split",
+   "logos": "marquee",
    "cta": "card",
    "pageHero": "framed",
-   "footer": "panel"
+   "footer": "wordmark"
   },
   "params": {
    "hero": {
-    "align": "center"
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "grid",
+    "align": "start"
    },
    "about": {
     "flip": "no",
@@ -391,55 +400,53 @@
    },
    "services": {
     "flip": "no",
-    "ratio": "auto",
-    "orn": "grid",
+    "ratio": "tall",
+    "orn": "none",
     "plane": "flat"
    },
    "highlights": {
+    "flip": "no",
+    "ratio": "auto",
     "orn": "none",
-    "align": "start",
     "plane": "flat"
    },
    "projects": {
     "ratio": "auto",
-    "orn": "line",
+    "orn": "none",
+    "align": "start",
     "plane": "flat"
    },
    "stats": {
-    "orn": "none",
-    "align": "start",
-    "plane": "flat"
+    "align": "center"
    },
    "process": {
-    "orn": "none",
-    "align": "start",
+    "flip": "no",
+    "orn": "line",
     "plane": "flat"
    },
    "reviews": {
+    "flip": "no",
+    "ratio": "tall",
     "orn": "none",
-    "align": "start",
     "plane": "flat"
    },
    "logos": {
-    "orn": "none",
-    "align": "start",
-    "plane": "flat"
+    "orn": "none"
    },
    "cta": {
     "flip": "no",
     "orn": "none",
-    "align": "center",
-    "plane": "flat"
+    "align": "start",
+    "plane": "layered"
    },
    "pageHero": {
-    "flip": "yes",
-    "orn": "line",
+    "flip": "no",
+    "orn": "none",
     "plane": "flat"
    },
    "footer": {
     "orn": "none",
-    "align": "start",
-    "plane": "layered"
+    "align": "center"
    },
    "motion": {
     "reveal": "rise",
@@ -448,9 +455,12 @@
   },
   "layout": {
    "hero": {
-    "variant": "editorial",
+    "variant": "panorama",
     "params": {
-     "align": "center"
+     "flip": "no",
+     "ratio": "wide",
+     "orn": "grid",
+     "align": "start"
     }
    },
    "about": {
@@ -465,41 +475,42 @@
     "variant": "stack",
     "params": {
      "flip": "no",
-     "ratio": "auto",
-     "orn": "grid",
+     "ratio": "tall",
+     "orn": "none",
      "plane": "flat"
     }
    },
    "highlights": {
-    "variant": "tiles",
+    "variant": "photo",
     "params": {
+     "flip": "no",
+     "ratio": "auto",
      "orn": "none",
-     "align": "start",
      "plane": "flat"
     }
    },
    "projects": {
-    "variant": "rail",
+    "variant": "wall",
     "params": {
      "ratio": "auto",
-     "orn": "line",
+     "orn": "none",
+     "align": "start",
      "plane": "flat"
     }
    },
    "stats": {
-    "variant": "cards",
+    "variant": "band",
     "params": {
-     "orn": "none",
-     "align": "start",
-     "plane": "flat"
+     "align": "center"
     }
    },
    "process": null,
    "reviews": {
-    "variant": "grid",
+    "variant": "split",
     "params": {
+     "flip": "no",
+     "ratio": "tall",
      "orn": "none",
-     "align": "start",
      "plane": "flat"
     }
    },
@@ -509,24 +520,23 @@
     "params": {
      "flip": "no",
      "orn": "none",
-     "align": "center",
-     "plane": "flat"
+     "align": "start",
+     "plane": "layered"
     }
    },
    "pageHero": {
     "variant": "framed",
     "params": {
-     "flip": "yes",
-     "orn": "line",
+     "flip": "no",
+     "orn": "none",
      "plane": "flat"
     }
    },
    "footer": {
-    "variant": "panel",
+    "variant": "wordmark",
     "params": {
      "orn": "none",
-     "align": "start",
-     "plane": "layered"
+     "align": "center"
     }
    },
    "motion": {
@@ -537,7 +547,7 @@
     }
    }
   },
-  "note": "The design direction chosen for Sakae Studio Private Limited embodies luxury and sophistication, reflecting the company's premium architectural and engineering services, with a dark olive ground tone and soft shapes that evoke a sense of refinement and elegance. (chosen by @cf/meta/llama-4-scout-17b-16e-instruct; brand colours #604830, #786048, #786030, #fbbf24, #d4af37, #e8c96a)"
+  "note": "The deep green ground and gold accents reflect the studio's earthy brand palette, while the architectural grid textures and sharp rectangular shapes mirror their precise engineering consultancy identity. (chosen by qwen/qwen3.8-27b; brand colours #604830, #786048, #786030, #fbbf24, #d4af37, #e8c96a)"
  },
  "contrast": [
   {
@@ -554,35 +564,35 @@
   },
   {
    "pair": "accentText on bg",
-   "ratio": 5.92
+   "ratio": 8.67
   },
   {
    "pair": "accentText on surface",
-   "ratio": 5.33
+   "ratio": 7.8
   },
   {
    "pair": "accentInk on accent",
-   "ratio": 5.89
+   "ratio": 8.67
   },
   {
    "pair": "paperInk on paper",
-   "ratio": 15.42
+   "ratio": 15.66
   },
   {
    "pair": "paperMuted on paper",
-   "ratio": 5.32
+   "ratio": 5.45
   },
   {
    "pair": "paperAccent on paper",
-   "ratio": 5.37
+   "ratio": 5.54
   },
   {
    "pair": "paperMuted on paperSurface",
-   "ratio": 4.63
+   "ratio": 4.76
   },
   {
    "pair": "paperAccent on paperSurface",
-   "ratio": 4.68
+   "ratio": 4.83
   }
  ]
 }

@@ -1,23 +1,23 @@
 {
  "passed": false,
- "at": "2026-12-09T11:10:36.498Z",
+ "at": "2026-12-09T11:37:57.751Z",
  "lighthouse": {
-  "perf": 90,
+  "perf": 94,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 3.2,
+  "lcp_s": 2.9,
   "cls": 0,
-  "tbt_ms": 19,
-  "weight_kb": 542,
+  "tbt_ms": 11,
+  "weight_kb": 480,
   "runs": [
-   89,
-   90,
-   91
+   94,
+   94,
+   94
   ]
  },
  "results": [
   {
-   "check": "all 6 pages load",
+   "check": "all 7 pages load",
    "pass": true,
    "details": ""
   },
@@ -27,19 +27,19 @@
    "details": ""
   },
   {
-   "check": "all 18 photos appear and load",
+   "check": "all 16 photos appear and load",
    "pass": true,
    "details": "missing 0 ; broken 0 "
   },
   {
-   "check": "all 255 text blocks and contact facts present",
+   "check": "all 283 text blocks and contact facts present",
    "pass": true,
    "details": ""
   },
   {
-   "check": "every page of their site has a page here (6 pages)",
+   "check": "every page of their site has a page here (7 pages)",
    "pass": true,
-   "details": "/, /start-project, /portfolio, /services, /blog, /page-5"
+   "details": "/, /start-project, /portfolio, /services, /blog, /page-5, /services-2"
   },
   {
    "check": "no broken internal links",
@@ -83,13 +83,13 @@
   },
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
-   "pass": false,
-   "details": "LCP 2.74 s, 441 KB loaded before scrolling (175 KB JS)"
+   "pass": true,
+   "details": "LCP 1.17 s, 401 KB loaded before scrolling (157 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
    "pass": true,
-   "details": "1477 chars"
+   "details": "1618 chars"
   },
   {
    "check": "every photo, frame and section has its content (phone and desktop, every page)",
@@ -98,8 +98,8 @@
   },
   {
    "check": "photos shown well: not stretched, not cropped away, not repeated, no overlapping sections",
-   "pass": false,
-   "details": "phone /: cropped too hard: projects: m026.webp (328x492 in a 328x205 frame), projects: m014.webp (328x463 in a 328x205 frame) | phone /: the same photo twice: m025.webp x2 (about, page) | desktop /: cropped too hard: projects: m026.webp (640x960 in a 640x400 frame), projects: m014.webp (640x905 in a 640x400 frame) | desktop /: the same photo twice: m025.webp x2 (about, page)"
+   "pass": true,
+   "details": ""
   },
   {
    "check": "contact map pins the business (phone and desktop)",
@@ -112,9 +112,9 @@
    "details": ""
   },
   {
-   "check": "components work (rails, lightbox, cards and links, forms)",
-   "pass": true,
-   "details": ""
+   "check": "components work (lightbox, carousels, cards and links, forms)",
+   "pass": false,
+   "details": "/: photo 1 (m018) does not open in the lightbox | /page-5: photo 1 (m003) does not open in the lightbox | /portfolio: photo 1 (m018) does not open in the lightbox | /services: photo 1 (m018) does not open in the lightbox"
   },
   {
    "check": "every call, email and WhatsApp link is theirs",
@@ -129,22 +129,22 @@
   {
    "check": "every page on a phone: no layout shift, right-sized photos, light first load",
    "pass": true,
-   "details": "heaviest: /start-project 752 KB"
+   "details": "heaviest: /start-project 806 KB"
   },
   {
    "check": "no console or network errors",
-   "pass": true,
-   "details": ""
+   "pass": false,
+   "details": "components: Refused to apply style from 'http://127.0.0.1:34019/_astro/photoswipe.cPPnkASS.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled. | components: Error: Unable to preload CSS for /_astro/photoswipe.cPPnkASS.css | components: Refused to apply style from 'http://127.0.0.1:34019/_astro/photoswipe.cPPnkASS.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled. | components: Error: Unable to preload CSS for /_astro/photoswipe.cPPnkASS.css | components: Refused to apply style from 'http://127.0.0.1:34019/_astro/photoswipe.cPPnkASS.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled. | components: Error: Unable to preload CSS for /_astro/photoswipe.cPPnkASS.css"
   },
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "306 frames, 95th percentile 16.7 ms, 0 over 50 ms"
+   "details": "340 frames, 95th percentile 16.7 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":90,\"a11y\":100,\"bp\":100,\"lcp_s\":3.2,\"cls\":0,\"tbt_ms\":19,\"weight_kb\":542,\"runs\":[89,90,91]}"
+   "details": "{\"perf\":94,\"a11y\":100,\"bp\":100,\"lcp_s\":2.9,\"cls\":0,\"tbt_ms\":11,\"weight_kb\":480,\"runs\":[94,94,94]}"
   }
  ]
 }

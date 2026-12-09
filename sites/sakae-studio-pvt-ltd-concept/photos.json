@@ -1,41 +1,34 @@
 {
- "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
- "hero": "m005",
- "intro": "m007",
+ "source": "gemini-3.8-flash",
+ "hero": "m001",
+ "intro": "m019",
  "featured": [
-  "m001",
-  "m002",
+  "m018",
+  "m003",
+  "m004",
+  "m007",
   "m008",
-  "m009",
+  "m021",
+  "m022",
+  "m023"
+ ],
+ "logos": [
+  "m012"
+ ],
+ "people": [
+  "m025",
+  "m026"
+ ],
+ "decorative": [
+  "m002",
+  "m010",
+  "m011",
+  "m013",
   "m014",
   "m015",
   "m016",
-  "m018"
- ],
- "logos": [
-  "m012",
-  "m011",
-  "m010"
- ],
- "people": [
-  "m013",
-  "m026",
-  "m025"
- ],
- "decorative": [
-  "m011",
-  "m010",
-  "m012",
-  "m024",
-  "m023",
-  "m022",
-  "m021",
-  "m020",
-  "m019",
   "m017",
-  "m006",
-  "m003",
-  "m004"
+  "m024"
  ],
- "notes": "Photos are mostly sharp and of good quality, but some have text overlays or watermarks."
+ "notes": "Good mix of high-resolution 3D interior renders and architectural photography."
 }

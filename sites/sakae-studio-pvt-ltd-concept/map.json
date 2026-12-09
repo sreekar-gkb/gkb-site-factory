@@ -1,23 +1,19 @@
 {
  "decorative": [
-  "m003",
+  "m002",
   "m010",
   "m011",
   "m012",
   "m013",
+  "m014",
+  "m015",
+  "m016",
   "m017",
-  "m019",
-  "m024",
-  "m023",
-  "m022",
-  "m021",
-  "m020",
-  "m006",
-  "m004"
+  "m024"
  ],
  "business": {
   "phones": [
-   "9000115517"
+   "+919000115517"
   ],
   "emails": [
    "arsak9000@gmail.com",
@@ -42,10 +38,10 @@
    "/",
    3
   ],
-  "image": "m005",
+  "image": "m001",
   "ctas": [
-   "Call Now",
-   "Start Your Dream Project"
+   "Start Your Project",
+   "Our Portfolio"
   ]
  },
  "stats": {
@@ -56,26 +52,19 @@
      "/",
      26
     ]
-   ],
-   [
-    "10",
-    [
-     "/services",
-     4
-    ]
    ]
   ]
  },
  "intro": {
-  "eyebrow": "About",
+  "eyebrow": "The Sakae Point of View",
   "heading": [
    "/",
-   15
+   6
   ],
   "paragraphs": [
    [
     "/",
-    16
+    7
    ],
    [
     "/",
@@ -86,8 +75,8 @@
     18
    ]
   ],
-  "image": "m007",
-  "link": "Read more"
+  "image": "m019",
+  "link": "Discover our approach"
  },
  "services": {
   "heading": [
@@ -182,6 +171,28 @@
      45
     ],
     "image": "m023"
+   },
+   {
+    "title": [
+     "/services",
+     49
+    ],
+    "text": [
+     "/services",
+     50
+    ],
+    "image": "m005"
+   },
+   {
+    "title": [
+     "/services",
+     54
+    ],
+    "text": [
+     "/services",
+     55
+    ],
+    "image": "m006"
    }
   ]
  },
@@ -259,24 +270,20 @@
    12
   ],
   "images": [
-   "m001",
-   "m002",
+   "m018",
+   "m003",
+   "m004",
+   "m007",
    "m008",
-   "m009",
-   "m014",
-   "m015",
-   "m016",
-   "m018"
+   "m021",
+   "m022",
+   "m023"
   ]
  },
  "testimonials": {
   "heading": [
    "/",
    87
-  ],
-  "intro": [
-   "/",
-   86
   ],
   "items": [
    [
@@ -322,7 +329,72 @@
      108
     ],
     null
+   ],
+   [
+    [
+     "/",
+     114
+    ],
+    [
+     "/",
+     112
+    ],
+    null
    ]
+  ]
+ },
+ "aboutPage": {
+  "heading": [
+   "/blog",
+   1
+  ],
+  "intro": [
+   [
+    "/blog",
+    6
+   ]
+  ],
+  "sections": [
+   {
+    "heading": [
+     "/blog",
+     7
+    ],
+    "paragraphs": [
+     [
+      "/blog",
+      8
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/blog",
+     9
+    ],
+    "paragraphs": [
+     [
+      "/blog",
+      10
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/blog",
+     12
+    ],
+    "paragraphs": [
+     [
+      "/blog",
+      13
+     ]
+    ]
+   }
+  ],
+  "images": [
+   "m005",
+   "m024"
   ]
  },
  "team": {
@@ -375,84 +447,47 @@
    }
   ]
  },
- "aboutPage": {
-  "heading": [
-   "/blog",
-   1
-  ],
-  "intro": [
-   [
-    "/blog",
-    6
-   ],
-   [
-    "/blog",
-    8
-   ]
-  ],
-  "sections": [
+ "gallery": {
+  "groups": [
    {
-    "heading": [
-     "/blog",
-     7
+    "title": [
+     "/portfolio",
+     2
     ],
-    "paragraphs": [
-     [
-      "/blog",
-      8
-     ]
-    ]
-   },
-   {
-    "heading": [
-     "/blog",
-     9
-    ],
-    "paragraphs": [
-     [
-      "/blog",
-      10
-     ]
-    ]
-   },
-   {
-    "heading": [
-     "/blog",
-     12
-    ],
-    "paragraphs": [
-     [
-      "/blog",
-      13
-     ]
+    "images": [
+     "m018",
+     "m019",
+     "m007",
+     "m008",
+     "m021",
+     "m022",
+     "m023"
     ]
    }
-  ],
-  "images": [
-   "m005"
   ]
  },
  "contact": {
   "heading": [
    "/start-project",
-   12
+   2
   ],
   "intro": [
    "/start-project",
-   13
+   3
   ]
  },
  "labels": {
-  "about": "About Us",
+  "about": "About",
   "services": "Services",
   "gallery": "Portfolio",
+  "team": "Leadership",
   "contact": "Start Project"
  },
  "pages": {
   "/blog": "about",
-  "/start-project": "contact",
   "/portfolio": "gallery",
-  "/page-5": "page"
+  "/start-project": "contact",
+  "/services-2": "services"
  },
  "footer": {
   "about": [
@@ -474,15 +509,15 @@
    ],
    [
     "/services",
-    24
-   ],
-   [
-    "/services",
     29
    ],
    [
     "/services",
-    34
+    39
+   ],
+   [
+    "/services",
+    54
    ]
   ]
  }
