@@ -3,7 +3,13 @@
 import Img from '../components/Img.astro';
 import { site } from '../lib/site';
 const t = site.team!;
+// Their own heading for the people ("Board of Directors"), unless the page's title already says it (Sakae, run 84,
+// 9 Dec 2026: the heading was in the content but shown nowhere, and the text check failed every round).
+const { pageTitle = '' } = Astro.props as { pageTitle?: string };
+const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+const showHead = !!t.heading && norm(t.heading) !== norm(pageTitle);
 ---
+  {showHead && <section class="section section--tight"><div class="wrap"><h2 data-reveal>{t.heading}</h2></div></section>}
   {t.members.map((m, k) => (
     <section class:list={['section', { 'on-paper': k % 2 === 0 }]}>
       <div class:list={['wrap', 'tm2', { 'tm2--flip': k % 2 === 1, 'tm2--solo': !m.image }]}>

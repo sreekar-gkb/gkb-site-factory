@@ -63,7 +63,9 @@ async function sitemapUrls(origin) {
 // ---------- in-page extraction (runs in the browser) ----------
 function extract() {
   const abs = u => { try { return new URL(u, location.href).href; } catch { return null; } };
-  const vis = el => { const s = getComputedStyle(el); if (s.display === 'none' || s.visibility === 'hidden' || +s.opacity === 0) return false; const r = el.getBoundingClientRect(); return r.width > 0 && r.height > 0; };
+  // "display: contents" draws no box of its own, only its children: it is not hidden (Hostinger wraps the whole page
+  // in one <astro-island style="display:contents">; Hygge, run 84, 9 Dec 2026: nothing harvested but one photo a page).
+  const vis = el => { const s = getComputedStyle(el); if (s.display === 'none' || s.visibility === 'hidden' || +s.opacity === 0) return false; if (s.display === 'contents') return true; const r = el.getBoundingClientRect(); return r.width > 0 && r.height > 0; };
   // Note: <form> is NOT skipped: ASP.NET WebForms sites wrap the entire page in one <form>.
   const CHROME = 'header, nav, footer, [role="banner"], [role="navigation"], [role="contentinfo"], aside, script, style, noscript, template, svg, iframe, button, select, textarea, input, label';
   const POPUP = /cookie|consent|gdpr|popup|modal|newsletter|whatsapp-|wa-chat|chat-widget/i;

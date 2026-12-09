@@ -52,7 +52,7 @@ const parent = k === 'service' ? label('services', 'Services') : undefined;
   {k === 'process' && <Process />}
   {k === 'gallery' && <Gallery ref={page.ref} />}
   {k === 'clients' && <Clients />}
-  {k === 'team' && <Team />}
+  {k === 'team' && <Team pageTitle={page.label} />}
   {k === 'news' && <News />}
   {k === 'careers' && <Careers />}
   {k === 'products' && <Products />}
