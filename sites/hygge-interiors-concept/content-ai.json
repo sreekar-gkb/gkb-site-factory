@@ -1,31 +1,110 @@
 {
  "photos": {
-  "source": "gemini-3.7-flash",
-  "hero": "m003",
-  "intro": "m005",
+  "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
+  "hero": "m001",
+  "intro": "m006",
   "featured": [
    "m002",
+   "m003",
    "m004",
-   "m006",
-   "m030",
-   "m043",
-   "m056",
-   "m061",
-   "m063"
+   "m005",
+   "m014",
+   "m020",
+   "m047",
+   "m060"
   ],
   "logos": [],
   "people": [],
   "decorative": [
-   "m008",
-   "m009",
-   "m011"
+   "m007",
+   "m010",
+   "m011",
+   "m012",
+   "m013",
+   "m015",
+   "m016",
+   "m017",
+   "m018",
+   "m019",
+   "m021",
+   "m022",
+   "m023",
+   "m024",
+   "m025",
+   "m026",
+   "m027",
+   "m028",
+   "m029",
+   "m030",
+   "m031",
+   "m032",
+   "m033",
+   "m034",
+   "m035",
+   "m036",
+   "m037",
+   "m038",
+   "m039",
+   "m040",
+   "m041",
+   "m042",
+   "m043",
+   "m044",
+   "m045",
+   "m046",
+   "m048",
+   "m049",
+   "m050",
+   "m051",
+   "m052",
+   "m053",
+   "m054",
+   "m055",
+   "m056",
+   "m057",
+   "m058",
+   "m059",
+   "m061",
+   "m062",
+   "m063",
+   "m064",
+   "m065",
+   "m066",
+   "m067",
+   "m068",
+   "m069",
+   "m070",
+   "m071",
+   "m072",
+   "m073"
   ],
-  "notes": "Features high-resolution design renders alongside real completed residential interior and cabinetry projects."
+  "notes": "Most photos are 768px wide, with some larger exceptions."
  },
  "rounds": [
   {
    "round": 1,
-   "model": "gemini-3.8-flash",
+   "model": "@cf/openai/gpt-oss-120b",
+   "problems": [
+    "services: [\"/services\",10] is a photo group, not text",
+    "gallery: no harvested page \"undefined\" (pages: /, /services, /portfolio, /contact-us)"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 2,
+   "model": "@cf/openai/gpt-oss-120b",
+   "problems": [
+    "gallery: no harvested page \"undefined\" (pages: /, /services, /portfolio, /contact-us)"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 3,
+   "model": "@cf/openai/gpt-oss-120b",
    "problems": [],
    "unused": 0,
    "bigUnused": 0,
@@ -34,12 +113,11 @@
  ],
  "result": {
   "dropped": [],
-  "photos": "69/73",
+  "photos": "6/73",
   "sections": [
    "hero",
    "intro",
    "services",
-   "featured",
    "stats",
    "gallery",
    "contact"
@@ -47,10 +125,12 @@
   "unused": 0,
   "pages": [
    "/ (home)",
-   "/services (services)",
+   "/services (services + more)",
    "/portfolio (gallery)",
    "/contact-us (contact)"
   ],
-  "pageNotes": []
+  "pageNotes": [
+   "pages: / is not one of their pages (ignored)"
+  ]
  }
 }

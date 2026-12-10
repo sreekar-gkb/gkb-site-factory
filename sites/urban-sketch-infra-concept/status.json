@@ -1,0 +1,140 @@
+{
+ "started": "2026-12-10T00:31:43.579Z",
+ "steps": [
+  {
+   "name": "Pick the next business",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Harvest their website (slow, polite)",
+   "ok": true,
+   "seconds": 652,
+   "exit": 0
+  },
+  {
+   "name": "Screenshot their current site",
+   "ok": true,
+   "seconds": 538,
+   "exit": 0
+  },
+  {
+   "name": "AI content map",
+   "ok": true,
+   "seconds": 299,
+   "exit": 0
+  },
+  {
+   "name": "AI design spec",
+   "ok": true,
+   "seconds": 7,
+   "exit": 0
+  },
+  {
+   "name": "Build the site",
+   "ok": true,
+   "seconds": 24,
+   "exit": 0
+  },
+  {
+   "name": "Verify (16 checks)",
+   "ok": false,
+   "seconds": 529,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 1 (16 checks)",
+   "ok": true,
+   "seconds": 177,
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 1 (16 checks))",
+   "ok": true,
+   "seconds": 27,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 1 (16 checks)",
+   "ok": false,
+   "seconds": 541,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 2 (16 checks)",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 2 (16 checks))",
+   "ok": true,
+   "seconds": 24,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 2 (16 checks)",
+   "ok": false,
+   "seconds": 533,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 3 (16 checks)",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 3 (16 checks))",
+   "ok": true,
+   "seconds": 24,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 3 (16 checks)",
+   "ok": false,
+   "seconds": 533,
+   "exit": 1
+  },
+  {
+   "name": "Side-by-side comparison",
+   "ok": true,
+   "seconds": 47,
+   "exit": 0
+  }
+ ],
+ "attempts": [
+  {
+   "name": "HYGGE INTERIORS",
+   "website": "https://hyggeinteriors.in/",
+   "outcome": "failed",
+   "why": "still looks like bnb-associates-concept",
+   "minutes": 14
+  },
+  {
+   "name": "Urban Sketch Infra",
+   "website": "https://www.urbansketch.in/",
+   "outcome": "failed",
+   "why": "verification failed",
+   "minutes": 80
+  }
+ ],
+ "target": {
+  "slug": "217-urban-sketch-infra",
+  "name": "Urban Sketch Infra",
+  "website": "https://www.urbansketch.in/",
+  "score": 61.5,
+  "reach": 60.3,
+  "rank": 26,
+  "project": "urban-sketch-infra-concept",
+  "gate": {
+   "pages": 1,
+   "words": 651,
+   "photos": 9
+  }
+ },
+ "outcome": "failed",
+ "why": "verification failed",
+ "finished": "2026-12-10T01:51:47.120Z"
+}

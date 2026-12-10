@@ -1,18 +1,18 @@
 {
- "passed": false,
- "at": "2026-12-09T10:38:06.102Z",
+ "passed": true,
+ "at": "2026-12-10T00:45:51.057Z",
  "lighthouse": {
-  "perf": 92,
+  "perf": 96,
   "a11y": 100,
-  "bp": 96,
-  "lcp_s": 3.1,
+  "bp": 100,
+  "lcp_s": 2.5,
   "cls": 0,
-  "tbt_ms": 0,
-  "weight_kb": 476,
+  "tbt_ms": 6,
+  "weight_kb": 452,
   "runs": [
-   92,
-   92,
-   92
+   96,
+   96,
+   96
   ]
  },
  "results": [
@@ -27,12 +27,12 @@
    "details": ""
   },
   {
-   "check": "all 69 photos appear and load",
+   "check": "all 6 photos appear and load",
    "pass": true,
    "details": "missing 0 ; broken 0 "
   },
   {
-   "check": "all 30 text blocks and contact facts present",
+   "check": "all 29 text blocks and contact facts present",
    "pass": true,
    "details": ""
   },
@@ -78,18 +78,18 @@
   },
   {
    "check": "navigation reads well (one row, no overlaps, no repeats, real labels)",
-   "pass": false,
-   "details": "labels that are not words: \"Transforming Spaces, Creating Personalized Interiors\""
+   "pass": true,
+   "details": ""
   },
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 0.66 s, 420 KB loaded before scrolling (175 KB JS)"
+   "details": "LCP 1.04 s, 374 KB loaded before scrolling (158 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
    "pass": true,
-   "details": "1965 chars"
+   "details": "1783 chars"
   },
   {
    "check": "every photo, frame and section has its content (phone and desktop, every page)",
@@ -112,7 +112,7 @@
    "details": ""
   },
   {
-   "check": "components work (rails, lightbox, cards and links, forms)",
+   "check": "components work (lightbox, cards and links, forms)",
    "pass": true,
    "details": ""
   },
@@ -129,7 +129,7 @@
   {
    "check": "every page on a phone: no layout shift, right-sized photos, light first load",
    "pass": true,
-   "details": "heaviest: /portfolio 925 KB"
+   "details": "heaviest: /contact-us 716 KB"
   },
   {
    "check": "no console or network errors",
@@ -139,12 +139,12 @@
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "378 frames, 95th percentile 16.7 ms, 0 over 50 ms"
+   "details": "318 frames, 95th percentile 16.7 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":92,\"a11y\":100,\"bp\":96,\"lcp_s\":3.1,\"cls\":0,\"tbt_ms\":0,\"weight_kb\":476,\"runs\":[92,92,92]}"
+   "details": "{\"perf\":96,\"a11y\":100,\"bp\":100,\"lcp_s\":2.5,\"cls\":0,\"tbt_ms\":6,\"weight_kb\":452,\"runs\":[96,96,96]}"
   }
  ]
 }

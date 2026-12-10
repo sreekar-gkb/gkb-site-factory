@@ -1,0 +1,225 @@
+{
+ "palette": {
+  "bg": "#141312",
+  "surface": "#1e1c1a",
+  "raised": "#292624",
+  "ink": "#f2ede9",
+  "muted": "#afa8a1",
+  "accent": "#2e5a3e",
+  "accentInk": "#ffffff",
+  "accentText": "#519e6d",
+  "paper": "#f0f7f3",
+  "paperInk": "#1c1917",
+  "paperMuted": "#6a635e",
+  "paperAccent": "#2e5a3e"
+ },
+ "fonts": {
+  "display": "Montserrat",
+  "body": "Arimo",
+  "css": "https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Arimo:wght@400;600&display=swap",
+  "weight": 600
+ },
+ "motion": "drift",
+ "radius": "round",
+ "home": "practice",
+ "pageImages": {
+  "about": "m072",
+  "products": "m001",
+  "services": "m001",
+  "process": "m001",
+  "careers": "m001",
+  "gallery": "m001",
+  "clients": "m001",
+  "team": "m257",
+  "news": "m006",
+  "blog": "m051",
+  "contact": "m001"
+ },
+ "fontPair": "own-montserrat-arimo",
+ "ground": "neutral",
+ "brandAccent": "#2e5a3e",
+ "mode": "light",
+ "rhythm": "ground-first",
+ "shape": "pill",
+ "cards": "outline",
+ "buttons": "pill",
+ "heads": "italic",
+ "eyebrow": "dot",
+ "texture": "grain",
+ "recipe": {
+  "hero": "editorial",
+  "about": "stack",
+  "services": "stack",
+  "highlights": "photo",
+  "projects": "grid",
+  "stats": "cards",
+  "process": "cards",
+  "reviews": "spotlight",
+  "logos": "cards",
+  "cta": "minimal",
+  "pageHero": "centered",
+  "footer": "panel"
+ },
+ "params": {
+  "hero": {
+   "align": "center"
+  },
+  "about": {
+   "flip": "no",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "services": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "highlights": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "projects": {
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "stats": {
+   "orn": "none",
+   "align": "center",
+   "plane": "flat"
+  },
+  "process": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "reviews": {
+   "orn": "none",
+   "align": "center"
+  },
+  "logos": {
+   "orn": "none",
+   "align": "center",
+   "plane": "flat"
+  },
+  "cta": {
+   "orn": "line",
+   "align": "center"
+  },
+  "pageHero": {
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "footer": {
+   "orn": "none",
+   "align": "center",
+   "plane": "flat"
+  },
+  "motion": {
+   "reveal": "fade",
+   "pace": "brisk"
+  }
+ },
+ "layout": {
+  "hero": {
+   "variant": "editorial",
+   "params": {
+    "align": "center"
+   }
+  },
+  "about": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "services": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "highlights": {
+   "variant": "photo",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "projects": {
+   "variant": "grid",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "stats": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   }
+  },
+  "process": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "reviews": null,
+  "logos": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   }
+  },
+  "cta": {
+   "variant": "minimal",
+   "params": {
+    "orn": "line",
+    "align": "center"
+   }
+  },
+  "pageHero": {
+   "variant": "centered",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "footer": {
+   "variant": "panel",
+   "params": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   }
+  },
+  "motion": {
+   "variant": "drift",
+   "params": {
+    "reveal": "fade",
+    "pace": "brisk"
+   }
+  }
+ },
+ "note": "A premium, green‑accented design with rounded pill shapes, elegant editorial hero and layered cards highlights Urban Sketch Infra’s high‑end, architectural expertise while staying fresh and airy for a light‑mode site. (chosen by openai/gpt-oss-120b; brand colours #407c51)"
+}

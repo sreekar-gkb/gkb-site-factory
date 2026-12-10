@@ -19,21 +19,21 @@
   "css": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&display=swap",
   "weight": 600
  },
- "motion": "drift",
+ "motion": "calm",
  "radius": "soft",
  "home": "practice",
  "pageImages": {
   "about": "m002",
-  "products": "m004",
-  "services": "m005",
-  "process": "m006",
+  "products": "m002",
+  "services": "m002",
+  "process": "m002",
   "careers": "m002",
   "gallery": "m002",
   "clients": "m002",
   "team": "m002",
-  "news": "m010",
+  "news": "m002",
   "blog": "m002",
-  "contact": "m004"
+  "contact": "m002"
  },
  "fontPair": "own-dm-sans",
  "ground": "espresso",
@@ -44,47 +44,49 @@
  "cards": "lifted",
  "buttons": "soft",
  "heads": "normal",
- "eyebrow": "none",
+ "eyebrow": "line",
  "texture": "grain",
  "recipe": {
-  "hero": "arch",
+  "hero": "panorama",
   "about": "stack",
-  "services": "rail",
+  "services": "tiles",
   "highlights": "cards",
-  "projects": "rail",
+  "projects": "mosaic",
   "stats": "cards",
   "process": "zigzag",
-  "reviews": "split",
-  "logos": "grid",
-  "cta": "card",
-  "pageHero": "framed",
-  "footer": "panel"
+  "reviews": "spotlight",
+  "logos": "wall",
+  "cta": "band",
+  "pageHero": "minimal",
+  "footer": "stacked"
  },
  "params": {
   "hero": {
    "flip": "no",
+   "ratio": "auto",
    "orn": "none",
-   "plane": "layered"
+   "align": "start"
   },
   "about": {
-   "flip": "no",
-   "orn": "none",
-   "plane": "layered"
+   "flip": "yes",
+   "orn": "line",
+   "plane": "flat"
   },
   "services": {
-   "ratio": "wide",
-   "orn": "grid",
+   "ratio": "square",
+   "orn": "none",
+   "align": "center",
    "plane": "flat"
   },
   "highlights": {
-   "orn": "line",
+   "orn": "none",
    "align": "start",
-   "plane": "flat"
+   "plane": "layered"
   },
   "projects": {
-   "ratio": "auto",
    "orn": "none",
-   "plane": "layered"
+   "align": "start",
+   "plane": "flat"
   },
   "stats": {
    "orn": "none",
@@ -97,71 +99,59 @@
    "plane": "flat"
   },
   "reviews": {
-   "flip": "no",
-   "ratio": "tall",
    "orn": "none",
-   "plane": "flat"
+   "align": "center"
   },
   "logos": {
-   "orn": "none",
-   "align": "center",
-   "plane": "flat"
+   "orn": "none"
   },
   "cta": {
-   "flip": "no",
    "orn": "none",
-   "align": "start",
-   "plane": "layered"
+   "align": "center"
   },
   "pageHero": {
    "flip": "no",
    "orn": "none",
-   "plane": "flat"
+   "align": "start"
   },
   "footer": {
    "orn": "none",
-   "align": "center",
-   "plane": "layered"
+   "align": "start"
   },
   "motion": {
    "reveal": "rise",
-   "pace": "even"
+   "pace": "brisk"
   }
  },
  "layout": {
   "hero": {
-   "variant": "arch",
+   "variant": "panorama",
    "params": {
     "flip": "no",
+    "ratio": "auto",
     "orn": "none",
-    "plane": "layered"
+    "align": "start"
    }
   },
   "about": {
    "variant": "stack",
    "params": {
-    "flip": "no",
-    "orn": "none",
-    "plane": "layered"
+    "flip": "yes",
+    "orn": "line",
+    "plane": "flat"
    }
   },
   "services": {
-   "variant": "rail",
+   "variant": "tiles",
    "params": {
-    "ratio": "wide",
-    "orn": "grid",
+    "ratio": "square",
+    "orn": "none",
+    "align": "center",
     "plane": "flat"
    }
   },
   "highlights": null,
-  "projects": {
-   "variant": "rail",
-   "params": {
-    "ratio": "auto",
-    "orn": "none",
-    "plane": "layered"
-   }
-  },
+  "projects": null,
   "stats": {
    "variant": "cards",
    "params": {
@@ -174,37 +164,34 @@
   "reviews": null,
   "logos": null,
   "cta": {
-   "variant": "card",
+   "variant": "band",
    "params": {
-    "flip": "no",
     "orn": "none",
-    "align": "start",
-    "plane": "layered"
+    "align": "center"
    }
   },
   "pageHero": {
-   "variant": "framed",
+   "variant": "minimal",
    "params": {
     "flip": "no",
     "orn": "none",
-    "plane": "flat"
+    "align": "start"
    }
   },
   "footer": {
-   "variant": "panel",
+   "variant": "stacked",
    "params": {
     "orn": "none",
-    "align": "center",
-    "plane": "layered"
+    "align": "start"
    }
   },
   "motion": {
-   "variant": "drift",
+   "variant": "calm",
    "params": {
     "reveal": "rise",
-    "pace": "even"
+    "pace": "brisk"
    }
   }
  },
- "note": "The design embraces the 'Hygge' concept of cozy comfort and warmth through a light, airy layout with soft arches and grain textures, using the brand's natural green to create a premium, residential sanctuary. (chosen by qwen/qwen3.8-27b; brand colours #487848, #f008f0, #a8d8a8, #fdc56c)"
+ "note": "The design leverages the brand's green palette and 'Hygge' comfort with a soft, airy light mode and gentle motion, creating a premium yet welcoming residential atmosphere. (chosen by qwen/qwen3.8-27b; brand colours #487848, #f008f0, #a8d8a8, #fdc56c)"
 }

@@ -2,7 +2,7 @@
  "business": {
   "name": "HYGGE INTERIORS",
   "tagline": "HYGGE INTERIORS is a creative hub for designing and decorating interiors of residential and commercial spaces. Expert consultation and guidance in color",
-  "description": "Welcome to HYGGE INTERIORS, where we specialize in designing and decorating residential and commercial spaces. We are dedicated to creating functional and aesthetically pleasing environments that reflect your unique style and personality.",
+  "description": "HYGGE INTERIORS is a creative hub for designing and decorating interiors of residential and commercial spaces. We provide expert consultation and guidance in choosing the best color schemes, furniture, decorative elements, and lighting for each individual space.",
   "website": "https://hyggeinteriors.in/",
   "phones": [
    "+91 63034 94834"
@@ -25,29 +25,25 @@
  "hero": {
   "heading": "Transforming Spaces",
   "sub": "Welcome to HYGGE INTERIORS, where we specialize in designing and decorating residential and commercial spaces. We are dedicated to creating functional and aesthetically pleasing environments that reflect your unique style and personality.",
-  "image": "m003",
+  "image": "m001",
   "ctas": [
    "Call Now",
    "Get in Touch"
   ]
  },
  "intro": {
-  "eyebrow": "About Us",
+  "eyebrow": "About",
   "heading": "About Us",
   "paragraphs": [
-   "With over 4+ years of experience in interior design, Completing 100+ sites, We are passionate about creating beautiful and functional living spaces that reflect our clients' unique style and personality. We focus on combining innovative designs with high-quality materials to bring our clients' visions to life. From initial concept to final execution, we work closely with our clients to ensure that every aspect of their project is executed with precision and efficiency. Our goal is to exceed our client's expectations and create spaces that they can truly call their own.",
-   "HYGGE INTERIORS is a creative hub for designing and decorating interiors of residential and commercial spaces. We provide expert consultation and guidance in choosing the best color schemes, furniture, decorative elements, and lighting for each individual space."
+   "HYGGE INTERIORS is a creative hub for designing and decorating interiors of residential and commercial spaces. We provide expert consultation and guidance in choosing the best color schemes, furniture, decorative elements, and lighting for each individual space.",
+   "With over 4+ years of experience in interior design, Completing 100+ sites, We are passionate about creating beautiful and functional living spaces that reflect our clients' unique style and personality. We focus on combining innovative designs with high-quality materials to bring our clients' visions to life. From initial concept to final execution, we work closely with our clients to ensure that every aspect of their project is executed with precision and efficiency. Our goal is to exceed our client's expectations and create spaces that they can truly call their own."
   ],
-  "image": "m001",
-  "link": ""
+  "image": "m002",
+  "link": "Read more"
  },
  "services": {
   "heading": "Services We Provide",
   "items": [
-   {
-    "title": "Transforming Spaces, Creating Personalized Interiors",
-    "text": "Looking to transform your home or office? Our residential and commercial interior design services will bring your space to life with style and flair."
-   },
    {
     "title": "3D Models",
     "text": "3D interior modelling is a crucial step in the planning and execution of any interior design project. It allows us to create a virtual model of the space, providing insights into the layout, furniture arrangements, color schemes, and lighting. This helps to identify design flaws and inconsistencies before the physical implementation, reducing costly errors and delays. Additionally, the 3D model can be used to showcase ideas to clients, aiding in better decision-making and a more effective communication. Overall, 3D interior modelling enables us to plan and execute interior design projects with greater accuracy, efficiency, and client satisfaction.",
@@ -55,7 +51,8 @@
    },
    {
     "title": "Landscaping",
-    "text": "We offer landscaping service to enhance and transform your outdoor spaces. From designing custom plans to installation and maintenance, we will work closely with you to bring your vision to life and exceed your expectations."
+    "text": "We offer landscaping service to enhance and transform your outdoor spaces. From designing custom plans to installation and maintenance, we will work closely with you to bring your vision to life and exceed your expectations.",
+    "image": "m011"
    },
    {
     "title": "Smart Homes Made Simple",
@@ -64,28 +61,15 @@
    }
   ]
  },
- "featured": {
-  "heading": "Our Projects",
-  "images": [
-   "m002",
-   "m063",
-   "m006",
-   "m030",
-   "m043",
-   "m056",
-   "m061",
-   "m004"
-  ]
- },
  "stats": {
   "items": [
    {
     "value": "4+",
-    "label": "Years of experience"
+    "label": "years of experience"
    },
    {
     "value": "100+",
-    "label": "Sites completed"
+    "label": "sites completed"
    }
   ]
  },
@@ -95,68 +79,7 @@
     "title": "Our Projects",
     "images": [
      "m001",
-     "m013",
-     "m014",
-     "m015",
-     "m016",
-     "m017",
-     "m018",
-     "m019",
-     "m020",
-     "m021",
-     "m022",
-     "m023",
-     "m024",
-     "m025",
-     "m026",
-     "m027",
-     "m028",
-     "m029",
-     "m030",
-     "m031",
-     "m032",
-     "m033",
-     "m034",
-     "m035",
-     "m036",
-     "m037",
-     "m038",
-     "m039",
-     "m040",
-     "m041",
-     "m042",
-     "m043",
-     "m044",
-     "m045",
-     "m046",
-     "m047",
-     "m048",
-     "m049",
-     "m050",
-     "m051",
-     "m052",
-     "m053",
-     "m054",
-     "m055",
-     "m056",
-     "m057",
-     "m058",
-     "m059",
-     "m060",
-     "m061",
-     "m062",
-     "m063",
-     "m064",
-     "m065",
-     "m066",
-     "m067",
-     "m068",
-     "m069",
-     "m070",
-     "m071",
-     "m072",
-     "m073",
-     "m005"
+     "m014"
     ]
    }
   ]
@@ -166,6 +89,7 @@
   "intro": "Get in touch with us for all your interior design needs"
  },
  "labels": {
+  "about": "About Us",
   "services": "Services",
   "gallery": "Portfolio",
   "contact": "Contact Us"
@@ -173,7 +97,6 @@
  "footer": {
   "about": "Welcome to HYGGE INTERIORS, where we specialize in designing and decorating residential and commercial spaces. We are dedicated to creating functional and aesthetically pleasing environments that reflect your unique style and personality.",
   "services": [
-   "Transforming Spaces, Creating Personalized Interiors",
    "3D Models",
    "Landscaping",
    "Smart Homes Made Simple"
@@ -195,473 +118,32 @@
    "alt": "Interior by HYGGE INTERIORS, photo 2"
   },
   {
-   "id": "m003",
-   "src": "/media/m003.webp",
-   "w": 1920,
-   "h": 1280,
-   "alt": "Interior by HYGGE INTERIORS, photo 3"
-  },
-  {
-   "id": "m004",
-   "src": "/media/m004.webp",
-   "w": 1920,
-   "h": 1050,
-   "alt": "Interior by HYGGE INTERIORS, photo 4"
-  },
-  {
-   "id": "m005",
-   "src": "/media/m005.webp",
-   "w": 1920,
-   "h": 1050,
-   "alt": "Interior by HYGGE INTERIORS, photo 5"
-  },
-  {
-   "id": "m006",
-   "src": "/media/m006.webp",
-   "w": 1920,
-   "h": 1050,
-   "alt": "Interior by HYGGE INTERIORS, photo 6"
-  },
-  {
    "id": "m010",
    "src": "/media/m010.webp",
    "w": 1200,
    "h": 798,
-   "alt": "Interior by HYGGE INTERIORS, photo 7"
+   "alt": "Interior by HYGGE INTERIORS, photo 3"
+  },
+  {
+   "id": "m011",
+   "src": "/media/m011.webp",
+   "w": 1440,
+   "h": 918,
+   "alt": "Interior by HYGGE INTERIORS, photo 4"
   },
   {
    "id": "m012",
    "src": "/media/m012.webp",
    "w": 640,
    "h": 425,
-   "alt": "Interior by HYGGE INTERIORS, photo 8"
-  },
-  {
-   "id": "m013",
-   "src": "/media/m013.webp",
-   "w": 768,
-   "h": 576,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 2"
+   "alt": "Interior by HYGGE INTERIORS, photo 5"
   },
   {
    "id": "m014",
    "src": "/media/m014.webp",
    "w": 768,
    "h": 1365,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 3"
-  },
-  {
-   "id": "m015",
-   "src": "/media/m015.webp",
-   "w": 768,
-   "h": 1024,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 4"
-  },
-  {
-   "id": "m016",
-   "src": "/media/m016.webp",
-   "w": 768,
-   "h": 614,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 5"
-  },
-  {
-   "id": "m017",
-   "src": "/media/m017.webp",
-   "w": 768,
-   "h": 614,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 6"
-  },
-  {
-   "id": "m018",
-   "src": "/media/m018.webp",
-   "w": 768,
-   "h": 576,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 7"
-  },
-  {
-   "id": "m019",
-   "src": "/media/m019.webp",
-   "w": 768,
-   "h": 1024,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 8"
-  },
-  {
-   "id": "m020",
-   "src": "/media/m020.webp",
-   "w": 768,
-   "h": 1024,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 9"
-  },
-  {
-   "id": "m021",
-   "src": "/media/m021.webp",
-   "w": 768,
-   "h": 1024,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 10"
-  },
-  {
-   "id": "m022",
-   "src": "/media/m022.webp",
-   "w": 768,
-   "h": 1024,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 11"
-  },
-  {
-   "id": "m023",
-   "src": "/media/m023.webp",
-   "w": 768,
-   "h": 576,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 12"
-  },
-  {
-   "id": "m024",
-   "src": "/media/m024.webp",
-   "w": 768,
-   "h": 1024,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 13"
-  },
-  {
-   "id": "m025",
-   "src": "/media/m025.webp",
-   "w": 768,
-   "h": 432,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 14"
-  },
-  {
-   "id": "m026",
-   "src": "/media/m026.webp",
-   "w": 768,
-   "h": 1365,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 15"
-  },
-  {
-   "id": "m027",
-   "src": "/media/m027.webp",
-   "w": 768,
-   "h": 1024,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 16"
-  },
-  {
-   "id": "m028",
-   "src": "/media/m028.webp",
-   "w": 768,
-   "h": 1365,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 17"
-  },
-  {
-   "id": "m029",
-   "src": "/media/m029.webp",
-   "w": 768,
-   "h": 1024,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 18"
-  },
-  {
-   "id": "m030",
-   "src": "/media/m030.webp",
-   "w": 768,
-   "h": 576,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 19"
-  },
-  {
-   "id": "m031",
-   "src": "/media/m031.webp",
-   "w": 768,
-   "h": 1024,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 20"
-  },
-  {
-   "id": "m032",
-   "src": "/media/m032.webp",
-   "w": 768,
-   "h": 614,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 21"
-  },
-  {
-   "id": "m033",
-   "src": "/media/m033.webp",
-   "w": 768,
-   "h": 1024,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 22"
-  },
-  {
-   "id": "m034",
-   "src": "/media/m034.webp",
-   "w": 768,
-   "h": 1024,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 23"
-  },
-  {
-   "id": "m035",
-   "src": "/media/m035.webp",
-   "w": 768,
-   "h": 1024,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 24"
-  },
-  {
-   "id": "m036",
-   "src": "/media/m036.webp",
-   "w": 768,
-   "h": 1024,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 25"
-  },
-  {
-   "id": "m037",
-   "src": "/media/m037.webp",
-   "w": 768,
-   "h": 1024,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 26"
-  },
-  {
-   "id": "m038",
-   "src": "/media/m038.webp",
-   "w": 768,
-   "h": 1024,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 27"
-  },
-  {
-   "id": "m039",
-   "src": "/media/m039.webp",
-   "w": 768,
-   "h": 1024,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 28"
-  },
-  {
-   "id": "m040",
-   "src": "/media/m040.webp",
-   "w": 768,
-   "h": 1024,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 29"
-  },
-  {
-   "id": "m041",
-   "src": "/media/m041.webp",
-   "w": 768,
-   "h": 1365,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 30"
-  },
-  {
-   "id": "m042",
-   "src": "/media/m042.webp",
-   "w": 768,
-   "h": 576,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 31"
-  },
-  {
-   "id": "m043",
-   "src": "/media/m043.webp",
-   "w": 768,
-   "h": 576,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 32"
-  },
-  {
-   "id": "m044",
-   "src": "/media/m044.webp",
-   "w": 768,
-   "h": 576,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 33"
-  },
-  {
-   "id": "m045",
-   "src": "/media/m045.webp",
-   "w": 768,
-   "h": 1024,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 34"
-  },
-  {
-   "id": "m046",
-   "src": "/media/m046.webp",
-   "w": 768,
-   "h": 561,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 35"
-  },
-  {
-   "id": "m047",
-   "src": "/media/m047.webp",
-   "w": 768,
-   "h": 1365,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 36"
-  },
-  {
-   "id": "m048",
-   "src": "/media/m048.webp",
-   "w": 768,
-   "h": 614,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 37"
-  },
-  {
-   "id": "m049",
-   "src": "/media/m049.webp",
-   "w": 768,
-   "h": 1024,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 38"
-  },
-  {
-   "id": "m050",
-   "src": "/media/m050.webp",
-   "w": 768,
-   "h": 576,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 39"
-  },
-  {
-   "id": "m051",
-   "src": "/media/m051.webp",
-   "w": 768,
-   "h": 1024,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 40"
-  },
-  {
-   "id": "m052",
-   "src": "/media/m052.webp",
-   "w": 768,
-   "h": 543,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 41"
-  },
-  {
-   "id": "m053",
-   "src": "/media/m053.webp",
-   "w": 768,
-   "h": 1024,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 42"
-  },
-  {
-   "id": "m054",
-   "src": "/media/m054.webp",
-   "w": 768,
-   "h": 576,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 43"
-  },
-  {
-   "id": "m055",
-   "src": "/media/m055.webp",
-   "w": 768,
-   "h": 1024,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 44"
-  },
-  {
-   "id": "m056",
-   "src": "/media/m056.webp",
-   "w": 768,
-   "h": 576,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 45"
-  },
-  {
-   "id": "m057",
-   "src": "/media/m057.webp",
-   "w": 768,
-   "h": 576,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 46"
-  },
-  {
-   "id": "m058",
-   "src": "/media/m058.webp",
-   "w": 768,
-   "h": 576,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 47"
-  },
-  {
-   "id": "m059",
-   "src": "/media/m059.webp",
-   "w": 768,
-   "h": 432,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 48"
-  },
-  {
-   "id": "m060",
-   "src": "/media/m060.webp",
-   "w": 768,
-   "h": 1024,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 49"
-  },
-  {
-   "id": "m061",
-   "src": "/media/m061.webp",
-   "w": 768,
-   "h": 576,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 50"
-  },
-  {
-   "id": "m062",
-   "src": "/media/m062.webp",
-   "w": 768,
-   "h": 614,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 51"
-  },
-  {
-   "id": "m063",
-   "src": "/media/m063.webp",
-   "w": 768,
-   "h": 576,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 52"
-  },
-  {
-   "id": "m064",
-   "src": "/media/m064.webp",
-   "w": 768,
-   "h": 1024,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 53"
-  },
-  {
-   "id": "m065",
-   "src": "/media/m065.webp",
-   "w": 768,
-   "h": 1024,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 54"
-  },
-  {
-   "id": "m066",
-   "src": "/media/m066.webp",
-   "w": 768,
-   "h": 576,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 55"
-  },
-  {
-   "id": "m067",
-   "src": "/media/m067.webp",
-   "w": 768,
-   "h": 576,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 56"
-  },
-  {
-   "id": "m068",
-   "src": "/media/m068.webp",
-   "w": 768,
-   "h": 1024,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 57"
-  },
-  {
-   "id": "m069",
-   "src": "/media/m069.webp",
-   "w": 768,
-   "h": 576,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 58"
-  },
-  {
-   "id": "m070",
-   "src": "/media/m070.webp",
-   "w": 768,
-   "h": 576,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 59"
-  },
-  {
-   "id": "m071",
-   "src": "/media/m071.webp",
-   "w": 768,
-   "h": 576,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 60"
-  },
-  {
-   "id": "m072",
-   "src": "/media/m072.webp",
-   "w": 768,
-   "h": 1365,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 61"
-  },
-  {
-   "id": "m073",
-   "src": "/media/m073.webp",
-   "w": 768,
-   "h": 1365,
-   "alt": "Our Projects by HYGGE INTERIORS, photo 62"
+   "alt": "Our Projects by HYGGE INTERIORS, photo 2"
   }
  ],
  "pages": [
@@ -675,7 +157,8 @@
    "path": "/services",
    "from": "/services",
    "label": "Services",
-   "kind": "services"
+   "kind": "services",
+   "more": "services-more"
   },
   {
    "path": "/portfolio",
@@ -710,6 +193,24 @@
    "label": "Contact Us",
    "path": "/contact-us",
    "children": []
+  }
+ ],
+ "extraPages": [
+  {
+   "id": "services-more",
+   "title": "Services",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Transforming Spaces, Creating Personalized Interiors",
+     "paragraphs": [
+      "Looking to transform your home or office? Our residential and commercial interior design services will bring your space to life with style and flair."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
   }
  ]
 }

@@ -1,8 +1,75 @@
 {
  "decorative": [
+  "m003",
+  "m004",
+  "m005",
+  "m006",
+  "m007",
   "m008",
   "m009",
-  "m011"
+  "m020",
+  "m021",
+  "m022",
+  "m023",
+  "m024",
+  "m025",
+  "m026",
+  "m027",
+  "m028",
+  "m029",
+  "m030",
+  "m031",
+  "m032",
+  "m033",
+  "m034",
+  "m035",
+  "m036",
+  "m037",
+  "m038",
+  "m039",
+  "m040",
+  "m041",
+  "m042",
+  "m043",
+  "m044",
+  "m045",
+  "m046",
+  "m047",
+  "m048",
+  "m049",
+  "m050",
+  "m051",
+  "m052",
+  "m053",
+  "m054",
+  "m055",
+  "m056",
+  "m057",
+  "m058",
+  "m059",
+  "m060",
+  "m061",
+  "m062",
+  "m063",
+  "m064",
+  "m065",
+  "m066",
+  "m067",
+  "m068",
+  "m069",
+  "m070",
+  "m071",
+  "m072",
+  "m073",
+  "m010",
+  "m011",
+  "m012",
+  "m013",
+  "m015",
+  "m016",
+  "m017",
+  "m018",
+  "m019"
  ],
  "business": {
   "phones": [
@@ -18,7 +85,7 @@
  },
  "description": [
   "/",
-  2
+  5
  ],
  "hero": {
   "heading": [
@@ -29,7 +96,7 @@
    "/",
    2
   ],
-  "image": "m003",
+  "image": "m001",
   "ctas": [
    "Call Now",
    "Get in Touch"
@@ -39,16 +106,16 @@
   "items": [
    [
     "4+",
-    "Years of experience"
+    "years of experience"
    ],
    [
     "100+",
-    "Sites completed"
+    "sites completed"
    ]
   ]
  },
  "intro": {
-  "eyebrow": "About Us",
+  "eyebrow": "About",
   "heading": [
    "/",
    6
@@ -56,14 +123,15 @@
   "paragraphs": [
    [
     "/",
-    4
+    5
    ],
    [
     "/",
-    5
+    4
    ]
   ],
-  "image": "m005"
+  "image": "m002",
+  "link": "Read more"
  },
  "services": {
   "heading": [
@@ -71,16 +139,6 @@
    1
   ],
   "items": [
-   {
-    "title": [
-     "/services",
-     3
-    ],
-    "text": [
-     "/services",
-     4
-    ]
-   },
    {
     "title": [
      "/services",
@@ -100,7 +158,8 @@
     "text": [
      "/services",
      9
-    ]
+    ],
+    "image": "m011"
    },
    {
     "title": [
@@ -115,22 +174,6 @@
    }
   ]
  },
- "featured": {
-  "heading": [
-   "/portfolio",
-   1
-  ],
-  "images": [
-   "m002",
-   "m004",
-   "m006",
-   "m030",
-   "m043",
-   "m056",
-   "m061",
-   "m063"
-  ]
- },
  "gallery": {
   "groups": [
    {
@@ -139,10 +182,14 @@
      1
     ],
     "images": [
-     [
-      "/portfolio",
-      0
-     ]
+     "m001",
+     "m013",
+     "m014",
+     "m015",
+     "m016",
+     "m017",
+     "m018",
+     "m019"
     ]
    }
   ]
@@ -158,9 +205,16 @@
   ]
  },
  "labels": {
+  "about": "About Us",
   "services": "Services",
   "gallery": "Portfolio",
   "contact": "Contact Us"
+ },
+ "pages": {
+  "/": "page",
+  "/services": "services",
+  "/portfolio": "gallery",
+  "/contact-us": "contact"
  },
  "footer": {
   "about": [
@@ -168,10 +222,6 @@
    2
   ],
   "services": [
-   [
-    "/services",
-    3
-   ],
    [
     "/services",
     5

@@ -1,0 +1,378 @@
+{
+ "decorative": [],
+ "business": {
+  "phones": [
+   "9396580111",
+   "9966668448"
+  ],
+  "emails": [
+   "urbansketchinfra@gmail.com",
+   "urbansketchinfra@gmail.com."
+  ],
+  "address": [
+   "/contact-us",
+   2
+  ]
+ },
+ "description": [
+  "/",
+  10
+ ],
+ "hero": {
+  "heading": [
+   "/",
+   1
+  ],
+  "sub": [
+   "/",
+   2
+  ],
+  "image": "m001",
+  "ctas": [
+   "Call Now",
+   "Free Consultation"
+  ]
+ },
+ "stats": {
+  "items": [
+   [
+    "1500",
+    [
+     "/",
+     31
+    ]
+   ],
+   [
+    "20",
+    [
+     "/",
+     33
+    ]
+   ],
+   [
+    "10,00,000",
+    [
+     "/",
+     22
+    ]
+   ]
+  ]
+ },
+ "intro": {
+  "eyebrow": "About",
+  "heading": [
+   "/",
+   5
+  ],
+  "paragraphs": [
+   [
+    "/",
+    10
+   ]
+  ],
+  "image": "m006",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": [
+   "/services",
+   1
+  ],
+  "items": [
+   {
+    "title": [
+     "/services",
+     1
+    ],
+    "text": [
+     "/services",
+     4
+    ],
+    "image": "m047"
+   },
+   {
+    "title": [
+     "/services",
+     6
+    ],
+    "text": [
+     "/services",
+     7
+    ],
+    "image": "m049"
+   },
+   {
+    "title": [
+     "/services",
+     11
+    ],
+    "text": [
+     "/services",
+     13
+    ],
+    "image": "m050"
+   },
+   {
+    "title": [
+     "/services",
+     18
+    ],
+    "text": [
+     "/services",
+     20
+    ],
+    "image": null
+   }
+  ]
+ },
+ "process": {
+  "heading": [
+   "/",
+   27
+  ],
+  "steps": [
+   [
+    [
+     "/",
+     28
+    ],
+    [
+     "/",
+     29
+    ]
+   ],
+   [
+    [
+     "/",
+     30
+    ],
+    [
+     "/",
+     31
+    ]
+   ],
+   [
+    [
+     "/",
+     32
+    ],
+    [
+     "/",
+     33
+    ]
+   ]
+  ]
+ },
+ "highlights": {
+  "heading": [
+   "/",
+   5
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     35
+    ],
+    "text": [
+     "/",
+     35
+    ]
+   },
+   {
+    "title": [
+     "/",
+     36
+    ],
+    "text": [
+     "/",
+     36
+    ]
+   },
+   {
+    "title": [
+     "/",
+     37
+    ],
+    "text": [
+     "/",
+     37
+    ]
+   },
+   {
+    "title": [
+     "/",
+     38
+    ],
+    "text": [
+     "/",
+     38
+    ]
+   },
+   {
+    "title": [
+     "/",
+     39
+    ],
+    "text": [
+     "/",
+     39
+    ]
+   },
+   {
+    "title": [
+     "/",
+     40
+    ],
+    "text": [
+     "/",
+     40
+    ]
+   }
+  ]
+ },
+ "featured": {
+  "heading": [
+   "/",
+   48
+  ],
+  "images": [
+   "m012",
+   "m013",
+   "m014",
+   "m015",
+   "m016",
+   "m017"
+  ]
+ },
+ "clients": {
+  "heading": [
+   "/clients",
+   1
+  ],
+  "names": [
+   [
+    "/clients",
+    4
+   ],
+   [
+    "/clients",
+    5
+   ],
+   [
+    "/clients",
+    6
+   ]
+  ],
+  "logos": [
+   "m055",
+   "m056",
+   "m057",
+   "m058",
+   "m059",
+   "m060",
+   "m061",
+   "m035",
+   "m062",
+   "m063",
+   "m064",
+   "m065",
+   "m066",
+   "m067",
+   "m068",
+   "m069",
+   "m070",
+   "m071"
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": [
+     "/testing",
+     4
+    ],
+    "images": [
+     "m045"
+    ]
+   },
+   {
+    "title": [
+     "/testing",
+     7
+    ],
+    "images": [
+     "m046"
+    ]
+   }
+  ]
+ },
+ "aboutPage": {
+  "heading": [
+   "/",
+   5
+  ],
+  "intro": [
+   [
+    "/",
+    10
+   ],
+   [
+    "/",
+    23
+   ],
+   [
+    "/",
+    46
+   ]
+  ],
+  "sections": [],
+  "images": [
+   "m001",
+   "m006",
+   "m011"
+  ]
+ },
+ "contact": {
+  "heading": [
+   "/contact-us",
+   0
+  ],
+  "intro": [
+   "/contact-us",
+   1
+  ]
+ },
+ "labels": {
+  "about": "About",
+  "services": "Services",
+  "process": "Process",
+  "gallery": "Portfolio",
+  "clients": "Clients",
+  "contact": "Contact"
+ },
+ "footer": {
+  "about": [
+   "/",
+   10
+  ],
+  "services": [
+   [
+    "/services",
+    1
+   ],
+   [
+    "/services",
+    6
+   ],
+   [
+    "/services",
+    11
+   ],
+   [
+    "/services",
+    18
+   ]
+  ]
+ }
+}

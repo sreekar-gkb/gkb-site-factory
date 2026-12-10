@@ -128,10 +128,16 @@
   "note": "reset 2026-12-09 again: failures were pipeline bugs (lightbox styles, photo crops with mixed photo shapes), fixed"
  },
  "170-hygge-interiors": {
-  "failed": 0,
+  "failed": 1,
   "passed": 0,
-  "last": "2026-12-09",
-  "lastOutcome": "verification failed",
+  "last": "2026-12-10",
+  "lastOutcome": "still looks like bnb-associates-concept",
   "note": "reset 2026-12-09: failures were pipeline bugs (Hostinger page wrapper harvested as hidden, team heading not shown, sentence in the footer service list), fixed"
+ },
+ "217-urban-sketch-infra": {
+  "failed": 1,
+  "passed": 0,
+  "last": "2026-12-10",
+  "lastOutcome": "verification failed"
  }
 }

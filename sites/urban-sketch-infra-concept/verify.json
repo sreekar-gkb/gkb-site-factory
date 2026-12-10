@@ -1,0 +1,150 @@
+{
+ "passed": false,
+ "at": "2026-12-10T01:51:00.415Z",
+ "lighthouse": {
+  "perf": 94,
+  "a11y": 100,
+  "bp": 100,
+  "lcp_s": 2.8,
+  "cls": 0,
+  "tbt_ms": 42,
+  "weight_kb": 597,
+  "runs": [
+   94,
+   94,
+   94
+  ]
+ },
+ "results": [
+  {
+   "check": "all 23 pages load",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "noindex, GKB strip, watermark and credit band on every page",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "all 224 photos appear and load",
+   "pass": false,
+   "details": "missing 5 /media/m017.webp /media/m123.webp /media/m124.webp /media/m152.webp /media/m194.webp; broken 0 "
+  },
+  {
+   "check": "all 133 text blocks and contact facts present",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "every page of their site has a page here (23 pages)",
+   "pass": true,
+   "details": "/, /testing, /services, /clients, /blog, /contact-us, /members, /post/modern-interior-design-at, /post/discover-urban-sketch-infra-s-modular-wardrobes, /post/vision-urjith-tellapur-osman-nagar-hyderabad, /partition-unit, /copy-of-ravinder-reddy, /t-v-unit, /copy-of-residentialsection, /wardrobe, /wall-decor, /false-ceiling, /crockery-unit, /commercial-interiors, /copy-of-ravinder-reddy-2, /copy-of-ravinder-reddy-1, /down-for-maintenance, /blog/hashtags/homeinterio"
+  },
+  {
+   "check": "no broken internal links",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "no sideways scrolling at 360-1920 px",
+   "pass": false,
+   "details": "360px /: div.depth, img.he__img, div.card.sc__card.p-text"
+  },
+  {
+   "check": "3D moment loads and responds",
+   "pass": true,
+   "details": "CSS depth layer follows the pointer"
+  },
+  {
+   "check": "every section appears when scrolled to",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "accessibility: no serious/critical axe issues",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "demo chat assistant opens and answers from site facts",
+   "pass": true,
+   "details": "ok"
+  },
+  {
+   "check": "page transition (nav click) works",
+   "pass": true,
+   "details": "ok (/testing)"
+  },
+  {
+   "check": "navigation reads well (one row, no overlaps, no repeats, real labels)",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "home: LCP under 2.5 s on a throttled phone",
+   "pass": false,
+   "details": "LCP 2.66 s, 537 KB loaded before scrolling (158 KB JS)"
+  },
+  {
+   "check": "llms.txt describes the business",
+   "pass": true,
+   "details": "2306 chars"
+  },
+  {
+   "check": "every photo, frame and section has its content (phone and desktop, every page)",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "photos shown well: not stretched, not cropped away, not repeated, no overlapping sections",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "contact map pins the business (phone and desktop)",
+   "pass": true,
+   "details": "https://maps.google.com/maps?q=17.416415,78.376885&z=16&output=embed"
+  },
+  {
+   "check": "phone: call bar, watermark and chat never cover each other or the footer",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "components work (dropdowns, lightbox, cards and links, forms, filters)",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "every call, email and WhatsApp link is theirs",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "page titles and the 404 page",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "every page on a phone: no layout shift, right-sized photos, light first load",
+   "pass": true,
+   "details": "heaviest: /commercial-interiors 851 KB"
+  },
+  {
+   "check": "no console or network errors",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "smooth scrolling (home page, mouse wheel)",
+   "pass": true,
+   "details": "304 frames, 95th percentile 16.8 ms, 0 over 50 ms"
+  },
+  {
+   "check": "Lighthouse mobile: performance 80+, accessibility 90+",
+   "pass": true,
+   "details": "{\"perf\":94,\"a11y\":100,\"bp\":100,\"lcp_s\":2.8,\"cls\":0,\"tbt_ms\":42,\"weight_kb\":597,\"runs\":[94,94,94]}"
+  }
+ ]
+}

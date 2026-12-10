@@ -1,0 +1,129 @@
+{
+ "photos": {
+  "source": "size rules (no vision model)",
+  "hero": "m052",
+  "intro": "m047",
+  "featured": [
+   "m052",
+   "m001",
+   "m006",
+   "m010",
+   "m051",
+   "m257",
+   "m103",
+   "m105"
+  ],
+  "logos": [
+   "m025",
+   "m027",
+   "m028",
+   "m029",
+   "m033",
+   "m035",
+   "m036",
+   "m037",
+   "m038",
+   "m039",
+   "m040",
+   "m041",
+   "m042",
+   "m055",
+   "m057",
+   "m059",
+   "m061",
+   "m063",
+   "m064",
+   "m066",
+   "m067",
+   "m068",
+   "m069",
+   "m070"
+  ],
+  "people": [],
+  "decorative": []
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "model": "@cf/openai/gpt-oss-120b",
+   "problems": [
+    "stats value \"1000000\" does not appear in their text: remove it",
+    "the about text has only 29 words while their site has paragraphs of 86 words: point intro.paragraphs / aboutPage.intro to their full about paragraphs"
+   ],
+   "unused": 10,
+   "bigUnused": 4,
+   "dropped": []
+  },
+  {
+   "round": 2,
+   "model": "@cf/openai/gpt-oss-120b",
+   "problems": [
+    "services: no block /services#43 (that page has 25 blocks)",
+    "stats value \"1,000,000+\" does not appear in their text: remove it"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 3,
+   "model": "@cf/openai/gpt-oss-120b",
+   "problems": [],
+   "unused": 9,
+   "bigUnused": 3,
+   "dropped": []
+  }
+ ],
+ "result": {
+  "dropped": [],
+  "photos": "224/258",
+  "sections": [
+   "hero",
+   "intro",
+   "services",
+   "highlights",
+   "featured",
+   "stats",
+   "aboutPage",
+   "process",
+   "clients",
+   "gallery",
+   "contact"
+  ],
+  "unused": 9,
+  "pages": [
+   "/ (home)",
+   "/testing (gallery + more)",
+   "/services (services + more)",
+   "/clients (clients + more)",
+   "/blog (page)",
+   "/contact-us (contact + more)",
+   "/members (page)",
+   "/post/modern-interior-design-at (page)",
+   "/post/discover-urban-sketch-infra-s-modular-wardrobes (page)",
+   "/post/vision-urjith-tellapur-osman-nagar-hyderabad (page)",
+   "/partition-unit (page)",
+   "/copy-of-ravinder-reddy (page)",
+   "/t-v-unit (page)",
+   "/copy-of-residentialsection (page)",
+   "/wardrobe (page)",
+   "/wall-decor (page)",
+   "/false-ceiling (page)",
+   "/crockery-unit (page)",
+   "/commercial-interiors (page)",
+   "/copy-of-ravinder-reddy-2 (page)",
+   "/copy-of-ravinder-reddy-1 (page)",
+   "/down-for-maintenance (page)",
+   "/blog/hashtags/homeinterio (page)"
+  ],
+  "pageNotes": [
+   "pages: /members has headings only on their site",
+   "aboutPage: their site has no page for it, so it is shown on the home page",
+   "process: their site has no page for it, so it is shown on the home page",
+   "menu: /post/modern-interior-design-at is a post: reached from their blog, not the menu",
+   "menu: /post/discover-urban-sketch-infra-s-modular-wardrobes is a post: reached from their blog, not the menu",
+   "menu: /post/vision-urjith-tellapur-osman-nagar-hyderabad is a post: reached from their blog, not the menu",
+   "menu: /blog/hashtags/homeinterio is a post: reached from their blog, not the menu"
+  ]
+ }
+}
