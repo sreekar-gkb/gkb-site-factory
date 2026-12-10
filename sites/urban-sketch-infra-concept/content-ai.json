@@ -45,38 +45,34 @@
  "rounds": [
   {
    "round": 1,
-   "model": "@cf/openai/gpt-oss-120b",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
    "problems": [
-    "stats value \"1000000\" does not appear in their text: remove it",
-    "the about text has only 29 words while their site has paragraphs of 86 words: point intro.paragraphs / aboutPage.intro to their full about paragraphs"
-   ],
-   "unused": 10,
-   "bigUnused": 4,
-   "dropped": []
-  },
-  {
-   "round": 2,
-   "model": "@cf/openai/gpt-oss-120b",
-   "problems": [
-    "services: no block /services#43 (that page has 25 blocks)",
-    "stats value \"1,000,000+\" does not appear in their text: remove it"
+    "news: [\"/blog\",0] is a photo group, not text"
    ],
    "unused": null,
    "bigUnused": 0,
    "dropped": []
   },
   {
-   "round": 3,
-   "model": "@cf/openai/gpt-oss-120b",
+   "round": 2,
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
    "problems": [],
-   "unused": 9,
-   "bigUnused": 3,
+   "unused": 8,
+   "bigUnused": 2,
+   "dropped": []
+  },
+  {
+   "round": 3,
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "problems": [],
+   "unused": 6,
+   "bigUnused": 0,
    "dropped": []
   }
  ],
  "result": {
   "dropped": [],
-  "photos": "224/258",
+  "photos": "243/258",
   "sections": [
    "hero",
    "intro",
@@ -85,44 +81,53 @@
    "featured",
    "stats",
    "aboutPage",
+   "servicePages",
    "process",
    "clients",
    "gallery",
+   "blog",
    "contact"
   ],
-  "unused": 9,
+  "unused": 6,
   "pages": [
    "/ (home)",
    "/testing (gallery + more)",
-   "/services (services + more)",
+   "/services (services)",
    "/clients (clients + more)",
-   "/blog (page)",
+   "/blog (blog + more)",
    "/contact-us (contact + more)",
    "/members (page)",
    "/post/modern-interior-design-at (page)",
    "/post/discover-urban-sketch-infra-s-modular-wardrobes (page)",
    "/post/vision-urjith-tellapur-osman-nagar-hyderabad (page)",
-   "/partition-unit (page)",
+   "/partition-unit (gallery + more)",
    "/copy-of-ravinder-reddy (page)",
-   "/t-v-unit (page)",
+   "/t-v-unit (gallery + more)",
    "/copy-of-residentialsection (page)",
-   "/wardrobe (page)",
-   "/wall-decor (page)",
-   "/false-ceiling (page)",
-   "/crockery-unit (page)",
-   "/commercial-interiors (page)",
+   "/wardrobe (gallery + more)",
+   "/wall-decor (gallery + more)",
+   "/false-ceiling (gallery + more)",
+   "/crockery-unit (gallery + more)",
+   "/commercial-interiors (gallery + more)",
    "/copy-of-ravinder-reddy-2 (page)",
    "/copy-of-ravinder-reddy-1 (page)",
    "/down-for-maintenance (page)",
    "/blog/hashtags/homeinterio (page)"
   ],
   "pageNotes": [
+   "pages: / is not one of their pages (ignored)",
    "pages: /members has headings only on their site",
    "aboutPage: their site has no page for it, so it is shown on the home page",
    "process: their site has no page for it, so it is shown on the home page",
    "menu: /post/modern-interior-design-at is a post: reached from their blog, not the menu",
    "menu: /post/discover-urban-sketch-infra-s-modular-wardrobes is a post: reached from their blog, not the menu",
    "menu: /post/vision-urjith-tellapur-osman-nagar-hyderabad is a post: reached from their blog, not the menu",
+   "menu: /t-v-unit (\"Portfolio\") repeats a menu entry: left out of the menu",
+   "menu: /wardrobe (\"Portfolio\") repeats a menu entry: left out of the menu",
+   "menu: /wall-decor (\"Portfolio\") repeats a menu entry: left out of the menu",
+   "menu: /false-ceiling (\"Portfolio\") repeats a menu entry: left out of the menu",
+   "menu: /crockery-unit (\"Portfolio\") repeats a menu entry: left out of the menu",
+   "menu: /commercial-interiors (\"Portfolio\") repeats a menu entry: left out of the menu",
    "menu: /blog/hashtags/homeinterio is a post: reached from their blog, not the menu"
   ]
  }

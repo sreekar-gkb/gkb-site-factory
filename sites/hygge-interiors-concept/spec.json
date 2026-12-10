@@ -24,95 +24,96 @@
  "home": "practice",
  "pageImages": {
   "about": "m002",
-  "products": "m002",
-  "services": "m002",
-  "process": "m002",
+  "products": "m008",
+  "services": "m009",
+  "process": "m011",
   "careers": "m002",
-  "gallery": "m002",
+  "gallery": "m010",
   "clients": "m002",
-  "team": "m002",
-  "news": "m002",
-  "blog": "m002",
+  "team": "m008",
+  "news": "m009",
+  "blog": "m011",
   "contact": "m002"
  },
  "fontPair": "own-dm-sans",
  "ground": "espresso",
  "brandAccent": "#487848",
  "mode": "light",
- "rhythm": "ground-first",
+ "rhythm": "band-first",
  "shape": "soft",
  "cards": "lifted",
  "buttons": "soft",
  "heads": "normal",
- "eyebrow": "line",
- "texture": "grain",
+ "eyebrow": "none",
+ "texture": "none",
  "recipe": {
-  "hero": "panorama",
+  "hero": "arch",
   "about": "stack",
   "services": "tiles",
   "highlights": "cards",
-  "projects": "mosaic",
+  "projects": "grid",
   "stats": "cards",
-  "process": "zigzag",
+  "process": "cards",
   "reviews": "spotlight",
   "logos": "wall",
-  "cta": "band",
-  "pageHero": "minimal",
+  "cta": "card",
+  "pageHero": "centered",
   "footer": "stacked"
  },
  "params": {
   "hero": {
    "flip": "no",
-   "ratio": "auto",
    "orn": "none",
-   "align": "start"
+   "plane": "layered"
   },
   "about": {
-   "flip": "yes",
+   "flip": "no",
    "orn": "line",
    "plane": "flat"
   },
   "services": {
    "ratio": "square",
    "orn": "none",
-   "align": "center",
+   "align": "start",
    "plane": "flat"
   },
   "highlights": {
    "orn": "none",
    "align": "start",
-   "plane": "layered"
+   "plane": "flat"
   },
   "projects": {
+   "ratio": "auto",
    "orn": "none",
-   "align": "start",
    "plane": "flat"
   },
   "stats": {
    "orn": "none",
-   "align": "center",
+   "align": "start",
    "plane": "flat"
   },
   "process": {
-   "flip": "no",
-   "orn": "line",
+   "orn": "none",
+   "align": "start",
    "plane": "flat"
   },
   "reviews": {
    "orn": "none",
-   "align": "center"
+   "align": "start"
   },
   "logos": {
    "orn": "none"
   },
   "cta": {
-   "orn": "none",
-   "align": "center"
-  },
-  "pageHero": {
    "flip": "no",
    "orn": "none",
-   "align": "start"
+   "align": "start",
+   "plane": "flat"
+  },
+  "pageHero": {
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "flat"
   },
   "footer": {
    "orn": "none",
@@ -125,18 +126,17 @@
  },
  "layout": {
   "hero": {
-   "variant": "panorama",
+   "variant": "arch",
    "params": {
     "flip": "no",
-    "ratio": "auto",
     "orn": "none",
-    "align": "start"
+    "plane": "layered"
    }
   },
   "about": {
    "variant": "stack",
    "params": {
-    "flip": "yes",
+    "flip": "no",
     "orn": "line",
     "plane": "flat"
    }
@@ -146,7 +146,7 @@
    "params": {
     "ratio": "square",
     "orn": "none",
-    "align": "center",
+    "align": "start",
     "plane": "flat"
    }
   },
@@ -156,7 +156,7 @@
    "variant": "cards",
    "params": {
     "orn": "none",
-    "align": "center",
+    "align": "start",
     "plane": "flat"
    }
   },
@@ -164,18 +164,20 @@
   "reviews": null,
   "logos": null,
   "cta": {
-   "variant": "band",
-   "params": {
-    "orn": "none",
-    "align": "center"
-   }
-  },
-  "pageHero": {
-   "variant": "minimal",
+   "variant": "card",
    "params": {
     "flip": "no",
     "orn": "none",
-    "align": "start"
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "pageHero": {
+   "variant": "centered",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
    }
   },
   "footer": {
@@ -193,5 +195,5 @@
    }
   }
  },
- "note": "The design leverages the brand's green palette and 'Hygge' comfort with a soft, airy light mode and gentle motion, creating a premium yet welcoming residential atmosphere. (chosen by qwen/qwen3.8-27b; brand colours #487848, #f008f0, #a8d8a8, #fdc56c)"
+ "note": "The design uses the brand's natural green accent and soft, rounded shapes to evoke the warmth and comfort of 'hygge', creating a premium yet approachable residential atmosphere. (chosen by qwen/qwen3.8-27b; brand colours #487848, #f008f0, #a8d8a8, #fdc56c)"
 }

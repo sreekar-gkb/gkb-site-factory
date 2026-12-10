@@ -9,8 +9,7 @@
    "+91 99666 68448"
   ],
   "emails": [
-   "urbansketchinfra@gmail.com",
-   "urbansketchinfra@gmail.com."
+   "urbansketchinfra@gmail.com"
   ],
   "whatsapp": "",
   "address": "HIG- B 128, near DLF, APHB Colony, Andhra Pradesh, Housing",
@@ -30,8 +29,8 @@
  "logo": "/media/logo.webp",
  "hero": {
   "heading": "\" THE BEST \" INTERIOR DESIGNER IN HYDERABAD",
-  "sub": "WE ACCOMPLISH",
-  "image": "m001",
+  "sub": "Urban Sketch Infra is a leading interior design company in Hyderabad, equipped with a team of top-tier interior designers. Our specialization lies in delivering high-quality interior design services to diverse sectors such as corporates, hotels, hospitals, and educational institutions. We offer a range of modular interiors and smart office solutions at competitive prices, all while ensuring uncompromised quality. Over the years, we've successfully completed numerous projects demonstrating our dedication to excellence.",
+  "image": "m052",
   "ctas": [
    "Call Now",
    "Free Consultation"
@@ -39,23 +38,30 @@
  },
  "intro": {
   "eyebrow": "About",
-  "heading": "Why",
+  "heading": "Urban Sketch",
   "paragraphs": [
-   "Urban Sketch Infra is a leading interior design company in Hyderabad, equipped with a team of top-tier interior designers. Our specialization lies in delivering high-quality interior design services to diverse sectors such as corporates, hotels, hospitals, and educational institutions. We offer a range of modular interiors and smart office solutions at competitive prices, all while ensuring uncompromised quality. Over the years, we've successfully completed numerous projects demonstrating our dedication to excellence."
+   "Urban Sketch Infra is a leading interior design company in Hyderabad, equipped with a team of top-tier interior designers. Our specialization lies in delivering high-quality interior design services to diverse sectors such as corporates, hotels, hospitals, and educational institutions. We offer a range of modular interiors and smart office solutions at competitive prices, all while ensuring uncompromised quality. Over the years, we've successfully completed numerous projects demonstrating our dedication to excellence.",
+   "Our Interior design services encompass a wide range of professional skills and tasks aimed at enhancing the aesthetic appeal, functionality, and comfort of interior spaces. Services typically involve :",
+   "Coordination and Project Management : Overseeing the implementation of the design plan. Styling and Accessorizing : Arranging decorative accessories, artwork, and soft furnishings to enhance the visual appeal of the space.",
+   "At Urban Sketch Infra, our products are crafted by qualified interior designers and expert engineers using state-of-the-art German machines at our factory the Reddot interio, located at Patancheru ensuring top-notch quality. We prioritize quality by employing high-performance materials and offering flexibility to our clients. With our dedicated team of top interior designers and efficient client services, we aim to exceed expectations and create breathtaking spaces.",
+   "At URBAN SKETCH INFRA, we offer comprehensive ARCHITECURAL PMC solutions tailored to the needs of your project. Our experienced architects and engineers will work closely with you to design and deliver custom architectural solutions that meet your exact specifications. We specialize in all aspects of the design process, from concept development to construction management and more. Our team is committed to delivering the highest quality results for your project.",
+   "Reddot Interio.",
+   "Reddot Interio, a division of Urban Sketch Infra, specializes in the production of high-quality interior furniture. Situated at Patancheru, our state-of-the-art factory is equipped with advanced machinery from Germany, enabling us to craft exceptional furniture pieces that combine durability with exquisite finishes. Our commitment to superior craftsmanship ensures that every product not only meets but exceeds industry standards, providing long lasting value and aesthetic appeal for a lifetime.",
+   "At Reddot Interio, we pride ourselves on transforming spaces with our meticulously designed and expertly manufactured furniture solutions."
   ],
-  "image": "m006",
+  "image": "m047",
   "link": "Read more"
  },
  "services": {
-  "heading": "Residential Interiors",
+  "heading": "Interior Design Services.",
   "items": [
    {
     "title": "Residential Interiors",
     "text": "Urban Sketch Infra is renowned as the Best Residential Interior Designers & Manufacturers in Hyderabad, delivering exceptional residential interior designing services. In the 21st century, lifestyles are evolving globally, and Urban Sketch adapts to these dynamics by crafting homes that resonate with contemporary living. Each design carefully incorporates essential components while considering the residents culture and lifestyle.",
-    "image": "m047"
+    "image": "m048"
    },
    {
-    "title": "Commercial Interior Designing and Manufacturing.",
+    "title": "Commercial Interiors",
     "text": "Urban Sketch Infra offers comprehensive Turnkey Solutions for Commercial Interior Designing Service. Covering a wide spectrum including Salon & Spa, Retail, Departmental Stores, Front Offices, Showrooms, Restaurants, Malls, and more by collaborating with leading developers, architects, and contractors, we provide comprehensive services from design and manufacture to installation.",
     "image": "m049"
    },
@@ -66,81 +72,145 @@
    },
    {
     "title": "Urban Sketch Architecural Pmc Solutions",
-    "text": "Our team includes highly skilled carpenters from Rajasthan, who have been with us for an impressive 20 years. Their expertise speaks for itself, consistently delivering exceptional craftsmanship completing the project at right time."
+    "text": "INTERIORS",
+    "image": "m011"
    }
   ]
  },
  "highlights": {
-  "heading": "Why",
+  "heading": "Clients",
   "items": [
    {
-    "title": "Interior Expertise",
-    "text": "Interior Expertise"
+    "title": "Urban Sketch believes that high-quality interior design services should be accessible to everyone, irrespective of their budget. Our mission is to deliver world-class and authentic interior design solutions tailored to our clients’ specific budget and time frame. Representing some of India’s finest interior designers, decorators, and stylists, sourced from Hyderabad's top interior design studios and emerging talent, we are committed to excellence.",
+    "text": "Urban Sketch believes that high-quality interior design services should be accessible to everyone, irrespective of their budget. Our mission is to deliver world-class and authentic interior design solutions tailored to our clients’ specific budget and time frame. Representing some of India’s finest interior designers, decorators, and stylists, sourced from Hyderabad's top interior design studios and emerging talent, we are committed to excellence."
    },
    {
-    "title": "Awards Winning",
-    "text": "Awards Winning"
-   },
-   {
-    "title": "Reasonable Price",
-    "text": "Reasonable Price"
-   },
-   {
-    "title": "Free Consultation",
-    "text": "Free Consultation"
-   },
-   {
-    "title": "24 / 7 Support",
-    "text": "24 / 7 Support"
-   },
-   {
-    "title": "Guaranteed Works",
-    "text": "Guaranteed Works"
+    "title": "From conceptualization to documentation, project management, delivery, and installation, we manage the entire interior design process. Our expertise spans across residential, commercial, retail, office, hospitality, and multi-residential design projects, ensuring an exceptional end-to-end experience for our clients.",
+    "text": "From conceptualization to documentation, project management, delivery, and installation, we manage the entire interior design process. Our expertise spans across residential, commercial, retail, office, hospitality, and multi-residential design projects, ensuring an exceptional end-to-end experience for our clients."
    }
   ]
  },
  "featured": {
   "heading": "Our Previous Projects",
   "images": [
-   "m012",
-   "m013",
-   "m014",
-   "m015",
-   "m016",
-   "m228"
+   "m052",
+   "m105",
+   "m006",
+   "m010",
+   "m051",
+   "m257",
+   "m103",
+   "m001"
   ]
  },
  "stats": {
   "items": [
    {
     "value": "1500",
-    "label": "We have a 1500-square-foot factory equipped with state-ofthe-art German machines. Our well-trained machine operators have the required knowledge to perform the process perfectly. Additionally, we have experienced engineers to oversee the technical needs"
+    "label": "Factory size (sq ft)"
    },
    {
     "value": "20",
-    "label": "The execution of all the well designed and manufactured products are equally well handled by carpenters who are with us for over 20 years to covert the designed elements into beautiful modular furniture."
+    "label": "Years of carpentry expertise"
    },
    {
     "value": "10,00,000",
-    "label": "HOW URBAN SKETCH INFRA CAN HELP YOU"
+    "label": "Sq ft constructed"
    }
   ]
  },
  "aboutPage": {
-  "heading": "Why",
+  "heading": "Urban Sketch",
   "intro": [
-   "Urban Sketch Infra is a leading interior design company in Hyderabad, equipped with a team of top-tier interior designers. Our specialization lies in delivering high-quality interior design services to diverse sectors such as corporates, hotels, hospitals, and educational institutions. We offer a range of modular interiors and smart office solutions at competitive prices, all while ensuring uncompromised quality. Over the years, we've successfully completed numerous projects demonstrating our dedication to excellence.",
-   "At Urban Sketch Infra, our products are crafted by qualified interior designers and expert engineers using state-of-the-art German machines at our factory the Reddot interio, located at Patancheru ensuring top-notch quality. We prioritize quality by employing high-performance materials and offering flexibility to our clients. With our dedicated team of top interior designers and efficient client services, we aim to exceed expectations and create breathtaking spaces.",
-   "Reddot Interio, a division of Urban Sketch Infra, specializes in the production of high-quality interior furniture. Situated at Patancheru, our state-of-the-art factory is equipped with advanced machinery from Germany, enabling us to craft exceptional furniture pieces that combine durability with exquisite finishes. Our commitment to superior craftsmanship ensures that every product not only meets but exceeds industry standards, providing long lasting value and aesthetic appeal for a lifetime.",
-   "At Reddot Interio, we pride ourselves on transforming spaces with our meticulously designed and expertly manufactured furniture solutions."
+   "Urban Sketch Infra is a leading interior design company in Hyderabad, equipped with a team of top-tier interior designers. Our specialization lies in delivering high-quality interior design services to diverse sectors such as corporates, hotels, hospitals, and educational institutions. We offer a range of modular interiors and smart office solutions at competitive prices, all while ensuring uncompromised quality. Over the years, we've successfully completed numerous projects demonstrating our dedication to excellence."
   ],
-  "sections": [],
+  "sections": [
+   {
+    "heading": "Our Process",
+    "paragraphs": [
+     "Our designs are very much keen towards customer’s interest. We have designers who are in the field of designing for three decades. Our experience makes us more versatile and keeps our clients excited.",
+     "We have a 1500-square-foot factory equipped with state-ofthe-art German machines. Our well-trained machine operators have the required knowledge to perform the process perfectly. Additionally, we have experienced engineers to oversee the technical needs",
+     "The execution of all the well designed and manufactured products are equally well handled by carpenters who are with us for over 20 years to covert the designed elements into beautiful modular furniture."
+    ]
+   },
+   {
+    "heading": "Reddot Interio.",
+    "paragraphs": [
+     "Reddot Interio, a division of Urban Sketch Infra, specializes in the production of high-quality interior furniture. Situated at Patancheru, our state-of-the-art factory is equipped with advanced machinery from Germany, enabling us to craft exceptional furniture pieces that combine durability with exquisite finishes. Our commitment to superior craftsmanship ensures that every product not only meets but exceeds industry standards, providing long lasting value and aesthetic appeal for a lifetime.",
+     "At Reddot Interio, we pride ourselves on transforming spaces with our meticulously designed and expertly manufactured furniture solutions."
+    ]
+   },
+   {
+    "heading": "Urban Sketch Infra Architecural Pmc Solutions",
+    "paragraphs": [
+     "At URBAN SKETCH INFRA, we offer comprehensive ARCHITECURAL PMC solutions tailored to the needs of your project. Our experienced architects and engineers will work closely with you to design and deliver custom architectural solutions that meet your exact specifications. We specialize in all aspects of the design process, from concept development to construction management and more. Our team is committed to delivering the highest quality results for your project."
+    ]
+   }
+  ],
   "images": [
-   "m001",
    "m006",
-   "m011"
+   "m010",
+   "m011",
+   "m047"
   ]
  },
+ "servicePages": [
+  {
+   "slug": "residential-interiors",
+   "title": "Residential Interiors",
+   "paragraphs": [
+    "Urban Sketch Infra is renowned as the Best Residential Interior Designers & Manufacturers in Hyderabad, delivering exceptional residential interior designing services. In the 21st century, lifestyles are evolving globally, and Urban Sketch adapts to these dynamics by crafting homes that resonate with contemporary living. Each design carefully incorporates essential components while considering the residents culture and lifestyle.",
+    "We specialize in Modular Residential interior designing offering a comprehensive array of services tailored for villas, farmhouses, flats, and more. Our expertise covers modern designs for bedrooms, modern Wardrobes, TV units, living rooms, False ceilings, offices, kitchens, crockery units, wash area, wall designs and bar area. We ensure that every space reflects contemporary aesthetics and functionality to meet the diverse needs and preferences of our clients with a focus on quality while adhering to proposed timelines."
+   ],
+   "list": [],
+   "images": [
+    "m048"
+   ]
+  },
+  {
+   "slug": "commercial-interiors",
+   "title": "Commercial Interiors",
+   "paragraphs": [
+    "Urban Sketch Infra offers comprehensive Turnkey Solutions for Commercial Interior Designing Service. Covering a wide spectrum including Salon & Spa, Retail, Departmental Stores, Front Offices, Showrooms, Restaurants, Malls, and more by collaborating with leading developers, architects, and contractors, we provide comprehensive services from design and manufacture to installation.",
+    "Our Commercial Interior Design Services encompass Image development & design branding, Space Planning, Interior & Exterior Design, Finish Selection, Lighting Design, Graphic Design & Signage, and Furnishings. Each product is carefully inspected for quality assurance, ensuring our clients receive top-notch, defect-free solutions. We prioritize customer satisfaction throughout our process, including post-delivery maintenance and support."
+   ],
+   "list": [],
+   "images": [
+    "m049"
+   ]
+  },
+  {
+   "slug": "modular-interiors",
+   "title": "Modular Interiors",
+   "paragraphs": [
+    "Why Modular Interior ?",
+    "Modular interiors offer unmatched flexibility and efficiency, empowering you to shape your space according to your unique vision and lifestyle. At Urban Sketch infra, we take a personalized approach to every project, ensuring that every detail reflects your individuality.",
+    "From design to installation, we handle every aspect of the process with precision and professionalism.",
+    "Our team boasts seasoned professionals in Modular interior designing who infuse each project with creativity and expertise, ensuring exceptional quality built to withstand the test of time. Every project benefits from our commitment to incorporating the latest ideas and technologies, keeping your space fresh and modern prioritizing Customer Satisfaction above all, striving to exceed your expectations at every step of the process."
+   ],
+   "list": [],
+   "images": [
+    "m050",
+    "m051"
+   ]
+  },
+  {
+   "slug": "urban-sketch-architecural-pmc-solutions",
+   "title": "Urban Sketch Architecural Pmc Solutions",
+   "paragraphs": [
+    "INTERIORS",
+    "Our team includes highly skilled carpenters from Rajasthan, who have been with us for an impressive 20 years. Their expertise speaks for itself, consistently delivering exceptional craftsmanship completing the project at right time.",
+    "CONSTRUCTION",
+    "Our team boasts experience in constructing over 10,00,000 square feet of intricate false ceiling structures, demonstrating our capability in handling complex design projects.",
+    "FALSE CIELING",
+    "Our team is capable of handling miscellaneous works related to interiors including Painting, tiling, Stone works, Electrical works, Plumbing works and other related works with utmost care."
+   ],
+   "list": [],
+   "images": [
+    "m011"
+   ]
+  }
+ ],
  "process": {
   "heading": "Our Process",
   "intro": "",
@@ -171,24 +241,30 @@
    "AXIS INDIRA RESIDENCY"
   ],
   "logos": [
-   "m055",
-   "m056",
-   "m057",
-   "m058",
-   "m059",
-   "m060",
-   "m061",
+   "m025",
+   "m027",
+   "m028",
+   "m029",
+   "m033",
    "m035",
-   "m062",
+   "m036",
+   "m037",
+   "m038",
+   "m039",
+   "m040",
+   "m041",
+   "m042",
+   "m055",
+   "m057",
+   "m059",
+   "m061",
    "m063",
    "m064",
-   "m065",
    "m066",
    "m067",
    "m068",
    "m069",
-   "m070",
-   "m071"
+   "m070"
   ]
  },
  "gallery": {
@@ -204,26 +280,64 @@
     "images": [
      "m046"
     ]
+   },
+   {
+    "title": "Our Previous Projects",
+    "images": [
+     "m012",
+     "m013",
+     "m014",
+     "m015",
+     "m016",
+     "m017",
+     "m018",
+     "m019",
+     "m020",
+     "m021",
+     "m022",
+     "m023"
+    ]
+   }
+  ]
+ },
+ "blog": {
+  "intro": [],
+  "posts": [
+   {
+    "image": "m076",
+    "title": "Interior work at Journalist colony Gachibowli.",
+    "text": "Interior work at Journalist colony Gachibowli."
+   },
+   {
+    "image": "m087",
+    "title": "Elevate your home with the perfect blend of style and functionality. Here’s why Urban Sketch Infras Modular Wardrobes are the ideal choice:",
+    "text": "Elevate your home with the perfect blend of style and functionality. Here’s why Urban Sketch Infras Modular Wardrobes are the ideal choice:"
+   },
+   {
+    "image": "m098",
+    "title": "Discover the exceptional craftsmanship in Vision Urjith, Tellapur by Urban Sketch Infra! featuring stunning modular interiors, custom modular wardrobes that combine style with functionality.",
+    "text": "Discover the exceptional craftsmanship in Vision Urjith, Tellapur by Urban Sketch Infra! featuring stunning modular interiors, custom modular wardrobes that combine style with functionality."
    }
   ]
  },
  "contact": {
   "heading": "Contact us",
-  "intro": ""
+  "intro": "HIG- B 128, near DLF, APHB Colony, Andhra Pradesh, Housing"
  },
  "labels": {
-  "about": "About",
+  "about": "About Us",
   "services": "Services",
-  "process": "Process",
+  "process": "Our Process",
   "gallery": "Portfolio",
   "clients": "Clients",
-  "contact": "Contact"
+  "news": "Blog",
+  "contact": "Contact Us"
  },
  "footer": {
   "about": "Urban Sketch Infra is a leading interior design company in Hyderabad, equipped with a team of top-tier interior designers. Our specialization lies in delivering high-quality interior design services to diverse sectors such as corporates, hotels, hospitals, and educational institutions. We offer a range of modular interiors and smart office solutions at competitive prices, all while ensuring uncompromised quality. Over the years, we've successfully completed numerous projects demonstrating our dedication to excellence.",
   "services": [
    "Residential Interiors",
-   "Commercial Interior Designing and Manufacturing.",
+   "Commercial Interiors",
    "Modular Interiors",
    "Urban Sketch Architecural Pmc Solutions"
   ]
@@ -244,60 +358,193 @@
    "alt": "Interior by Urban Sketch Infra, photo 2"
   },
   {
+   "id": "m010",
+   "src": "/media/m010.webp",
+   "w": 1440,
+   "h": 900,
+   "alt": "Interior by Urban Sketch Infra, photo 3"
+  },
+  {
    "id": "m011",
    "src": "/media/m011.webp",
    "w": 519,
    "h": 293,
-   "alt": "Interior by Urban Sketch Infra, photo 3"
+   "alt": "Urban Sketch Architecural Pmc Solutions by Urban Sketch Infra, photo 1"
   },
   {
    "id": "m012",
    "src": "/media/m012.webp",
    "w": 237,
    "h": 154,
-   "alt": "Interior by Urban Sketch Infra, photo 4"
+   "alt": "Our Previous Projects by Urban Sketch Infra, photo 1"
   },
   {
    "id": "m013",
    "src": "/media/m013.webp",
    "w": 237,
    "h": 154,
-   "alt": "Interior by Urban Sketch Infra, photo 5"
+   "alt": "Our Previous Projects by Urban Sketch Infra, photo 2"
   },
   {
    "id": "m014",
    "src": "/media/m014.webp",
    "w": 237,
    "h": 154,
-   "alt": "Interior by Urban Sketch Infra, photo 6"
+   "alt": "Our Previous Projects by Urban Sketch Infra, photo 3"
   },
   {
    "id": "m015",
    "src": "/media/m015.webp",
    "w": 237,
    "h": 154,
-   "alt": "Interior by Urban Sketch Infra, photo 7"
+   "alt": "Our Previous Projects by Urban Sketch Infra, photo 4"
   },
   {
    "id": "m016",
    "src": "/media/m016.webp",
    "w": 237,
    "h": 154,
-   "alt": "Interior by Urban Sketch Infra, photo 8"
+   "alt": "Our Previous Projects by Urban Sketch Infra, photo 5"
   },
   {
    "id": "m017",
    "src": "/media/m017.webp",
    "w": 237,
    "h": 154,
-   "alt": "Interior by Urban Sketch Infra, photo 9"
+   "alt": "Our Previous Projects by Urban Sketch Infra, photo 6"
+  },
+  {
+   "id": "m018",
+   "src": "/media/m018.webp",
+   "w": 237,
+   "h": 154,
+   "alt": "Our Previous Projects by Urban Sketch Infra, photo 7"
+  },
+  {
+   "id": "m019",
+   "src": "/media/m019.webp",
+   "w": 237,
+   "h": 154,
+   "alt": "Our Previous Projects by Urban Sketch Infra, photo 8"
+  },
+  {
+   "id": "m020",
+   "src": "/media/m020.webp",
+   "w": 237,
+   "h": 154,
+   "alt": "Our Previous Projects by Urban Sketch Infra, photo 9"
+  },
+  {
+   "id": "m021",
+   "src": "/media/m021.webp",
+   "w": 237,
+   "h": 154,
+   "alt": "Our Previous Projects by Urban Sketch Infra, photo 10"
+  },
+  {
+   "id": "m022",
+   "src": "/media/m022.webp",
+   "w": 237,
+   "h": 154,
+   "alt": "Our Previous Projects by Urban Sketch Infra, photo 11"
+  },
+  {
+   "id": "m023",
+   "src": "/media/m023.webp",
+   "w": 237,
+   "h": 154,
+   "alt": "Our Previous Projects by Urban Sketch Infra, photo 12"
+  },
+  {
+   "id": "m025",
+   "src": "/media/m025.webp",
+   "w": 452,
+   "h": 174,
+   "alt": "Client logo 1"
+  },
+  {
+   "id": "m027",
+   "src": "/media/m027.webp",
+   "w": 274,
+   "h": 194,
+   "alt": "Client logo 2"
+  },
+  {
+   "id": "m028",
+   "src": "/media/m028.webp",
+   "w": 416,
+   "h": 160,
+   "alt": "Client logo 3"
+  },
+  {
+   "id": "m029",
+   "src": "/media/m029.webp",
+   "w": 216,
+   "h": 216,
+   "alt": "Client logo 4"
+  },
+  {
+   "id": "m033",
+   "src": "/media/m033.webp",
+   "w": 227,
+   "h": 139,
+   "alt": "Client logo 5"
   },
   {
    "id": "m035",
    "src": "/media/m035.webp",
    "w": 340,
    "h": 188,
+   "alt": "Client logo 6"
+  },
+  {
+   "id": "m036",
+   "src": "/media/m036.webp",
+   "w": 202,
+   "h": 244,
+   "alt": "Client logo 7"
+  },
+  {
+   "id": "m037",
+   "src": "/media/m037.webp",
+   "w": 214,
+   "h": 169,
    "alt": "Client logo 8"
+  },
+  {
+   "id": "m038",
+   "src": "/media/m038.webp",
+   "w": 274,
+   "h": 184,
+   "alt": "Client logo 9"
+  },
+  {
+   "id": "m039",
+   "src": "/media/m039.webp",
+   "w": 248,
+   "h": 194,
+   "alt": "Client logo 10"
+  },
+  {
+   "id": "m040",
+   "src": "/media/m040.webp",
+   "w": 328,
+   "h": 174,
+   "alt": "Client logo 11"
+  },
+  {
+   "id": "m041",
+   "src": "/media/m041.webp",
+   "w": 264,
+   "h": 160,
+   "alt": "Client logo 12"
+  },
+  {
+   "id": "m042",
+   "src": "/media/m042.webp",
+   "w": 340,
+   "h": 174,
+   "alt": "Client logo 13"
   },
   {
    "id": "m045",
@@ -318,175 +565,175 @@
    "src": "/media/m047.webp",
    "w": 1440,
    "h": 2001,
-   "alt": "Interior by Urban Sketch Infra, photo 13"
+   "alt": "Interior by Urban Sketch Infra, photo 32"
   },
   {
    "id": "m048",
    "src": "/media/m048.webp",
    "w": 576,
    "h": 478,
-   "alt": "Best Interiors Designers & Modular Wardrobe Manufacturers in Hyderabad. by Urban Sketch Infra, photo 1"
+   "alt": "Residential Interiors by Urban Sketch Infra, photo 1"
   },
   {
    "id": "m049",
    "src": "/media/m049.webp",
    "w": 434,
    "h": 478,
-   "alt": "Interior by Urban Sketch Infra, photo 15"
+   "alt": "Commercial Interiors by Urban Sketch Infra, photo 1"
   },
   {
    "id": "m050",
    "src": "/media/m050.webp",
    "w": 474,
    "h": 478,
-   "alt": "Interior by Urban Sketch Infra, photo 16"
+   "alt": "Modular Interiors by Urban Sketch Infra, photo 1"
   },
   {
    "id": "m051",
    "src": "/media/m051.webp",
    "w": 1440,
    "h": 900,
-   "alt": "Best Interior Designers and Manufactures of Modular Furniture In Hyderabad. by Urban Sketch Infra, photo 1"
+   "alt": "Modular Interiors by Urban Sketch Infra, photo 2"
   },
   {
    "id": "m052",
    "src": "/media/m052.webp",
    "w": 1440,
    "h": 1184,
-   "alt": "Clients by Urban Sketch Infra, photo 1"
+   "alt": "Interior by Urban Sketch Infra, photo 37"
   },
   {
    "id": "m053",
    "src": "/media/m053.webp",
    "w": 322,
    "h": 352,
-   "alt": "Clients by Urban Sketch Infra, photo 2"
+   "alt": "Clients by Urban Sketch Infra, photo 1"
   },
   {
    "id": "m054",
    "src": "/media/m054.webp",
    "w": 320,
    "h": 352,
-   "alt": "Clients by Urban Sketch Infra, photo 3"
+   "alt": "Clients by Urban Sketch Infra, photo 2"
   },
   {
    "id": "m055",
    "src": "/media/m055.webp",
    "w": 280,
    "h": 280,
-   "alt": "Client logo 1"
+   "alt": "Client logo 14"
   },
   {
    "id": "m056",
    "src": "/media/m056.webp",
    "w": 272,
    "h": 238,
-   "alt": "Client logo 2"
+   "alt": "Clients by Urban Sketch Infra, photo 3"
   },
   {
    "id": "m057",
    "src": "/media/m057.webp",
    "w": 214,
    "h": 173,
-   "alt": "Client logo 3"
+   "alt": "Client logo 15"
   },
   {
    "id": "m058",
    "src": "/media/m058.webp",
    "w": 278,
    "h": 160,
-   "alt": "Client logo 4"
+   "alt": "Clients by Urban Sketch Infra, photo 4"
   },
   {
    "id": "m059",
    "src": "/media/m059.webp",
    "w": 324,
    "h": 324,
-   "alt": "Client logo 5"
+   "alt": "Client logo 16"
   },
   {
    "id": "m060",
    "src": "/media/m060.webp",
    "w": 334,
    "h": 258,
-   "alt": "Client logo 6"
+   "alt": "Clients by Urban Sketch Infra, photo 5"
   },
   {
    "id": "m061",
    "src": "/media/m061.webp",
    "w": 340,
    "h": 263,
-   "alt": "Client logo 7"
+   "alt": "Client logo 17"
   },
   {
    "id": "m062",
    "src": "/media/m062.webp",
    "w": 222,
    "h": 220,
-   "alt": "Client logo 9"
+   "alt": "Clients by Urban Sketch Infra, photo 6"
   },
   {
    "id": "m063",
    "src": "/media/m063.webp",
    "w": 298,
    "h": 202,
-   "alt": "Client logo 10"
+   "alt": "Client logo 18"
   },
   {
    "id": "m064",
    "src": "/media/m064.webp",
    "w": 210,
    "h": 168,
-   "alt": "Client logo 11"
+   "alt": "Client logo 19"
   },
   {
    "id": "m065",
    "src": "/media/m065.webp",
    "w": 520,
    "h": 162,
-   "alt": "Client logo 12"
+   "alt": "Clients by Urban Sketch Infra, photo 7"
   },
   {
    "id": "m066",
    "src": "/media/m066.webp",
    "w": 336,
    "h": 202,
-   "alt": "Client logo 13"
+   "alt": "Client logo 20"
   },
   {
    "id": "m067",
    "src": "/media/m067.webp",
    "w": 248,
    "h": 248,
-   "alt": "Client logo 14"
+   "alt": "Client logo 21"
   },
   {
    "id": "m068",
    "src": "/media/m068.webp",
    "w": 470,
    "h": 238,
-   "alt": "Client logo 15"
+   "alt": "Client logo 22"
   },
   {
    "id": "m069",
    "src": "/media/m069.webp",
    "w": 210,
    "h": 210,
-   "alt": "Client logo 16"
+   "alt": "Client logo 23"
   },
   {
    "id": "m070",
    "src": "/media/m070.webp",
    "w": 410,
    "h": 290,
-   "alt": "Client logo 17"
+   "alt": "Client logo 24"
   },
   {
    "id": "m071",
    "src": "/media/m071.webp",
    "w": 344,
    "h": 162,
-   "alt": "Client logo 18"
+   "alt": "Clients by Urban Sketch Infra, photo 8"
   },
   {
    "id": "m072",
@@ -829,63 +1076,63 @@
    "src": "/media/m120.webp",
    "w": 403,
    "h": 538,
-   "alt": "Partition unit by Urban Sketch Infra, photo 1"
+   "alt": "Portfolio by Urban Sketch Infra, photo 1"
   },
   {
    "id": "m121",
    "src": "/media/m121.webp",
    "w": 956,
    "h": 538,
-   "alt": "Partition unit by Urban Sketch Infra, photo 2"
+   "alt": "Portfolio by Urban Sketch Infra, photo 2"
   },
   {
    "id": "m122",
    "src": "/media/m122.webp",
    "w": 538,
    "h": 538,
-   "alt": "Partition unit by Urban Sketch Infra, photo 3"
+   "alt": "Portfolio by Urban Sketch Infra, photo 3"
   },
   {
    "id": "m123",
    "src": "/media/m123.webp",
    "w": 242,
    "h": 538,
-   "alt": "Partition unit by Urban Sketch Infra, photo 4"
+   "alt": "Portfolio by Urban Sketch Infra, photo 4"
   },
   {
    "id": "m124",
    "src": "/media/m124.webp",
    "w": 242,
    "h": 538,
-   "alt": "Partition unit by Urban Sketch Infra, photo 5"
+   "alt": "Portfolio by Urban Sketch Infra, photo 5"
   },
   {
    "id": "m125",
    "src": "/media/m125.webp",
    "w": 717,
    "h": 538,
-   "alt": "Partition unit by Urban Sketch Infra, photo 6"
+   "alt": "Portfolio by Urban Sketch Infra, photo 6"
   },
   {
    "id": "m126",
    "src": "/media/m126.webp",
    "w": 403,
    "h": 538,
-   "alt": "Partition unit by Urban Sketch Infra, photo 7"
+   "alt": "Portfolio by Urban Sketch Infra, photo 7"
   },
   {
    "id": "m127",
    "src": "/media/m127.webp",
    "w": 403,
    "h": 538,
-   "alt": "Partition unit by Urban Sketch Infra, photo 8"
+   "alt": "Portfolio by Urban Sketch Infra, photo 8"
   },
   {
    "id": "m128",
    "src": "/media/m128.webp",
    "w": 403,
    "h": 538,
-   "alt": "Partition unit by Urban Sketch Infra, photo 9"
+   "alt": "Portfolio by Urban Sketch Infra, photo 9"
   },
   {
    "id": "m129",
@@ -990,112 +1237,112 @@
    "src": "/media/m143.webp",
    "w": 399,
    "h": 533,
-   "alt": "living room interior design, T.V units by Urban Sketch Infra, photo 1"
+   "alt": "Portfolio by Urban Sketch Infra, photo 1"
   },
   {
    "id": "m144",
    "src": "/media/m144.webp",
    "w": 399,
    "h": 533,
-   "alt": "living room interior design, T.V units by Urban Sketch Infra, photo 2"
+   "alt": "Portfolio by Urban Sketch Infra, photo 2"
   },
   {
    "id": "m145",
    "src": "/media/m145.webp",
    "w": 399,
    "h": 533,
-   "alt": "living room interior design, T.V units by Urban Sketch Infra, photo 4"
+   "alt": "Portfolio by Urban Sketch Infra, photo 3"
   },
   {
    "id": "m146",
    "src": "/media/m146.webp",
    "w": 399,
    "h": 533,
-   "alt": "living room interior design, T.V units by Urban Sketch Infra, photo 5"
+   "alt": "Portfolio by Urban Sketch Infra, photo 4"
   },
   {
    "id": "m147",
    "src": "/media/m147.webp",
    "w": 973,
    "h": 494,
-   "alt": "living room interior design, T.V units by Urban Sketch Infra, photo 6"
+   "alt": "Portfolio by Urban Sketch Infra, photo 5"
   },
   {
    "id": "m148",
    "src": "/media/m148.webp",
    "w": 399,
    "h": 533,
-   "alt": "living room interior design, T.V units by Urban Sketch Infra, photo 7"
+   "alt": "Portfolio by Urban Sketch Infra, photo 6"
   },
   {
    "id": "m149",
    "src": "/media/m149.webp",
    "w": 469,
    "h": 533,
-   "alt": "living room interior design, T.V units by Urban Sketch Infra, photo 8"
+   "alt": "Portfolio by Urban Sketch Infra, photo 7"
   },
   {
    "id": "m150",
    "src": "/media/m150.webp",
    "w": 710,
    "h": 533,
-   "alt": "living room interior design, T.V units by Urban Sketch Infra, photo 9"
+   "alt": "Portfolio by Urban Sketch Infra, photo 8"
   },
   {
    "id": "m151",
    "src": "/media/m151.webp",
    "w": 299,
    "h": 533,
-   "alt": "living room interior design, T.V units by Urban Sketch Infra, photo 10"
+   "alt": "Portfolio by Urban Sketch Infra, photo 9"
   },
   {
    "id": "m152",
    "src": "/media/m152.webp",
    "w": 246,
    "h": 533,
-   "alt": "living room interior design, T.V units by Urban Sketch Infra, photo 11"
+   "alt": "Portfolio by Urban Sketch Infra, photo 10"
   },
   {
    "id": "m153",
    "src": "/media/m153.webp",
    "w": 947,
    "h": 533,
-   "alt": "living room interior design, T.V units by Urban Sketch Infra, photo 12"
+   "alt": "Portfolio by Urban Sketch Infra, photo 11"
   },
   {
    "id": "m154",
    "src": "/media/m154.webp",
    "w": 710,
    "h": 533,
-   "alt": "living room interior design, T.V units by Urban Sketch Infra, photo 13"
+   "alt": "Portfolio by Urban Sketch Infra, photo 12"
   },
   {
    "id": "m155",
    "src": "/media/m155.webp",
    "w": 710,
    "h": 533,
-   "alt": "living room interior design, T.V units by Urban Sketch Infra, photo 14"
+   "alt": "Portfolio by Urban Sketch Infra, photo 13"
   },
   {
    "id": "m156",
    "src": "/media/m156.webp",
    "w": 973,
    "h": 448,
-   "alt": "living room interior design, T.V units by Urban Sketch Infra, photo 15"
+   "alt": "Portfolio by Urban Sketch Infra, photo 14"
   },
   {
    "id": "m157",
    "src": "/media/m157.webp",
    "w": 399,
    "h": 297,
-   "alt": "living room interior design, T.V units by Urban Sketch Infra, photo 16"
+   "alt": "Portfolio by Urban Sketch Infra, photo 15"
   },
   {
    "id": "m158",
    "src": "/media/m158.webp",
    "w": 399,
    "h": 533,
-   "alt": "living room interior design, T.V units by Urban Sketch Infra, photo 17"
+   "alt": "Portfolio by Urban Sketch Infra, photo 16"
   },
   {
    "id": "m159",
@@ -1158,238 +1405,238 @@
    "src": "/media/m167.webp",
    "w": 408,
    "h": 544,
-   "alt": "bedroom interior design, Wardrobe interior by Urban Sketch Infra, photo 5"
+   "alt": "Portfolio by Urban Sketch Infra, photo 1"
   },
   {
    "id": "m168",
    "src": "/media/m168.webp",
    "w": 306,
    "h": 544,
-   "alt": "bedroom interior design, Wardrobe interior by Urban Sketch Infra, photo 7"
+   "alt": "Portfolio by Urban Sketch Infra, photo 2"
   },
   {
    "id": "m169",
    "src": "/media/m169.webp",
    "w": 725,
    "h": 544,
-   "alt": "bedroom interior design, Wardrobe interior by Urban Sketch Infra, photo 11"
+   "alt": "Portfolio by Urban Sketch Infra, photo 3"
   },
   {
    "id": "m170",
    "src": "/media/m170.webp",
    "w": 408,
    "h": 544,
-   "alt": "bedroom interior design, Wardrobe interior by Urban Sketch Infra, photo 15"
+   "alt": "Portfolio by Urban Sketch Infra, photo 4"
   },
   {
    "id": "m171",
    "src": "/media/m171.webp",
    "w": 725,
    "h": 544,
-   "alt": "bedroom interior design, Wardrobe interior by Urban Sketch Infra, photo 16"
+   "alt": "Portfolio by Urban Sketch Infra, photo 5"
   },
   {
    "id": "m172",
    "src": "/media/m172.webp",
    "w": 408,
    "h": 544,
-   "alt": "bedroom interior design, Wardrobe interior by Urban Sketch Infra, photo 17"
+   "alt": "Portfolio by Urban Sketch Infra, photo 6"
   },
   {
    "id": "m173",
    "src": "/media/m173.webp",
    "w": 408,
    "h": 544,
-   "alt": "bedroom interior design, Wardrobe interior by Urban Sketch Infra, photo 18"
+   "alt": "Portfolio by Urban Sketch Infra, photo 7"
   },
   {
    "id": "m174",
    "src": "/media/m174.webp",
    "w": 725,
    "h": 544,
-   "alt": "bedroom interior design, Wardrobe interior by Urban Sketch Infra, photo 19"
+   "alt": "Portfolio by Urban Sketch Infra, photo 8"
   },
   {
    "id": "m175",
    "src": "/media/m175.webp",
    "w": 408,
    "h": 544,
-   "alt": "bedroom interior design, Wardrobe interior by Urban Sketch Infra, photo 20"
+   "alt": "Portfolio by Urban Sketch Infra, photo 9"
   },
   {
    "id": "m176",
    "src": "/media/m176.webp",
    "w": 408,
    "h": 544,
-   "alt": "bedroom interior design, Wardrobe interior by Urban Sketch Infra, photo 21"
+   "alt": "Portfolio by Urban Sketch Infra, photo 10"
   },
   {
    "id": "m177",
    "src": "/media/m177.webp",
    "w": 408,
    "h": 544,
-   "alt": "bedroom interior design, Wardrobe interior by Urban Sketch Infra, photo 22"
+   "alt": "Portfolio by Urban Sketch Infra, photo 11"
   },
   {
    "id": "m178",
    "src": "/media/m178.webp",
    "w": 408,
    "h": 544,
-   "alt": "bedroom interior design, Wardrobe interior by Urban Sketch Infra, photo 23"
+   "alt": "Portfolio by Urban Sketch Infra, photo 12"
   },
   {
    "id": "m179",
    "src": "/media/m179.webp",
    "w": 408,
    "h": 544,
-   "alt": "bedroom interior design, Wardrobe interior by Urban Sketch Infra, photo 24"
+   "alt": "Portfolio by Urban Sketch Infra, photo 13"
   },
   {
    "id": "m180",
    "src": "/media/m180.webp",
    "w": 408,
    "h": 544,
-   "alt": "bedroom interior design, Wardrobe interior by Urban Sketch Infra, photo 25"
+   "alt": "Portfolio by Urban Sketch Infra, photo 14"
   },
   {
    "id": "m181",
    "src": "/media/m181.webp",
    "w": 403,
    "h": 538,
-   "alt": "Wall decor interior design by Urban Sketch Infra, photo 1"
+   "alt": "Portfolio by Urban Sketch Infra, photo 1"
   },
   {
    "id": "m182",
    "src": "/media/m182.webp",
    "w": 715,
    "h": 538,
-   "alt": "Wall decor interior design by Urban Sketch Infra, photo 2"
+   "alt": "Portfolio by Urban Sketch Infra, photo 2"
   },
   {
    "id": "m183",
    "src": "/media/m183.webp",
    "w": 715,
    "h": 538,
-   "alt": "Wall decor interior design by Urban Sketch Infra, photo 3"
+   "alt": "Portfolio by Urban Sketch Infra, photo 3"
   },
   {
    "id": "m184",
    "src": "/media/m184.webp",
    "w": 780,
    "h": 585,
-   "alt": "living room interior design, False ceiling by Urban Sketch Infra, photo 1"
+   "alt": "Portfolio by Urban Sketch Infra, photo 1"
   },
   {
    "id": "m185",
    "src": "/media/m185.webp",
    "w": 980,
    "h": 441,
-   "alt": "living room interior design, False ceiling by Urban Sketch Infra, photo 2"
+   "alt": "Portfolio by Urban Sketch Infra, photo 2"
   },
   {
    "id": "m186",
    "src": "/media/m186.webp",
    "w": 780,
    "h": 585,
-   "alt": "living room interior design, False ceiling by Urban Sketch Infra, photo 3"
+   "alt": "Portfolio by Urban Sketch Infra, photo 3"
   },
   {
    "id": "m187",
    "src": "/media/m187.webp",
    "w": 776,
    "h": 585,
-   "alt": "living room interior design, False ceiling by Urban Sketch Infra, photo 4"
+   "alt": "Portfolio by Urban Sketch Infra, photo 4"
   },
   {
    "id": "m188",
    "src": "/media/m188.webp",
    "w": 262,
    "h": 585,
-   "alt": "living room interior design, False ceiling by Urban Sketch Infra, photo 5"
+   "alt": "Portfolio by Urban Sketch Infra, photo 5"
   },
   {
    "id": "m189",
    "src": "/media/m189.webp",
    "w": 438,
    "h": 585,
-   "alt": "living room interior design, False ceiling by Urban Sketch Infra, photo 6"
+   "alt": "Portfolio by Urban Sketch Infra, photo 6"
   },
   {
    "id": "m190",
    "src": "/media/m190.webp",
    "w": 438,
    "h": 585,
-   "alt": "living room interior design, False ceiling by Urban Sketch Infra, photo 7"
+   "alt": "Portfolio by Urban Sketch Infra, photo 7"
   },
   {
    "id": "m191",
    "src": "/media/m191.webp",
    "w": 780,
    "h": 585,
-   "alt": "living room interior design, False ceiling by Urban Sketch Infra, photo 8"
+   "alt": "Portfolio by Urban Sketch Infra, photo 8"
   },
   {
    "id": "m192",
    "src": "/media/m192.webp",
    "w": 717,
    "h": 538,
-   "alt": "Crockery unit by Urban Sketch Infra, photo 3"
+   "alt": "Portfolio by Urban Sketch Infra, photo 1"
   },
   {
    "id": "m193",
    "src": "/media/m193.webp",
    "w": 956,
    "h": 538,
-   "alt": "Crockery unit by Urban Sketch Infra, photo 4"
+   "alt": "Portfolio by Urban Sketch Infra, photo 2"
   },
   {
    "id": "m194",
    "src": "/media/m194.webp",
    "w": 242,
    "h": 538,
-   "alt": "Crockery unit by Urban Sketch Infra, photo 5"
+   "alt": "Portfolio by Urban Sketch Infra, photo 3"
   },
   {
    "id": "m195",
    "src": "/media/m195.webp",
    "w": 403,
    "h": 538,
-   "alt": "Crockery unit by Urban Sketch Infra, photo 6"
+   "alt": "Portfolio by Urban Sketch Infra, photo 4"
   },
   {
    "id": "m196",
    "src": "/media/m196.webp",
    "w": 403,
    "h": 538,
-   "alt": "Crockery unit by Urban Sketch Infra, photo 7"
+   "alt": "Portfolio by Urban Sketch Infra, photo 5"
   },
   {
    "id": "m197",
    "src": "/media/m197.webp",
    "w": 404,
    "h": 538,
-   "alt": "Crockery unit by Urban Sketch Infra, photo 8"
+   "alt": "Portfolio by Urban Sketch Infra, photo 6"
   },
   {
    "id": "m198",
    "src": "/media/m198.webp",
    "w": 632,
    "h": 538,
-   "alt": "Crockery unit by Urban Sketch Infra, photo 9"
+   "alt": "Portfolio by Urban Sketch Infra, photo 7"
   },
   {
    "id": "m199",
    "src": "/media/m199.webp",
    "w": 403,
    "h": 538,
-   "alt": "Crockery unit by Urban Sketch Infra, photo 10"
+   "alt": "Portfolio by Urban Sketch Infra, photo 8"
   },
   {
    "id": "m200",
    "src": "/media/m200.webp",
    "w": 403,
    "h": 538,
-   "alt": "Crockery unit by Urban Sketch Infra, photo 11"
+   "alt": "Portfolio by Urban Sketch Infra, photo 9"
   },
   {
    "id": "m201",
@@ -1816,8 +2063,7 @@
    "path": "/services",
    "from": "/services",
    "label": "Services",
-   "kind": "services",
-   "more": "services-more"
+   "kind": "services"
   },
   {
    "path": "/clients",
@@ -1830,8 +2076,8 @@
    "path": "/blog",
    "from": "/blog",
    "label": "Blog",
-   "kind": "page",
-   "ref": "blog"
+   "kind": "blog",
+   "more": "blog-more"
   },
   {
    "path": "/contact-us",
@@ -1871,9 +2117,9 @@
   {
    "path": "/partition-unit",
    "from": "/partition-unit",
-   "label": "Partition unit",
-   "kind": "page",
-   "ref": "partition-unit"
+   "label": "Portfolio",
+   "kind": "gallery",
+   "more": "partition-unit-more"
   },
   {
    "path": "/copy-of-ravinder-reddy",
@@ -1885,9 +2131,9 @@
   {
    "path": "/t-v-unit",
    "from": "/t-v-unit",
-   "label": "living room interior design, T.V units",
-   "kind": "page",
-   "ref": "t-v-unit"
+   "label": "Portfolio",
+   "kind": "gallery",
+   "more": "t-v-unit-more"
   },
   {
    "path": "/copy-of-residentialsection",
@@ -1899,37 +2145,37 @@
   {
    "path": "/wardrobe",
    "from": "/wardrobe",
-   "label": "bedroom interior design, Wardrobe interior",
-   "kind": "page",
-   "ref": "wardrobe"
+   "label": "Portfolio",
+   "kind": "gallery",
+   "more": "wardrobe-more"
   },
   {
    "path": "/wall-decor",
    "from": "/wall-decor",
-   "label": "Wall decor interior design",
-   "kind": "page",
-   "ref": "wall-decor"
+   "label": "Portfolio",
+   "kind": "gallery",
+   "more": "wall-decor-more"
   },
   {
    "path": "/false-ceiling",
    "from": "/false-ceiling",
-   "label": "living room interior design, False ceiling",
-   "kind": "page",
-   "ref": "false-ceiling"
+   "label": "Portfolio",
+   "kind": "gallery",
+   "more": "false-ceiling-more"
   },
   {
    "path": "/crockery-unit",
    "from": "/crockery-unit",
-   "label": "Crockery unit",
-   "kind": "page",
-   "ref": "crockery-unit"
+   "label": "Portfolio",
+   "kind": "gallery",
+   "more": "crockery-unit-more"
   },
   {
    "path": "/commercial-interiors",
    "from": "/commercial-interiors",
-   "label": "Commercial interior design",
-   "kind": "page",
-   "ref": "commercial-interiors"
+   "label": "Portfolio",
+   "kind": "gallery",
+   "more": "commercial-interiors-more"
   },
   {
    "path": "/copy-of-ravinder-reddy-2",
@@ -2001,7 +2247,7 @@
    "path": null,
    "children": [
     {
-     "label": "Partition unit",
+     "label": "Portfolio",
      "path": "/partition-unit"
     },
     {
@@ -2009,32 +2255,8 @@
      "path": "/copy-of-ravinder-reddy"
     },
     {
-     "label": "living room interior design, T.V units",
-     "path": "/t-v-unit"
-    },
-    {
      "label": "interior designers near me",
      "path": "/copy-of-residentialsection"
-    },
-    {
-     "label": "bedroom interior design, Wardrobe interior",
-     "path": "/wardrobe"
-    },
-    {
-     "label": "Wall decor interior design",
-     "path": "/wall-decor"
-    },
-    {
-     "label": "living room interior design, False ceiling",
-     "path": "/false-ceiling"
-    },
-    {
-     "label": "Crockery unit",
-     "path": "/crockery-unit"
-    },
-    {
-     "label": "Commercial interior design",
-     "path": "/commercial-interiors"
     },
     {
      "label": "Vijay",
@@ -2071,61 +2293,30 @@
    "faq": []
   },
   {
-   "id": "services-more",
-   "title": "Services",
-   "intro": [],
-   "sections": [
-    {
-     "heading": "Best Interiors Designers & Modular Wardrobe Manufacturers in Hyderabad.",
-     "paragraphs": [
-      "We specialize in Modular Residential interior designing offering a comprehensive array of services tailored for villas, farmhouses, flats, and more. Our expertise covers modern designs for bedrooms, modern Wardrobes, TV units, living rooms, False ceilings, offices, kitchens, crockery units, wash area, wall designs and bar area. We ensure that every space reflects contemporary aesthetics and functionality to meet the diverse needs and preferences of our clients with a focus on quality while adhering to proposed timelines.",
-      "Our Commercial Interior Design Services encompass Image development & design branding, Space Planning, Interior & Exterior Design, Finish Selection, Lighting Design, Graphic Design & Signage, and Furnishings. Each product is carefully inspected for quality assurance, ensuring our clients receive top-notch, defect-free solutions. We prioritize customer satisfaction throughout our process, including post-delivery maintenance and support."
-     ],
-     "list": [],
-     "images": [
-      "m048"
-     ]
-    },
-    {
-     "heading": "Best Interior Designers and Manufactures of Modular Furniture In Hyderabad.",
-     "paragraphs": [
-      "Modular interiors offer unmatched flexibility and efficiency, empowering you to shape your space according to your unique vision and lifestyle. At Urban Sketch infra, we take a personalized approach to every project, ensuring that every detail reflects your individuality.",
-      "From design to installation, we handle every aspect of the process with precision and professionalism.",
-      "Our team boasts seasoned professionals in Modular interior designing who infuse each project with creativity and expertise, ensuring exceptional quality built to withstand the test of time. Every project benefits from our commitment to incorporating the latest ideas and technologies, keeping your space fresh and modern prioritizing Customer Satisfaction above all, striving to exceed your expectations at every step of the process.",
-      "Our team boasts experience in constructing over 10,00,000 square feet of intricate false ceiling structures, demonstrating our capability in handling complex design projects.",
-      "Our team is capable of handling miscellaneous works related to interiors including Painting, tiling, Stone works, Electrical works, Plumbing works and other related works with utmost care."
-     ],
-     "list": [],
-     "images": [
-      "m051"
-     ]
-    }
-   ],
-   "faq": []
-  },
-  {
    "id": "clients-more",
    "title": "Clients",
    "intro": [],
    "sections": [
     {
      "heading": "",
-     "paragraphs": [
-      "Urban Sketch believes that high-quality interior design services should be accessible to everyone, irrespective of their budget. Our mission is to deliver world-class and authentic interior design solutions tailored to our clients’ specific budget and time frame. Representing some of India’s finest interior designers, decorators, and stylists, sourced from Hyderabad's top interior design studios and emerging talent, we are committed to excellence.",
-      "From conceptualization to documentation, project management, delivery, and installation, we manage the entire interior design process. Our expertise spans across residential, commercial, retail, office, hospitality, and multi-residential design projects, ensuring an exceptional end-to-end experience for our clients."
-     ],
+     "paragraphs": [],
      "list": [],
      "images": [
-      "m052",
       "m053",
-      "m054"
+      "m054",
+      "m056",
+      "m058",
+      "m060",
+      "m062",
+      "m065",
+      "m071"
      ]
     }
    ],
    "faq": []
   },
   {
-   "id": "blog",
+   "id": "blog-more",
    "title": "Blog",
    "intro": [],
    "sections": [
@@ -2295,8 +2486,8 @@
    "image": "m001"
   },
   {
-   "id": "partition-unit",
-   "title": "Partition unit",
+   "id": "partition-unit-more",
+   "title": "Portfolio",
    "intro": [],
    "sections": [
     {
@@ -2316,8 +2507,7 @@
      ]
     }
    ],
-   "faq": [],
-   "image": "m001"
+   "faq": []
   },
   {
    "id": "copy-of-ravinder-reddy",
@@ -2350,8 +2540,8 @@
    "image": "m001"
   },
   {
-   "id": "t-v-unit",
-   "title": "living room interior design, T.V units",
+   "id": "t-v-unit-more",
+   "title": "Portfolio",
    "intro": [],
    "sections": [
     {
@@ -2361,7 +2551,6 @@
      "images": [
       "m143",
       "m144",
-      "m076",
       "m145",
       "m146",
       "m147",
@@ -2379,8 +2568,7 @@
      ]
     }
    ],
-   "faq": [],
-   "image": "m001"
+   "faq": []
   },
   {
    "id": "copy-of-residentialsection",
@@ -2407,8 +2595,8 @@
    "image": "m001"
   },
   {
-   "id": "wardrobe",
-   "title": "bedroom interior design, Wardrobe interior",
+   "id": "wardrobe-more",
+   "title": "Portfolio",
    "intro": [],
    "sections": [
     {
@@ -2416,20 +2604,9 @@
      "paragraphs": [],
      "list": [],
      "images": [
-      "m081",
-      "m083",
-      "m082",
-      "m119",
       "m167",
-      "m117",
       "m168",
-      "m106",
-      "m105",
-      "m107",
       "m169",
-      "m115",
-      "m113",
-      "m108",
       "m170",
       "m171",
       "m172",
@@ -2444,12 +2621,11 @@
      ]
     }
    ],
-   "faq": [],
-   "image": "m001"
+   "faq": []
   },
   {
-   "id": "wall-decor",
-   "title": "Wall decor interior design",
+   "id": "wall-decor-more",
+   "title": "Portfolio",
    "intro": [],
    "sections": [
     {
@@ -2463,12 +2639,11 @@
      ]
     }
    ],
-   "faq": [],
-   "image": "m001"
+   "faq": []
   },
   {
-   "id": "false-ceiling",
-   "title": "living room interior design, False ceiling",
+   "id": "false-ceiling-more",
+   "title": "Portfolio",
    "intro": [],
    "sections": [
     {
@@ -2490,8 +2665,8 @@
    "faq": []
   },
   {
-   "id": "crockery-unit",
-   "title": "Crockery unit",
+   "id": "crockery-unit-more",
+   "title": "Portfolio",
    "intro": [],
    "sections": [
     {
@@ -2499,8 +2674,6 @@
      "paragraphs": [],
      "list": [],
      "images": [
-      "m130",
-      "m079",
       "m192",
       "m193",
       "m194",
@@ -2513,12 +2686,11 @@
      ]
     }
    ],
-   "faq": [],
-   "image": "m001"
+   "faq": []
   },
   {
-   "id": "commercial-interiors",
-   "title": "Commercial interior design",
+   "id": "commercial-interiors-more",
+   "title": "Portfolio",
    "intro": [],
    "sections": [
     {
@@ -2548,8 +2720,7 @@
      ]
     }
    ],
-   "faq": [],
-   "image": "m001"
+   "faq": []
   },
   {
    "id": "copy-of-ravinder-reddy-2",
@@ -2574,8 +2745,7 @@
       "m226",
       "m082",
       "m227",
-      "m228",
-      "m017"
+      "m228"
      ]
     }
    ],

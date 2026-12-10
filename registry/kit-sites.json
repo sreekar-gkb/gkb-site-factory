@@ -1929,5 +1929,173 @@
   },
   "built": "2026-12-09",
   "restyled": "2026-12-09"
+ },
+ {
+  "project": "hygge-interiors-concept",
+  "slug": "170-hygge-interiors",
+  "name": "HYGGE INTERIORS",
+  "url": "https://hygge-interiors-concept.pages.dev",
+  "fontPair": "own-dm-sans",
+  "ground": "espresso",
+  "accent": "#487848",
+  "mode": "light",
+  "shape": "soft",
+  "cards": "lifted",
+  "buttons": "soft",
+  "heads": "normal",
+  "eyebrow": "none",
+  "texture": "none",
+  "rhythm": "band-first",
+  "recipe": {
+   "hero": "arch",
+   "about": "stack",
+   "services": "tiles",
+   "highlights": "cards",
+   "projects": "grid",
+   "stats": "cards",
+   "process": "cards",
+   "reviews": "spotlight",
+   "logos": "wall",
+   "cta": "card",
+   "pageHero": "centered",
+   "footer": "stacked"
+  },
+  "motion": "calm",
+  "params": {
+   "hero": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "about": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "flat"
+   },
+   "services": {
+    "ratio": "square",
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "highlights": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "projects": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "stats": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "process": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "reviews": {
+    "orn": "none",
+    "align": "start"
+   },
+   "logos": {
+    "orn": "none"
+   },
+   "cta": {
+    "flip": "no",
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "pageHero": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "footer": {
+    "orn": "none",
+    "align": "start"
+   },
+   "motion": {
+    "reveal": "rise",
+    "pace": "brisk"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "arch",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "layered"
+    }
+   },
+   "about": {
+    "variant": "stack",
+    "params": {
+     "flip": "no",
+     "orn": "line",
+     "plane": "flat"
+    }
+   },
+   "services": {
+    "variant": "tiles",
+    "params": {
+     "ratio": "square",
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "highlights": null,
+   "projects": null,
+   "stats": {
+    "variant": "cards",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "process": null,
+   "reviews": null,
+   "logos": null,
+   "cta": {
+    "variant": "card",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "pageHero": {
+    "variant": "centered",
+    "params": {
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "footer": {
+    "variant": "stacked",
+    "params": {
+     "orn": "none",
+     "align": "start"
+    }
+   },
+   "motion": {
+    "variant": "calm",
+    "params": {
+     "reveal": "rise",
+     "pace": "brisk"
+    }
+   }
+  },
+  "built": "2026-12-10"
  }
 ]

@@ -1,5 +1,5 @@
 {
- "started": "2026-12-10T00:31:43.579Z",
+ "started": "2026-12-10T02:30:51.957Z",
  "steps": [
   {
    "name": "Pick the next business",
@@ -10,37 +10,37 @@
   {
    "name": "Harvest their website (slow, polite)",
    "ok": true,
-   "seconds": 57,
+   "seconds": 60,
    "exit": 0
   },
   {
    "name": "Screenshot their current site",
    "ok": true,
-   "seconds": 71,
+   "seconds": 64,
    "exit": 0
   },
   {
    "name": "AI content map",
    "ok": true,
-   "seconds": 88,
+   "seconds": 103,
    "exit": 0
   },
   {
    "name": "AI design spec",
    "ok": true,
-   "seconds": 10,
+   "seconds": 382,
    "exit": 0
   },
   {
    "name": "Build the site",
    "ok": true,
-   "seconds": 22,
+   "seconds": 17,
    "exit": 0
   },
   {
    "name": "Verify (16 checks)",
    "ok": true,
-   "seconds": 128,
+   "seconds": 222,
    "exit": 0
   },
   {
@@ -52,77 +52,73 @@
   {
    "name": "AI design spec, moved away from look-alikes (1)",
    "ok": true,
-   "seconds": 0,
+   "seconds": 10,
    "exit": 0
   },
   {
    "name": "Build the site again (1)",
    "ok": true,
-   "seconds": 20,
+   "seconds": 16,
    "exit": 0
   },
   {
    "name": "Verify (look-alike 1)",
    "ok": true,
-   "seconds": 148,
+   "seconds": 211,
    "exit": 0
   },
   {
    "name": "Looks different from earlier sites (try 2)",
-   "ok": false,
-   "seconds": 0,
-   "exit": 1
-  },
-  {
-   "name": "AI design spec, moved away from look-alikes (2)",
    "ok": true,
    "seconds": 0,
    "exit": 0
   },
   {
-   "name": "Build the site again (2)",
+   "name": "Side-by-side comparison",
    "ok": true,
-   "seconds": 20,
+   "seconds": 15,
    "exit": 0
   },
   {
-   "name": "Verify (look-alike 2)",
-   "ok": false,
-   "seconds": 137,
-   "exit": 1
+   "name": "AI design review",
+   "ok": true,
+   "seconds": 74,
+   "exit": 0
   },
   {
-   "name": "Automatic fix 1 (look-alike 2)",
+   "name": "Deploy to Cloudflare Pages (checked there, repaired if needed)",
+   "ok": true,
+   "seconds": 161,
+   "exit": 0
+  },
+  {
+   "name": "Draft the email (not sent)",
    "ok": true,
    "seconds": 0,
    "exit": 0
   },
   {
-   "name": "Build the site (fix 1 (look-alike 2))",
+   "name": "Save its look for future comparisons",
    "ok": true,
-   "seconds": 20,
-   "exit": 0
-  },
-  {
-   "name": "Verify after fix 1 (look-alike 2)",
-   "ok": true,
-   "seconds": 125,
-   "exit": 0
-  },
-  {
-   "name": "Looks different from earlier sites (try 3)",
-   "ok": false,
    "seconds": 0,
-   "exit": 1
+   "exit": 0
   }
  ],
+ "resumedFrom": "build",
  "attempts": [
+  {
+   "name": "Urban Sketch Infra",
+   "website": "https://www.urbansketch.in/",
+   "outcome": "failed",
+   "why": "verification failed",
+   "minutes": 34
+  },
   {
    "name": "HYGGE INTERIORS",
    "website": "https://hyggeinteriors.in/",
-   "outcome": "failed",
-   "why": "still looks like bnb-associates-concept",
-   "minutes": 14
+   "outcome": "live",
+   "why": "",
+   "minutes": 56
   }
  ],
  "target": {
@@ -139,7 +135,8 @@
    "photos": 69
   }
  },
- "outcome": "failed",
- "why": "still looks like bnb-associates-concept",
- "finished": "2026-12-10T00:45:51.301Z"
+ "outcome": "live",
+ "why": "",
+ "finished": "2026-12-10T03:26:52.139Z",
+ "live": "https://hygge-interiors-concept.pages.dev"
 }
