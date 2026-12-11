@@ -1,5 +1,5 @@
 {
- "started": "2026-12-11T04:30:54.423Z",
+ "started": "2026-12-11T07:14:20.047Z",
  "steps": [
   {
    "name": "Pick the next business",
@@ -10,19 +10,19 @@
   {
    "name": "Harvest their website (slow, polite)",
    "ok": true,
-   "seconds": 153,
+   "seconds": 154,
    "exit": 0
   },
   {
    "name": "Screenshot their current site",
    "ok": true,
-   "seconds": 711,
+   "seconds": 704,
    "exit": 0
   },
   {
    "name": "AI content map",
    "ok": true,
-   "seconds": 163,
+   "seconds": 230,
    "exit": 0
   },
   {
@@ -34,13 +34,13 @@
   {
    "name": "Build the site",
    "ok": true,
-   "seconds": 24,
+   "seconds": 28,
    "exit": 0
   },
   {
    "name": "Verify (16 checks)",
    "ok": false,
-   "seconds": 187,
+   "seconds": 244,
    "exit": 1
   },
   {
@@ -52,35 +52,67 @@
   {
    "name": "Build the site (fix 1 (16 checks))",
    "ok": true,
-   "seconds": 16,
+   "seconds": 19,
    "exit": 0
   },
   {
    "name": "Verify after fix 1 (16 checks)",
    "ok": false,
-   "seconds": 187,
+   "seconds": 206,
    "exit": 1
   },
   {
    "name": "Automatic fix 2 (16 checks)",
-   "ok": false,
+   "ok": true,
    "seconds": 0,
-   "exit": 3
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 2 (16 checks))",
+   "ok": true,
+   "seconds": 19,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 2 (16 checks)",
+   "ok": true,
+   "seconds": 192,
+   "exit": 0
+  },
+  {
+   "name": "Looks different from earlier sites",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
   },
   {
    "name": "Side-by-side comparison",
    "ok": true,
-   "seconds": 38,
+   "seconds": 39,
+   "exit": 0
+  },
+  {
+   "name": "AI design review",
+   "ok": true,
+   "seconds": 46,
    "exit": 0
   }
  ],
+ "resumedFrom": "build",
  "attempts": [
+  {
+   "name": "SOUDHA GROUP. Architecture l Interiors l Construction",
+   "website": "https://soudhagroup.com/",
+   "outcome": "failed",
+   "why": "verification failed",
+   "minutes": 34
+  },
   {
    "name": "Space Design Studio",
    "website": "https://spacedesignstudio.co.in/",
    "outcome": "failed",
-   "why": "verification failed",
-   "minutes": 25
+   "why": "design review says hold: Worse than their site: about-desktop. ",
+   "minutes": 65
   }
  ],
  "target": {
@@ -98,6 +130,6 @@
   }
  },
  "outcome": "failed",
- "why": "verification failed",
- "finished": "2026-12-11T04:55:43.396Z"
+ "why": "design review says hold: Worse than their site: about-desktop. ",
+ "finished": "2026-12-11T08:19:22.301Z"
 }

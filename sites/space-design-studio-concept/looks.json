@@ -1,0 +1,47 @@
+{
+ "passed": true,
+ "limit": {
+  "structure": 0.85,
+  "colour": 0.9
+ },
+ "compared": 12,
+ "closest": [
+  {
+   "site": "roiretni-interior-concept",
+   "desktop": {
+    "structure": 0.84,
+    "colour": 0.858
+   },
+   "phone": {
+    "structure": 0.876,
+    "colour": 0.877
+   },
+   "tooAlike": false
+  },
+  {
+   "site": "bnb-associates-concept",
+   "desktop": {
+    "structure": 0.77,
+    "colour": 0.735
+   },
+   "phone": {
+    "structure": 0.618,
+    "colour": 0.561
+   },
+   "tooAlike": false
+  },
+  {
+   "site": "hygge-interiors-concept",
+   "desktop": {
+    "structure": 0.591,
+    "colour": 0.626
+   },
+   "phone": {
+    "structure": 0.671,
+    "colour": 0.577
+   },
+   "tooAlike": false
+  }
+ ],
+ "alike": []
+}

@@ -1,16 +1,16 @@
 {
  "photos": {
-  "source": "gemini-3.8-flash",
+  "source": "gemini-3.7-flash",
   "hero": "m002",
   "intro": "m001",
   "featured": [
+   "m022",
+   "m005",
    "m010",
    "m011",
    "m012",
-   "m013",
-   "m014",
-   "m022",
-   "m004"
+   "m004",
+   "m023"
   ],
   "logos": [
    "m019",
@@ -21,48 +21,63 @@
    "m017",
    "m018",
    "m019",
-   "m020",
    "m024",
    "m025",
    "m026",
    "m027",
    "m028"
   ],
-  "notes": "A mix of high-resolution hero interior renders along with several smaller gallery tiles, duplicated previews, and certificate scans."
+  "notes": "Good selection of high-resolution architectural 3D visualizations and interior photography alongside several award certificates and app icons."
  },
  "rounds": [
   {
    "round": 1,
-   "model": "gemini-3.8-flash",
-   "problems": [],
-   "unused": 6,
+   "model": "@cf/openai/gpt-oss-120b",
+   "problems": [
+    "services.items[1].title points to a sentence (\"BUSINESS PREMISES : OFFICES AND COMMERCIAL PREMISE...\"): point to the service's heading and put the sentence in text"
+   ],
+   "unused": 9,
    "bigUnused": 5,
    "dropped": []
   },
   {
    "round": 2,
-   "model": "gemini-3.8-flash",
+   "model": "@cf/openai/gpt-oss-120b",
+   "problems": [
+    "intro: [\"/\",26] is a list: add an item index",
+    "servicePages: [\"/projectexect\",7] is a list: add an item index",
+    "services.items[1].title points to a sentence (\"BUSINESS PREMISES : OFFICES AND COMMERCIAL PREMISE...\"): point to the service's heading and put the sentence in text"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 3,
+   "model": "gemini-3.7-flash",
    "problems": [],
-   "unused": 1,
+   "unused": 4,
    "bigUnused": 0,
    "dropped": []
   }
  ],
  "result": {
   "dropped": [],
-  "photos": "13/29",
+  "photos": "19/29",
   "sections": [
    "hero",
    "intro",
    "services",
    "highlights",
    "featured",
+   "stats",
    "testimonials",
    "aboutPage",
+   "servicePages",
    "process",
    "contact"
   ],
-  "unused": 1,
+  "unused": 4,
   "pages": [
    "/ (home)",
    "/about (about + more)",

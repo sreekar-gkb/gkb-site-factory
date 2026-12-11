@@ -1,69 +1,117 @@
 {
- "started": "2026-12-11T04:30:54.423Z",
+ "started": "2026-12-11T07:14:20.047Z",
  "steps": [
   {
    "name": "Pick the next business",
    "ok": true,
    "seconds": 0,
-   "exit": 0
+   "reused": true
   },
   {
    "name": "Harvest their website (slow, polite)",
    "ok": true,
-   "seconds": 7334,
-   "exit": 0
+   "seconds": 0,
+   "reused": true
   },
   {
    "name": "Screenshot their current site",
    "ok": true,
-   "seconds": 134,
-   "exit": 0
+   "seconds": 0,
+   "reused": true
   },
   {
-   "name": "AI content map",
+   "name": "Content from the earlier map",
    "ok": true,
-   "seconds": 110,
+   "seconds": 0,
    "exit": 0
   },
   {
    "name": "AI design spec",
    "ok": true,
-   "seconds": 7,
-   "exit": 0
+   "seconds": 0,
+   "reused": true
   },
   {
    "name": "Build the site",
    "ok": true,
-   "seconds": 15,
+   "seconds": 20,
    "exit": 0
   },
   {
    "name": "Verify (16 checks)",
    "ok": false,
-   "seconds": 373,
+   "seconds": 441,
    "exit": 1
   },
   {
    "name": "Automatic fix 1 (16 checks)",
    "ok": true,
-   "seconds": 240,
+   "seconds": 163,
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 1 (16 checks))",
+   "ok": true,
+   "seconds": 22,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 1 (16 checks)",
+   "ok": false,
+   "seconds": 432,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 2 (16 checks)",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 2 (16 checks))",
+   "ok": true,
+   "seconds": 22,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 2 (16 checks)",
+   "ok": false,
+   "seconds": 434,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 3 (16 checks)",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 3 (16 checks))",
+   "ok": true,
+   "seconds": 22,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 3 (16 checks)",
+   "ok": false,
+   "seconds": 434,
+   "exit": 1
+  },
+  {
+   "name": "Side-by-side comparison",
+   "ok": true,
+   "seconds": 23,
    "exit": 0
   }
  ],
+ "resumedFrom": "build",
  "attempts": [
-  {
-   "name": "Space Design Studio",
-   "website": "https://spacedesignstudio.co.in/",
-   "outcome": "failed",
-   "why": "verification failed",
-   "minutes": 25
-  },
   {
    "name": "SOUDHA GROUP. Architecture l Interiors l Construction",
    "website": "https://soudhagroup.com/",
    "outcome": "failed",
-   "why": "out of time before \"Build the site (fix 1 (16 checks))\" (165-minute limit): resume this run from here",
-   "minutes": 162
+   "why": "verification failed",
+   "minutes": 34
   }
  ],
  "target": {
@@ -81,7 +129,6 @@
   }
  },
  "outcome": "failed",
- "why": "out of time before \"Build the site (fix 1 (16 checks))\" (165-minute limit): resume this run from here",
- "finished": "2026-12-11T07:12:36.868Z",
- "outOfTime": true
+ "why": "verification failed",
+ "finished": "2026-12-11T07:47:51.401Z"
 }

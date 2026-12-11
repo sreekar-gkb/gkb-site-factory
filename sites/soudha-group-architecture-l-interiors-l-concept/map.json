@@ -1,4 +1,8 @@
 {
+ "decorative": [
+  "m121",
+  "m002"
+ ],
  "business": {
   "phones": [
    "8712707222",
@@ -43,6 +47,13 @@
      "/",
      22
     ]
+   ],
+   [
+    "1000+",
+    [
+     "/",
+     39
+    ]
    ]
   ]
  },
@@ -50,12 +61,28 @@
   "eyebrow": "About",
   "heading": [
    "/",
-   1
+   4
   ],
   "paragraphs": [
    [
     "/",
+    5
+   ],
+   [
+    "/",
     6
+   ],
+   [
+    "/",
+    26
+   ],
+   [
+    "/",
+    35
+   ],
+   [
+    "/",
+    41
    ]
   ],
   "image": "m002",
@@ -95,6 +122,115 @@
     ],
     "image": "m001"
    }
+  ]
+ },
+ "servicePages": [
+  {
+   "slug": "interiors",
+   "title": [
+    "/interior-studio",
+    0
+   ],
+   "paragraphs": [
+    [
+     "/interior-studio",
+     1
+    ],
+    [
+     "/interior-studio",
+     2
+    ],
+    [
+     "/interior-studio",
+     3
+    ],
+    [
+     "/interior-studio",
+     4
+    ],
+    [
+     "/interior-studio",
+     5
+    ]
+   ],
+   "images": [
+    [
+     "/interior-studio/about-soudha",
+     4
+    ]
+   ]
+  }
+ ],
+ "highlights": {
+  "heading": [
+   "/",
+   18
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     19
+    ],
+    "text": [
+     "/",
+     20
+    ]
+   },
+   {
+    "title": [
+     "/",
+     21
+    ],
+    "text": [
+     "/",
+     22
+    ]
+   },
+   {
+    "title": [
+     "/",
+     23
+    ],
+    "text": [
+     "/",
+     24
+    ]
+   },
+   {
+    "title": [
+     "/",
+     27
+    ],
+    "text": [
+     "/",
+     28
+    ]
+   },
+   {
+    "title": [
+     "/",
+     29
+    ],
+    "text": [
+     "/",
+     30
+    ]
+   }
+  ]
+ },
+ "featured": {
+  "heading": [
+   "/interior-studio/portfolio",
+   0
+  ],
+  "images": [
+   "m005",
+   "m006",
+   "m007",
+   "m008",
+   "m009",
+   "m010"
   ]
  },
  "process": {
@@ -185,56 +321,33 @@
    ]
   ]
  },
- "highlights": {
+ "news": {
   "heading": [
-   "/",
-   18
+   "/interior-studio/blog",
+   0
   ],
   "items": [
-   {
-    "title": [
-     "/",
-     19
+   [
+    [
+     "/interior-studio/blog",
+     5
     ],
-    "text": [
-     "/",
-     20
-    ]
-   },
-   {
-    "title": [
-     "/",
-     21
+    "m127"
+   ],
+   [
+    [
+     "/interior-studio/blog",
+     8
     ],
-    "text": [
-     "/",
-     22
-    ]
-   },
-   {
-    "title": [
-     "/",
-     23
+    "m128"
+   ],
+   [
+    [
+     "/interior-studio/blog",
+     12
     ],
-    "text": [
-     "/",
-     24
-    ]
-   }
-  ]
- },
- "featured": {
-  "heading": [
-   "/",
-   1
-  ],
-  "images": [
-   "m001",
-   "m002",
-   "m003",
-   "m004",
-   "m005",
-   "m006"
+    "m130"
+   ]
   ]
  },
  "labels": {
@@ -272,14 +385,7 @@
    [
     "/",
     19
-   ],
-   [
-    "/",
-    21
    ]
   ]
- },
- "decorative": [
-  "m122"
- ]
+ }
 }

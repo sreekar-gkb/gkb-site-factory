@@ -28,7 +28,7 @@
  "hero": {
   "heading": "SOUDHA GROUP",
   "sub": "Soudha Group is an architecture, construction, and interior design practice founded in Hyderabad in 2009. Our deep involvement in every project and the standards we hold for a building's structure and spaces define our work.",
-  "image": "m001",
+  "image": "m051",
   "ctas": [
    "Call Now",
    "Enter site →"
@@ -36,9 +36,13 @@
  },
  "intro": {
   "eyebrow": "About",
-  "heading": "Architecture & Design Build",
+  "heading": "Soudha Group",
   "paragraphs": [
-   "We work across two disciplines under one practice. Soudha Design Build handles architecture, structural engineering, and construction, while Soudha Interiors designs and delivers interiors. Both disciplines share the same leadership, the same quality standards, and the same commitment to a project from start to finish. For our clients, that results in a cohesive, thoughtfully constructed project that is consistent in design intelligence from start to finish."
+   "Soudha Group is an architecture, construction, and interior design practice founded in Hyderabad in 2009. Our deep involvement in every project and the standards we hold for a building's structure and spaces define our work.",
+   "We work across two disciplines under one practice. Soudha Design Build handles architecture, structural engineering, and construction, while Soudha Interiors designs and delivers interiors. Both disciplines share the same leadership, the same quality standards, and the same commitment to a project from start to finish. For our clients, that results in a cohesive, thoughtfully constructed project that is consistent in design intelligence from start to finish.",
+   "Design Mystics is Soudha's proprietary framework for interior design. It gives every project a clear emotional and visual direction before a single material is selected, producing interiors that feel coherent, considered, and unmistakably personal. Clients leave the design process with clarity, not compromise.",
+   "Her approach to luxury interior design is rooted in restraint, proportion, and timelessness, guided by the belief that true luxury is about clarity, balance, and spaces that feel right long after trends fade.",
+   "With nearly a decade of US construction experience and a master's in construction management from the USA, he focuses on process control, factory-led manufacturing, and execution quality."
   ],
   "image": "m002",
   "link": "Read more"
@@ -53,15 +57,18 @@
    },
    {
     "title": "Interior Design",
-    "text": ""
+    "text": "",
+    "image": "m003"
    },
    {
     "title": "Interior Turnkey Execution",
-    "text": ""
+    "text": "",
+    "image": "m004"
    },
    {
     "title": "Architecture",
-    "text": ""
+    "text": "",
+    "image": "m001"
    }
   ]
  },
@@ -79,17 +86,26 @@
    {
     "title": "Interdisciplinary Intelligence",
     "text": "Our interior designers bring architectural thinking to every space they create. Our architects are trained in construction management, and our principal engineer holds a professional licence in the USA. This depth of expertise across disciplines means clients receive decisions that are better informed, better coordinated, and better executed at every stage of their project."
+   },
+   {
+    "title": "Reliable Delivery",
+    "text": "Our in-house manufacturing facility and dedicated execution teams give us direct control over production and timelines. We do not depend on external vendors to keep our commitments. For clients, this assurance means a handover date that holds and the peace of mind that comes with it."
+   },
+   {
+    "title": "Transparent from First Conversation",
+    "text": "Itemised pricing, open billing, and clear communication are standard at Soudha across both disciplines and at every stage. Clients always know what is being built, what it costs, and where the project stands. That transparency removes the anxiety that too often accompanies a large investment and replaces it with confidence."
    }
   ]
  },
  "featured": {
-  "heading": "Architecture & Design Build",
+  "heading": "Our Projects",
   "images": [
-   "m001",
-   "m003",
-   "m004",
-   "m005",
-   "m006"
+   "m123",
+   "m006",
+   "m007",
+   "m008",
+   "m009",
+   "m005"
   ]
  },
  "stats": {
@@ -101,9 +117,30 @@
    {
     "value": "900,000+",
     "label": "Since 2009, we have designed and built over 900,000 square feet of residential and commercial spaces across Telangana & AP. That breadth of work has shaped the way we approach every new project, bringing the confidence that comes not only from designing, but also from delivering."
+   },
+   {
+    "value": "1000+",
+    "label": "Chairman & Managing Director, Soudha Group"
    }
   ]
  },
+ "servicePages": [
+  {
+   "slug": "interiors",
+   "title": "About Soudha Interiors",
+   "paragraphs": [
+    "Your home should feel unmistakably yours today and years from now.",
+    "For over 15 years, we've been creating interiors by beginning with a simple question: How do you actually live?",
+    "How you begin your mornings. How your family gathers. How you unwind at the end of long days. The rituals and routines that shape your daily life.",
+    "At Soudha, we believe design is more than decoration; it is intention. Great interiors do not just look beautiful. They quietly improve how you live, every single day.",
+    "Our interior design studio specializes in creating luxury interiors that reflect emotional clarity, functional intelligence, and timeless appeal."
+   ],
+   "list": [],
+   "images": [
+    "m122"
+   ]
+  }
+ ],
  "process": {
   "heading": "How We Work",
   "intro": "",
@@ -142,6 +179,23 @@
    }
   ]
  },
+ "news": {
+  "heading": "Our Blog",
+  "items": [
+   {
+    "title": "INTERIOR DESIGNER VS TURNKEY INTERIOR COMPANY: WHICH SHOULD YOU HIRE?",
+    "image": "m127"
+   },
+   {
+    "title": "WHAT DOES ₹30 LAKHS GET YOU IN FULL HOME INTERIORS?",
+    "image": "m128"
+   },
+   {
+    "title": "HOW SOUDHA’S 5 MYSTICS GIVE A HOME A CLEAR DESIGN IDENTITY",
+    "image": "m130"
+   }
+  ]
+ },
  "labels": {
   "about": "About",
   "services": "Services",
@@ -159,8 +213,7 @@
    "Interior Design",
    "Interior Turnkey Execution",
    "Architecture",
-   "One Practice. Full Scope",
-   "15 Years of Active Practice"
+   "One Practice. Full Scope"
   ]
  },
  "images": [
@@ -1005,11 +1058,11 @@
    "alt": "Serene Elegance-A Modern Luxury by SOUDHA GROUP. Architecture l Interiors l Construction, photo 116"
   },
   {
-   "id": "m121",
-   "src": "/media/m121.webp",
-   "w": 391,
-   "h": 600,
-   "alt": "Serene Elegance-A Modern Luxury by SOUDHA GROUP. Architecture l Interiors l Construction, photo 117"
+   "id": "m122",
+   "src": "/media/m122.webp",
+   "w": 1920,
+   "h": 1920,
+   "alt": "About Soudha Interiors by SOUDHA GROUP. Architecture l Interiors l Construction, photo 1"
   },
   {
    "id": "m123",
@@ -1044,14 +1097,14 @@
    "src": "/media/m127.webp",
    "w": 1920,
    "h": 1128,
-   "alt": "21 by SOUDHA GROUP. Architecture l Interiors l Construction, photo 1"
+   "alt": "INTERIOR DESIGNER VS TURNKEY INTERIOR COMPANY: WHICH SHOULD YOU HIRE?"
   },
   {
    "id": "m128",
    "src": "/media/m128.webp",
    "w": 1920,
    "h": 1128,
-   "alt": "What Does ₹30 Lakhs Get You in Full Home Interiors? by SOUDHA GROUP. Architecture l Interiors l Construction, photo 1"
+   "alt": "WHAT DOES ₹30 LAKHS GET YOU IN FULL HOME INTERIORS?"
   },
   {
    "id": "m129",
@@ -1065,7 +1118,7 @@
    "src": "/media/m130.webp",
    "w": 1920,
    "h": 1128,
-   "alt": "Receiving Possession of Your Gated Community Flat? Read This Interior Planning Checklist First by SOUDHA GROUP. Architecture l Interiors l Construction, photo 1"
+   "alt": "HOW SOUDHA’S 5 MYSTICS GIVE A HOME A CLEAR DESIGN IDENTITY"
   },
   {
    "id": "m131",
@@ -1113,9 +1166,10 @@
   {
    "path": "/interior-studio",
    "from": "/interior-studio",
-   "label": "Interior Design Company in Hyderabad",
-   "kind": "page",
-   "ref": "interior-studio"
+   "label": "About Soudha Interiors",
+   "kind": "service",
+   "ref": "interiors",
+   "more": "interior-studio-more"
   },
   {
    "path": "/interior-studio/portfolio",
@@ -1141,9 +1195,9 @@
   {
    "path": "/interior-studio/blog",
    "from": "/interior-studio/blog",
-   "label": "Home Interior Design Blogs & Tips Hyderabad",
-   "kind": "page",
-   "ref": "interior-studio-blog"
+   "label": "News",
+   "kind": "news",
+   "more": "interior-studio-blog-more"
   }
  ],
  "menu": [
@@ -1168,38 +1222,17 @@
    "children": []
   },
   {
-   "label": "More",
-   "path": null,
-   "children": [
-    {
-     "label": "Interior Design Company in Hyderabad",
-     "path": "/interior-studio"
-    },
-    {
-     "label": "Home Interior Design Blogs & Tips Hyderabad",
-     "path": "/interior-studio/blog"
-    }
-   ]
+   "label": "News",
+   "path": "/interior-studio/blog",
+   "children": []
   }
  ],
  "extraPages": [
   {
-   "id": "interior-studio",
-   "title": "Interior Design Company in Hyderabad",
+   "id": "interior-studio-more",
+   "title": "About Soudha Interiors",
    "intro": [],
    "sections": [
-    {
-     "heading": "About Soudha Interiors",
-     "paragraphs": [
-      "Your home should feel unmistakably yours today and years from now.",
-      "For over 15 years, we've been creating interiors by beginning with a simple question: How do you actually live?",
-      "How you begin your mornings. How your family gathers. How you unwind at the end of long days. The rituals and routines that shape your daily life.",
-      "At Soudha, we believe design is more than decoration; it is intention. Great interiors do not just look beautiful. They quietly improve how you live, every single day.",
-      "Our interior design studio specializes in creating luxury interiors that reflect emotional clarity, functional intelligence, and timeless appeal."
-     ],
-     "list": [],
-     "images": []
-    },
     {
      "heading": "What Soudha’s Interior Design Stands for",
      "paragraphs": [
@@ -1210,8 +1243,7 @@
       "✓ Timeless design over fleeting trends: Creating luxury interior design that endures for decades",
       "✓ Transparent process over hidden surprises: Clear communication from consultation to handover",
       "✓ Manufacturing-led precision: In-house manufacturing ensuring quality and accountability",
-      "We are interior designers who think like architects and execute with manufacturing precision. With these principles, Soudha creates homes with identity, not confusion.",
-      "Soudha Office"
+      "We are interior designers who think like architects and execute with manufacturing precision. With these principles, Soudha creates homes with identity, not confusion."
      ],
      "list": [],
      "images": []
@@ -1229,7 +1261,6 @@
     {
      "heading": "Muse",
      "paragraphs": [
-      "Quiet Modern Luxury",
       "Calm, proportioned, refined. For those who value clarity over excess."
      ],
      "list": [],
@@ -1238,7 +1269,6 @@
     {
      "heading": "Marvel",
      "paragraphs": [
-      "Statement Luxury",
       "Bold compositions with controlled glamour. Designed to be admired."
      ],
      "list": [],
@@ -1247,7 +1277,6 @@
     {
      "heading": "Motif",
      "paragraphs": [
-      "Heritage-Inspired Elegance",
       "Classical language reinterpreted for modern living with restraint."
      ],
      "list": [],
@@ -1256,7 +1285,6 @@
     {
      "heading": "Metro",
      "paragraphs": [
-      "Urban Contemporary",
       "Creative, functional, expressive. Inspired by city life."
      ],
      "list": [],
@@ -1265,15 +1293,8 @@
     {
      "heading": "Meadow",
      "paragraphs": [
-      "Nature-Led Living",
       "Warm, grounded, comforting. Designed for balance, not display."
      ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "Why Soudha’s Interior Design Craft. Legacy. Process.",
-     "paragraphs": [],
      "list": [],
      "images": []
     },
@@ -1326,12 +1347,6 @@
      "images": []
     },
     {
-     "heading": "This Legacy Allows Us to Design with Confidence and Deliver with Accountability.",
-     "paragraphs": [],
-     "list": [],
-     "images": []
-    },
-    {
      "heading": "Production Facility",
      "paragraphs": [
       "Precision does not happen by accident. It is built into the process.",
@@ -1340,18 +1355,14 @@
       "The precision is mechanical and human in equal measure. Our craftsmen bring years of experience to every component they produce, understanding material behaviour, finish quality, and the details that a machine can measure but only a trained eye can truly judge. The CNC machinery ensures that every cut is exact and every specification is met. The people operating the facility ensure that everything leaving it meets the standards expected of a well-crafted home.",
       "What this process means for clients is straightforward. The interior they approved during the design stage is the same interior they receive at handover. Materials are traceable. Timelines are tied to our production schedule. Quality is checked before installation, not after.",
       "The facility also produces fitted furniture and custom cabinetry for commercial interior projects, applying the same manufacturing standards regardless of project scale.",
-      "For clients investing in a home designed to last, this is where that investment is protected.",
-      "Jubilee Hills"
+      "For clients investing in a home designed to last, this is where that investment is protected."
      ],
      "list": [],
      "images": []
     },
     {
      "heading": "Faqs",
-     "paragraphs": [
-      "Back to Landing Page",
-      "Contact us"
-     ],
+     "paragraphs": [],
      "list": [
       "1. What types of interior design services does Soudha offer? We provide comprehensive interior design services, including new home interiors, renovation interiors, and sustainable interior design. Our services include complete space planning, 3D visualization, factory-manufactured modular kitchens and wardrobes, and end-to-end project execution.",
       "3. How much do Soudha’s interior design services cost?",
@@ -1592,12 +1603,12 @@
       "m117",
       "m118",
       "m119",
-      "m120",
-      "m121"
+      "m120"
      ]
     }
    ],
-   "faq": []
+   "faq": [],
+   "image": "m051"
   },
   {
    "id": "interior-studio-about-soudha",
@@ -1625,7 +1636,9 @@
       "We begin with understanding your daily life, rituals, and aspirations."
      ],
      "list": [],
-     "images": []
+     "images": [
+      "m122"
+     ]
     },
     {
      "heading": "Function is the foundation of form",
@@ -1633,7 +1646,9 @@
       "We believe that beautiful design that doesn't support daily life serves no purpose."
      ],
      "list": [],
-     "images": []
+     "images": [
+      "m122"
+     ]
     },
     {
      "heading": "Timelessness over trends",
@@ -1641,7 +1656,9 @@
       "We create modern interior design that remains relevant at least 10 years from now, not just today."
      ],
      "list": [],
-     "images": []
+     "images": [
+      "m122"
+     ]
     },
     {
      "heading": "Emotional clarity creates visual coherence",
@@ -1649,7 +1666,9 @@
       "Our Design Mystics framework ensures your home has a clear design direction."
      ],
      "list": [],
-     "images": []
+     "images": [
+      "m122"
+     ]
     },
     {
      "heading": "Transparency builds trust",
@@ -1657,7 +1676,9 @@
       "No hidden costs. No defending mistakes. Just honest communication and ethical execution throughout our process."
      ],
      "list": [],
-     "images": []
+     "images": [
+      "m122"
+     ]
     },
     {
      "heading": "Design Ethos Context Before Concept. Intention Before Aesthetics.",
@@ -1916,40 +1937,16 @@
    "faq": []
   },
   {
-   "id": "interior-studio-blog",
-   "title": "Home Interior Design Blogs & Tips Hyderabad",
+   "id": "interior-studio-blog-more",
+   "title": "News",
    "intro": [],
    "sections": [
-    {
-     "heading": "21",
-     "paragraphs": [],
-     "list": [],
-     "images": [
-      "m127"
-     ]
-    },
-    {
-     "heading": "What Does ₹30 Lakhs Get You in Full Home Interiors?",
-     "paragraphs": [],
-     "list": [],
-     "images": [
-      "m128"
-     ]
-    },
     {
      "heading": "3",
      "paragraphs": [],
      "list": [],
      "images": [
       "m129"
-     ]
-    },
-    {
-     "heading": "Receiving Possession of Your Gated Community Flat? Read This Interior Planning Checklist First",
-     "paragraphs": [],
-     "list": [],
-     "images": [
-      "m130"
      ]
     },
     {
@@ -1991,24 +1988,9 @@
      "images": [
       "m135"
      ]
-    },
-    {
-     "heading": "Turnkey Interior Design in Hyderabad: What It Includes, and What It Often Doesn’t",
-     "paragraphs": [],
-     "list": [],
-     "images": [
-      "m135"
-     ]
     }
    ],
-   "faq": [
-    {
-     "q": "INTERIOR DESIGNER VS TURNKEY INTERIOR COMPANY: WHICH SHOULD YOU HIRE?",
-     "a": [
-      "READ MORE"
-     ]
-    }
-   ]
+   "faq": []
   }
  ]
 }

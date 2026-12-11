@@ -3,7 +3,6 @@
   "m017",
   "m018",
   "m019",
-  "m020",
   "m024",
   "m025",
   "m026",
@@ -12,7 +11,7 @@
  ],
  "business": {
   "phones": [
-   "(+91) 800 800 9832"
+   "8008009832"
   ],
   "emails": [
    "javid@spacedesignstudio.co.in"
@@ -24,7 +23,7 @@
  },
  "description": [
   "/",
-  8
+  5
  ],
  "hero": {
   "heading": [
@@ -38,14 +37,25 @@
   "image": "m002",
   "ctas": [
    "Call Now",
-   "Get a Quote"
+   "Get Quote"
+  ]
+ },
+ "stats": {
+  "items": [
+   [
+    "2021",
+    [
+     "/awards",
+     17
+    ]
+   ]
   ]
  },
  "intro": {
-  "eyebrow": "About Us",
+  "eyebrow": "About",
   "heading": [
    "/",
-   6
+   7
   ],
   "paragraphs": [
    [
@@ -98,85 +108,44 @@
    }
   ]
  },
- "highlights": {
-  "heading": [
-   "/",
-   10
-  ],
-  "items": [
-   {
-    "title": [
-     "/",
-     11
-    ],
-    "text": [
-     "/",
-     12
-    ]
-   },
-   {
-    "title": [
-     "/",
-     13
-    ],
-    "text": [
-     "/",
-     14
-    ]
-   },
-   {
-    "title": [
-     "/",
-     15
-    ],
-    "text": [
-     "/",
-     16
-    ]
-   }
-  ]
- },
- "featured": {
-  "heading": [
-   "/",
-   19
-  ],
-  "images": [
-   "m004",
-   "m010",
-   "m011",
-   "m012",
-   "m013",
-   "m014",
-   "m022"
-  ]
- },
- "testimonials": {
-  "heading": [
-   "/",
-   30
-  ],
-  "intro": [
-   "/",
-   32
-  ],
-  "items": [
-   [
+ "servicePages": [
+  {
+   "title": [
+    "/",
+    23
+   ],
+   "paragraphs": [
     [
      "/",
-     33
+     24
     ],
     [
      "/",
-     34
+     25
     ],
     [
      "/",
-     35
+     26,
+     0
+    ],
+    [
+     "/",
+     27,
+     0
+    ],
+    [
+     "/",
+     28,
+     0
     ]
+   ],
+   "images": [
+    "m012",
+    "m013",
+    "m014"
    ]
-  ]
- },
+  }
+ ],
  "aboutPage": {
   "heading": [
    "/about",
@@ -193,18 +162,6 @@
    ]
   ],
   "sections": [
-   {
-    "heading": [
-     "/about",
-     14
-    ],
-    "paragraphs": [
-     [
-      "/about",
-      15
-     ]
-    ]
-   },
    {
     "heading": [
      "/about",
@@ -236,72 +193,18 @@
       23
      ]
     ]
-   },
-   {
-    "heading": [
-     "/",
-     23
-    ],
-    "paragraphs": [
-     [
-      "/",
-      24
-     ],
-     [
-      "/",
-      25
-     ],
-     [
-      "/",
-      26,
-      0
-     ],
-     [
-      "/",
-      27,
-      0
-     ],
-     [
-      "/",
-      28,
-      0
-     ]
-    ]
-   },
-   {
-    "heading": [
-     "/mission",
-     7
-    ],
-    "paragraphs": [
-     [
-      "/mission",
-      8
-     ]
-    ]
-   },
-   {
-    "heading": [
-     "/mission",
-     10
-    ],
-    "paragraphs": [
-     [
-      "/mission",
-      11
-     ]
-    ]
    }
   ],
   "images": [
-   "m022",
-   "m023"
+   "m012",
+   "m013",
+   "m014"
   ]
  },
  "process": {
   "heading": [
    "/approach",
-   5
+   3
   ],
   "steps": [
    [
@@ -378,6 +281,86 @@
    ]
   ]
  },
+ "featured": {
+  "heading": [
+   "/",
+   18
+  ],
+  "images": [
+   "m004",
+   "m005",
+   "m006",
+   "m007",
+   "m008",
+   "m009",
+   "m010",
+   "m011"
+  ]
+ },
+ "highlights": {
+  "heading": [
+   "/whyus",
+   1
+  ],
+  "items": [
+   {
+    "title": [
+     "/whyus",
+     5
+    ],
+    "text": [
+     "/whyus",
+     6
+    ]
+   },
+   {
+    "title": [
+     "/whyus",
+     9
+    ],
+    "text": [
+     "/whyus",
+     10
+    ]
+   },
+   {
+    "title": [
+     "/whyus",
+     13
+    ],
+    "text": [
+     "/whyus",
+     14
+    ]
+   }
+  ]
+ },
+ "testimonials": {
+  "heading": [
+   "/",
+   30
+  ],
+  "intro": [
+   "/",
+   32
+  ],
+  "items": [
+   [
+    [
+     "/",
+     33
+    ],
+    [
+     "/",
+     34
+    ],
+    [
+     "/",
+     35
+    ]
+   ]
+  ]
+ },
  "contact": {
   "heading": [
    "/contact",
@@ -389,15 +372,16 @@
   ]
  },
  "labels": {
-  "about": "About Us",
+  "about": "About",
   "services": "Services",
-  "process": "Our Approach",
-  "contact": "Contact Us"
+  "process": "Process",
+  "gallery": "Portfolio",
+  "contact": "Contact"
  },
  "footer": {
   "about": [
    "/",
-   8
+   5
   ],
   "services": [
    [

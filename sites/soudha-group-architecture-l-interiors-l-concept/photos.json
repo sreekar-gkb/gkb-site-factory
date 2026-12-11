@@ -1,27 +1,28 @@
 {
- "source": "gemini-3.8-flash",
- "hero": "m128",
- "intro": "m125",
+ "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
+ "hero": "m051",
+ "intro": "m124",
  "featured": [
-  "m123",
-  "m124",
-  "m126",
-  "m127",
-  "m133",
-  "m135",
-  "m002",
-  "m004"
+  "m052",
+  "m054",
+  "m058",
+  "m060",
+  "m072",
+  "m074",
+  "m078",
+  "m084"
  ],
- "logos": [],
- "people": [
-  "m001",
-  "m129",
-  "m130",
-  "m131",
-  "m132"
- ],
- "decorative": [
+ "logos": [
   "m122"
  ],
- "notes": "Includes sharp high-resolution photography for commercial office spaces and architecture alongside lower-resolution residential project snapshots."
+ "people": [
+  "m001",
+  "m133",
+  "m129"
+ ],
+ "decorative": [
+  "m002",
+  "m121"
+ ],
+ "notes": "Most photos are sharp and of high quality, but some have text overlays or are low-resolution."
 }

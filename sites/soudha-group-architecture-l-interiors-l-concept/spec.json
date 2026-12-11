@@ -48,11 +48,11 @@
  "texture": "none",
  "recipe": {
   "hero": "editorial",
-  "about": "stack",
+  "about": "badge",
   "services": "stack",
   "highlights": "photo",
   "projects": "mosaic",
-  "stats": "band",
+  "stats": "inline",
   "process": "cards",
   "reviews": "spotlight",
   "logos": "cards",
@@ -66,8 +66,8 @@
   },
   "about": {
    "flip": "no",
-   "orn": "line",
-   "plane": "layered"
+   "ratio": "auto",
+   "orn": "line"
   },
   "services": {
    "flip": "no",
@@ -87,7 +87,8 @@
    "plane": "layered"
   },
   "stats": {
-   "align": "center"
+   "orn": "ring",
+   "align": "start"
   },
   "process": {
    "orn": "none",
@@ -129,11 +130,11 @@
    }
   },
   "about": {
-   "variant": "stack",
+   "variant": "badge",
    "params": {
     "flip": "no",
-    "orn": "line",
-    "plane": "layered"
+    "ratio": "auto",
+    "orn": "line"
    }
   },
   "services": {
@@ -163,9 +164,10 @@
    }
   },
   "stats": {
-   "variant": "band",
+   "variant": "inline",
    "params": {
-    "align": "center"
+    "orn": "ring",
+    "align": "start"
    }
   },
   "process": {

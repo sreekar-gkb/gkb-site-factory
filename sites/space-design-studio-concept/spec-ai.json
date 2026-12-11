@@ -31,33 +31,32 @@
    "cards": "solid",
    "buttons": "square",
    "heads": "caps",
-   "eyebrow": "none",
-   "texture": "grain",
+   "eyebrow": "index",
+   "texture": "none",
    "recipe": {
-    "hero": "mosaic",
-    "about": "panel",
+    "hero": "panorama",
+    "about": "statement",
     "services": "stack",
     "highlights": "tiles",
     "projects": "wall",
-    "stats": "inline",
+    "stats": "band",
     "process": "accordion",
     "reviews": "split",
-    "logos": "marquee",
-    "cta": "minimal",
-    "pageHero": "framed",
-    "footer": "stacked"
+    "logos": "band",
+    "cta": "photo",
+    "pageHero": "minimal",
+    "footer": "columns"
    },
    "params": {
     "hero": {
      "flip": "no",
-     "orn": "none",
-     "plane": "layered"
+     "ratio": "wide",
+     "orn": "line",
+     "align": "start"
     },
     "about": {
-     "flip": "no",
-     "ratio": "auto",
-     "orn": "line",
-     "plane": "layered"
+     "orn": "none",
+     "plane": "flat"
     },
     "services": {
      "flip": "no",
@@ -77,8 +76,7 @@
      "plane": "flat"
     },
     "stats": {
-     "flip": "no",
-     "orn": "none"
+     "align": "start"
     },
     "process": {
      "flip": "no",
@@ -93,19 +91,20 @@
     },
     "logos": {
      "flip": "no",
-     "orn": "none"
+     "orn": "none",
+     "align": "start"
     },
     "cta": {
-     "orn": "line",
-     "align": "center"
+     "ratio": "auto",
+     "align": "start"
     },
     "pageHero": {
      "flip": "no",
-     "orn": "grid",
-     "plane": "layered"
+     "orn": "none",
+     "align": "start"
     },
     "footer": {
-     "orn": "line",
+     "orn": "none",
      "align": "center"
     },
     "motion": {
@@ -113,30 +112,29 @@
      "pace": "even"
     }
    },
-   "why": "The design leverages the brand's gold accent and architectural grid textures to create a premium, structured aesthetic that positions the studio as a sophisticated one-stop destination for both residential and commercial interiors in Hyderabad.",
+   "why": "The clean, architectural 'rect' shape and 'editorial' motion reflect the professional, high-end nature of a top-tier Hyderabad interior design firm, while the gold accent adds a touch of luxury.",
    "model": "qwen/qwen3.8-27b"
   },
   "problems": []
  },
  "layouts": {
   "hero": {
-   "variant": "mosaic",
+   "variant": "panorama",
    "params": {
     "flip": "no",
-    "orn": "none",
-    "plane": "layered"
+    "ratio": "wide",
+    "orn": "line",
+    "align": "start"
    },
-   "why": "model variant, parameters changed"
+   "why": "model"
   },
   "about": {
-   "variant": "panel",
+   "variant": "statement",
    "params": {
-    "flip": "no",
-    "ratio": "auto",
-    "orn": "line",
-    "plane": "layered"
+    "orn": "none",
+    "plane": "flat"
    },
-   "why": "model variant, parameters changed"
+   "why": "model"
   },
   "services": {
    "variant": "stack",
@@ -168,8 +166,11 @@
    "why": "model"
   },
   "stats": {
-   "variant": "inline",
-   "shown": false
+   "variant": "band",
+   "params": {
+    "align": "start"
+   },
+   "why": "inline is used by bnb-associates-concept"
   },
   "process": {
    "variant": "accordion",
@@ -191,30 +192,30 @@
    "why": "spotlight is used by home-swarga-concept"
   },
   "logos": {
-   "variant": "marquee",
+   "variant": "band",
    "shown": false
   },
   "cta": {
-   "variant": "minimal",
+   "variant": "photo",
    "params": {
-    "orn": "line",
-    "align": "center"
+    "ratio": "auto",
+    "align": "start"
    },
    "why": "model variant, parameters changed"
   },
   "pageHero": {
-   "variant": "framed",
+   "variant": "minimal",
    "params": {
     "flip": "no",
-    "orn": "grid",
-    "plane": "layered"
+    "orn": "none",
+    "align": "start"
    },
    "why": "model"
   },
   "footer": {
-   "variant": "stacked",
+   "variant": "columns",
    "params": {
-    "orn": "line",
+    "orn": "none",
     "align": "center"
    },
    "why": "model variant, parameters changed"
@@ -266,10 +267,10 @@
   },
   "stats": {
    "variants": 6,
-   "unusedVariants": 2,
+   "unusedVariants": 1,
    "layouts": 114,
-   "usedLayouts": 8,
-   "unusedLayouts": 106
+   "usedLayouts": 9,
+   "unusedLayouts": 105
   },
   "process": {
    "variants": 6,
@@ -344,19 +345,19 @@
   },
   "motion": "editorial",
   "radius": "sharp",
-  "home": "practice",
+  "home": "showcase",
   "pageImages": {
-   "about": "m010",
-   "products": "m011",
-   "services": "m012",
-   "process": "m013",
-   "careers": "m014",
-   "gallery": "m022",
-   "clients": "m004",
+   "about": "m022",
+   "products": "m005",
+   "services": "m010",
+   "process": "m011",
+   "careers": "m012",
+   "gallery": "m004",
+   "clients": "m023",
    "team": "m015",
-   "news": "m021",
-   "blog": "m001",
-   "contact": "m010"
+   "news": "m020",
+   "blog": "m021",
+   "contact": "m001"
   },
   "fontPair": "own-roboto-open-sans",
   "ground": "neutral",
@@ -367,33 +368,32 @@
   "cards": "solid",
   "buttons": "square",
   "heads": "caps",
-  "eyebrow": "none",
-  "texture": "grain",
+  "eyebrow": "index",
+  "texture": "none",
   "recipe": {
-   "hero": "mosaic",
-   "about": "panel",
+   "hero": "panorama",
+   "about": "statement",
    "services": "stack",
    "highlights": "tiles",
    "projects": "wall",
-   "stats": "inline",
+   "stats": "band",
    "process": "accordion",
    "reviews": "split",
-   "logos": "marquee",
-   "cta": "minimal",
-   "pageHero": "framed",
-   "footer": "stacked"
+   "logos": "band",
+   "cta": "photo",
+   "pageHero": "minimal",
+   "footer": "columns"
   },
   "params": {
    "hero": {
     "flip": "no",
-    "orn": "none",
-    "plane": "layered"
+    "ratio": "wide",
+    "orn": "line",
+    "align": "start"
    },
    "about": {
-    "flip": "no",
-    "ratio": "auto",
-    "orn": "line",
-    "plane": "layered"
+    "orn": "none",
+    "plane": "flat"
    },
    "services": {
     "flip": "no",
@@ -413,7 +413,6 @@
     "plane": "flat"
    },
    "stats": {
-    "orn": "none",
     "align": "start"
    },
    "process": {
@@ -428,19 +427,21 @@
     "plane": "flat"
    },
    "logos": {
-    "orn": "none"
+    "flip": "no",
+    "orn": "none",
+    "align": "start"
    },
    "cta": {
-    "orn": "line",
-    "align": "center"
+    "ratio": "auto",
+    "align": "start"
    },
    "pageHero": {
     "flip": "no",
-    "orn": "grid",
-    "plane": "layered"
+    "orn": "none",
+    "align": "start"
    },
    "footer": {
-    "orn": "line",
+    "orn": "none",
     "align": "center"
    },
    "motion": {
@@ -450,20 +451,19 @@
   },
   "layout": {
    "hero": {
-    "variant": "mosaic",
+    "variant": "panorama",
     "params": {
      "flip": "no",
-     "orn": "none",
-     "plane": "layered"
+     "ratio": "wide",
+     "orn": "line",
+     "align": "start"
     }
    },
    "about": {
-    "variant": "panel",
+    "variant": "statement",
     "params": {
-     "flip": "no",
-     "ratio": "auto",
-     "orn": "line",
-     "plane": "layered"
+     "orn": "none",
+     "plane": "flat"
     }
    },
    "services": {
@@ -492,7 +492,12 @@
      "plane": "flat"
     }
    },
-   "stats": null,
+   "stats": {
+    "variant": "band",
+    "params": {
+     "align": "start"
+    }
+   },
    "process": {
     "variant": "accordion",
     "params": {
@@ -512,24 +517,24 @@
    },
    "logos": null,
    "cta": {
-    "variant": "minimal",
+    "variant": "photo",
     "params": {
-     "orn": "line",
-     "align": "center"
+     "ratio": "auto",
+     "align": "start"
     }
    },
    "pageHero": {
-    "variant": "framed",
+    "variant": "minimal",
     "params": {
      "flip": "no",
-     "orn": "grid",
-     "plane": "layered"
+     "orn": "none",
+     "align": "start"
     }
    },
    "footer": {
-    "variant": "stacked",
+    "variant": "columns",
     "params": {
-     "orn": "line",
+     "orn": "none",
      "align": "center"
     }
    },
@@ -541,7 +546,7 @@
     }
    }
   },
-  "note": "The design leverages the brand's gold accent and architectural grid textures to create a premium, structured aesthetic that positions the studio as a sophisticated one-stop destination for both residential and commercial interiors in Hyderabad. (chosen by qwen/qwen3.8-27b; brand colours #0808f0, #08f0f0, #08f008, #337ab7, #d5ac63, #00ffff)"
+  "note": "The clean, architectural 'rect' shape and 'editorial' motion reflect the professional, high-end nature of a top-tier Hyderabad interior design firm, while the gold accent adds a touch of luxury. (chosen by qwen/qwen3.8-27b; brand colours #0808f0, #08f0f0, #08f008, #337ab7, #d5ac63, #00ffff)"
  },
  "contrast": [
   {

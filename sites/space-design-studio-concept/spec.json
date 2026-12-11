@@ -21,7 +21,7 @@
  },
  "motion": "editorial",
  "radius": "sharp",
- "home": "practice",
+ "home": "showcase",
  "pageImages": {
   "about": "m001",
   "products": "m001",
@@ -31,8 +31,8 @@
   "gallery": "m001",
   "clients": "m001",
   "team": "m015",
-  "news": "m021",
-  "blog": "m001",
+  "news": "m020",
+  "blog": "m021",
   "contact": "m001"
  },
  "fontPair": "own-roboto-open-sans",
@@ -44,33 +44,32 @@
  "cards": "solid",
  "buttons": "square",
  "heads": "caps",
- "eyebrow": "none",
- "texture": "grain",
+ "eyebrow": "index",
+ "texture": "none",
  "recipe": {
-  "hero": "mosaic",
-  "about": "panel",
+  "hero": "panorama",
+  "about": "statement",
   "services": "stack",
   "highlights": "tiles",
   "projects": "wall",
   "stats": "inline",
   "process": "accordion",
   "reviews": "split",
-  "logos": "marquee",
-  "cta": "minimal",
-  "pageHero": "framed",
-  "footer": "stacked"
+  "logos": "band",
+  "cta": "band",
+  "pageHero": "minimal",
+  "footer": "columns"
  },
  "params": {
   "hero": {
    "flip": "no",
-   "orn": "none",
-   "plane": "layered"
+   "ratio": "wide",
+   "orn": "line",
+   "align": "start"
   },
   "about": {
-   "flip": "no",
-   "ratio": "auto",
-   "orn": "line",
-   "plane": "layered"
+   "orn": "none",
+   "plane": "flat"
   },
   "services": {
    "flip": "no",
@@ -90,7 +89,7 @@
    "plane": "flat"
   },
   "stats": {
-   "orn": "none",
+   "orn": "ring",
    "align": "start"
   },
   "process": {
@@ -105,19 +104,21 @@
    "plane": "flat"
   },
   "logos": {
-   "orn": "none"
+   "flip": "no",
+   "orn": "none",
+   "align": "start"
   },
   "cta": {
-   "orn": "line",
+   "orn": "none",
    "align": "center"
   },
   "pageHero": {
    "flip": "no",
-   "orn": "grid",
-   "plane": "layered"
+   "orn": "none",
+   "align": "start"
   },
   "footer": {
-   "orn": "line",
+   "orn": "none",
    "align": "center"
   },
   "motion": {
@@ -127,20 +128,19 @@
  },
  "layout": {
   "hero": {
-   "variant": "mosaic",
+   "variant": "panorama",
    "params": {
     "flip": "no",
-    "orn": "none",
-    "plane": "layered"
+    "ratio": "wide",
+    "orn": "line",
+    "align": "start"
    }
   },
   "about": {
-   "variant": "panel",
+   "variant": "statement",
    "params": {
-    "flip": "no",
-    "ratio": "auto",
-    "orn": "line",
-    "plane": "layered"
+    "orn": "none",
+    "plane": "flat"
    }
   },
   "services": {
@@ -169,7 +169,13 @@
     "plane": "flat"
    }
   },
-  "stats": null,
+  "stats": {
+   "variant": "inline",
+   "params": {
+    "orn": "ring",
+    "align": "start"
+   }
+  },
   "process": {
    "variant": "accordion",
    "params": {
@@ -189,24 +195,24 @@
   },
   "logos": null,
   "cta": {
-   "variant": "minimal",
+   "variant": "band",
    "params": {
-    "orn": "line",
+    "orn": "none",
     "align": "center"
    }
   },
   "pageHero": {
-   "variant": "framed",
+   "variant": "minimal",
    "params": {
     "flip": "no",
-    "orn": "grid",
-    "plane": "layered"
+    "orn": "none",
+    "align": "start"
    }
   },
   "footer": {
-   "variant": "stacked",
+   "variant": "columns",
    "params": {
-    "orn": "line",
+    "orn": "none",
     "align": "center"
    }
   },
@@ -218,5 +224,5 @@
    }
   }
  },
- "note": "The design leverages the brand's gold accent and architectural grid textures to create a premium, structured aesthetic that positions the studio as a sophisticated one-stop destination for both residential and commercial interiors in Hyderabad. (chosen by qwen/qwen3.8-27b; brand colours #0808f0, #08f0f0, #08f008, #337ab7, #d5ac63, #00ffff)"
+ "note": "The clean, architectural 'rect' shape and 'editorial' motion reflect the professional, high-end nature of a top-tier Hyderabad interior design firm, while the gold accent adds a touch of luxury. (chosen by qwen/qwen3.8-27b; brand colours #0808f0, #08f0f0, #08f008, #337ab7, #d5ac63, #00ffff)"
 }

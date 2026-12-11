@@ -2,7 +2,7 @@
  "business": {
   "name": "Space Design Studio",
   "tagline": "spacedesignstudio.net",
-  "description": "Space Design Studio Interiors is a one stop destination in the field of Best Interior Designer In Hyderabad and office interior designers in Hyderabad. We cater to the needs of all the requirements & necessities of Interior designing of your Dream Home and Commercial Space.",
+  "description": "Best Interior Designer In Hyderabad",
   "website": "https://spacedesignstudio.co.in/",
   "phones": [
    "+91 80080 09832"
@@ -32,12 +32,12 @@
   "image": "m002",
   "ctas": [
    "Call Now",
-   "Get a Quote"
+   "Get Quote"
   ]
  },
  "intro": {
-  "eyebrow": "About Us",
-  "heading": "Welcome to Space Design Studio",
+  "eyebrow": "About",
+  "heading": "About Us Who are we",
   "paragraphs": [
    "Space Design Studio Interiors is a one stop destination in the field of Best Interior Designer In Hyderabad and office interior designers in Hyderabad. We cater to the needs of all the requirements & necessities of Interior designing of your Dream Home and Commercial Space.",
    "We provide the best chance to express your carving and taste so as to meet present way of life. Contemporary Style Fixed or Loose Furniture and Modular plan of kitchen add to the magnificence and usefulness of your home. We offer a wide range of choice of interior decorators to suit everybody's needs which mirror his taste, style, and poise."
@@ -71,32 +71,41 @@
   ]
  },
  "highlights": {
-  "heading": "Space Design Studio Why choose us",
+  "heading": "Why Us",
   "items": [
    {
-    "title": "We have highly professional team",
-    "text": "We have a team of creative and hard working professionals with advance and innovative ideas."
+    "title": "It’s Your Choice",
+    "text": "As no two persons are the same – We understand that your needs are entirely unique. That is why, we at Space Design Studio Interiors offer a choice of packages to reflect your individual tastes, requirements and Budget."
    },
    {
-    "title": "We are commited",
-    "text": "We are commited to complete our work within the given time period."
+    "title": "Our Partnership with You",
+    "text": "As our partner, we invite you to tap into our rich well of expertise and draw from our exclusive list of resources and contacts. In doing so, we can create a home that is entirely individual and reflective of your personality."
    },
    {
-    "title": "We deliver best results",
-    "text": "We always give our best work so that our clients can get as what they want."
+    "title": "Flat Interior Designers in Hyderabad",
+    "text": "At Space Design Studio, we conceptualize interiors with 3D effects that combine creative space planning for both commercial and residential properties, such as high-rise apartments, villas, Hotels, Hospitals and offices. Our turnkey package offers the regions most comprehensive and cost-effective interior design services."
    }
   ]
  },
  "featured": {
-  "heading": "Latest Projects",
+  "heading": "Our Latest Work",
   "images": [
    "m004",
+   "m005",
+   "m006",
+   "m007",
+   "m008",
+   "m009",
    "m010",
-   "m011",
-   "m012",
-   "m013",
-   "m014",
-   "m022"
+   "m011"
+  ]
+ },
+ "stats": {
+  "items": [
+   {
+    "value": "2021",
+    "label": "THE GLOBAL CHOICE AWARDS – 2021 Most Promising Interior Designing Company In Hyderabad."
+   }
   ]
  },
  "testimonials": {
@@ -118,12 +127,6 @@
   ],
   "sections": [
    {
-    "heading": "About Space Design Studio",
-    "paragraphs": [
-     "Space Design Studio Interior work station promotes comfort, efficiency & employer interaction."
-    ]
-   },
-   {
     "heading": "About Our Team Work",
     "paragraphs": [
      "The speciality of Space Design Studio Interior is 3D and Visual Effects. Provide Us 4 Walls and get your effect with realistic view. Space Design Studio Interior believe in quality of work. Space Design Studio is an endeavor to create a landmark in the world of stylish interiors.",
@@ -137,37 +140,35 @@
      "Schemes offer the most complete Best Interior Designer In Hyderabad, furniture solutions, and retail service available in the region. Our service ranges from site feasibility studies, conceptual design, production of technical drawings and managing of tender process all the way to execution of project on behalf of clients, working alongside building owners, contractors and relevant authorities.",
      "We offer our clients an unique opportunity to source their requirements through us. we are experts in custom made furniture, curtains, Loose Furniture and upholstery works thus greatly facilitating new demands and requirements to fit any space."
     ]
-   },
-   {
-    "heading": "Turnkey Fit Out",
-    "paragraphs": [
-     "Space Design Studio offers a fully comprehensive service for both corporate and domestic clients from start to finish. Our complete turnkey solution and build service ensure speed, efficiency and a seamless co-ordination between each element of the process. Our Services range from design advice and conceptualization to full architectural design and site construction facilities, including planning permission submissions and building control recommendations for an array of sections such as municipality requirements and Civil Defense.",
-     "Due to our extensive knowledge coupled with several partnerships with some of the India’s top suppliers is guaranteed to give you a result where attention to detail is paramount.",
-     "Site Supervision It is essential that the quality of the building match the bespoke service that we provide. This means that our site supervisor closely monitors the construction work on a frequent basis. We work with only the best contractors and suppliers to ensure construction is on schedule and of superior standard.",
-     "Quality of Finish Our extensive knowledge of interiors coupled with several partnerships with some of the Delhi’s and UP's top suppliers is guaranteed to give you a result where attention to detail is paramount. Similarly our Professional relationships with all third party contractors, consultants and government officials mean no stone is left unturned.",
-     "Control of Cost Our policy for openness and transparency means that we offer a fully itemized breakdown of the cost of the entire project. A quotation is agreed and signed before the start of the project. As we are not fixed to any specific contractor, we are free to source only the best companies who meet our exacting standards and at a realistic Price."
-    ]
-   },
-   {
-    "heading": "Mission",
-    "paragraphs": [
-     "At Space Design Studio we strive to provide exquisite interior design services in addition to supplying high end furnishing solutions. We value the importance of our relationship with clients and work in partnership thus taking pride in our ever-expanding achievements."
-    ]
-   },
-   {
-    "heading": "Vision",
-    "paragraphs": [
-     "At Space Design Studio we look forward in gaining a leading position in the market by providing exquisite interior design services and high end furniture."
-    ]
    }
   ],
   "images": [
-   "m022",
-   "m023"
+   "m012",
+   "m013",
+   "m014"
   ]
  },
+ "servicePages": [
+  {
+   "slug": "turnkey-fit-out",
+   "title": "Turnkey Fit Out",
+   "paragraphs": [
+    "Space Design Studio offers a fully comprehensive service for both corporate and domestic clients from start to finish. Our complete turnkey solution and build service ensure speed, efficiency and a seamless co-ordination between each element of the process. Our Services range from design advice and conceptualization to full architectural design and site construction facilities, including planning permission submissions and building control recommendations for an array of sections such as municipality requirements and Civil Defense.",
+    "Due to our extensive knowledge coupled with several partnerships with some of the India’s top suppliers is guaranteed to give you a result where attention to detail is paramount.",
+    "Site Supervision It is essential that the quality of the building match the bespoke service that we provide. This means that our site supervisor closely monitors the construction work on a frequent basis. We work with only the best contractors and suppliers to ensure construction is on schedule and of superior standard.",
+    "Quality of Finish Our extensive knowledge of interiors coupled with several partnerships with some of the Delhi’s and UP's top suppliers is guaranteed to give you a result where attention to detail is paramount. Similarly our Professional relationships with all third party contractors, consultants and government officials mean no stone is left unturned.",
+    "Control of Cost Our policy for openness and transparency means that we offer a fully itemized breakdown of the cost of the entire project. A quotation is agreed and signed before the start of the project. As we are not fixed to any specific contractor, we are free to source only the best companies who meet our exacting standards and at a realistic Price."
+   ],
+   "list": [],
+   "images": [
+    "m012",
+    "m013",
+    "m014"
+   ]
+  }
+ ],
  "process": {
-  "heading": "Typical Project Flow",
+  "heading": "The Design Approach",
   "intro": "",
   "steps": [
    {
@@ -201,13 +202,14 @@
   "intro": "Get Touch With Us"
  },
  "labels": {
-  "about": "About Us",
+  "about": "About",
   "services": "Services",
-  "process": "Our Approach",
-  "contact": "Contact Us"
+  "process": "Process",
+  "gallery": "Portfolio",
+  "contact": "Contact"
  },
  "footer": {
-  "about": "Space Design Studio Interiors is a one stop destination in the field of Best Interior Designer In Hyderabad and office interior designers in Hyderabad. We cater to the needs of all the requirements & necessities of Interior designing of your Dream Home and Commercial Space.",
+  "about": "Best Interior Designer In Hyderabad",
   "services": [
    "Hotel & Resturant Interior Design",
    "Residential Interior Design",
@@ -239,39 +241,74 @@
    "alt": "Interior by Space Design Studio, photo 3"
   },
   {
+   "id": "m005",
+   "src": "/media/m005.webp",
+   "w": 443,
+   "h": 340,
+   "alt": "Interior by Space Design Studio, photo 4"
+  },
+  {
+   "id": "m006",
+   "src": "/media/m006.webp",
+   "w": 443,
+   "h": 340,
+   "alt": "Interior by Space Design Studio, photo 5"
+  },
+  {
+   "id": "m007",
+   "src": "/media/m007.webp",
+   "w": 443,
+   "h": 340,
+   "alt": "Interior by Space Design Studio, photo 6"
+  },
+  {
+   "id": "m008",
+   "src": "/media/m008.webp",
+   "w": 443,
+   "h": 340,
+   "alt": "Interior by Space Design Studio, photo 7"
+  },
+  {
+   "id": "m009",
+   "src": "/media/m009.webp",
+   "w": 443,
+   "h": 340,
+   "alt": "Interior by Space Design Studio, photo 8"
+  },
+  {
    "id": "m010",
    "src": "/media/m010.webp",
    "w": 443,
    "h": 340,
-   "alt": "Interior by Space Design Studio, photo 4"
+   "alt": "Interior by Space Design Studio, photo 9"
   },
   {
    "id": "m011",
    "src": "/media/m011.webp",
    "w": 443,
    "h": 340,
-   "alt": "Interior by Space Design Studio, photo 5"
+   "alt": "Interior by Space Design Studio, photo 10"
   },
   {
    "id": "m012",
    "src": "/media/m012.webp",
    "w": 570,
    "h": 370,
-   "alt": "It’s Your Choice by Space Design Studio, photo 1"
+   "alt": "Turnkey Fit Out by Space Design Studio, photo 1"
   },
   {
    "id": "m013",
    "src": "/media/m013.webp",
    "w": 570,
    "h": 370,
-   "alt": "It’s Your Choice by Space Design Studio, photo 2"
+   "alt": "Turnkey Fit Out by Space Design Studio, photo 2"
   },
   {
    "id": "m014",
    "src": "/media/m014.webp",
    "w": 570,
    "h": 370,
-   "alt": "It’s Your Choice by Space Design Studio, photo 3"
+   "alt": "Turnkey Fit Out by Space Design Studio, photo 3"
   },
   {
    "id": "m015",
@@ -279,6 +316,13 @@
    "w": 1920,
    "h": 575,
    "alt": "Awards to Space Design Studio by Space Design Studio, photo 1"
+  },
+  {
+   "id": "m020",
+   "src": "/media/m020.webp",
+   "w": 1920,
+   "h": 300,
+   "alt": "About Us by Space Design Studio, photo 1"
   },
   {
    "id": "m021",
@@ -450,13 +494,14 @@
      "list": [
       "HOME"
      ],
-     "images": []
+     "images": [
+      "m020"
+     ]
     },
     {
-     "heading": "About Us Who are we",
+     "heading": "We deliver best results",
      "paragraphs": [],
      "list": [
-      "ABOUT",
       "TEAM WORK",
       "OUR CLIENTS"
      ],
@@ -522,7 +567,8 @@
      ]
     }
    ],
-   "faq": []
+   "faq": [],
+   "image": "m020"
   },
   {
    "id": "whyus",
@@ -594,7 +640,7 @@
     }
    ],
    "faq": [],
-   "image": "m001"
+   "image": "m020"
   },
   {
    "id": "service-more",
@@ -747,7 +793,8 @@
      "images": []
     }
    ],
-   "faq": []
+   "faq": [],
+   "image": "m020"
   },
   {
    "id": "approach-more",
@@ -798,7 +845,7 @@
     }
    ],
    "faq": [],
-   "image": "m001"
+   "image": "m020"
   },
   {
    "id": "projectexect",
@@ -832,7 +879,7 @@
     }
    ],
    "faq": [],
-   "image": "m001"
+   "image": "m020"
   },
   {
    "id": "contact-more",
