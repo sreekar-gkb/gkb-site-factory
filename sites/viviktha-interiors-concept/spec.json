@@ -1,0 +1,218 @@
+{
+ "palette": {
+  "bg": "#121314",
+  "surface": "#1b1d1d",
+  "raised": "#242728",
+  "ink": "#e9eff2",
+  "muted": "#a1abaf",
+  "accent": "#274060",
+  "accentInk": "#ffffff",
+  "accentText": "#6c92c3",
+  "paper": "#f0f3f8",
+  "paperInk": "#171a1c",
+  "paperMuted": "#5e656a",
+  "paperAccent": "#274060"
+ },
+ "fonts": {
+  "display": "Gentium Basic",
+  "body": "Tinos",
+  "css": "https://fonts.googleapis.com/css2?family=Gentium+Basic:wght@700&family=Tinos:wght@400;700&display=swap",
+  "weight": 700
+ },
+ "motion": "cinematic",
+ "radius": "round",
+ "home": "showcase",
+ "pageImages": {
+  "about": "m001",
+  "products": "m003",
+  "services": "m008",
+  "process": "m009",
+  "careers": "m011",
+  "gallery": "m012",
+  "clients": "m015",
+  "team": "m013",
+  "news": "m014",
+  "blog": "m016",
+  "contact": "m017"
+ },
+ "fontPair": "own-gentium-basic-tinos",
+ "ground": "charcoal",
+ "brandAccent": "#274060",
+ "mode": "light",
+ "rhythm": "ground-first",
+ "shape": "pill",
+ "cards": "glass",
+ "buttons": "pill",
+ "heads": "italic",
+ "eyebrow": "dot",
+ "texture": "none",
+ "recipe": {
+  "hero": "panorama",
+  "about": "stack",
+  "services": "cards",
+  "highlights": "photo",
+  "projects": "wall",
+  "stats": "band",
+  "process": "cards",
+  "reviews": "spotlight",
+  "logos": "cards",
+  "cta": "band",
+  "pageHero": "type",
+  "footer": "panel"
+ },
+ "params": {
+  "hero": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "align": "start"
+  },
+  "about": {
+   "flip": "no",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "services": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "highlights": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "projects": {
+   "ratio": "auto",
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "stats": {
+   "align": "start"
+  },
+  "process": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "reviews": {
+   "orn": "none",
+   "align": "start"
+  },
+  "logos": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "cta": {
+   "orn": "none",
+   "align": "center"
+  },
+  "pageHero": {
+   "orn": "none",
+   "align": "start"
+  },
+  "footer": {
+   "orn": "none",
+   "align": "start",
+   "plane": "layered"
+  },
+  "motion": {
+   "reveal": "rise",
+   "pace": "brisk"
+  }
+ },
+ "layout": {
+  "hero": {
+   "variant": "panorama",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start"
+   }
+  },
+  "about": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "services": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "highlights": {
+   "variant": "photo",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "projects": {
+   "variant": "wall",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "stats": {
+   "variant": "band",
+   "params": {
+    "align": "start"
+   }
+  },
+  "process": null,
+  "reviews": null,
+  "logos": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "cta": {
+   "variant": "band",
+   "params": {
+    "orn": "none",
+    "align": "center"
+   }
+  },
+  "pageHero": {
+   "variant": "type",
+   "params": {
+    "orn": "none",
+    "align": "start"
+   }
+  },
+  "footer": {
+   "variant": "panel",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   }
+  },
+  "motion": {
+   "variant": "cinematic",
+   "params": {
+    "reveal": "rise",
+    "pace": "brisk"
+   }
+  }
+ },
+ "note": "The premium, rounded‑pill aesthetic with glass cards and italic headings highlights Viviktha’s storytelling focus while staying light, elegant, and distinctly different from peer studios. (chosen by openai/gpt-oss-120b; brand colours #486078, #306090, #306078)"
+}

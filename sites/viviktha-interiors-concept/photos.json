@@ -1,0 +1,39 @@
+{
+ "source": "gemini-3.8-flash",
+ "hero": "m023",
+ "intro": "m001",
+ "featured": [
+  "m016",
+  "m011",
+  "m008",
+  "m009",
+  "m003",
+  "m015",
+  "m010"
+ ],
+ "logos": [
+  "m024",
+  "m025",
+  "m026",
+  "m027",
+  "m028",
+  "m029",
+  "m030",
+  "m031",
+  "m032",
+  "m033",
+  "m034"
+ ],
+ "people": [
+  "m007",
+  "m018",
+  "m019",
+  "m020",
+  "m021",
+  "m022"
+ ],
+ "decorative": [
+  "m002"
+ ],
+ "notes": "Features good high-resolution interior photography alongside a large selection of brand partner logos and social/client portraits."
+}

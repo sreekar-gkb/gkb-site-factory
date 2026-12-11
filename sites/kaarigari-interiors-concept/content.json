@@ -1,0 +1,1857 @@
+{
+ "business": {
+  "name": "Kaarigari interiors",
+  "tagline": "",
+  "description": "KAARIGARI INTERIORS is a team of skilled and experienced professionals who specialize in interior design.",
+  "website": "https://kaarigariinteriors.in/",
+  "phones": [
+   "+91 86391 98159"
+  ],
+  "emails": [
+   "kaarigariinteriors@gmail.com"
+  ],
+  "whatsapp": "",
+  "address": "My Home Vihanga Apartment, Gachibowli, Hyderabad – 500046",
+  "hours": "Mon - Sat | 09 AM - 06 PM",
+  "socials": {
+   "facebook": "https://www.facebook.com/karigri83",
+   "youtube": "https://www.youtube.com/@kaarigariinteriors3572",
+   "instagram": "https://www.instagram.com/Kaarigariinteriors/"
+  },
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.5392066065497!2d78.3293736759979!3d17.43388770146231!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb933a2d788ff3%3A0x1ca7de83c2dc794a!2sKaarigari%20interiors!5e0!3m2!1sen!2sin!4v1688022086971!5m2!1sen!2sin",
+  "city": "Hyderabad"
+ },
+ "logo": "/media/logo.webp",
+ "hero": {
+  "heading": "Kaarigari Interiors",
+  "sub": "KAARIGARI INTERIORS is a team of skilled and experienced professionals who specialize in interior design.",
+  "image": "m007",
+  "ctas": [
+   "Call Now",
+   "View Our Works"
+  ]
+ },
+ "intro": {
+  "eyebrow": "About Kaarigari Interiors",
+  "heading": "What we do",
+  "paragraphs": [
+   "We create designs in a collaborative environment enabling us to deliver the client’s ultimate vision. Our designs are current, yet still possess a timeless style generating broad market appeal. Our reputation for outstanding service and our innovative design style creates an extremely successful partnership with our clients.",
+   "It is our passion to constantly pursue fresh inspiration. Our designers continually search for the most compelling design styles and highest quality of materials available. Hours of extensive market research allow us to create each design specific to your target market. We take pride in our work ethic, our eye for innovative designs, and our commitment to our clients."
+  ],
+  "image": "m019",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": "What we do",
+  "items": [
+   {
+    "title": "Ethnic Design",
+    "text": "At Kaarigari Interiors, we have a deep appreciation for traditional craftsmanship and cultural heritage. Our approach to ethnic design is about honoring those traditions while incorporating modern sensibilities. We use rich textures, vibrant colors, and intricate patterns to create spaces that feel warm, welcoming, and full of character.",
+    "image": "m021"
+   },
+   {
+    "title": "Modern Design",
+    "text": "While our love for ethnic design runs deep, we also understand the importance of incorporating modern design elements into our work. From sleek lines to soft color palettes, we use modern design to create spaces that feel fresh and contemporary.",
+    "image": "m003"
+   },
+   {
+    "title": "Contemporary Design",
+    "text": "Contemporary design is all about pushing boundaries and exploring new possibilities. At Kaarigari Interiors, we love to experiment with different materials, textures, and shapes to create spaces that are truly unique.",
+    "image": "m001"
+   }
+  ]
+ },
+ "highlights": {
+  "heading": "About",
+  "items": [
+   {
+    "title": "Love What You Do",
+    "text": "We love what we do, and we want to help you do the same. We’re passionate about creating you a space that helps energise your staff and allows your whole organisation to work to its full potential."
+   },
+   {
+    "title": "Integrity",
+    "text": "To guide you to the right decisions, we’re open in our approach. We’ll explain all the options, so you understand exactly what you’re buying and why, and how much it will cost."
+   },
+   {
+    "title": "Creativity",
+    "text": "Our designers have the skill to define the best creative solutions for your interiors. But our creativity doesn’t stop there. Our whole team has the problem-solving ability to overcome challenges and keep your project on track."
+   },
+   {
+    "title": "Cooperation",
+    "text": "Your satisfaction is our priority. We work in close collaboration with you, taking care to listen and respond to your needs. We even assign you your own project manager to oversee fit out and furnish."
+   }
+  ]
+ },
+ "featured": {
+  "heading": "Projects",
+  "images": [
+   "m017",
+   "m010",
+   "m004",
+   "m015",
+   "m020"
+  ]
+ },
+ "stats": {
+  "items": [
+   {
+    "value": "2017",
+    "label": "Creating stunning homes since"
+   }
+  ]
+ },
+ "testimonials": {
+  "heading": "CUSTOMER SAYS",
+  "intro": "",
+  "items": [
+   {
+    "quote": "Kaarigari team listened to me and helped me figure out what did and didn’t work… and all within budget! The final product was good – bright and welcoming, tasteful and unique, and very much reflective of our personal taste. Pooja Gande, Hyderabad",
+    "name": "Pooja Gande",
+    "role": ""
+   },
+   {
+    "quote": "Kaarigari Interiors has given us very space-saving designs & cost-effective means to furnish our office & training infra. I highly recommend their work!! Shravanti, Hyderabad",
+    "name": "Shravanti",
+    "role": ""
+   },
+   {
+    "quote": "Although ‘Kaarigari Interiors came highly recommended, I still decided to research other designers. After meeting some others and obtaining quotes I knew ‘Kaarigari Interiors was the best fit. I felt comfortable with Kaarigari Interiors knowledge, contacts and pricing. They had amazing suggestions and assisted steps in my renovation. My final outcome has been producing nothing but compliments and I will not hesitate to refer ‘Kaarigari Interiors to all of my family, friends & clients. I honestly do look forward to the renovation of my commercial place but when that time comes ‘Kaarigari Interiors will be hired again! Payal Gupta, Hyderabad",
+    "name": "Payal Gupta",
+    "role": ""
+   },
+   {
+    "quote": "We wanted to drop a short note against ‘Kaarigari Interiors ’ to thank for the excellent job done on our new home. Your Interior Design services were outstanding!! We were particularly pleased with your recommendations for our all rooms ceiling designs. We could not have done it without you the unusual treatment for kitchen furniture. Kaarigari Interiors , your services were satisfied & excellent! Yogesh Agrawal, Hyderabad",
+    "name": "Yogesh Agrawal",
+    "role": ""
+   },
+   {
+    "quote": "Kaarigari Interiors has provided the creativity and attention needed to completely transform our facility. Their professional staff listened to our needs and were diligent in making sure even the smallest details were considered in the design. During construction, they were very responsive to questions and always prompt to answer. This project would not have been the same without their expertise by our sides. Our highest recommendations for this talented team! Radhika, Hyderabad",
+    "name": "Radhika",
+    "role": ""
+   },
+   {
+    "quote": "Beautifying a home is an art and Kaarigari Interiors excelled in it with perfection. They provided us with new designs and still tried to fit them in our budget. They have a very professional team. Kaarigari Designers get involved in each minute discussion/suggestion and starves for your satisfaction. Her timely visits to the site and passion to deliver quality output within time separates them from others. I highly recommend their service to everyone!!! Mahesh, Hyderabad",
+    "name": "Mahesh",
+    "role": ""
+   },
+   {
+    "quote": "Very beautiful design work, I really love the intricacies that you bring so subtly. Keep up the good work and all the best for the future. Sagar, Hyderabad",
+    "name": "Sagar",
+    "role": ""
+   },
+   {
+    "quote": "Very good and committed people. What I like the most is that they Worked for us very passionately. Ritu, Hyderabad",
+    "name": "Ritu",
+    "role": ""
+   },
+   {
+    "quote": "It was our good fortune to contact Kaarigari Interiors to help us solve our dilemmas. They provided several options and were so perceptive about our style and preferences. From start to finish she listened to us and paid attention to all details whether large or small. We were so fortunate that most competent tradespeople were chosen for our project. The results are fantastic. In the future, we would like to do additional work in our home and will most certainly turn to Kaarigiri Interiors to facilitate the project. Vinay, Hyderabad",
+    "name": "Vinay",
+    "role": ""
+   },
+   {
+    "quote": "Kaarigari team listened to me and helped me figure out what did and didn’t work… and all within budget! The final product was good – bright and welcoming, tasteful and unique, and very much reflective of our personal taste. Pooja Gande, Hyderabad",
+    "name": "Pooja Gande",
+    "role": ""
+   },
+   {
+    "quote": "Kaarigari Interiors has given us very space-saving designs & cost-effective means to furnish our office & training infra. I highly recommend their work!! Shravanti, Hyderabad",
+    "name": "Shravanti",
+    "role": ""
+   },
+   {
+    "quote": "Although ‘Kaarigari Interiors came highly recommended, I still decided to research other designers. After meeting some others and obtaining quotes I knew ‘Kaarigari Interiors was the best fit. I felt comfortable with Kaarigari Interiors knowledge, contacts and pricing. They had amazing suggestions and assisted steps in my renovation. My final outcome has been producing nothing but compliments and I will not hesitate to refer ‘Kaarigari Interiors to all of my family, friends & clients. I honestly do look forward to the renovation of my commercial place but when that time comes ‘Kaarigari Interiors will be hired again! Payal Gupta, Hyderabad",
+    "name": "Payal Gupta",
+    "role": ""
+   },
+   {
+    "quote": "We wanted to drop a short note against ‘Kaarigari Interiors ’ to thank for the excellent job done on our new home. Your Interior Design services were outstanding!! We were particularly pleased with your recommendations for our all rooms ceiling designs. We could not have done it without you the unusual treatment for kitchen furniture. Kaarigari Interiors , your services were satisfied & excellent! Yogesh Agrawal, Hyderabad",
+    "name": "Yogesh Agrawal",
+    "role": ""
+   },
+   {
+    "quote": "Kaarigari Interiors has provided the creativity and attention needed to completely transform our facility. Their professional staff listened to our needs and were diligent in making sure even the smallest details were considered in the design. During construction, they were very responsive to questions and always prompt to answer. This project would not have been the same without their expertise by our sides. Our highest recommendations for this talented team! Radhika, Hyderabad",
+    "name": "Radhika",
+    "role": ""
+   },
+   {
+    "quote": "Beautifying a home is an art and Kaarigari Interiors excelled in it with perfection. They provided us with new designs and still tried to fit them in our budget. They have a very professional team. Kaarigari Designers get involved in each minute discussion/suggestion and starves for your satisfaction. Her timely visits to the site and passion to deliver quality output within time separates them from others. I highly recommend their service to everyone!!! Mahesh, Hyderabad",
+    "name": "Mahesh",
+    "role": ""
+   },
+   {
+    "quote": "Very beautiful design work, I really love the intricacies that you bring so subtly. Keep up the good work and all the best for the future. Sagar, Hyderabad",
+    "name": "Sagar",
+    "role": ""
+   },
+   {
+    "quote": "Very good and committed people. What I like the most is that they Worked for us very passionately. Ritu, Hyderabad",
+    "name": "Ritu",
+    "role": ""
+   },
+   {
+    "quote": "It was our good fortune to contact Kaarigari Interiors to help us solve our dilemmas. They provided several options and were so perceptive about our style and preferences. From start to finish she listened to us and paid attention to all details whether large or small. We were so fortunate that most competent tradespeople were chosen for our project. The results are fantastic. In the future, we would like to do additional work in our home and will most certainly turn to Kaarigiri Interiors to facilitate the project. Vinay, Hyderabad",
+    "name": "Vinay",
+    "role": ""
+   }
+  ]
+ },
+ "aboutPage": {
+  "heading": "About Kaarigari Interiors",
+  "intro": [
+   "We have successfully completed numerous turnkey interior projects in Hyderabad, with a special focus on Gates Society. Some of the notable projects we have worked on include “My Home Vihanga”, “Aparna Serene Park,” “My Home Avatar”, “Prestige High field”, “Rajapushpa Atria”, “My Home Krish”, and “My Home Mangala”.",
+   "KAARIGARI INTERIORS is a team of skilled and experienced professionals who specialize in interior design.",
+   "They have been creating stunning homes since 2017, earning praise from their satisfied clients.",
+   "Their passion for creativity and design is evident in their work. They prioritize client satisfaction and provide assistance throughout the entire execution process, from vendor and material selection to contractor management.",
+   "KAARIGARI INTERIORS is dedicated to ensuring customer satisfaction and making their dream home space meaningful."
+  ],
+  "sections": [
+   {
+    "heading": "Love What You Do",
+    "paragraphs": [
+     "We love what we do, and we want to help you do the same. We’re passionate about creating you a space that helps energise your staff and allows your whole organisation to work to its full potential."
+    ]
+   },
+   {
+    "heading": "Integrity",
+    "paragraphs": [
+     "To guide you to the right decisions, we’re open in our approach. We’ll explain all the options, so you understand exactly what you’re buying and why, and how much it will cost."
+    ]
+   },
+   {
+    "heading": "Creativity",
+    "paragraphs": [
+     "Our designers have the skill to define the best creative solutions for your interiors. But our creativity doesn’t stop there. Our whole team has the problem-solving ability to overcome challenges and keep your project on track."
+    ]
+   },
+   {
+    "heading": "Cooperation",
+    "paragraphs": [
+     "Your satisfaction is our priority. We work in close collaboration with you, taking care to listen and respond to your needs. We even assign you your own project manager to oversee fit out and furnish."
+    ]
+   },
+   {
+    "heading": "Design Process",
+    "paragraphs": [
+     "At Kaarigari Interiors, we believe that the design process should be collaborative and fun. We start by getting to know our clients and understanding their needs, preferences, and lifestyle. From there, we work together to create a design plan that reflects their unique vision. Once the design plan is finalized, we get to work bringing it to life. We source materials, furniture, and decor from a variety of vendors to ensure that every piece is just right. Throughout the process, we keep our clients informed and involved, so that the final result is a space that truly feels like home."
+    ]
+   },
+   {
+    "heading": "Conclusion",
+    "paragraphs": [
+     "Thank you for considering Kaarigari Interiors for your interior design needs. We believe that our unique blend of ethnic, modern, and contemporary design elements can help transform your space into a soulful expression of your personality and style. If you’re looking to design your entire home, we would be honored to work with you. Contact us today to schedule a consultation and let’s start creating something beautiful together."
+    ]
+   }
+  ],
+  "images": [
+   "m010",
+   "m001"
+  ]
+ },
+ "servicePages": [
+  {
+   "slug": "ethnic-design",
+   "title": "Ethnic Design",
+   "paragraphs": [
+    "At Kaarigari Interiors, we have a deep appreciation for traditional craftsmanship and cultural heritage. Our approach to ethnic design is about honoring those traditions while incorporating modern sensibilities. We use rich textures, vibrant colors, and intricate patterns to create spaces that feel warm, welcoming, and full of character.",
+    "Whether it’s a hand-carved wooden door, a colorful tapestry, or a vintage rug, we believe that every piece has a story to tell. By incorporating these unique pieces into our designs, we create spaces that are truly one-of-a-kind."
+   ],
+   "list": [],
+   "images": [
+    "m021"
+   ]
+  },
+  {
+   "slug": "modern-design",
+   "title": "Modern Design",
+   "paragraphs": [
+    "While our love for ethnic design runs deep, we also understand the importance of incorporating modern design elements into our work. From sleek lines to soft color palettes, we use modern design to create spaces that feel fresh and contemporary.",
+    "At Kaarigari Interiors, we believe that modern design is about finding a balance between form and function. We strive to create spaces that are not only beautiful but also practical and comfortable for everyday living."
+   ],
+   "list": [],
+   "images": [
+    "m003"
+   ]
+  },
+  {
+   "slug": "contemporary-design",
+   "title": "Contemporary Design",
+   "paragraphs": [
+    "Contemporary design is all about pushing boundaries and exploring new possibilities. At Kaarigari Interiors, we love to experiment with different materials, textures, and shapes to create spaces that are truly unique.",
+    "Our contemporary designs are characterized by their boldness and creativity. Whether it’s an abstract sculpture or a statement lighting fixture, we believe that every space should have at least one element that sparks joy and ignites the imagination."
+   ],
+   "list": [],
+   "images": [
+    "m001"
+   ]
+  }
+ ],
+ "gallery": {
+  "groups": [
+   {
+    "title": "Projects",
+    "images": [
+     "m005",
+     "m003",
+     "m004",
+     "m005",
+     "m006",
+     "m007",
+     "m015",
+     "m016",
+     "m017",
+     "m018",
+     "m002"
+    ]
+   }
+  ]
+ },
+ "blog": {
+  "intro": [],
+  "posts": [
+   {
+    "image": "m020",
+    "title": "Small Bedroom Decor Ideas",
+    "text": "When it comes to decorating a small bedroom, it can be challenging to create a space that is both functional and stylish. However, with a little creativity and some smart"
+   },
+   {
+    "image": "m019",
+    "title": "Bedroom False Ceiling Design Guidelines",
+    "text": "False ceiling in bedroom is used to provide false suspended plane just below the ceiling to hide the services and for temperature control(insulation) and better bedroom design aesthetics. False"
+   },
+   {
+    "image": "m009",
+    "title": "Vastu shastra tips for home decor",
+    "text": "With modernization taking over, people are focusing on fresh plans, brand new concepts, and new ideas. These days everyone likes adding a unique taste and luxury to things. Interior design is"
+   },
+   {
+    "image": "m004",
+    "title": "Importance of Lighting in Interior Designing",
+    "text": "The lighting significantly influences the ambience and general mood of a space. A room might appear larger with the proper lighting arrangement. Making an old room look fresh or"
+   },
+   {
+    "image": "m009",
+    "title": "Pinterest Ideas for Interior Designing",
+    "text": "Over the last few months, I have had several conversations with customers about Pinterest. The most interesting one was with a lady who was looking for complete redesign and"
+   },
+   {
+    "image": "m020",
+    "title": "Small Bedroom Decor Ideas",
+    "text": "When it comes to decorating a small bedroom, it can be challenging to create a space that is both functional and stylish. However, with a little creativity and some smart"
+   },
+   {
+    "image": "m019",
+    "title": "Bedroom False Ceiling Design Guidelines",
+    "text": "False ceiling in bedroom is used to provide false suspended plane just below the ceiling to hide the services and for temperature control(insulation) and better bedroom design aesthetics. False"
+   },
+   {
+    "image": "m004",
+    "title": "Importance of Lighting in Interior Designing",
+    "text": "The lighting significantly influences the ambience and general mood of a space. A room might appear larger with the proper lighting arrangement. Making an old room look fresh or"
+   },
+   {
+    "image": "m009",
+    "title": "Pinterest Ideas for Interior Designing",
+    "text": "Over the last few months, I have had several conversations with customers about Pinterest. The most interesting one was with a lady who was looking for complete redesign and"
+   }
+  ]
+ },
+ "contact": {
+  "heading": "Contact",
+  "intro": "My Home Vihanga Apartment, Gachibowli, Hyderabad – 500046"
+ },
+ "labels": {
+  "about": "About",
+  "services": "What We Do",
+  "gallery": "Projects",
+  "blog": "Blogs",
+  "contact": "Contact"
+ },
+ "footer": {
+  "about": "KAARIGARI INTERIORS is a team of skilled and experienced professionals who specialize in interior design.",
+  "services": [
+   "Ethnic Design",
+   "Modern Design",
+   "Contemporary Design"
+  ]
+ },
+ "images": [
+  {
+   "id": "m001",
+   "src": "/media/m001.webp",
+   "w": 1920,
+   "h": 1280,
+   "alt": "Contemporary Design by Kaarigari interiors, photo 1"
+  },
+  {
+   "id": "m002",
+   "src": "/media/m002.webp",
+   "w": 750,
+   "h": 499,
+   "alt": "Projects by Kaarigari interiors, photo 1"
+  },
+  {
+   "id": "m003",
+   "src": "/media/m003.webp",
+   "w": 1920,
+   "h": 1280,
+   "alt": "Modern Design by Kaarigari interiors, photo 1"
+  },
+  {
+   "id": "m004",
+   "src": "/media/m004.webp",
+   "w": 1920,
+   "h": 1280,
+   "alt": "Projects by Kaarigari interiors, photo 3"
+  },
+  {
+   "id": "m005",
+   "src": "/media/m005.webp",
+   "w": 1080,
+   "h": 720,
+   "alt": "Projects by Kaarigari interiors, photo 4"
+  },
+  {
+   "id": "m006",
+   "src": "/media/m006.webp",
+   "w": 750,
+   "h": 499,
+   "alt": "Projects by Kaarigari interiors, photo 5"
+  },
+  {
+   "id": "m007",
+   "src": "/media/m007.webp",
+   "w": 1920,
+   "h": 1280,
+   "alt": "Projects by Kaarigari interiors, photo 6"
+  },
+  {
+   "id": "m009",
+   "src": "/media/m009.webp",
+   "w": 1920,
+   "h": 767,
+   "alt": "Vastu shastra tips for home decor by Kaarigari interiors"
+  },
+  {
+   "id": "m010",
+   "src": "/media/m010.webp",
+   "w": 1920,
+   "h": 1280,
+   "alt": "Interior by Kaarigari interiors, photo 9"
+  },
+  {
+   "id": "m015",
+   "src": "/media/m015.webp",
+   "w": 1920,
+   "h": 1280,
+   "alt": "Projects by Kaarigari interiors, photo 7"
+  },
+  {
+   "id": "m016",
+   "src": "/media/m016.webp",
+   "w": 750,
+   "h": 499,
+   "alt": "Projects by Kaarigari interiors, photo 8"
+  },
+  {
+   "id": "m017",
+   "src": "/media/m017.webp",
+   "w": 1920,
+   "h": 1280,
+   "alt": "Projects by Kaarigari interiors, photo 9"
+  },
+  {
+   "id": "m018",
+   "src": "/media/m018.webp",
+   "w": 750,
+   "h": 499,
+   "alt": "Projects by Kaarigari interiors, photo 10"
+  },
+  {
+   "id": "m019",
+   "src": "/media/m019.webp",
+   "w": 1350,
+   "h": 900,
+   "alt": "Bedroom False Ceiling Design Guidelines by Kaarigari interiors, photo 1"
+  },
+  {
+   "id": "m020",
+   "src": "/media/m020.webp",
+   "w": 1920,
+   "h": 1280,
+   "alt": "Mirrors by Kaarigari interiors, photo 1"
+  },
+  {
+   "id": "m021",
+   "src": "/media/m021.webp",
+   "w": 1080,
+   "h": 720,
+   "alt": "Ethnic Design by Kaarigari interiors, photo 1"
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "from": "/",
+   "label": "Home",
+   "kind": "home"
+  },
+  {
+   "path": "/about",
+   "from": "/about",
+   "label": "About Us",
+   "kind": "about",
+   "more": "about-more"
+  },
+  {
+   "path": "/projects",
+   "from": "/projects",
+   "label": "Projects",
+   "kind": "gallery",
+   "more": "projects-more"
+  },
+  {
+   "path": "/blogs",
+   "from": "/blogs",
+   "label": "Blogs",
+   "kind": "blog",
+   "more": "blogs-more"
+  },
+  {
+   "path": "/contact",
+   "from": "/contact",
+   "label": "Contact",
+   "kind": "contact",
+   "more": "contact-more"
+  },
+  {
+   "path": "/blogs/5-things-that-take-a-room-from-good-to-great",
+   "from": "/blogs/5-things-that-take-a-room-from-good-to-great",
+   "label": "Vastu shastra tips for home decor",
+   "kind": "page",
+   "ref": "blogs-5-things-that-take-a-room-from-good-to-great"
+  },
+  {
+   "path": "/blogs/9-unique-and-unusual-ways-to-display-your-tv",
+   "from": "/blogs/9-unique-and-unusual-ways-to-display-your-tv",
+   "label": "Bedroom False Ceiling Design Guidelines",
+   "kind": "page",
+   "ref": "blogs-9-unique-and-unusual-ways-to-display-your-tv"
+  },
+  {
+   "path": "/blogs/the-5-secrets-to-pulling-off-simple-minimal-design",
+   "from": "/blogs/the-5-secrets-to-pulling-off-simple-minimal-design",
+   "label": "Small Bedroom Decor Ideas",
+   "kind": "page",
+   "ref": "blogs-the-5-secrets-to-pulling-off-simple-minimal-design"
+  },
+  {
+   "path": "/blogs/how-to-make-a-huge-impact-with-multiples",
+   "from": "/blogs/how-to-make-a-huge-impact-with-multiples",
+   "label": "Pinterest Ideas for Interior Designing",
+   "kind": "page",
+   "ref": "blogs-how-to-make-a-huge-impact-with-multiples"
+  },
+  {
+   "path": "/blogs/our-favorite-home-decor-trends-of-the-year",
+   "from": "/blogs/our-favorite-home-decor-trends-of-the-year",
+   "label": "Importance of Lighting in Interior Designing",
+   "kind": "page",
+   "ref": "blogs-our-favorite-home-decor-trends-of-the-year"
+  },
+  {
+   "path": "/blogs/portfolio/my-home-mangala-3-bhk-1800-sqft",
+   "from": "/blogs/portfolio/my-home-mangala-3-bhk-1800-sqft",
+   "label": "My Home Mangala, 3 BHK, 1800 sqft",
+   "kind": "page",
+   "ref": "blogs-portfolio-my-home-mangala-3-bhk-1800-sqft"
+  },
+  {
+   "path": "/blogs/portfolio/my-home-mangala-3-bhk-1900-sqft",
+   "from": "/blogs/portfolio/my-home-mangala-3-bhk-1900-sqft",
+   "label": "My Home Mangala, 3 BHK, 1900 sqft",
+   "kind": "page",
+   "ref": "blogs-portfolio-my-home-mangala-3-bhk-1900-sqft"
+  },
+  {
+   "path": "/blogs/portfolio/my-home-vihanga-3-bhk-1835-sqft",
+   "from": "/blogs/portfolio/my-home-vihanga-3-bhk-1835-sqft",
+   "label": "My Home Vihanga, 3 BHK, 1835 sqft",
+   "kind": "page",
+   "ref": "blogs-portfolio-my-home-vihanga-3-bhk-1835-sqft"
+  },
+  {
+   "path": "/blogs/portfolio/my-home-mangala-2-bhk-1315-sqft",
+   "from": "/blogs/portfolio/my-home-mangala-2-bhk-1315-sqft",
+   "label": "My Home Mangala, 2 BHK, 1315 sqft",
+   "kind": "page",
+   "ref": "blogs-portfolio-my-home-mangala-2-bhk-1315-sqft"
+  },
+  {
+   "path": "/blogs/portfolio/my-home-avatar-3-bhk-1900-sqft",
+   "from": "/blogs/portfolio/my-home-avatar-3-bhk-1900-sqft",
+   "label": "My Home Avatar, 3 BHK, 1900 sqft",
+   "kind": "page",
+   "ref": "blogs-portfolio-my-home-avatar-3-bhk-1900-sqft"
+  },
+  {
+   "path": "/blogs/portfolio/my-home-avatar-2-bhk-1315-sqft",
+   "from": "/blogs/portfolio/my-home-avatar-2-bhk-1315-sqft",
+   "label": "My Home Avatar, 2 BHK, 1315 sqft",
+   "kind": "page",
+   "ref": "blogs-portfolio-my-home-avatar-2-bhk-1315-sqft"
+  },
+  {
+   "path": "/blogs/portfolio/my-home-vihanga-2160-sqft-1001",
+   "from": "/blogs/portfolio/my-home-vihanga-2160-sqft-1001",
+   "label": "blogs/portfolio/my home vihanga 2160 sqft",
+   "kind": "page",
+   "ref": "blogs-portfolio-my-home-vihanga-2160-sqft-1001"
+  },
+  {
+   "path": "/blogs/process/contemporary-design",
+   "from": "/blogs/process/contemporary-design",
+   "label": "Contemporary Design",
+   "kind": "page",
+   "ref": "blogs-process-contemporary-design"
+  },
+  {
+   "path": "/blogs/process/modern-design",
+   "from": "/blogs/process/modern-design",
+   "label": "Modern Design",
+   "kind": "page",
+   "ref": "blogs-process-modern-design"
+  },
+  {
+   "path": "/blogs/process/meet-agree",
+   "from": "/blogs/process/meet-agree",
+   "label": "Ethnic Design",
+   "kind": "page",
+   "ref": "blogs-process-meet-agree"
+  },
+  {
+   "path": "/blogs/service/ethnic-design",
+   "from": "/blogs/service/ethnic-design",
+   "label": "Ethnic Design",
+   "kind": "service",
+   "ref": "ethnic-design",
+   "more": "blogs-service-ethnic-design-more"
+  },
+  {
+   "path": "/blogs/service/office-design",
+   "from": "/blogs/service/office-design",
+   "label": "Office Design",
+   "kind": "page",
+   "ref": "blogs-service-office-design"
+  },
+  {
+   "path": "/blogs/service/commercial-design",
+   "from": "/blogs/service/commercial-design",
+   "label": "Commercial Design",
+   "kind": "page",
+   "ref": "blogs-service-commercial-design"
+  },
+  {
+   "path": "/blogs/testimonial/michael",
+   "from": "/blogs/testimonial/michael",
+   "label": "Vinay",
+   "kind": "page",
+   "ref": "blogs-testimonial-michael"
+  },
+  {
+   "path": "/blogs/testimonial/patrick",
+   "from": "/blogs/testimonial/patrick",
+   "label": "Ritu",
+   "kind": "page",
+   "ref": "blogs-testimonial-patrick"
+  },
+  {
+   "path": "/blogs/testimonial/james",
+   "from": "/blogs/testimonial/james",
+   "label": "Sagar",
+   "kind": "page",
+   "ref": "blogs-testimonial-james"
+  },
+  {
+   "path": "/blogs/testimonial/mahesh",
+   "from": "/blogs/testimonial/mahesh",
+   "label": "Mahesh",
+   "kind": "page",
+   "ref": "blogs-testimonial-mahesh"
+  },
+  {
+   "path": "/blogs/testimonial/radhika",
+   "from": "/blogs/testimonial/radhika",
+   "label": "Radhika",
+   "kind": "page",
+   "ref": "blogs-testimonial-radhika"
+  },
+  {
+   "path": "/blogs/testimonial/yogesh-agrawal",
+   "from": "/blogs/testimonial/yogesh-agrawal",
+   "label": "Yogesh Agrawal",
+   "kind": "page",
+   "ref": "blogs-testimonial-yogesh-agrawal"
+  },
+  {
+   "path": "/blogs/testimonial/payal-gupta",
+   "from": "/blogs/testimonial/payal-gupta",
+   "label": "Payal Gupta",
+   "kind": "page",
+   "ref": "blogs-testimonial-payal-gupta"
+  },
+  {
+   "path": "/blogs/testimonial/shravanti",
+   "from": "/blogs/testimonial/shravanti",
+   "label": "Shravanti",
+   "kind": "page",
+   "ref": "blogs-testimonial-shravanti"
+  },
+  {
+   "path": "/blogs/testimonial/pooja-gande",
+   "from": "/blogs/testimonial/pooja-gande",
+   "label": "Pooja Gande",
+   "kind": "page",
+   "ref": "blogs-testimonial-pooja-gande"
+  },
+  {
+   "path": "/blogs/process",
+   "from": "/blogs/process",
+   "label": "Process",
+   "kind": "page",
+   "ref": "blogs-process"
+  },
+  {
+   "path": "/blogs/service",
+   "from": "/blogs/service",
+   "label": "Services",
+   "kind": "page",
+   "ref": "blogs-service"
+  },
+  {
+   "path": "/blogs/testimonial",
+   "from": "/blogs/testimonial",
+   "label": "Testimonials",
+   "kind": "page",
+   "ref": "blogs-testimonial"
+  }
+ ],
+ "menu": [
+  {
+   "label": "Home",
+   "path": "/",
+   "children": []
+  },
+  {
+   "label": "About Us",
+   "path": "/about",
+   "children": []
+  },
+  {
+   "label": "Projects",
+   "path": "/projects",
+   "children": []
+  },
+  {
+   "label": "Blogs",
+   "path": "/blogs",
+   "children": []
+  },
+  {
+   "label": "Contact",
+   "path": "/contact",
+   "children": []
+  }
+ ],
+ "extraPages": [
+  {
+   "id": "about-more",
+   "title": "About Us",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [
+      "HOME"
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "projects-more",
+   "title": "Projects",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [
+      "HOME"
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "blogs-more",
+   "title": "Blogs",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [
+      "HOME"
+     ],
+     "images": []
+    },
+    {
+     "heading": "Tags",
+     "paragraphs": [],
+     "list": [
+      "Bedroom Designing Ideas",
+      "css3",
+      "Home Decor",
+      "html5",
+      "Interior Designing",
+      "Lighting",
+      "Pinterest",
+      "Vastu Shastra"
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "contact-more",
+   "title": "Contact",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [
+      "HOME"
+     ],
+     "images": []
+    },
+    {
+     "heading": "Send Us Message",
+     "paragraphs": [
+      "Your Home Type * —Please choose an option— Bungalow Flat/Apartment",
+      "Size Of Your Home * —Please choose an option— 2 BHK 3 BHK 4 BHK 5 BHK 6+ BHK",
+      "Full Name * Mobile Number * Email * Location (City Name) *"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Contact Info",
+     "paragraphs": [
+      "Open: Monday – Saturday 09:00 – 18:00"
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "blogs-5-things-that-take-a-room-from-good-to-great",
+   "title": "Vastu shastra tips for home decor",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [
+      "With modernization taking over, people are focusing on fresh plans, brand new concepts, and new ideas. These days everyone likes adding a unique taste and luxury to things. Interior design is coming out of the closet and it is definitely attracting an audience. Home decor is all about different architecture, using colors, carvings, etc.",
+      "However, a lot of times, if one designs a house without proper consideration, it can bring bad luck and lead to various problems. Many residents feel discomforted, irritated and disconnected when their house placement is wrong. The science of architecture is known as Vastu shastra. This also covers the entire concept of interior design which brings to you a house that is full of wealth, happiness, and health."
+     ],
+     "list": [
+      "HOME",
+      "HOME DECOR"
+     ],
+     "images": []
+    },
+    {
+     "heading": "1. House zones",
+     "paragraphs": [
+      "The house zones are distributed into two zones known as the positive and negative zones. According to Vastu shastra, the positive zone is supposed to be kept light as compared to the negative zone. The positive zones are northeast, north, or east direction, on the other hand, negative zones are south-west, south, or west direction."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "2. Interior of the kitchen",
+     "paragraphs": [
+      "The kitchen is one of the most important places in your house, where all your food is kept. The kitchen is powered by the fire element and helps us in gaining good health. According to Vastu shastra, heating appliances like the oven and microwave are supposed to be placed in the southeast direction, whereas the stove and other electrical appliances should be kept in the right direction. The kitchen sink must be in ‘L’ shape and facing in the northern direction."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "3. Curtains",
+     "paragraphs": [
+      "Curtains are used to make the room look elegant as well as cover the area of excess cold and heat. According to Vastu shastra, one should use dark-colored curtains like grey, red, or black for the living room whereas light-colored curtains for the bedroom. By matching them with the furniture, you can use dark and heavy curtains in the negative zone of the house. Don’t use the wrong curtains in the wrong zone as it can attract problems and diseases. Hence, consult a Vastu professional before purchasing curtains."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "4. Mirrors",
+     "paragraphs": [
+      "It is known that whatever touches the mirror automatically multiplies and reflects. According to Vastu shastra, one should be cautious around a mirror as it can lead to misery and losses. Always remember to use mirrors in the positive zones of your houses as it attracts positivity. To flush the negative energies out of your house, mirrors must be kept facing the east or the north. It is advisable to keep the mirror covered at night."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "5. Ceiling",
+     "paragraphs": [
+      "In order to live a balanced life, Vastu shastra advises that the interior design of a ceiling should be flat and not carved. Avoid depressed or falling ceilings in your bedrooms. Remember that a flat ceiling works like a charm for residential properties."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "6. Lighting",
+     "paragraphs": [
+      "A house that doesn’t have enough light is considered to be full of negativity and darkness. Vastu shastra suggests using bright lights in your home. Remember to discard any dim or damaged lights."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "7. Colours",
+     "paragraphs": [
+      "Colour adds substance to one’s life and reflects a person’s personality. According to Vastu shastra, one should use bright and soft colors to keep your house soothing and relaxing. Don’t use dark colors on the walls as they attract negative energies and lead to an aura full of darkness.",
+      "Vastu shastra is a very powerful science of home decor that ensures good luck. When you are planning to change your interior design, also opt for someone who can help you with the Vastu of your home and make it happy and even more amazing.",
+      "Disclaimer: The views expressed above are for informational purposes only based on industry reports and related news stories. PropertyPistol does not guarantee the accuracy, completeness, or reliability of the information and shall not be held responsible for any action taken based on the published information.",
+      "Home Decor",
+      "Home Decor , Vastu Shastra"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Share:",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "0 Comments",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Leave A Reply",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": [],
+   "image": "m009"
+  },
+  {
+   "id": "blogs-9-unique-and-unusual-ways-to-display-your-tv",
+   "title": "Bedroom False Ceiling Design Guidelines",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [
+      "False ceiling in bedroom is used to provide false suspended plane just below the ceiling to hide the services and for temperature control(insulation) and better bedroom design aesthetics.",
+      "False ceiling design of bedroom is one of the most important aspect of your bedroom interior design. False ceiling for bedroom serves multiple purposes. It enhances the look of your bedroom, it keeps your room cooler, it hides all electrical and ac pipes, better lighting options.",
+      "We’re going to discuss everything you need to learn about bedroom false ceiling designs. Keep reading to learn everything you need to learn about the purpose of false ceiling for bedroom design."
+     ],
+     "list": [
+      "HOME",
+      "HOME DECOR"
+     ],
+     "images": [
+      "m019"
+     ]
+    },
+    {
+     "heading": "How To Design A Perfect False Ceiling For Your Bedroom",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m019"
+     ]
+    },
+    {
+     "heading": "Types of False Ceiling",
+     "paragraphs": [
+      "The major classification of false ceilings based on materials used are listed below,",
+      "•Gypsum Ceiling •Plaster of Paris Ceiling •Fiber Ceiling •Wooden Ceiling •Glass Ceiling •Metal Ceiling •Synthetic Leather or Cloth Ceiling"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Gypsum False Ceiling",
+     "paragraphs": [
+      "Gypsum false ceiling is sound insulated, lightweight, soft, fire resistance and thermally insulated.",
+      "These come in square and rectangular panels of varied sizes.",
+      "These boards are suspended with a supporting framework below the ceiling.",
+      "These can be easily painted, laminated, or wallpapered as per requirement. for better finishing and aesthetics of the room."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Plaster of Paris Ceiling",
+     "paragraphs": [
+      "Plaster of Paris (POP) is used majorly false ceiling for the interior of the buildings. POP ceilings very similar to gypsum ceilings but are less durable.",
+      "POP false ceiling is attractive, needs regular maintenance, and develops cracks within a first few years.",
+      "POP is widely used as it is excellent insulators for both heat and cold.",
+      "It helps one achieve smooth and clean false ceiling design.",
+      "Note: We don’t recommend using POP false ceiling in your bedroom. It’s cheaper than Gypsum false ceiling, so if you’re short on budget you can use POP ceiling otherwise don’t. It may develop cracks within a few years and will need regular maintenance."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Wooden False Ceiling",
+     "paragraphs": [
+      "Wood is used in the false ceiling due to its natural beautiful patterns and textures.",
+      "It is one of the costliest options for a false ceiling but can be used as a part of a false ceiling to cut the cost.",
+      "Various finishes can be used for wooden false ceiling. Disadvantages of the wooden false ceiling are warping, termite protection and thermal control in the interior with balanced humidity.",
+      "You can mix up wood + gypsum to add more creativity to your design."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Metal Ceiling",
+     "paragraphs": [
+      "Tough it is generally not used directly in the bedroom false ceiling but can be used in bathrooms or dressing area.",
+      "galvanized iron and aluminium are widely used because of its strength and durability.",
+      "The cost is generally low as it is easy to install as well as access.",
+      "Synthetic Leather or Cloth Ceiling",
+      "Leather or cloth ceilings are nowadays widely used in the false ceiling due to its lightweight and appealing character.",
+      "Freedom in design with beautiful aesthetics at a low price makes this material a prime choice of many designers in today’s era.",
+      "The disadvantage of this ceiling is it requires regular cleaning dust may be layered over a certain time.",
+      "You can also use metal and gypsum together for the false ceiling design for your bedroom"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Glass Ceiling",
+     "paragraphs": [
+      "You can also add an element of glass to your ceiling design. However, glass ceilings are not in trend right now but huge in 80’s and 90’s. If you’re old enough you’ve probably seen these glass ceilings in Bollywood movies.",
+      "We do not recommend using glass ceiling anymore. They hard to install, the finish is usually not very good and very hard to maintain.",
+      "You can use various types of glass for the ceiling. Use the back painted, transparent, translucent glass.",
+      "Again your glass ceiling need not be complete glass. You can add pieces of glass in the gypsum ceiling."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Cloth Ceiling",
+     "paragraphs": [
+      "Cloth ceilings serve aesthetics more than functionality. They may to insulate your room heat or cold but will definitely add glamour to your bedroom design.",
+      "You may have seen cloth ceilings in palaces. They used to be huge in that era when a lot of modern materials we have today were not easily accessible.",
+      "Honestly, we never installed a cloth ceiling in any of our projects as of now, but will definitely try at some point in time. If you decide to try the cloth ceiling design for a bedroom, please share the photos with us. We’d love to see.",
+      "There are a few more types of false ceiling designs we can cover here but we think they don’t really apply to bedroom interiors. Hence, we’ll not be adding them here. Maybe we’ll do a separate post to cover rest of the false ceiling types and materials"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "How to design a false ceiling and false ceiling terminology (i.e. cove lighting etc.)",
+     "paragraphs": [
+      "Segregate the areas before designing a false ceiling for your bedroom.",
+      "For example, working area, or dressing or walkway can have a separate division through cove or separate plane.",
+      "Provide separations through false ceiling only where needed as more of it can clutter your vision.",
+      "Match the lines of your ceiling or contrast it with the plan below for better designs.",
+      "Cove lighting is basically indirect lighting directed upward from an interior cornice or the like toward a cove at the edge of the ceiling. Cove lights add elegance and glamour to your bedroom interiors.",
+      "However, they’re also harder to maintain and clean. So, if you’re not a fan of cove lighting, you can add led surface light fixtures to get indirect lighting effect without having a cove.",
+      "That’s it for the bedroom false ceiling design. If you’ve any questions, please feel to comment below or email us.",
+      "We’ll be happy to answer.",
+      "Also, let us know which type of false ceiling you love the most in the comments below.",
+      "Home Decor , Interior Designing",
+      "Bedroom Designing Ideas , Home Decor"
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": [],
+   "image": "m009"
+  },
+  {
+   "id": "blogs-the-5-secrets-to-pulling-off-simple-minimal-design",
+   "title": "Small Bedroom Decor Ideas",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [
+      "When it comes to decorating a small bedroom, it can be challenging to create a space that is both functional and stylish. However, with a little creativity and some smart design choices, you can turn even the smallest of spaces into a cozy and inviting retreat.",
+      "In this artcile, we will explore some creative and practical small bedroom decor ideas that will help you make the most of your space."
+     ],
+     "list": [
+      "HOME",
+      "HOME DECOR"
+     ],
+     "images": []
+    },
+    {
+     "heading": "Mirrors",
+     "paragraphs": [
+      "Mirrors are a great way to make a small bedroom feel larger and more spacious. They reflect light and give the illusion of depth, making the room appear bigger than it actually is.",
+      "You can hang a large mirror on one of the walls or choose a mirrored wardrobe or dresser. A mirrored closet door can also add a sense of spaciousness to your small bedroom. Alternatively, you can create a gallery wall of smaller mirrors to add some visual interest to the space."
+     ],
+     "list": [],
+     "images": [
+      "m020"
+     ]
+    },
+    {
+     "heading": "Multi functional Furniture",
+     "paragraphs": [
+      "In a small bedroom, every inch of space counts. That’s why it’s important to choose furniture that serves multiple purposes. For example, you can opt for a bed with built-in storage drawers or a nightstand with shelves.",
+      "A desk can double as a vanity, and a bench at the foot of the bed can provide extra seating as well as storage. By choosing multi functional furniture, you can maximize your storage space and keep the room clutter-free. You can even try using floating shelves to save floor space."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Wall Decor",
+     "paragraphs": [
+      "Wall decor is a great way to add personality and visual interest to a small bedroom. You can create a gallery wall of your favorite art prints or photographs, or hang a statement piece like a tapestry or a macrame wall hanging.",
+      "You can also use wallpaper to add texture and pattern to the walls, or create an accent wall with a bold paint color. Wall decor is a simple and affordable way to transform a small bedroom into a stylish sanctuary. You can even use wall-mounted plants to add a touch of greenery to your space."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Lighting",
+     "paragraphs": [
+      "Lighting is also a crucial aspect of small bedroom decor. Adequate lighting can make the room feel brighter and more spacious. Natural light is the best source of lighting, so try to maximize it by using sheer curtains or blinds. You can also add some ambient lighting with lamps or wall sconces. A dimmer switch can also help you adjust the lighting to suit your mood."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Color Scheme",
+     "paragraphs": [
+      "Choosing the right colors can make a big difference in how your small bedroom looks and feels. Lighter colors like white, pale blue, or beige can make the room feel more spacious, while darker colors can make it feel smaller and more cramped. You can add pops of color with decorative pillows, curtains, or a colorful area rug. However, it’s important not to go overboard with too many colors, as it can make the space feel cluttered."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Conclusion",
+     "paragraphs": [
+      "Decorating a small bedroom can be challenging, but with the right design choices, you can create a space that is both functional and stylish. Mirrors, multifunctional furniture, wall decor, lighting, and color scheme are just a few ideas to help you make the most of your space. Remember, a small bedroom can still be a cozy and inviting retreat with a little creativity and some smart design choices.",
+      "css3 , html5"
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": [],
+   "image": "m009"
+  },
+  {
+   "id": "blogs-how-to-make-a-huge-impact-with-multiples",
+   "title": "Pinterest Ideas for Interior Designing",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [
+      "Embed HTML not available.",
+      "Over the last few months, I have had several conversations with customers about Pinterest. The most interesting one was with a lady who was looking for complete redesign and rework – she had given photos downloaded from Pinterest to a carpenter and now that everything was ready, the family did not really like the output and was looking to redo everything.",
+      "There was another who got the wardrobes made ditto like the one in a Pinterest image, the construction was done in a modular furniture factory. When the Wardrobes were delivered it was found that the door frames of the room were not large enough to bring the wardrobe inside – they had to cut some of the panels, bring it inside the room and rebuild the wardrobe.",
+      "There are many such fiascos that Pinterest the interior designer has been responsible for. Unassuming customers see something that looks great in the picture, get it made for their home and realize that there home does not really look as much as what they saw in the picture.",
+      "There are 5 elements of interior design and this is the FIRST area where Pinterest goes wrong. Let me explain what I mean – When you are looking at a Pinterest image, the furniture that you see is placed in a particular context. The context includes (1) The Lighting of the space (2) The Colour Combination – not just of the unit but of the entire space and (3) The décor / wall art/ furnishing etc that is embellishing the unit and the entire space around it.",
+      "If you miss out on even one of the 3 elements above, then there is no way that the SAME unit in YOUR home will look like the one in that Pinterest image.",
+      "The SECOND reason why the unit looks different at your home from the one in the picture is due to what I call RELATIVE SPACE = the size of the unit as compared to the space around it. For example, a King Size Cot with a heavy headboard and side tables might look great in a 14X18 foot room. Place the same cot in a 12X11 room and you would create claustrophobia. Most Pinterest images come from palatial 6000+ square foot homes, fitting that furniture in a 1400 sqft. space does come with its limitations and danger.",
+      "Despite the limitations, there are strong areas where a tool like Pinterest can play a positive role and help the interior design process. This includes:",
+      "Limit Pinterest the designer to the above and you will be able to harness its true power – anything more, and you too might end up struggling to get that wardrobe through your doorway … enter at your own risk as they say.",
+      "Home Decor , Interior Designing , Pinterest"
+     ],
+     "list": [
+      "HOME",
+      "HOME DECOR",
+      "Understanding and choosing different THEMES that you are would like for your home",
+      "Choosing a colour scheme for your home",
+      "Choosing a furniture STYLE for your rooms and NOT copying the exact design",
+      "Setting up expectations and needs with your designer in terms of the design flavour you are looking for before the start of the design & engagement process"
+     ],
+     "images": []
+    }
+   ],
+   "faq": [],
+   "image": "m009"
+  },
+  {
+   "id": "blogs-our-favorite-home-decor-trends-of-the-year",
+   "title": "Importance of Lighting in Interior Designing",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [
+      "The lighting significantly influences the ambience and general mood of a space. A room might appear larger with the proper lighting arrangement. Making an old room look fresh or elevating a new room design requires combining both natural and artificial illumination sources. These two light sources will serve as the framework for the interior design of your complete home.",
+      "Modern Interior Designers have made good use of these two sources regarding traditional and contemporary design components. Lighting can completely transform the look of a room and should be planned appropriately. It’s more crucial than you would realise to pay attention to your lighting, whether you live in a house, an apartment, a flat, an office, or another type of property."
+     ],
+     "list": [
+      "HOME",
+      "HOME DECOR"
+     ],
+     "images": [
+      "m004"
+     ]
+    },
+    {
+     "heading": "The Importance of Lighting in Interior Design",
+     "paragraphs": [
+      "The architectural and stylistic features of any area can either make or break it. Your house with well-lit rooms guarantees a pleasant, welcoming, and practical atmosphere. Therefore, the primary component of interior design is the utilisation of appropriate lighting. Every area of a room, including the furniture, flooring, fixtures, finishes and textures, can be improved and elevated.",
+      "Your decor may (and should) be complemented by clever lighting design. The lamps, pendants, fans, and other lighting fixtures should complete the style and décor of the room. You may strike the ideal mix between fashion, comfort, and utility by picking the correct light. Understanding the secret to effective lighting management is the key for interior designers to create interior that is aesthetically pleasing and practical.",
+      "Making any area your own and allowing your creative side to bloom require developing your own distinctive design aesthetics. The best interior designer knows the importance of proper luminating lightings in interior design."
+     ],
+     "list": [],
+     "images": [
+      "m004"
+     ]
+    },
+    {
+     "heading": "Understanding Types of Lighting in Interior Designing",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Lighting can be used in many different ways. We’ll go over the essentials here:",
+     "paragraphs": [
+      "Overall Lighting: The more noticeable sort of lighting employed in contemporary interior design, overall lighting is often the most crucial for utility. It describes any primary light source that is used to brighten and illuminate a room overall. These types provide essential lighting while enhancing the appearance of surfaces like walls and adding life to any area. Feature pendants or recessed ceiling lights can efficiently serve this function. This kind of illumination can be provided by existing fixtures or designed from scratch, as is typically the case.",
+      "Accent lighting: It is utilised to draw attention to a home’s architectural, design, or aesthetic qualities. Accent lighting can take the form of a tastefully positioned pendant over a dining room table, a spotlight on a work of art or a floor lamp that draws attention to a piece of furniture. Accent lighting can unquestionably alter your environment when used appropriately.",
+      "Task lighting: On the other hand, it serves a specific function in your room. This might be done to provide your kitchen prep area with some light, make your cabinets and cupboards easier to access or make critical features of your home more visible to guests (lighting pathways, stairs). Even while task lighting is much more useful than accent lighting, there are ways to make it look more impressive. It will be much easier to combine these sorts of lighting seamlessly if it isn’t glaringly evident that they are doing something specific.",
+      "When you choose us, you’re choosing the best interior designers in Hyderabad- The best choice you could make for your interior décor in Hyderabad. We take care of every petite detail of your interiors starting from the ceiling to floor. Lightings and Electrical management are one of our specialities as the best interior designer in Hyderabad."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Colour Management in Home Decor",
+     "paragraphs": [
+      "When it comes to lighting your spaces, colour is also crucial to take into account. Darker hues may have the effect of shrinking and confining space. Walls painted in lighter shades can open up a room and make it feel more inviting. The appearance of space can be produced by light reflecting off walls. With something like a mirror, which reflects the lightest, this is very obvious. Accent lighting can make the space more lively by illuminating the walls in this region. A track light, for example, might be helpful for adding “motion” and softening the hues of the walls."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "3 Main Aspects Where Lighting Plays a Crucial Role",
+     "paragraphs": [
+      "Make sure the interior designer in Hyderabad, you choose knows about these aspects in order to provide you with the lighting and electrical setting that you desire for and fits your space the best."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Guarantees optimal colour management",
+     "paragraphs": [
+      "It is well known that lighting significantly impacts how colours appear in space. It has the power to enhance or detract from the room’s overall colour scheme. Additionally, it has the ability to produce an illusion by reflecting light off of the walls. Interior designers claim that the proper lighting may make a room with light-coloured furnishings appear larger."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Enhances performance and has a purpose",
+     "paragraphs": [
+      "One of the critical functions of lighting in the field of interior design, it is claimed, is to enhance a space’s usefulness. It provides lighting, facilitates labour, and protects both the workers and the property’s safety and security. Additionally, leading commercial lighting producers think that lighting is just a waste of money and energy without a purpose."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Helps to give the impression of space",
+     "paragraphs": [
+      "As was already mentioned, lighting contributes to the appearance of space. The darker areas of a building are generally illuminated in more attractive ways by interior designers. According to experts, a poorly lit area frequently appears small, which may be made worse by how the furniture is arranged in close proximity to one another. Therefore, in order to provide the impression that the space is more significant, best interior designers try to illuminate it with corner lamps, suspended luminaires, etc.",
+      "One of the most crucial, if not the most vital, elements in interior design is lighting, which demands constant attention. Knowing what your area looks like and how your lighting affects the space and others in it will help you create the ideal design. Your home can gain a touch of beauty, refinement, and style by having the proper interior lighting.",
+      "If you have any questions on how Space Designing Studio, interior design studio in Hyderabad, can improve the lighting in your space as the best interior designing services in Hyderabad, feel free to give us a call.",
+      "Home Decor , Interior Designing , Lighting"
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": [],
+   "image": "m009"
+  },
+  {
+   "id": "blogs-portfolio-my-home-mangala-3-bhk-1800-sqft",
+   "title": "My Home Mangala, 3 BHK, 1800 sqft",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "My Home Mangala, 3 BHK, 1800 sqft",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "blogs-portfolio-my-home-mangala-3-bhk-1900-sqft",
+   "title": "My Home Mangala, 3 BHK, 1900 sqft",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "My Home Mangala, 3 BHK, 1900 sqft",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "blogs-portfolio-my-home-vihanga-3-bhk-1835-sqft",
+   "title": "My Home Vihanga, 3 BHK, 1835 sqft",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "My Home Vihanga, 3 BHK, 1835 sqft",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "blogs-portfolio-my-home-mangala-2-bhk-1315-sqft",
+   "title": "My Home Mangala, 2 BHK, 1315 sqft",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "My Home Mangala, 2 BHK, 1315 sqft",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "blogs-portfolio-my-home-avatar-3-bhk-1900-sqft",
+   "title": "My Home Avatar, 3 BHK, 1900 sqft",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "My Home Avatar, 3 BHK, 1900 sqft",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "blogs-portfolio-my-home-avatar-2-bhk-1315-sqft",
+   "title": "My Home Avatar, 2 BHK, 1315 sqft",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "My Home Avatar, 2 BHK, 1315 sqft",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "blogs-portfolio-my-home-vihanga-2160-sqft-1001",
+   "title": "blogs/portfolio/my home vihanga 2160 sqft",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Page 16",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "blogs-process-contemporary-design",
+   "title": "Contemporary Design",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [
+      "Video Player",
+      "Kaarigari Interiors",
+      "Our contemporary designs are characterized by their boldness and creativity. Whether it’s an abstract sculpture or a statement lighting fixture, we believe that every space should have at least one element that sparks joy and ignites the imagination."
+     ],
+     "list": [
+      "HOME",
+      "PROCESS"
+     ],
+     "images": []
+    }
+   ],
+   "faq": [],
+   "image": "m009"
+  },
+  {
+   "id": "blogs-process-modern-design",
+   "title": "Modern Design",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [
+      "HOME",
+      "PROCESS"
+     ],
+     "images": []
+    }
+   ],
+   "faq": [],
+   "image": "m009"
+  },
+  {
+   "id": "blogs-process-meet-agree",
+   "title": "Ethnic Design",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [
+      "At Kaarigari Interiors, we have a deep appreciation for traditional craftsmanship and cultural heritage. Our approach to ethnic design is about honoring those traditions while incorporating modern sensibilities. We use rich textures, vibrant colors, and intricate patterns to create spaces that feel warm, welcoming, and full of character.",
+      "Whether it’s a hand-carved wooden door, a colorful tapestry, or a vintage rug, we believe that every piece has a story to tell. By incorporating these unique pieces into our designs, we create spaces that are truly one-of-a-kind."
+     ],
+     "list": [
+      "HOME",
+      "PROCESS"
+     ],
+     "images": []
+    }
+   ],
+   "faq": [],
+   "image": "m009"
+  },
+  {
+   "id": "blogs-service-ethnic-design-more",
+   "title": "Ethnic Design",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [
+      "HOME",
+      "SERVICE",
+      "Home",
+      "About Us"
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "blogs-service-office-design",
+   "title": "Office Design",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [
+      "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.",
+      "Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur.",
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+     ],
+     "list": [
+      "HOME",
+      "SERVICE"
+     ],
+     "images": []
+    }
+   ],
+   "faq": [],
+   "image": "m009"
+  },
+  {
+   "id": "blogs-service-commercial-design",
+   "title": "Commercial Design",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [
+      "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.",
+      "Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur.",
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+     ],
+     "list": [
+      "HOME",
+      "SERVICE"
+     ],
+     "images": []
+    }
+   ],
+   "faq": [],
+   "image": "m009"
+  },
+  {
+   "id": "blogs-testimonial-michael",
+   "title": "Vinay",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [
+      "It was our good fortune to contact Kaarigari Interiors to help us solve our dilemmas. They provided several options and were so perceptive about our style and preferences. From start to finish she listened to us and paid attention to all details whether large or small. We were so fortunate that most competent tradespeople were chosen for our project. The results are fantastic. In the future, we would like to do additional work in our home and will most certainly turn to Kaarigiri Interiors to facilitate the project."
+     ],
+     "list": [
+      "HOME",
+      "TESTIMONIALS"
+     ],
+     "images": []
+    }
+   ],
+   "faq": [],
+   "image": "m009"
+  },
+  {
+   "id": "blogs-testimonial-patrick",
+   "title": "Ritu",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [
+      "Very good and committed people. What I like the most is that they Worked for us very passionately."
+     ],
+     "list": [
+      "HOME",
+      "TESTIMONIALS"
+     ],
+     "images": []
+    }
+   ],
+   "faq": [],
+   "image": "m009"
+  },
+  {
+   "id": "blogs-testimonial-james",
+   "title": "Sagar",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [
+      "Very beautiful design work, I really love the intricacies that you bring so subtly. Keep up the good work and all the best for the future."
+     ],
+     "list": [
+      "HOME",
+      "TESTIMONIALS"
+     ],
+     "images": []
+    }
+   ],
+   "faq": [],
+   "image": "m009"
+  },
+  {
+   "id": "blogs-testimonial-mahesh",
+   "title": "Mahesh",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [
+      "Beautifying a home is an art and Kaarigari Interiors excelled in it with perfection. They provided us with new designs and still tried to fit them in our budget. They have a very professional team.",
+      "Kaarigari Designers get involved in each minute discussion/suggestion and starves for your satisfaction. Her timely visits to the site and passion to deliver quality output within time separates them from others. I highly recommend their service to everyone!!!"
+     ],
+     "list": [
+      "HOME",
+      "TESTIMONIALS"
+     ],
+     "images": []
+    }
+   ],
+   "faq": [],
+   "image": "m009"
+  },
+  {
+   "id": "blogs-testimonial-radhika",
+   "title": "Radhika",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [
+      "Kaarigari Interiors has provided the creativity and attention needed to completely transform our facility. Their professional staff listened to our needs and were diligent in making sure even the smallest details were considered in the design. During construction, they were very responsive to questions and always prompt to answer. This project would not have been the same without their expertise by our sides. Our highest recommendations for this talented team!"
+     ],
+     "list": [
+      "HOME",
+      "TESTIMONIALS"
+     ],
+     "images": []
+    }
+   ],
+   "faq": [],
+   "image": "m009"
+  },
+  {
+   "id": "blogs-testimonial-yogesh-agrawal",
+   "title": "Yogesh Agrawal",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [
+      "We wanted to drop a short note against ‘Kaarigari Interiors ’ to thank for the excellent job done on our new home. Your Interior Design services were outstanding!! We were particularly pleased with your recommendations for our all rooms ceiling designs. We could not have done it without you the unusual treatment for kitchen furniture. Kaarigari Interiors , your services were satisfied & excellent!"
+     ],
+     "list": [
+      "HOME",
+      "TESTIMONIALS"
+     ],
+     "images": []
+    }
+   ],
+   "faq": [],
+   "image": "m009"
+  },
+  {
+   "id": "blogs-testimonial-payal-gupta",
+   "title": "Payal Gupta",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [
+      "Although ‘Kaarigari Interiors came highly recommended, I still decided to research other designers. After meeting some others and obtaining quotes I knew ‘Kaarigari Interiors was the best fit. I felt comfortable with Kaarigari Interiors knowledge, contacts and pricing. They had amazing suggestions and assisted steps in my renovation. My final outcome has been producing nothing but compliments and I will not hesitate to refer ‘Kaarigari Interiors to all of my family, friends & clients.",
+      "I honestly do look forward to the renovation of my commercial place but when that time comes ‘Kaarigari Interiors will be hired again!"
+     ],
+     "list": [
+      "HOME",
+      "TESTIMONIALS"
+     ],
+     "images": []
+    }
+   ],
+   "faq": [],
+   "image": "m009"
+  },
+  {
+   "id": "blogs-testimonial-shravanti",
+   "title": "Shravanti",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [
+      "Kaarigari Interiors has given us very space-saving designs & cost-effective means to furnish our office & training infra. I highly recommend their work!!"
+     ],
+     "list": [
+      "HOME",
+      "TESTIMONIALS"
+     ],
+     "images": []
+    }
+   ],
+   "faq": [],
+   "image": "m009"
+  },
+  {
+   "id": "blogs-testimonial-pooja-gande",
+   "title": "Pooja Gande",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [
+      "Kaarigari team listened to me and helped me figure out what did and didn’t work… and all within budget! The final product was good – bright and welcoming, tasteful and unique, and very much reflective of our personal taste."
+     ],
+     "list": [
+      "HOME",
+      "TESTIMONIALS"
+     ],
+     "images": []
+    }
+   ],
+   "faq": [],
+   "image": "m009"
+  },
+  {
+   "id": "blogs-process",
+   "title": "Process",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Manages Process",
+     "paragraphs": [
+      "At Kaarigari Interiors, we have a deep appreciation for traditional craftsmanship and cultural heritage. Our approach to ethnic design is about honoring those traditions while incorporating modern sensibilities. We"
+     ],
+     "list": [
+      "HOME"
+     ],
+     "images": []
+    },
+    {
+     "heading": "Modern Design",
+     "paragraphs": [
+      "While our love for ethnic design runs deep, we also understand the importance of incorporating modern design elements into our work. From sleek lines to soft color palettes, we"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Contemporary Design",
+     "paragraphs": [
+      "Contemporary design is all about pushing boundaries and exploring new possibilities. At Kaarigari Interiors, we love to experiment with different materials, textures, and shapes to create spaces that are"
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": [],
+   "image": "m009"
+  },
+  {
+   "id": "blogs-service",
+   "title": "Services",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [
+      "HOME",
+      "SERVICE"
+     ],
+     "images": []
+    },
+    {
+     "heading": "Office Design",
+     "paragraphs": [
+      "Our commitment to quality and services ensure our clients happy. With years of experiences and continuing research, our team is ready to serve your interior design needs. We’re happy to make you feel more comfortable on your home."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Commercial Design",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": [],
+   "image": "m009"
+  },
+  {
+   "id": "blogs-testimonial",
+   "title": "Testimonials",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Manages testimonial",
+     "paragraphs": [],
+     "list": [
+      "HOME"
+     ],
+     "images": []
+    },
+    {
+     "heading": "Pooja Gande",
+     "paragraphs": [
+      "Kaarigari team listened to me and helped me figure out what did and didn’t work… and all within budget! The final product was good – bright and welcoming, tasteful"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Shravanti",
+     "paragraphs": [
+      "Kaarigari Interiors has given us very space-saving designs & cost-effective means to furnish our office & training infra. I highly recommend their work!!"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Payal Gupta",
+     "paragraphs": [
+      "Although ‘Kaarigari Interiors came highly recommended, I still decided to research other designers. After meeting some others and obtaining quotes I knew ‘Kaarigari Interiors was the best fit. I"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Yogesh Agrawal",
+     "paragraphs": [
+      "We wanted to drop a short note against ‘Kaarigari Interiors ’ to thank for the excellent job done on our new home. Your Interior Design services were outstanding!! We"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Radhika",
+     "paragraphs": [
+      "Kaarigari Interiors has provided the creativity and attention needed to completely transform our facility. Their professional staff listened to our needs and were diligent in making sure even the"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Mahesh",
+     "paragraphs": [
+      "Beautifying a home is an art and Kaarigari Interiors excelled in it with perfection. They provided us with new designs and still tried to fit them in our budget"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Sagar",
+     "paragraphs": [
+      "Very beautiful design work, I really love the intricacies that you bring so subtly. Keep up the good work and all the best for the future."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Ritu",
+     "paragraphs": [
+      "Very good and committed people. What I like the most is that they Worked for us very passionately."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Vinay",
+     "paragraphs": [
+      "It was our good fortune to contact Kaarigari Interiors to help us solve our dilemmas. They provided several options and were so perceptive about our style and preferences. From"
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": [],
+   "image": "m009"
+  }
+ ]
+}

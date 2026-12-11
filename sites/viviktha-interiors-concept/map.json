@@ -1,0 +1,306 @@
+{
+ "decorative": [
+  "m002"
+ ],
+ "business": {
+  "phones": [
+   "+918143815897"
+  ],
+  "emails": [],
+  "address": [
+   "/",
+   41
+  ]
+ },
+ "description": [
+  "/",
+  8
+ ],
+ "hero": {
+  "heading": [
+   "/",
+   1
+  ],
+  "sub": [
+   "/",
+   8
+  ],
+  "image": "m023",
+  "ctas": [
+   "Call Now",
+   "Contact Us"
+  ]
+ },
+ "stats": {
+  "items": [
+   [
+    "3+",
+    "Years of experience"
+   ]
+  ]
+ },
+ "intro": {
+  "eyebrow": "Our Design Ethos",
+  "heading": [
+   "/",
+   2
+  ],
+  "paragraphs": [
+   [
+    "/",
+    14
+   ],
+   [
+    "/",
+    17
+   ]
+  ],
+  "image": "m001",
+  "link": "Contact Us"
+ },
+ "services": {
+  "heading": [
+   "/",
+   13
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     1
+    ],
+    "text": [
+     "/",
+     14
+    ],
+    "image": "m006"
+   },
+   {
+    "title": [
+     "/",
+     10
+    ],
+    "text": [
+     "/",
+     11
+    ],
+    "image": "m005"
+   }
+  ]
+ },
+ "highlights": {
+  "heading": [
+   "/",
+   2
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     7
+    ],
+    "text": [
+     "/",
+     8
+    ]
+   },
+   {
+    "title": [
+     "/",
+     4
+    ],
+    "text": [
+     "/",
+     5
+    ]
+   },
+   {
+    "title": [
+     "/",
+     16
+    ],
+    "text": [
+     "/",
+     17
+    ]
+   }
+  ]
+ },
+ "featured": {
+  "heading": [
+   "/",
+   18
+  ],
+  "images": [
+   "m016",
+   "m011",
+   "m008",
+   "m009",
+   "m003",
+   "m015",
+   "m010"
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": [
+     "/",
+     10
+    ],
+    "images": [
+     [
+      "/",
+      19
+     ]
+    ]
+   }
+  ]
+ },
+ "team": {
+  "heading": [
+   "/",
+   20
+  ],
+  "members": [
+   {
+    "name": [
+     "/",
+     22
+    ],
+    "role": [
+     "/",
+     22
+    ],
+    "paragraphs": [
+     [
+      "/",
+      23
+     ]
+    ],
+    "image": "m018"
+   },
+   {
+    "name": [
+     "/",
+     25
+    ],
+    "role": [
+     "/",
+     25
+    ],
+    "paragraphs": [
+     [
+      "/",
+      26
+     ]
+    ],
+    "image": "m019"
+   },
+   {
+    "name": [
+     "/",
+     28
+    ],
+    "role": [
+     "/",
+     28
+    ],
+    "paragraphs": [
+     [
+      "/",
+      29
+     ]
+    ],
+    "image": "m020"
+   },
+   {
+    "name": [
+     "/",
+     31
+    ],
+    "role": [
+     "/",
+     31
+    ],
+    "paragraphs": [
+     [
+      "/",
+      32
+     ]
+    ],
+    "image": "m021"
+   },
+   {
+    "name": [
+     "/",
+     34
+    ],
+    "role": [
+     "/",
+     34
+    ],
+    "paragraphs": [
+     [
+      "/",
+      35
+     ]
+    ],
+    "image": "m022"
+   }
+  ]
+ },
+ "clients": {
+  "heading": [
+   "/",
+   47
+  ],
+  "logos": [
+   "m024",
+   "m025",
+   "m026",
+   "m027",
+   "m028",
+   "m029",
+   "m030",
+   "m031",
+   "m032",
+   "m033",
+   "m034"
+  ]
+ },
+ "contact": {
+  "heading": [
+   "/",
+   37
+  ],
+  "intro": [
+   "/",
+   39
+  ]
+ },
+ "labels": {
+  "about": "Our Design Ethos",
+  "services": "Our Expertise",
+  "team": "Our Team",
+  "clients": "Partners",
+  "gallery": "Portfolio",
+  "contact": "Contact Us"
+ },
+ "footer": {
+  "about": [
+   "/",
+   8
+  ],
+  "services": [
+   [
+    "/",
+    1
+   ],
+   [
+    "/",
+    10
+   ]
+  ]
+ }
+}

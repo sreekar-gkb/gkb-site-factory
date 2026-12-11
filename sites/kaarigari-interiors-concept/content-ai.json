@@ -1,0 +1,151 @@
+{
+ "photos": {
+  "source": "gemini-3.8-flash",
+  "hero": "m007",
+  "intro": "m019",
+  "featured": [
+   "m017",
+   "m010",
+   "m004",
+   "m003",
+   "m015",
+   "m020",
+   "m001",
+   "m021"
+  ],
+  "logos": [],
+  "people": [],
+  "decorative": [
+   "m008",
+   "m011",
+   "m012",
+   "m013",
+   "m014"
+  ],
+  "notes": "High-resolution, well-lit project photography showcasing diverse interior styles across residential spaces."
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "model": "gemini-3.8-flash",
+   "problems": [],
+   "unused": 23,
+   "bigUnused": 18,
+   "dropped": []
+  },
+  {
+   "round": 2,
+   "model": "gemini-3.8-flash",
+   "problems": [
+    "section process: fewer than 2 steps: point to the right blocks, or leave the section out"
+   ],
+   "unused": 17,
+   "bigUnused": 12,
+   "dropped": [
+    "process: fewer than 2 steps"
+   ]
+  },
+  {
+   "round": 3,
+   "model": "gemini-3.8-flash",
+   "problems": [],
+   "unused": 4,
+   "bigUnused": 0,
+   "dropped": []
+  }
+ ],
+ "result": {
+  "dropped": [],
+  "photos": "16/21",
+  "sections": [
+   "hero",
+   "intro",
+   "services",
+   "highlights",
+   "featured",
+   "stats",
+   "testimonials",
+   "aboutPage",
+   "servicePages",
+   "gallery",
+   "blog",
+   "contact"
+  ],
+  "unused": 4,
+  "pages": [
+   "/ (home)",
+   "/about (about + more)",
+   "/projects (gallery + more)",
+   "/blogs (blog + more)",
+   "/contact (contact + more)",
+   "/blogs/5-things-that-take-a-room-from-good-to-great (page)",
+   "/blogs/9-unique-and-unusual-ways-to-display-your-tv (page)",
+   "/blogs/the-5-secrets-to-pulling-off-simple-minimal-design (page)",
+   "/blogs/how-to-make-a-huge-impact-with-multiples (page)",
+   "/blogs/our-favorite-home-decor-trends-of-the-year (page)",
+   "/blogs/portfolio/my-home-mangala-3-bhk-1800-sqft (page)",
+   "/blogs/portfolio/my-home-mangala-3-bhk-1900-sqft (page)",
+   "/blogs/portfolio/my-home-vihanga-3-bhk-1835-sqft (page)",
+   "/blogs/portfolio/my-home-mangala-2-bhk-1315-sqft (page)",
+   "/blogs/portfolio/my-home-avatar-3-bhk-1900-sqft (page)",
+   "/blogs/portfolio/my-home-avatar-2-bhk-1315-sqft (page)",
+   "/blogs/portfolio/my-home-vihanga-2160-sqft-1001 (page)",
+   "/blogs/process/contemporary-design (page)",
+   "/blogs/process/modern-design (page)",
+   "/blogs/process/meet-agree (page)",
+   "/blogs/service/ethnic-design (service + more)",
+   "/blogs/service/office-design (page)",
+   "/blogs/service/commercial-design (page)",
+   "/blogs/testimonial/michael (page)",
+   "/blogs/testimonial/patrick (page)",
+   "/blogs/testimonial/james (page)",
+   "/blogs/testimonial/mahesh (page)",
+   "/blogs/testimonial/radhika (page)",
+   "/blogs/testimonial/yogesh-agrawal (page)",
+   "/blogs/testimonial/payal-gupta (page)",
+   "/blogs/testimonial/shravanti (page)",
+   "/blogs/testimonial/pooja-gande (page)",
+   "/blogs/process (page)",
+   "/blogs/service (page)",
+   "/blogs/testimonial (page)"
+  ],
+  "pageNotes": [
+   "pages: /blogs/portfolio/my-home-mangala-3-bhk-1800-sqft has headings only on their site",
+   "pages: /blogs/portfolio/my-home-mangala-3-bhk-1900-sqft has headings only on their site",
+   "pages: /blogs/portfolio/my-home-vihanga-3-bhk-1835-sqft has headings only on their site",
+   "pages: /blogs/portfolio/my-home-mangala-2-bhk-1315-sqft has headings only on their site",
+   "pages: /blogs/portfolio/my-home-avatar-3-bhk-1900-sqft has headings only on their site",
+   "pages: /blogs/portfolio/my-home-avatar-2-bhk-1315-sqft has headings only on their site",
+   "pages: /blogs/portfolio/my-home-vihanga-2160-sqft-1001 has headings only on their site",
+   "menu: /blogs/5-things-that-take-a-room-from-good-to-great is a post: reached from their blog, not the menu",
+   "menu: /blogs/9-unique-and-unusual-ways-to-display-your-tv is a post: reached from their blog, not the menu",
+   "menu: /blogs/the-5-secrets-to-pulling-off-simple-minimal-design is a post: reached from their blog, not the menu",
+   "menu: /blogs/how-to-make-a-huge-impact-with-multiples is a post: reached from their blog, not the menu",
+   "menu: /blogs/our-favorite-home-decor-trends-of-the-year is a post: reached from their blog, not the menu",
+   "menu: /blogs/portfolio/my-home-mangala-3-bhk-1800-sqft is a post: reached from their blog, not the menu",
+   "menu: /blogs/portfolio/my-home-mangala-3-bhk-1900-sqft is a post: reached from their blog, not the menu",
+   "menu: /blogs/portfolio/my-home-vihanga-3-bhk-1835-sqft is a post: reached from their blog, not the menu",
+   "menu: /blogs/portfolio/my-home-mangala-2-bhk-1315-sqft is a post: reached from their blog, not the menu",
+   "menu: /blogs/portfolio/my-home-avatar-3-bhk-1900-sqft is a post: reached from their blog, not the menu",
+   "menu: /blogs/portfolio/my-home-avatar-2-bhk-1315-sqft is a post: reached from their blog, not the menu",
+   "menu: /blogs/portfolio/my-home-vihanga-2160-sqft-1001 is a post: reached from their blog, not the menu",
+   "menu: /blogs/process/contemporary-design is a post: reached from their blog, not the menu",
+   "menu: /blogs/process/modern-design is a post: reached from their blog, not the menu",
+   "menu: /blogs/process/meet-agree is a post: reached from their blog, not the menu",
+   "menu: /blogs/service/office-design is a post: reached from their blog, not the menu",
+   "menu: /blogs/service/commercial-design is a post: reached from their blog, not the menu",
+   "menu: /blogs/testimonial/michael is a post: reached from their blog, not the menu",
+   "menu: /blogs/testimonial/patrick is a post: reached from their blog, not the menu",
+   "menu: /blogs/testimonial/james is a post: reached from their blog, not the menu",
+   "menu: /blogs/testimonial/mahesh is a post: reached from their blog, not the menu",
+   "menu: /blogs/testimonial/radhika is a post: reached from their blog, not the menu",
+   "menu: /blogs/testimonial/yogesh-agrawal is a post: reached from their blog, not the menu",
+   "menu: /blogs/testimonial/payal-gupta is a post: reached from their blog, not the menu",
+   "menu: /blogs/testimonial/shravanti is a post: reached from their blog, not the menu",
+   "menu: /blogs/testimonial/pooja-gande is a post: reached from their blog, not the menu",
+   "menu: /blogs/process is a post: reached from their blog, not the menu",
+   "menu: /blogs/service is a post: reached from their blog, not the menu",
+   "menu: /blogs/testimonial is a post: reached from their blog, not the menu"
+  ]
+ }
+}

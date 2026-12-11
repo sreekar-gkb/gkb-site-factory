@@ -1,0 +1,703 @@
+{
+ "decorative": [
+  "m008",
+  "m011",
+  "m012",
+  "m013",
+  "m014"
+ ],
+ "business": {
+  "phones": [
+   "+91- 8639198159"
+  ],
+  "emails": [
+   "kaarigariinteriors@gmail.com"
+  ],
+  "address": [
+   "/contact",
+   8
+  ]
+ },
+ "description": [
+  "/about",
+  8
+ ],
+ "hero": {
+  "heading": [
+   "/about",
+   5
+  ],
+  "sub": [
+   "/about",
+   8
+  ],
+  "image": "m007",
+  "ctas": [
+   "Call Now",
+   "View Our Works"
+  ]
+ },
+ "stats": {
+  "items": [
+   [
+    "2017",
+    "Creating stunning homes since"
+   ]
+  ]
+ },
+ "intro": {
+  "eyebrow": "About Kaarigari Interiors",
+  "heading": [
+   "/",
+   1
+  ],
+  "paragraphs": [
+   [
+    "/",
+    2
+   ],
+   [
+    "/",
+    3
+   ]
+  ],
+  "image": "m019",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": [
+   "/",
+   1
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     4
+    ],
+    "text": [
+     "/",
+     5
+    ],
+    "image": "m021"
+   },
+   {
+    "title": [
+     "/",
+     7
+    ],
+    "text": [
+     "/",
+     8
+    ],
+    "image": "m003"
+   },
+   {
+    "title": [
+     "/",
+     10
+    ],
+    "text": [
+     "/",
+     11
+    ],
+    "image": "m001"
+   }
+  ]
+ },
+ "servicePages": [
+  {
+   "title": [
+    "/",
+    4
+   ],
+   "paragraphs": [
+    [
+     "/",
+     5
+    ],
+    [
+     "/",
+     6
+    ]
+   ],
+   "images": [
+    "m021"
+   ]
+  },
+  {
+   "title": [
+    "/",
+    7
+   ],
+   "paragraphs": [
+    [
+     "/",
+     8
+    ],
+    [
+     "/",
+     9
+    ]
+   ],
+   "images": [
+    "m003"
+   ]
+  },
+  {
+   "title": [
+    "/",
+    10
+   ],
+   "paragraphs": [
+    [
+     "/",
+     11
+    ],
+    [
+     "/",
+     12
+    ]
+   ],
+   "images": [
+    "m001"
+   ]
+  }
+ ],
+ "highlights": {
+  "heading": [
+   "/about",
+   1
+  ],
+  "items": [
+   {
+    "title": [
+     "/about",
+     13
+    ],
+    "text": [
+     "/about",
+     14
+    ]
+   },
+   {
+    "title": [
+     "/about",
+     16
+    ],
+    "text": [
+     "/about",
+     17
+    ]
+   },
+   {
+    "title": [
+     "/about",
+     19
+    ],
+    "text": [
+     "/about",
+     20
+    ]
+   },
+   {
+    "title": [
+     "/about",
+     22
+    ],
+    "text": [
+     "/about",
+     23
+    ]
+   }
+  ]
+ },
+ "featured": {
+  "heading": [
+   "/projects",
+   1
+  ],
+  "images": [
+   "m017",
+   "m010",
+   "m004",
+   "m003",
+   "m015",
+   "m020",
+   "m001",
+   "m021"
+  ]
+ },
+ "testimonials": {
+  "heading": [
+   "/",
+   21
+  ],
+  "items": [
+   [
+    [
+     "/",
+     22
+    ],
+    [
+     "/blogs/testimonial",
+     4
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     23
+    ],
+    [
+     "/blogs/testimonial",
+     6
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     24
+    ],
+    [
+     "/blogs/testimonial",
+     8
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     25
+    ],
+    [
+     "/blogs/testimonial",
+     10
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     26
+    ],
+    [
+     "/blogs/testimonial",
+     12
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     27
+    ],
+    [
+     "/blogs/testimonial",
+     14
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     28
+    ],
+    [
+     "/blogs/testimonial",
+     16
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     29
+    ],
+    [
+     "/blogs/testimonial",
+     18
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     30
+    ],
+    [
+     "/blogs/testimonial",
+     20
+    ],
+    null
+   ],
+   [
+    [
+     "/about",
+     25
+    ],
+    [
+     "/blogs/testimonial/pooja-gande",
+     2
+    ],
+    null
+   ],
+   [
+    [
+     "/about",
+     26
+    ],
+    [
+     "/blogs/testimonial/shravanti",
+     2
+    ],
+    null
+   ],
+   [
+    [
+     "/about",
+     27
+    ],
+    [
+     "/blogs/testimonial/payal-gupta",
+     2
+    ],
+    null
+   ],
+   [
+    [
+     "/about",
+     28
+    ],
+    [
+     "/blogs/testimonial/yogesh-agrawal",
+     2
+    ],
+    null
+   ],
+   [
+    [
+     "/about",
+     29
+    ],
+    [
+     "/blogs/testimonial/radhika",
+     2
+    ],
+    null
+   ],
+   [
+    [
+     "/about",
+     30
+    ],
+    [
+     "/blogs/testimonial/mahesh",
+     2
+    ],
+    null
+   ],
+   [
+    [
+     "/about",
+     31
+    ],
+    [
+     "/blogs/testimonial/james",
+     2
+    ],
+    null
+   ],
+   [
+    [
+     "/about",
+     32
+    ],
+    [
+     "/blogs/testimonial/patrick",
+     2
+    ],
+    null
+   ],
+   [
+    [
+     "/about",
+     33
+    ],
+    [
+     "/blogs/testimonial/michael",
+     2
+    ],
+    null
+   ]
+  ]
+ },
+ "aboutPage": {
+  "heading": [
+   "/about",
+   4
+  ],
+  "intro": [
+   [
+    "/about",
+    6
+   ],
+   [
+    "/about",
+    8
+   ],
+   [
+    "/about",
+    9
+   ],
+   [
+    "/about",
+    10
+   ],
+   [
+    "/about",
+    11
+   ]
+  ],
+  "sections": [
+   {
+    "heading": [
+     "/about",
+     13
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      14
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about",
+     16
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      17
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about",
+     19
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      20
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about",
+     22
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      23
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/",
+     13
+    ],
+    "paragraphs": [
+     [
+      "/",
+      15
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/",
+     16
+    ],
+    "paragraphs": [
+     [
+      "/",
+      17
+     ]
+    ]
+   }
+  ],
+  "images": [
+   "m010",
+   "m001"
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": [
+     "/projects",
+     1
+    ],
+    "images": [
+     [
+      "/projects",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ "blog": {
+  "posts": [
+   [
+    "m020",
+    [
+     "/blogs/the-5-secrets-to-pulling-off-simple-minimal-design",
+     2
+    ],
+    [
+     "/blogs/category/home-decor",
+     3
+    ]
+   ],
+   [
+    "m019",
+    [
+     "/blogs/9-unique-and-unusual-ways-to-display-your-tv",
+     3
+    ],
+    [
+     "/blogs/category/home-decor",
+     6
+    ]
+   ],
+   [
+    "m009",
+    [
+     "/blogs/5-things-that-take-a-room-from-good-to-great",
+     2
+    ],
+    [
+     "/blogs/category/home-decor",
+     8
+    ]
+   ],
+   [
+    "m004",
+    [
+     "/blogs/our-favorite-home-decor-trends-of-the-year",
+     3
+    ],
+    [
+     "/blogs/category/home-decor",
+     10
+    ]
+   ],
+   [
+    "m009",
+    [
+     "/blogs/how-to-make-a-huge-impact-with-multiples",
+     3
+    ],
+    [
+     "/blogs/category/home-decor",
+     11
+    ]
+   ],
+   [
+    "m020",
+    [
+     "/blogs",
+     4,
+     0
+    ],
+    [
+     "/blogs/category/interior-designing",
+     3
+    ]
+   ],
+   [
+    "m019",
+    [
+     "/blogs",
+     4,
+     1
+    ],
+    [
+     "/blogs/category/interior-designing",
+     5
+    ]
+   ],
+   [
+    "m004",
+    [
+     "/blogs",
+     4,
+     3
+    ],
+    [
+     "/blogs/category/interior-designing",
+     7
+    ]
+   ],
+   [
+    "m009",
+    [
+     "/blogs",
+     4,
+     4
+    ],
+    [
+     "/blogs/category/interior-designing",
+     8
+    ]
+   ]
+  ]
+ },
+ "contact": {
+  "heading": [
+   "/contact",
+   1
+  ],
+  "intro": [
+   "/contact",
+   8
+  ]
+ },
+ "labels": {
+  "about": "About",
+  "services": "What We Do",
+  "gallery": "Projects",
+  "blog": "Blogs",
+  "contact": "Contact"
+ },
+ "footer": {
+  "about": [
+   "/about",
+   8
+  ],
+  "services": [
+   [
+    "/",
+    4
+   ],
+   [
+    "/",
+    7
+   ],
+   [
+    "/",
+    10
+   ]
+  ]
+ }
+}

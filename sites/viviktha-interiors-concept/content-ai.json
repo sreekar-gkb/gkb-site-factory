@@ -1,0 +1,76 @@
+{
+ "photos": {
+  "source": "gemini-3.8-flash",
+  "hero": "m023",
+  "intro": "m001",
+  "featured": [
+   "m016",
+   "m011",
+   "m008",
+   "m009",
+   "m003",
+   "m015",
+   "m010"
+  ],
+  "logos": [
+   "m024",
+   "m025",
+   "m026",
+   "m027",
+   "m028",
+   "m029",
+   "m030",
+   "m031",
+   "m032",
+   "m033",
+   "m034"
+  ],
+  "people": [
+   "m007",
+   "m018",
+   "m019",
+   "m020",
+   "m021",
+   "m022"
+  ],
+  "decorative": [
+   "m002"
+  ],
+  "notes": "Features good high-resolution interior photography alongside a large selection of brand partner logos and social/client portraits."
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "model": "gemini-3.8-flash",
+   "problems": [],
+   "unused": 1,
+   "bigUnused": 0,
+   "dropped": []
+  }
+ ],
+ "result": {
+  "dropped": [],
+  "photos": "31/34",
+  "sections": [
+   "hero",
+   "intro",
+   "services",
+   "highlights",
+   "featured",
+   "stats",
+   "clients",
+   "team",
+   "gallery",
+   "contact"
+  ],
+  "unused": 1,
+  "pages": [
+   "/ (home)"
+  ],
+  "pageNotes": [
+   "clients: their site has no page for it, so it is shown on the home page",
+   "team: their site has no page for it, so it is shown on the home page",
+   "contact: their site has no page for it, so it is shown on the home page"
+  ]
+ }
+}

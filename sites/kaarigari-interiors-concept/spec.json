@@ -1,0 +1,217 @@
+{
+ "palette": {
+  "bg": "#161310",
+  "surface": "#211c18",
+  "raised": "#2c2620",
+  "ink": "#f2ede9",
+  "muted": "#afa8a1",
+  "accent": "#25d366",
+  "accentInk": "#161310",
+  "accentText": "#25d366",
+  "paper": "#f0f8f3",
+  "paperInk": "#1e1915",
+  "paperMuted": "#6a635e",
+  "paperAccent": "#147338"
+ },
+ "fonts": {
+  "display": "Montserrat",
+  "body": "PT Sans",
+  "css": "https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=PT+Sans:wght@400;700&display=swap",
+  "weight": 600
+ },
+ "motion": "drift",
+ "radius": "soft",
+ "home": "showcase",
+ "pageImages": {
+  "about": "m017",
+  "products": "m010",
+  "services": "m004",
+  "process": "m003",
+  "careers": "m015",
+  "gallery": "m020",
+  "clients": "m001",
+  "team": "m001",
+  "news": "m009",
+  "blog": "m019",
+  "contact": "m001"
+ },
+ "fontPair": "own-montserrat-pt-sans",
+ "ground": "warm",
+ "brandAccent": "#25d366",
+ "mode": "light",
+ "rhythm": "ground-first",
+ "shape": "soft",
+ "cards": "outline",
+ "buttons": "pill",
+ "heads": "caps",
+ "eyebrow": "none",
+ "texture": "none",
+ "recipe": {
+  "hero": "panorama",
+  "about": "layers",
+  "services": "stack",
+  "highlights": "tiles",
+  "projects": "mosaic",
+  "stats": "band",
+  "process": "cards",
+  "reviews": "grid",
+  "logos": "cards",
+  "cta": "minimal",
+  "pageHero": "type",
+  "footer": "centered"
+ },
+ "params": {
+  "hero": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "align": "start"
+  },
+  "about": {
+   "flip": "no",
+   "ratio": "tall",
+   "orn": "none",
+   "plane": "layered"
+  },
+  "services": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "highlights": {
+   "orn": "line",
+   "align": "center",
+   "plane": "layered"
+  },
+  "projects": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "stats": {
+   "align": "center"
+  },
+  "process": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "reviews": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "logos": {
+   "orn": "none",
+   "align": "center",
+   "plane": "layered"
+  },
+  "cta": {
+   "orn": "line",
+   "align": "center"
+  },
+  "pageHero": {
+   "orn": "none",
+   "align": "start"
+  },
+  "footer": {
+   "orn": "grid",
+   "plane": "flat"
+  },
+  "motion": {
+   "reveal": "rise",
+   "pace": "even"
+  }
+ },
+ "layout": {
+  "hero": {
+   "variant": "panorama",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start"
+   }
+  },
+  "about": {
+   "variant": "layers",
+   "params": {
+    "flip": "no",
+    "ratio": "tall",
+    "orn": "none",
+    "plane": "layered"
+   }
+  },
+  "services": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "highlights": {
+   "variant": "tiles",
+   "params": {
+    "orn": "line",
+    "align": "center",
+    "plane": "layered"
+   }
+  },
+  "projects": {
+   "variant": "mosaic",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "stats": {
+   "variant": "band",
+   "params": {
+    "align": "center"
+   }
+  },
+  "process": null,
+  "reviews": {
+   "variant": "grid",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "logos": null,
+  "cta": {
+   "variant": "minimal",
+   "params": {
+    "orn": "line",
+    "align": "center"
+   }
+  },
+  "pageHero": {
+   "variant": "type",
+   "params": {
+    "orn": "none",
+    "align": "start"
+   }
+  },
+  "footer": {
+   "variant": "centered",
+   "params": {
+    "orn": "grid",
+    "plane": "flat"
+   }
+  },
+  "motion": {
+   "variant": "drift",
+   "params": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  }
+ },
+ "note": "The premium soft‑rounded design, warm ground and fresh green accent highlight Kaarigari's skilled, handcrafted interior style while staying distinct from competitor layouts. (chosen by openai/gpt-oss-120b; brand colours #c0a860, #f0d860, #606030, #c1a357, #ceb253, #25d366)"
+}

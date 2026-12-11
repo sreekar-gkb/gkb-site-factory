@@ -1,0 +1,577 @@
+{
+ "brandTheme": {
+  "fonts": "Gentium Basic + Tinos (for their Times New Roman) (theirs: {\"heading\":\"\\\"Gentium Basic\\\", Georgia, serif\",\"body\":\"\\\"Times New Roman\\\"\"})",
+  "mode": "light",
+  "ground": "charcoal",
+  "measured": {
+   "mode": "light",
+   "light": 0.84,
+   "main": "#ffffff",
+   "dark": "#212929"
+  }
+ },
+ "brandColours": [
+  "#486078",
+  "#306090",
+  "#306078"
+ ],
+ "round1": {
+  "choice": {
+   "accent": "#274060",
+   "ground": "charcoal",
+   "fontPair": "own-gentium-basic-tinos",
+   "motion": "cinematic",
+   "radius": "round",
+   "mode": "light",
+   "rhythm": "ground-first",
+   "shape": "pill",
+   "cards": "glass",
+   "buttons": "pill",
+   "heads": "italic",
+   "eyebrow": "dot",
+   "texture": "none",
+   "recipe": {
+    "hero": "mosaic",
+    "about": "stack",
+    "services": "cards",
+    "highlights": "photo",
+    "projects": "wall",
+    "stats": "band",
+    "process": "cards",
+    "reviews": "spotlight",
+    "logos": "cards",
+    "cta": "band",
+    "pageHero": "type",
+    "footer": "panel"
+   },
+   "params": {
+    "hero": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "flat"
+    },
+    "about": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "flat"
+    },
+    "services": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    },
+    "highlights": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    },
+    "projects": {
+     "ratio": "auto",
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    },
+    "stats": {
+     "align": "start"
+    },
+    "process": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    },
+    "reviews": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    },
+    "logos": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    },
+    "cta": {
+     "orn": "none",
+     "align": "center"
+    },
+    "pageHero": {
+     "orn": "none",
+     "align": "start"
+    },
+    "footer": {
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    },
+    "motion": {
+     "reveal": "rise",
+     "pace": "brisk"
+    }
+   },
+   "why": "The premium, rounded‑pill aesthetic with glass cards and italic headings highlights Viviktha’s storytelling focus while staying light, elegant, and distinctly different from peer studios.",
+   "model": "openai/gpt-oss-120b"
+  },
+  "problems": []
+ },
+ "layouts": {
+  "hero": {
+   "variant": "mosaic",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "about": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "services": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "highlights": {
+   "variant": "photo",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "projects": {
+   "variant": "wall",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "stats": {
+   "variant": "band",
+   "params": {
+    "align": "start"
+   },
+   "why": "inline is used by bnb-associates-concept"
+  },
+  "process": {
+   "variant": "cards",
+   "shown": false
+  },
+  "reviews": {
+   "variant": "spotlight",
+   "shown": false
+  },
+  "logos": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "cta": {
+   "variant": "band",
+   "params": {
+    "orn": "none",
+    "align": "center"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "pageHero": {
+   "variant": "type",
+   "params": {
+    "orn": "none",
+    "align": "start"
+   },
+   "why": "model"
+  },
+  "footer": {
+   "variant": "panel",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "motion": {
+   "variant": "cinematic",
+   "params": {
+    "reveal": "rise",
+    "pace": "brisk"
+   },
+   "why": "model variant, parameters changed"
+  }
+ },
+ "capacity": {
+  "hero": {
+   "variants": 9,
+   "unusedVariants": 0,
+   "layouts": 324,
+   "usedLayouts": 13,
+   "unusedLayouts": 311
+  },
+  "about": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 312,
+   "usedLayouts": 11,
+   "unusedLayouts": 301
+  },
+  "services": {
+   "variants": 8,
+   "unusedVariants": 1,
+   "layouts": 352,
+   "usedLayouts": 13,
+   "unusedLayouts": 339
+  },
+  "highlights": {
+   "variants": 7,
+   "unusedVariants": 1,
+   "layouts": 156,
+   "usedLayouts": 7,
+   "unusedLayouts": 149
+  },
+  "projects": {
+   "variants": 8,
+   "unusedVariants": 2,
+   "layouts": 352,
+   "usedLayouts": 7,
+   "unusedLayouts": 345
+  },
+  "stats": {
+   "variants": 6,
+   "unusedVariants": 1,
+   "layouts": 114,
+   "usedLayouts": 9,
+   "unusedLayouts": 105
+  },
+  "process": {
+   "variants": 6,
+   "unusedVariants": 3,
+   "layouts": 88,
+   "usedLayouts": 3,
+   "unusedLayouts": 85
+  },
+  "reviews": {
+   "variants": 6,
+   "unusedVariants": 2,
+   "layouts": 128,
+   "usedLayouts": 4,
+   "unusedLayouts": 124
+  },
+  "logos": {
+   "variants": 6,
+   "unusedVariants": 3,
+   "layouts": 64,
+   "usedLayouts": 3,
+   "unusedLayouts": 61
+  },
+  "cta": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 88,
+   "usedLayouts": 13,
+   "unusedLayouts": 75
+  },
+  "pageHero": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 154,
+   "usedLayouts": 12,
+   "unusedLayouts": 142
+  },
+  "footer": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 56,
+   "usedLayouts": 12,
+   "unusedLayouts": 44
+  },
+  "motion": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 48,
+   "usedLayouts": 13,
+   "unusedLayouts": 35
+  }
+ },
+ "spec": {
+  "palette": {
+   "bg": "#121314",
+   "surface": "#1b1d1d",
+   "raised": "#242728",
+   "ink": "#e9eff2",
+   "muted": "#a1abaf",
+   "accent": "#274060",
+   "accentInk": "#ffffff",
+   "accentText": "#6c92c3",
+   "paper": "#f0f3f8",
+   "paperInk": "#171a1c",
+   "paperMuted": "#5e656a",
+   "paperAccent": "#274060"
+  },
+  "fonts": {
+   "display": "Gentium Basic",
+   "body": "Tinos",
+   "css": "https://fonts.googleapis.com/css2?family=Gentium+Basic:wght@700&family=Tinos:wght@400;700&display=swap",
+   "weight": 700
+  },
+  "motion": "cinematic",
+  "radius": "round",
+  "home": "showcase",
+  "pageImages": {
+   "about": "m001",
+   "products": "m003",
+   "services": "m008",
+   "process": "m009",
+   "careers": "m011",
+   "gallery": "m012",
+   "clients": "m015",
+   "team": "m013",
+   "news": "m014",
+   "blog": "m016",
+   "contact": "m017"
+  },
+  "fontPair": "own-gentium-basic-tinos",
+  "ground": "charcoal",
+  "brandAccent": "#274060",
+  "mode": "light",
+  "rhythm": "ground-first",
+  "shape": "pill",
+  "cards": "glass",
+  "buttons": "pill",
+  "heads": "italic",
+  "eyebrow": "dot",
+  "texture": "none",
+  "recipe": {
+   "hero": "mosaic",
+   "about": "stack",
+   "services": "cards",
+   "highlights": "photo",
+   "projects": "wall",
+   "stats": "band",
+   "process": "cards",
+   "reviews": "spotlight",
+   "logos": "cards",
+   "cta": "band",
+   "pageHero": "type",
+   "footer": "panel"
+  },
+  "params": {
+   "hero": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "about": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "services": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "highlights": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "projects": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "stats": {
+    "align": "start"
+   },
+   "process": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "reviews": {
+    "orn": "none",
+    "align": "start"
+   },
+   "logos": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "cta": {
+    "orn": "none",
+    "align": "center"
+   },
+   "pageHero": {
+    "orn": "none",
+    "align": "start"
+   },
+   "footer": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "motion": {
+    "reveal": "rise",
+    "pace": "brisk"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "mosaic",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "about": {
+    "variant": "stack",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "services": {
+    "variant": "cards",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "highlights": {
+    "variant": "photo",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "projects": {
+    "variant": "wall",
+    "params": {
+     "ratio": "auto",
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "stats": {
+    "variant": "band",
+    "params": {
+     "align": "start"
+    }
+   },
+   "process": null,
+   "reviews": null,
+   "logos": {
+    "variant": "cards",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "cta": {
+    "variant": "band",
+    "params": {
+     "orn": "none",
+     "align": "center"
+    }
+   },
+   "pageHero": {
+    "variant": "type",
+    "params": {
+     "orn": "none",
+     "align": "start"
+    }
+   },
+   "footer": {
+    "variant": "panel",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    }
+   },
+   "motion": {
+    "variant": "cinematic",
+    "params": {
+     "reveal": "rise",
+     "pace": "brisk"
+    }
+   }
+  },
+  "note": "The premium, rounded‑pill aesthetic with glass cards and italic headings highlights Viviktha’s storytelling focus while staying light, elegant, and distinctly different from peer studios. (chosen by openai/gpt-oss-120b; brand colours #486078, #306090, #306078)"
+ },
+ "contrast": [
+  {
+   "pair": "ink on bg",
+   "ratio": 16.03
+  },
+  {
+   "pair": "muted on bg",
+   "ratio": 7.94
+  },
+  {
+   "pair": "muted on surface",
+   "ratio": 7.22
+  },
+  {
+   "pair": "accentText on bg",
+   "ratio": 5.79
+  },
+  {
+   "pair": "accentText on surface",
+   "ratio": 5.27
+  },
+  {
+   "pair": "accentInk on accent",
+   "ratio": 10.56
+  },
+  {
+   "pair": "paperInk on paper",
+   "ratio": 15.72
+  },
+  {
+   "pair": "paperMuted on paper",
+   "ratio": 5.33
+  },
+  {
+   "pair": "paperAccent on paper",
+   "ratio": 9.49
+  },
+  {
+   "pair": "paperMuted on paperSurface",
+   "ratio": 4.65
+  },
+  {
+   "pair": "paperAccent on paperSurface",
+   "ratio": 8.29
+  }
+ ]
+}
