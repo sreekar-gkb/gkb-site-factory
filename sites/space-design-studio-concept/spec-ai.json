@@ -1,0 +1,592 @@
+{
+ "brandTheme": {
+  "fonts": "Roboto + Open Sans (for their Segoe UI) (theirs: {\"heading\":\"Roboto, sans-serif\",\"body\":\"-apple-system, BlinkMacSystemFont, \\\"Segoe UI\\\", Roboto, Oxygen, Ubuntu, Cantarell, \\\"Fira Sans\\\", \\\"Droid Sans\\\", \\\"Helvetica Neue\\\", sans-serif\"})",
+  "mode": "light",
+  "ground": "neutral",
+  "measured": {
+   "mode": "light",
+   "light": 0.93,
+   "main": "#ffffff",
+   "dark": "#1b1b1b"
+  }
+ },
+ "brandColours": [
+  "#0808f0",
+  "#08f0f0",
+  "#08f008",
+  "#337ab7",
+  "#d5ac63",
+  "#00ffff"
+ ],
+ "round1": {
+  "choice": {
+   "accent": "#d5ac63",
+   "ground": "neutral",
+   "fontPair": "own-roboto-open-sans",
+   "motion": "editorial",
+   "radius": "sharp",
+   "mode": "light",
+   "rhythm": "ground-first",
+   "shape": "rect",
+   "cards": "solid",
+   "buttons": "square",
+   "heads": "caps",
+   "eyebrow": "none",
+   "texture": "grain",
+   "recipe": {
+    "hero": "mosaic",
+    "about": "panel",
+    "services": "stack",
+    "highlights": "tiles",
+    "projects": "wall",
+    "stats": "inline",
+    "process": "accordion",
+    "reviews": "split",
+    "logos": "marquee",
+    "cta": "minimal",
+    "pageHero": "framed",
+    "footer": "stacked"
+   },
+   "params": {
+    "hero": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "layered"
+    },
+    "about": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "line",
+     "plane": "layered"
+    },
+    "services": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    },
+    "highlights": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    },
+    "projects": {
+     "ratio": "auto",
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    },
+    "stats": {
+     "flip": "no",
+     "orn": "none"
+    },
+    "process": {
+     "flip": "no",
+     "orn": "line",
+     "align": "start"
+    },
+    "reviews": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    },
+    "logos": {
+     "flip": "no",
+     "orn": "none"
+    },
+    "cta": {
+     "orn": "line",
+     "align": "center"
+    },
+    "pageHero": {
+     "flip": "no",
+     "orn": "grid",
+     "plane": "layered"
+    },
+    "footer": {
+     "orn": "line",
+     "align": "center"
+    },
+    "motion": {
+     "reveal": "slide",
+     "pace": "even"
+    }
+   },
+   "why": "The design leverages the brand's gold accent and architectural grid textures to create a premium, structured aesthetic that positions the studio as a sophisticated one-stop destination for both residential and commercial interiors in Hyderabad.",
+   "model": "qwen/qwen3.8-27b"
+  },
+  "problems": []
+ },
+ "layouts": {
+  "hero": {
+   "variant": "mosaic",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "about": {
+   "variant": "panel",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "line",
+    "plane": "layered"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "services": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "highlights": {
+   "variant": "tiles",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "projects": {
+   "variant": "wall",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "stats": {
+   "variant": "inline",
+   "shown": false
+  },
+  "process": {
+   "variant": "accordion",
+   "params": {
+    "flip": "no",
+    "orn": "line",
+    "align": "start"
+   },
+   "why": "ladder is used by rainbow-home-renovation-concept"
+  },
+  "reviews": {
+   "variant": "split",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "spotlight is used by home-swarga-concept"
+  },
+  "logos": {
+   "variant": "marquee",
+   "shown": false
+  },
+  "cta": {
+   "variant": "minimal",
+   "params": {
+    "orn": "line",
+    "align": "center"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "pageHero": {
+   "variant": "framed",
+   "params": {
+    "flip": "no",
+    "orn": "grid",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "footer": {
+   "variant": "stacked",
+   "params": {
+    "orn": "line",
+    "align": "center"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "motion": {
+   "variant": "editorial",
+   "params": {
+    "reveal": "slide",
+    "pace": "even"
+   },
+   "why": "model variant, parameters changed"
+  }
+ },
+ "capacity": {
+  "hero": {
+   "variants": 9,
+   "unusedVariants": 0,
+   "layouts": 324,
+   "usedLayouts": 13,
+   "unusedLayouts": 311
+  },
+  "about": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 312,
+   "usedLayouts": 11,
+   "unusedLayouts": 301
+  },
+  "services": {
+   "variants": 8,
+   "unusedVariants": 0,
+   "layouts": 352,
+   "usedLayouts": 13,
+   "unusedLayouts": 339
+  },
+  "highlights": {
+   "variants": 7,
+   "unusedVariants": 1,
+   "layouts": 156,
+   "usedLayouts": 7,
+   "unusedLayouts": 149
+  },
+  "projects": {
+   "variants": 8,
+   "unusedVariants": 2,
+   "layouts": 352,
+   "usedLayouts": 7,
+   "unusedLayouts": 345
+  },
+  "stats": {
+   "variants": 6,
+   "unusedVariants": 2,
+   "layouts": 114,
+   "usedLayouts": 8,
+   "unusedLayouts": 106
+  },
+  "process": {
+   "variants": 6,
+   "unusedVariants": 2,
+   "layouts": 88,
+   "usedLayouts": 4,
+   "unusedLayouts": 84
+  },
+  "reviews": {
+   "variants": 6,
+   "unusedVariants": 1,
+   "layouts": 128,
+   "usedLayouts": 5,
+   "unusedLayouts": 123
+  },
+  "logos": {
+   "variants": 6,
+   "unusedVariants": 4,
+   "layouts": 64,
+   "usedLayouts": 2,
+   "unusedLayouts": 62
+  },
+  "cta": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 88,
+   "usedLayouts": 13,
+   "unusedLayouts": 75
+  },
+  "pageHero": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 154,
+   "usedLayouts": 12,
+   "unusedLayouts": 142
+  },
+  "footer": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 56,
+   "usedLayouts": 12,
+   "unusedLayouts": 44
+  },
+  "motion": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 48,
+   "usedLayouts": 13,
+   "unusedLayouts": 35
+  }
+ },
+ "spec": {
+  "palette": {
+   "bg": "#141312",
+   "surface": "#1e1c1a",
+   "raised": "#292624",
+   "ink": "#f2ede9",
+   "muted": "#afa8a1",
+   "accent": "#d5ac63",
+   "accentInk": "#141312",
+   "accentText": "#d5ac63",
+   "paper": "#f8f5f0",
+   "paperInk": "#1c1917",
+   "paperMuted": "#6a635e",
+   "paperAccent": "#815f23"
+  },
+  "fonts": {
+   "display": "Roboto",
+   "body": "Open Sans",
+   "css": "https://fonts.googleapis.com/css2?family=Roboto:wght@600&family=Open+Sans:wght@400;600&display=swap",
+   "weight": 600
+  },
+  "motion": "editorial",
+  "radius": "sharp",
+  "home": "practice",
+  "pageImages": {
+   "about": "m010",
+   "products": "m011",
+   "services": "m012",
+   "process": "m013",
+   "careers": "m014",
+   "gallery": "m022",
+   "clients": "m004",
+   "team": "m015",
+   "news": "m021",
+   "blog": "m001",
+   "contact": "m010"
+  },
+  "fontPair": "own-roboto-open-sans",
+  "ground": "neutral",
+  "brandAccent": "#d5ac63",
+  "mode": "light",
+  "rhythm": "ground-first",
+  "shape": "rect",
+  "cards": "solid",
+  "buttons": "square",
+  "heads": "caps",
+  "eyebrow": "none",
+  "texture": "grain",
+  "recipe": {
+   "hero": "mosaic",
+   "about": "panel",
+   "services": "stack",
+   "highlights": "tiles",
+   "projects": "wall",
+   "stats": "inline",
+   "process": "accordion",
+   "reviews": "split",
+   "logos": "marquee",
+   "cta": "minimal",
+   "pageHero": "framed",
+   "footer": "stacked"
+  },
+  "params": {
+   "hero": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "about": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "line",
+    "plane": "layered"
+   },
+   "services": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "highlights": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "projects": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "stats": {
+    "orn": "none",
+    "align": "start"
+   },
+   "process": {
+    "flip": "no",
+    "orn": "line",
+    "align": "start"
+   },
+   "reviews": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "logos": {
+    "orn": "none"
+   },
+   "cta": {
+    "orn": "line",
+    "align": "center"
+   },
+   "pageHero": {
+    "flip": "no",
+    "orn": "grid",
+    "plane": "layered"
+   },
+   "footer": {
+    "orn": "line",
+    "align": "center"
+   },
+   "motion": {
+    "reveal": "slide",
+    "pace": "even"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "mosaic",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "layered"
+    }
+   },
+   "about": {
+    "variant": "panel",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "line",
+     "plane": "layered"
+    }
+   },
+   "services": {
+    "variant": "stack",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "highlights": {
+    "variant": "tiles",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "projects": {
+    "variant": "wall",
+    "params": {
+     "ratio": "auto",
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "stats": null,
+   "process": {
+    "variant": "accordion",
+    "params": {
+     "flip": "no",
+     "orn": "line",
+     "align": "start"
+    }
+   },
+   "reviews": {
+    "variant": "split",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "logos": null,
+   "cta": {
+    "variant": "minimal",
+    "params": {
+     "orn": "line",
+     "align": "center"
+    }
+   },
+   "pageHero": {
+    "variant": "framed",
+    "params": {
+     "flip": "no",
+     "orn": "grid",
+     "plane": "layered"
+    }
+   },
+   "footer": {
+    "variant": "stacked",
+    "params": {
+     "orn": "line",
+     "align": "center"
+    }
+   },
+   "motion": {
+    "variant": "editorial",
+    "params": {
+     "reveal": "slide",
+     "pace": "even"
+    }
+   }
+  },
+  "note": "The design leverages the brand's gold accent and architectural grid textures to create a premium, structured aesthetic that positions the studio as a sophisticated one-stop destination for both residential and commercial interiors in Hyderabad. (chosen by qwen/qwen3.8-27b; brand colours #0808f0, #08f0f0, #08f008, #337ab7, #d5ac63, #00ffff)"
+ },
+ "contrast": [
+  {
+   "pair": "ink on bg",
+   "ratio": 15.96
+  },
+  {
+   "pair": "muted on bg",
+   "ratio": 7.9
+  },
+  {
+   "pair": "muted on surface",
+   "ratio": 7.23
+  },
+  {
+   "pair": "accentText on bg",
+   "ratio": 8.76
+  },
+  {
+   "pair": "accentText on surface",
+   "ratio": 8.02
+  },
+  {
+   "pair": "accentInk on accent",
+   "ratio": 8.76
+  },
+  {
+   "pair": "paperInk on paper",
+   "ratio": 16.08
+  },
+  {
+   "pair": "paperMuted on paper",
+   "ratio": 5.43
+  },
+  {
+   "pair": "paperAccent on paper",
+   "ratio": 5.37
+  },
+  {
+   "pair": "paperMuted on paperSurface",
+   "ratio": 4.74
+  },
+  {
+   "pair": "paperAccent on paperSurface",
+   "ratio": 4.69
+  }
+ ]
+}

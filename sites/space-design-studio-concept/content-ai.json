@@ -1,0 +1,80 @@
+{
+ "photos": {
+  "source": "gemini-3.8-flash",
+  "hero": "m002",
+  "intro": "m001",
+  "featured": [
+   "m010",
+   "m011",
+   "m012",
+   "m013",
+   "m014",
+   "m022",
+   "m004"
+  ],
+  "logos": [
+   "m019",
+   "m024"
+  ],
+  "people": [],
+  "decorative": [
+   "m017",
+   "m018",
+   "m019",
+   "m020",
+   "m024",
+   "m025",
+   "m026",
+   "m027",
+   "m028"
+  ],
+  "notes": "A mix of high-resolution hero interior renders along with several smaller gallery tiles, duplicated previews, and certificate scans."
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "model": "gemini-3.8-flash",
+   "problems": [],
+   "unused": 6,
+   "bigUnused": 5,
+   "dropped": []
+  },
+  {
+   "round": 2,
+   "model": "gemini-3.8-flash",
+   "problems": [],
+   "unused": 1,
+   "bigUnused": 0,
+   "dropped": []
+  }
+ ],
+ "result": {
+  "dropped": [],
+  "photos": "13/29",
+  "sections": [
+   "hero",
+   "intro",
+   "services",
+   "highlights",
+   "featured",
+   "testimonials",
+   "aboutPage",
+   "process",
+   "contact"
+  ],
+  "unused": 1,
+  "pages": [
+   "/ (home)",
+   "/about (about + more)",
+   "/mission (page)",
+   "/whyus (page)",
+   "/service (services + more)",
+   "/awards (page)",
+   "/approach (process + more)",
+   "/concept (page)",
+   "/projectexect (page)",
+   "/contact (contact + more)"
+  ],
+  "pageNotes": []
+ }
+}

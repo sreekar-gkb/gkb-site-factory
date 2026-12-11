@@ -1,0 +1,31 @@
+{
+ "source": "gemini-3.8-flash",
+ "hero": "m002",
+ "intro": "m001",
+ "featured": [
+  "m010",
+  "m011",
+  "m012",
+  "m013",
+  "m014",
+  "m022",
+  "m004"
+ ],
+ "logos": [
+  "m019",
+  "m024"
+ ],
+ "people": [],
+ "decorative": [
+  "m017",
+  "m018",
+  "m019",
+  "m020",
+  "m024",
+  "m025",
+  "m026",
+  "m027",
+  "m028"
+ ],
+ "notes": "A mix of high-resolution hero interior renders along with several smaller gallery tiles, duplicated previews, and certificate scans."
+}

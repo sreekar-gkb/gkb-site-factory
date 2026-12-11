@@ -151,5 +151,17 @@
   "passed": 0,
   "last": "2026-12-11",
   "lastOutcome": "verification failed"
+ },
+ "129-space-design-studio": {
+  "failed": 1,
+  "passed": 0,
+  "last": "2026-12-11",
+  "lastOutcome": "verification failed"
+ },
+ "27-soudha-group--architecture-l": {
+  "failed": 0,
+  "passed": 0,
+  "last": "2026-12-11",
+  "lastOutcome": "out of time before \"Build the site (fix 1 (16 checks))\" (165-minute limit): resume this run from here"
  }
 }

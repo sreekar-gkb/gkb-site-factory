@@ -1,0 +1,285 @@
+{
+ "business": {
+  "phones": [
+   "8712707222",
+   "9441626222",
+   "9441426222"
+  ],
+  "emails": [
+   "info@soudhagroup.com"
+  ]
+ },
+ "description": [
+  "/",
+  5
+ ],
+ "hero": {
+  "heading": [
+   "/",
+   4
+  ],
+  "sub": [
+   "/",
+   5
+  ],
+  "image": "m001",
+  "ctas": [
+   "Call Now",
+   "Enter site →"
+  ]
+ },
+ "stats": {
+  "items": [
+   [
+    "15+",
+    [
+     "/",
+     21
+    ]
+   ],
+   [
+    "900,000+",
+    [
+     "/",
+     22
+    ]
+   ]
+  ]
+ },
+ "intro": {
+  "eyebrow": "About",
+  "heading": [
+   "/",
+   1
+  ],
+  "paragraphs": [
+   [
+    "/",
+    6
+   ]
+  ],
+  "image": "m002",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": [
+   "/",
+   8
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     10
+    ],
+    "image": "m002"
+   },
+   {
+    "title": [
+     "/",
+     12
+    ],
+    "image": "m003"
+   },
+   {
+    "title": [
+     "/",
+     14
+    ],
+    "image": "m004"
+   },
+   {
+    "title": [
+     "/",
+     16
+    ],
+    "image": "m001"
+   }
+  ]
+ },
+ "process": {
+  "heading": [
+   "/interior-studio/the-soudha-method",
+   0
+  ],
+  "steps": [
+   [
+    [
+     "/interior-studio/the-soudha-method",
+     11
+    ],
+    [
+     "/interior-studio/the-soudha-method",
+     12
+    ]
+   ],
+   [
+    [
+     "/interior-studio/the-soudha-method",
+     14
+    ],
+    [
+     "/interior-studio/the-soudha-method",
+     15
+    ]
+   ],
+   [
+    [
+     "/interior-studio/the-soudha-method",
+     17
+    ],
+    [
+     "/interior-studio/the-soudha-method",
+     18
+    ]
+   ],
+   [
+    [
+     "/interior-studio/the-soudha-method",
+     20
+    ],
+    [
+     "/interior-studio/the-soudha-method",
+     21
+    ]
+   ],
+   [
+    [
+     "/interior-studio/the-soudha-method",
+     23
+    ],
+    [
+     "/interior-studio/the-soudha-method",
+     24
+    ]
+   ],
+   [
+    [
+     "/interior-studio/the-soudha-method",
+     26
+    ],
+    [
+     "/interior-studio/the-soudha-method",
+     27
+    ]
+   ],
+   [
+    [
+     "/interior-studio/the-soudha-method",
+     29
+    ],
+    [
+     "/interior-studio/the-soudha-method",
+     30
+    ]
+   ],
+   [
+    [
+     "/interior-studio/the-soudha-method",
+     32
+    ],
+    [
+     "/interior-studio/the-soudha-method",
+     33
+    ]
+   ]
+  ]
+ },
+ "highlights": {
+  "heading": [
+   "/",
+   18
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     19
+    ],
+    "text": [
+     "/",
+     20
+    ]
+   },
+   {
+    "title": [
+     "/",
+     21
+    ],
+    "text": [
+     "/",
+     22
+    ]
+   },
+   {
+    "title": [
+     "/",
+     23
+    ],
+    "text": [
+     "/",
+     24
+    ]
+   }
+  ]
+ },
+ "featured": {
+  "heading": [
+   "/",
+   1
+  ],
+  "images": [
+   "m001",
+   "m002",
+   "m003",
+   "m004",
+   "m005",
+   "m006"
+  ]
+ },
+ "labels": {
+  "about": "About",
+  "services": "Services",
+  "process": "Process",
+  "gallery": "Portfolio",
+  "clients": "Clients",
+  "team": "Team",
+  "news": "News",
+  "contact": "Contact"
+ },
+ "footer": {
+  "about": [
+   "/",
+   5
+  ],
+  "services": [
+   [
+    "/",
+    10
+   ],
+   [
+    "/",
+    12
+   ],
+   [
+    "/",
+    14
+   ],
+   [
+    "/",
+    16
+   ],
+   [
+    "/",
+    19
+   ],
+   [
+    "/",
+    21
+   ]
+  ]
+ },
+ "decorative": [
+  "m122"
+ ]
+}

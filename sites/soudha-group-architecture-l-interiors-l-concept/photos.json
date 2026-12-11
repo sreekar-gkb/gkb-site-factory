@@ -1,0 +1,27 @@
+{
+ "source": "gemini-3.8-flash",
+ "hero": "m128",
+ "intro": "m125",
+ "featured": [
+  "m123",
+  "m124",
+  "m126",
+  "m127",
+  "m133",
+  "m135",
+  "m002",
+  "m004"
+ ],
+ "logos": [],
+ "people": [
+  "m001",
+  "m129",
+  "m130",
+  "m131",
+  "m132"
+ ],
+ "decorative": [
+  "m122"
+ ],
+ "notes": "Includes sharp high-resolution photography for commercial office spaces and architecture alongside lower-resolution residential project snapshots."
+}

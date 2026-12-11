@@ -1,0 +1,222 @@
+{
+ "palette": {
+  "bg": "#141312",
+  "surface": "#1e1c1a",
+  "raised": "#292624",
+  "ink": "#f2ede9",
+  "muted": "#afa8a1",
+  "accent": "#d5ac63",
+  "accentInk": "#141312",
+  "accentText": "#d5ac63",
+  "paper": "#f8f5f0",
+  "paperInk": "#1c1917",
+  "paperMuted": "#6a635e",
+  "paperAccent": "#815f23"
+ },
+ "fonts": {
+  "display": "Roboto",
+  "body": "Open Sans",
+  "css": "https://fonts.googleapis.com/css2?family=Roboto:wght@600&family=Open+Sans:wght@400;600&display=swap",
+  "weight": 600
+ },
+ "motion": "editorial",
+ "radius": "sharp",
+ "home": "practice",
+ "pageImages": {
+  "about": "m001",
+  "products": "m001",
+  "services": "m001",
+  "process": "m001",
+  "careers": "m001",
+  "gallery": "m001",
+  "clients": "m001",
+  "team": "m015",
+  "news": "m021",
+  "blog": "m001",
+  "contact": "m001"
+ },
+ "fontPair": "own-roboto-open-sans",
+ "ground": "neutral",
+ "brandAccent": "#d5ac63",
+ "mode": "light",
+ "rhythm": "ground-first",
+ "shape": "rect",
+ "cards": "solid",
+ "buttons": "square",
+ "heads": "caps",
+ "eyebrow": "none",
+ "texture": "grain",
+ "recipe": {
+  "hero": "mosaic",
+  "about": "panel",
+  "services": "stack",
+  "highlights": "tiles",
+  "projects": "wall",
+  "stats": "inline",
+  "process": "accordion",
+  "reviews": "split",
+  "logos": "marquee",
+  "cta": "minimal",
+  "pageHero": "framed",
+  "footer": "stacked"
+ },
+ "params": {
+  "hero": {
+   "flip": "no",
+   "orn": "none",
+   "plane": "layered"
+  },
+  "about": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "line",
+   "plane": "layered"
+  },
+  "services": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "highlights": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "projects": {
+   "ratio": "auto",
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "stats": {
+   "orn": "none",
+   "align": "start"
+  },
+  "process": {
+   "flip": "no",
+   "orn": "line",
+   "align": "start"
+  },
+  "reviews": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "logos": {
+   "orn": "none"
+  },
+  "cta": {
+   "orn": "line",
+   "align": "center"
+  },
+  "pageHero": {
+   "flip": "no",
+   "orn": "grid",
+   "plane": "layered"
+  },
+  "footer": {
+   "orn": "line",
+   "align": "center"
+  },
+  "motion": {
+   "reveal": "slide",
+   "pace": "even"
+  }
+ },
+ "layout": {
+  "hero": {
+   "variant": "mosaic",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "layered"
+   }
+  },
+  "about": {
+   "variant": "panel",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "line",
+    "plane": "layered"
+   }
+  },
+  "services": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "highlights": {
+   "variant": "tiles",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "projects": {
+   "variant": "wall",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "stats": null,
+  "process": {
+   "variant": "accordion",
+   "params": {
+    "flip": "no",
+    "orn": "line",
+    "align": "start"
+   }
+  },
+  "reviews": {
+   "variant": "split",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "logos": null,
+  "cta": {
+   "variant": "minimal",
+   "params": {
+    "orn": "line",
+    "align": "center"
+   }
+  },
+  "pageHero": {
+   "variant": "framed",
+   "params": {
+    "flip": "no",
+    "orn": "grid",
+    "plane": "layered"
+   }
+  },
+  "footer": {
+   "variant": "stacked",
+   "params": {
+    "orn": "line",
+    "align": "center"
+   }
+  },
+  "motion": {
+   "variant": "editorial",
+   "params": {
+    "reveal": "slide",
+    "pace": "even"
+   }
+  }
+ },
+ "note": "The design leverages the brand's gold accent and architectural grid textures to create a premium, structured aesthetic that positions the studio as a sophisticated one-stop destination for both residential and commercial interiors in Hyderabad. (chosen by qwen/qwen3.8-27b; brand colours #0808f0, #08f0f0, #08f008, #337ab7, #d5ac63, #00ffff)"
+}

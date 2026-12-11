@@ -1,0 +1,425 @@
+{
+ "decorative": [
+  "m017",
+  "m018",
+  "m019",
+  "m020",
+  "m024",
+  "m025",
+  "m026",
+  "m027",
+  "m028"
+ ],
+ "business": {
+  "phones": [
+   "(+91) 800 800 9832"
+  ],
+  "emails": [
+   "javid@spacedesignstudio.co.in"
+  ],
+  "address": [
+   "/contact",
+   6
+  ]
+ },
+ "description": [
+  "/",
+  8
+ ],
+ "hero": {
+  "heading": [
+   "/",
+   1
+  ],
+  "sub": [
+   "/",
+   2
+  ],
+  "image": "m002",
+  "ctas": [
+   "Call Now",
+   "Get a Quote"
+  ]
+ },
+ "intro": {
+  "eyebrow": "About Us",
+  "heading": [
+   "/",
+   6
+  ],
+  "paragraphs": [
+   [
+    "/",
+    8
+   ],
+   [
+    "/",
+    9
+   ]
+  ],
+  "image": "m001",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": [
+   "/about",
+   31
+  ],
+  "items": [
+   {
+    "title": [
+     "/about",
+     32
+    ]
+   },
+   {
+    "title": [
+     "/about",
+     33
+    ]
+   },
+   {
+    "title": [
+     "/about",
+     34
+    ]
+   },
+   {
+    "title": [
+     "/about",
+     35
+    ]
+   },
+   {
+    "title": [
+     "/about",
+     36
+    ]
+   }
+  ]
+ },
+ "highlights": {
+  "heading": [
+   "/",
+   10
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     11
+    ],
+    "text": [
+     "/",
+     12
+    ]
+   },
+   {
+    "title": [
+     "/",
+     13
+    ],
+    "text": [
+     "/",
+     14
+    ]
+   },
+   {
+    "title": [
+     "/",
+     15
+    ],
+    "text": [
+     "/",
+     16
+    ]
+   }
+  ]
+ },
+ "featured": {
+  "heading": [
+   "/",
+   19
+  ],
+  "images": [
+   "m004",
+   "m010",
+   "m011",
+   "m012",
+   "m013",
+   "m014",
+   "m022"
+  ]
+ },
+ "testimonials": {
+  "heading": [
+   "/",
+   30
+  ],
+  "intro": [
+   "/",
+   32
+  ],
+  "items": [
+   [
+    [
+     "/",
+     33
+    ],
+    [
+     "/",
+     34
+    ],
+    [
+     "/",
+     35
+    ]
+   ]
+  ]
+ },
+ "aboutPage": {
+  "heading": [
+   "/about",
+   1
+  ],
+  "intro": [
+   [
+    "/about",
+    6
+   ],
+   [
+    "/about",
+    7
+   ]
+  ],
+  "sections": [
+   {
+    "heading": [
+     "/about",
+     14
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      15
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about",
+     17
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      18
+     ],
+     [
+      "/about",
+      19
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about",
+     21
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      22
+     ],
+     [
+      "/about",
+      23
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/",
+     23
+    ],
+    "paragraphs": [
+     [
+      "/",
+      24
+     ],
+     [
+      "/",
+      25
+     ],
+     [
+      "/",
+      26,
+      0
+     ],
+     [
+      "/",
+      27,
+      0
+     ],
+     [
+      "/",
+      28,
+      0
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/mission",
+     7
+    ],
+    "paragraphs": [
+     [
+      "/mission",
+      8
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/mission",
+     10
+    ],
+    "paragraphs": [
+     [
+      "/mission",
+      11
+     ]
+    ]
+   }
+  ],
+  "images": [
+   "m022",
+   "m023"
+  ]
+ },
+ "process": {
+  "heading": [
+   "/approach",
+   5
+  ],
+  "steps": [
+   [
+    [
+     "/approach",
+     6,
+     0
+    ],
+    [
+     "/approach",
+     6,
+     0
+    ]
+   ],
+   [
+    [
+     "/approach",
+     6,
+     1
+    ],
+    [
+     "/approach",
+     6,
+     1
+    ]
+   ],
+   [
+    [
+     "/approach",
+     6,
+     2
+    ],
+    [
+     "/approach",
+     6,
+     2
+    ]
+   ],
+   [
+    [
+     "/approach",
+     6,
+     3
+    ],
+    [
+     "/approach",
+     6,
+     3
+    ]
+   ],
+   [
+    [
+     "/approach",
+     6,
+     4
+    ],
+    [
+     "/approach",
+     6,
+     4
+    ]
+   ],
+   [
+    [
+     "/approach",
+     6,
+     5
+    ],
+    [
+     "/approach",
+     6,
+     5
+    ]
+   ]
+  ]
+ },
+ "contact": {
+  "heading": [
+   "/contact",
+   1
+  ],
+  "intro": [
+   "/contact",
+   3
+  ]
+ },
+ "labels": {
+  "about": "About Us",
+  "services": "Services",
+  "process": "Our Approach",
+  "contact": "Contact Us"
+ },
+ "footer": {
+  "about": [
+   "/",
+   8
+  ],
+  "services": [
+   [
+    "/about",
+    32
+   ],
+   [
+    "/about",
+    33
+   ],
+   [
+    "/about",
+    34
+   ],
+   [
+    "/about",
+    35
+   ],
+   [
+    "/about",
+    36
+   ]
+  ]
+ }
+}

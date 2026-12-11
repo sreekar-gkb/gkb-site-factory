@@ -1,0 +1,105 @@
+{
+ "photos": {
+  "source": "gemini-3.8-flash",
+  "hero": "m128",
+  "intro": "m125",
+  "featured": [
+   "m123",
+   "m124",
+   "m126",
+   "m127",
+   "m133",
+   "m135",
+   "m002",
+   "m004"
+  ],
+  "logos": [],
+  "people": [
+   "m001",
+   "m129",
+   "m130",
+   "m131",
+   "m132"
+  ],
+  "decorative": [
+   "m122"
+  ],
+  "notes": "Includes sharp high-resolution photography for commercial office spaces and architecture alongside lower-resolution residential project snapshots."
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "model": "@cf/openai/gpt-oss-120b",
+   "problems": [
+    "servicePages: /interior-studio#4 is not a photo group",
+    "news: no harvested page \"m127\" (pages: /, /interior-studio, /interior-studio/portfolio, /interior-studio/about-soudha, /interior-studio/the-soudha-method, /interior-studio/blog)"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 2,
+   "model": "@cf/openai/gpt-oss-120b",
+   "problems": [
+    "services: unknown photo \"/,17\"",
+    "team: no block /#44 (that page has 44 blocks)"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 3,
+   "model": "@cf/openai/gpt-oss-120b",
+   "problems": [
+    "services: unknown photo \"/,17\"",
+    "team: [\"/interior-studio/about-soudha\",34] is a list: add an item index"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 4,
+   "model": "@cf/openai/gpt-oss-120b",
+   "problems": [
+    "services: unknown photo \"/,17\"",
+    "team: [\"/interior-studio/about-soudha\",34] is a list: add an item index"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  }
+ ],
+ "salvaged": {
+  "left": [
+   "servicePages",
+   "news"
+  ],
+  "note": "no clean map after 4 rounds: the newest map was used without these optional sections"
+ },
+ "result": {
+  "dropped": [],
+  "photos": "134/135",
+  "sections": [
+   "hero",
+   "intro",
+   "services",
+   "highlights",
+   "featured",
+   "stats",
+   "process"
+  ],
+  "unused": 11,
+  "pages": [
+   "/ (home)",
+   "/interior-studio (page)",
+   "/interior-studio/portfolio (page)",
+   "/interior-studio/about-soudha (page)",
+   "/interior-studio/the-soudha-method (process + more)",
+   "/interior-studio/blog (page)"
+  ],
+  "pageNotes": []
+ }
+}

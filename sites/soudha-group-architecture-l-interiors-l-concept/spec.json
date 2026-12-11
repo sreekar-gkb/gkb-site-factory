@@ -1,0 +1,212 @@
+{
+ "palette": {
+  "bg": "#121314",
+  "surface": "#1b1d1d",
+  "raised": "#242728",
+  "ink": "#e9eff2",
+  "muted": "#a1abaf",
+  "accent": "#87705d",
+  "accentInk": "#ffffff",
+  "accentText": "#a38d79",
+  "paper": "#f6f3f1",
+  "paperInk": "#171a1c",
+  "paperMuted": "#5e656a",
+  "paperAccent": "#756151"
+ },
+ "fonts": {
+  "display": "Oswald",
+  "body": "Didact Gothic",
+  "css": "https://fonts.googleapis.com/css2?family=Oswald:wght@600&family=Didact+Gothic&display=swap",
+  "weight": 600
+ },
+ "motion": "cinematic",
+ "radius": "soft",
+ "home": "practice",
+ "pageImages": {
+  "about": "m124",
+  "products": "m125",
+  "services": "m126",
+  "process": "m127",
+  "careers": "m128",
+  "gallery": "m129",
+  "clients": "m130",
+  "team": "m131",
+  "news": "m051",
+  "blog": "m132",
+  "contact": "m133"
+ },
+ "fontPair": "own-oswald-didact-gothic",
+ "ground": "charcoal",
+ "brandAccent": "#8a735f",
+ "mode": "light",
+ "rhythm": "ground-first",
+ "shape": "angled",
+ "cards": "glass",
+ "buttons": "pill",
+ "heads": "caps",
+ "eyebrow": "none",
+ "texture": "none",
+ "recipe": {
+  "hero": "editorial",
+  "about": "stack",
+  "services": "stack",
+  "highlights": "photo",
+  "projects": "mosaic",
+  "stats": "band",
+  "process": "cards",
+  "reviews": "spotlight",
+  "logos": "cards",
+  "cta": "band",
+  "pageHero": "framed",
+  "footer": "split"
+ },
+ "params": {
+  "hero": {
+   "align": "center"
+  },
+  "about": {
+   "flip": "no",
+   "orn": "line",
+   "plane": "layered"
+  },
+  "services": {
+   "flip": "no",
+   "ratio": "tall",
+   "orn": "none",
+   "plane": "layered"
+  },
+  "highlights": {
+   "flip": "no",
+   "ratio": "wide",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "projects": {
+   "orn": "none",
+   "align": "center",
+   "plane": "layered"
+  },
+  "stats": {
+   "align": "center"
+  },
+  "process": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "reviews": {
+   "orn": "none",
+   "align": "start"
+  },
+  "logos": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "cta": {
+   "orn": "line",
+   "align": "center"
+  },
+  "pageHero": {
+   "flip": "no",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "footer": {
+   "flip": "no",
+   "orn": "grid"
+  },
+  "motion": {
+   "reveal": "fade",
+   "pace": "brisk"
+  }
+ },
+ "layout": {
+  "hero": {
+   "variant": "editorial",
+   "params": {
+    "align": "center"
+   }
+  },
+  "about": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "layered"
+   }
+  },
+  "services": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "ratio": "tall",
+    "orn": "none",
+    "plane": "layered"
+   }
+  },
+  "highlights": {
+   "variant": "photo",
+   "params": {
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "projects": {
+   "variant": "mosaic",
+   "params": {
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   }
+  },
+  "stats": {
+   "variant": "band",
+   "params": {
+    "align": "center"
+   }
+  },
+  "process": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "reviews": null,
+  "logos": null,
+  "cta": {
+   "variant": "band",
+   "params": {
+    "orn": "line",
+    "align": "center"
+   }
+  },
+  "pageHero": {
+   "variant": "framed",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "footer": {
+   "variant": "split",
+   "params": {
+    "flip": "no",
+    "orn": "grid"
+   }
+  },
+  "motion": {
+   "variant": "cinematic",
+   "params": {
+    "reveal": "fade",
+    "pace": "brisk"
+   }
+  }
+ },
+ "note": "A dark, angled‑layout with premium glass cards and pill buttons highlights Soudha Group’s architectural authority while the cinematic motion and bold caps headings convey a high‑end, contemporary feel. (chosen by openai/gpt-oss-120b; brand colours #b19777, #0d6efd)"
+}
