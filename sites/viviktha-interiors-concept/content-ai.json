@@ -2,15 +2,15 @@
  "photos": {
   "source": "gemini-3.8-flash",
   "hero": "m023",
-  "intro": "m001",
+  "intro": "m008",
   "featured": [
-   "m016",
-   "m011",
-   "m008",
-   "m009",
+   "m001",
    "m003",
+   "m009",
+   "m010",
+   "m011",
    "m015",
-   "m010"
+   "m016"
   ],
   "logos": [
    "m024",
@@ -36,7 +36,7 @@
   "decorative": [
    "m002"
   ],
-  "notes": "Features good high-resolution interior photography alongside a large selection of brand partner logos and social/client portraits."
+  "notes": "High-quality, professional interior renders and photography with good resolution."
  },
  "rounds": [
   {
@@ -50,12 +50,11 @@
  ],
  "result": {
   "dropped": [],
-  "photos": "31/34",
+  "photos": "32/34",
   "sections": [
    "hero",
    "intro",
    "services",
-   "highlights",
    "featured",
    "stats",
    "clients",

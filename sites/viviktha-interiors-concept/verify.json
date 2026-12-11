@@ -1,18 +1,18 @@
 {
  "passed": false,
- "at": "2026-12-11T00:43:44.755Z",
+ "at": "2026-12-11T02:56:00.430Z",
  "lighthouse": {
-  "perf": 88,
+  "perf": 85,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 3.7,
+  "lcp_s": 4.1,
   "cls": 0,
-  "tbt_ms": 22,
-  "weight_kb": 495,
+  "tbt_ms": 30,
+  "weight_kb": 585,
   "runs": [
-   88,
-   88,
-   88
+   85,
+   85,
+   92
   ]
  },
  "results": [
@@ -27,12 +27,12 @@
    "details": ""
   },
   {
-   "check": "all 31 photos appear and load",
+   "check": "all 32 photos appear and load",
    "pass": false,
-   "details": "missing 1 /media/m017.webp; broken 0 "
+   "details": "missing 2 /media/m013.webp /media/m017.webp; broken 0 "
   },
   {
-   "check": "all 45 text blocks and contact facts present",
+   "check": "all 37 text blocks and contact facts present",
    "pass": true,
    "details": ""
   },
@@ -84,12 +84,12 @@
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 1.25 s, 449 KB loaded before scrolling (158 KB JS)"
+   "details": "LCP 1.45 s, 561 KB loaded before scrolling (158 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
    "pass": true,
-   "details": "1099 chars"
+   "details": "1196 chars"
   },
   {
    "check": "every photo, frame and section has its content (phone and desktop, every page)",
@@ -129,7 +129,7 @@
   {
    "check": "every page on a phone: no layout shift, right-sized photos, light first load",
    "pass": true,
-   "details": "heaviest: / 481 KB"
+   "details": "heaviest: / 605 KB"
   },
   {
    "check": "no console or network errors",
@@ -139,12 +139,12 @@
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "384 frames, 95th percentile 16.7 ms, 0 over 50 ms"
+   "details": "340 frames, 95th percentile 16.8 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":88,\"a11y\":100,\"bp\":100,\"lcp_s\":3.7,\"cls\":0,\"tbt_ms\":22,\"weight_kb\":495,\"runs\":[88,88,88]}"
+   "details": "{\"perf\":85,\"a11y\":100,\"bp\":100,\"lcp_s\":4.1,\"cls\":0,\"tbt_ms\":30,\"weight_kb\":585,\"runs\":[85,85,92]}"
   }
  ]
 }

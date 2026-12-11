@@ -14,7 +14,7 @@
  },
  "description": [
   "/",
-  8
+  14
  ],
  "hero": {
   "heading": [
@@ -35,12 +35,12 @@
   "items": [
    [
     "3+",
-    "Years of experience"
+    "Years of Experience"
    ]
   ]
  },
  "intro": {
-  "eyebrow": "Our Design Ethos",
+  "eyebrow": "About Us",
   "heading": [
    "/",
    2
@@ -48,15 +48,14 @@
   "paragraphs": [
    [
     "/",
-    14
+    17
    ],
    [
     "/",
-    17
+    11
    ]
   ],
-  "image": "m001",
-  "link": "Contact Us"
+  "image": "m008"
  },
  "services": {
   "heading": [
@@ -67,7 +66,7 @@
    {
     "title": [
      "/",
-     1
+     13
     ],
     "text": [
      "/",
@@ -78,31 +77,13 @@
    {
     "title": [
      "/",
-     10
-    ],
-    "text": [
-     "/",
-     11
-    ],
-    "image": "m005"
-   }
-  ]
- },
- "highlights": {
-  "heading": [
-   "/",
-   2
-  ],
-  "items": [
-   {
-    "title": [
-     "/",
      7
     ],
     "text": [
      "/",
      8
-    ]
+    ],
+    "image": "m005"
    },
    {
     "title": [
@@ -112,17 +93,8 @@
     "text": [
      "/",
      5
-    ]
-   },
-   {
-    "title": [
-     "/",
-     16
     ],
-    "text": [
-     "/",
-     17
-    ]
+    "image": "m004"
    }
   ]
  },
@@ -132,13 +104,13 @@
    18
   ],
   "images": [
-   "m016",
-   "m011",
-   "m008",
-   "m009",
+   "m001",
    "m003",
+   "m009",
+   "m010",
+   "m011",
    "m015",
-   "m010"
+   "m016"
   ]
  },
  "gallery": {
@@ -168,10 +140,7 @@
      "/",
      22
     ],
-    "role": [
-     "/",
-     22
-    ],
+    "role": null,
     "paragraphs": [
      [
       "/",
@@ -185,10 +154,7 @@
      "/",
      25
     ],
-    "role": [
-     "/",
-     25
-    ],
+    "role": null,
     "paragraphs": [
      [
       "/",
@@ -202,10 +168,7 @@
      "/",
      28
     ],
-    "role": [
-     "/",
-     28
-    ],
+    "role": null,
     "paragraphs": [
      [
       "/",
@@ -219,10 +182,7 @@
      "/",
      31
     ],
-    "role": [
-     "/",
-     31
-    ],
+    "role": null,
     "paragraphs": [
      [
       "/",
@@ -236,14 +196,15 @@
      "/",
      34
     ],
-    "role": [
-     "/",
-     34
-    ],
+    "role": null,
     "paragraphs": [
      [
       "/",
       35
+     ],
+     [
+      "/",
+      36
      ]
     ],
     "image": "m022"
@@ -279,27 +240,23 @@
    39
   ]
  },
- "labels": {
-  "about": "Our Design Ethos",
-  "services": "Our Expertise",
-  "team": "Our Team",
-  "clients": "Partners",
-  "gallery": "Portfolio",
-  "contact": "Contact Us"
- },
  "footer": {
   "about": [
    "/",
-   8
+   17
   ],
   "services": [
    [
     "/",
-    1
+    13
    ],
    [
     "/",
-    10
+    7
+   ],
+   [
+    "/",
+    4
    ]
   ]
  }

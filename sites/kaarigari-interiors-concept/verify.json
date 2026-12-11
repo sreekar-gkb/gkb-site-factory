@@ -1,18 +1,18 @@
 {
  "passed": false,
- "at": "2026-12-11T01:33:04.793Z",
+ "at": "2026-12-11T02:43:13.904Z",
  "lighthouse": {
-  "perf": 80,
+  "perf": 82,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 4.5,
+  "lcp_s": 4.3,
   "cls": 0,
-  "tbt_ms": 16,
+  "tbt_ms": 3,
   "weight_kb": 629,
   "runs": [
    80,
-   80,
-   85
+   82,
+   87
   ]
  },
  "results": [
@@ -84,7 +84,7 @@
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 1.49 s, 538 KB loaded before scrolling (158 KB JS)"
+   "details": "LCP 1.55 s, 538 KB loaded before scrolling (158 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
@@ -129,7 +129,7 @@
   {
    "check": "every page on a phone: no layout shift, right-sized photos, light first load",
    "pass": true,
-   "details": "heaviest: /contact 983 KB"
+   "details": "heaviest: /contact 972 KB"
   },
   {
    "check": "no console or network errors",
@@ -144,7 +144,7 @@
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":80,\"a11y\":100,\"bp\":100,\"lcp_s\":4.5,\"cls\":0,\"tbt_ms\":16,\"weight_kb\":629,\"runs\":[80,80,85]}"
+   "details": "{\"perf\":82,\"a11y\":100,\"bp\":100,\"lcp_s\":4.3,\"cls\":0,\"tbt_ms\":3,\"weight_kb\":629,\"runs\":[80,82,87]}"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "business": {
   "name": "Viviktha Interiors",
   "tagline": "Elevate your villa with Viviktha Interiors&#39; expert interior design services for luxurious spaces.",
-  "description": "At Viviktha Interiors, we believe that every space tells a story. Our approach focuses on creating functional yet aesthetically pleasing interiors that reflect your unique style.",
+  "description": "At Viviktha Interiors, we have a team of expert interior designers who are passionate about creating beautiful, functional spaces that reflect your unique style and personality.",
   "website": "https://vivikthainteriors.com/",
   "phones": [
    "+91 81438 15897"
@@ -34,64 +34,52 @@
   ]
  },
  "intro": {
-  "eyebrow": "Our Design Ethos",
+  "eyebrow": "About Us",
   "heading": "Our Design Ethos",
   "paragraphs": [
-   "At Viviktha Interiors, we have a team of expert interior designers who are passionate about creating beautiful, functional spaces that reflect your unique style and personality.",
-   "At Viviktha Interiors, we don’t just design spaces — we build relationships. Where Clients Become Family."
+   "At Viviktha Interiors, we don’t just design spaces — we build relationships. Where Clients Become Family.",
+   "Viviktha Interiors brings ideas to life through thoughtfully designed spaces. With 3+ years of experience, our portfolio reflects a journey of creativity, quality execution, and client satisfaction across residential and commercial projects. Every space we design is a blend of elegance, functionality, and personalised living."
   ],
-  "image": "m001",
-  "link": "Contact Us"
+  "image": "m008",
+  "link": ""
  },
  "services": {
   "heading": "Our Expertise",
   "items": [
    {
-    "title": "Elegant Interior Design Solutions",
+    "title": "Our Expertise",
     "text": "At Viviktha Interiors, we have a team of expert interior designers who are passionate about creating beautiful, functional spaces that reflect your unique style and personality.",
     "image": "m006"
    },
    {
-    "title": "Our Portfolio",
-    "text": "Viviktha Interiors brings ideas to life through thoughtfully designed spaces. With 3+ years of experience, our portfolio reflects a journey of creativity, quality execution, and client satisfaction across residential and commercial projects. Every space we design is a blend of elegance, functionality, and personalised living.",
-    "image": "m005"
-   }
-  ]
- },
- "highlights": {
-  "heading": "Our Design Ethos",
-  "items": [
-   {
     "title": "Our Design Philosophy",
-    "text": "At Viviktha Interiors, we believe that every space tells a story. Our approach focuses on creating functional yet aesthetically pleasing interiors that reflect your unique style."
+    "text": "At Viviktha Interiors, we believe that every space tells a story. Our approach focuses on creating functional yet aesthetically pleasing interiors that reflect your unique style.",
+    "image": "m005"
    },
    {
     "title": "Our Process",
-    "text": "From concept to completion, Viviktha Interiors follows a seamless design and execution process — consultation, planning, design, visualisation, execution, and handover — ensuring quality, transparency, and customer satisfaction at every stage."
-   },
-   {
-    "title": "“Where Clients Become Family.”",
-    "text": "At Viviktha Interiors, we don’t just design spaces — we build relationships. Where Clients Become Family."
+    "text": "From concept to completion, Viviktha Interiors follows a seamless design and execution process — consultation, planning, design, visualisation, execution, and handover — ensuring quality, transparency, and customer satisfaction at every stage.",
+    "image": "m004"
    }
   ]
  },
  "featured": {
   "heading": "Transforming spaces: Our design journey",
   "images": [
-   "m016",
-   "m011",
-   "m008",
-   "m009",
+   "m001",
    "m003",
+   "m009",
+   "m010",
+   "m011",
    "m015",
-   "m010"
+   "m016"
   ]
  },
  "stats": {
   "items": [
    {
     "value": "3+",
-    "label": "Years of experience"
+    "label": "Years of Experience"
    }
   ]
  },
@@ -118,7 +106,7 @@
   "members": [
    {
     "name": "Avani Reddy Teegala Founder",
-    "role": "Avani Reddy Teegala Founder",
+    "role": "",
     "paragraphs": [
      "Avani Reddy Teegala is the Founder of Viviktha Interiors, driven by a passion for creativity, innovation, and design excellence. With a clear vision and a client-first approach, she is committed to creating spaces that seamlessly blend functionality, aesthetics, and quality craftsmanship. Her leadership and dedication inspire the team to"
     ],
@@ -126,7 +114,7 @@
    },
    {
     "name": "Rishitha Kulkarni Junior Architect",
-    "role": "Rishitha Kulkarni Junior Architect",
+    "role": "",
     "paragraphs": [
      "Rishitha Kulkarni is a passionate Junior Architect dedicated to creating thoughtful, sustainable, and user-centric designs. With a keen eye for detail and a strong foundation in architectural principles, she transforms ideas into functional, aesthetically refined spaces that enhance everyday living. Committed to continuous learning and in"
     ],
@@ -134,7 +122,7 @@
    },
    {
     "name": "Keshav Kulkarni Senior Architect & Project Consultant",
-    "role": "Keshav Kulkarni Senior Architect & Project Consultant",
+    "role": "",
     "paragraphs": [
      "Keshav Kulkarni is an experienced architect with extensive expertise in project planning, execution, and management. With a strong commitment to quality, innovation, and precision, he ensures every project is delivered to the highest standards of functionality, sustainability, and craftsmanship. His collaborative approach and attention to"
     ],
@@ -142,7 +130,7 @@
    },
    {
     "name": "Sai Shashank Teegala Founder & Managing Director",
-    "role": "Sai Shashank Teegala Founder & Managing Director",
+    "role": "",
     "paragraphs": [
      "Sai Shashank Teegala is the Founder & Managing Director of Viviktha Interiors, leading the company with a vision to deliver exceptional interior solutions through innovation, precision, and uncompromising quality. He oversees every stage of a project—from concept development and planning to execution and final handover—ensuring seamless c"
     ],
@@ -150,9 +138,10 @@
    },
    {
     "name": "Prabhakar Reddy Teegala, Director & Project Consultant",
-    "role": "Prabhakar Reddy Teegala, Director & Project Consultant",
+    "role": "",
     "paragraphs": [
-     "Prabhakar Reddy Teegala serves as the Director & Project Consultant at Viviktha Interiors, bringing valuable expertise in project planning, coordination, and execution. He plays a key role in ensuring every project is delivered with precision, quality, and efficiency while maintaining the highest standards of workmanship."
+     "Prabhakar Reddy Teegala serves as the Director & Project Consultant at Viviktha Interiors, bringing valuable expertise in project planning, coordination, and execution. He plays a key role in ensuring every project is delivered with precision, quality, and efficiency while maintaining the highest standards of workmanship.",
+     "With a practical"
     ],
     "image": "m022"
    }
@@ -181,19 +170,13 @@
   "heading": "Contact Us",
   "intro": "We love our customers, so feel free to visit during normal business hours."
  },
- "labels": {
-  "about": "Our Design Ethos",
-  "services": "Our Expertise",
-  "team": "Our Team",
-  "clients": "Partners",
-  "gallery": "Portfolio",
-  "contact": "Contact Us"
- },
+ "labels": {},
  "footer": {
-  "about": "At Viviktha Interiors, we believe that every space tells a story. Our approach focuses on creating functional yet aesthetically pleasing interiors that reflect your unique style.",
+  "about": "At Viviktha Interiors, we don’t just design spaces — we build relationships. Where Clients Become Family.",
   "services": [
-   "Elegant Interior Design Solutions",
-   "Our Portfolio"
+   "Our Expertise",
+   "Our Design Philosophy",
+   "Our Process"
   ]
  },
  "images": [
@@ -212,18 +195,25 @@
    "alt": "Interior by Viviktha Interiors, photo 2"
   },
   {
+   "id": "m004",
+   "src": "/media/m004.webp",
+   "w": 600,
+   "h": 300,
+   "alt": "Interior by Viviktha Interiors, photo 3"
+  },
+  {
    "id": "m005",
    "src": "/media/m005.webp",
    "w": 600,
    "h": 300,
-   "alt": "Interior by Viviktha Interiors, photo 3"
+   "alt": "Interior by Viviktha Interiors, photo 4"
   },
   {
    "id": "m006",
    "src": "/media/m006.webp",
    "w": 600,
    "h": 300,
-   "alt": "Interior by Viviktha Interiors, photo 4"
+   "alt": "Interior by Viviktha Interiors, photo 5"
   },
   {
    "id": "m008",
@@ -300,42 +290,42 @@
    "src": "/media/m018.webp",
    "w": 1095,
    "h": 1094,
-   "alt": "Avani Reddy Teegala Founder, Avani Reddy Teegala Founder"
+   "alt": "Avani Reddy Teegala Founder"
   },
   {
    "id": "m019",
    "src": "/media/m019.webp",
    "w": 1093,
    "h": 1095,
-   "alt": "Rishitha Kulkarni Junior Architect, Rishitha Kulkarni Junior Architect"
+   "alt": "Rishitha Kulkarni Junior Architect"
   },
   {
    "id": "m020",
    "src": "/media/m020.webp",
    "w": 1095,
    "h": 1095,
-   "alt": "Keshav Kulkarni Senior Architect & Project Consultant, Keshav Kulkarni Senior Architect & Project Consultant"
+   "alt": "Keshav Kulkarni Senior Architect & Project Consultant"
   },
   {
    "id": "m021",
    "src": "/media/m021.webp",
    "w": 1095,
    "h": 1095,
-   "alt": "Sai Shashank Teegala Founder & Managing Director, Sai Shashank Teegala Founder & Managing Director"
+   "alt": "Sai Shashank Teegala Founder & Managing Director"
   },
   {
    "id": "m022",
    "src": "/media/m022.webp",
    "w": 1095,
    "h": 1095,
-   "alt": "Prabhakar Reddy Teegala, Director & Project Consultant, Prabhakar Reddy Teegala, Director & Project Consultant"
+   "alt": "Prabhakar Reddy Teegala, Director & Project Consultant"
   },
   {
    "id": "m023",
    "src": "/media/m023.webp",
    "w": 1920,
    "h": 1280,
-   "alt": "Interior by Viviktha Interiors, photo 20"
+   "alt": "Interior by Viviktha Interiors, photo 21"
   },
   {
    "id": "m024",

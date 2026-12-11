@@ -1,5 +1,5 @@
 {
- "started": "2026-12-11T00:31:52.329Z",
+ "started": "2026-12-11T02:31:04.527Z",
  "steps": [
   {
    "name": "Pick the next business",
@@ -10,55 +10,55 @@
   {
    "name": "Harvest their website (slow, polite)",
    "ok": true,
-   "seconds": 39,
+   "seconds": 38,
    "exit": 0
   },
   {
    "name": "Screenshot their current site",
    "ok": true,
-   "seconds": 127,
+   "seconds": 128,
    "exit": 0
   },
   {
    "name": "AI content map",
    "ok": true,
-   "seconds": 113,
+   "seconds": 78,
    "exit": 0
   },
   {
    "name": "AI design spec",
    "ok": true,
-   "seconds": 7,
+   "seconds": 9,
    "exit": 0
   },
   {
    "name": "Build the site",
    "ok": true,
-   "seconds": 21,
+   "seconds": 22,
    "exit": 0
   },
   {
    "name": "Verify (16 checks)",
    "ok": false,
-   "seconds": 128,
+   "seconds": 137,
    "exit": 1
   },
   {
    "name": "Automatic fix 1 (16 checks)",
    "ok": true,
-   "seconds": 113,
+   "seconds": 139,
    "exit": 0
   },
   {
    "name": "Build the site (fix 1 (16 checks))",
    "ok": true,
-   "seconds": 22,
+   "seconds": 24,
    "exit": 0
   },
   {
    "name": "Verify after fix 1 (16 checks)",
    "ok": false,
-   "seconds": 141,
+   "seconds": 148,
    "exit": 1
   },
   {
@@ -70,17 +70,25 @@
   {
    "name": "Side-by-side comparison",
    "ok": true,
-   "seconds": 29,
+   "seconds": 28,
    "exit": 0
   }
  ],
+ "resumedFrom": "build",
  "attempts": [
+  {
+   "name": "Kaarigari interiors",
+   "website": "https://kaarigariinteriors.in/",
+   "outcome": "failed",
+   "why": "verification failed",
+   "minutes": 13
+  },
   {
    "name": "Viviktha Interiors",
    "website": "https://vivikthainteriors.com/",
    "outcome": "failed",
    "why": "verification failed",
-   "minutes": 12
+   "minutes": 25
   }
  ],
  "target": {
@@ -99,5 +107,5 @@
  },
  "outcome": "failed",
  "why": "verification failed",
- "finished": "2026-12-11T00:44:13.945Z"
+ "finished": "2026-12-11T02:56:28.479Z"
 }
