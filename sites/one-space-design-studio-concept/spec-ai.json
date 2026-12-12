@@ -20,44 +20,42 @@
  ],
  "round1": {
   "choice": {
-   "accent": "#5a5a30",
+   "accent": "#6b5a3c",
    "ground": "olive",
    "fontPair": "own-arimo-open-sans",
    "motion": "drift",
-   "radius": "soft",
+   "radius": "sharp",
    "mode": "light",
    "rhythm": "ground-first",
-   "shape": "pill",
+   "shape": "angled",
    "cards": "glass",
    "buttons": "pill",
-   "heads": "caps",
+   "heads": "italic",
    "eyebrow": "dot",
-   "texture": "none",
+   "texture": "grain",
    "recipe": {
-    "hero": "columns",
-    "about": "badge",
+    "hero": "mosaic",
+    "about": "statement",
     "services": "stack",
     "highlights": "cards",
     "projects": "wall",
-    "stats": "ticker",
+    "stats": "band",
     "process": "cards",
     "reviews": "spotlight",
     "logos": "cards",
     "cta": "minimal",
     "pageHero": "framed",
-    "footer": "panel"
+    "footer": "centered"
    },
    "params": {
     "hero": {
      "flip": "no",
-     "ratio": "auto",
      "orn": "none",
      "plane": "flat"
     },
     "about": {
-     "flip": "no",
-     "ratio": "auto",
-     "orn": "line"
+     "orn": "none",
+     "plane": "flat"
     },
     "services": {
      "flip": "no",
@@ -69,7 +67,6 @@
      "flip": "no",
      "ratio": "auto",
      "orn": "none",
-     "align": "center",
      "plane": "flat"
     },
     "projects": {
@@ -79,8 +76,7 @@
      "plane": "flat"
     },
     "stats": {
-     "flip": "no",
-     "orn": "none"
+     "align": "center"
     },
     "process": {
      "orn": "none",
@@ -107,8 +103,7 @@
      "plane": "flat"
     },
     "footer": {
-     "orn": "none",
-     "align": "center",
+     "orn": "grid",
      "plane": "flat"
     },
     "motion": {
@@ -116,30 +111,28 @@
      "pace": "even"
     }
    },
-   "why": "The premium, soft‑pill aesthetic with olive ground and glass cards highlights One Space’s refined, functional design ethos while staying distinct from peer studios.",
+   "why": "A premium, olive‑grounded design with angled geometry and glass cards highlights One Space’s creative, emotionally‑connected interiors while staying distinct from peer studios.",
    "model": "openai/gpt-oss-120b"
   },
   "problems": []
  },
  "layouts": {
   "hero": {
-   "variant": "columns",
+   "variant": "mosaic",
    "params": {
     "flip": "no",
-    "ratio": "auto",
     "orn": "none",
     "plane": "flat"
    },
    "why": "model"
   },
   "about": {
-   "variant": "badge",
+   "variant": "statement",
    "params": {
-    "flip": "no",
-    "ratio": "auto",
-    "orn": "line"
+    "orn": "none",
+    "plane": "flat"
    },
-   "why": "model variant, parameters changed"
+   "why": "model"
   },
   "services": {
    "variant": "stack",
@@ -166,10 +159,9 @@
    "why": "model"
   },
   "stats": {
-   "variant": "ticker",
+   "variant": "band",
    "params": {
-    "flip": "no",
-    "orn": "none"
+    "align": "center"
    },
    "why": "model"
   },
@@ -203,13 +195,12 @@
    "why": "model"
   },
   "footer": {
-   "variant": "panel",
+   "variant": "centered",
    "params": {
-    "orn": "none",
-    "align": "center",
+    "orn": "grid",
     "plane": "flat"
    },
-   "why": "model"
+   "why": "model variant, parameters changed"
   },
   "motion": {
    "variant": "drift",
@@ -217,7 +208,7 @@
     "reveal": "rise",
     "pace": "even"
    },
-   "why": "model"
+   "why": "model variant, parameters changed"
   }
  },
  "capacity": {
@@ -320,13 +311,13 @@
    "raised": "#2a2d1f",
    "ink": "#eff2e9",
    "muted": "#acafa1",
-   "accent": "#5a5a30",
+   "accent": "#6b5a3c",
    "accentInk": "#ffffff",
-   "accentText": "#999952",
-   "paper": "#f7f7f0",
+   "accentText": "#aa9268",
+   "paper": "#f7f4f0",
    "paperInk": "#1c1e15",
-   "paperMuted": "#64685b",
-   "paperAccent": "#5a5a30"
+   "paperMuted": "#616559",
+   "paperAccent": "#6b5a3c"
   },
   "fonts": {
    "display": "Arimo",
@@ -335,57 +326,55 @@
    "weight": 600
   },
   "motion": "drift",
-  "radius": "soft",
+  "radius": "sharp",
   "home": "practice",
   "pageImages": {
    "about": "m001",
    "products": "m004",
-   "services": "m006",
-   "process": "m008",
-   "careers": "m011",
-   "gallery": "m012",
-   "clients": "m013",
-   "team": "m014",
-   "news": "m002",
-   "blog": "m015",
-   "contact": "m001"
+   "services": "m008",
+   "process": "m011",
+   "careers": "m012",
+   "gallery": "m014",
+   "clients": "m015",
+   "team": "m002",
+   "news": "m001",
+   "blog": "m004",
+   "contact": "m008"
   },
   "fontPair": "own-arimo-open-sans",
   "ground": "olive",
-  "brandAccent": "#5a5a30",
+  "brandAccent": "#6b5a3c",
   "mode": "light",
   "rhythm": "ground-first",
-  "shape": "pill",
+  "shape": "angled",
   "cards": "glass",
   "buttons": "pill",
-  "heads": "caps",
+  "heads": "italic",
   "eyebrow": "dot",
-  "texture": "none",
+  "texture": "grain",
   "recipe": {
-   "hero": "columns",
-   "about": "badge",
+   "hero": "mosaic",
+   "about": "statement",
    "services": "stack",
    "highlights": "cards",
    "projects": "wall",
-   "stats": "ticker",
+   "stats": "band",
    "process": "cards",
    "reviews": "spotlight",
    "logos": "cards",
    "cta": "minimal",
    "pageHero": "framed",
-   "footer": "panel"
+   "footer": "centered"
   },
   "params": {
    "hero": {
     "flip": "no",
-    "ratio": "auto",
     "orn": "none",
     "plane": "flat"
    },
    "about": {
-    "flip": "no",
-    "ratio": "auto",
-    "orn": "line"
+    "orn": "none",
+    "plane": "flat"
    },
    "services": {
     "flip": "no",
@@ -395,7 +384,7 @@
    },
    "highlights": {
     "orn": "none",
-    "align": "center",
+    "align": "start",
     "plane": "flat"
    },
    "projects": {
@@ -405,8 +394,7 @@
     "plane": "flat"
    },
    "stats": {
-    "flip": "no",
-    "orn": "none"
+    "align": "center"
    },
    "process": {
     "orn": "none",
@@ -432,8 +420,7 @@
     "plane": "flat"
    },
    "footer": {
-    "orn": "none",
-    "align": "center",
+    "orn": "grid",
     "plane": "flat"
    },
    "motion": {
@@ -443,20 +430,18 @@
   },
   "layout": {
    "hero": {
-    "variant": "columns",
+    "variant": "mosaic",
     "params": {
      "flip": "no",
-     "ratio": "auto",
      "orn": "none",
      "plane": "flat"
     }
    },
    "about": {
-    "variant": "badge",
+    "variant": "statement",
     "params": {
-     "flip": "no",
-     "ratio": "auto",
-     "orn": "line"
+     "orn": "none",
+     "plane": "flat"
     }
    },
    "services": {
@@ -479,10 +464,9 @@
     }
    },
    "stats": {
-    "variant": "ticker",
+    "variant": "band",
     "params": {
-     "flip": "no",
-     "orn": "none"
+     "align": "center"
     }
    },
    "process": null,
@@ -504,10 +488,9 @@
     }
    },
    "footer": {
-    "variant": "panel",
+    "variant": "centered",
     "params": {
-     "orn": "none",
-     "align": "center",
+     "orn": "grid",
      "plane": "flat"
     }
    },
@@ -519,7 +502,7 @@
     }
    }
   },
-  "note": "The premium, soft‑pill aesthetic with olive ground and glass cards highlights One Space’s refined, functional design ethos while staying distinct from peer studios. (chosen by openai/gpt-oss-120b; brand colours #907848, #08f0f0, #a86060, #cc3366, #126c6b, #c8d5dc)"
+  "note": "A premium, olive‑grounded design with angled geometry and glass cards highlights One Space’s creative, emotionally‑connected interiors while staying distinct from peer studios. (chosen by openai/gpt-oss-120b; brand colours #907848, #08f0f0, #a86060, #cc3366, #126c6b, #c8d5dc)"
  },
  "contrast": [
   {
@@ -536,35 +519,35 @@
   },
   {
    "pair": "accentText on bg",
-   "ratio": 6.05
+   "ratio": 6.04
   },
   {
    "pair": "accentText on surface",
-   "ratio": 5.46
+   "ratio": 5.45
   },
   {
    "pair": "accentInk on accent",
-   "ratio": 7.14
+   "ratio": 6.66
   },
   {
    "pair": "paperInk on paper",
-   "ratio": 15.67
+   "ratio": 15.37
   },
   {
    "pair": "paperMuted on paper",
-   "ratio": 5.31
+   "ratio": 5.45
   },
   {
    "pair": "paperAccent on paper",
-   "ratio": 6.64
+   "ratio": 6.07
   },
   {
    "pair": "paperMuted on paperSurface",
-   "ratio": 4.64
+   "ratio": 4.76
   },
   {
    "pair": "paperAccent on paperSurface",
-   "ratio": 5.8
+   "ratio": 5.31
   }
  ]
 }

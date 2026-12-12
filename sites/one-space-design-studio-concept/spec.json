@@ -5,13 +5,13 @@
   "raised": "#2a2d1f",
   "ink": "#eff2e9",
   "muted": "#acafa1",
-  "accent": "#5a5a30",
+  "accent": "#6b5a3c",
   "accentInk": "#ffffff",
-  "accentText": "#999952",
-  "paper": "#f7f7f0",
+  "accentText": "#aa9268",
+  "paper": "#f7f4f0",
   "paperInk": "#1c1e15",
-  "paperMuted": "#64685b",
-  "paperAccent": "#5a5a30"
+  "paperMuted": "#616559",
+  "paperAccent": "#6b5a3c"
  },
  "fonts": {
   "display": "Arimo",
@@ -20,7 +20,7 @@
   "weight": 600
  },
  "motion": "drift",
- "radius": "soft",
+ "radius": "sharp",
  "home": "practice",
  "pageImages": {
   "about": "m001",
@@ -30,35 +30,35 @@
   "careers": "m001",
   "gallery": "m001",
   "clients": "m001",
-  "team": "m001",
-  "news": "m002",
-  "blog": "m001",
+  "team": "m002",
+  "news": "m001",
+  "blog": "m004",
   "contact": "m001"
  },
  "fontPair": "own-arimo-open-sans",
  "ground": "olive",
- "brandAccent": "#5a5a30",
+ "brandAccent": "#6b5a3c",
  "mode": "light",
  "rhythm": "ground-first",
- "shape": "pill",
+ "shape": "angled",
  "cards": "glass",
  "buttons": "pill",
- "heads": "caps",
+ "heads": "italic",
  "eyebrow": "dot",
- "texture": "none",
+ "texture": "grain",
  "recipe": {
   "hero": "frame",
-  "about": "badge",
+  "about": "statement",
   "services": "stack",
   "highlights": "cards",
   "projects": "wall",
-  "stats": "ticker",
+  "stats": "band",
   "process": "cards",
   "reviews": "spotlight",
   "logos": "cards",
   "cta": "minimal",
   "pageHero": "framed",
-  "footer": "panel"
+  "footer": "centered"
  },
  "params": {
   "hero": {
@@ -68,9 +68,8 @@
    "plane": "flat"
   },
   "about": {
-   "flip": "no",
-   "ratio": "auto",
-   "orn": "line"
+   "orn": "none",
+   "plane": "flat"
   },
   "services": {
    "flip": "no",
@@ -80,7 +79,7 @@
   },
   "highlights": {
    "orn": "none",
-   "align": "center",
+   "align": "start",
    "plane": "flat"
   },
   "projects": {
@@ -90,8 +89,7 @@
    "plane": "flat"
   },
   "stats": {
-   "flip": "no",
-   "orn": "none"
+   "align": "center"
   },
   "process": {
    "orn": "none",
@@ -117,8 +115,7 @@
    "plane": "flat"
   },
   "footer": {
-   "orn": "none",
-   "align": "center",
+   "orn": "grid",
    "plane": "flat"
   },
   "motion": {
@@ -137,11 +134,10 @@
    }
   },
   "about": {
-   "variant": "badge",
+   "variant": "statement",
    "params": {
-    "flip": "no",
-    "ratio": "auto",
-    "orn": "line"
+    "orn": "none",
+    "plane": "flat"
    }
   },
   "services": {
@@ -164,10 +160,9 @@
    }
   },
   "stats": {
-   "variant": "ticker",
+   "variant": "band",
    "params": {
-    "flip": "no",
-    "orn": "none"
+    "align": "center"
    }
   },
   "process": null,
@@ -189,10 +184,9 @@
    }
   },
   "footer": {
-   "variant": "panel",
+   "variant": "centered",
    "params": {
-    "orn": "none",
-    "align": "center",
+    "orn": "grid",
     "plane": "flat"
    }
   },
@@ -204,5 +198,5 @@
    }
   }
  },
- "note": "The premium, soft‑pill aesthetic with olive ground and glass cards highlights One Space’s refined, functional design ethos while staying distinct from peer studios. (chosen by openai/gpt-oss-120b; brand colours #907848, #08f0f0, #a86060, #cc3366, #126c6b, #c8d5dc)"
+ "note": "A premium, olive‑grounded design with angled geometry and glass cards highlights One Space’s creative, emotionally‑connected interiors while staying distinct from peer studios. (chosen by openai/gpt-oss-120b; brand colours #907848, #08f0f0, #a86060, #cc3366, #126c6b, #c8d5dc)"
 }

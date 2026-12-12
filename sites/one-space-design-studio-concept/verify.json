@@ -1,14 +1,14 @@
 {
  "passed": false,
- "at": "2026-12-12T03:00:57.473Z",
+ "at": "2026-12-12T04:42:37.764Z",
  "lighthouse": {
   "perf": 95,
   "a11y": 100,
   "bp": 100,
   "lcp_s": 2.6,
   "cls": 0,
-  "tbt_ms": 7,
-  "weight_kb": 420,
+  "tbt_ms": 3,
+  "weight_kb": 418,
   "runs": [
    90,
    95,
@@ -27,7 +27,7 @@
    "details": ""
   },
   {
-   "check": "all 11 photos appear and load",
+   "check": "all 10 photos appear and load",
    "pass": true,
    "details": "missing 0 ; broken 0 "
   },
@@ -84,7 +84,7 @@
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 0.84 s, 364 KB loaded before scrolling (158 KB JS)"
+   "details": "LCP 0.77 s, 362 KB loaded before scrolling (158 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
@@ -98,8 +98,8 @@
   },
   {
    "check": "photos shown well: not stretched, not cropped away, not repeated, no overlapping sections",
-   "pass": true,
-   "details": ""
+   "pass": false,
+   "details": "phone /: the same photo twice: m014.webp x2 (projects, page), m015.webp x2 (projects, page) | desktop /: the same photo twice: m014.webp x2 (projects, page), m015.webp x2 (projects, page)"
   },
   {
    "check": "contact map pins the business (phone and desktop)",
@@ -129,7 +129,7 @@
   {
    "check": "every page on a phone: no layout shift, right-sized photos, light first load",
    "pass": true,
-   "details": "heaviest: / 440 KB"
+   "details": "heaviest: / 464 KB"
   },
   {
    "check": "no console or network errors",
@@ -139,12 +139,12 @@
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "294 frames, 95th percentile 16.8 ms, 0 over 50 ms"
+   "details": "296 frames, 95th percentile 16.8 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":95,\"a11y\":100,\"bp\":100,\"lcp_s\":2.6,\"cls\":0,\"tbt_ms\":7,\"weight_kb\":420,\"runs\":[90,95,95]}"
+   "details": "{\"perf\":95,\"a11y\":100,\"bp\":100,\"lcp_s\":2.6,\"cls\":0,\"tbt_ms\":3,\"weight_kb\":418,\"runs\":[90,95,95]}"
   }
  ]
 }

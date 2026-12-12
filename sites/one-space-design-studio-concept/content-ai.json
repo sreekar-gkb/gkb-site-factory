@@ -1,17 +1,16 @@
 {
  "photos": {
-  "source": "gemini-3.8-flash",
+  "source": "gemini-3.7-flash",
   "hero": "m003",
   "intro": "m002",
   "featured": [
    "m001",
    "m004",
-   "m006",
    "m008",
    "m011",
    "m012",
-   "m013",
-   "m014"
+   "m014",
+   "m015"
   ],
   "logos": [
    "m016"
@@ -20,12 +19,12 @@
   "decorative": [
    "m016"
   ],
-  "notes": "Crisp, high-resolution interior renders and photos showcasing varied contemporary residential and commercial spaces."
+  "notes": "Crisp and well-lit modern residential interior renders with consistent high resolution."
  },
  "rounds": [
   {
    "round": 1,
-   "model": "gemini-3.8-flash",
+   "model": "gemini-3.7-flash",
    "problems": [],
    "unused": 0,
    "bigUnused": 0,
@@ -34,7 +33,7 @@
  ],
  "result": {
   "dropped": [],
-  "photos": "11/16",
+  "photos": "10/16",
   "sections": [
    "hero",
    "intro",

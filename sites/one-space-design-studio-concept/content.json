@@ -28,8 +28,8 @@
   "sub": "One Space Designing Studio is a creative design firm dedicated to transforming ideas into beautifully crafted spaces. With a strong focus on functionality, aesthetics, and emotional connection, the studio delivers thoughtful interior and architectural solutions tailored to each client’s vision. From concept development to final execution, every project is handled with precision and care. The team believes in smart space planning, quality materials, and innovative design approaches to ensure long-lasting value. By blending creativity with practicality, One Space Designing Studio creates spaces that are visually striking, comfortable, and perfectly aligned with modern lifestyles.",
   "image": "m003",
   "ctas": [
-   "Call Now",
-   "Get Started"
+   "Get Started",
+   "View Project"
   ]
  },
  "intro": {
@@ -64,33 +64,34 @@
   ]
  },
  "featured": {
-  "heading": "What We Do",
+  "heading": "Projects",
   "images": [
    "m001",
-   "m012",
-   "m006",
+   "m004",
    "m008",
    "m011",
-   "m004"
+   "m012",
+   "m014",
+   "m015"
   ]
  },
  "stats": {
   "items": [
    {
     "value": "2018",
-    "label": "SINCE"
+    "label": "Established"
    },
    {
-    "value": "25 Years",
-    "label": "Warranty"
+    "value": "25",
+    "label": "Years Warranty"
    },
    {
-    "value": "60 Days",
-    "label": "COMPLETION"
+    "value": "60",
+    "label": "Days Completion"
    },
    {
     "value": "300+",
-    "label": "PROJECTS"
+    "label": "Projects per Year"
    }
   ]
  },
@@ -116,7 +117,7 @@
  },
  "labels": {},
  "footer": {
-  "about": "One Space Interior is an interior design company specializing in creating stylish, functional, and personalized spaces. We combine creativity, quality, and thoughtful design to transform homes and commercial spaces into inspiring environments. From concept to completion, we bring your vision to life with precision and care.",
+  "about": "One Space Designing Studio is a creative design firm dedicated to transforming ideas into beautifully crafted spaces. With a strong focus on functionality, aesthetics, and emotional connection, the studio delivers thoughtful interior and architectural solutions tailored to each client’s vision. From concept development to final execution, every project is handled with precision and care. The team believes in smart space planning, quality materials, and innovative design approaches to ensure long-lasting value. By blending creativity with practicality, One Space Designing Studio creates spaces that are visually striking, comfortable, and perfectly aligned with modern lifestyles.",
   "services": [
    "Interior Design & Architecture",
    "Custom Furniture & Furnishings",
@@ -154,53 +155,46 @@
    "alt": "Interior by One Space Design Studio, photo 4"
   },
   {
-   "id": "m006",
-   "src": "/media/m006.webp",
-   "w": 736,
-   "h": 744,
-   "alt": "Interior by One Space Design Studio, photo 5"
-  },
-  {
    "id": "m008",
    "src": "/media/m008.webp",
    "w": 736,
    "h": 1104,
-   "alt": "Interior by One Space Design Studio, photo 6"
+   "alt": "Interior by One Space Design Studio, photo 5"
   },
   {
    "id": "m011",
    "src": "/media/m011.webp",
    "w": 736,
    "h": 1104,
-   "alt": "Interior by One Space Design Studio, photo 7"
+   "alt": "Interior by One Space Design Studio, photo 6"
   },
   {
    "id": "m012",
    "src": "/media/m012.webp",
    "w": 736,
    "h": 920,
-   "alt": "Interior by One Space Design Studio, photo 8"
+   "alt": "Interior by One Space Design Studio, photo 7"
   },
   {
    "id": "m013",
    "src": "/media/m013.webp",
    "w": 1024,
    "h": 1024,
-   "alt": "Interior by One Space Design Studio, photo 9"
+   "alt": "Interior by One Space Design Studio, photo 8"
   },
   {
    "id": "m014",
    "src": "/media/m014.webp",
    "w": 1024,
    "h": 1024,
-   "alt": "Interior by One Space Design Studio, photo 10"
+   "alt": "Interior by One Space Design Studio, photo 9"
   },
   {
    "id": "m015",
    "src": "/media/m015.webp",
    "w": 1024,
    "h": 576,
-   "alt": "Interior by One Space Design Studio, photo 11"
+   "alt": "Interior by One Space Design Studio, photo 10"
   }
  ],
  "pages": [

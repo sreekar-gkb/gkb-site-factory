@@ -1,5 +1,5 @@
 {
- "started": "2026-12-12T02:52:41.689Z",
+ "started": "2026-12-12T04:30:46.361Z",
  "steps": [
   {
    "name": "Pick the next business",
@@ -10,7 +10,7 @@
   {
    "name": "Harvest their website (slow, polite)",
    "ok": true,
-   "seconds": 29,
+   "seconds": 28,
    "exit": 0
   },
   {
@@ -22,7 +22,7 @@
   {
    "name": "AI content map",
    "ok": true,
-   "seconds": 51,
+   "seconds": 72,
    "exit": 0
   },
   {
@@ -34,13 +34,13 @@
   {
    "name": "Build the site",
    "ok": true,
-   "seconds": 16,
+   "seconds": 12,
    "exit": 0
   },
   {
    "name": "Verify (16 checks)",
    "ok": false,
-   "seconds": 106,
+   "seconds": 99,
    "exit": 1
   },
   {
@@ -52,13 +52,13 @@
   {
    "name": "Build the site (fix 1 (16 checks))",
    "ok": true,
-   "seconds": 19,
+   "seconds": 14,
    "exit": 0
   },
   {
    "name": "Verify after fix 1 (16 checks)",
    "ok": false,
-   "seconds": 105,
+   "seconds": 98,
    "exit": 1
   },
   {
@@ -70,13 +70,13 @@
   {
    "name": "Build the site (fix 2 (16 checks))",
    "ok": true,
-   "seconds": 19,
+   "seconds": 14,
    "exit": 0
   },
   {
    "name": "Verify after fix 2 (16 checks)",
    "ok": false,
-   "seconds": 108,
+   "seconds": 99,
    "exit": 1
   },
   {
@@ -88,17 +88,25 @@
   {
    "name": "Side-by-side comparison",
    "ok": true,
-   "seconds": 12,
+   "seconds": 10,
    "exit": 0
   }
  ],
+ "resumedFrom": "build",
  "attempts": [
+  {
+   "name": "Immaculate Interiors",
+   "website": "https://immaculateinteriors.in/",
+   "outcome": "failed",
+   "why": "verification failed",
+   "minutes": 4
+  },
   {
    "name": "One Space Design Studio",
    "website": "https://onespaceinteriorsstudio.com/",
    "outcome": "failed",
    "why": "verification failed",
-   "minutes": 8
+   "minutes": 12
   }
  ],
  "target": {
@@ -117,5 +125,5 @@
  },
  "outcome": "failed",
  "why": "verification failed",
- "finished": "2026-12-12T03:01:09.022Z"
+ "finished": "2026-12-12T04:42:48.194Z"
 }
