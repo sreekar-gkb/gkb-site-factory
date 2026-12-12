@@ -1,15 +1,13 @@
 {
  "photos": {
-  "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
+  "source": "gemini-3.8-flash",
   "hero": "m002",
-  "intro": "m020",
+  "intro": "m021",
   "featured": [
-   "m002",
    "m020",
-   "m021",
    "m022",
-   "m009",
-   "m019"
+   "m023",
+   "m009"
   ],
   "logos": [],
   "people": [
@@ -31,14 +29,15 @@
    "m015",
    "m016",
    "m017",
-   "m018"
+   "m018",
+   "m019"
   ],
-  "notes": "Photos are mostly low resolution, with a few exceptions like m002, m020, m021, and m022."
+  "notes": "The collection contains very few actual project photos among numerous vector icons, but the available interior photos are clean and high resolution."
  },
  "rounds": [
   {
    "round": 1,
-   "model": "gemini-3.7-flash",
+   "model": "gemini-3.8-flash",
    "problems": [
     "testimonials: no block /#null (that page has 109 blocks)"
    ],
@@ -48,10 +47,9 @@
   },
   {
    "round": 2,
-   "model": "@cf/openai/gpt-oss-120b",
+   "model": "gemini-3.8-flash",
    "problems": [
-    "stats.items[0] label is only a number: point the label to the words that say what the number counts",
-    "the about text has only 6 words while their site has paragraphs of 75 words: point intro.paragraphs / aboutPage.intro to their full about paragraphs"
+    "the about text has only 22 words while their site has paragraphs of 75 words: point intro.paragraphs / aboutPage.intro to their full about paragraphs"
    ],
    "unused": 24,
    "bigUnused": 4,
@@ -59,40 +57,32 @@
   },
   {
    "round": 3,
-   "model": "@cf/openai/gpt-oss-120b",
-   "problems": [
-    "testimonials: no block /#null (that page has 109 blocks)"
-   ],
-   "unused": null,
-   "bigUnused": 0,
-   "dropped": []
-  },
-  {
-   "round": 4,
-   "model": "@cf/openai/gpt-oss-120b",
+   "model": "gemini-3.8-flash",
    "problems": [],
-   "unused": 23,
-   "bigUnused": 3,
+   "unused": 20,
+   "bigUnused": 0,
    "dropped": []
   }
  ],
  "result": {
   "dropped": [],
-  "photos": "16/24",
+  "photos": "5/24",
   "sections": [
    "hero",
    "intro",
    "services",
    "stats",
    "testimonials",
+   "aboutPage",
    "gallery",
    "contact"
   ],
-  "unused": 23,
+  "unused": 20,
   "pages": [
    "/ (home)"
   ],
   "pageNotes": [
+   "aboutPage: their site has no page for it, so it is shown on the home page",
    "contact: their site has no page for it, so it is shown on the home page"
   ]
  }

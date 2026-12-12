@@ -1,14 +1,12 @@
 {
- "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
+ "source": "gemini-3.8-flash",
  "hero": "m002",
- "intro": "m020",
+ "intro": "m021",
  "featured": [
-  "m002",
   "m020",
-  "m021",
   "m022",
-  "m009",
-  "m019"
+  "m023",
+  "m009"
  ],
  "logos": [],
  "people": [
@@ -30,7 +28,8 @@
   "m015",
   "m016",
   "m017",
-  "m018"
+  "m018",
+  "m019"
  ],
- "notes": "Photos are mostly low resolution, with a few exceptions like m002, m020, m021, and m022."
+ "notes": "The collection contains very few actual project photos among numerous vector icons, but the available interior photos are clean and high resolution."
 }

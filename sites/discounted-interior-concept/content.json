@@ -31,78 +31,70 @@
   "sub": "Complete home interiors in 3 easy steps",
   "image": "m002",
   "ctas": [
-   "Get Free Estimate",
-   "Meet a designer"
+   "Call Now",
+   "Get Free Estimate"
   ]
  },
  "intro": {
-  "eyebrow": "About",
+  "eyebrow": "Why Choose Us",
   "heading": "Why Discounted Inteirors ?",
   "paragraphs": [
-   "HomeLane helped Bhanu and Disha create aplace that’s laid back and relaxed. They wereable to seamlessly collaborate with thedesigners and the rest of the HomeLane teamto build a home that reflects their lifestyle inthe budget they wanted. Book your freeconsultation session today!"
+   "We hired Discounted Interior for our new 3BHK flat, and the experience was beyond expectations! Yasir and his team patiently listened to our ideas and turned them into reality. From modular kitchen to false ceilings, everything was done with perfection. The best part? They delivered on time and within budget. Every guest who visits our home is in awe of the elegant interiors. Highly recommended for anyone looking for quality work at the best price!",
+   "I always thought good interior design was expensive until I found Discounted Interior. I needed my 2BHK designed beautifully without overspending. Yasir’s team provided a budget-friendly yet luxurious transformation! They suggested smart storage ideas, elegant lighting, and premium finishes—all at a great price. My home now looks like a high-end designer space, and I didn’t have to spend a fortune. Thank you so much!",
+   "I was worried about handling interior work for my new apartment, but Discounted Interior made it completely hassle-free. Yasir was involved in every step, ensuring quality and smooth execution. Their gypsum false ceiling, wall designs, and modular kitchen were top-notch. Even after the project was completed, they followed up to check if everything was perfect. A truly professional and dedicated team!"
   ],
-  "image": "m001",
-  "link": "Read more"
+  "image": "m021",
+  "link": "Get Free Estimate"
  },
  "services": {
   "heading": "Our Services",
   "items": [
    {
     "title": "Modular kitchen",
-    "text": "",
-    "image": "m010"
+    "text": ""
    },
    {
     "title": "Living room design",
-    "text": "",
-    "image": "m011"
+    "text": ""
    },
    {
     "title": "Wardrobe designs",
-    "text": "",
-    "image": "m012"
+    "text": ""
    },
    {
     "title": "False ceiling design",
-    "text": "",
-    "image": "m013"
+    "text": ""
    },
    {
     "title": "Kids bedroom",
-    "text": "",
-    "image": "m014"
+    "text": ""
    },
    {
     "title": "Lightings",
-    "text": "",
-    "image": "m015"
+    "text": ""
    },
    {
     "title": "Electrical work",
-    "text": "",
-    "image": "m017"
+    "text": ""
    },
    {
     "title": "Crockery unit",
-    "text": "",
-    "image": "m018"
+    "text": ""
    },
    {
     "title": "Study tables",
-    "text": "",
-    "image": "m019"
+    "text": ""
    },
    {
     "title": "Wall paint",
-    "text": "",
-    "image": "m016"
+    "text": ""
    }
   ]
  },
  "stats": {
   "items": [
    {
-    "value": "280 +",
+    "value": "280+",
     "label": "Homes Delivered"
    },
    {
@@ -119,37 +111,38 @@
     "quote": "I own a duplex villa in Hyderabad, and I wanted it to have a royal yet modern look. Discounted Interior delivered exactly that! The wooden paneling, chandelier lighting, and elegant furniture choices made my home feel like a palace. I appreciate their eye for detail and commitment to quality. If you need a professional, honest, and skilled interior team, look no further!",
     "name": "Kimora Davila",
     "role": ""
+   },
+   {
+    "quote": "HomeLane helped Bhanu and Disha create aplace that’s laid back and relaxed. They wereable to seamlessly collaborate with thedesigners and the rest of the HomeLane teamto build a home that reflects their lifestyle inthe budget they wanted. Book your freeconsultation session today!",
+    "name": "Bhanu and Disha",
+    "role": "Golden Leaves Villas, Hyderabad"
    }
+  ]
+ },
+ "aboutPage": {
+  "heading": "Why Discounted Inteirors ?",
+  "intro": [
+   "We hired Discounted Interior for our new 3BHK flat, and the experience was beyond expectations! Yasir and his team patiently listened to our ideas and turned them into reality. From modular kitchen to false ceilings, everything was done with perfection. The best part? They delivered on time and within budget. Every guest who visits our home is in awe of the elegant interiors. Highly recommended for anyone looking for quality work at the best price!",
+   "I always thought good interior design was expensive until I found Discounted Interior. I needed my 2BHK designed beautifully without overspending. Yasir’s team provided a budget-friendly yet luxurious transformation! They suggested smart storage ideas, elegant lighting, and premium finishes—all at a great price. My home now looks like a high-end designer space, and I didn’t have to spend a fortune. Thank you so much!",
+   "I was worried about handling interior work for my new apartment, but Discounted Interior made it completely hassle-free. Yasir was involved in every step, ensuring quality and smooth execution. Their gypsum false ceiling, wall designs, and modular kitchen were top-notch. Even after the project was completed, they followed up to check if everything was perfect. A truly professional and dedicated team!"
+  ],
+  "sections": [
+   {
+    "heading": "Why to Choose",
+    "paragraphs": [
+     "We provide modular kitchens, false ceilings, wardrobes, space planning, furniture customization, living room décor, and turnkey interior solutions for homes and offices."
+    ]
+   }
+  ],
+  "images": [
+   "m020",
+   "m022"
   ]
  },
  "gallery": {
   "groups": [
    {
-    "title": "Marina Skies 3 bhk",
-    "images": [
-     "m020"
-    ]
-   },
-   {
-    "title": "Kondapur 3 bhk interior",
-    "images": [
-     "m021"
-    ]
-   },
-   {
-    "title": "Ghatkesar 3 bhk Interior Project Hyderabad",
-    "images": [
-     "m022"
-    ]
-   },
-   {
-    "title": "1 Marina Skies 3 bhk Project",
-    "images": [
-     "m023"
-    ]
-   },
-   {
-    "title": "2nd Flat Marina Skies 3 bhk Project",
+    "title": "Gallery",
     "images": [
      "m020",
      "m021",
@@ -160,138 +153,56 @@
   ]
  },
  "contact": {
-  "heading": "Visit Our Showrooms in Hyderabad",
+  "heading": "Get In Touch!",
   "intro": "SY NO 74, 74/2, PLOT NO 20, Safdar Nagar, Moosapet, Hyderabad, Telangana 500018"
  },
- "labels": {
-  "about": "About Us",
-  "services": "Our Services",
-  "gallery": "Portfolio",
-  "contact": "Contact Us"
- },
+ "labels": {},
  "footer": {
-  "about": "WHY DISCOUNTED INTEIRORS ?",
+  "about": "We provide modular kitchens, false ceilings, wardrobes, space planning, furniture customization, living room décor, and turnkey interior solutions for homes and offices.",
   "services": [
    "Modular kitchen",
    "Living room design",
    "Wardrobe designs",
    "False ceiling design",
    "Kids bedroom",
-   "Lightings"
+   "Wall paint"
   ]
  },
  "images": [
-  {
-   "id": "m001",
-   "src": "/media/m001.webp",
-   "w": 1055,
-   "h": 695,
-   "alt": "Interior by Discounted interior, photo 1"
-  },
   {
    "id": "m002",
    "src": "/media/m002.webp",
    "w": 1920,
    "h": 1280,
-   "alt": "Interior by Discounted interior, photo 2"
-  },
-  {
-   "id": "m010",
-   "src": "/media/m010.webp",
-   "w": 512,
-   "h": 512,
-   "alt": "Interior by Discounted interior, photo 3"
-  },
-  {
-   "id": "m011",
-   "src": "/media/m011.webp",
-   "w": 512,
-   "h": 512,
-   "alt": "Interior by Discounted interior, photo 4"
-  },
-  {
-   "id": "m012",
-   "src": "/media/m012.webp",
-   "w": 512,
-   "h": 512,
-   "alt": "Interior by Discounted interior, photo 5"
-  },
-  {
-   "id": "m013",
-   "src": "/media/m013.webp",
-   "w": 512,
-   "h": 512,
-   "alt": "Interior by Discounted interior, photo 6"
-  },
-  {
-   "id": "m014",
-   "src": "/media/m014.webp",
-   "w": 512,
-   "h": 512,
-   "alt": "Interior by Discounted interior, photo 7"
-  },
-  {
-   "id": "m015",
-   "src": "/media/m015.webp",
-   "w": 512,
-   "h": 512,
-   "alt": "Interior by Discounted interior, photo 8"
-  },
-  {
-   "id": "m016",
-   "src": "/media/m016.webp",
-   "w": 512,
-   "h": 512,
-   "alt": "Interior by Discounted interior, photo 9"
-  },
-  {
-   "id": "m017",
-   "src": "/media/m017.webp",
-   "w": 512,
-   "h": 512,
-   "alt": "Interior by Discounted interior, photo 10"
-  },
-  {
-   "id": "m018",
-   "src": "/media/m018.webp",
-   "w": 512,
-   "h": 512,
-   "alt": "Interior by Discounted interior, photo 11"
-  },
-  {
-   "id": "m019",
-   "src": "/media/m019.webp",
-   "w": 512,
-   "h": 512,
-   "alt": "Interior by Discounted interior, photo 12"
+   "alt": "Interior by Discounted interior, photo 1"
   },
   {
    "id": "m020",
    "src": "/media/m020.webp",
    "w": 1920,
    "h": 1280,
-   "alt": "Marina Skies 3 bhk by Discounted interior, photo 1"
+   "alt": "Gallery by Discounted interior, photo 1"
   },
   {
    "id": "m021",
    "src": "/media/m021.webp",
    "w": 1599,
    "h": 899,
-   "alt": "Kondapur 3 bhk interior by Discounted interior, photo 1"
+   "alt": "Gallery by Discounted interior, photo 2"
   },
   {
    "id": "m022",
    "src": "/media/m022.webp",
    "w": 1920,
    "h": 1280,
-   "alt": "Ghatkesar 3 bhk Interior Project Hyderabad by Discounted interior, photo 1"
+   "alt": "Gallery by Discounted interior, photo 3"
   },
   {
    "id": "m023",
    "src": "/media/m023.webp",
    "w": 1280,
    "h": 720,
-   "alt": "1 Marina Skies 3 bhk Project by Discounted interior, photo 1"
+   "alt": "Gallery by Discounted interior, photo 4"
   }
  ],
  "pages": [

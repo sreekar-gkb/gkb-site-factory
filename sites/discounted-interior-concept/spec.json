@@ -15,60 +15,63 @@
  },
  "fonts": {
   "display": "Roboto",
-  "body": "Open Sans",
-  "css": "https://fonts.googleapis.com/css2?family=Roboto:wght@600&family=Open+Sans:wght@400;600&display=swap",
+  "body": "Roboto",
+  "css": "https://fonts.googleapis.com/css2?family=Roboto:wght@400;600&display=swap",
   "weight": 600
  },
- "motion": "drift",
- "radius": "soft",
+ "motion": "crisp",
+ "radius": "sharp",
  "home": "practice",
  "pageImages": {
-  "about": "m021",
+  "about": "m020",
   "products": "m022",
   "services": "m023",
-  "process": "m002",
+  "process": "m021",
   "careers": "m020",
-  "gallery": "m021",
-  "clients": "m022",
-  "team": "m023",
-  "news": "m002",
-  "blog": "m020",
-  "contact": "m021"
+  "gallery": "m022",
+  "clients": "m023",
+  "team": "m021",
+  "news": "m020",
+  "blog": "m022",
+  "contact": "m023"
  },
- "fontPair": "own-roboto-open-sans",
+ "fontPair": "own-roboto",
  "ground": "espresso",
  "brandAccent": "#046bd2",
  "mode": "light",
  "rhythm": "ground-first",
- "shape": "pill",
- "cards": "glass",
- "buttons": "pill",
- "heads": "italic",
- "eyebrow": "dot",
+ "shape": "rect",
+ "cards": "lifted",
+ "buttons": "square",
+ "heads": "caps",
+ "eyebrow": "index",
  "texture": "none",
  "recipe": {
-  "hero": "editorial",
-  "about": "quote",
+  "hero": "panorama",
+  "about": "panel",
   "services": "stack",
-  "highlights": "cards",
-  "projects": "mosaic",
-  "stats": "band",
-  "process": "cards",
-  "reviews": "spotlight",
-  "logos": "cards",
-  "cta": "minimal",
-  "pageHero": "framed",
-  "footer": "panel"
+  "highlights": "statement",
+  "projects": "grid",
+  "stats": "ticker",
+  "process": "zigzag",
+  "reviews": "grid",
+  "logos": "marquee",
+  "cta": "columns",
+  "pageHero": "minimal",
+  "footer": "stacked"
  },
  "params": {
   "hero": {
-   "align": "center"
+   "flip": "no",
+   "ratio": "wide",
+   "orn": "grid",
+   "align": "start"
   },
   "about": {
    "flip": "no",
    "ratio": "auto",
-   "orn": "none",
-   "align": "center"
+   "orn": "line",
+   "plane": "layered"
   },
   "services": {
    "flip": "no",
@@ -78,64 +81,66 @@
   },
   "highlights": {
    "orn": "none",
-   "align": "start",
-   "plane": "flat"
+   "align": "start"
   },
   "projects": {
+   "ratio": "auto",
    "orn": "none",
-   "align": "center",
    "plane": "flat"
   },
   "stats": {
-   "align": "center"
+   "flip": "no",
+   "orn": "none"
   },
   "process": {
-   "orn": "none",
-   "align": "center",
+   "flip": "no",
+   "orn": "line",
    "plane": "flat"
   },
   "reviews": {
    "orn": "none",
-   "align": "start"
-  },
-  "logos": {
-   "orn": "none",
    "align": "start",
    "plane": "flat"
   },
+  "logos": {
+   "orn": "none"
+  },
   "cta": {
-   "orn": "grid",
-   "align": "start"
-  },
-  "pageHero": {
-   "flip": "no",
-   "orn": "none",
-   "plane": "flat"
-  },
-  "footer": {
    "orn": "none",
    "align": "start",
    "plane": "layered"
   },
+  "pageHero": {
+   "flip": "no",
+   "orn": "none",
+   "align": "start"
+  },
+  "footer": {
+   "orn": "none",
+   "align": "center"
+  },
   "motion": {
    "reveal": "rise",
-   "pace": "even"
+   "pace": "brisk"
   }
  },
  "layout": {
   "hero": {
-   "variant": "editorial",
+   "variant": "panorama",
    "params": {
-    "align": "center"
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "grid",
+    "align": "start"
    }
   },
   "about": {
-   "variant": "quote",
+   "variant": "panel",
    "params": {
     "flip": "no",
     "ratio": "auto",
-    "orn": "none",
-    "align": "center"
+    "orn": "line",
+    "plane": "layered"
    }
   },
   "services": {
@@ -150,44 +155,52 @@
   "highlights": null,
   "projects": null,
   "stats": {
-   "variant": "band",
+   "variant": "ticker",
    "params": {
-    "align": "center"
+    "flip": "no",
+    "orn": "none"
    }
   },
   "process": null,
-  "reviews": null,
-  "logos": null,
-  "cta": {
-   "variant": "minimal",
+  "reviews": {
+   "variant": "grid",
    "params": {
-    "orn": "grid",
-    "align": "start"
-   }
-  },
-  "pageHero": {
-   "variant": "framed",
-   "params": {
-    "flip": "no",
     "orn": "none",
+    "align": "start",
     "plane": "flat"
    }
   },
-  "footer": {
-   "variant": "panel",
+  "logos": null,
+  "cta": {
+   "variant": "columns",
    "params": {
     "orn": "none",
     "align": "start",
     "plane": "layered"
    }
   },
+  "pageHero": {
+   "variant": "minimal",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "align": "start"
+   }
+  },
+  "footer": {
+   "variant": "stacked",
+   "params": {
+    "orn": "none",
+    "align": "center"
+   }
+  },
   "motion": {
-   "variant": "drift",
+   "variant": "crisp",
    "params": {
     "reveal": "rise",
-    "pace": "even"
+    "pace": "brisk"
    }
   }
  },
- "note": " (chosen by openai/gpt-oss-120b; brand colours #90f030, #60d848, #48d848, #046bd2, #334155, #e71c24)"
+ "note": "A crisp, architectural light theme with sharp rectangles and a deep blue accent leverages the brand's existing blue to convey professional precision and reliability for turnkey interior solutions. (chosen by qwen/qwen3.8-27b; brand colours #90f030, #60d848, #48d848, #046bd2, #334155, #e71c24)"
 }
