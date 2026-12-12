@@ -1,0 +1,281 @@
+{
+ "decorative": [
+  "m001",
+  "m003",
+  "m004",
+  "m005",
+  "m006",
+  "m007",
+  "m008",
+  "m010",
+  "m011",
+  "m012",
+  "m013",
+  "m014",
+  "m015",
+  "m016",
+  "m017",
+  "m018"
+ ],
+ "business": {
+  "phones": [
+   "9502539950"
+  ],
+  "emails": [
+   "askmediscount4u@gmail.com"
+  ],
+  "address": [
+   "/",
+   67
+  ]
+ },
+ "description": [
+  "/",
+  81
+ ],
+ "hero": {
+  "heading": [
+   "/",
+   4
+  ],
+  "sub": [
+   "/",
+   26
+  ],
+  "image": "m002",
+  "ctas": [
+   "Get Free Estimate",
+   "Meet a designer"
+  ]
+ },
+ "stats": {
+  "items": [
+   [
+    "280 +",
+    [
+     "/",
+     21
+    ]
+   ],
+   [
+    "10 Years",
+    [
+     "/",
+     16
+    ]
+   ]
+  ]
+ },
+ "intro": {
+  "eyebrow": "About",
+  "heading": [
+   "/",
+   20
+  ],
+  "paragraphs": [
+   [
+    "/",
+    64
+   ]
+  ],
+  "image": "m001",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": [
+   "/",
+   27
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     29
+    ],
+    "image": "m010"
+   },
+   {
+    "title": [
+     "/",
+     31
+    ],
+    "image": "m011"
+   },
+   {
+    "title": [
+     "/",
+     33
+    ],
+    "image": "m012"
+   },
+   {
+    "title": [
+     "/",
+     35
+    ],
+    "image": "m013"
+   },
+   {
+    "title": [
+     "/",
+     37
+    ],
+    "image": "m014"
+   },
+   {
+    "title": [
+     "/",
+     39
+    ],
+    "image": "m015"
+   },
+   {
+    "title": [
+     "/",
+     41
+    ],
+    "image": "m017"
+   },
+   {
+    "title": [
+     "/",
+     43
+    ],
+    "image": "m018"
+   },
+   {
+    "title": [
+     "/",
+     45
+    ],
+    "image": "m019"
+   },
+   {
+    "title": [
+     "/",
+     47
+    ],
+    "image": "m016"
+   }
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": [
+     "/",
+     50
+    ],
+    "images": [
+     "m020"
+    ]
+   },
+   {
+    "title": [
+     "/",
+     51
+    ],
+    "images": [
+     "m021"
+    ]
+   },
+   {
+    "title": [
+     "/",
+     55
+    ],
+    "images": [
+     "m022"
+    ]
+   },
+   {
+    "title": [
+     "/",
+     57
+    ],
+    "images": [
+     "m023"
+    ]
+   },
+   {
+    "title": [
+     "/",
+     59
+    ],
+    "images": [
+     "m020",
+     "m021",
+     "m022",
+     "m023"
+    ]
+   }
+  ]
+ },
+ "testimonials": {
+  "heading": [
+   "/",
+   68
+  ],
+  "items": [
+   [
+    [
+     "/",
+     71
+    ],
+    [
+     "/",
+     70
+    ],
+    null
+   ]
+  ]
+ },
+ "contact": {
+  "heading": [
+   "/",
+   65
+  ],
+  "intro": [
+   "/",
+   67
+  ]
+ },
+ "labels": {
+  "about": "About Us",
+  "services": "Our Services",
+  "gallery": "Portfolio",
+  "contact": "Contact Us"
+ },
+ "footer": {
+  "about": [
+   "/",
+   20
+  ],
+  "services": [
+   [
+    "/",
+    29
+   ],
+   [
+    "/",
+    31
+   ],
+   [
+    "/",
+    33
+   ],
+   [
+    "/",
+    35
+   ],
+   [
+    "/",
+    37
+   ],
+   [
+    "/",
+    39
+   ]
+  ]
+ }
+}

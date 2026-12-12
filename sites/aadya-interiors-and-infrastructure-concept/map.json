@@ -1,0 +1,1026 @@
+{
+ "decorative": [
+  "m001",
+  "m014"
+ ],
+ "business": {
+  "phones": [
+   "+91 93478 33889"
+  ],
+  "emails": [
+   "nizam@aadyainteriors.com"
+  ],
+  "address": [
+   "/contact-us",
+   11
+  ]
+ },
+ "description": [
+  "/about-us",
+  6
+ ],
+ "hero": {
+  "heading": [
+   "/",
+   3
+  ],
+  "sub": [
+   "/about-us",
+   7
+  ],
+  "image": "m026",
+  "ctas": [
+   "Call Now",
+   "Contact Us"
+  ]
+ },
+ "stats": {
+  "items": [
+   [
+    "10+",
+    [
+     "/",
+     5
+    ]
+   ],
+   [
+    "500+",
+    [
+     "/",
+     7
+    ]
+   ],
+   [
+    "102+",
+    [
+     "/",
+     68
+    ]
+   ],
+   [
+    "20+",
+    [
+     "/",
+     72
+    ]
+   ]
+  ]
+ },
+ "intro": {
+  "eyebrow": "About Us",
+  "heading": [
+   "/about-us",
+   5
+  ],
+  "paragraphs": [
+   [
+    "/about-us",
+    6
+   ],
+   [
+    "/about-us",
+    10
+   ],
+   [
+    "/",
+    93
+   ]
+  ],
+  "image": "m022",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": [
+   "/",
+   20
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     22
+    ],
+    "text": [
+     "/",
+     23
+    ],
+    "image": "m025"
+   },
+   {
+    "title": [
+     "/",
+     25
+    ],
+    "text": [
+     "/",
+     26
+    ],
+    "image": "m033"
+   },
+   {
+    "title": [
+     "/",
+     28
+    ],
+    "text": [
+     "/",
+     29
+    ],
+    "image": "m049"
+   },
+   {
+    "title": [
+     "/",
+     33
+    ],
+    "text": [
+     "/",
+     34
+    ],
+    "image": "m066"
+   },
+   {
+    "title": [
+     "/",
+     36
+    ],
+    "text": [
+     "/",
+     37
+    ],
+    "image": "m041"
+   },
+   {
+    "title": [
+     "/home-renovation-services-hyderabad",
+     1
+    ],
+    "text": [
+     "/home-renovation-services-hyderabad",
+     2
+    ],
+    "image": "m057"
+   },
+   {
+    "title": [
+     "/office-interior-designers-in-hyderabad",
+     1
+    ],
+    "text": [
+     "/office-interior-designers-in-hyderabad",
+     2
+    ],
+    "image": "m074"
+   },
+   {
+    "title": [
+     "/infrastructure-services-in-hyderabad",
+     1
+    ],
+    "text": [
+     "/infrastructure-services-in-hyderabad",
+     2
+    ],
+    "image": "m081"
+   }
+  ]
+ },
+ "servicePages": [
+  {
+   "title": [
+    "/modular-kitchen-designers-in-hyderabad",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/modular-kitchen-designers-in-hyderabad",
+     6
+    ],
+    [
+     "/",
+     45
+    ],
+    [
+     "/modular-kitchen-designers-in-hyderabad",
+     7
+    ],
+    [
+     "/modular-kitchen-designers-in-hyderabad",
+     10
+    ],
+    [
+     "/modular-kitchen-designers-in-hyderabad",
+     13
+    ],
+    [
+     "/modular-kitchen-designers-in-hyderabad",
+     21
+    ]
+   ],
+   "list": [
+    "/modular-kitchen-designers-in-hyderabad",
+    11
+   ],
+   "images": [
+    "m025",
+    "m026",
+    "m027",
+    "m028",
+    "m029",
+    "m030",
+    "m031"
+   ]
+  },
+  {
+   "title": [
+    "/false-ceiling-designers-in-hyderabad",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/false-ceiling-designers-in-hyderabad",
+     5
+    ],
+    [
+     "/false-ceiling-designers-in-hyderabad",
+     6
+    ]
+   ],
+   "list": [
+    "/false-ceiling-designers-in-hyderabad",
+    9
+   ],
+   "images": [
+    "m032",
+    "m033",
+    "m034",
+    "m035",
+    "m036",
+    "m037",
+    "m038",
+    "m039"
+   ]
+  },
+  {
+   "title": [
+    "/wardrobe-designers-in-hyderabad",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/wardrobe-designers-in-hyderabad",
+     5
+    ],
+    [
+     "/wardrobe-designers-in-hyderabad",
+     6
+    ],
+    [
+     "/wardrobe-designers-in-hyderabad",
+     7
+    ],
+    [
+     "/wardrobe-designers-in-hyderabad",
+     10
+    ]
+   ],
+   "list": [
+    "/wardrobe-designers-in-hyderabad",
+    11
+   ],
+   "images": [
+    "m040",
+    "m041",
+    "m042",
+    "m043",
+    "m044",
+    "m045",
+    "m046",
+    "m047"
+   ]
+  },
+  {
+   "title": [
+    "/wall-painting-services-in-hyderabad",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/wall-painting-services-in-hyderabad",
+     5
+    ],
+    [
+     "/wall-painting-services-in-hyderabad",
+     6
+    ],
+    [
+     "/wall-painting-services-in-hyderabad",
+     19
+    ]
+   ],
+   "list": [
+    "/wall-painting-services-in-hyderabad",
+    9
+   ],
+   "images": [
+    "m048",
+    "m049",
+    "m050",
+    "m051",
+    "m052",
+    "m053",
+    "m054",
+    "m055"
+   ]
+  },
+  {
+   "title": [
+    "/home-renovation-services-hyderabad",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/home-renovation-services-hyderabad",
+     6
+    ],
+    [
+     "/home-renovation-services-hyderabad",
+     7
+    ],
+    [
+     "/home-renovation-services-hyderabad",
+     10
+    ],
+    [
+     "/home-renovation-services-hyderabad",
+     13
+    ]
+   ],
+   "list": [
+    "/home-renovation-services-hyderabad",
+    11
+   ],
+   "images": [
+    "m056",
+    "m057",
+    "m058",
+    "m059",
+    "m060",
+    "m061",
+    "m062",
+    "m063",
+    "m064"
+   ]
+  },
+  {
+   "title": [
+    "/woodwork-services-in-hyderabad",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/woodwork-services-in-hyderabad",
+     6
+    ],
+    [
+     "/woodwork-services-in-hyderabad",
+     7
+    ]
+   ],
+   "list": [
+    "/woodwork-services-in-hyderabad",
+    10
+   ],
+   "images": [
+    "m065",
+    "m066",
+    "m067",
+    "m068",
+    "m069",
+    "m070",
+    "m071",
+    "m072"
+   ]
+  },
+  {
+   "title": [
+    "/office-interior-designers-in-hyderabad",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/office-interior-designers-in-hyderabad",
+     5
+    ],
+    [
+     "/",
+     57
+    ],
+    [
+     "/office-interior-designers-in-hyderabad",
+     6
+    ],
+    [
+     "/office-interior-designers-in-hyderabad",
+     19
+    ]
+   ],
+   "list": [
+    "/office-interior-designers-in-hyderabad",
+    9
+   ],
+   "images": [
+    "m073",
+    "m074",
+    "m075",
+    "m076",
+    "m077",
+    "m078",
+    "m079",
+    "m080"
+   ]
+  },
+  {
+   "title": [
+    "/infrastructure-services-in-hyderabad",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/infrastructure-services-in-hyderabad",
+     2
+    ]
+   ],
+   "images": [
+    "m081",
+    "m082",
+    "m083",
+    "m084",
+    "m085",
+    "m086",
+    "m087",
+    "m088",
+    "m089",
+    "m090",
+    "m091",
+    "m092",
+    "m093"
+   ]
+  }
+ ],
+ "highlights": {
+  "heading": [
+   "/",
+   60
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     62,
+     0
+    ],
+    "text": [
+     "/about-us",
+     10
+    ]
+   },
+   {
+    "title": [
+     "/",
+     62,
+     1
+    ],
+    "text": [
+     "/about-us",
+     26
+    ]
+   },
+   {
+    "title": [
+     "/",
+     62,
+     2
+    ],
+    "text": [
+     "/",
+     63
+    ]
+   },
+   {
+    "title": [
+     "/",
+     62,
+     3
+    ],
+    "text": [
+     "/",
+     40
+    ]
+   },
+   {
+    "title": [
+     "/",
+     62,
+     4
+    ],
+    "text": [
+     "/about-us",
+     16
+    ]
+   }
+  ]
+ },
+ "featured": {
+  "heading": [
+   "/awards",
+   1
+  ],
+  "images": [
+   "m024",
+   "m012",
+   "m127",
+   "m020",
+   "m026",
+   "m031",
+   "m050",
+   "m051"
+  ]
+ },
+ "testimonials": {
+  "heading": [
+   "/",
+   73
+  ],
+  "intro": [
+   "/about-us",
+   56
+  ],
+  "items": [
+   [
+    [
+     "/",
+     77
+    ],
+    [
+     "/",
+     75
+    ],
+    [
+     "/",
+     76
+    ]
+   ],
+   [
+    [
+     "/",
+     80
+    ],
+    [
+     "/",
+     79
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     84
+    ],
+    [
+     "/",
+     82
+    ],
+    [
+     "/",
+     83
+    ]
+   ],
+   [
+    [
+     "/",
+     87
+    ],
+    [
+     "/",
+     86
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     90
+    ],
+    [
+     "/",
+     89
+    ],
+    null
+   ]
+  ]
+ },
+ "process": {
+  "heading": [
+   "/about-us",
+   33
+  ],
+  "steps": [
+   [
+    [
+     "/about-us",
+     35
+    ],
+    [
+     "/about-us",
+     36
+    ]
+   ],
+   [
+    [
+     "/about-us",
+     37
+    ],
+    [
+     "/about-us",
+     38
+    ]
+   ],
+   [
+    [
+     "/about-us",
+     39
+    ],
+    [
+     "/about-us",
+     40
+    ]
+   ],
+   [
+    [
+     "/about-us",
+     41
+    ],
+    [
+     "/about-us",
+     42
+    ]
+   ],
+   [
+    [
+     "/about-us",
+     43
+    ],
+    [
+     "/about-us",
+     44
+    ]
+   ]
+  ]
+ },
+ "aboutPage": {
+  "heading": [
+   "/about-us",
+   1
+  ],
+  "intro": [
+   [
+    "/about-us",
+    2
+   ],
+   [
+    "/about-us",
+    6
+   ],
+   [
+    "/about-us",
+    7
+   ]
+  ],
+  "sections": [
+   {
+    "heading": [
+     "/about-us",
+     9
+    ],
+    "paragraphs": [
+     [
+      "/about-us",
+      10
+     ],
+     [
+      "/about-us",
+      11
+     ],
+     [
+      "/about-us",
+      12
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about-us",
+     17
+    ],
+    "paragraphs": [
+     [
+      "/about-us",
+      18
+     ],
+     [
+      "/about-us",
+      20
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/",
+     18
+    ],
+    "paragraphs": [
+     [
+      "/",
+      19
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/",
+     39
+    ],
+    "paragraphs": [
+     [
+      "/",
+      40
+     ],
+     [
+      "/",
+      43
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about-us",
+     24
+    ],
+    "paragraphs": [
+     [
+      "/about-us",
+      26
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about-us",
+     27
+    ],
+    "paragraphs": [
+     [
+      "/about-us",
+      28
+     ],
+     [
+      "/about-us",
+      30
+     ],
+     [
+      "/about-us",
+      31
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about-us",
+     47
+    ],
+    "paragraphs": [
+     [
+      "/about-us",
+      48
+     ],
+     [
+      "/about-us",
+      49
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about-us",
+     50
+    ],
+    "paragraphs": [
+     [
+      "/about-us",
+      51
+     ],
+     [
+      "/about-us",
+      52
+     ],
+     [
+      "/about-us",
+      53
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about-us",
+     55
+    ],
+    "paragraphs": [
+     [
+      "/about-us",
+      56
+     ],
+     [
+      "/about-us",
+      61
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/",
+     60
+    ],
+    "paragraphs": [
+     [
+      "/",
+      63
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/",
+     100
+    ],
+    "paragraphs": [
+     [
+      "/",
+      101
+     ],
+     [
+      "/",
+      102
+     ]
+    ]
+   }
+  ],
+  "images": [
+   "m018",
+   "m019",
+   "m020",
+   "m021",
+   "m023",
+   "m024"
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": [
+     "/awards",
+     1
+    ],
+    "images": [
+     "m120",
+     "m121",
+     "m122",
+     "m123",
+     "m125",
+     "m126",
+     "m127"
+    ]
+   }
+  ]
+ },
+ "blog": {
+  "posts": [
+   [
+    "m099",
+    [
+     "/blog",
+     5
+    ],
+    [
+     "/blog",
+     6
+    ]
+   ],
+   [
+    "m100",
+    [
+     "/blog",
+     10
+    ],
+    [
+     "/blog",
+     11
+    ]
+   ],
+   [
+    "m101",
+    [
+     "/blog",
+     14
+    ],
+    [
+     "/blog",
+     15
+    ]
+   ],
+   [
+    "m102",
+    [
+     "/blog",
+     18
+    ],
+    [
+     "/blog",
+     19
+    ]
+   ],
+   [
+    "m103",
+    [
+     "/blog",
+     22
+    ],
+    [
+     "/blog",
+     23
+    ]
+   ],
+   [
+    "m104",
+    [
+     "/blog",
+     26
+    ],
+    [
+     "/blog",
+     27
+    ]
+   ]
+  ]
+ },
+ "contact": {
+  "heading": [
+   "/contact-us",
+   1
+  ],
+  "intro": [
+   "/contact-us",
+   2
+  ]
+ },
+ "labels": {
+  "about": "About Us",
+  "services": "Services",
+  "process": "Our Process",
+  "gallery": "Awards",
+  "blog": "Blog",
+  "contact": "Contact Us"
+ },
+ "footer": {
+  "about": [
+   "/",
+   8
+  ],
+  "services": [
+   [
+    "/",
+    22
+   ],
+   [
+    "/",
+    25
+   ],
+   [
+    "/",
+    28
+   ],
+   [
+    "/",
+    33
+   ],
+   [
+    "/",
+    36
+   ],
+   [
+    "/infrastructure-services-in-hyderabad",
+    1
+   ]
+  ]
+ }
+}

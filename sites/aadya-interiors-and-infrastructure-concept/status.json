@@ -1,0 +1,110 @@
+{
+ "started": "2026-12-12T06:31:20.430Z",
+ "steps": [
+  {
+   "name": "Pick the next business",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Harvest their website (slow, polite)",
+   "ok": true,
+   "seconds": 453,
+   "exit": 0
+  },
+  {
+   "name": "Screenshot their current site",
+   "ok": true,
+   "seconds": 750,
+   "exit": 0
+  },
+  {
+   "name": "AI content map",
+   "ok": true,
+   "seconds": 230,
+   "exit": 0
+  },
+  {
+   "name": "AI design spec",
+   "ok": true,
+   "seconds": 6,
+   "exit": 0
+  },
+  {
+   "name": "Build the site",
+   "ok": true,
+   "seconds": 22,
+   "exit": 0
+  },
+  {
+   "name": "Verify (16 checks)",
+   "ok": false,
+   "seconds": 624,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 1 (16 checks)",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 1 (16 checks))",
+   "ok": true,
+   "seconds": 22,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 1 (16 checks)",
+   "ok": false,
+   "seconds": 624,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 2 (16 checks)",
+   "ok": false,
+   "seconds": 0,
+   "exit": 3
+  },
+  {
+   "name": "Side-by-side comparison",
+   "ok": true,
+   "seconds": 36,
+   "exit": 0
+  }
+ ],
+ "attempts": [
+  {
+   "name": "Discounted interior",
+   "website": "https://discountedinterior.in/",
+   "outcome": "failed",
+   "why": "verification failed",
+   "minutes": 12
+  },
+  {
+   "name": "AADYA Interiors and Infrastructure",
+   "website": "https://www.aadyainteriors.com/",
+   "outcome": "failed",
+   "why": "verification failed",
+   "minutes": 59
+  }
+ ],
+ "target": {
+  "slug": "20-aadya-interiors-and-infrastr",
+  "name": "AADYA Interiors and Infrastructure",
+  "website": "https://www.aadyainteriors.com/",
+  "score": 64.2,
+  "reach": 88.6,
+  "rank": 46,
+  "project": "aadya-interiors-and-infrastructure-concept",
+  "gate": {
+   "pages": 7,
+   "words": 4381,
+   "photos": 58
+  }
+ },
+ "outcome": "failed",
+ "why": "verification failed",
+ "finished": "2026-12-12T07:29:55.749Z"
+}

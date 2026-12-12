@@ -1,0 +1,150 @@
+{
+ "passed": false,
+ "at": "2026-12-12T07:29:19.746Z",
+ "lighthouse": {
+  "perf": 92,
+  "a11y": 100,
+  "bp": 100,
+  "lcp_s": 3.1,
+  "cls": 0,
+  "tbt_ms": 10,
+  "weight_kb": 1135,
+  "runs": [
+   92,
+   92,
+   92
+  ]
+ },
+ "results": [
+  {
+   "check": "all 36 pages load",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "noindex, GKB strip, watermark and credit band on every page",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "all 144 photos appear and load",
+   "pass": true,
+   "details": "missing 0 ; broken 0 "
+  },
+  {
+   "check": "all 2721 text blocks and contact facts present",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "every page of their site has a page here (36 pages)",
+   "pass": true,
+   "details": "/, /page-1, /about-us, /modular-kitchen-designers-in-hyderabad, /false-ceiling-designers-in-hyderabad, /wardrobe-designers-in-hyderabad, /wall-painting-services-in-hyderabad, /home-renovation-services-hyderabad, /woodwork-services-in-hyderabad, /office-interior-designers-in-hyderabad, /infrastructure-services-in-hyderabad, /interior-designers-in-kondapur, /interior-designers-in-madhapur, /blog, /awards, /contact-us, /best-home-interior-design-ideas-2bhk-3bhk-apartments, /latest-modular-kitchen-trends-indian-homes, /home-interior-designers-kondapur, /gypsum-vs-pop-vs-pvc-false-ceiling-materials, /modern-walk-in-wardrobe-designs, /smart-home-automation-ideas-modern-indian-homes, /smart-home-interior-design-ideas-in-hyderabad, /false-ceiling-designs-for-low-height-rooms, /quiet-luxury-interior-design, /how-to-choose-right-materials-for-home-interiors, /home-interior-budget-planning-kondapur, /false-ceiling-design-ideas-kondapur, /commercial-interior-designers-in-kondapur-hyderabad, /best-apartment-interior-designers-in-hyderabad, /best-interior-decorators-in-kondapur, /interior-design-company-hyderabad, /budget-interior-designers-hyderabad, /modern-living-room-design-ideas, /luxury-interior-designers-madhapur, /affordable-interior-designers-kondapur-hyderabad"
+  },
+  {
+   "check": "no broken internal links",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "no sideways scrolling at 360-1920 px",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "3D moment loads and responds",
+   "pass": true,
+   "details": "CSS depth layer follows the pointer"
+  },
+  {
+   "check": "every section appears when scrolled to",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "accessibility: no serious/critical axe issues",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "demo chat assistant opens and answers from site facts",
+   "pass": true,
+   "details": "ok"
+  },
+  {
+   "check": "page transition (nav click) works",
+   "pass": true,
+   "details": "ok (/about-us)"
+  },
+  {
+   "check": "navigation reads well (one row, no overlaps, no repeats, real labels)",
+   "pass": false,
+   "details": "9 top-level menu entries (at most 8)"
+  },
+  {
+   "check": "home: LCP under 2.5 s on a throttled phone",
+   "pass": true,
+   "details": "LCP 0.81 s, 1039 KB loaded before scrolling (176 KB JS)"
+  },
+  {
+   "check": "llms.txt describes the business",
+   "pass": true,
+   "details": "2179 chars"
+  },
+  {
+   "check": "every photo, frame and section has its content (phone and desktop, every page)",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "photos shown well: not stretched, not cropped away, not repeated, no overlapping sections",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "contact map pins the business (phone and desktop)",
+   "pass": true,
+   "details": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3807.0540183143326!2d78.44813607421005!3d17.4091951021784!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!"
+  },
+  {
+   "check": "phone: call bar, watermark and chat never cover each other or the footer",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "components work (dropdowns, lightbox, rails, cards and links, accordions, forms)",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "every call, email and WhatsApp link is theirs",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "page titles and the 404 page",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "every page on a phone: no layout shift, right-sized photos, light first load",
+   "pass": true,
+   "details": "heaviest: / 1170 KB"
+  },
+  {
+   "check": "no console or network errors",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "smooth scrolling (home page, mouse wheel)",
+   "pass": true,
+   "details": "394 frames, 95th percentile 16.8 ms, 0 over 50 ms"
+  },
+  {
+   "check": "Lighthouse mobile: performance 80+, accessibility 90+",
+   "pass": true,
+   "details": "{\"perf\":92,\"a11y\":100,\"bp\":100,\"lcp_s\":3.1,\"cls\":0,\"tbt_ms\":10,\"weight_kb\":1135,\"runs\":[92,92,92]}"
+  }
+ ]
+}

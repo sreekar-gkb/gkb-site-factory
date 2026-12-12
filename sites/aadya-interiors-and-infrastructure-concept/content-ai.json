@@ -1,0 +1,108 @@
+{
+ "photos": {
+  "source": "size rules (no vision model)",
+  "hero": "m026",
+  "intro": "m022",
+  "featured": [
+   "m024",
+   "m012",
+   "m127",
+   "m020",
+   "m026",
+   "m031",
+   "m050",
+   "m051"
+  ],
+  "logos": [],
+  "people": [],
+  "decorative": []
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "model": "gemini-3.8-flash",
+   "problems": [],
+   "unused": 59,
+   "bigUnused": 8,
+   "dropped": []
+  },
+  {
+   "round": 2,
+   "model": "gemini-3.8-flash",
+   "problems": [],
+   "unused": 49,
+   "bigUnused": 1,
+   "dropped": []
+  },
+  {
+   "round": 3,
+   "model": "gemini-3.7-flash",
+   "problems": [],
+   "unused": 47,
+   "bigUnused": 0,
+   "dropped": []
+  }
+ ],
+ "result": {
+  "dropped": [],
+  "photos": "144/148",
+  "sections": [
+   "hero",
+   "intro",
+   "services",
+   "highlights",
+   "featured",
+   "stats",
+   "testimonials",
+   "aboutPage",
+   "servicePages",
+   "process",
+   "gallery",
+   "blog",
+   "contact"
+  ],
+  "unused": 47,
+  "pages": [
+   "/ (home)",
+   "/page-1 (page)",
+   "/about-us (about + more)",
+   "/modular-kitchen-designers-in-hyderabad (service + more)",
+   "/false-ceiling-designers-in-hyderabad (service + more)",
+   "/wardrobe-designers-in-hyderabad (service + more)",
+   "/wall-painting-services-in-hyderabad (service + more)",
+   "/home-renovation-services-hyderabad (service + more)",
+   "/woodwork-services-in-hyderabad (service + more)",
+   "/office-interior-designers-in-hyderabad (service + more)",
+   "/infrastructure-services-in-hyderabad (service + more)",
+   "/interior-designers-in-kondapur (page)",
+   "/interior-designers-in-madhapur (page)",
+   "/blog (blog + more)",
+   "/awards (gallery + more)",
+   "/contact-us (contact + more)",
+   "/best-home-interior-design-ideas-2bhk-3bhk-apartments (page)",
+   "/latest-modular-kitchen-trends-indian-homes (page)",
+   "/home-interior-designers-kondapur (faq)",
+   "/gypsum-vs-pop-vs-pvc-false-ceiling-materials (faq)",
+   "/modern-walk-in-wardrobe-designs (page)",
+   "/smart-home-automation-ideas-modern-indian-homes (page)",
+   "/smart-home-interior-design-ideas-in-hyderabad (page)",
+   "/false-ceiling-designs-for-low-height-rooms (page)",
+   "/quiet-luxury-interior-design (page)",
+   "/how-to-choose-right-materials-for-home-interiors (page)",
+   "/home-interior-budget-planning-kondapur (faq)",
+   "/false-ceiling-design-ideas-kondapur (page)",
+   "/commercial-interior-designers-in-kondapur-hyderabad (page)",
+   "/best-apartment-interior-designers-in-hyderabad (faq)",
+   "/best-interior-decorators-in-kondapur (page)",
+   "/interior-design-company-hyderabad (page)",
+   "/budget-interior-designers-hyderabad (page)",
+   "/modern-living-room-design-ideas (page)",
+   "/luxury-interior-designers-madhapur (page)",
+   "/affordable-interior-designers-kondapur-hyderabad (page)"
+  ],
+  "pageNotes": [
+   "process: their site has no page for it, so it is shown on the home page",
+   "menu: / (\"Home\") repeats a menu entry: left out of the menu"
+  ]
+ }
+}

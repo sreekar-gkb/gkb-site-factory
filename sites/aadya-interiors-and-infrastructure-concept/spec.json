@@ -1,0 +1,228 @@
+{
+ "palette": {
+  "bg": "#141312",
+  "surface": "#1e1c1a",
+  "raised": "#292624",
+  "ink": "#f2ede9",
+  "muted": "#afa8a1",
+  "accent": "#5a0e3f",
+  "accentInk": "#ffffff",
+  "accentText": "#e65db5",
+  "paper": "#f8f0f5",
+  "paperInk": "#1c1917",
+  "paperMuted": "#67605c",
+  "paperAccent": "#5a0e3f"
+ },
+ "fonts": {
+  "display": "Poppins",
+  "body": "Poppins",
+  "css": "https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap",
+  "weight": 600
+ },
+ "motion": "cinematic",
+ "radius": "soft",
+ "home": "practice",
+ "pageImages": {
+  "about": "m024",
+  "products": "m012",
+  "services": "m127",
+  "process": "m020",
+  "careers": "m026",
+  "gallery": "m031",
+  "clients": "m050",
+  "team": "m051",
+  "news": "m008",
+  "blog": "m013",
+  "contact": "m015"
+ },
+ "fontPair": "own-poppins",
+ "ground": "neutral",
+ "brandAccent": "#5a0e3f",
+ "mode": "light",
+ "rhythm": "ground-first",
+ "shape": "angled",
+ "cards": "solid",
+ "buttons": "pill",
+ "heads": "italic",
+ "eyebrow": "none",
+ "texture": "grain",
+ "recipe": {
+  "hero": "arch",
+  "about": "layers",
+  "services": "stack",
+  "highlights": "tiles",
+  "projects": "rail",
+  "stats": "band",
+  "process": "cards",
+  "reviews": "grid",
+  "logos": "cards",
+  "cta": "card",
+  "pageHero": "centered",
+  "footer": "split"
+ },
+ "params": {
+  "hero": {
+   "flip": "no",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "about": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "services": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "highlights": {
+   "orn": "none",
+   "align": "center",
+   "plane": "flat"
+  },
+  "projects": {
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "stats": {
+   "align": "center"
+  },
+  "process": {
+   "orn": "none",
+   "align": "center",
+   "plane": "flat"
+  },
+  "reviews": {
+   "orn": "none",
+   "align": "center",
+   "plane": "flat"
+  },
+  "logos": {
+   "orn": "none",
+   "align": "center",
+   "plane": "flat"
+  },
+  "cta": {
+   "flip": "no",
+   "orn": "none",
+   "align": "center",
+   "plane": "flat"
+  },
+  "pageHero": {
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "layered"
+  },
+  "footer": {
+   "flip": "no",
+   "orn": "grid"
+  },
+  "motion": {
+   "reveal": "rise",
+   "pace": "brisk"
+  }
+ },
+ "layout": {
+  "hero": {
+   "variant": "arch",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "about": {
+   "variant": "layers",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "services": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "highlights": {
+   "variant": "tiles",
+   "params": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   }
+  },
+  "projects": {
+   "variant": "rail",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "stats": {
+   "variant": "band",
+   "params": {
+    "align": "center"
+   }
+  },
+  "process": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   }
+  },
+  "reviews": {
+   "variant": "grid",
+   "params": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   }
+  },
+  "logos": null,
+  "cta": {
+   "variant": "card",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   }
+  },
+  "pageHero": {
+   "variant": "centered",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   }
+  },
+  "footer": {
+   "variant": "split",
+   "params": {
+    "flip": "no",
+    "orn": "grid"
+   }
+  },
+  "motion": {
+   "variant": "cinematic",
+   "params": {
+    "reveal": "rise",
+    "pace": "brisk"
+   }
+  }
+ },
+ "note": "The warm ground tone, angled layout and premium solid cards create a luxurious yet approachable feel that showcases Aadya Interiors’ high‑end residential and office projects. (chosen by openai/gpt-oss-120b; brand colours #f0d8c0, #f0d8a8, #d8c0a8, #e6d6b4, #841255, #971b5a)"
+}

@@ -175,5 +175,17 @@
   "passed": 0,
   "last": "2026-12-12",
   "lastOutcome": "verification failed"
+ },
+ "232-discounted-interior": {
+  "failed": 1,
+  "passed": 0,
+  "last": "2026-12-12",
+  "lastOutcome": "verification failed"
+ },
+ "20-aadya-interiors-and-infrastr": {
+  "failed": 1,
+  "passed": 0,
+  "last": "2026-12-12",
+  "lastOutcome": "verification failed"
  }
 }

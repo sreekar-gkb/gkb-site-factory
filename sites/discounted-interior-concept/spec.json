@@ -1,0 +1,193 @@
+{
+ "palette": {
+  "bg": "#18120e",
+  "surface": "#241a14",
+  "raised": "#31231c",
+  "ink": "#f2ece9",
+  "muted": "#afa6a1",
+  "accent": "#046bd2",
+  "accentInk": "#ffffff",
+  "accentText": "#238ffb",
+  "paper": "#f0f4f8",
+  "paperInk": "#211812",
+  "paperMuted": "#6a625e",
+  "paperAccent": "#0463c3"
+ },
+ "fonts": {
+  "display": "Roboto",
+  "body": "Open Sans",
+  "css": "https://fonts.googleapis.com/css2?family=Roboto:wght@600&family=Open+Sans:wght@400;600&display=swap",
+  "weight": 600
+ },
+ "motion": "drift",
+ "radius": "soft",
+ "home": "practice",
+ "pageImages": {
+  "about": "m021",
+  "products": "m022",
+  "services": "m023",
+  "process": "m002",
+  "careers": "m020",
+  "gallery": "m021",
+  "clients": "m022",
+  "team": "m023",
+  "news": "m002",
+  "blog": "m020",
+  "contact": "m021"
+ },
+ "fontPair": "own-roboto-open-sans",
+ "ground": "espresso",
+ "brandAccent": "#046bd2",
+ "mode": "light",
+ "rhythm": "ground-first",
+ "shape": "pill",
+ "cards": "glass",
+ "buttons": "pill",
+ "heads": "italic",
+ "eyebrow": "dot",
+ "texture": "none",
+ "recipe": {
+  "hero": "editorial",
+  "about": "quote",
+  "services": "stack",
+  "highlights": "cards",
+  "projects": "mosaic",
+  "stats": "band",
+  "process": "cards",
+  "reviews": "spotlight",
+  "logos": "cards",
+  "cta": "minimal",
+  "pageHero": "framed",
+  "footer": "panel"
+ },
+ "params": {
+  "hero": {
+   "align": "center"
+  },
+  "about": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "align": "center"
+  },
+  "services": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "highlights": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "projects": {
+   "orn": "none",
+   "align": "center",
+   "plane": "flat"
+  },
+  "stats": {
+   "align": "center"
+  },
+  "process": {
+   "orn": "none",
+   "align": "center",
+   "plane": "flat"
+  },
+  "reviews": {
+   "orn": "none",
+   "align": "start"
+  },
+  "logos": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "cta": {
+   "orn": "grid",
+   "align": "start"
+  },
+  "pageHero": {
+   "flip": "no",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "footer": {
+   "orn": "none",
+   "align": "start",
+   "plane": "layered"
+  },
+  "motion": {
+   "reveal": "rise",
+   "pace": "even"
+  }
+ },
+ "layout": {
+  "hero": {
+   "variant": "editorial",
+   "params": {
+    "align": "center"
+   }
+  },
+  "about": {
+   "variant": "quote",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "align": "center"
+   }
+  },
+  "services": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "highlights": null,
+  "projects": null,
+  "stats": {
+   "variant": "band",
+   "params": {
+    "align": "center"
+   }
+  },
+  "process": null,
+  "reviews": null,
+  "logos": null,
+  "cta": {
+   "variant": "minimal",
+   "params": {
+    "orn": "grid",
+    "align": "start"
+   }
+  },
+  "pageHero": {
+   "variant": "framed",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "footer": {
+   "variant": "panel",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   }
+  },
+  "motion": {
+   "variant": "drift",
+   "params": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  }
+ },
+ "note": " (chosen by openai/gpt-oss-120b; brand colours #90f030, #60d848, #48d848, #046bd2, #334155, #e71c24)"
+}

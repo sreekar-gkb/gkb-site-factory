@@ -1,0 +1,601 @@
+{
+ "brandTheme": {
+  "fonts": "Poppins (theirs: {\"heading\":\"Poppins, sans-serif\",\"body\":\"Poppins, sans-serif\"})",
+  "mode": "light",
+  "ground": "neutral",
+  "measured": {
+   "mode": "light",
+   "light": 0.71,
+   "main": "#ffffff",
+   "dark": "#000000"
+  }
+ },
+ "brandColours": [
+  "#f0d8c0",
+  "#f0d8a8",
+  "#d8c0a8",
+  "#e6d6b4",
+  "#841255",
+  "#971b5a"
+ ],
+ "round1": {
+  "choice": {
+   "accent": "#5a0e3f",
+   "ground": "neutral",
+   "fontPair": "own-poppins",
+   "motion": "cinematic",
+   "radius": "soft",
+   "mode": "light",
+   "rhythm": "ground-first",
+   "shape": "angled",
+   "cards": "solid",
+   "buttons": "pill",
+   "heads": "italic",
+   "eyebrow": "none",
+   "texture": "grain",
+   "recipe": {
+    "hero": "arch",
+    "about": "layers",
+    "services": "stack",
+    "highlights": "tiles",
+    "projects": "rail",
+    "stats": "band",
+    "process": "cards",
+    "reviews": "grid",
+    "logos": "cards",
+    "cta": "card",
+    "pageHero": "centered",
+    "footer": "split"
+   },
+   "params": {
+    "hero": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "flat"
+    },
+    "about": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    },
+    "services": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    },
+    "highlights": {
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    },
+    "projects": {
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    },
+    "stats": {
+     "align": "center"
+    },
+    "process": {
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    },
+    "reviews": {
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    },
+    "logos": {
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    },
+    "cta": {
+     "flip": "no",
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    },
+    "pageHero": {
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "layered"
+    },
+    "footer": {
+     "flip": "no",
+     "orn": "grid"
+    },
+    "motion": {
+     "reveal": "rise",
+     "pace": "brisk"
+    }
+   },
+   "why": "The warm ground tone, angled layout and premium solid cards create a luxurious yet approachable feel that showcases Aadya Interiors’ high‑end residential and office projects.",
+   "model": "openai/gpt-oss-120b"
+  },
+  "problems": []
+ },
+ "layouts": {
+  "hero": {
+   "variant": "arch",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "about": {
+   "variant": "layers",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "services": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "highlights": {
+   "variant": "tiles",
+   "params": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "projects": {
+   "variant": "rail",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "stats": {
+   "variant": "band",
+   "params": {
+    "align": "center"
+   },
+   "why": "model"
+  },
+  "process": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "reviews": {
+   "variant": "grid",
+   "params": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "logos": {
+   "variant": "cards",
+   "shown": false
+  },
+  "cta": {
+   "variant": "card",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "pageHero": {
+   "variant": "centered",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "footer": {
+   "variant": "split",
+   "params": {
+    "flip": "no",
+    "orn": "grid"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "motion": {
+   "variant": "cinematic",
+   "params": {
+    "reveal": "rise",
+    "pace": "brisk"
+   },
+   "why": "model variant, parameters changed"
+  }
+ },
+ "capacity": {
+  "hero": {
+   "variants": 9,
+   "unusedVariants": 0,
+   "layouts": 324,
+   "usedLayouts": 13,
+   "unusedLayouts": 311
+  },
+  "about": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 312,
+   "usedLayouts": 11,
+   "unusedLayouts": 301
+  },
+  "services": {
+   "variants": 8,
+   "unusedVariants": 0,
+   "layouts": 352,
+   "usedLayouts": 13,
+   "unusedLayouts": 339
+  },
+  "highlights": {
+   "variants": 7,
+   "unusedVariants": 1,
+   "layouts": 156,
+   "usedLayouts": 7,
+   "unusedLayouts": 149
+  },
+  "projects": {
+   "variants": 8,
+   "unusedVariants": 2,
+   "layouts": 352,
+   "usedLayouts": 7,
+   "unusedLayouts": 345
+  },
+  "stats": {
+   "variants": 6,
+   "unusedVariants": 1,
+   "layouts": 114,
+   "usedLayouts": 9,
+   "unusedLayouts": 105
+  },
+  "process": {
+   "variants": 6,
+   "unusedVariants": 2,
+   "layouts": 88,
+   "usedLayouts": 4,
+   "unusedLayouts": 84
+  },
+  "reviews": {
+   "variants": 6,
+   "unusedVariants": 1,
+   "layouts": 128,
+   "usedLayouts": 5,
+   "unusedLayouts": 123
+  },
+  "logos": {
+   "variants": 6,
+   "unusedVariants": 4,
+   "layouts": 64,
+   "usedLayouts": 2,
+   "unusedLayouts": 62
+  },
+  "cta": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 88,
+   "usedLayouts": 13,
+   "unusedLayouts": 75
+  },
+  "pageHero": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 154,
+   "usedLayouts": 12,
+   "unusedLayouts": 142
+  },
+  "footer": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 56,
+   "usedLayouts": 12,
+   "unusedLayouts": 44
+  },
+  "motion": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 48,
+   "usedLayouts": 13,
+   "unusedLayouts": 35
+  }
+ },
+ "spec": {
+  "palette": {
+   "bg": "#141312",
+   "surface": "#1e1c1a",
+   "raised": "#292624",
+   "ink": "#f2ede9",
+   "muted": "#afa8a1",
+   "accent": "#5a0e3f",
+   "accentInk": "#ffffff",
+   "accentText": "#e65db5",
+   "paper": "#f8f0f5",
+   "paperInk": "#1c1917",
+   "paperMuted": "#67605c",
+   "paperAccent": "#5a0e3f"
+  },
+  "fonts": {
+   "display": "Poppins",
+   "body": "Poppins",
+   "css": "https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap",
+   "weight": 600
+  },
+  "motion": "cinematic",
+  "radius": "soft",
+  "home": "practice",
+  "pageImages": {
+   "about": "m024",
+   "products": "m012",
+   "services": "m127",
+   "process": "m020",
+   "careers": "m026",
+   "gallery": "m031",
+   "clients": "m050",
+   "team": "m051",
+   "news": "m008",
+   "blog": "m013",
+   "contact": "m015"
+  },
+  "fontPair": "own-poppins",
+  "ground": "neutral",
+  "brandAccent": "#5a0e3f",
+  "mode": "light",
+  "rhythm": "ground-first",
+  "shape": "angled",
+  "cards": "solid",
+  "buttons": "pill",
+  "heads": "italic",
+  "eyebrow": "none",
+  "texture": "grain",
+  "recipe": {
+   "hero": "arch",
+   "about": "layers",
+   "services": "stack",
+   "highlights": "tiles",
+   "projects": "rail",
+   "stats": "band",
+   "process": "cards",
+   "reviews": "grid",
+   "logos": "cards",
+   "cta": "card",
+   "pageHero": "centered",
+   "footer": "split"
+  },
+  "params": {
+   "hero": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "about": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "services": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "highlights": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "projects": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "stats": {
+    "align": "center"
+   },
+   "process": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "reviews": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "logos": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "cta": {
+    "flip": "no",
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "pageHero": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "footer": {
+    "flip": "no",
+    "orn": "grid"
+   },
+   "motion": {
+    "reveal": "rise",
+    "pace": "brisk"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "arch",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "about": {
+    "variant": "layers",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "services": {
+    "variant": "stack",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "highlights": {
+    "variant": "tiles",
+    "params": {
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    }
+   },
+   "projects": {
+    "variant": "rail",
+    "params": {
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "stats": {
+    "variant": "band",
+    "params": {
+     "align": "center"
+    }
+   },
+   "process": {
+    "variant": "cards",
+    "params": {
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    }
+   },
+   "reviews": {
+    "variant": "grid",
+    "params": {
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    }
+   },
+   "logos": null,
+   "cta": {
+    "variant": "card",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    }
+   },
+   "pageHero": {
+    "variant": "centered",
+    "params": {
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "layered"
+    }
+   },
+   "footer": {
+    "variant": "split",
+    "params": {
+     "flip": "no",
+     "orn": "grid"
+    }
+   },
+   "motion": {
+    "variant": "cinematic",
+    "params": {
+     "reveal": "rise",
+     "pace": "brisk"
+    }
+   }
+  },
+  "note": "The warm ground tone, angled layout and premium solid cards create a luxurious yet approachable feel that showcases Aadya Interiors’ high‑end residential and office projects. (chosen by openai/gpt-oss-120b; brand colours #f0d8c0, #f0d8a8, #d8c0a8, #e6d6b4, #841255, #971b5a)"
+ },
+ "contrast": [
+  {
+   "pair": "ink on bg",
+   "ratio": 15.96
+  },
+  {
+   "pair": "muted on bg",
+   "ratio": 7.9
+  },
+  {
+   "pair": "muted on surface",
+   "ratio": 7.23
+  },
+  {
+   "pair": "accentText on bg",
+   "ratio": 5.83
+  },
+  {
+   "pair": "accentText on surface",
+   "ratio": 5.34
+  },
+  {
+   "pair": "accentInk on accent",
+   "ratio": 13.38
+  },
+  {
+   "pair": "paperInk on paper",
+   "ratio": 15.63
+  },
+  {
+   "pair": "paperMuted on paper",
+   "ratio": 5.51
+  },
+  {
+   "pair": "paperAccent on paper",
+   "ratio": 11.96
+  },
+  {
+   "pair": "paperMuted on paperSurface",
+   "ratio": 4.81
+  },
+  {
+   "pair": "paperAccent on paperSurface",
+   "ratio": 10.43
+  }
+ ]
+}
