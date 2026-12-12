@@ -1,17 +1,17 @@
 {
  "palette": {
-  "bg": "#121314",
-  "surface": "#1b1d1d",
-  "raised": "#242728",
-  "ink": "#e9eff2",
-  "muted": "#a1abaf",
-  "accent": "#87705d",
+  "bg": "#161310",
+  "surface": "#211c18",
+  "raised": "#2c2620",
+  "ink": "#f2ede9",
+  "muted": "#afa8a1",
+  "accent": "#866e5b",
   "accentInk": "#ffffff",
-  "accentText": "#a38d79",
+  "accentText": "#a48d7a",
   "paper": "#f6f3f1",
-  "paperInk": "#171a1c",
-  "paperMuted": "#5e656a",
-  "paperAccent": "#756151"
+  "paperInk": "#1e1915",
+  "paperMuted": "#6a635e",
+  "paperAccent": "#745f4f"
  },
  "fonts": {
   "display": "Oswald",
@@ -19,76 +19,81 @@
   "css": "https://fonts.googleapis.com/css2?family=Oswald:wght@600&family=Didact+Gothic&display=swap",
   "weight": 600
  },
- "motion": "cinematic",
- "radius": "soft",
+ "motion": "drift",
+ "radius": "sharp",
  "home": "practice",
  "pageImages": {
-  "about": "m124",
-  "products": "m125",
-  "services": "m126",
-  "process": "m127",
-  "careers": "m128",
-  "gallery": "m129",
-  "clients": "m130",
-  "team": "m131",
-  "news": "m051",
-  "blog": "m132",
-  "contact": "m133"
+  "about": "m121",
+  "products": "m124",
+  "services": "m133",
+  "process": "m049",
+  "careers": "m049",
+  "gallery": "m049",
+  "clients": "m049",
+  "team": "m049",
+  "news": "m122",
+  "blog": "m123",
+  "contact": "m125"
  },
  "fontPair": "own-oswald-didact-gothic",
- "ground": "charcoal",
- "brandAccent": "#8a735f",
+ "ground": "warm",
+ "brandAccent": "#8c735f",
  "mode": "light",
  "rhythm": "ground-first",
  "shape": "angled",
  "cards": "glass",
  "buttons": "pill",
- "heads": "caps",
- "eyebrow": "none",
+ "heads": "italic",
+ "eyebrow": "dot",
  "texture": "none",
  "recipe": {
-  "hero": "editorial",
-  "about": "badge",
+  "hero": "panorama",
+  "about": "layers",
   "services": "stack",
   "highlights": "photo",
-  "projects": "mosaic",
-  "stats": "inline",
+  "projects": "wall",
+  "stats": "ticker",
   "process": "cards",
   "reviews": "spotlight",
   "logos": "cards",
-  "cta": "band",
+  "cta": "minimal",
   "pageHero": "framed",
-  "footer": "split"
+  "footer": "centered"
  },
  "params": {
   "hero": {
-   "align": "center"
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "align": "start"
   },
   "about": {
    "flip": "no",
    "ratio": "auto",
-   "orn": "line"
+   "orn": "line",
+   "plane": "layered"
   },
   "services": {
    "flip": "no",
-   "ratio": "tall",
+   "ratio": "auto",
    "orn": "none",
-   "plane": "layered"
+   "plane": "flat"
   },
   "highlights": {
    "flip": "no",
-   "ratio": "wide",
+   "ratio": "auto",
    "orn": "none",
    "plane": "flat"
   },
   "projects": {
+   "ratio": "auto",
    "orn": "none",
    "align": "center",
-   "plane": "layered"
+   "plane": "flat"
   },
   "stats": {
-   "orn": "ring",
-   "align": "start"
+   "flip": "no",
+   "orn": "none"
   },
   "process": {
    "orn": "none",
@@ -101,7 +106,7 @@
   },
   "logos": {
    "orn": "none",
-   "align": "start",
+   "align": "center",
    "plane": "flat"
   },
   "cta": {
@@ -114,60 +119,65 @@
    "plane": "flat"
   },
   "footer": {
-   "flip": "no",
-   "orn": "grid"
+   "orn": "grid",
+   "plane": "flat"
   },
   "motion": {
-   "reveal": "fade",
-   "pace": "brisk"
+   "reveal": "rise",
+   "pace": "even"
   }
  },
  "layout": {
   "hero": {
-   "variant": "editorial",
-   "params": {
-    "align": "center"
-   }
-  },
-  "about": {
-   "variant": "badge",
+   "variant": "panorama",
    "params": {
     "flip": "no",
     "ratio": "auto",
-    "orn": "line"
+    "orn": "none",
+    "align": "start"
+   }
+  },
+  "about": {
+   "variant": "layers",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "line",
+    "plane": "layered"
    }
   },
   "services": {
    "variant": "stack",
    "params": {
     "flip": "no",
-    "ratio": "tall",
+    "ratio": "auto",
     "orn": "none",
-    "plane": "layered"
+    "plane": "flat"
    }
   },
   "highlights": {
    "variant": "photo",
    "params": {
     "flip": "no",
-    "ratio": "wide",
+    "ratio": "auto",
     "orn": "none",
     "plane": "flat"
    }
   },
   "projects": {
-   "variant": "mosaic",
+   "variant": "wall",
    "params": {
+    "ratio": "auto",
     "orn": "none",
     "align": "center",
-    "plane": "layered"
+    "plane": "flat"
    }
   },
   "stats": {
-   "variant": "inline",
+   "variant": "ticker",
    "params": {
-    "orn": "ring",
-    "align": "start"
+    "flip": "no",
+    "orn": "none"
    }
   },
   "process": {
@@ -181,7 +191,7 @@
   "reviews": null,
   "logos": null,
   "cta": {
-   "variant": "band",
+   "variant": "minimal",
    "params": {
     "orn": "line",
     "align": "center"
@@ -196,19 +206,19 @@
    }
   },
   "footer": {
-   "variant": "split",
+   "variant": "centered",
    "params": {
-    "flip": "no",
-    "orn": "grid"
+    "orn": "grid",
+    "plane": "flat"
    }
   },
   "motion": {
-   "variant": "cinematic",
+   "variant": "drift",
    "params": {
-    "reveal": "fade",
-    "pace": "brisk"
+    "reveal": "rise",
+    "pace": "even"
    }
   }
  },
- "note": "A dark, angled‑layout with premium glass cards and pill buttons highlights Soudha Group’s architectural authority while the cinematic motion and bold caps headings convey a high‑end, contemporary feel. (chosen by openai/gpt-oss-120b; brand colours #b19777, #0d6efd)"
+ "note": "A dark, premium palette with angled geometry and glass‑styled cards highlights Soudha Group’s architectural precision while the layered hero and process visuals convey depth and craftsmanship. (chosen by openai/gpt-oss-120b; brand colours #b19777, #0d6efd)"
 }

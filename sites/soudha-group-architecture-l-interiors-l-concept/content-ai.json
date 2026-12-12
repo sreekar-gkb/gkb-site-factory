@@ -1,63 +1,53 @@
 {
  "photos": {
-  "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
-  "hero": "m051",
-  "intro": "m124",
+  "source": "gemini-3.8-flash",
+  "hero": "m049",
+  "intro": "m123",
   "featured": [
-   "m052",
-   "m054",
-   "m058",
-   "m060",
+   "m121",
+   "m124",
+   "m133",
+   "m022",
+   "m026",
    "m072",
-   "m074",
-   "m078",
-   "m084"
+   "m076",
+   "m094"
   ],
-  "logos": [
-   "m122"
-  ],
+  "logos": [],
   "people": [
    "m001",
-   "m133",
-   "m129"
+   "m127",
+   "m128",
+   "m129",
+   "m130"
   ],
   "decorative": [
-   "m002",
-   "m121"
+   "m120",
+   "m132"
   ],
-  "notes": "Most photos are sharp and of high quality, but some have text overlays or are low-resolution."
+  "notes": "Features excellent high-resolution showcase imagery for both residential and commercial interior projects alongside standard project gallery photos."
  },
  "rounds": [
   {
    "round": 1,
-   "model": "@cf/openai/gpt-oss-120b",
-   "problems": [
-    "process: text pointer must be [page, block] or a string, got [[\"/interior-studio/the-soudha-method\",11],[\"/interior-studio/the-soudha-method\",12]]"
-   ],
-   "unused": null,
-   "bigUnused": 0,
+   "model": "gemini-3.8-flash",
+   "problems": [],
+   "unused": 8,
+   "bigUnused": 2,
    "dropped": []
   },
   {
    "round": 2,
-   "model": "@cf/openai/gpt-oss-120b",
+   "model": "gemini-3.8-flash",
    "problems": [],
-   "unused": 11,
-   "bigUnused": 5,
-   "dropped": []
-  },
-  {
-   "round": 3,
-   "model": "@cf/openai/gpt-oss-120b",
-   "problems": [],
-   "unused": 6,
+   "unused": 2,
    "bigUnused": 0,
    "dropped": []
   }
  ],
  "result": {
   "dropped": [],
-  "photos": "134/135",
+  "photos": "132/133",
   "sections": [
    "hero",
    "intro",
@@ -65,19 +55,25 @@
    "highlights",
    "featured",
    "stats",
-   "servicePages",
+   "aboutPage",
    "process",
-   "news"
+   "team",
+   "gallery",
+   "blog",
+   "contact"
   ],
-  "unused": 6,
+  "unused": 2,
   "pages": [
    "/ (home)",
-   "/interior-studio (service + more)",
-   "/interior-studio/portfolio (page)",
-   "/interior-studio/about-soudha (page)",
+   "/interior-studio (page)",
+   "/interior-studio/portfolio (gallery + more)",
+   "/interior-studio/about-soudha (about + more)",
    "/interior-studio/the-soudha-method (process + more)",
-   "/interior-studio/blog (news + more)"
+   "/interior-studio/blog (blog)",
+   "/interior-studio/contact (contact + more)"
   ],
-  "pageNotes": []
+  "pageNotes": [
+   "team: their site has no page for it, so it is shown on the home page"
+  ]
  }
 }

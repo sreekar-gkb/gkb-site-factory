@@ -1,16 +1,21 @@
 {
  "decorative": [
-  "m121",
-  "m002"
+  "m120",
+  "m132"
  ],
  "business": {
   "phones": [
-   "8712707222",
-   "9441626222",
-   "9441426222"
+   "+91-8712707222",
+   "+91-9441626222",
+   "+91-9441426222",
+   "040 - 45524579"
   ],
   "emails": [
    "info@soudhagroup.com"
+  ],
+  "address": [
+   "/interior-studio/contact",
+   4
   ]
  },
  "description": [
@@ -23,45 +28,52 @@
    4
   ],
   "sub": [
-   "/",
-   5
+   "/interior-studio",
+   1
   ],
-  "image": "m001",
+  "image": "m049",
   "ctas": [
-   "Call Now",
-   "Enter site →"
+   "Book Consultation",
+   "Contact Us"
   ]
  },
  "stats": {
   "items": [
    [
-    "15+",
+    "2009",
     [
      "/",
-     21
+     7
+    ]
+   ],
+   [
+    "15+",
+    [
+     "/interior-studio",
+     36
     ]
    ],
    [
     "900,000+",
     [
-     "/",
-     22
+     "/interior-studio",
+     38
     ]
    ],
    [
     "1000+",
     [
-     "/",
+     "/interior-studio",
      39
     ]
    ]
   ]
  },
  "intro": {
-  "eyebrow": "About",
+  "eyebrow": "About Soudha",
   "heading": [
-   "/",
-   4
+   "/interior-studio",
+   0
   ],
   "paragraphs": [
    [
@@ -73,19 +85,15 @@
     6
    ],
    [
-    "/",
-    26
+    "/interior-studio",
+    4
    ],
    [
-    "/",
-    35
-   ],
-   [
-    "/",
-    41
+    "/interior-studio",
+    5
    ]
   ],
-  "image": "m002",
+  "image": "m123",
   "link": "Read more"
  },
  "services": {
@@ -97,70 +105,33 @@
    {
     "title": [
      "/",
-     10
-    ],
-    "image": "m002"
-   },
-   {
-    "title": [
-     "/",
-     12
-    ],
-    "image": "m003"
-   },
-   {
-    "title": [
-     "/",
-     14
+     16
     ],
     "image": "m004"
    },
    {
     "title": [
      "/",
-     16
+     10
     ],
     "image": "m001"
+   },
+   {
+    "title": [
+     "/",
+     12
+    ],
+    "image": "m002"
+   },
+   {
+    "title": [
+     "/",
+     14
+    ],
+    "image": "m003"
    }
   ]
  },
- "servicePages": [
-  {
-   "slug": "interiors",
-   "title": [
-    "/interior-studio",
-    0
-   ],
-   "paragraphs": [
-    [
-     "/interior-studio",
-     1
-    ],
-    [
-     "/interior-studio",
-     2
-    ],
-    [
-     "/interior-studio",
-     3
-    ],
-    [
-     "/interior-studio",
-     4
-    ],
-    [
-     "/interior-studio",
-     5
-    ]
-   ],
-   "images": [
-    [
-     "/interior-studio/about-soudha",
-     4
-    ]
-   ]
-  }
- ],
  "highlights": {
   "heading": [
    "/",
@@ -200,6 +171,16 @@
    {
     "title": [
      "/",
+     25
+    ],
+    "text": [
+     "/",
+     26
+    ]
+   },
+   {
+    "title": [
+     "/",
      27
     ],
     "text": [
@@ -225,18 +206,20 @@
    0
   ],
   "images": [
-   "m005",
-   "m006",
-   "m007",
-   "m008",
-   "m009",
-   "m010"
+   "m121",
+   "m124",
+   "m133",
+   "m022",
+   "m026",
+   "m072",
+   "m076",
+   "m094"
   ]
  },
  "process": {
   "heading": [
    "/interior-studio/the-soudha-method",
-   0
+   10
   ],
   "steps": [
    [
@@ -321,44 +304,416 @@
    ]
   ]
  },
- "news": {
+ "team": {
   "heading": [
-   "/interior-studio/blog",
+   "/",
+   31
+  ],
+  "members": [
+   {
+    "name": [
+     "/",
+     32
+    ],
+    "role": [
+     "/",
+     33
+    ],
+    "paragraphs": [
+     [
+      "/",
+      34
+     ],
+     [
+      "/",
+      35
+     ],
+     [
+      "/",
+      36
+     ],
+     [
+      "/",
+      37
+     ]
+    ],
+    "image": "m001"
+   },
+   {
+    "name": [
+     "/",
+     38
+    ],
+    "role": [
+     "/",
+     39
+    ],
+    "paragraphs": [
+     [
+      "/",
+      40
+     ],
+     [
+      "/",
+      41
+     ],
+     [
+      "/",
+      42
+     ],
+     [
+      "/",
+      43
+     ]
+    ],
+    "image": "m128"
+   }
+  ]
+ },
+ "aboutPage": {
+  "heading": [
+   "/interior-studio/about-soudha",
    0
   ],
-  "items": [
+  "intro": [
    [
+    "/interior-studio/about-soudha",
+    1
+   ],
+   [
+    "/interior-studio/about-soudha",
+    2
+   ]
+  ],
+  "sections": [
+   {
+    "heading": [
+     "/interior-studio/about-soudha",
+     3
+    ],
+    "paragraphs": [
+     [
+      "/interior-studio/about-soudha",
+      6
+     ],
+     [
+      "/interior-studio/about-soudha",
+      9
+     ],
+     [
+      "/interior-studio/about-soudha",
+      12
+     ],
+     [
+      "/interior-studio/about-soudha",
+      15
+     ],
+     [
+      "/interior-studio/about-soudha",
+      18
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/interior-studio/about-soudha",
+     28
+    ],
+    "paragraphs": [
+     [
+      "/interior-studio/about-soudha",
+      29
+     ],
+     [
+      "/interior-studio/about-soudha",
+      30
+     ],
+     [
+      "/interior-studio/about-soudha",
+      31
+     ],
+     [
+      "/interior-studio/about-soudha",
+      32
+     ],
+     [
+      "/interior-studio/about-soudha",
+      40
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/interior-studio/about-soudha",
+     41
+    ],
+    "paragraphs": [
+     [
+      "/interior-studio/about-soudha",
+      42
+     ],
+     [
+      "/interior-studio/about-soudha",
+      43
+     ],
+     [
+      "/interior-studio/about-soudha",
+      44
+     ],
+     [
+      "/interior-studio/about-soudha",
+      46
+     ],
+     [
+      "/interior-studio/about-soudha",
+      47
+     ],
+     [
+      "/interior-studio/about-soudha",
+      48
+     ],
+     [
+      "/interior-studio/about-soudha",
+      49
+     ],
+     [
+      "/interior-studio/about-soudha",
+      50
+     ],
+     [
+      "/interior-studio/about-soudha",
+      51
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/interior-studio/about-soudha",
+     52
+    ],
+    "paragraphs": [
+     [
+      "/interior-studio/about-soudha",
+      55
+     ],
+     [
+      "/interior-studio/about-soudha",
+      56
+     ],
+     [
+      "/interior-studio/about-soudha",
+      57
+     ],
+     [
+      "/interior-studio/about-soudha",
+      63
+     ],
+     [
+      "/interior-studio/about-soudha",
+      64
+     ],
+     [
+      "/interior-studio/about-soudha",
+      65
+     ],
+     [
+      "/interior-studio/about-soudha",
+      68
+     ],
+     [
+      "/interior-studio/about-soudha",
+      69
+     ],
+     [
+      "/interior-studio/about-soudha",
+      70
+     ],
+     [
+      "/interior-studio/about-soudha",
+      71
+     ],
+     [
+      "/interior-studio/about-soudha",
+      72
+     ],
+     [
+      "/interior-studio/about-soudha",
+      73
+     ],
+     [
+      "/interior-studio/about-soudha",
+      74
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/interior-studio",
+     49
+    ],
+    "paragraphs": [
+     [
+      "/interior-studio",
+      50
+     ],
+     [
+      "/interior-studio",
+      51
+     ],
+     [
+      "/interior-studio",
+      52
+     ],
+     [
+      "/interior-studio",
+      53
+     ],
+     [
+      "/interior-studio",
+      54
+     ],
+     [
+      "/interior-studio",
+      55
+     ],
+     [
+      "/interior-studio",
+      56
+     ]
+    ]
+   }
+  ],
+  "images": [
+   "m121",
+   "m124"
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": [
+     "/interior-studio/portfolio",
+     0
+    ],
+    "images": [
+     [
+      "/interior-studio/portfolio",
+      21
+     ]
+    ]
+   }
+  ]
+ },
+ "blog": {
+  "posts": [
+   [
+    "m125",
     [
      "/interior-studio/blog",
      5
     ],
-    "m127"
+    [
+     "/interior-studio/blog",
+     4
+    ]
    ],
    [
+    "m126",
     [
      "/interior-studio/blog",
      8
     ],
-    "m128"
+    [
+     "/interior-studio/blog",
+     4
+    ]
    ],
    [
+    "m127",
     [
      "/interior-studio/blog",
      12
     ],
-    "m130"
+    [
+     "/interior-studio/blog",
+     4
+    ]
+   ],
+   [
+    "m128",
+    [
+     "/interior-studio/blog",
+     14
+    ],
+    [
+     "/interior-studio/blog",
+     4
+    ]
+   ],
+   [
+    "m129",
+    [
+     "/interior-studio/blog",
+     17
+    ],
+    [
+     "/interior-studio/blog",
+     4
+    ]
+   ],
+   [
+    "m130",
+    [
+     "/interior-studio/blog",
+     19
+    ],
+    [
+     "/interior-studio/blog",
+     4
+    ]
+   ],
+   [
+    "m131",
+    [
+     "/interior-studio/blog",
+     23
+    ],
+    [
+     "/interior-studio/blog",
+     4
+    ]
+   ],
+   [
+    "m132",
+    [
+     "/interior-studio/blog",
+     25
+    ],
+    [
+     "/interior-studio/blog",
+     4
+    ]
    ]
+  ]
+ },
+ "contact": {
+  "heading": [
+   "/interior-studio/contact",
+   0
+  ],
+  "intro": [
+   "/interior-studio/contact",
+   2
   ]
  },
  "labels": {
   "about": "About",
-  "services": "Services",
-  "process": "Process",
+  "services": "Capabilities",
+  "process": "The Method",
   "gallery": "Portfolio",
-  "clients": "Clients",
-  "team": "Team",
-  "news": "News",
-  "contact": "Contact"
+  "team": "Leadership",
+  "blog": "Blog",
+  "contact": "Contact Us"
  },
  "footer": {
   "about": [
@@ -366,6 +721,10 @@
    5
   ],
   "services": [
+   [
+    "/",
+    16
+   ],
    [
     "/",
     10
@@ -377,14 +736,6 @@
    [
     "/",
     14
-   ],
-   [
-    "/",
-    16
-   ],
-   [
-    "/",
-    19
    ]
   ]
  }

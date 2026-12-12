@@ -1,28 +1,28 @@
 {
- "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
- "hero": "m051",
- "intro": "m124",
+ "source": "gemini-3.8-flash",
+ "hero": "m049",
+ "intro": "m123",
  "featured": [
-  "m052",
-  "m054",
-  "m058",
-  "m060",
+  "m121",
+  "m124",
+  "m133",
+  "m022",
+  "m026",
   "m072",
-  "m074",
-  "m078",
-  "m084"
+  "m076",
+  "m094"
  ],
- "logos": [
-  "m122"
- ],
+ "logos": [],
  "people": [
   "m001",
-  "m133",
-  "m129"
+  "m127",
+  "m128",
+  "m129",
+  "m130"
  ],
  "decorative": [
-  "m002",
-  "m121"
+  "m120",
+  "m132"
  ],
- "notes": "Most photos are sharp and of high quality, but some have text overlays or are low-resolution."
+ "notes": "Features excellent high-resolution showcase imagery for both residential and commercial interior projects alongside standard project gallery photos."
 }

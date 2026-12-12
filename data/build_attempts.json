@@ -159,9 +159,9 @@
   "lastOutcome": "design review says hold: Worse than their site: about-desktop. "
  },
  "27-soudha-group--architecture-l": {
-  "failed": 1,
+  "failed": 2,
   "passed": 0,
-  "last": "2026-12-11",
+  "last": "2026-12-12",
   "lastOutcome": "verification failed"
  }
 }

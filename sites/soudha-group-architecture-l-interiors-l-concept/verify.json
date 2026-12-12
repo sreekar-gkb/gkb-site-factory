@@ -1,23 +1,23 @@
 {
  "passed": false,
- "at": "2026-12-11T07:47:28.505Z",
+ "at": "2026-12-12T02:50:57.847Z",
  "lighthouse": {
-  "perf": 95,
+  "perf": 94,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 2.6,
-  "cls": 0.023,
-  "tbt_ms": 29,
-  "weight_kb": 636,
+  "lcp_s": 2.9,
+  "cls": 0.001,
+  "tbt_ms": 2,
+  "weight_kb": 532,
   "runs": [
-   95,
-   95,
-   96
+   94,
+   94,
+   94
   ]
  },
  "results": [
   {
-   "check": "all 6 pages load",
+   "check": "all 7 pages load",
    "pass": true,
    "details": ""
   },
@@ -27,19 +27,19 @@
    "details": ""
   },
   {
-   "check": "all 134 photos appear and load",
+   "check": "all 132 photos appear and load",
    "pass": true,
    "details": "missing 0 ; broken 0 "
   },
   {
-   "check": "all 276 text blocks and contact facts present",
-   "pass": false,
-   "details": "\"+91 94416 26222\"; \"+91 94414 26222\"; \"Our Blog\""
+   "check": "all 289 text blocks and contact facts present",
+   "pass": true,
+   "details": ""
   },
   {
-   "check": "every page of their site has a page here (6 pages)",
+   "check": "every page of their site has a page here (7 pages)",
    "pass": true,
-   "details": "/, /interior-studio, /interior-studio/portfolio, /interior-studio/about-soudha, /interior-studio/the-soudha-method, /interior-studio/blog"
+   "details": "/, /interior-studio, /interior-studio/portfolio, /interior-studio/about-soudha, /interior-studio/the-soudha-method, /interior-studio/blog, /interior-studio/contact"
   },
   {
    "check": "no broken internal links",
@@ -84,12 +84,12 @@
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 1.67 s, 506 KB loaded before scrolling (158 KB JS)"
+   "details": "LCP 0.78 s, 450 KB loaded before scrolling (46 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
    "pass": true,
-   "details": "1017 chars"
+   "details": "1109 chars"
   },
   {
    "check": "every photo, frame and section has its content (phone and desktop, every page)",
@@ -99,12 +99,12 @@
   {
    "check": "photos shown well: not stretched, not cropped away, not repeated, no overlapping sections",
    "pass": false,
-   "details": "desktop /: stretched or blurry: projects: m005.webp 600px shown 1226px wide"
+   "details": "phone /: the same photo twice: m001.webp x2 (services, page) | desktop /: the same photo twice: m001.webp x2 (services, page)"
   },
   {
    "check": "contact map pins the business (phone and desktop)",
    "pass": true,
-   "details": "no contact page or address: no map expected"
+   "details": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d7612.757206581437!2d78.398978!3d17.441584!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb91f43ffea51f%3A0x6ea0aad4"
   },
   {
    "check": "phone: call bar, watermark and chat never cover each other or the footer",
@@ -112,7 +112,7 @@
    "details": ""
   },
   {
-   "check": "components work (lightbox, cards and links)",
+   "check": "components work (dropdowns, lightbox, cards and links, forms)",
    "pass": true,
    "details": ""
   },
@@ -129,7 +129,7 @@
   {
    "check": "every page on a phone: no layout shift, right-sized photos, light first load",
    "pass": true,
-   "details": "heaviest: /interior-studio/portfolio 1558 KB"
+   "details": "heaviest: /interior-studio/portfolio 835 KB"
   },
   {
    "check": "no console or network errors",
@@ -139,12 +139,12 @@
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "294 frames, 95th percentile 16.8 ms, 0 over 50 ms"
+   "details": "340 frames, 95th percentile 16.7 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":95,\"a11y\":100,\"bp\":100,\"lcp_s\":2.6,\"cls\":0.023,\"tbt_ms\":29,\"weight_kb\":636,\"runs\":[95,95,96]}"
+   "details": "{\"perf\":94,\"a11y\":100,\"bp\":100,\"lcp_s\":2.9,\"cls\":0.001,\"tbt_ms\":2,\"weight_kb\":532,\"runs\":[94,94,94]}"
   }
  ]
 }
