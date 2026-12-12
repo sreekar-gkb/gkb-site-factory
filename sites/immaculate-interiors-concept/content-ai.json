@@ -1,0 +1,74 @@
+{
+ "photos": {
+  "source": "gemini-3.8-flash",
+  "hero": "m009",
+  "intro": "m017",
+  "featured": [
+   "m002",
+   "m015",
+   "m018",
+   "m026",
+   "m027",
+   "m028",
+   "m031",
+   "m034"
+  ],
+  "logos": [],
+  "people": [
+   "m010"
+  ],
+  "decorative": [
+   "m013",
+   "m016",
+   "m019"
+  ],
+  "notes": "Features a strong selection of sharp, high-resolution modern interior renders and photos across living areas, bedrooms, and kitchens."
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "model": "gemini-3.8-flash",
+   "problems": [],
+   "unused": 9,
+   "bigUnused": 2,
+   "dropped": []
+  },
+  {
+   "round": 2,
+   "model": "gemini-3.8-flash",
+   "problems": [],
+   "unused": 7,
+   "bigUnused": 0,
+   "dropped": []
+  }
+ ],
+ "result": {
+  "dropped": [],
+  "photos": "29/34",
+  "sections": [
+   "hero",
+   "intro",
+   "services",
+   "highlights",
+   "featured",
+   "stats",
+   "testimonials",
+   "aboutPage",
+   "gallery",
+   "contact"
+  ],
+  "unused": 7,
+  "pages": [
+   "/ (home)",
+   "/about (about + more)",
+   "/project (page)",
+   "/detail (page)",
+   "/portfolio (gallery)",
+   "/appointment (page)",
+   "/contact (contact)"
+  ],
+  "pageNotes": [
+   "menu: / (\"Home\") repeats a menu entry: left out of the menu"
+  ]
+ }
+}

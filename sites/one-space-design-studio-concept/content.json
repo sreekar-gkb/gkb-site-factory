@@ -1,0 +1,221 @@
+{
+ "business": {
+  "name": "One Space Design Studio",
+  "tagline": "One Space Designing Studio is a creative design firm dedicated to transforming ideas into beautifully crafted spaces. With a strong",
+  "description": "One Space Designing Studio is a creative design firm dedicated to transforming ideas into beautifully crafted spaces. With a strong focus on functionality, aesthetics, and emotional connection, the studio delivers thoughtful interior and architectural solutions tailored to each client’s vision. From concept development to final execution, every project is handled with precision and care. The team believes in smart space planning, quality materials, and innovative design approaches to ensure long-lasting value. By blending creativity with practicality, One Space Designing Studio creates spaces that are visually striking, comfortable, and perfectly aligned with modern lifestyles.",
+  "website": "https://onespaceinteriorsstudio.com/",
+  "phones": [
+   "+91 91000 66005"
+  ],
+  "emails": [
+   "onespaceinteriors5@gmail.com"
+  ],
+  "whatsapp": "919100886999",
+  "address": "",
+  "hours": "",
+  "socials": {
+   "facebook": "https://www.facebook.com/profile.php?id=61584706903635",
+   "x": "https://x.com/one_space68862",
+   "youtube": "https://www.youtube.com/@onespaceinteriors5",
+   "instagram": "https://www.instagram.com/one_space_interiors/"
+  },
+  "map": "",
+  "city": "Hyderabad"
+ },
+ "logo": "/media/logo.webp",
+ "hero": {
+  "heading": "One Space Designing Studio –Crafting Emotions Through Every Space",
+  "sub": "One Space Designing Studio is a creative design firm dedicated to transforming ideas into beautifully crafted spaces. With a strong focus on functionality, aesthetics, and emotional connection, the studio delivers thoughtful interior and architectural solutions tailored to each client’s vision. From concept development to final execution, every project is handled with precision and care. The team believes in smart space planning, quality materials, and innovative design approaches to ensure long-lasting value. By blending creativity with practicality, One Space Designing Studio creates spaces that are visually striking, comfortable, and perfectly aligned with modern lifestyles.",
+  "image": "m003",
+  "ctas": [
+   "Call Now",
+   "Get Started"
+  ]
+ },
+ "intro": {
+  "eyebrow": "About Us",
+  "heading": "One Space Designing Studio",
+  "paragraphs": [
+   "One Space Interior is an interior design company specializing in creating stylish, functional, and personalized spaces. We combine creativity, quality, and thoughtful design to transform homes and commercial spaces into inspiring environments. From concept to completion, we bring your vision to life with precision and care.",
+   "Our approach is built around understanding how people live and work. at one space interiors Every project is thoughtfully designed to balance aesthetics, comfort, durability, and budget, ensuring spaces that are both beautiful and functional."
+  ],
+  "image": "m002",
+  "link": ""
+ },
+ "services": {
+  "heading": "What We Do",
+  "items": [
+   {
+    "title": "Interior Design & Architecture",
+    "text": ""
+   },
+   {
+    "title": "Custom Furniture & Furnishings",
+    "text": ""
+   },
+   {
+    "title": "Turnkey Interior Solutions",
+    "text": ""
+   },
+   {
+    "title": "Residential & Commercial Projects",
+    "text": ""
+   }
+  ]
+ },
+ "featured": {
+  "heading": "What We Do",
+  "images": [
+   "m001",
+   "m012",
+   "m006",
+   "m008",
+   "m011",
+   "m004"
+  ]
+ },
+ "stats": {
+  "items": [
+   {
+    "value": "2018",
+    "label": "SINCE"
+   },
+   {
+    "value": "25 Years",
+    "label": "Warranty"
+   },
+   {
+    "value": "60 Days",
+    "label": "COMPLETION"
+   },
+   {
+    "value": "300+",
+    "label": "PROJECTS"
+   }
+  ]
+ },
+ "blog": {
+  "intro": [],
+  "posts": [
+   {
+    "image": "m013",
+    "title": "Best Interior design",
+    "text": "Hyderabad has emerged as a hub for contemporary living, luxury residences, and modern commercial spaces."
+   },
+   {
+    "image": "m014",
+    "title": "Best living room interior",
+    "text": "The living room is the heart of any home—a space where comfort meets style and daily life blends with memorable moments."
+   },
+   {
+    "image": "m015",
+    "title": "Top 5 Kitchen Designs",
+    "text": "The kitchen is no longer just a space for cooking—it has evolved into the heart of the home where functionality meets aesthetics."
+   }
+  ]
+ },
+ "labels": {},
+ "footer": {
+  "about": "One Space Interior is an interior design company specializing in creating stylish, functional, and personalized spaces. We combine creativity, quality, and thoughtful design to transform homes and commercial spaces into inspiring environments. From concept to completion, we bring your vision to life with precision and care.",
+  "services": [
+   "Interior Design & Architecture",
+   "Custom Furniture & Furnishings",
+   "Turnkey Interior Solutions",
+   "Residential & Commercial Projects"
+  ]
+ },
+ "images": [
+  {
+   "id": "m001",
+   "src": "/media/m001.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Interior by One Space Design Studio, photo 1"
+  },
+  {
+   "id": "m002",
+   "src": "/media/m002.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Interior by One Space Design Studio, photo 2"
+  },
+  {
+   "id": "m003",
+   "src": "/media/m003.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Interior by One Space Design Studio, photo 3"
+  },
+  {
+   "id": "m004",
+   "src": "/media/m004.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Interior by One Space Design Studio, photo 4"
+  },
+  {
+   "id": "m006",
+   "src": "/media/m006.webp",
+   "w": 736,
+   "h": 744,
+   "alt": "Interior by One Space Design Studio, photo 5"
+  },
+  {
+   "id": "m008",
+   "src": "/media/m008.webp",
+   "w": 736,
+   "h": 1104,
+   "alt": "Interior by One Space Design Studio, photo 6"
+  },
+  {
+   "id": "m011",
+   "src": "/media/m011.webp",
+   "w": 736,
+   "h": 1104,
+   "alt": "Interior by One Space Design Studio, photo 7"
+  },
+  {
+   "id": "m012",
+   "src": "/media/m012.webp",
+   "w": 736,
+   "h": 920,
+   "alt": "Interior by One Space Design Studio, photo 8"
+  },
+  {
+   "id": "m013",
+   "src": "/media/m013.webp",
+   "w": 1024,
+   "h": 1024,
+   "alt": "Interior by One Space Design Studio, photo 9"
+  },
+  {
+   "id": "m014",
+   "src": "/media/m014.webp",
+   "w": 1024,
+   "h": 1024,
+   "alt": "Interior by One Space Design Studio, photo 10"
+  },
+  {
+   "id": "m015",
+   "src": "/media/m015.webp",
+   "w": 1024,
+   "h": 576,
+   "alt": "Interior by One Space Design Studio, photo 11"
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "from": "/",
+   "label": "Home",
+   "kind": "home"
+  }
+ ],
+ "menu": [
+  {
+   "label": "Home",
+   "path": "/",
+   "children": []
+  }
+ ]
+}

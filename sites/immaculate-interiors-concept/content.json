@@ -1,0 +1,714 @@
+{
+ "business": {
+  "name": "Immaculate Interiors",
+  "tagline": "",
+  "description": "Immaculate Interiors Designs delivers premium interior design, custom furniture, and modular kitchen solutions. Our experienced team focuses on innovation, elegance, and functionality to elevate residential and commercial spaces.",
+  "website": "https://immaculateinteriors.in/",
+  "phones": [
+   "+91 79813 09825"
+  ],
+  "emails": [
+   "immaculateinteriors7@gmail.com"
+  ],
+  "whatsapp": "917981309825",
+  "address": "Lalitha Nagar, Road No. 3, Nagole, Hyderabad, Telangana 500068",
+  "hours": "",
+  "socials": {
+   "instagram": "https://www.instagram.com/yasimshaiek/"
+  },
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.4109912347526!2d78.5670144747493!3d17.43859010212383!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb99158f4081c3%3A0x6ff7e2256f1197d3!2sNagole%2C%20Hyderabad%2C%20Telangana%20500068!5e0!3m2!1sen!2sin!4v1715078123456",
+  "city": "Hyderabad"
+ },
+ "logo": "/media/logo.webp",
+ "hero": {
+  "heading": "Build Your Dream Interior With Us",
+  "sub": "10+ Years of Interior Design Excellence We design modern, comfortable, and personalized spaces for homes and offices—made to match your lifestyle and taste",
+  "image": "m009",
+  "ctas": [
+   "Call Now",
+   "Explore Our Services"
+  ]
+ },
+ "intro": {
+  "eyebrow": "About Us",
+  "heading": "Transforming Spaces with Immaculate Interior Expertise",
+  "paragraphs": [
+   "Immaculate Interiors Designs delivers premium interior design, custom furniture, and modular kitchen solutions. Our experienced team focuses on innovation, elegance, and functionality to elevate residential and commercial spaces.",
+   "At Immaculate Interiors Designs, we turn imagination into reality with stunning interiors, handcrafted furniture, and fully functional modular kitchens. We blend elegance, comfort, and utility to give your spaces a perfect makeover that reflects your personality."
+  ],
+  "image": "m017",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": "Introduce Our Professional Services Area",
+  "items": [
+   {
+    "title": "Interior Design",
+    "text": "Transform your space with elegant and personalized interior designs that blend comfort with aesthetics to reflect your unique style.",
+    "image": "m005"
+   },
+   {
+    "title": "Furniture Making",
+    "text": "Expertly crafted furniture solutions that combine functionality and style, tailored to suit modern living and workspace needs.",
+    "image": "m014"
+   },
+   {
+    "title": "Modular Kitchen",
+    "text": "Modern and sleek modular kitchen designs built with precision to ensure maximum utility, style, and comfort for your cooking space.",
+    "image": "m004"
+   }
+  ]
+ },
+ "highlights": {
+  "heading": "Our Benefits",
+  "items": [
+   {
+    "title": "Custom Interior Design",
+    "text": "Tailored designs crafted to suit your lifestyle and vision."
+   },
+   {
+    "title": "Furniture Craftsmanship",
+    "text": "Handmade, durable furniture that adds beauty and comfort."
+   },
+   {
+    "title": "Modern Modular Kitchens",
+    "text": "Space-saving, elegant, and fully equipped kitchens you'll love."
+   }
+  ]
+ },
+ "featured": {
+  "heading": "Our Featured Works",
+  "images": [
+   "m002",
+   "m015",
+   "m018",
+   "m026",
+   "m027",
+   "m028",
+   "m031",
+   "m034"
+  ]
+ },
+ "stats": {
+  "items": [
+   {
+    "value": "10+",
+    "label": "Years of Experience"
+   },
+   {
+    "value": "100%",
+    "label": "Client Satisfaction"
+   }
+  ]
+ },
+ "testimonials": {
+  "heading": "What Our Clients Say",
+  "intro": "",
+  "items": [
+   {
+    "quote": "Immaculate Interiors completely transformed our living space. The team understood our vision and delivered beyond expectations. The pooja room design was especially thoughtful and calming. Highly recommended!",
+    "name": "Supriya",
+    "role": "Software Professional, Hyderabad"
+   },
+   {
+    "quote": "Professional, creative, and detail-oriented. Our modular kitchen and living area now look absolutely stunning. Quality work and timely delivery – couldn’t have asked for more.",
+    "name": "Meghana Rao",
+    "role": "Entrepreneur, Secunderabad"
+   },
+   {
+    "quote": "They designed our entire 3BHK apartment interiors—from wardrobes to the kids' room. The workmanship is top-class, and the finishes are flawless. Everyone who visits our home loves the design!",
+    "name": "Anita & Suresh",
+    "role": "Bank Manager & Teacher, Gachibowli"
+   },
+   {
+    "quote": "From consultation to execution, the process was smooth. Their team gave us practical suggestions and made excellent use of available space. We are thrilled with our new interiors!",
+    "name": "Imran Sheikh",
+    "role": "Startup Founder, Banjara Hills"
+   }
+  ]
+ },
+ "aboutPage": {
+  "heading": "About Immaculate Interiors Designs",
+  "intro": [
+   "Immaculate Interiors Designs offers exceptional furniture making and interior design services, crafting spaces that reflect beauty, functionality, and comfort in every detail.",
+   "Immaculate Interiors specializes in crafting unique interior designs and custom-made furniture that brings both elegance and functionality to your space."
+  ],
+  "sections": [
+   {
+    "heading": "Exclusive Furniture Designs",
+    "paragraphs": [
+     "We bring your vision to life with customized furniture pieces that enhance the beauty of your space."
+    ]
+   },
+   {
+    "heading": "Professional Interior Designers",
+    "paragraphs": [
+     "Our skilled team offers tailored interior design solutions, ensuring that every detail fits your lifestyle."
+    ]
+   },
+   {
+    "heading": "Our Benefits",
+    "paragraphs": [
+     "Choosing us means choosing timeless beauty, detail-driven execution, and a team that cares deeply about your satisfaction. We believe every corner of your home or office deserves thoughtful design and unmatched quality."
+    ]
+   },
+   {
+    "heading": "Crafting Beautiful Furniture Just for You",
+    "paragraphs": [
+     "We blend craftsmanship and creativity to design furniture that suits your lifestyle and enhances your space. From stylish storage to cozy comfort—we create it all, just the way you like."
+    ]
+   }
+  ],
+  "images": [
+   "m017",
+   "m018"
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": "Our Design Portfolio",
+    "images": [
+     "m021",
+     "m023",
+     "m009",
+     "m005",
+     "m024",
+     "m025",
+     "m026",
+     "m006",
+     "m027",
+     "m018",
+     "m028",
+     "m029",
+     "m011",
+     "m007",
+     "m030",
+     "m031",
+     "m032",
+     "m033",
+     "m008"
+    ]
+   }
+  ]
+ },
+ "contact": {
+  "heading": "Get In Touch",
+  "intro": ""
+ },
+ "labels": {
+  "about": "About Us",
+  "services": "Our Services",
+  "gallery": "Our Projects",
+  "contact": "Contact Us"
+ },
+ "footer": {
+  "about": "Transforming spaces with precision and elegance",
+  "services": [
+   "Interior Design",
+   "Furniture Making",
+   "Modular Kitchen"
+  ]
+ },
+ "images": [
+  {
+   "id": "m002",
+   "src": "/media/m002.webp",
+   "w": 1440,
+   "h": 1010,
+   "alt": "Interior by Immaculate Interiors, photo 1"
+  },
+  {
+   "id": "m004",
+   "src": "/media/m004.webp",
+   "w": 940,
+   "h": 564,
+   "alt": "Interior by Immaculate Interiors, photo 2"
+  },
+  {
+   "id": "m005",
+   "src": "/media/m005.webp",
+   "w": 975,
+   "h": 550,
+   "alt": "Our Design Portfolio by Immaculate Interiors, photo 4"
+  },
+  {
+   "id": "m006",
+   "src": "/media/m006.webp",
+   "w": 940,
+   "h": 564,
+   "alt": "Our Design Portfolio by Immaculate Interiors, photo 8"
+  },
+  {
+   "id": "m007",
+   "src": "/media/m007.webp",
+   "w": 800,
+   "h": 500,
+   "alt": "Our Design Portfolio by Immaculate Interiors, photo 14"
+  },
+  {
+   "id": "m008",
+   "src": "/media/m008.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Our Design Portfolio by Immaculate Interiors, photo 19"
+  },
+  {
+   "id": "m009",
+   "src": "/media/m009.webp",
+   "w": 1920,
+   "h": 1234,
+   "alt": "Our Design Portfolio by Immaculate Interiors, photo 3"
+  },
+  {
+   "id": "m010",
+   "src": "/media/m010.webp",
+   "w": 1200,
+   "h": 800,
+   "alt": "Introduce Our Professional Services Area by Immaculate Interiors, photo 6"
+  },
+  {
+   "id": "m011",
+   "src": "/media/m011.webp",
+   "w": 940,
+   "h": 564,
+   "alt": "Our Design Portfolio by Immaculate Interiors, photo 13"
+  },
+  {
+   "id": "m012",
+   "src": "/media/m012.webp",
+   "w": 720,
+   "h": 480,
+   "alt": "Introduce Our Professional Services Area by Immaculate Interiors, photo 8"
+  },
+  {
+   "id": "m014",
+   "src": "/media/m014.webp",
+   "w": 1280,
+   "h": 853,
+   "alt": "Study by Immaculate Interiors, photo 1"
+  },
+  {
+   "id": "m015",
+   "src": "/media/m015.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Interior by Immaculate Interiors, photo 12"
+  },
+  {
+   "id": "m017",
+   "src": "/media/m017.webp",
+   "w": 1920,
+   "h": 1920,
+   "alt": "Interior by Immaculate Interiors, photo 13"
+  },
+  {
+   "id": "m018",
+   "src": "/media/m018.webp",
+   "w": 1920,
+   "h": 1165,
+   "alt": "Our Design Portfolio by Immaculate Interiors, photo 10"
+  },
+  {
+   "id": "m020",
+   "src": "/media/m020.webp",
+   "w": 1920,
+   "h": 1920,
+   "alt": "Project Result by Immaculate Interiors, photo 1"
+  },
+  {
+   "id": "m021",
+   "src": "/media/m021.webp",
+   "w": 1024,
+   "h": 703,
+   "alt": "Our Design Portfolio by Immaculate Interiors, photo 1"
+  },
+  {
+   "id": "m022",
+   "src": "/media/m022.webp",
+   "w": 800,
+   "h": 500,
+   "alt": "Bedroom by Immaculate Interiors, photo 1"
+  },
+  {
+   "id": "m023",
+   "src": "/media/m023.webp",
+   "w": 1280,
+   "h": 720,
+   "alt": "Our Design Portfolio by Immaculate Interiors, photo 2"
+  },
+  {
+   "id": "m024",
+   "src": "/media/m024.webp",
+   "w": 508,
+   "h": 508,
+   "alt": "Our Design Portfolio by Immaculate Interiors, photo 5"
+  },
+  {
+   "id": "m025",
+   "src": "/media/m025.webp",
+   "w": 736,
+   "h": 1104,
+   "alt": "Our Design Portfolio by Immaculate Interiors, photo 6"
+  },
+  {
+   "id": "m026",
+   "src": "/media/m026.webp",
+   "w": 1440,
+   "h": 1800,
+   "alt": "Our Design Portfolio by Immaculate Interiors, photo 7"
+  },
+  {
+   "id": "m027",
+   "src": "/media/m027.webp",
+   "w": 1200,
+   "h": 675,
+   "alt": "Our Design Portfolio by Immaculate Interiors, photo 9"
+  },
+  {
+   "id": "m028",
+   "src": "/media/m028.webp",
+   "w": 1920,
+   "h": 1280,
+   "alt": "Our Design Portfolio by Immaculate Interiors, photo 11"
+  },
+  {
+   "id": "m029",
+   "src": "/media/m029.webp",
+   "w": 225,
+   "h": 225,
+   "alt": "Our Design Portfolio by Immaculate Interiors, photo 12"
+  },
+  {
+   "id": "m030",
+   "src": "/media/m030.webp",
+   "w": 736,
+   "h": 736,
+   "alt": "Our Design Portfolio by Immaculate Interiors, photo 15"
+  },
+  {
+   "id": "m031",
+   "src": "/media/m031.webp",
+   "w": 1920,
+   "h": 1590,
+   "alt": "Our Design Portfolio by Immaculate Interiors, photo 16"
+  },
+  {
+   "id": "m032",
+   "src": "/media/m032.webp",
+   "w": 750,
+   "h": 550,
+   "alt": "Our Design Portfolio by Immaculate Interiors, photo 17"
+  },
+  {
+   "id": "m033",
+   "src": "/media/m033.webp",
+   "w": 720,
+   "h": 960,
+   "alt": "Our Design Portfolio by Immaculate Interiors, photo 18"
+  },
+  {
+   "id": "m034",
+   "src": "/media/m034.webp",
+   "w": 1920,
+   "h": 960,
+   "alt": "immaculateinteriors7@gmail.com by Immaculate Interiors, photo 1"
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "from": "/",
+   "label": "Home",
+   "kind": "home"
+  },
+  {
+   "path": "/about",
+   "from": "/about",
+   "label": "About",
+   "kind": "about",
+   "more": "about-more"
+  },
+  {
+   "path": "/project",
+   "from": "/project",
+   "label": "Interior Design",
+   "kind": "page",
+   "ref": "project"
+  },
+  {
+   "path": "/detail",
+   "from": "/detail",
+   "label": "Furniture Making",
+   "kind": "page",
+   "ref": "detail"
+  },
+  {
+   "path": "/portfolio",
+   "from": "/portfolio",
+   "label": "Projects",
+   "kind": "gallery"
+  },
+  {
+   "path": "/appointment",
+   "from": "/appointment",
+   "label": "Appointment",
+   "kind": "page",
+   "ref": "appointment"
+  },
+  {
+   "path": "/contact",
+   "from": "/contact",
+   "label": "Contact",
+   "kind": "contact"
+  }
+ ],
+ "menu": [
+  {
+   "label": "Home",
+   "path": "/",
+   "children": []
+  },
+  {
+   "label": "About",
+   "path": "/about",
+   "children": []
+  },
+  {
+   "label": "Our Services",
+   "path": null,
+   "children": [
+    {
+     "label": "Interior Design",
+     "path": "/project"
+    },
+    {
+     "label": "Furniture Making",
+     "path": "/detail"
+    }
+   ]
+  },
+  {
+   "label": "Projects",
+   "path": "/portfolio",
+   "children": []
+  },
+  {
+   "label": "Appointment",
+   "path": "/appointment",
+   "children": []
+  },
+  {
+   "label": "Contact",
+   "path": "/contact",
+   "children": []
+  }
+ ],
+ "extraPages": [
+  {
+   "id": "about-more",
+   "title": "About",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Providing the best furniture making & interior design services in Hyderabad",
+     "paragraphs": [
+      "We have more than years of experience"
+     ],
+     "list": [
+      "Custom furniture design",
+      "Expert craftsmanship",
+      "Unique interior solutions",
+      "Tailored to your needs"
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "project",
+   "title": "Interior Design",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "What We're Offering",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Introduce Our Professional Services Area",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m005",
+      "m006",
+      "m007",
+      "m008",
+      "m009",
+      "m010",
+      "m011",
+      "m012"
+     ]
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "detail",
+   "title": "Furniture Making",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "About the Project",
+     "paragraphs": [
+      "This is a custom furniture project proudly completed by Immaculate Interiors in Hyderabad. We transformed a modern home with beautifully designed and space-saving furniture — all built with high-quality materials at a budget-friendly price."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "5+ Years Experience",
+     "paragraphs": [
+      "Trusted by hundreds of happy customers across Hyderabad."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Affordable Pricing",
+     "paragraphs": [
+      "Get premium furniture that fits your style — without burning your pocket."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Branded Quality",
+     "paragraphs": [
+      "Only top-rated plywood, laminates, and accessories used."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "After-Sales Support",
+     "paragraphs": [
+      "We’re here even after installation – for peace of mind and quick help."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Custom Sofa Making",
+     "paragraphs": [
+      "High-quality, comfortable, and stylish sofas — made just for you!"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Project Result",
+     "paragraphs": [
+      "The result was a beautifully furnished home with smart, long-lasting furniture that added functionality and style. The client appreciated our quality craftsmanship, smooth finish, and space-saving designs. Every item was delivered and installed on time with complete attention to detail."
+     ],
+     "list": [],
+     "images": [
+      "m020"
+     ]
+    },
+    {
+     "heading": "Living Room",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m021"
+     ]
+    },
+    {
+     "heading": "Bedroom",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m022"
+     ]
+    },
+    {
+     "heading": "Study",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m014"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Why Choose Us?",
+     "a": [
+      "Our team believes in delivering strong, stylish, and affordable furniture solutions. We use only the best materials like BWP plywood, premium branded laminates, and hardware that guarantees both long-lasting use and modern appeal — all while keeping your budget in mind.",
+      "Custom Wardrobes",
+      "Hydraulic Storage Beds",
+      "Modular Crockery Units",
+      "Study & Work Tables",
+      "Water & Termite Resistant",
+      "Matte & Glossy Laminates",
+      "Soft-Close Hinges & Channels",
+      "Accurate On-Site Measurement"
+     ]
+    },
+    {
+     "q": "Why Choose Our Sofas?",
+     "a": [
+      "Customized Design: Sofas designed to match your space, style & comfort.",
+      "Skilled Craftsmanship: Made by expert artisans using precision techniques.",
+      "Premium Quality: We use high-density foam, sturdy wood, and top fabrics.",
+      "Affordable Pricing: Best quality at low and competitive prices in Hyderabad.",
+      "Fast Delivery: Delivered and installed on time by our professional team.",
+      "Book Free Consultation"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "appointment",
+   "title": "Appointment",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Book Appointment",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Start Your Dream Furniture Project Today",
+     "paragraphs": [
+      "Whether you're looking to renovate your home, design custom sofas, wardrobes, or a full modular kitchen — we're here to bring your vision to life at the best price in Hyderabad!",
+      "Call Us"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "+91 79813 09825",
+     "paragraphs": [
+      "Email Us"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "immaculateinteriors7@gmail.com",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m034"
+     ]
+    }
+   ],
+   "faq": []
+  }
+ ]
+}

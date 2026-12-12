@@ -1,0 +1,25 @@
+{
+ "source": "gemini-3.8-flash",
+ "hero": "m009",
+ "intro": "m017",
+ "featured": [
+  "m002",
+  "m015",
+  "m018",
+  "m026",
+  "m027",
+  "m028",
+  "m031",
+  "m034"
+ ],
+ "logos": [],
+ "people": [
+  "m010"
+ ],
+ "decorative": [
+  "m013",
+  "m016",
+  "m019"
+ ],
+ "notes": "Features a strong selection of sharp, high-resolution modern interior renders and photos across living areas, bedrooms, and kitchens."
+}

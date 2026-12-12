@@ -1,0 +1,23 @@
+{
+ "source": "gemini-3.8-flash",
+ "hero": "m003",
+ "intro": "m002",
+ "featured": [
+  "m001",
+  "m004",
+  "m006",
+  "m008",
+  "m011",
+  "m012",
+  "m013",
+  "m014"
+ ],
+ "logos": [
+  "m016"
+ ],
+ "people": [],
+ "decorative": [
+  "m016"
+ ],
+ "notes": "Crisp, high-resolution interior renders and photos showcasing varied contemporary residential and commercial spaces."
+}

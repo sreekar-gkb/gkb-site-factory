@@ -1,0 +1,570 @@
+{
+ "brandTheme": {
+  "fonts": "Arimo (for their Arial) + Open Sans (for their Segoe UI) (theirs: {\"heading\":\"Arial, sans-serif\",\"body\":\"-apple-system, BlinkMacSystemFont, \\\"Segoe UI\\\", Roboto, \\\"Helvetica Neue\\\", Arial, \\\"Noto Sans\\\", sans-serif, \\\"Apple Color Emoji\\\", \\\"Segoe UI Emoji\\\", \\\"Segoe UI Symbol\\\", \\\"Noto Color Emoji\\\"\"})",
+  "mode": "light",
+  "ground": "(model)",
+  "measured": {
+   "mode": "light",
+   "light": 0.79,
+   "main": "#ffffff",
+   "dark": ""
+  }
+ },
+ "brandColours": [
+  "#907848",
+  "#08f0f0",
+  "#a86060",
+  "#cc3366",
+  "#126c6b",
+  "#c8d5dc"
+ ],
+ "round1": {
+  "choice": {
+   "accent": "#5a5a30",
+   "ground": "olive",
+   "fontPair": "own-arimo-open-sans",
+   "motion": "drift",
+   "radius": "soft",
+   "mode": "light",
+   "rhythm": "ground-first",
+   "shape": "pill",
+   "cards": "glass",
+   "buttons": "pill",
+   "heads": "caps",
+   "eyebrow": "dot",
+   "texture": "none",
+   "recipe": {
+    "hero": "columns",
+    "about": "badge",
+    "services": "stack",
+    "highlights": "cards",
+    "projects": "wall",
+    "stats": "ticker",
+    "process": "cards",
+    "reviews": "spotlight",
+    "logos": "cards",
+    "cta": "minimal",
+    "pageHero": "framed",
+    "footer": "panel"
+   },
+   "params": {
+    "hero": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    },
+    "about": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "line"
+    },
+    "services": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    },
+    "highlights": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    },
+    "projects": {
+     "ratio": "auto",
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    },
+    "stats": {
+     "flip": "no",
+     "orn": "none"
+    },
+    "process": {
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    },
+    "reviews": {
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    },
+    "logos": {
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    },
+    "cta": {
+     "orn": "line",
+     "align": "center"
+    },
+    "pageHero": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "flat"
+    },
+    "footer": {
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    },
+    "motion": {
+     "reveal": "rise",
+     "pace": "even"
+    }
+   },
+   "why": "The premium, soft‑pill aesthetic with olive ground and glass cards highlights One Space’s refined, functional design ethos while staying distinct from peer studios.",
+   "model": "openai/gpt-oss-120b"
+  },
+  "problems": []
+ },
+ "layouts": {
+  "hero": {
+   "variant": "columns",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "about": {
+   "variant": "badge",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "line"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "services": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "highlights": {
+   "variant": "cards",
+   "shown": false
+  },
+  "projects": {
+   "variant": "wall",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "stats": {
+   "variant": "ticker",
+   "params": {
+    "flip": "no",
+    "orn": "none"
+   },
+   "why": "model"
+  },
+  "process": {
+   "variant": "cards",
+   "shown": false
+  },
+  "reviews": {
+   "variant": "spotlight",
+   "shown": false
+  },
+  "logos": {
+   "variant": "cards",
+   "shown": false
+  },
+  "cta": {
+   "variant": "minimal",
+   "params": {
+    "orn": "line",
+    "align": "center"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "pageHero": {
+   "variant": "framed",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "footer": {
+   "variant": "panel",
+   "params": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "motion": {
+   "variant": "drift",
+   "params": {
+    "reveal": "rise",
+    "pace": "even"
+   },
+   "why": "model"
+  }
+ },
+ "capacity": {
+  "hero": {
+   "variants": 9,
+   "unusedVariants": 0,
+   "layouts": 324,
+   "usedLayouts": 13,
+   "unusedLayouts": 311
+  },
+  "about": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 312,
+   "usedLayouts": 11,
+   "unusedLayouts": 301
+  },
+  "services": {
+   "variants": 8,
+   "unusedVariants": 0,
+   "layouts": 352,
+   "usedLayouts": 13,
+   "unusedLayouts": 339
+  },
+  "highlights": {
+   "variants": 7,
+   "unusedVariants": 2,
+   "layouts": 156,
+   "usedLayouts": 6,
+   "unusedLayouts": 150
+  },
+  "projects": {
+   "variants": 8,
+   "unusedVariants": 2,
+   "layouts": 352,
+   "usedLayouts": 7,
+   "unusedLayouts": 345
+  },
+  "stats": {
+   "variants": 6,
+   "unusedVariants": 1,
+   "layouts": 114,
+   "usedLayouts": 9,
+   "unusedLayouts": 105
+  },
+  "process": {
+   "variants": 6,
+   "unusedVariants": 3,
+   "layouts": 88,
+   "usedLayouts": 3,
+   "unusedLayouts": 85
+  },
+  "reviews": {
+   "variants": 6,
+   "unusedVariants": 2,
+   "layouts": 128,
+   "usedLayouts": 4,
+   "unusedLayouts": 124
+  },
+  "logos": {
+   "variants": 6,
+   "unusedVariants": 4,
+   "layouts": 64,
+   "usedLayouts": 2,
+   "unusedLayouts": 62
+  },
+  "cta": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 88,
+   "usedLayouts": 13,
+   "unusedLayouts": 75
+  },
+  "pageHero": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 154,
+   "usedLayouts": 12,
+   "unusedLayouts": 142
+  },
+  "footer": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 56,
+   "usedLayouts": 12,
+   "unusedLayouts": 44
+  },
+  "motion": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 48,
+   "usedLayouts": 13,
+   "unusedLayouts": 35
+  }
+ },
+ "spec": {
+  "palette": {
+   "bg": "#151710",
+   "surface": "#1f2117",
+   "raised": "#2a2d1f",
+   "ink": "#eff2e9",
+   "muted": "#acafa1",
+   "accent": "#5a5a30",
+   "accentInk": "#ffffff",
+   "accentText": "#999952",
+   "paper": "#f7f7f0",
+   "paperInk": "#1c1e15",
+   "paperMuted": "#64685b",
+   "paperAccent": "#5a5a30"
+  },
+  "fonts": {
+   "display": "Arimo",
+   "body": "Open Sans",
+   "css": "https://fonts.googleapis.com/css2?family=Arimo:wght@600&family=Open+Sans:wght@400;600&display=swap",
+   "weight": 600
+  },
+  "motion": "drift",
+  "radius": "soft",
+  "home": "practice",
+  "pageImages": {
+   "about": "m001",
+   "products": "m004",
+   "services": "m006",
+   "process": "m008",
+   "careers": "m011",
+   "gallery": "m012",
+   "clients": "m013",
+   "team": "m014",
+   "news": "m002",
+   "blog": "m015",
+   "contact": "m001"
+  },
+  "fontPair": "own-arimo-open-sans",
+  "ground": "olive",
+  "brandAccent": "#5a5a30",
+  "mode": "light",
+  "rhythm": "ground-first",
+  "shape": "pill",
+  "cards": "glass",
+  "buttons": "pill",
+  "heads": "caps",
+  "eyebrow": "dot",
+  "texture": "none",
+  "recipe": {
+   "hero": "columns",
+   "about": "badge",
+   "services": "stack",
+   "highlights": "cards",
+   "projects": "wall",
+   "stats": "ticker",
+   "process": "cards",
+   "reviews": "spotlight",
+   "logos": "cards",
+   "cta": "minimal",
+   "pageHero": "framed",
+   "footer": "panel"
+  },
+  "params": {
+   "hero": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "about": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "line"
+   },
+   "services": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "highlights": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "projects": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "stats": {
+    "flip": "no",
+    "orn": "none"
+   },
+   "process": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "reviews": {
+    "orn": "none",
+    "align": "center"
+   },
+   "logos": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "cta": {
+    "orn": "line",
+    "align": "center"
+   },
+   "pageHero": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "footer": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "motion": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "columns",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "about": {
+    "variant": "badge",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "line"
+    }
+   },
+   "services": {
+    "variant": "stack",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "highlights": null,
+   "projects": {
+    "variant": "wall",
+    "params": {
+     "ratio": "auto",
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    }
+   },
+   "stats": {
+    "variant": "ticker",
+    "params": {
+     "flip": "no",
+     "orn": "none"
+    }
+   },
+   "process": null,
+   "reviews": null,
+   "logos": null,
+   "cta": {
+    "variant": "minimal",
+    "params": {
+     "orn": "line",
+     "align": "center"
+    }
+   },
+   "pageHero": {
+    "variant": "framed",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "footer": {
+    "variant": "panel",
+    "params": {
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    }
+   },
+   "motion": {
+    "variant": "drift",
+    "params": {
+     "reveal": "rise",
+     "pace": "even"
+    }
+   }
+  },
+  "note": "The premium, soft‑pill aesthetic with olive ground and glass cards highlights One Space’s refined, functional design ethos while staying distinct from peer studios. (chosen by openai/gpt-oss-120b; brand colours #907848, #08f0f0, #a86060, #cc3366, #126c6b, #c8d5dc)"
+ },
+ "contrast": [
+  {
+   "pair": "ink on bg",
+   "ratio": 15.96
+  },
+  {
+   "pair": "muted on bg",
+   "ratio": 8.09
+  },
+  {
+   "pair": "muted on surface",
+   "ratio": 7.3
+  },
+  {
+   "pair": "accentText on bg",
+   "ratio": 6.05
+  },
+  {
+   "pair": "accentText on surface",
+   "ratio": 5.46
+  },
+  {
+   "pair": "accentInk on accent",
+   "ratio": 7.14
+  },
+  {
+   "pair": "paperInk on paper",
+   "ratio": 15.67
+  },
+  {
+   "pair": "paperMuted on paper",
+   "ratio": 5.31
+  },
+  {
+   "pair": "paperAccent on paper",
+   "ratio": 6.64
+  },
+  {
+   "pair": "paperMuted on paperSurface",
+   "ratio": 4.64
+  },
+  {
+   "pair": "paperAccent on paperSurface",
+   "ratio": 5.8
+  }
+ ]
+}

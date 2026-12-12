@@ -1,0 +1,350 @@
+{
+ "decorative": [
+  "m013",
+  "m016",
+  "m019"
+ ],
+ "business": {
+  "phones": [
+   "+917981309825"
+  ],
+  "emails": [
+   "immaculateinteriors7@gmail.com"
+  ],
+  "address": [
+   "/contact",
+   4
+  ]
+ },
+ "description": [
+  "/",
+  18
+ ],
+ "hero": {
+  "heading": [
+   "/",
+   2
+  ],
+  "sub": [
+   "/",
+   3
+  ],
+  "image": "m009",
+  "ctas": [
+   "Call Now",
+   "Explore Our Services"
+  ]
+ },
+ "stats": {
+  "items": [
+   [
+    "10+",
+    "Years of Experience"
+   ],
+   [
+    "100%",
+    "Client Satisfaction"
+   ]
+  ]
+ },
+ "intro": {
+  "eyebrow": "About Us",
+  "heading": [
+   "/",
+   17
+  ],
+  "paragraphs": [
+   [
+    "/",
+    18
+   ],
+   [
+    "/",
+    27
+   ]
+  ],
+  "image": "m017",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": [
+   "/",
+   40
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     8
+    ],
+    "text": [
+     "/",
+     9
+    ],
+    "image": "m005"
+   },
+   {
+    "title": [
+     "/",
+     11
+    ],
+    "text": [
+     "/",
+     12
+    ],
+    "image": "m014"
+   },
+   {
+    "title": [
+     "/",
+     13
+    ],
+    "text": [
+     "/",
+     14
+    ],
+    "image": "m004"
+   }
+  ]
+ },
+ "highlights": {
+  "heading": [
+   "/",
+   30
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     33
+    ],
+    "text": [
+     "/",
+     34
+    ]
+   },
+   {
+    "title": [
+     "/",
+     35
+    ],
+    "text": [
+     "/",
+     36
+    ]
+   },
+   {
+    "title": [
+     "/",
+     37
+    ],
+    "text": [
+     "/",
+     38
+    ]
+   }
+  ]
+ },
+ "featured": {
+  "heading": [
+   "/",
+   6
+  ],
+  "images": [
+   "m002",
+   "m015",
+   "m018",
+   "m026",
+   "m027",
+   "m028",
+   "m031",
+   "m034"
+  ]
+ },
+ "testimonials": {
+  "heading": [
+   "/",
+   49
+  ],
+  "items": [
+   [
+    [
+     "/",
+     50
+    ],
+    [
+     "/",
+     51
+    ],
+    [
+     "/",
+     52
+    ]
+   ],
+   [
+    [
+     "/",
+     53
+    ],
+    [
+     "/",
+     54
+    ],
+    [
+     "/",
+     55
+    ]
+   ],
+   [
+    [
+     "/",
+     56
+    ],
+    [
+     "/",
+     57
+    ],
+    [
+     "/",
+     58
+    ]
+   ],
+   [
+    [
+     "/",
+     59
+    ],
+    [
+     "/",
+     60
+    ],
+    [
+     "/",
+     61
+    ]
+   ]
+  ]
+ },
+ "aboutPage": {
+  "heading": [
+   "/about",
+   2
+  ],
+  "intro": [
+   [
+    "/about",
+    4
+   ],
+   [
+    "/about",
+    15
+   ]
+  ],
+  "sections": [
+   {
+    "heading": [
+     "/about",
+     7
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      8
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about",
+     9
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      10
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/",
+     30
+    ],
+    "paragraphs": [
+     [
+      "/",
+      31
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/",
+     43
+    ],
+    "paragraphs": [
+     [
+      "/",
+      46
+     ]
+    ]
+   }
+  ],
+  "images": [
+   "m017",
+   "m018"
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": [
+     "/portfolio",
+     1
+    ],
+    "images": [
+     [
+      "/portfolio",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ "contact": {
+  "heading": [
+   "/contact",
+   1
+  ],
+  "intro": [
+   "/contact",
+   2
+  ]
+ },
+ "labels": {
+  "about": "About Us",
+  "services": "Our Services",
+  "gallery": "Our Projects",
+  "contact": "Contact Us"
+ },
+ "footer": {
+  "about": [
+   "/",
+   82
+  ],
+  "services": [
+   [
+    "/",
+    8
+   ],
+   [
+    "/",
+    11
+   ],
+   [
+    "/",
+    13
+   ]
+  ]
+ }
+}

@@ -163,5 +163,17 @@
   "passed": 0,
   "last": "2026-12-12",
   "lastOutcome": "verification failed"
+ },
+ "155-one-space-design-studio": {
+  "failed": 1,
+  "passed": 0,
+  "last": "2026-12-12",
+  "lastOutcome": "verification failed"
+ },
+ "133-immaculate-interiors": {
+  "failed": 1,
+  "passed": 0,
+  "last": "2026-12-12",
+  "lastOutcome": "verification failed"
  }
 }

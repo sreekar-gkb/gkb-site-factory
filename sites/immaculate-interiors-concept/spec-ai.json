@@ -1,0 +1,582 @@
+{
+ "brandTheme": {
+  "fonts": "Lora (theirs: {\"heading\":\"Lora, serif\",\"body\":\"Lora, serif\"})",
+  "mode": "dark",
+  "ground": "neutral",
+  "measured": {
+   "mode": "dark",
+   "light": 0.39,
+   "main": "#000000",
+   "dark": "#000000"
+  }
+ },
+ "brandColours": [
+  "#c0a890",
+  "#c0a878",
+  "#d8c0a8",
+  "#8b4513",
+  "#b98e75",
+  "#1e2235"
+ ],
+ "round1": {
+  "choice": {
+   "accent": "#c0a878",
+   "ground": "neutral",
+   "fontPair": "own-lora",
+   "motion": "cinematic",
+   "radius": "sharp",
+   "mode": "dark",
+   "rhythm": "ground-first",
+   "shape": "rect",
+   "cards": "outline",
+   "buttons": "square",
+   "heads": "italic",
+   "eyebrow": "line",
+   "texture": "grain",
+   "recipe": {
+    "hero": "editorial",
+    "about": "panel",
+    "services": "stack",
+    "highlights": "photo",
+    "projects": "wall",
+    "stats": "ticker",
+    "process": "zigzag",
+    "reviews": "grid",
+    "logos": "marquee",
+    "cta": "photo",
+    "pageHero": "framed",
+    "footer": "wordmark"
+   },
+   "params": {
+    "hero": {
+     "align": "center"
+    },
+    "about": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "line",
+     "plane": "layered"
+    },
+    "services": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "line",
+     "plane": "layered"
+    },
+    "highlights": {
+     "flip": "yes",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "layered"
+    },
+    "projects": {
+     "ratio": "tall",
+     "orn": "line",
+     "align": "start",
+     "plane": "flat"
+    },
+    "stats": {
+     "flip": "no",
+     "orn": "line"
+    },
+    "process": {
+     "flip": "no",
+     "orn": "line",
+     "plane": "flat"
+    },
+    "reviews": {
+     "orn": "line",
+     "align": "start",
+     "plane": "layered"
+    },
+    "logos": {
+     "flip": "no",
+     "orn": "none"
+    },
+    "cta": {
+     "ratio": "auto",
+     "align": "center"
+    },
+    "pageHero": {
+     "flip": "no",
+     "orn": "line",
+     "plane": "layered"
+    },
+    "footer": {
+     "orn": "line",
+     "align": "start"
+    },
+    "motion": {
+     "reveal": "rise",
+     "pace": "brisk"
+    }
+   },
+   "why": "A moody, gallery-inspired dark neutral aesthetic paired with Lora's elegant italic serifs and warm champagne gold accents captures Immaculate Interiors' high-end residential refinement.",
+   "model": "gemini-3.7-flash"
+  },
+  "problems": []
+ },
+ "layouts": {
+  "hero": {
+   "variant": "editorial",
+   "params": {
+    "align": "center"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "about": {
+   "variant": "panel",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "line",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "services": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "line",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "highlights": {
+   "variant": "photo",
+   "params": {
+    "flip": "yes",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "projects": {
+   "variant": "wall",
+   "params": {
+    "ratio": "tall",
+    "orn": "line",
+    "align": "start",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "stats": {
+   "variant": "ticker",
+   "params": {
+    "flip": "no",
+    "orn": "line"
+   },
+   "why": "model"
+  },
+  "process": {
+   "variant": "zigzag",
+   "shown": false
+  },
+  "reviews": {
+   "variant": "grid",
+   "params": {
+    "orn": "line",
+    "align": "start",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "logos": {
+   "variant": "marquee",
+   "shown": false
+  },
+  "cta": {
+   "variant": "photo",
+   "params": {
+    "ratio": "auto",
+    "align": "center"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "pageHero": {
+   "variant": "framed",
+   "params": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "footer": {
+   "variant": "wordmark",
+   "params": {
+    "orn": "line",
+    "align": "start"
+   },
+   "why": "model"
+  },
+  "motion": {
+   "variant": "cinematic",
+   "params": {
+    "reveal": "rise",
+    "pace": "brisk"
+   },
+   "why": "model"
+  }
+ },
+ "capacity": {
+  "hero": {
+   "variants": 9,
+   "unusedVariants": 0,
+   "layouts": 324,
+   "usedLayouts": 13,
+   "unusedLayouts": 311
+  },
+  "about": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 312,
+   "usedLayouts": 11,
+   "unusedLayouts": 301
+  },
+  "services": {
+   "variants": 8,
+   "unusedVariants": 0,
+   "layouts": 352,
+   "usedLayouts": 13,
+   "unusedLayouts": 339
+  },
+  "highlights": {
+   "variants": 7,
+   "unusedVariants": 1,
+   "layouts": 156,
+   "usedLayouts": 7,
+   "unusedLayouts": 149
+  },
+  "projects": {
+   "variants": 8,
+   "unusedVariants": 2,
+   "layouts": 352,
+   "usedLayouts": 7,
+   "unusedLayouts": 345
+  },
+  "stats": {
+   "variants": 6,
+   "unusedVariants": 1,
+   "layouts": 114,
+   "usedLayouts": 9,
+   "unusedLayouts": 105
+  },
+  "process": {
+   "variants": 6,
+   "unusedVariants": 3,
+   "layouts": 88,
+   "usedLayouts": 3,
+   "unusedLayouts": 85
+  },
+  "reviews": {
+   "variants": 6,
+   "unusedVariants": 1,
+   "layouts": 128,
+   "usedLayouts": 5,
+   "unusedLayouts": 123
+  },
+  "logos": {
+   "variants": 6,
+   "unusedVariants": 4,
+   "layouts": 64,
+   "usedLayouts": 2,
+   "unusedLayouts": 62
+  },
+  "cta": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 88,
+   "usedLayouts": 13,
+   "unusedLayouts": 75
+  },
+  "pageHero": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 154,
+   "usedLayouts": 12,
+   "unusedLayouts": 142
+  },
+  "footer": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 56,
+   "usedLayouts": 12,
+   "unusedLayouts": 44
+  },
+  "motion": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 48,
+   "usedLayouts": 13,
+   "unusedLayouts": 35
+  }
+ },
+ "spec": {
+  "palette": {
+   "bg": "#141312",
+   "surface": "#1e1c1a",
+   "raised": "#292624",
+   "ink": "#f2ede9",
+   "muted": "#afa8a1",
+   "accent": "#c0a878",
+   "accentInk": "#141312",
+   "accentText": "#c0a878",
+   "paper": "#f8f5f0",
+   "paperInk": "#1c1917",
+   "paperMuted": "#6a635e",
+   "paperAccent": "#776137"
+  },
+  "fonts": {
+   "display": "Lora",
+   "body": "Lora",
+   "css": "https://fonts.googleapis.com/css2?family=Lora:wght@400;600&display=swap",
+   "weight": 600
+  },
+  "motion": "cinematic",
+  "radius": "sharp",
+  "home": "practice",
+  "pageImages": {
+   "about": "m002",
+   "products": "m015",
+   "services": "m018",
+   "process": "m026",
+   "careers": "m027",
+   "gallery": "m028",
+   "clients": "m031",
+   "team": "m034",
+   "news": "m008",
+   "blog": "m014",
+   "contact": "m023"
+  },
+  "fontPair": "own-lora",
+  "ground": "neutral",
+  "brandAccent": "#c0a878",
+  "mode": "dark",
+  "rhythm": "ground-first",
+  "shape": "rect",
+  "cards": "outline",
+  "buttons": "square",
+  "heads": "italic",
+  "eyebrow": "line",
+  "texture": "grain",
+  "recipe": {
+   "hero": "editorial",
+   "about": "panel",
+   "services": "stack",
+   "highlights": "photo",
+   "projects": "wall",
+   "stats": "ticker",
+   "process": "zigzag",
+   "reviews": "grid",
+   "logos": "marquee",
+   "cta": "photo",
+   "pageHero": "framed",
+   "footer": "wordmark"
+  },
+  "params": {
+   "hero": {
+    "align": "center"
+   },
+   "about": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "line",
+    "plane": "layered"
+   },
+   "services": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "line",
+    "plane": "layered"
+   },
+   "highlights": {
+    "flip": "yes",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "projects": {
+    "ratio": "tall",
+    "orn": "line",
+    "align": "start",
+    "plane": "flat"
+   },
+   "stats": {
+    "flip": "no",
+    "orn": "line"
+   },
+   "process": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "flat"
+   },
+   "reviews": {
+    "orn": "line",
+    "align": "start",
+    "plane": "layered"
+   },
+   "logos": {
+    "orn": "none"
+   },
+   "cta": {
+    "ratio": "auto",
+    "align": "center"
+   },
+   "pageHero": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "layered"
+   },
+   "footer": {
+    "orn": "line",
+    "align": "start"
+   },
+   "motion": {
+    "reveal": "rise",
+    "pace": "brisk"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "editorial",
+    "params": {
+     "align": "center"
+    }
+   },
+   "about": {
+    "variant": "panel",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "line",
+     "plane": "layered"
+    }
+   },
+   "services": {
+    "variant": "stack",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "line",
+     "plane": "layered"
+    }
+   },
+   "highlights": {
+    "variant": "photo",
+    "params": {
+     "flip": "yes",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "layered"
+    }
+   },
+   "projects": {
+    "variant": "wall",
+    "params": {
+     "ratio": "tall",
+     "orn": "line",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "stats": {
+    "variant": "ticker",
+    "params": {
+     "flip": "no",
+     "orn": "line"
+    }
+   },
+   "process": null,
+   "reviews": {
+    "variant": "grid",
+    "params": {
+     "orn": "line",
+     "align": "start",
+     "plane": "layered"
+    }
+   },
+   "logos": null,
+   "cta": {
+    "variant": "photo",
+    "params": {
+     "ratio": "auto",
+     "align": "center"
+    }
+   },
+   "pageHero": {
+    "variant": "framed",
+    "params": {
+     "flip": "no",
+     "orn": "line",
+     "plane": "layered"
+    }
+   },
+   "footer": {
+    "variant": "wordmark",
+    "params": {
+     "orn": "line",
+     "align": "start"
+    }
+   },
+   "motion": {
+    "variant": "cinematic",
+    "params": {
+     "reveal": "rise",
+     "pace": "brisk"
+    }
+   }
+  },
+  "note": "A moody, gallery-inspired dark neutral aesthetic paired with Lora's elegant italic serifs and warm champagne gold accents captures Immaculate Interiors' high-end residential refinement. (chosen by gemini-3.7-flash; brand colours #c0a890, #c0a878, #d8c0a8, #8b4513, #b98e75, #1e2235)"
+ },
+ "contrast": [
+  {
+   "pair": "ink on bg",
+   "ratio": 15.96
+  },
+  {
+   "pair": "muted on bg",
+   "ratio": 7.9
+  },
+  {
+   "pair": "muted on surface",
+   "ratio": 7.23
+  },
+  {
+   "pair": "accentText on bg",
+   "ratio": 8.05
+  },
+  {
+   "pair": "accentText on surface",
+   "ratio": 7.37
+  },
+  {
+   "pair": "accentInk on accent",
+   "ratio": 8.05
+  },
+  {
+   "pair": "paperInk on paper",
+   "ratio": 16.08
+  },
+  {
+   "pair": "paperMuted on paper",
+   "ratio": 5.43
+  },
+  {
+   "pair": "paperAccent on paper",
+   "ratio": 5.44
+  },
+  {
+   "pair": "paperMuted on paperSurface",
+   "ratio": 4.74
+  },
+  {
+   "pair": "paperAccent on paperSurface",
+   "ratio": 4.75
+  }
+ ]
+}
