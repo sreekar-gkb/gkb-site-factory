@@ -1,6 +1,13 @@
 {
  "decorative": [
-  "m013"
+  "m013",
+  "m014",
+  "m076",
+  "m131",
+  "m190",
+  "m212",
+  "m215",
+  "m235"
  ],
  "business": {
   "phones": [
@@ -10,13 +17,13 @@
    "decoredesignzstudio@gmail.com"
   ],
   "address": [
-   "/contact-interior-designer-hyderabad",
-   7,
+   "/",
+   110,
    2
   ]
  },
  "description": [
-  "/",
+  "/interior-design-company-in-hyderabad",
   3
  ],
  "hero": {
@@ -28,10 +35,10 @@
    "/",
    3
   ],
-  "image": "m161",
+  "image": "m001",
   "ctas": [
-   "Book a consultation",
-   "See our projects"
+   "Book a Consultation",
+   "See Our Projects"
   ]
  },
  "stats": {
@@ -56,13 +63,6 @@
      "/",
      10
     ]
-   ],
-   [
-    "299,993+",
-    [
-     "/",
-     52
-    ]
    ]
   ]
  },
@@ -70,7 +70,7 @@
   "eyebrow": "About Us",
   "heading": [
    "/about-decore-designz-interior-designers-hyderabad",
-   1
+   6
   ],
   "paragraphs": [
    [
@@ -79,22 +79,10 @@
    ],
    [
     "/about-decore-designz-interior-designers-hyderabad",
-    8
-   ],
-   [
-    "/",
-    12
-   ],
-   [
-    "/",
-    16
-   ],
-   [
-    "/",
-    114
+    7
    ]
   ],
-  "image": "m045",
+  "image": "m042",
   "link": "Read more"
  },
  "services": {
@@ -105,8 +93,8 @@
   "items": [
    {
     "title": [
-     "/",
-     61
+     "/interior-designing-service-in-hyderabad",
+     6
     ],
     "text": [
      "/interior-designing-service-in-hyderabad",
@@ -116,8 +104,8 @@
    },
    {
     "title": [
-     "/",
-     62
+     "/interior-designing-service-in-hyderabad",
+     12
     ],
     "text": [
      "/interior-designing-service-in-hyderabad",
@@ -127,8 +115,8 @@
    },
    {
     "title": [
-     "/",
-     63
+     "/interior-designing-service-in-hyderabad",
+     18
     ],
     "text": [
      "/interior-designing-service-in-hyderabad",
@@ -138,8 +126,8 @@
    },
    {
     "title": [
-     "/",
-     64
+     "/interior-designing-service-in-hyderabad",
+     25
     ],
     "text": [
      "/interior-designing-service-in-hyderabad",
@@ -149,224 +137,62 @@
    },
    {
     "title": [
-     "/",
-     65
-    ],
-    "text": [
      "/interior-designing-service-in-hyderabad",
-     39
-    ],
-    "image": "m077"
-   },
-   {
-    "title": [
-     "/",
-     66
+     30
     ],
     "text": [
      "/interior-designing-service-in-hyderabad",
      32
     ],
     "image": "m076"
+   },
+   {
+    "title": [
+     "/interior-designing-service-in-hyderabad",
+     37
+    ],
+    "text": [
+     "/interior-designing-service-in-hyderabad",
+     39
+    ],
+    "image": "m077"
    }
   ]
  },
- "servicePages": [
-  {
-   "title": [
-    "/bedroom-interior-designer-in-hyderebad",
-    0
-   ],
-   "paragraphs": [
-    [
-     "/bedroom-interior-designer-in-hyderebad",
-     2
-    ],
-    [
-     "/bedroom-interior-designer-in-hyderebad",
-     5
-    ],
-    [
-     "/bedroom-interior-designer-in-hyderebad",
-     6
-    ]
-   ],
-   "images": [
-    [
-     "/bedroom-interior-designer-in-hyderebad",
-     1
-    ]
-   ]
-  },
-  {
-   "title": [
-    "/modular-kitchen-interior-designer-in-hyderabad",
-    0
-   ],
-   "paragraphs": [
-    [
-     "/modular-kitchen-interior-designer-in-hyderabad",
-     5
-    ],
-    [
-     "/modular-kitchen-interior-designer-in-hyderabad",
-     6
-    ],
-    [
-     "/modular-kitchen-interior-designer-in-hyderabad",
-     9
-    ],
-    [
-     "/",
-     118
-    ]
-   ],
-   "images": [
-    [
-     "/modular-kitchen-interior-designer-in-hyderabad",
-     1
-    ]
-   ]
-  },
-  {
-   "title": [
-    "/living-room-interior-designer-in-hyderabad",
-    0
-   ],
-   "paragraphs": [
-    [
-     "/living-room-interior-designer-in-hyderabad",
-     4
-    ],
-    [
-     "/living-room-interior-designer-in-hyderabad",
-     6
-    ],
-    [
-     "/living-room-interior-designer-in-hyderabad",
-     7
-    ]
-   ],
-   "images": [
-    [
-     "/living-room-interior-designer-in-hyderabad",
-     1
-    ]
-   ]
-  },
-  {
-   "title": [
-    "/space-saving-interior-designer-hyderabad",
-    0
-   ],
-   "paragraphs": [
-    [
-     "/space-saving-interior-designer-hyderabad",
-     5
-    ],
-    [
-     "/space-saving-interior-designer-hyderabad",
-     7
-    ],
-    [
-     "/space-saving-interior-designer-hyderabad",
-     12
-    ]
-   ],
-   "images": [
-    [
-     "/space-saving-interior-designer-hyderabad",
-     1
-    ]
-   ]
-  },
-  {
-   "title": [
-    "/dining-room-interior-designer-in-hyderabad",
-    0
-   ],
-   "paragraphs": [
-    [
-     "/dining-room-interior-designer-in-hyderabad",
-     5
-    ],
-    [
-     "/dining-room-interior-designer-in-hyderabad",
-     7
-    ]
-   ],
-   "images": [
-    [
-     "/dining-room-interior-designer-in-hyderabad",
-     1
-    ]
-   ]
-  }
- ],
  "highlights": {
   "heading": [
-   "/",
-   41
+   "/about-decore-designz-interior-designers-hyderabad",
+   28
   ],
   "items": [
    {
     "title": [
-     "/",
-     19
+     "/about-decore-designz-interior-designers-hyderabad",
+     29
     ],
     "text": [
-     "/",
-     20
+     "/about-decore-designz-interior-designers-hyderabad",
+     30
     ]
    },
    {
     "title": [
-     "/",
-     21
+     "/about-decore-designz-interior-designers-hyderabad",
+     31
     ],
     "text": [
-     "/",
-     22
+     "/about-decore-designz-interior-designers-hyderabad",
+     32
     ]
    },
    {
     "title": [
-     "/",
-     23
+     "/about-decore-designz-interior-designers-hyderabad",
+     33
     ],
     "text": [
-     "/",
-     24
-    ]
-   },
-   {
-    "title": [
-     "/",
-     25
-    ],
-    "text": [
-     "/",
-     26
-    ]
-   },
-   {
-    "title": [
-     "/",
-     56
-    ],
-    "text": [
-     "/",
-     57
-    ]
-   },
-   {
-    "title": [
-     "/",
-     75
-    ],
-    "text": [
-     "/",
-     76
+     "/about-decore-designz-interior-designers-hyderabad",
+     34
     ]
    }
   ]
@@ -377,147 +203,14 @@
    15
   ],
   "images": [
-   "m043",
-   "m044",
-   "m046",
-   "m063",
-   "m064",
-   "m065",
-   "m135",
-   "m083"
-  ]
- },
- "testimonials": {
-  "heading": [
-   "/",
-   81
-  ],
-  "intro": [
-   "/",
-   83
-  ],
-  "items": [
-   [
-    [
-     "/",
-     85
-    ],
-    [
-     "/",
-     87
-    ],
-    null
-   ],
-   [
-    [
-     "/",
-     86
-    ],
-    [
-     "/",
-     87
-    ],
-    null
-   ],
-   [
-    [
-     "/",
-     89
-    ],
-    [
-     "/",
-     94
-    ],
-    null
-   ],
-   [
-    [
-     "/",
-     90
-    ],
-    [
-     "/",
-     94
-    ],
-    null
-   ],
-   [
-    [
-     "/",
-     91
-    ],
-    [
-     "/",
-     94
-    ],
-    null
-   ],
-   [
-    [
-     "/",
-     92
-    ],
-    [
-     "/",
-     94
-    ],
-    null
-   ],
-   [
-    [
-     "/",
-     101
-    ],
-    [
-     "/",
-     94
-    ],
-    null
-   ],
-   [
-    [
-     "/",
-     103
-    ],
-    [
-     "/",
-     94
-    ],
-    null
-   ],
-   [
-    [
-     "/",
-     104
-    ],
-    [
-     "/",
-     94
-    ],
-    null
-   ],
-   [
-    [
-     "/about-decore-designz-interior-designers-hyderabad",
-     51
-    ],
-    [
-     "/about-decore-designz-interior-designers-hyderabad",
-     53
-    ],
-    null
-   ],
-   [
-    [
-     "/about-decore-designz-interior-designers-hyderabad",
-     52
-    ],
-    [
-     "/about-decore-designz-interior-designers-hyderabad",
-     53
-    ],
-    null
-   ]
+   "m073",
+   "m088",
+   "m109",
+   "m193",
+   "m214",
+   "m003",
+   "m222",
+   "m196"
   ]
  },
  "process": {
@@ -585,16 +278,95 @@
      "/interior-design-company-in-hyderabad",
      74
     ]
+   ]
+  ]
+ },
+ "testimonials": {
+  "heading": [
+   "/",
+   81
+  ],
+  "intro": [
+   "/",
+   83
+  ],
+  "items": [
+   [
+    [
+     "/",
+     86
+    ],
+    [
+     "/",
+     87
+    ],
+    null
    ],
    [
     [
-     "/interior-design-company-in-hyderabad",
-     122
+     "/",
+     88
     ],
     [
-     "/interior-design-company-in-hyderabad",
-     124
-    ]
+     "/",
+     94
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     95
+    ],
+    [
+     "/",
+     96
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     97
+    ],
+    [
+     "/",
+     98
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     99
+    ],
+    [
+     "/",
+     100
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     101
+    ],
+    [
+     "/",
+     102
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     104
+    ],
+    [
+     "/",
+     105
+    ],
+    null
    ]
   ]
  },
@@ -632,59 +404,47 @@
    [
     "/about-decore-designz-interior-designers-hyderabad",
     2
-   ],
-   [
-    "/about-decore-designz-interior-designers-hyderabad",
-    7
-   ],
-   [
-    "/about-decore-designz-interior-designers-hyderabad",
-    8
-   ],
-   [
-    "/about-decore-designz-interior-designers-hyderabad",
-    9
-   ],
-   [
-    "/",
-    16
-   ],
-   [
-    "/",
-    116
    ]
   ],
   "sections": [
    {
     "heading": [
      "/about-decore-designz-interior-designers-hyderabad",
-     18
+     5
     ],
     "paragraphs": [
+     [
+      "/about-decore-designz-interior-designers-hyderabad",
+      7
+     ],
+     [
+      "/about-decore-designz-interior-designers-hyderabad",
+      8
+     ],
+     [
+      "/about-decore-designz-interior-designers-hyderabad",
+      9
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about-decore-designz-interior-designers-hyderabad",
+     15
+    ],
+    "paragraphs": [
+     [
+      "/about-decore-designz-interior-designers-hyderabad",
+      17
+     ],
      [
       "/about-decore-designz-interior-designers-hyderabad",
       19
-     ]
-    ]
-   },
-   {
-    "heading": [
-     "/about-decore-designz-interior-designers-hyderabad",
-     20
-    ],
-    "paragraphs": [
+     ],
      [
       "/about-decore-designz-interior-designers-hyderabad",
       21
-     ]
-    ]
-   },
-   {
-    "heading": [
-     "/about-decore-designz-interior-designers-hyderabad",
-     22
-    ],
-    "paragraphs": [
+     ],
      [
       "/about-decore-designz-interior-designers-hyderabad",
       23
@@ -717,49 +477,30 @@
    },
    {
     "heading": [
-     "/",
-     75
+     "/about-decore-designz-interior-designers-hyderabad",
+     28
     ],
     "paragraphs": [
      [
-      "/",
-      76
+      "/about-decore-designz-interior-designers-hyderabad",
+      30
      ],
      [
-      "/",
-      77
+      "/about-decore-designz-interior-designers-hyderabad",
+      32
      ],
      [
-      "/",
-      79,
-      0
-     ],
-     [
-      "/",
-      79,
-      1
-     ],
-     [
-      "/",
-      79,
-      2
-     ],
-     [
-      "/",
-      79,
-      3
-     ],
-     [
-      "/",
-      79,
-      4
+      "/about-decore-designz-interior-designers-hyderabad",
+      34
      ]
     ]
    }
   ],
   "images": [
    "m015",
-   "m016"
+   "m016",
+   "m006",
+   "m007"
   ]
  },
  "gallery": {
@@ -767,19 +508,110 @@
    {
     "title": [
      "/interior-design-projects-in-hyderabad",
-     1
+     13
     ],
     "images": [
-     [
-      "/interior-design-projects-in-hyderabad",
-      15
-     ],
-     [
-      "/",
-      17
-     ]
+     "m068",
+     "m078",
+     "m207",
+     "m061",
+     "m208"
+    ]
+   },
+   {
+    "title": [
+     "/interior-design-projects-in-hyderabad",
+     30
+    ],
+    "images": [
+     "m069",
+     "m209",
+     "m210",
+     "m211",
+     "m139"
+    ]
+   },
+   {
+    "title": [
+     "/interior-design-projects-in-hyderabad",
+     59
+    ],
+    "images": [
+     "m047",
+     "m213",
+     "m214"
     ]
    }
+  ]
+ },
+ "blog": {
+  "posts": [
+   [
+    "m058",
+    [
+     "/residential-interior-designer-in-hyderabad",
+     0
+    ],
+    [
+     "/residential-interior-designer-in-hyderabad",
+     4
+    ]
+   ],
+   [
+    "m059",
+    [
+     "/interior-designer-hyderabad-brief-to-handover",
+     0
+    ],
+    [
+     "/interior-designer-hyderabad-brief-to-handover",
+     3
+    ]
+   ],
+   [
+    "m060",
+    [
+     "/home-interior-designers-hyderabad-checklist",
+     0
+    ],
+    [
+     "/home-interior-designers-hyderabad-checklist",
+     3
+    ]
+   ],
+   [
+    "m204",
+    [
+     "/vitrified-porcelain-and-ceramic-tiles",
+     0
+    ],
+    [
+     "/vitrified-porcelain-and-ceramic-tiles",
+     2
+    ]
+   ],
+   [
+    "m303",
+    [
+     "/best-countertop-material-for-indian-kitchens",
+     0
+    ],
+    [
+     "/best-countertop-material-for-indian-kitchens",
+     2
+    ]
+   ],
+   [
+    "m197",
+    [
+     "/bedroom-with-the-bed-facing-a-window",
+     0
+    ],
+    [
+     "/bedroom-with-the-bed-facing-a-window",
+     2
+    ]
+   ]
   ]
  },
  "contact": {
@@ -790,50 +622,46 @@
   "intro": [
    "/contact-interior-designer-hyderabad",
    5
-  ],
-  "paragraphs": [
-   [
-    "/",
-    109
-   ]
   ]
  },
  "labels": {
-  "about": "About Us",
+  "about": "About",
   "services": "Services",
+  "process": "Process",
   "gallery": "Projects",
-  "contact": "Contact Us",
-  "process": "How We Work"
+  "team": "Team",
+  "blog": "Blog",
+  "contact": "Contact"
  },
  "footer": {
   "about": [
-   "/",
-   3
+   "/about-decore-designz-interior-designers-hyderabad",
+   2
   ],
   "services": [
    [
-    "/",
-    61
+    "/interior-designing-service-in-hyderabad",
+    6
    ],
    [
-    "/",
-    62
+    "/interior-designing-service-in-hyderabad",
+    12
    ],
    [
-    "/",
-    63
+    "/interior-designing-service-in-hyderabad",
+    18
    ],
    [
-    "/",
-    64
+    "/interior-designing-service-in-hyderabad",
+    25
    ],
    [
-    "/",
-    65
+    "/interior-designing-service-in-hyderabad",
+    30
    ],
    [
-    "/",
-    66
+    "/interior-designing-service-in-hyderabad",
+    37
    ]
   ]
  }

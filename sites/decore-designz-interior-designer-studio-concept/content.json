@@ -2,7 +2,7 @@
  "business": {
   "name": "Decore Designz Interior Designer Studio",
   "tagline": "Decore Designz, among the best luxury interior designers in Hyderabad, creates luxury homes, modular kitchens and offices with personalized décor. Book a free",
-  "description": "Full home interiors for villas and 2, 3 and 4BHK apartments, plus modular kitchens, living rooms and offices. Every project comes with 3D visuals, an itemised quotation and milestone-based payments, so you always know where your money goes.",
+  "description": "Decore Designz Studio is a residential interior design company in Hyderabad creating premium, practical homes around the way people actually live. From the first conversation and space planning to materials, furniture, execution and final handover, we stay connected to the project rather than treating design as something separate from the work on site.",
   "website": "https://decoredesignz.com/",
   "phones": [
    "+91 96182 18055"
@@ -32,100 +32,84 @@
  "hero": {
   "heading": "Best Interior Designers in Hyderabad: Where Luxury Meets Livable.",
   "sub": "Full home interiors for villas and 2, 3 and 4BHK apartments, plus modular kitchens, living rooms and offices. Every project comes with 3D visuals, an itemised quotation and milestone-based payments, so you always know where your money goes.",
-  "image": "m161",
+  "image": "m001",
   "ctas": [
-   "Book a consultation",
-   "See our projects"
+   "Book a Consultation",
+   "See Our Projects"
   ]
  },
  "intro": {
   "eyebrow": "About Us",
-  "heading": "About Decore Designz Studio – Interior Designers in Hyderabad",
+  "heading": "How a Passion for Interiors Became Hyderabad’s Trusted Design Studio",
   "paragraphs": [
    "A home should look beautiful and still feel like yours. Since 2014, Decore Designz has been creating personalized luxury interiors for homes, villas, apartments and offices across Hyderabad. Founded by Syed Javeed, we are a design-led studio where thoughtful planning meets warm, practical decor.",
-   "Our approach is simple. We design for the people who will live in the space, not for a brochure. Every project begins with listening: to your routines, your cooking habits, your storage needs and the way you use each room. From there we create interiors that are practical, warm and personal, with kitchens that handle everyday cooking, wardrobes that fit real life, and rooms that feel as good as they look.",
-   "Visualise your home before execution. At Decore Designz, one of the best interior designers in Hyderabad, we bring approved designs to life through personalised planning, premium interiors and end-to-end execution for homes, villas and offices in Hyderabad.",
-   "Every home has its own character. At Decore Designz Studio, we bring it to life through thoughtful layouts, refined finishes and carefully chosen materials. Explore our best interior design projects in Hyderabad, designed around the way people live.",
-   "Do not rely on photos alone. Visit a completed project, check that the quotation is itemised, get the timeline in writing, and read recent Google reviews. A good designer will share all of this before you pay anything."
+   "Since 2014, Decore Designz has been shaping homes across Hyderabad. We began in the city’s fastest-growing neighbourhoods, from the new apartments of Gachibowli and Kondapur to the villas of Jubilee Hills and Kokapet. Along the way we saw a pattern: homes handed over with interiors that looked good in a catalogue but didn’t fit the way families actually live."
   ],
-  "image": "m045",
+  "image": "m042",
   "link": "Read more"
  },
  "services": {
   "heading": "Modern Interior Design Services in Hyderabad, Crafted Around Your Life",
   "items": [
    {
-    "title": "Bedroom",
+    "title": "Bedroom Interior Design",
     "text": "Your bedroom should feel comfortable, private, and personal. We design bedrooms around your lifestyle, storage requirements, preferred colours, lighting needs, and daily routines.",
     "image": "m040"
    },
    {
-    "title": "Modular Kitchen",
+    "title": "Modular Kitchen Design",
     "text": "A modular kitchen needs to be practical before it is decorative. We plan kitchens interior design around your cooking habits, appliance requirements, storage needs, available counter space, and movement within the room.",
     "image": "m073"
    },
    {
-    "title": "Living Room",
+    "title": "Living Room Interior Design",
     "text": "The living room is often the most-used space in a home. It needs to feel welcoming without becoming crowded.",
     "image": "m074"
    },
    {
-    "title": "Dining Room",
+    "title": "Dining Room Interior Design",
     "text": "A dining room should be comfortable for everyday meals and suitable for family gatherings. We design dining spaces with attention to seating, circulation, lighting, storage, and their connection with the living room or kitchen.",
     "image": "m075"
    },
    {
-    "title": "Space Saving Interior",
-    "text": "Small spaces need better planning, not more furniture. Our space-saving interior design services help make compact rooms and homes more efficient through thoughtful layouts, multifunctional furniture, and integrated storage.",
-    "image": "m077"
-   },
-   {
-    "title": "Office Interiors",
+    "title": "Office Interior Design",
     "text": "A home office or professional office needs a layout that supports focus, organisation, and comfortable working.",
     "image": "m076"
+   },
+   {
+    "title": "Space-Saving Interior Design",
+    "text": "Small spaces need better planning, not more furniture. Our space-saving interior design services help make compact rooms and homes more efficient through thoughtful layouts, multifunctional furniture, and integrated storage.",
+    "image": "m077"
    }
   ]
  },
  "highlights": {
-  "heading": "Why Choose Decore Designz?",
+  "heading": "Why Choose Decore Designz for Interior Design in Hyderabad?",
   "items": [
    {
-    "title": "See it before we build it",
-    "text": "Walk through your home in 3D, with the exact materials and dimensions you approve."
+    "title": "We design around how you actually live",
+    "text": "Spice-proof kitchens, deep storage for festival vessels, calm pooja spaces, and layouts that handle joint families and surprise guests."
    },
    {
-    "title": "One team, design to handover",
-    "text": "Your designer stays through execution, and a dedicated project manager coordinates the site."
+    "title": "You deal with one team, not five vendors",
+    "text": "Design, civil work, carpentry, electrical, lighting and styling are coordinated by us, with one project manager as your single point of contact."
    },
    {
-    "title": "Written quotes, no surprises",
-    "text": "Itemised quotation, scope changes approved in writing, payments tied to progress."
-   },
-   {
-    "title": "Fittings built for daily use",
-    "text": "Hettich, Häfele and Blum hardware, chosen per project."
-   },
-   {
-    "title": "Premium Hardware for Everyday Performance",
-    "text": "At Decore Designz Studio, we pay attention to the details behind every finish. We use hardware from trusted brands such as Hettich, Häfele and Blum, selected according to the design, application and functional requirements of each project. From smooth cabinet movement to reliable hinges and drawer systems, the right hardware helps make your interiors feel refined and work well in everyday use."
-   },
-   {
-    "title": "Design Philosophy",
-    "text": "Where Beauty Meets Function in Every Luxury Space."
+    "title": "We respect Vastu without making your home look dated",
+    "text": "Layouts follow Vastu principles where the structure allows, in a clean, modern style."
    }
   ]
  },
  "featured": {
   "heading": "Our Featured Projects",
   "images": [
-   "m043",
-   "m044",
-   "m046",
-   "m063",
-   "m064",
-   "m065",
-   "m135",
-   "m083"
+   "m088",
+   "m109",
+   "m193",
+   "m214",
+   "m003",
+   "m222",
+   "m196"
   ]
  },
  "stats": {
@@ -141,10 +125,6 @@
    {
     "value": "4.9/5",
     "label": "From 137 Google reviews"
-   },
-   {
-    "value": "299,993+",
-    "label": "Sq. Ft Executed"
    }
   ]
  },
@@ -153,58 +133,38 @@
   "intro": "Here’s why our clients think we are the best interior designers in Hyderabad and what our they have to say about their experience with Decore Designz — from our very first conversation to the final handover, and every detail in between.",
   "items": [
    {
-    "quote": "“⭐⭐⭐⭐⭐ Highly Recommended – Decore Designs Designer Studio!",
-    "name": "Manjula Pothula",
-    "role": ""
-   },
-   {
     "quote": "After seeing the beautiful interiors of another flat designed by Decore Designs, I was convinced they were the right choice for my home at Sparkle Tower, Kohinoor by Auro Realty. Mr. Javid, the owner, is exceptionally talented, with excellent design skills and a keen eye for detail. His personal involvement in both design and execution ensures outstanding quality, beautiful finishing, and attention to every detail. Their professionalism is exceptional—I never had to follow up even once, and my flat was handed over on time! The designs, quality, and value for money exceeded my expectations. I wholeheartedly recommend Decore Designs to anyone looking for the best outstanding interiors, expert execution, and a truly hassle-free experience. Overall, Decore Designs made my dream home a beautiful reality! “",
     "name": "Manjula Pothula",
     "role": ""
    },
    {
-    "quote": "The entire journey was smooth, and we really appreciated their patience, coordination, and timely completion. It made the whole experience so much easier and more enjoyable for us.",
+    "quote": "“We are so happy with how our home has turned out, thanks to Decore Designs! ❤️ What we loved most was how well the team understood our taste and preferences. They really listened to what we wanted and brought everything together so beautifully. You can genuinely see the passion they have for their work in the final output.",
     "name": "Chivukula Teja",
     "role": ""
    },
    {
-    "quote": "A very special thanks to Javed for designing our 5-year-old’s Batman-themed room! 🦇❤️ We had a vision for the room, but he took it to a whole new level. The thought and extra care he put into the design really show, and the final result is just amazing. It turned out even better than we imagined, and seeing our little one’s room come together like this makes us so happy!",
-    "name": "Chivukula Teja",
+    "quote": "“Hey this is kranti I would like to say big thanks to Decore Designz. Javeed and team for the wonderful work being done at our flat. We started searching and met many other interior designers and decided to go with Decore Designz after our first discussion with Mr. Javeed. In our first interaction itself, we have gained confidence that he would deliver the best and our expectations came true finally. Best thing about Decore Designz was the operations team. It was pretty smooth and always received updates about our project in real time. The overall experience was great at Decore Designz as hassle free and that was the most important reason why I choose Decore Designz. They have owned the flat and delivered what was promised before. Usually he(Javeed) visits the site in every phase of the work & guides his team to get the perfect output as per the 3d designs. Decore Designz is the one of best interior designing firm we would recommend to everyone who are looking best and good interiors for their house.“",
+    "name": "Kranti Reddy",
     "role": ""
    },
    {
-    "quote": "A big thank you to every single person at Decore Designs who was part of making our home special. We’re genuinely glad we chose you!",
-    "name": "Chivukula Teja",
+    "quote": "“I and my wife were fortunate to find Decore design studio after a very intense search and comparison with other design houses. This team led by Javed and Mujeeb are hard working, dedicated and most importantly responsive and committed to quality and on time delivery. Please note this review is 3 months post completion of my home interiors and I can safely say they respond even if minor reworks also if needs to be done after project completion. I fully recommend this team to someone who would like to hand over whole and soul responsibility and just give details about there taste and rest would be taken care by them. Special note: this team takes ownership on end to end home decor services. Thanks Javed, Mujeeb, Amir and rest of the team for the great work !!!“",
+    "name": "Lovwin Banna",
     "role": ""
    },
    {
-    "quote": "And Javed, thank you once again for making our son’s Batman room so awesome! You’ve made it something truly special for our little one. ❤️",
-    "name": "Chivukula Teja",
+    "quote": "“I spoke to multiple designer solutions for weeks before choosing to go with Decore designz. Their design team was very patient and prompt from day 1 to completion and also post hand over for any additional requests. What stood out according to me were the suggestions and any change in scope was very well handled by their team. As a customer, wherever I had a suggestion they took it up without complaints even though it caused rework a couple of times. And whenever my suggestions were not very practical they provided the feedback based on practicality. We received continuous updates while the work was in progress. Completely happy with their workmanship.“",
+    "name": "Nitesh Kumar",
     "role": ""
    },
    {
     "quote": "“We are very happy and satisfied with the interiors done for our new home by Decore Designz. Javed bhaiya understood our requirements very clearly. Very good finishing and practical designs were made. I would recommend Decore designs for the best interior design”",
-    "name": "Chivukula Teja",
-    "role": ""
-   },
-   {
-    "quote": "“A home is a lifelong dream for many, and when you build or buy an apartment, it’s just a structure of bricks and walls. However, the dedication and expertise of your interior team, has brought life to those walls and turned it into a true home through your collaborative efforts.",
-    "name": "Chivukula Teja",
+    "name": "Yasaswini Ummadi",
     "role": ""
    },
    {
     "quote": "“We are absolutely thrilled with the home interior work done by Javed and his team at D Decore designz! They have transformed my apartment into a beautiful space that I am proud to show off to our friends and family. Javed, Mujeeb, Amer and his team at D Decore designz are true professionals who have exceeded my expectations with their exceptional work. The attention to detail, creativity, and affordability of their services are commendable. Highly recommend ‘D Decore designz’ for any home interior project. Their professionalism, creativity, and affordability are unmatched.“",
-    "name": "Chivukula Teja",
-    "role": ""
-   },
-   {
-    "quote": "I and my wife were fortunate to find Decore design studio after a very intense search and comparison with other design houses. This team led by Javed and Mujeeb are hard working, dedicated and most importantly responsive and committed to quality and on time delivery. Please note this review is 3 months post completion of my home interiors and I can safely say they respond even if minor reworks also if needs to be done after project completion. I fully recommend this team to someone who would like to hand over whole and soul responsibility and just give details about there taste and rest would be taken care by them. Special note: this team takes ownership on end to end home decor services. Thanks Javed, Mujeeb, Amir and rest of the team for the great work !!!",
-    "name": "A home is a lifelong dream for many, and when you build or buy an apartment, it’s just a structure of bricks and walls. However, the dedication and expertise of your interior team, has brought life to those walls and turned it into a true home through your collaborative efforts.",
-    "role": ""
-   },
-   {
-    "quote": "I spoke to multiple designer solutions for weeks before choosing to go with Decore designz. Their design team was very patient and prompt from day 1 to completion and also post hand over for any additional requests. What stood out according to me were the suggestions and any change in scope was very well handled by their team. As a customer, wherever I had a suggestion they took it up without complaints even though it caused rework a couple of times. And whenever my suggestions were not very practical they provided the feedback based on practicality. We received continuous updates while the work was in progress. Completely happy with their workmanship.",
-    "name": "A home is a lifelong dream for many, and when you build or buy an apartment, it’s just a structure of bricks and walls. However, the dedication and expertise of your interior team, has brought life to those walls and turned it into a true home through your collaborative efforts.",
+    "name": "Arun Thamma",
     "role": ""
    }
   ]
@@ -212,29 +172,23 @@
  "aboutPage": {
   "heading": "About Decore Designz Studio – Interior Designers in Hyderabad",
   "intro": [
-   "A home should look beautiful and still feel like yours. Since 2014, Decore Designz has been creating personalized luxury interiors for homes, villas, apartments and offices across Hyderabad. Founded by Syed Javeed, we are a design-led studio where thoughtful planning meets warm, practical decor.",
-   "Since 2014, Decore Designz has been shaping homes across Hyderabad. We began in the city’s fastest-growing neighbourhoods, from the new apartments of Gachibowli and Kondapur to the villas of Jubilee Hills and Kokapet. Along the way we saw a pattern: homes handed over with interiors that looked good in a catalogue but didn’t fit the way families actually live.",
-   "Our approach is simple. We design for the people who will live in the space, not for a brochure. Every project begins with listening: to your routines, your cooking habits, your storage needs and the way you use each room. From there we create interiors that are practical, warm and personal, with kitchens that handle everyday cooking, wardrobes that fit real life, and rooms that feel as good as they look.",
-   "Today, Decore Designz is a full-service interior design studio serving residential and commercial clients across Hyderabad. With a decade of experience, we deliver thoughtful design, quality craftsmanship and transparent execution, building lasting relationships based on trust.",
-   "Every home has its own character. At Decore Designz Studio, we bring it to life through thoughtful layouts, refined finishes and carefully chosen materials. Explore our best interior design projects in Hyderabad, designed around the way people live.",
-   "We pair luxury aesthetics with real-life practicality. You get personalized design, 3D visuals, climate-smart materials, Vastu-friendly planning and one accountable team from concept to handover."
+   "A home should look beautiful and still feel like yours. Since 2014, Decore Designz has been creating personalized luxury interiors for homes, villas, apartments and offices across Hyderabad. Founded by Syed Javeed, we are a design-led studio where thoughtful planning meets warm, practical decor."
   ],
   "sections": [
    {
-    "heading": "Luxury should feel comfortable",
+    "heading": "Our Story",
     "paragraphs": [
-     "A beautiful room that you are afraid to sit in has failed. Our luxury interiors are made to be lived in, with finishes that look rich and handle daily life."
+     "Since 2014, Decore Designz has been shaping homes across Hyderabad. We began in the city’s fastest-growing neighbourhoods, from the new apartments of Gachibowli and Kondapur to the villas of Jubilee Hills and Kokapet. Along the way we saw a pattern: homes handed over with interiors that looked good in a catalogue but didn’t fit the way families actually live.",
+     "Our approach is simple. We design for the people who will live in the space, not for a brochure. Every project begins with listening: to your routines, your cooking habits, your storage needs and the way you use each room. From there we create interiors that are practical, warm and personal, with kitchens that handle everyday cooking, wardrobes that fit real life, and rooms that feel as good as they look.",
+     "Today, Decore Designz is a full-service interior design studio serving residential and commercial clients across Hyderabad. With a decade of experience, we deliver thoughtful design, quality craftsmanship and transparent execution, building lasting relationships based on trust."
     ]
    },
    {
-    "heading": "Design should feel personal",
+    "heading": "Our Design Philosophy",
     "paragraphs": [
-     "No templates, no copy-paste layouts. Your family, your habits, your taste and your budget shape the plan."
-    ]
-   },
-   {
-    "heading": "Promises should be kept",
-    "paragraphs": [
+     "We are not a catalogue studio. We are a team of designers, project managers, carpenters, electricians and stylists who care about how your home feels at 7 a.m. on a rushed weekday and at 9 p.m. when the family finally sits together.",
+     "A beautiful room that you are afraid to sit in has failed. Our luxury interiors are made to be lived in, with finishes that look rich and handle daily life.",
+     "No templates, no copy-paste layouts. Your family, your habits, your taste and your budget shape the plan.",
      "Honest pricing, written timelines and clear communication. If we give a date, we work to meet it."
     ]
    },
@@ -251,140 +205,21 @@
     ]
    },
    {
-    "heading": "Design Philosophy",
+    "heading": "Why Choose Decore Designz for Interior Design in Hyderabad?",
     "paragraphs": [
-     "Where Beauty Meets Function in Every Luxury Space.",
-     "We never design for photographs alone. We design for real life: for children racing through the hall, for guests arriving unannounced, for quiet evenings and noisy celebrations.",
-     "Sunlight spilling across a polished marble floor",
-     "The subtle fragrance of fresh flowers in a beautifully styled corner",
-     "Velvet cushions inviting you to sit a little longer",
-     "A softly lit pooja corner that brings instant calm",
-     "Warm ambient lighting that makes every evening feel special"
+     "Spice-proof kitchens, deep storage for festival vessels, calm pooja spaces, and layouts that handle joint families and surprise guests.",
+     "Design, civil work, carpentry, electrical, lighting and styling are coordinated by us, with one project manager as your single point of contact.",
+     "Layouts follow Vastu principles where the structure allows, in a clean, modern style."
     ]
    }
   ],
   "images": [
    "m015",
-   "m016"
+   "m016",
+   "m006",
+   "m007"
   ]
  },
- "servicePages": [
-  {
-   "slug": "bedroom-interior-designers-in-hyderabad",
-   "title": "Bedroom Interior Designers in Hyderabad",
-   "paragraphs": [
-    "Creating a stylish and personalized bedroom interior requires thoughtful planning, smart space utilization, and careful attention to every design detail. A well-designed bedroom should combine comfort, functionality, and aesthetics to create a relaxing and visually appealing environment. This process is often best achieved with the guidance and expertise of a skilled bedroom interior designer who understands modern layouts, furniture placement, lighting, color palettes, and smart storage solutions.",
-    "From selecting elegant décor and customized furniture to designing wardrobes and modern lighting concepts, every element contributes to the overall atmosphere of the room. Here is a helpful guide to inspire your bedroom interior design and help you create a comfortable, stylish, and personalized living space.",
-    "It should feel comfortable at the end of a long day, give you enough storage without feeling crowded, and have the right balance of light, materials and details to make the space feel like yours.",
-    "At Decore Designz, we design bedrooms around the people who use them. From the layout and wardrobe to lighting, furniture, colours and finishes, every decision is made with both comfort and everyday use in mind."
-   ],
-   "list": [],
-   "images": [
-    "m081",
-    "m082",
-    "m083",
-    "m084",
-    "m085",
-    "m086",
-    "m087",
-    "m088",
-    "m089",
-    "m090",
-    "m091",
-    "m092",
-    "m093"
-   ]
-  },
-  {
-   "slug": "modular-kitchen-interior-designers-in-hyderabad",
-   "title": "Modular Kitchen Interior Designers in Hyderabad",
-   "paragraphs": [
-    "At Decore Designz, we approach modular kitchen design differently. We first understand how you cook, what you need to store and how the kitchen fits into your everyday routine. Then we design the space around those requirements.",
-    "From layout and storage to materials, lighting and finishes, every element is considered as part of the whole.",
-    "An apartment kitchen may need to make the most of limited space. A larger home may have room for an island, breakfast counter or additional storage. The right design depends on the space and, more importantly, on the people using it.",
-    "Yes. You can begin with one bedroom, a modular kitchen, a wardrobe or a pooja unit and expand to the rest of the home later."
-   ],
-   "list": [],
-   "images": [
-    "m105",
-    "m106",
-    "m107",
-    "m108",
-    "m036",
-    "m109",
-    "m110",
-    "m111",
-    "m112",
-    "m113",
-    "m114"
-   ]
-  },
-  {
-   "slug": "living-room-interior-designers-in-hyderabad",
-   "title": "Living Room Interior Designers in Hyderabad",
-   "paragraphs": [
-    "It is where you sit after a long day, where family gathers, where guests are welcomed and where everyday moments happen without much thought.",
-    "At Decore Designz, we plan living spaces around how you use them—balancing comfortable furniture, movement, storage, lighting, materials and the overall character of your home.",
-    "From contemporary apartments to larger villas, we create living room interiors in Hyderabad that feel refined, comfortable and genuinely yours."
-   ],
-   "list": [],
-   "images": [
-    "m135",
-    "m136",
-    "m137",
-    "m138",
-    "m139",
-    "m140",
-    "m038",
-    "m034",
-    "m141",
-    "m142"
-   ]
-  },
-  {
-   "slug": "space-saving-interior-designers-in-hyderabad",
-   "title": "Space-Saving Interior Designers in Hyderabad",
-   "paragraphs": [
-    "At Decore Designz, we approach space-saving interiors by understanding how you use your home first. We look at movement, storage, furniture, light and the relationship between rooms before deciding what needs to be added.",
-    "It is to make the space work better while keeping it comfortable, open and personal.",
-    "A wardrobe that uses the full height of a wall can provide more storage without taking additional floor space. A well-planned TV unit can combine display and storage. A carefully positioned partition can define two areas without making either one feel closed in."
-   ],
-   "list": [],
-   "images": [
-    "m161",
-    "m160",
-    "m087",
-    "m086",
-    "m092",
-    "m093",
-    "m162",
-    "m163",
-    "m164",
-    "m165"
-   ]
-  },
-  {
-   "slug": "dining-room-interior-designers-in-hyderabad",
-   "title": "Dining Room Interior Designers in Hyderabad",
-   "paragraphs": [
-    "It is where the family comes together at the end of the day. Where guests stay a little longer than expected. Where conversations continue over another cup of tea. And sometimes, where homework, work and everyday life happen too.",
-    "From the dining table and seating to lighting, crockery storage, wall treatments and the connection with the living area, every element is planned to feel comfortable, balanced and connected to the rest of your home."
-   ],
-   "list": [],
-   "images": [
-    "m171",
-    "m172",
-    "m173",
-    "m174",
-    "m175",
-    "m176",
-    "m177",
-    "m178",
-    "m179",
-    "m180"
-   ]
-  }
- ],
  "process": {
   "heading": "Our Interior Design Process",
   "intro": "",
@@ -412,10 +247,6 @@
    {
     "title": "6. Handover",
     "text": "We complete the final checks and hand over the finished home."
-   },
-   {
-    "title": "Another client, Kranti Reddy, specifically described the project experience as smooth, with regular updates and site involvement through different phases of the work.",
-    "text": "Planning Your Home Interiors in Hyderabad?"
    }
   ]
  },
@@ -435,19 +266,67 @@
  "gallery": {
   "groups": [
    {
-    "title": "Interior Projects in Hyderabad",
+    "title": "Interior Projects in Kokapet",
     "images": [
      "m068",
      "m078",
-     "m004",
-     "m005",
-     "m006",
-     "m007",
-     "m008",
-     "m009",
-     "m010",
-     "m011"
+     "m207",
+     "m061",
+     "m208"
     ]
+   },
+   {
+    "title": "Interior Projects in Tellapur",
+    "images": [
+     "m069",
+     "m209",
+     "m210",
+     "m211",
+     "m139"
+    ]
+   },
+   {
+    "title": "Interior Projects in L.B. Nagar",
+    "images": [
+     "m047",
+     "m213",
+     "m214"
+    ]
+   }
+  ]
+ },
+ "blog": {
+  "intro": [],
+  "posts": [
+   {
+    "image": "m058",
+    "title": "RESIDENTIAL INTERIOR DESIGNERS IN HYDERABAD",
+    "text": "Choosing residential interior designers in Hyderabad is not simply about selecting attractive designs or comparing package prices. It is about finding a team that understands your home, plans around your lifestyle and takes responsibility for turning the approved design into a finished space."
+   },
+   {
+    "image": "m059",
+    "title": "INTERIOR DESIGNER IN HYDERABAD:",
+    "text": "Hiring an interior designer in Hyderabad is not just about choosing a design style, selecting finishes or deciding how your furniture should look. It is also about understanding who will take responsibility for your home once the work begins."
+   },
+   {
+    "image": "m060",
+    "title": "HOME INTERIOR DESIGNERS IN HYDERABAD",
+    "text": "Choosing home interior designers in Hyderabad is not simply about finding someone who can make an empty apartment look beautiful. It is about choosing a team that will make decisions, coordinate work, manage materials, handle problems and turn your home into a space that works long after the photographs are taken."
+   },
+   {
+    "image": "m204",
+    "title": "Vitrified, Porcelain and Ceramic Tiles: What's the Real Difference?",
+    "text": "Choosing tiles is not just about colour, size or finish. The tile body affects water absorption, durability, maintenance and where the material is suitable. Ceramic tiles are commonly chosen for walls and lighter-duty applications, while vitrified tiles are widely used for residential flooring because of their dense body and low water absorption. Porcelain tiles are a type of ceramic tile made to meet stricter performance requirements, although product terminology can overlap across manufacturers. The right choice depends on the tile’s technical specifications and the room where it will be installed."
+   },
+   {
+    "image": "m303",
+    "title": "Best Countertop Material for Indian Kitchens: Granite, Quartz, Solid Surface and Steel",
+    "text": "The best countertop material for an Indian kitchen depends on how frequently you cook, how much heat the surface encounters and how much maintenance you are comfortable with. Granite is generally the most practical choice for heavy Indian cooking, while quartz offers better colour consistency and stain resistance. Solid surface suits seamless designs, and stainless steel works well for hygiene-focused, functional kitchens."
+   },
+   {
+    "image": "m197",
+    "title": "Designing a Bedroom with the Bed Facing a Window",
+    "text": "A bed facing a window can make a bedroom feel brighter, more open and visually connected to the outdoors. However, the placement needs careful planning. Window height, natural light, privacy, curtain clearance and the position of bedside furniture all influence whether the arrangement works. The goal is to make the window part of the bedroom design without compromising comfort, functionality or the room’s overall balance."
    }
   ]
  },
@@ -456,86 +335,74 @@
   "intro": "Tell us a little about your home, what you need and how you would like it to feel. We’ll take the time to understand your requirements before discussing the design and execution possibilities."
  },
  "labels": {
-  "about": "About Us",
+  "about": "About",
   "services": "Services",
+  "process": "Process",
   "gallery": "Projects",
-  "contact": "Contact Us",
-  "process": "How We Work"
+  "team": "Team",
+  "blog": "Blog",
+  "contact": "Contact"
  },
  "footer": {
-  "about": "Full home interiors for villas and 2, 3 and 4BHK apartments, plus modular kitchens, living rooms and offices. Every project comes with 3D visuals, an itemised quotation and milestone-based payments, so you always know where your money goes.",
+  "about": "A home should look beautiful and still feel like yours. Since 2014, Decore Designz has been creating personalized luxury interiors for homes, villas, apartments and offices across Hyderabad. Founded by Syed Javeed, we are a design-led studio where thoughtful planning meets warm, practical decor.",
   "services": [
-   "Bedroom",
-   "Modular Kitchen",
-   "Living Room",
-   "Dining Room",
-   "Space Saving Interior",
-   "Office Interiors"
+   "Bedroom Interior Design",
+   "Modular Kitchen Design",
+   "Living Room Interior Design",
+   "Dining Room Interior Design",
+   "Office Interior Design",
+   "Space-Saving Interior Design"
   ]
  },
  "images": [
   {
-   "id": "m004",
-   "src": "/media/m004.webp",
-   "w": 600,
-   "h": 509,
-   "alt": "Interior Projects in Hyderabad by Decore Designz Interior Designer Studio, photo 3"
+   "id": "m001",
+   "src": "/media/m001.webp",
+   "w": 1200,
+   "h": 801,
+   "alt": "Interior by Decore Designz Interior Designer Studio, photo 1"
   },
   {
-   "id": "m005",
-   "src": "/media/m005.webp",
-   "w": 600,
-   "h": 509,
-   "alt": "Interior Projects in Hyderabad by Decore Designz Interior Designer Studio, photo 4"
+   "id": "m003",
+   "src": "/media/m003.webp",
+   "w": 1200,
+   "h": 801,
+   "alt": "Interior by Decore Designz Interior Designer Studio, photo 2"
   },
   {
    "id": "m006",
    "src": "/media/m006.webp",
    "w": 600,
    "h": 509,
-   "alt": "Interior Projects in Hyderabad by Decore Designz Interior Designer Studio, photo 5"
+   "alt": "Interior by Decore Designz Interior Designer Studio, photo 3"
   },
   {
    "id": "m007",
    "src": "/media/m007.webp",
    "w": 600,
    "h": 509,
-   "alt": "Interior Projects in Hyderabad by Decore Designz Interior Designer Studio, photo 6"
-  },
-  {
-   "id": "m008",
-   "src": "/media/m008.webp",
-   "w": 600,
-   "h": 509,
-   "alt": "Interior Projects in Hyderabad by Decore Designz Interior Designer Studio, photo 7"
-  },
-  {
-   "id": "m009",
-   "src": "/media/m009.webp",
-   "w": 600,
-   "h": 509,
-   "alt": "Interior Projects in Hyderabad by Decore Designz Interior Designer Studio, photo 8"
+   "alt": "Interior by Decore Designz Interior Designer Studio, photo 4"
   },
   {
    "id": "m010",
    "src": "/media/m010.webp",
    "w": 600,
    "h": 509,
-   "alt": "Interior Projects in Hyderabad by Decore Designz Interior Designer Studio, photo 9"
+   "alt": "Faq​ by Decore Designz Interior Designer Studio, photo 1"
   },
   {
    "id": "m011",
    "src": "/media/m011.webp",
    "w": 600,
    "h": 509,
-   "alt": "Interior Projects in Hyderabad by Decore Designz Interior Designer Studio, photo 10"
+   "alt": "Faq​ by Decore Designz Interior Designer Studio, photo 2"
   },
   {
    "id": "m015",
    "src": "/media/m015.webp",
    "w": 1200,
    "h": 675,
-   "alt": "Interior by Decore Designz Interior Designer Studio, photo 9"
+   "alt": "Interior by Decore Designz Interior Designer Studio, photo 7"
   },
   {
    "id": "m016",
@@ -668,7 +535,7 @@
    "src": "/media/m034.webp",
    "w": 805,
    "h": 683,
-   "alt": "Living Room Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 8"
+   "alt": "Bedroom Interiors by Decore Designz Interior Designer Studio, photo 1"
   },
   {
    "id": "m035",
@@ -682,7 +549,7 @@
    "src": "/media/m036.webp",
    "w": 805,
    "h": 683,
-   "alt": "Modular Kitchen Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 5"
+   "alt": "Wardrobes & Custom Storage by Decore Designz Interior Designer Studio, photo 1"
   },
   {
    "id": "m037",
@@ -696,7 +563,7 @@
    "src": "/media/m038.webp",
    "w": 805,
    "h": 683,
-   "alt": "Living Room Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 7"
+   "alt": "Decore Designz provides residential interior design services across Hyderabad for apartments, villas and larger homes. by Decore Designz Interior Designer Studio, photo 1"
   },
   {
    "id": "m039",
@@ -759,7 +626,7 @@
    "src": "/media/m047.webp",
    "w": 805,
    "h": 683,
-   "alt": "Contemporary Flat in L.B. Nagar by Decore Designz Interior Designer Studio, photo 1"
+   "alt": "Interior Projects in L.B. Nagar by Decore Designz Interior Designer Studio, photo 1"
   },
   {
    "id": "m048",
@@ -857,7 +724,7 @@
    "src": "/media/m061.webp",
    "w": 805,
    "h": 683,
-   "alt": "Our Latest Blogs by Decore Designz Interior Designer Studio, photo 7"
+   "alt": "Interior Projects in Kokapet by Decore Designz Interior Designer Studio, photo 4"
   },
   {
    "id": "m062",
@@ -906,14 +773,14 @@
    "src": "/media/m068.webp",
    "w": 805,
    "h": 683,
-   "alt": "Interior Projects in Hyderabad by Decore Designz Interior Designer Studio, photo 1"
+   "alt": "Interior Projects in Kokapet by Decore Designz Interior Designer Studio, photo 1"
   },
   {
    "id": "m069",
    "src": "/media/m069.webp",
    "w": 805,
    "h": 683,
-   "alt": "Modern Villa in Tellapur by Decore Designz Interior Designer Studio, photo 1"
+   "alt": "Interior Projects in Tellapur by Decore Designz Interior Designer Studio, photo 1"
   },
   {
    "id": "m070",
@@ -941,42 +808,42 @@
    "src": "/media/m073.webp",
    "w": 1600,
    "h": 873,
-   "alt": "Interior by Decore Designz Interior Designer Studio, photo 67"
+   "alt": "Interior by Decore Designz Interior Designer Studio, photo 65"
   },
   {
    "id": "m074",
    "src": "/media/m074.webp",
    "w": 1600,
    "h": 873,
-   "alt": "Interior by Decore Designz Interior Designer Studio, photo 68"
+   "alt": "Interior by Decore Designz Interior Designer Studio, photo 66"
   },
   {
    "id": "m075",
    "src": "/media/m075.webp",
    "w": 1600,
    "h": 873,
-   "alt": "Interior by Decore Designz Interior Designer Studio, photo 69"
+   "alt": "Interior by Decore Designz Interior Designer Studio, photo 67"
   },
   {
    "id": "m076",
    "src": "/media/m076.webp",
    "w": 871,
    "h": 669,
-   "alt": "Interior by Decore Designz Interior Designer Studio, photo 70"
+   "alt": "Interior by Decore Designz Interior Designer Studio, photo 68"
   },
   {
    "id": "m077",
    "src": "/media/m077.webp",
    "w": 1600,
    "h": 873,
-   "alt": "Interior by Decore Designz Interior Designer Studio, photo 71"
+   "alt": "Interior by Decore Designz Interior Designer Studio, photo 69"
   },
   {
    "id": "m078",
    "src": "/media/m078.webp",
    "w": 805,
    "h": 683,
-   "alt": "Interior Projects in Hyderabad by Decore Designz Interior Designer Studio, photo 2"
+   "alt": "Interior Projects in Kokapet by Decore Designz Interior Designer Studio, photo 2"
   },
   {
    "id": "m079",
@@ -997,91 +864,91 @@
    "src": "/media/m081.webp",
    "w": 1600,
    "h": 900,
-   "alt": "Bedroom Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 1"
+   "alt": "Bedroom Interior by Decore Designz Interior Designer Studio, photo 1"
   },
   {
    "id": "m082",
    "src": "/media/m082.webp",
    "w": 1600,
    "h": 900,
-   "alt": "Bedroom Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 2"
+   "alt": "Bedroom Interior by Decore Designz Interior Designer Studio, photo 2"
   },
   {
    "id": "m083",
    "src": "/media/m083.webp",
    "w": 1600,
    "h": 2133,
-   "alt": "Bedroom Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 3"
+   "alt": "Bedroom Interior by Decore Designz Interior Designer Studio, photo 3"
   },
   {
    "id": "m084",
    "src": "/media/m084.webp",
    "w": 1320,
    "h": 712,
-   "alt": "Bedroom Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 4"
+   "alt": "Bedroom Interior by Decore Designz Interior Designer Studio, photo 4"
   },
   {
    "id": "m085",
    "src": "/media/m085.webp",
    "w": 1600,
    "h": 1200,
-   "alt": "Bedroom Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 5"
+   "alt": "Bedroom Interior by Decore Designz Interior Designer Studio, photo 5"
   },
   {
    "id": "m086",
    "src": "/media/m086.webp",
    "w": 1600,
    "h": 900,
-   "alt": "Bedroom Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 6"
+   "alt": "Bedroom Interior by Decore Designz Interior Designer Studio, photo 6"
   },
   {
    "id": "m087",
    "src": "/media/m087.webp",
    "w": 1600,
    "h": 900,
-   "alt": "Bedroom Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 7"
+   "alt": "Bedroom Interior by Decore Designz Interior Designer Studio, photo 7"
   },
   {
    "id": "m088",
    "src": "/media/m088.webp",
    "w": 1600,
    "h": 1200,
-   "alt": "Bedroom Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 8"
+   "alt": "Bedroom Interior by Decore Designz Interior Designer Studio, photo 8"
   },
   {
    "id": "m089",
    "src": "/media/m089.webp",
    "w": 1600,
    "h": 748,
-   "alt": "Bedroom Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 9"
+   "alt": "Bedroom Interior by Decore Designz Interior Designer Studio, photo 9"
   },
   {
    "id": "m090",
    "src": "/media/m090.webp",
    "w": 300,
    "h": 140,
-   "alt": "Bedroom Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 10"
+   "alt": "Bedroom Interior by Decore Designz Interior Designer Studio, photo 10"
   },
   {
    "id": "m091",
    "src": "/media/m091.webp",
    "w": 836,
    "h": 627,
-   "alt": "Bedroom Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 11"
+   "alt": "Bedroom Interior by Decore Designz Interior Designer Studio, photo 11"
   },
   {
    "id": "m092",
    "src": "/media/m092.webp",
    "w": 1600,
    "h": 1200,
-   "alt": "Bedroom Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 12"
+   "alt": "Bedroom Interior by Decore Designz Interior Designer Studio, photo 12"
   },
   {
    "id": "m093",
    "src": "/media/m093.webp",
    "w": 300,
    "h": 225,
-   "alt": "Bedroom Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 13"
+   "alt": "Bedroom Interior by Decore Designz Interior Designer Studio, photo 13"
   },
   {
    "id": "m094",
@@ -1151,84 +1018,84 @@
    "src": "/media/m103.webp",
    "w": 1600,
    "h": 873,
-   "alt": "Real Bedroom Design Pictures: Decore Designz Projects by Decore Designz Interior Designer Studio, photo 1"
+   "alt": "Real Bedroom Design Pictures: Decore Designz Projects by Decore Designz Interior Designer Studio, photo 2"
   },
   {
    "id": "m104",
    "src": "/media/m104.webp",
    "w": 1600,
    "h": 1067,
-   "alt": "Real Bedroom Design Pictures: Decore Designz Projects by Decore Designz Interior Designer Studio, photo 2"
+   "alt": "Real Bedroom Design Pictures: Decore Designz Projects by Decore Designz Interior Designer Studio, photo 3"
   },
   {
    "id": "m105",
    "src": "/media/m105.webp",
    "w": 1600,
    "h": 900,
-   "alt": "Modular Kitchen Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 1"
+   "alt": "A Kitchen Designed Around How You Cook by Decore Designz Interior Designer Studio, photo 1"
   },
   {
    "id": "m106",
    "src": "/media/m106.webp",
    "w": 1600,
    "h": 2133,
-   "alt": "Modular Kitchen Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 2"
+   "alt": "A Kitchen Designed Around How You Cook by Decore Designz Interior Designer Studio, photo 2"
   },
   {
    "id": "m107",
    "src": "/media/m107.webp",
    "w": 1600,
    "h": 900,
-   "alt": "Modular Kitchen Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 3"
+   "alt": "A Kitchen Designed Around How You Cook by Decore Designz Interior Designer Studio, photo 3"
   },
   {
    "id": "m108",
    "src": "/media/m108.webp",
    "w": 1536,
    "h": 2048,
-   "alt": "Modular Kitchen Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 4"
+   "alt": "A Kitchen Designed Around How You Cook by Decore Designz Interior Designer Studio, photo 4"
   },
   {
    "id": "m109",
    "src": "/media/m109.webp",
    "w": 1600,
    "h": 1200,
-   "alt": "Modular Kitchen Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 6"
+   "alt": "A Kitchen Designed Around How You Cook by Decore Designz Interior Designer Studio, photo 6"
   },
   {
    "id": "m110",
    "src": "/media/m110.webp",
    "w": 965,
    "h": 543,
-   "alt": "Modular Kitchen Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 7"
+   "alt": "A Kitchen Designed Around How You Cook by Decore Designz Interior Designer Studio, photo 7"
   },
   {
    "id": "m111",
    "src": "/media/m111.webp",
    "w": 1600,
    "h": 900,
-   "alt": "Modular Kitchen Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 8"
+   "alt": "A Kitchen Designed Around How You Cook by Decore Designz Interior Designer Studio, photo 8"
   },
   {
    "id": "m112",
    "src": "/media/m112.webp",
    "w": 1600,
    "h": 900,
-   "alt": "Modular Kitchen Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 9"
+   "alt": "A Kitchen Designed Around How You Cook by Decore Designz Interior Designer Studio, photo 9"
   },
   {
    "id": "m113",
    "src": "/media/m113.webp",
    "w": 1536,
    "h": 2048,
-   "alt": "Modular Kitchen Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 10"
+   "alt": "A Kitchen Designed Around How You Cook by Decore Designz Interior Designer Studio, photo 10"
   },
   {
    "id": "m114",
    "src": "/media/m114.webp",
    "w": 1600,
    "h": 900,
-   "alt": "Modular Kitchen Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 11"
+   "alt": "A Kitchen Designed Around How You Cook by Decore Designz Interior Designer Studio, photo 11"
   },
   {
    "id": "m115",
@@ -1343,13 +1210,6 @@
    "alt": "U-Shaped Kitchen Design by Decore Designz Interior Designer Studio, photo 1"
   },
   {
-   "id": "m131",
-   "src": "/media/m131.webp",
-   "w": 1600,
-   "h": 900,
-   "alt": "L-Shaped Kitchen vs Parallel Kitchen by Decore Designz Interior Designer Studio, photo 1"
-  },
-  {
    "id": "m132",
    "src": "/media/m132.webp",
    "w": 1280,
@@ -1375,56 +1235,56 @@
    "src": "/media/m135.webp",
    "w": 1440,
    "h": 2560,
-   "alt": "Living Room Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 1"
+   "alt": "A Living Room Designed Around How You Live by Decore Designz Interior Designer Studio, photo 1"
   },
   {
    "id": "m136",
    "src": "/media/m136.webp",
    "w": 500,
    "h": 889,
-   "alt": "Living Room Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 2"
+   "alt": "A Living Room Designed Around How You Live by Decore Designz Interior Designer Studio, photo 2"
   },
   {
    "id": "m137",
    "src": "/media/m137.webp",
    "w": 1600,
    "h": 900,
-   "alt": "Living Room Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 3"
+   "alt": "A Living Room Designed Around How You Live by Decore Designz Interior Designer Studio, photo 3"
   },
   {
    "id": "m138",
    "src": "/media/m138.webp",
    "w": 1600,
    "h": 1200,
-   "alt": "Living Room Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 4"
+   "alt": "A Living Room Designed Around How You Live by Decore Designz Interior Designer Studio, photo 4"
   },
   {
    "id": "m139",
    "src": "/media/m139.webp",
    "w": 1600,
    "h": 1200,
-   "alt": "Living Room Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 5"
+   "alt": "Interior Projects in Tellapur by Decore Designz Interior Designer Studio, photo 5"
   },
   {
    "id": "m140",
    "src": "/media/m140.webp",
    "w": 1600,
    "h": 900,
-   "alt": "Living Room Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 6"
+   "alt": "A Living Room Designed Around How You Live by Decore Designz Interior Designer Studio, photo 6"
   },
   {
    "id": "m141",
    "src": "/media/m141.webp",
    "w": 1600,
    "h": 1200,
-   "alt": "Living Room Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 9"
+   "alt": "A Living Room Designed Around How You Live by Decore Designz Interior Designer Studio, photo 9"
   },
   {
    "id": "m142",
    "src": "/media/m142.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Living Room Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 10"
+   "alt": "A Living Room Designed Around How You Live by Decore Designz Interior Designer Studio, photo 10"
   },
   {
    "id": "m143",
@@ -1550,42 +1410,42 @@
    "src": "/media/m160.webp",
    "w": 596,
    "h": 707,
-   "alt": "Space-Saving Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 1"
+   "alt": "More From the Space You Already Have by Decore Designz Interior Designer Studio, photo 1"
   },
   {
    "id": "m161",
    "src": "/media/m161.webp",
    "w": 1920,
    "h": 1440,
-   "alt": "Space-Saving Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 2"
+   "alt": "More From the Space You Already Have by Decore Designz Interior Designer Studio, photo 2"
   },
   {
    "id": "m162",
    "src": "/media/m162.webp",
    "w": 1600,
    "h": 900,
-   "alt": "Space-Saving Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 7"
+   "alt": "More From the Space You Already Have by Decore Designz Interior Designer Studio, photo 7"
   },
   {
    "id": "m163",
    "src": "/media/m163.webp",
    "w": 1600,
    "h": 900,
-   "alt": "Space-Saving Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 8"
+   "alt": "More From the Space You Already Have by Decore Designz Interior Designer Studio, photo 8"
   },
   {
    "id": "m164",
    "src": "/media/m164.webp",
    "w": 300,
    "h": 169,
-   "alt": "Space-Saving Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 9"
+   "alt": "More From the Space You Already Have by Decore Designz Interior Designer Studio, photo 9"
   },
   {
    "id": "m165",
    "src": "/media/m165.webp",
    "w": 1200,
    "h": 675,
-   "alt": "Space-Saving Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 10"
+   "alt": "More From the Space You Already Have by Decore Designz Interior Designer Studio, photo 10"
   },
   {
    "id": "m166",
@@ -1620,77 +1480,77 @@
    "src": "/media/m170.webp",
    "w": 720,
    "h": 720,
-   "alt": "Decore Designz creates space-efficient residential interiors for apartments, flats and homes across Hyderabad. by Decore Designz Interior Designer Studio, photo 5"
+   "alt": "Decore Designz creates space-efficient residential interiors for apartments, flats and homes across Hyderabad. by Decore Designz Interior Designer Studio, photo 7"
   },
   {
    "id": "m171",
    "src": "/media/m171.webp",
    "w": 1280,
    "h": 2560,
-   "alt": "Dining Room Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 1"
+   "alt": "A Dining Space Made for More Than Meals by Decore Designz Interior Designer Studio, photo 1"
   },
   {
    "id": "m172",
    "src": "/media/m172.webp",
    "w": 1600,
    "h": 1200,
-   "alt": "Dining Room Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 2"
+   "alt": "A Dining Space Made for More Than Meals by Decore Designz Interior Designer Studio, photo 2"
   },
   {
    "id": "m173",
    "src": "/media/m173.webp",
    "w": 1600,
    "h": 1022,
-   "alt": "Dining Room Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 3"
+   "alt": "A Dining Space Made for More Than Meals by Decore Designz Interior Designer Studio, photo 3"
   },
   {
    "id": "m174",
    "src": "/media/m174.webp",
    "w": 1600,
    "h": 938,
-   "alt": "Dining Room Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 4"
+   "alt": "A Dining Space Made for More Than Meals by Decore Designz Interior Designer Studio, photo 4"
   },
   {
    "id": "m175",
    "src": "/media/m175.webp",
    "w": 768,
    "h": 450,
-   "alt": "Dining Room Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 5"
+   "alt": "A Dining Space Made for More Than Meals by Decore Designz Interior Designer Studio, photo 5"
   },
   {
    "id": "m176",
    "src": "/media/m176.webp",
    "w": 1600,
    "h": 900,
-   "alt": "Dining Room Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 6"
+   "alt": "A Dining Space Made for More Than Meals by Decore Designz Interior Designer Studio, photo 6"
   },
   {
    "id": "m177",
    "src": "/media/m177.webp",
    "w": 1273,
    "h": 692,
-   "alt": "Dining Room Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 7"
+   "alt": "A Dining Space Made for More Than Meals by Decore Designz Interior Designer Studio, photo 7"
   },
   {
    "id": "m178",
    "src": "/media/m178.webp",
    "w": 1280,
    "h": 720,
-   "alt": "Dining Room Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 8"
+   "alt": "A Dining Space Made for More Than Meals by Decore Designz Interior Designer Studio, photo 8"
   },
   {
    "id": "m179",
    "src": "/media/m179.webp",
    "w": 1600,
    "h": 800,
-   "alt": "Dining Room Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 9"
+   "alt": "A Dining Space Made for More Than Meals by Decore Designz Interior Designer Studio, photo 9"
   },
   {
    "id": "m180",
    "src": "/media/m180.webp",
    "w": 1099,
    "h": 670,
-   "alt": "Dining Room Interior Designers in Hyderabad by Decore Designz Interior Designer Studio, photo 10"
+   "alt": "A Dining Space Made for More Than Meals by Decore Designz Interior Designer Studio, photo 10"
   },
   {
    "id": "m181",
@@ -1732,14 +1592,14 @@
    "src": "/media/m186.webp",
    "w": 720,
    "h": 720,
-   "alt": "Dining Room Decorating Ideas by Decore Designz Interior Designer Studio, photo 6"
+   "alt": "Dining Room Decorating Ideas by Decore Designz Interior Designer Studio, photo 7"
   },
   {
    "id": "m187",
    "src": "/media/m187.webp",
    "w": 1600,
    "h": 900,
-   "alt": "Dining Room Decorating Ideas by Decore Designz Interior Designer Studio, photo 7"
+   "alt": "Dining Room Decorating Ideas by Decore Designz Interior Designer Studio, photo 8"
   },
   {
    "id": "m188",
@@ -1756,116 +1616,109 @@
    "alt": "Modern And Contemporary Interior Designing by Decore Designz Interior Designer Studio, photo 2"
   },
   {
-   "id": "m190",
-   "src": "/media/m190.webp",
-   "w": 1266,
-   "h": 1266,
-   "alt": "Modern And Contemporary Interior Designing by Decore Designz Interior Designer Studio, photo 3"
-  },
-  {
    "id": "m191",
    "src": "/media/m191.webp",
    "w": 1272,
    "h": 687,
-   "alt": "Blog by Decore Designz Interior Designer Studio, photo 4"
+   "alt": "Blog by Decore Designz Interior Designer Studio, photo 1"
   },
   {
    "id": "m192",
    "src": "/media/m192.webp",
    "w": 1600,
    "h": 873,
-   "alt": "Blog by Decore Designz Interior Designer Studio, photo 5"
+   "alt": "Blog by Decore Designz Interior Designer Studio, photo 2"
   },
   {
    "id": "m193",
    "src": "/media/m193.webp",
-   "w": 1920,
-   "h": 1440,
-   "alt": "Blog by Decore Designz Interior Designer Studio, photo 6"
+   "w": 1600,
+   "h": 1200,
+   "alt": "Interior by Decore Designz Interior Designer Studio, photo 183"
   },
   {
    "id": "m194",
    "src": "/media/m194.webp",
    "w": 1600,
    "h": 873,
-   "alt": "Blog by Decore Designz Interior Designer Studio, photo 8"
+   "alt": "Blog by Decore Designz Interior Designer Studio, photo 3"
   },
   {
    "id": "m195",
    "src": "/media/m195.webp",
    "w": 1320,
    "h": 713,
-   "alt": "Blog by Decore Designz Interior Designer Studio, photo 9"
+   "alt": "Blog by Decore Designz Interior Designer Studio, photo 4"
   },
   {
    "id": "m196",
    "src": "/media/m196.webp",
    "w": 1600,
    "h": 900,
-   "alt": "Blog by Decore Designz Interior Designer Studio, photo 11"
+   "alt": "Interior by Decore Designz Interior Designer Studio, photo 186"
   },
   {
    "id": "m197",
    "src": "/media/m197.webp",
    "w": 1255,
    "h": 685,
-   "alt": "Blog by Decore Designz Interior Designer Studio, photo 12"
+   "alt": "Designing a Bedroom with the Bed Facing a by Decore Designz Interior Designer Studio, photo 1"
   },
   {
    "id": "m198",
    "src": "/media/m198.webp",
-   "w": 1920,
-   "h": 1048,
-   "alt": "Blog by Decore Designz Interior Designer Studio, photo 13"
+   "w": 1600,
+   "h": 873,
+   "alt": "Blog by Decore Designz Interior Designer Studio, photo 5"
   },
   {
    "id": "m199",
    "src": "/media/m199.webp",
    "w": 1920,
    "h": 1440,
-   "alt": "Blog by Decore Designz Interior Designer Studio, photo 14"
+   "alt": "Blog by Decore Designz Interior Designer Studio, photo 6"
   },
   {
    "id": "m200",
    "src": "/media/m200.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Blog by Decore Designz Interior Designer Studio, photo 15"
+   "alt": "Blog by Decore Designz Interior Designer Studio, photo 7"
   },
   {
    "id": "m201",
    "src": "/media/m201.webp",
    "w": 898,
    "h": 703,
-   "alt": "Blog by Decore Designz Interior Designer Studio, photo 16"
+   "alt": "Blog by Decore Designz Interior Designer Studio, photo 8"
   },
   {
    "id": "m202",
    "src": "/media/m202.webp",
    "w": 1265,
    "h": 707,
-   "alt": "Blog by Decore Designz Interior Designer Studio, photo 17"
+   "alt": "Blog by Decore Designz Interior Designer Studio, photo 9"
   },
   {
    "id": "m203",
    "src": "/media/m203.webp",
    "w": 1600,
    "h": 900,
-   "alt": "Blog by Decore Designz Interior Designer Studio, photo 18"
+   "alt": "Blog by Decore Designz Interior Designer Studio, photo 10"
   },
   {
    "id": "m204",
    "src": "/media/m204.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Blog by Decore Designz Interior Designer Studio, photo 19"
+   "alt": "Vitrified, Porcelain and Ceramic Tiles: by Decore Designz Interior Designer Studio, photo 1"
   },
   {
    "id": "m205",
    "src": "/media/m205.webp",
    "w": 1214,
    "h": 768,
-   "alt": "Blog by Decore Designz Interior Designer Studio, photo 20"
+   "alt": "Blog by Decore Designz Interior Designer Studio, photo 11"
   },
   {
    "id": "m206",
@@ -1879,63 +1732,49 @@
    "src": "/media/m207.webp",
    "w": 805,
    "h": 683,
-   "alt": "Modern Home in Kokapet by Decore Designz Interior Designer Studio, photo 1"
+   "alt": "Interior Projects in Kokapet by Decore Designz Interior Designer Studio, photo 3"
   },
   {
    "id": "m208",
    "src": "/media/m208.webp",
    "w": 805,
    "h": 683,
-   "alt": "4BHK at DSR Classe, Kokapet by Decore Designz Interior Designer Studio, photo 1"
+   "alt": "Interior Projects in Kokapet by Decore Designz Interior Designer Studio, photo 5"
   },
   {
    "id": "m209",
    "src": "/media/m209.webp",
    "w": 805,
    "h": 683,
-   "alt": "3BHK Flat in Tellapur by Decore Designz Interior Designer Studio, photo 1"
+   "alt": "Interior Projects in Tellapur by Decore Designz Interior Designer Studio, photo 2"
   },
   {
    "id": "m210",
    "src": "/media/m210.webp",
    "w": 1920,
    "h": 2123,
-   "alt": "3BHK at Rajapushpa Imperia,Tellapur by Decore Designz Interior Designer Studio, photo 1"
+   "alt": "Interior Projects in Tellapur by Decore Designz Interior Designer Studio, photo 3"
   },
   {
    "id": "m211",
    "src": "/media/m211.webp",
    "w": 1093,
    "h": 704,
-   "alt": "3BHK at My Home Sayuk, Tellapur by Decore Designz Interior Designer Studio, photo 1"
-  },
-  {
-   "id": "m212",
-   "src": "/media/m212.webp",
-   "w": 805,
-   "h": 683,
-   "alt": "3BHK Interior Design in Kompally by Decore Designz Interior Designer Studio, photo 1"
+   "alt": "Interior Projects in Tellapur by Decore Designz Interior Designer Studio, photo 4"
   },
   {
    "id": "m213",
    "src": "/media/m213.webp",
    "w": 805,
    "h": 683,
-   "alt": "Contemporary Flat in L.B. Nagar by Decore Designz Interior Designer Studio, photo 1"
+   "alt": "Interior Projects in L.B. Nagar by Decore Designz Interior Designer Studio, photo 2"
   },
   {
    "id": "m214",
    "src": "/media/m214.webp",
    "w": 1920,
    "h": 1047,
-   "alt": "Contemporary Flat in L.B. Nagar by Decore Designz Interior Designer Studio, photo 2"
-  },
-  {
-   "id": "m215",
-   "src": "/media/m215.webp",
-   "w": 805,
-   "h": 683,
-   "alt": "Modern Villa In Tukkuguda by Decore Designz Interior Designer Studio, photo 1"
+   "alt": "Interior Projects in L.B. Nagar by Decore Designz Interior Designer Studio, photo 3"
   },
   {
    "id": "m216",
@@ -2071,13 +1910,6 @@
    "alt": "Interior Design Transformation | Raw to Finished Look by Decore Designz Interior Designer Studio, photo 1"
   },
   {
-   "id": "m235",
-   "src": "/media/m235.webp",
-   "w": 900,
-   "h": 1600,
-   "alt": "Living Area Interior Design | Modern Home Ideas by Decore Designz Interior Designer Studio, photo 1"
-  },
-  {
    "id": "m236",
    "src": "/media/m236.webp",
    "w": 736,
@@ -2144,404 +1976,411 @@
    "id": "m245",
    "src": "/media/m245.webp",
    "w": 1920,
-   "h": 1080,
-   "alt": "Living Room Guide by Decore Designz Interior Designer Studio, photo 1"
+   "h": 1047,
+   "alt": "Modular kitchen Guide by Decore Designz Interior Designer Studio, photo 1"
   },
   {
    "id": "m246",
    "src": "/media/m246.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Living Room Guide by Decore Designz Interior Designer Studio, photo 2"
+   "alt": "Living Room Guide by Decore Designz Interior Designer Studio, photo 1"
   },
   {
    "id": "m247",
    "src": "/media/m247.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Dining Room Guide by Decore Designz Interior Designer Studio, photo 1"
+   "alt": "Living Room Guide by Decore Designz Interior Designer Studio, photo 2"
   },
   {
    "id": "m248",
    "src": "/media/m248.webp",
    "w": 1920,
-   "h": 1047,
-   "alt": "Dining Room Guide by Decore Designz Interior Designer Studio, photo 2"
+   "h": 1080,
+   "alt": "Dining Room Guide by Decore Designz Interior Designer Studio, photo 1"
   },
   {
    "id": "m249",
    "src": "/media/m249.webp",
    "w": 1920,
    "h": 1047,
-   "alt": "Kid's Room Guide by Decore Designz Interior Designer Studio, photo 1"
+   "alt": "Dining Room Guide by Decore Designz Interior Designer Studio, photo 2"
   },
   {
    "id": "m250",
    "src": "/media/m250.webp",
    "w": 1920,
-   "h": 1080,
-   "alt": "Kid's Room Guide by Decore Designz Interior Designer Studio, photo 2"
+   "h": 1047,
+   "alt": "Kid's Room Guide by Decore Designz Interior Designer Studio, photo 1"
   },
   {
    "id": "m251",
    "src": "/media/m251.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Bathroom Design Guide by Decore Designz Interior Designer Studio, photo 1"
+   "alt": "Kid's Room Guide by Decore Designz Interior Designer Studio, photo 2"
   },
   {
    "id": "m252",
    "src": "/media/m252.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Bathroom Design Guide by Decore Designz Interior Designer Studio, photo 2"
+   "alt": "Bathroom Design Guide by Decore Designz Interior Designer Studio, photo 1"
   },
   {
    "id": "m253",
    "src": "/media/m253.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Bathroom Design Guide by Decore Designz Interior Designer Studio, photo 2"
+  },
+  {
+   "id": "m254",
+   "src": "/media/m254.webp",
    "w": 1227,
    "h": 720,
    "alt": "Bathroom Design Guide by Decore Designz Interior Designer Studio, photo 3"
   },
   {
-   "id": "m254",
-   "src": "/media/m254.webp",
+   "id": "m255",
+   "src": "/media/m255.webp",
    "w": 1311,
    "h": 720,
    "alt": "Bathroom Design Guide by Decore Designz Interior Designer Studio, photo 4"
   },
   {
-   "id": "m255",
-   "src": "/media/m255.webp",
-   "w": 1600,
-   "h": 792,
-   "alt": "Design That Starts With How You Live by Decore Designz Interior Designer Studio, photo 1"
-  },
-  {
    "id": "m256",
    "src": "/media/m256.webp",
    "w": 1600,
-   "h": 900,
-   "alt": "Kondapur 3BHK by Decore Designz Interior Designer Studio, photo 1"
+   "h": 792,
+   "alt": "Design That Starts With How You Live by Decore Designz Interior Designer Studio, photo 1"
   },
   {
    "id": "m257",
    "src": "/media/m257.webp",
    "w": 1600,
    "h": 900,
-   "alt": "Aparna serenity by Decore Designz Interior Designer Studio, photo 1"
+   "alt": "Kondapur 3BHK by Decore Designz Interior Designer Studio, photo 1"
   },
   {
    "id": "m258",
    "src": "/media/m258.webp",
    "w": 1600,
-   "h": 873,
-   "alt": "My Home Krishe by Decore Designz Interior Designer Studio, photo 1"
+   "h": 900,
+   "alt": "Aparna serenity by Decore Designz Interior Designer Studio, photo 1"
   },
   {
    "id": "m259",
    "src": "/media/m259.webp",
    "w": 1600,
-   "h": 900,
-   "alt": "Villa Interior by Decore Designz Interior Designer Studio, photo 1"
+   "h": 873,
+   "alt": "My Home Krishe by Decore Designz Interior Designer Studio, photo 1"
   },
   {
    "id": "m260",
    "src": "/media/m260.webp",
-   "w": 1280,
-   "h": 963,
-   "alt": "2. Luxury Villa Living Room Design Ideas by Decore Designz Interior Designer Studio, photo 1"
+   "w": 1600,
+   "h": 900,
+   "alt": "Villa Interior by Decore Designz Interior Designer Studio, photo 1"
   },
   {
    "id": "m261",
    "src": "/media/m261.webp",
    "w": 1280,
    "h": 963,
-   "alt": "2. Luxury Villa Living Room Design Ideas by Decore Designz Interior Designer Studio, photo 2"
+   "alt": "2. Luxury Villa Living Room Design Ideas by Decore Designz Interior Designer Studio, photo 1"
   },
   {
    "id": "m262",
    "src": "/media/m262.webp",
    "w": 1280,
    "h": 963,
-   "alt": "2. Luxury Villa Living Room Design Ideas by Decore Designz Interior Designer Studio, photo 3"
+   "alt": "2. Luxury Villa Living Room Design Ideas by Decore Designz Interior Designer Studio, photo 2"
   },
   {
    "id": "m263",
    "src": "/media/m263.webp",
    "w": 1280,
    "h": 963,
-   "alt": "2. Luxury Villa Living Room Design Ideas by Decore Designz Interior Designer Studio, photo 4"
+   "alt": "2. Luxury Villa Living Room Design Ideas by Decore Designz Interior Designer Studio, photo 3"
   },
   {
    "id": "m264",
    "src": "/media/m264.webp",
    "w": 1280,
    "h": 963,
-   "alt": "2. Luxury Villa Living Room Design Ideas by Decore Designz Interior Designer Studio, photo 5"
+   "alt": "2. Luxury Villa Living Room Design Ideas by Decore Designz Interior Designer Studio, photo 4"
   },
   {
    "id": "m265",
    "src": "/media/m265.webp",
    "w": 1280,
    "h": 963,
-   "alt": "2. Luxury Villa Living Room Design Ideas by Decore Designz Interior Designer Studio, photo 6"
+   "alt": "2. Luxury Villa Living Room Design Ideas by Decore Designz Interior Designer Studio, photo 5"
   },
   {
    "id": "m266",
    "src": "/media/m266.webp",
+   "w": 1280,
+   "h": 963,
+   "alt": "2. Luxury Villa Living Room Design Ideas by Decore Designz Interior Designer Studio, photo 6"
+  },
+  {
+   "id": "m267",
+   "src": "/media/m267.webp",
    "w": 1152,
    "h": 864,
    "alt": "2. Luxury Villa Living Room Design Ideas by Decore Designz Interior Designer Studio, photo 7"
   },
   {
-   "id": "m267",
-   "src": "/media/m267.webp",
+   "id": "m268",
+   "src": "/media/m268.webp",
    "w": 960,
    "h": 1280,
    "alt": "2. Luxury Villa Living Room Design Ideas by Decore Designz Interior Designer Studio, photo 8"
   },
   {
-   "id": "m268",
-   "src": "/media/m268.webp",
+   "id": "m269",
+   "src": "/media/m269.webp",
    "w": 1152,
    "h": 864,
    "alt": "2. Luxury Villa Living Room Design Ideas by Decore Designz Interior Designer Studio, photo 9"
   },
   {
-   "id": "m269",
-   "src": "/media/m269.webp",
+   "id": "m270",
+   "src": "/media/m270.webp",
    "w": 1280,
    "h": 963,
    "alt": "2. Luxury Villa Living Room Design Ideas by Decore Designz Interior Designer Studio, photo 10"
   },
   {
-   "id": "m270",
-   "src": "/media/m270.webp",
+   "id": "m271",
+   "src": "/media/m271.webp",
    "w": 1200,
    "h": 672,
    "alt": "3. Luxury Villa Bedroom Interior Photos by Decore Designz Interior Designer Studio, photo 1"
-  },
-  {
-   "id": "m271",
-   "src": "/media/m271.webp",
-   "w": 1600,
-   "h": 900,
-   "alt": "3. Luxury Villa Bedroom Interior Photos by Decore Designz Interior Designer Studio, photo 2"
   },
   {
    "id": "m272",
    "src": "/media/m272.webp",
    "w": 1600,
    "h": 900,
-   "alt": "3. Luxury Villa Bedroom Interior Photos by Decore Designz Interior Designer Studio, photo 3"
+   "alt": "3. Luxury Villa Bedroom Interior Photos by Decore Designz Interior Designer Studio, photo 2"
   },
   {
    "id": "m273",
    "src": "/media/m273.webp",
    "w": 1600,
    "h": 900,
-   "alt": "3. Luxury Villa Bedroom Interior Photos by Decore Designz Interior Designer Studio, photo 4"
+   "alt": "3. Luxury Villa Bedroom Interior Photos by Decore Designz Interior Designer Studio, photo 3"
   },
   {
    "id": "m274",
    "src": "/media/m274.webp",
+   "w": 1600,
+   "h": 900,
+   "alt": "3. Luxury Villa Bedroom Interior Photos by Decore Designz Interior Designer Studio, photo 4"
+  },
+  {
+   "id": "m275",
+   "src": "/media/m275.webp",
    "w": 1273,
    "h": 693,
    "alt": "3. Luxury Villa Bedroom Interior Photos by Decore Designz Interior Designer Studio, photo 6"
   },
   {
-   "id": "m275",
-   "src": "/media/m275.webp",
+   "id": "m276",
+   "src": "/media/m276.webp",
    "w": 1200,
    "h": 645,
    "alt": "4. Modern Villa Kitchen Design Photos by Decore Designz Interior Designer Studio, photo 1"
   },
   {
-   "id": "m276",
-   "src": "/media/m276.webp",
+   "id": "m277",
+   "src": "/media/m277.webp",
    "w": 1259,
    "h": 710,
    "alt": "4. Modern Villa Kitchen Design Photos by Decore Designz Interior Designer Studio, photo 2"
-  },
-  {
-   "id": "m277",
-   "src": "/media/m277.webp",
-   "w": 1280,
-   "h": 963,
-   "alt": "4. Modern Villa Kitchen Design Photos by Decore Designz Interior Designer Studio, photo 3"
   },
   {
    "id": "m278",
    "src": "/media/m278.webp",
    "w": 1280,
    "h": 963,
-   "alt": "4. Modern Villa Kitchen Design Photos by Decore Designz Interior Designer Studio, photo 4"
+   "alt": "4. Modern Villa Kitchen Design Photos by Decore Designz Interior Designer Studio, photo 3"
   },
   {
    "id": "m279",
    "src": "/media/m279.webp",
-   "w": 1600,
-   "h": 900,
-   "alt": "5. Contemporary Villa Interiors with Wood and Neutral Colours by Decore Designz Interior Designer Studio, photo 1"
+   "w": 1280,
+   "h": 963,
+   "alt": "4. Modern Villa Kitchen Design Photos by Decore Designz Interior Designer Studio, photo 4"
   },
   {
    "id": "m280",
    "src": "/media/m280.webp",
    "w": 1600,
    "h": 900,
-   "alt": "5. Contemporary Villa Interiors with Wood and Neutral Colours by Decore Designz Interior Designer Studio, photo 2"
+   "alt": "5. Contemporary Villa Interiors with Wood and Neutral Colours by Decore Designz Interior Designer Studio, photo 1"
   },
   {
    "id": "m281",
    "src": "/media/m281.webp",
    "w": 1600,
    "h": 900,
-   "alt": "5. Contemporary Villa Interiors with Wood and Neutral Colours by Decore Designz Interior Designer Studio, photo 3"
+   "alt": "5. Contemporary Villa Interiors with Wood and Neutral Colours by Decore Designz Interior Designer Studio, photo 2"
   },
   {
    "id": "m282",
    "src": "/media/m282.webp",
+   "w": 1600,
+   "h": 900,
+   "alt": "5. Contemporary Villa Interiors with Wood and Neutral Colours by Decore Designz Interior Designer Studio, photo 3"
+  },
+  {
+   "id": "m283",
+   "src": "/media/m283.webp",
    "w": 1317,
    "h": 715,
    "alt": "At a glance by Decore Designz Interior Designer Studio, photo 1"
   },
   {
-   "id": "m283",
-   "src": "/media/m283.webp",
+   "id": "m284",
+   "src": "/media/m284.webp",
    "w": 1600,
    "h": 900,
    "alt": "What homeowners often overlook when comparing interior packages by Decore Designz Interior Designer Studio, photo 1"
   },
   {
-   "id": "m284",
-   "src": "/media/m284.webp",
+   "id": "m285",
+   "src": "/media/m285.webp",
    "w": 1280,
    "h": 854,
    "alt": "At a glance: Bathroom design ideas that stand the test of time by Decore Designz Interior Designer Studio, photo 1"
   },
   {
-   "id": "m285",
-   "src": "/media/m285.webp",
+   "id": "m286",
+   "src": "/media/m286.webp",
    "w": 1280,
    "h": 850,
    "alt": "How Decore Designz Studio Approaches Bathroom Design by Decore Designz Interior Designer Studio, photo 1"
   },
   {
-   "id": "m286",
-   "src": "/media/m286.webp",
+   "id": "m287",
+   "src": "/media/m287.webp",
    "w": 1067,
    "h": 741,
    "alt": "At a glance by Decore Designz Interior Designer Studio, photo 1"
   },
   {
-   "id": "m287",
-   "src": "/media/m287.webp",
+   "id": "m288",
+   "src": "/media/m288.webp",
    "w": 1314,
    "h": 713,
    "alt": "At a Glance: Home Interior Design in Secunderabad by Decore Designz Interior Designer Studio, photo 1"
   },
   {
-   "id": "m288",
-   "src": "/media/m288.webp",
+   "id": "m289",
+   "src": "/media/m289.webp",
    "w": 1600,
    "h": 900,
    "alt": "1. Space planning that makes everyday life easier by Decore Designz Interior Designer Studio, photo 1"
   },
   {
-   "id": "m289",
-   "src": "/media/m289.webp",
+   "id": "m290",
+   "src": "/media/m290.webp",
    "w": 805,
    "h": 683,
    "alt": "Finding an Interior Designer Around Monda Market, Chilakalguda and Other Secunderabad Areas by Decore Designz Interior Designer Studio, photo 1"
   },
   {
-   "id": "m290",
-   "src": "/media/m290.webp",
+   "id": "m291",
+   "src": "/media/m291.webp",
    "w": 1080,
    "h": 1920,
    "alt": "Our Process by Decore Designz Interior Designer Studio, photo 1"
   },
   {
-   "id": "m291",
-   "src": "/media/m291.webp",
+   "id": "m292",
+   "src": "/media/m292.webp",
    "w": 1600,
    "h": 900,
    "alt": "Plan Your Home Interiors with Decore Designz Studio by Decore Designz Interior Designer Studio, photo 1"
   },
   {
-   "id": "m292",
-   "src": "/media/m292.webp",
+   "id": "m293",
+   "src": "/media/m293.webp",
    "w": 1920,
    "h": 1440,
    "alt": "Bedroom Design Ideas for 10x10 and 10x12 by Decore Designz Interior Designer Studio, photo 2"
   },
   {
-   "id": "m293",
-   "src": "/media/m293.webp",
+   "id": "m294",
+   "src": "/media/m294.webp",
    "w": 1920,
    "h": 1080,
    "alt": "7 Things to Check Before You Hand Over Your Keys by Decore Designz Interior Designer Studio, photo 1"
   },
   {
-   "id": "m294",
-   "src": "/media/m294.webp",
+   "id": "m295",
+   "src": "/media/m295.webp",
    "w": 1600,
    "h": 901,
    "alt": "4. Ask What the Quotation Actually Includes by Decore Designz Interior Designer Studio, photo 1"
   },
   {
-   "id": "m295",
-   "src": "/media/m295.webp",
+   "id": "m296",
+   "src": "/media/m296.webp",
    "w": 1920,
    "h": 1080,
    "alt": "7. Ask What Happens After Handover by Decore Designz Interior Designer Studio, photo 1"
   },
   {
-   "id": "m296",
-   "src": "/media/m296.webp",
+   "id": "m297",
+   "src": "/media/m297.webp",
    "w": 1270,
    "h": 682,
    "alt": "Material Choices for 2BHK and 3BHK Apartments: Where to Spend and Where to Save by Decore Designz Interior Designer Studio, photo 1"
   },
   {
-   "id": "m297",
-   "src": "/media/m297.webp",
+   "id": "m298",
+   "src": "/media/m298.webp",
    "w": 1266,
    "h": 688,
    "alt": "1. Design That Reflects Your Lifestyle by Decore Designz Interior Designer Studio, photo 1"
-  },
-  {
-   "id": "m298",
-   "src": "/media/m298.webp",
-   "w": 1600,
-   "h": 901,
-   "alt": "Plan Your Home with Decore Designz Studio by Decore Designz Interior Designer Studio, photo 1"
   },
   {
    "id": "m299",
    "src": "/media/m299.webp",
    "w": 1600,
    "h": 901,
-   "alt": "Top Interior Designers in Hyderabad: 8 Criteria to Shortlist the Right One by Decore Designz Interior Designer Studio, photo 1"
+   "alt": "Plan Your Home with Decore Designz Studio by Decore Designz Interior Designer Studio, photo 1"
   },
   {
    "id": "m300",
    "src": "/media/m300.webp",
    "w": 1600,
    "h": 901,
-   "alt": "Arun Thamma by Decore Designz Interior Designer Studio, photo 1"
+   "alt": "Top Interior Designers in Hyderabad: 8 Criteria to Shortlist the Right One by Decore Designz Interior Designer Studio, photo 1"
   },
   {
    "id": "m301",
    "src": "/media/m301.webp",
    "w": 1600,
    "h": 901,
-   "alt": "6. A Luxury Home Should Reflect the People Living in It by Decore Designz Interior Designer Studio, photo 1"
+   "alt": "Arun Thamma by Decore Designz Interior Designer Studio, photo 1"
   },
   {
    "id": "m302",
    "src": "/media/m302.webp",
+   "w": 1600,
+   "h": 901,
+   "alt": "6. A Luxury Home Should Reflect the People Living in It by Decore Designz Interior Designer Studio, photo 1"
+  },
+  {
+   "id": "m303",
+   "src": "/media/m303.webp",
    "w": 1280,
    "h": 720,
    "alt": "Best Countertop Material for Indian Kitchens: Granite, Quartz, Solid Surface and Steel by Decore Designz Interior Designer Studio, photo 1"
@@ -2607,48 +2446,43 @@
    "path": "/bedroom-interior-designer-in-hyderebad",
    "from": "/bedroom-interior-designer-in-hyderebad",
    "label": "Bedroom Interior",
-   "kind": "service",
-   "ref": "bedroom-interior-designers-in-hyderabad",
-   "more": "bedroom-interior-designer-in-hyderebad-more"
+   "kind": "faq",
+   "ref": "bedroom-interior-designer-in-hyderebad"
   },
   {
    "path": "/modular-kitchen-interior-designer-in-hyderabad",
    "from": "/modular-kitchen-interior-designer-in-hyderabad",
    "label": "Modular Kitchen",
-   "kind": "service",
-   "ref": "modular-kitchen-interior-designers-in-hyderabad",
-   "more": "modular-kitchen-interior-designer-in-hyderabad-more"
+   "kind": "faq",
+   "ref": "modular-kitchen-interior-designer-in-hyderabad"
   },
   {
    "path": "/living-room-interior-designer-in-hyderabad",
    "from": "/living-room-interior-designer-in-hyderabad",
    "label": "Living Room",
-   "kind": "service",
-   "ref": "living-room-interior-designers-in-hyderabad",
-   "more": "living-room-interior-designer-in-hyderabad-more"
+   "kind": "page",
+   "ref": "living-room-interior-designer-in-hyderabad"
   },
   {
    "path": "/space-saving-interior-designer-hyderabad",
    "from": "/space-saving-interior-designer-hyderabad",
    "label": "Space Saving Interior",
-   "kind": "service",
-   "ref": "space-saving-interior-designers-in-hyderabad",
-   "more": "space-saving-interior-designer-hyderabad-more"
+   "kind": "faq",
+   "ref": "space-saving-interior-designer-hyderabad"
   },
   {
    "path": "/dining-room-interior-designer-in-hyderabad",
    "from": "/dining-room-interior-designer-in-hyderabad",
    "label": "Dining Room",
-   "kind": "service",
-   "ref": "dining-room-interior-designers-in-hyderabad",
-   "more": "dining-room-interior-designer-in-hyderabad-more"
+   "kind": "page",
+   "ref": "dining-room-interior-designer-in-hyderabad"
   },
   {
    "path": "/interior-design-blog-hyderabad",
    "from": "/interior-design-blog-hyderabad",
    "label": "Blog",
-   "kind": "page",
-   "ref": "interior-design-blog-hyderabad"
+   "kind": "blog",
+   "more": "interior-design-blog-hyderabad-more"
   },
   {
    "path": "/interior-design-projects-in-hyderabad",
@@ -2786,7 +2620,7 @@
   {
    "path": "/best-interior-designers-in-hyderabad",
    "from": "/best-interior-designers-in-hyderabad",
-   "label": "Best Interior Designers in Hyderabad: How to",
+   "label": "Team",
    "kind": "team",
    "more": "best-interior-designers-in-hyderabad-more"
   },
@@ -2984,7 +2818,7 @@
      "path": "/vitrified-porcelain-and-ceramic-tiles"
     },
     {
-     "label": "Best Interior Designers in Hyderabad: How to",
+     "label": "Team",
      "path": "/best-interior-designers-in-hyderabad"
     },
     {
@@ -3021,38 +2855,6 @@
    "intro": [],
    "sections": [
     {
-     "heading": "Interior Design in Hyderabad That Works for Real Life",
-     "paragraphs": [
-      "We are not a catalogue studio. We are a team of designers, project managers, carpenters, electricians and stylists who care about how your home feels at 7 a.m. on a rushed weekday and at 9 p.m. when the family finally sits together."
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "We design around how you actually live",
-     "paragraphs": [
-      "Spice-proof kitchens, deep storage for festival vessels, calm pooja spaces, and layouts that handle joint families and surprise guests."
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "You deal with one team, not five vendors",
-     "paragraphs": [
-      "Design, civil work, carpentry, electrical, lighting and styling are coordinated by us, with one project manager as your single point of contact."
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "We respect Vastu without making your home look dated",
-     "paragraphs": [
-      "Layouts follow Vastu principles where the structure allows, in a clean, modern style."
-     ],
-     "list": [],
-     "images": []
-    },
-    {
      "heading": "Our Journey",
      "paragraphs": [
       "Syed Javeed founded Decore Designz in Hyderabad with a focus on personalized home interiors.",
@@ -3072,7 +2874,8 @@
       "Every client and every home is different. Here’s what some of them shared about working with Decore Designz – from the first meeting to the handover.",
       "Hai this is kranti I would like to say big thanks to Decore Designz. Javeed and team for the wonderful work being done at our flat. We started searching and met many other interior designers and decided to go with Decore Designz after our first discussion with Mr. Javeed. In our first interaction itself, we have gained confidence that he would deliver the best and our expectations came true finally. Best thing about Decore Designz was the operations team.",
       "It was pretty smooth and always received updates about our project in real time. The overall experience was great at Decore Designz as hassle free and that was the most important reason why I choose Decore Designz. They have owned the flat and delivered what was promised before. Usually he(Javeed) visits the site in every phase of the work & guides his team to get the perfect output as per the 3d designs.",
-      "Decore Designz is the one of best interior designing firm we would recommend to everyone who are looking best and good interiors for their house."
+      "Decore Designz is the one of best interior designing firm we would recommend to everyone who are looking best and good interiors for their house.",
+      "A home is a lifelong dream for many, and when you build or buy an apartment, it’s just a structure of bricks and walls. However, the dedication and expertise of your interior team, has brought life to those walls and turned it into a true home through your collaborative efforts."
      ],
      "list": [],
      "images": []
@@ -3098,6 +2901,15 @@
       "Stylists and site supervisors who finish the final details"
      ],
      "images": []
+    },
+    {
+     "heading": "Faq​",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m010",
+      "m011"
+     ]
     },
     {
      "heading": "Let’s Design the Luxury Home You’ve Always Imagined",
@@ -4879,17 +4691,19 @@
    "sections": [
     {
      "heading": "Our Interior Designing Services",
-     "paragraphs": [],
-     "list": [],
-     "images": [
-      "m072"
-     ]
-    },
-    {
-     "heading": "Bedroom Interior Design",
      "paragraphs": [
       "Our bedroom interior services may include:",
-      "The aim is to create a restful bedroom with a balanced combination of comfort, functionality, and visual character."
+      "The aim is to create a restful bedroom with a balanced combination of comfort, functionality, and visual character.",
+      "Our modular kitchen design services may include:",
+      "We consider how the kitchen will be used every day so that the final design supports both appearance and workflow.",
+      "We plan living rooms interior design around furniture proportions, movement, lighting, storage, and the relationship between the living area and other rooms.",
+      "Our living room interior services may include:",
+      "Every element should contribute to a comfortable and visually connected space.",
+      "Our dining room interior services may include:",
+      "We plan office interiors around work requirements, available space, storage, lighting, technology, and the overall atmosphere you want to create.",
+      "Our office interior services may include:",
+      "The result should be organised, functional, and comfortable for extended periods of work.",
+      "We focus on improving movement, storage, and usability while keeping the space visually clean."
      ],
      "list": [
       "Bed and bedside table planning",
@@ -4899,17 +4713,7 @@
       "Ambient and task lighting",
       "Colour and material selection",
       "Curtains and soft furnishings",
-      "Storage solutions"
-     ],
-     "images": []
-    },
-    {
-     "heading": "Modular Kitchen Design",
-     "paragraphs": [
-      "Our modular kitchen design services may include:",
-      "We consider how the kitchen will be used every day so that the final design supports both appearance and workflow."
-     ],
-     "list": [
+      "Storage solutions",
       "Kitchen layout planning",
       "Cabinet and drawer design",
       "Countertop selection",
@@ -4918,18 +4722,7 @@
       "Hardware selection",
       "Cabinet finishes",
       "Lighting planning",
-      "Easy-maintenance material options"
-     ],
-     "images": []
-    },
-    {
-     "heading": "Living Room Interior Design",
-     "paragraphs": [
-      "We plan living rooms interior design around furniture proportions, movement, lighting, storage, and the relationship between the living area and other rooms.",
-      "Our living room interior services may include:",
-      "Every element should contribute to a comfortable and visually connected space."
-     ],
-     "list": [
+      "Easy-maintenance material options",
       "Sofa and furniture layout",
       "TV unit design",
       "Display and storage units",
@@ -4937,16 +4730,7 @@
       "False ceiling and lighting concepts",
       "Curtains and soft furnishings",
       "Colour coordination",
-      "Decorative detailing"
-     ],
-     "images": []
-    },
-    {
-     "heading": "Dining Room Interior Design",
-     "paragraphs": [
-      "Our dining room interior services may include:"
-     ],
-     "list": [
+      "Decorative detailing",
       "Dining table and chair planning",
       "Dining unit design",
       "Crockery and storage units",
@@ -4954,18 +4738,7 @@
       "Pendant and ambient lighting",
       "Wall décor",
       "Material and colour coordination",
-      "Space-saving dining solutions"
-     ],
-     "images": []
-    },
-    {
-     "heading": "Office Interior Design",
-     "paragraphs": [
-      "We plan office interiors around work requirements, available space, storage, lighting, technology, and the overall atmosphere you want to create.",
-      "Our office interior services may include:",
-      "The result should be organised, functional, and comfortable for extended periods of work."
-     ],
-     "list": [
+      "Space-saving dining solutions",
       "Workstation planning",
       "Desk and seating layout",
       "Storage and filing units",
@@ -4974,16 +4747,7 @@
       "Task lighting",
       "Cable-management planning",
       "Background walls and branding elements",
-      "Space-efficient furniture"
-     ],
-     "images": []
-    },
-    {
-     "heading": "Space-Saving Interior Design",
-     "paragraphs": [
-      "We focus on improving movement, storage, and usability while keeping the space visually clean."
-     ],
-     "list": [
+      "Space-efficient furniture",
       "Built-in wardrobes",
       "Under-bed storage",
       "Wall-mounted furniture",
@@ -4994,7 +4758,9 @@
       "Sliding doors and partitions",
       "Flexible furniture layouts"
      ],
-     "images": []
+     "images": [
+      "m072"
+     ]
     },
     {
      "heading": "Materials and Quality Considerations",
@@ -5182,13 +4948,38 @@
    ]
   },
   {
-   "id": "bedroom-interior-designer-in-hyderebad-more",
+   "id": "bedroom-interior-designer-in-hyderebad",
    "title": "Bedroom Interior",
    "intro": [],
    "sections": [
     {
+     "heading": "",
+     "paragraphs": [
+      "Creating a stylish and personalized bedroom interior requires thoughtful planning, smart space utilization, and careful attention to every design detail. A well-designed bedroom should combine comfort, functionality, and aesthetics to create a relaxing and visually appealing environment. This process is often best achieved with the guidance and expertise of a skilled bedroom interior designer who understands modern layouts, furniture placement, lighting, color palettes, and smart storage solutions.",
+      "From selecting elegant décor and customized furniture to designing wardrobes and modern lighting concepts, every element contributes to the overall atmosphere of the room. Here is a helpful guide to inspire your bedroom interior design and help you create a comfortable, stylish, and personalized living space."
+     ],
+     "list": [],
+     "images": [
+      "m081",
+      "m082",
+      "m083",
+      "m084",
+      "m085",
+      "m086",
+      "m087",
+      "m088",
+      "m089",
+      "m090",
+      "m091",
+      "m092",
+      "m093"
+     ]
+    },
+    {
      "heading": "A bedroom should do more than look beautiful.",
      "paragraphs": [
+      "It should feel comfortable at the end of a long day, give you enough storage without feeling crowded, and have the right balance of light, materials and details to make the space feel like yours.",
+      "At Decore Designz, we design bedrooms around the people who use them. From the layout and wardrobe to lighting, furniture, colours and finishes, every decision is made with both comfort and everyday use in mind.",
       "Based in Hyderabad, we create personalised bedroom interiors for apartments, villas and complete homes."
      ],
      "list": [],
@@ -5268,7 +5059,9 @@
     {
      "heading": "A bedroom for a couple may need a very different approach from a bedroom for a child, teenager or guest.",
      "paragraphs": [
-      "Your storage habits, morning routine, work requirements, preferred atmosphere and even the way you use your bedside space can influence the design."
+      "Your storage habits, morning routine, work requirements, preferred atmosphere and even the way you use your bedside space can influence the design.",
+      "We start there.",
+      "Not with a catalogue."
      ],
      "list": [],
      "images": []
@@ -5276,11 +5069,17 @@
     {
      "heading": "Our Bedroom Design Process",
      "paragraphs": [
+      "01. Understand",
+      "02. Plan",
+      "03. Design",
+      "04. Visualise",
+      "05. Execute",
       "We learn about the room, your requirements, lifestyle and preferences.",
       "We work through the layout, furniture placement, storage and movement within the room.",
       "Materials, colours, wardrobes, furniture and lighting are brought together into one design.",
       "3D visualisation helps you understand how the bedroom will look and feel before execution.",
-      "The design is brought into the actual space with attention to the details that make the finished bedroom comfortable and practical."
+      "The design is brought into the actual space with attention to the details that make the finished bedroom comfortable and practical.",
+      "GET STARTED NOW"
      ],
      "list": [],
      "images": [
@@ -5298,10 +5097,13 @@
     {
      "heading": "Bedroom Interior Design – A Complete Guide",
      "paragraphs": [
-      "Bedroom interior design is not simply about choosing a bed, wardrobe and attractive wall colour. A well-designed bedroom should make movement easy, provide enough storage, offer the right lighting and create a comfortable atmosphere for everyday use. The best bedroom interiors start with the way you sleep, dress, work, relax and use the room—not with a picture copied from Pinterest."
+      "Bedroom interior design is not simply about choosing a bed, wardrobe and attractive wall colour. A well-designed bedroom should make movement easy, provide enough storage, offer the right lighting and create a comfortable atmosphere for everyday use. The best bedroom interiors start with the way you sleep, dress, work, relax and use the room—not with a picture copied from Pinterest.",
+      "READ MORE"
      ],
      "list": [],
-     "images": []
+     "images": [
+      "m052"
+     ]
     },
     {
      "heading": "Real Bedroom Design Pictures: Decore Designz Projects",
@@ -5313,8 +5115,10 @@
      ],
      "list": [],
      "images": [
+      "m085",
       "m103",
-      "m104"
+      "m104",
+      "m039"
      ]
     }
    ],
@@ -5359,14 +5163,34 @@
    ]
   },
   {
-   "id": "modular-kitchen-interior-designer-in-hyderabad-more",
+   "id": "modular-kitchen-interior-designer-in-hyderabad",
    "title": "Modular Kitchen",
    "intro": [],
    "sections": [
     {
+     "heading": "A Kitchen Designed Around How You Cook",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m105",
+      "m106",
+      "m107",
+      "m108",
+      "m036",
+      "m109",
+      "m110",
+      "m111",
+      "m112",
+      "m113",
+      "m114"
+     ]
+    },
+    {
      "heading": "A kitchen can look beautiful and still become frustrating to use.",
      "paragraphs": [
-      "Too little storage. The wrong counter height. Appliances placed where they get in the way. Or simply not enough room to move around comfortably."
+      "Too little storage. The wrong counter height. Appliances placed where they get in the way. Or simply not enough room to move around comfortably.",
+      "At Decore Designz, we approach modular kitchen design differently. We first understand how you cook, what you need to store and how the kitchen fits into your everyday routine. Then we design the space around those requirements.",
+      "From layout and storage to materials, lighting and finishes, every element is considered as part of the whole."
      ],
      "list": [],
      "images": []
@@ -5374,6 +5198,7 @@
     {
      "heading": "Every kitchen has its own constraints.",
      "paragraphs": [
+      "An apartment kitchen may need to make the most of limited space. A larger home may have room for an island, breakfast counter or additional storage. The right design depends on the space and, more importantly, on the people using it.",
       "We design modular kitchens for apartments, villas and homes across Hyderabad, adapting the layout and details to the way each client lives."
      ],
      "list": [],
@@ -5478,7 +5303,9 @@
     {
      "heading": "A bedroom for a couple may need a very different approach from a bedroom for a child, teenager or guest.",
      "paragraphs": [
-      "Your storage habits, morning routine, work requirements, preferred atmosphere and even the way you use your bedside space can influence the design."
+      "Your storage habits, morning routine, work requirements, preferred atmosphere and even the way you use your bedside space can influence the design.",
+      "We start there.",
+      "Not with a catalogue."
      ],
      "list": [],
      "images": []
@@ -5486,6 +5313,11 @@
     {
      "heading": "Our Modular Kitchen Design Process",
      "paragraphs": [
+      "01. Understand",
+      "02. Plan",
+      "03. Design",
+      "04. Visualise",
+      "05. Execute",
       "We learn about your space, cooking habits, storage requirements and preferences.",
       "We work through the layout, work zones, appliances, movement and storage.",
       "Materials, colours, finishes, cabinetry, hardware and lighting come together into the kitchen design.",
@@ -5523,14 +5355,6 @@
      "list": [],
      "images": [
       "m130"
-     ]
-    },
-    {
-     "heading": "L-Shaped Kitchen vs Parallel Kitchen",
-     "paragraphs": [],
-     "list": [],
-     "images": [
-      "m131"
      ]
     },
     {
@@ -5591,15 +5415,41 @@
    ]
   },
   {
-   "id": "living-room-interior-designer-in-hyderabad-more",
+   "id": "living-room-interior-designer-in-hyderabad",
    "title": "Living Room",
    "intro": [],
    "sections": [
     {
+     "heading": "A Living Room Designed Around How You Live",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m135",
+      "m136",
+      "m137",
+      "m138",
+      "m139",
+      "m140",
+      "m038",
+      "m034",
+      "m141",
+      "m142"
+     ]
+    },
+    {
      "heading": "The living room is where a home comes together.",
      "paragraphs": [
-      "That is why we don’t design living rooms simply to look impressive."
+      "It is where you sit after a long day, where family gathers, where guests are welcomed and where everyday moments happen without much thought.",
+      "That is why we don’t design living rooms simply to look impressive.",
+      "At Decore Designz, we plan living spaces around how you use them—balancing comfortable furniture, movement, storage, lighting, materials and the overall character of your home.",
+      "From contemporary apartments to larger villas, we create living room interiors in Hyderabad that feel refined, comfortable and genuinely yours."
      ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "What Makes a Living Room Work?",
+     "paragraphs": [],
      "list": [],
      "images": []
     },
@@ -5609,6 +5459,12 @@
       "The layout needs to allow people to move naturally. The seating needs to feel comfortable. The TV unit and storage should fit without overwhelming the room. Lighting should work during the day and evening. And the materials and colours should feel connected to the rest of the home.",
       "We consider these decisions together before adding the finishing touches."
      ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Our Living Room Interior Design Services",
+     "paragraphs": [],
      "list": [],
      "images": []
     },
@@ -5675,6 +5531,12 @@
      "images": []
     },
     {
+     "heading": "Living Room Interiors Across Hyderabad",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
      "heading": "Decore Designz designs living rooms for apartments, villas and residential homes across Hyderabad.",
      "paragraphs": [
       "Our approach is not based on a particular locality or a fixed style. Each project is shaped by the space, the homeowner and the way the room will be used.",
@@ -5686,11 +5548,15 @@
     {
      "heading": "Living Rooms for Different Homes",
      "paragraphs": [
+      "Apartment Living Rooms",
+      "Villa Living Rooms",
+      "Compact Living Rooms",
       "Apartments often need to balance limited space with storage, seating and visual openness.",
       "We focus on making the room feel comfortable and uncluttered while giving it a distinct design identity.",
       "Larger living rooms allow for more ambitious planning, but size alone does not make a room work.",
       "We consider proportions, furniture scale, lighting, feature elements and the connection between living, dining and other areas.",
       "A smaller room does not necessarily need less design.",
+      "It needs more careful design.",
       "We use furniture proportions, storage, lighting and visual continuity to make compact living rooms feel more open and comfortable."
      ],
      "list": [],
@@ -5738,14 +5604,34 @@
    "faq": []
   },
   {
-   "id": "space-saving-interior-designer-hyderabad-more",
+   "id": "space-saving-interior-designer-hyderabad",
    "title": "Space Saving Interior",
    "intro": [],
    "sections": [
     {
+     "heading": "More From the Space You Already Have",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m160",
+      "m161",
+      "m087",
+      "m086",
+      "m092",
+      "m093",
+      "m162",
+      "m163",
+      "m164",
+      "m165"
+     ]
+    },
+    {
      "heading": "A smaller home does not necessarily need more furniture, more storage or more design.",
      "paragraphs": [
+      "It often needs better decisions.",
+      "At Decore Designz, we approach space-saving interiors by understanding how you use your home first. We look at movement, storage, furniture, light and the relationship between rooms before deciding what needs to be added.",
       "The goal is not to make every corner busy.",
+      "It is to make the space work better while keeping it comfortable, open and personal.",
       "We design space-efficient interiors for apartments and homes across Hyderabad."
      ],
      "list": [],
@@ -5755,6 +5641,7 @@
      "heading": "Good space planning is not about fitting as much as possible into a room.",
      "paragraphs": [
       "It is about knowing what deserves space and what does not.",
+      "A wardrobe that uses the full height of a wall can provide more storage without taking additional floor space. A well-planned TV unit can combine display and storage. A carefully positioned partition can define two areas without making either one feel closed in.",
       "These are small decisions, but together they can change how a home feels."
      ],
      "list": [],
@@ -5813,7 +5700,8 @@
      "paragraphs": [
       "You may need a larger wardrobe. You may work from home. You may have children. You may cook frequently. You may need space to entertain.",
       "The design has to account for those realities.",
-      "That is why we do not start with a list of “small home tricks”."
+      "That is why we do not start with a list of “small home tricks”.",
+      "We start with you."
      ],
      "list": [],
      "images": []
@@ -5821,7 +5709,11 @@
     {
      "heading": "Our Approach to Space-Saving Interiors",
      "paragraphs": [
+      "Plan Before Adding",
+      "Use the Vertical Space",
       "Give Furniture More Than One Job",
+      "Keep Movement Clear",
+      "Reduce Visual Clutter",
       "We first understand what the space needs to do. This helps avoid adding furniture or storage that creates more clutter than value.",
       "Walls and full-height areas can provide valuable storage without taking away from the floor area.",
       "Where appropriate, furniture can combine functions—storage, seating, display or work—so the same area can serve different needs.",
@@ -5843,7 +5735,21 @@
       "m167",
       "m168",
       "m169",
-      "m170"
+      "m146",
+      "m147",
+      "m170",
+      "m095",
+      "m099"
+     ]
+    },
+    {
+     "heading": "Our Latest Blog Posts",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m058",
+      "m059",
+      "m060"
      ]
     }
    ],
@@ -5891,20 +5797,46 @@
       "Where it makes sense for the space, we can incorporate customised furniture that serves more than one purpose, such as storage-integrated units, study areas or furniture designed around specific requirements."
      ]
     }
-   ]
+   ],
+   "image": "m142"
   },
   {
-   "id": "dining-room-interior-designer-in-hyderabad-more",
+   "id": "dining-room-interior-designer-in-hyderabad",
    "title": "Dining Room",
    "intro": [],
    "sections": [
     {
+     "heading": "A Dining Space Made for More Than Meals",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m171",
+      "m172",
+      "m173",
+      "m174",
+      "m175",
+      "m176",
+      "m177",
+      "m178",
+      "m179",
+      "m180"
+     ]
+    },
+    {
      "heading": "A bedroom should do more than look beautiful.",
      "paragraphs": [
       "The dining table is rarely just where you eat.",
+      "It is where the family comes together at the end of the day. Where guests stay a little longer than expected. Where conversations continue over another cup of tea. And sometimes, where homework, work and everyday life happen too.",
       "At Decore Designz, we design dining spaces around these moments.",
+      "From the dining table and seating to lighting, crockery storage, wall treatments and the connection with the living area, every element is planned to feel comfortable, balanced and connected to the rest of your home.",
       "We design residential dining interiors across Hyderabad for apartments, villas and complete homes."
      ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Dining Rooms Designed Around How You Gather",
+     "paragraphs": [],
      "list": [],
      "images": []
     },
@@ -5913,8 +5845,15 @@
      "paragraphs": [
       "The proportions of the table, the space around the chairs, the lighting above it and the storage nearby can make a bigger difference than decorative elements alone.",
       "We look at how the space will actually be used before deciding how it should look.",
-      "A family that eats together every day may need a very different dining space from a homeowner who primarily uses it when entertaining guests."
+      "A family that eats together every day may need a very different dining space from a homeowner who primarily uses it when entertaining guests.",
+      "That difference matters."
      ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Our Dining Room Interior Design Services",
+     "paragraphs": [],
      "list": [],
      "images": []
     },
@@ -5982,8 +5921,16 @@
      "images": []
     },
     {
+     "heading": "The Dining Room Should Feel Like Part of Your Home",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
      "heading": "A dining room should not look like it was designed separately from everything around it.",
      "paragraphs": [
+      "The materials should connect.",
+      "The lighting should feel natural.",
       "The furniture should fit the proportions.",
       "And when the dining area opens into the living room, the two spaces should work together without becoming visually identical.",
       "That balance is part of the design."
@@ -5994,6 +5941,9 @@
     {
      "heading": "Dining Spaces for Different Homes",
      "paragraphs": [
+      "Apartment Dining Areas",
+      "Villa Dining Rooms",
+      "Compact Dining Spaces",
       "In apartments, the dining space often shares an open-plan area with the living room.",
       "We use furniture placement, lighting, partitions and visual continuity to define the dining zone without making the home feel divided.",
       "Larger homes offer more room to create a distinct dining experience.",
@@ -6015,7 +5965,8 @@
     {
      "heading": "Dining Room Decorating Ideas",
      "paragraphs": [
-      "Sharing a meal with loved ones in a beautifully designed dining room can be an unforgettable experience. From modern to industrial, traditional to eclectic, we’ve compiled a collection of the most stylish dining rooms we’ve ever come across, perfect"
+      "Sharing a meal with loved ones in a beautifully designed dining room can be an unforgettable experience. From modern to industrial, traditional to eclectic, we’ve compiled a collection of the most stylish dining rooms we’ve ever come across, perfect",
+      "READ MORE"
      ],
      "list": [],
      "images": [
@@ -6024,6 +5975,7 @@
       "m183",
       "m184",
       "m185",
+      "m120",
       "m186",
       "m187"
      ]
@@ -6039,14 +5991,16 @@
      "images": [
       "m188",
       "m189",
-      "m190"
+      "m058",
+      "m059",
+      "m060"
      ]
     }
    ],
    "faq": []
   },
   {
-   "id": "interior-design-blog-hyderabad",
+   "id": "interior-design-blog-hyderabad-more",
    "title": "Blog",
    "intro": [],
    "sections": [
@@ -6074,25 +6028,16 @@
      ],
      "list": [],
      "images": [
-      "m058",
-      "m059",
-      "m060",
       "m191",
       "m192",
-      "m193",
-      "m137",
       "m194",
       "m195",
-      "m140",
-      "m196",
-      "m197",
       "m198",
       "m199",
       "m200",
       "m201",
       "m202",
       "m203",
-      "m204",
       "m205"
      ]
     }
@@ -6128,7 +6073,9 @@
     },
     {
      "heading": "Projects by Location",
-     "paragraphs": [],
+     "paragraphs": [
+      "Kokapet has some of our most varied residential work, from 3BHK apartments to larger 4BHK homes."
+     ],
      "list": [
       "Tellapur",
       "Kokapet",
@@ -6147,14 +6094,6 @@
      "images": []
     },
     {
-     "heading": "Interior Projects in Kokapet",
-     "paragraphs": [
-      "Kokapet has some of our most varied residential work, from 3BHK apartments to larger 4BHK homes."
-     ],
-     "list": [],
-     "images": []
-    },
-    {
      "heading": "Modern 4BHK Interior Design in Kokapet",
      "paragraphs": [
       "This 2,000 sq. ft. 4BHK project combines a modern contemporary direction with customised furniture, practical storage, a functional kitchen and comfortable family spaces.",
@@ -6170,9 +6109,7 @@
       "Project type: Residential Interior Location: Kokapet, Hyderabad"
      ],
      "list": [],
-     "images": [
-      "m207"
-     ]
+     "images": []
     },
     {
      "heading": "Modern Residential Home in Kokapet",
@@ -6186,16 +6123,7 @@
      "heading": "4BHK at DSR Classe, Kokapet",
      "paragraphs": [
       "The DSR Classe project by Decore Designz is a luxury 4BHK interior design and execution project in Kokapet, Hyderabad. Covering more than 2,200 sq. ft., the residence was planned around sophisticated aesthetics, functional space planning, premium materials and refined detailing.",
-      "Project type: 4BHK, Residential Interior Location: DSR Classe, Kokapet, Hyderabad"
-     ],
-     "list": [],
-     "images": [
-      "m208"
-     ]
-    },
-    {
-     "heading": "Interior Projects in Tellapur",
-     "paragraphs": [
+      "Project type: 4BHK, Residential Interior Location: DSR Classe, Kokapet, Hyderabad",
       "Tellapur has become an important residential area for apartments and larger homes, with homeowners often looking for interiors that balance a contemporary appearance with practical everyday use."
      ],
      "list": [],
@@ -6216,9 +6144,7 @@
       "This 3BHK flat interior design project in Tellapur was planned around the practical requirements of a modern family home. The focus is on making the available space work well through considered furniture planning, storage, lighting, materials and finishes."
      ],
      "list": [],
-     "images": [
-      "m209"
-     ]
+     "images": []
     },
     {
      "heading": "3BHK at Rajapushpa Imperia,Tellapur",
@@ -6226,9 +6152,7 @@
       "A 3BHK flat needs more than attractive furniture and finishes. The layout has to support everyday movement, storage, cooking, family time and comfortable private spaces. This 3BHK interior design in Tellapur by Decore Designz focuses on creating a cohesive home where practical planning and the visual character of the interiors work together."
      ],
      "list": [],
-     "images": [
-      "m210"
-     ]
+     "images": []
     },
     {
      "heading": "3BHK at My Home Sayuk, Tellapur",
@@ -6237,9 +6161,7 @@
       "Property Type · 3BHK Flat / Apartment"
      ],
      "list": [],
-     "images": [
-      "m211"
-     ]
+     "images": []
     },
     {
      "heading": "2BHK Interior Design at My Home Tridasa, Tellapur",
@@ -6256,9 +6178,7 @@
       "Key Spaces: Living Room, Bedrooms & Kitchen"
      ],
      "list": [],
-     "images": [
-      "m212"
-     ]
+     "images": []
     },
     {
      "heading": "Contemporary Flat in L.B. Nagar",
@@ -6270,10 +6190,7 @@
       "Project Type: Residential Interior Location: L.B. Nagar, Hyderabad, Telangana Area: 1,500 sq. ft. Design Style: Contemporary"
      ],
      "list": [],
-     "images": [
-      "m213",
-      "m214"
-     ]
+     "images": []
     },
     {
      "heading": "Modern Apartment in Financial District",
@@ -6346,9 +6263,7 @@
       "Project Type: Modern Villa Interior Location: Tukkuguda, Hyderabad, Telangana Design Style: Modern Luxury Key Spaces: Living Room, Bedrooms, Kitchen & Dining Design Focus: Space Planning, Premium Finishes, Custom Lighting & Functionality"
      ],
      "list": [],
-     "images": [
-      "m215"
-     ]
+     "images": []
     },
     {
      "heading": "2,200 sq.ft. residential interior in Hi-Tech City",
@@ -6746,9 +6661,7 @@
       "A well-designed living area with functional layout and contemporary style."
      ],
      "list": [],
-     "images": [
-      "m235"
-     ]
+     "images": []
     },
     {
      "heading": "Ground Floor Interior Design | Complete Home Setup",
@@ -6859,7 +6772,7 @@
      ],
      "list": [],
      "images": [
-      "m198",
+      "m245",
       "m200"
      ]
     },
@@ -6871,8 +6784,8 @@
      ],
      "list": [],
      "images": [
-      "m245",
-      "m246"
+      "m246",
+      "m247"
      ]
     },
     {
@@ -6883,8 +6796,8 @@
      ],
      "list": [],
      "images": [
-      "m247",
-      "m248"
+      "m248",
+      "m249"
      ]
     },
     {
@@ -6895,8 +6808,8 @@
      ],
      "list": [],
      "images": [
-      "m249",
-      "m250"
+      "m250",
+      "m251"
      ]
     },
     {
@@ -6910,10 +6823,10 @@
      "paragraphs": [],
      "list": [],
      "images": [
-      "m251",
       "m252",
       "m253",
-      "m254"
+      "m254",
+      "m255"
      ]
     }
    ],
@@ -6927,12 +6840,11 @@
     {
      "heading": "Design That Starts With How You Live",
      "paragraphs": [
-      "Decore Designz Studio is a residential interior design company in Hyderabad creating premium, practical homes around the way people actually live. From the first conversation and space planning to materials, furniture, execution and final handover, we stay connected to the project rather than treating design as something separate from the work on site.",
       "But it should also make sense when you live in it."
      ],
      "list": [],
      "images": [
-      "m255"
+      "m256"
      ]
     },
     {
@@ -6967,7 +6879,7 @@
      ],
      "list": [],
      "images": [
-      "m256"
+      "m257"
      ]
     },
     {
@@ -6977,7 +6889,7 @@
      ],
      "list": [],
      "images": [
-      "m257"
+      "m258"
      ]
     },
     {
@@ -6987,7 +6899,7 @@
      ],
      "list": [],
      "images": [
-      "m258"
+      "m259"
      ]
     },
     {
@@ -6997,7 +6909,7 @@
      ],
      "list": [],
      "images": [
-      "m259"
+      "m260"
      ]
     },
     {
@@ -7093,10 +7005,8 @@
      "paragraphs": [
       "“Javed bhaiya understood our requirements very clearly. Very good finishing and practical designs were made.”",
       "— Yasaswini Ummadi, Decore Designz client review.",
-      "These comments are useful because they relate to the parts of an interior project that are difficult to judge from photographs alone: understanding requirements, communication, execution and finishing.",
-      "Whether you are moving into a new apartment, planning a 3BHK or 4BHK interior, or designing a larger villa, the first step is to understand what the home actually needs.",
-      "Decore Designz Studio works with homeowners across Hyderabad on residential interior design and execution, with a focus on thoughtful planning, practical design and detailed finishing.",
-      "Tell us about your home, your requirements and what you have in mind."
+      "Another client, Kranti Reddy, specifically described the project experience as smooth, with regular updates and site involvement through different phases of the work.",
+      "These comments are useful because they relate to the parts of an interior project that are difficult to judge from photographs alone: understanding requirements, communication, execution and finishing."
      ],
      "list": [],
      "images": []
@@ -7162,6 +7072,14 @@
       "Do not compare interior companies only by the final number.",
       "Two quotations can have very different prices because they may specify different materials, hardware, quantities or levels of customisation.",
       "Our interior design services in Hyderabad page explains the scope of our residential services in more detail."
+     ]
+    },
+    {
+     "q": "Planning Your Home Interiors in Hyderabad?",
+     "a": [
+      "Whether you are moving into a new apartment, planning a 3BHK or 4BHK interior, or designing a larger villa, the first step is to understand what the home actually needs.",
+      "Decore Designz Studio works with homeowners across Hyderabad on residential interior design and execution, with a focus on thoughtful planning, practical design and detailed finishing.",
+      "Tell us about your home, your requirements and what you have in mind."
      ]
     },
     {
@@ -7590,7 +7508,6 @@
       "Circulation: Leave comfortable routes between entrances, seating, dining areas and other connected spaces."
      ],
      "images": [
-      "m260",
       "m261",
       "m262",
       "m263",
@@ -7599,7 +7516,8 @@
       "m266",
       "m267",
       "m268",
-      "m269"
+      "m269",
+      "m270"
      ]
     },
     {
@@ -7619,12 +7537,12 @@
       "Avoid adding decorative elements simply to fill an empty wall."
      ],
      "images": [
-      "m270",
       "m271",
       "m272",
       "m273",
-      "m259",
-      "m274"
+      "m274",
+      "m260",
+      "m275"
      ]
     },
     {
@@ -7642,10 +7560,10 @@
      ],
      "list": [],
      "images": [
-      "m275",
       "m276",
       "m277",
-      "m278"
+      "m278",
+      "m279"
      ]
     },
     {
@@ -7660,9 +7578,9 @@
      ],
      "list": [],
      "images": [
-      "m279",
       "m280",
-      "m281"
+      "m281",
+      "m282"
      ]
     },
     {
@@ -7800,7 +7718,7 @@
      ],
      "list": [],
      "images": [
-      "m282"
+      "m283"
      ]
     },
     {
@@ -7924,7 +7842,7 @@
       "How variations and additional work are charged."
      ],
      "images": [
-      "m283"
+      "m284"
      ]
     },
     {
@@ -8028,7 +7946,7 @@
      ],
      "list": [],
      "images": [
-      "m284"
+      "m285"
      ]
     },
     {
@@ -8193,7 +8111,7 @@
      ],
      "list": [],
      "images": [
-      "m285"
+      "m286"
      ]
     },
     {
@@ -8274,7 +8192,7 @@
       "Important trade-offs: Custom furniture requires detailed planning, accurate measurements and coordination during execution. It is not automatically cheaper or better than ready-made furniture."
      ],
      "images": [
-      "m286"
+      "m287"
      ]
     },
     {
@@ -8513,7 +8431,7 @@
      ],
      "list": [],
      "images": [
-      "m287"
+      "m288"
      ]
     },
     {
@@ -8524,7 +8442,7 @@
      ],
      "list": [],
      "images": [
-      "m288"
+      "m289"
      ]
     },
     {
@@ -8566,7 +8484,7 @@
      ],
      "list": [],
      "images": [
-      "m289"
+      "m290"
      ]
     },
     {
@@ -8596,7 +8514,7 @@
      "paragraphs": [],
      "list": [],
      "images": [
-      "m290"
+      "m291"
      ]
     },
     {
@@ -8627,7 +8545,7 @@
       "Contemporary Flat in L.B. Nagar"
      ],
      "images": [
-      "m291"
+      "m292"
      ]
     },
     {
@@ -8760,7 +8678,7 @@
      "list": [],
      "images": [
       "m087",
-      "m292"
+      "m293"
      ]
     },
     {
@@ -8943,7 +8861,7 @@
      ],
      "list": [],
      "images": [
-      "m293"
+      "m294"
      ]
     },
     {
@@ -9033,7 +8951,7 @@
      ],
      "list": [],
      "images": [
-      "m294"
+      "m295"
      ]
     },
     {
@@ -9087,7 +9005,7 @@
       "Who coordinates rectification if an execution issue arises?"
      ],
      "images": [
-      "m295"
+      "m296"
      ]
     }
    ],
@@ -9167,7 +9085,7 @@
      ],
      "list": [],
      "images": [
-      "m282"
+      "m283"
      ]
     },
     {
@@ -9294,7 +9212,7 @@
       "What workmanship-related post-handover support is available."
      ],
      "images": [
-      "m294"
+      "m295"
      ]
     },
     {
@@ -9465,7 +9383,7 @@
      ],
      "list": [],
      "images": [
-      "m296"
+      "m297"
      ]
     },
     {
@@ -9804,7 +9722,7 @@
   },
   {
    "id": "best-interior-designers-in-hyderabad-more",
-   "title": "Best Interior Designers in Hyderabad: How to",
+   "title": "Team",
    "intro": [],
    "sections": [
     {
@@ -9854,7 +9772,7 @@
       "Design preferences and aesthetics."
      ],
      "images": [
-      "m297"
+      "m298"
      ]
     },
     {
@@ -9890,7 +9808,6 @@
       "Furniture placement and proportions.",
       "Wall finishes and colour combinations.",
       "False ceiling and lighting layouts.",
-      "Modular kitchen design.",
       "Wardrobe configurations.",
       "Custom furniture and decorative elements."
      ],
@@ -9988,12 +9905,11 @@
      "paragraphs": [
       "Choosing among the best interior designers in hyderabad should involve understanding how a design team approaches your home, the decisions they make during planning and how they bring the design to life.",
       "At Decore Designz Studio, we work with homeowners to develop personalised residential interiors through thoughtful space planning, design development, material selection and coordinated execution.",
-      "Whether you are planning a new apartment, a spacious 3BHK or a luxury villa, the process begins with understanding what your home needs.",
-      "Explore our interior design services or contact Decore Designz Studio to discuss your project and begin planning your home."
+      "Whether you are planning a new apartment, a spacious 3BHK or a luxury villa, the process begins with understanding what your home needs."
      ],
      "list": [],
      "images": [
-      "m298"
+      "m299"
      ]
     }
    ],
@@ -10024,6 +9940,12 @@
       "At Decore Designz Studio, we approach home interiors by considering the space, lifestyle, functionality, material choices and details that influence daily living. Our work involves developing designs, planning the details and coordinating execution to bring the approved design into the actual home.",
       "Since 2014, our approach has been centred around creating beautiful and luxury homes designed around the way people actually live.",
       "From apartment interiors to villas and larger residential spaces, the focus remains on making each home personal, functional and thoughtfully designed."
+     ]
+    },
+    {
+     "q": "Planning your home interiors in Hyderabad?",
+     "a": [
+      "Explore our interior design services or contact Decore Designz Studio to discuss your project and begin planning your home."
      ]
     },
     {
@@ -10073,7 +9995,7 @@
      ],
      "list": [],
      "images": [
-      "m299"
+      "m300"
      ]
     },
     {
@@ -10307,8 +10229,8 @@
      ],
      "list": [],
      "images": [
-      "m300",
-      "m294"
+      "m301",
+      "m295"
      ]
     }
    ],
@@ -10916,7 +10838,7 @@
      ],
      "list": [],
      "images": [
-      "m301"
+      "m302"
      ]
     },
     {
@@ -11182,7 +11104,7 @@
      ],
      "list": [],
      "images": [
-      "m302"
+      "m303"
      ]
     },
     {

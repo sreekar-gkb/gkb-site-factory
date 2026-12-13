@@ -1,5 +1,5 @@
 {
- "started": "2026-12-13T00:31:45.542Z",
+ "started": "2026-12-13T02:31:06.345Z",
  "steps": [
   {
    "name": "Pick the next business",
@@ -10,25 +10,25 @@
   {
    "name": "Harvest their website (slow, polite)",
    "ok": true,
-   "seconds": 680,
+   "seconds": 679,
    "exit": 0
   },
   {
    "name": "Screenshot their current site",
    "ok": true,
-   "seconds": 1085,
+   "seconds": 1031,
    "exit": 0
   },
   {
    "name": "AI content map",
    "ok": true,
-   "seconds": 179,
+   "seconds": 413,
    "exit": 0
   },
   {
    "name": "AI design spec",
    "ok": true,
-   "seconds": 7,
+   "seconds": 9,
    "exit": 0
   },
   {
@@ -40,7 +40,7 @@
   {
    "name": "Verify (16 checks)",
    "ok": false,
-   "seconds": 1064,
+   "seconds": 1149,
    "exit": 1
   },
   {
@@ -52,25 +52,37 @@
   {
    "name": "Build the site (fix 1 (16 checks))",
    "ok": true,
-   "seconds": 41,
+   "seconds": 42,
    "exit": 0
   },
   {
    "name": "Verify after fix 1 (16 checks)",
    "ok": false,
-   "seconds": 1054,
+   "seconds": 1147,
    "exit": 1
   },
   {
    "name": "Automatic fix 2 (16 checks)",
-   "ok": false,
+   "ok": true,
    "seconds": 0,
-   "exit": 3
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 2 (16 checks))",
+   "ok": true,
+   "seconds": 42,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 2 (16 checks)",
+   "ok": false,
+   "seconds": 1127,
+   "exit": 1
   },
   {
    "name": "Side-by-side comparison",
    "ok": true,
-   "seconds": 29,
+   "seconds": 26,
    "exit": 0
   }
  ],
@@ -80,7 +92,7 @@
    "website": "https://decoredesignz.com/",
    "outcome": "failed",
    "why": "verification failed",
-   "minutes": 70
+   "minutes": 95
   }
  ],
  "target": {
@@ -99,5 +111,5 @@
  },
  "outcome": "failed",
  "why": "verification failed",
- "finished": "2026-12-13T01:41:38.869Z"
+ "finished": "2026-12-13T04:06:27.732Z"
 }

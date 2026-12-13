@@ -5,13 +5,13 @@
   "raised": "#292624",
   "ink": "#f2ede9",
   "muted": "#afa8a1",
-  "accent": "#7a4622",
+  "accent": "#9d592a",
   "accentInk": "#ffffff",
-  "accentText": "#cb7d46",
+  "accentText": "#cc7b42",
   "paper": "#f8f3f0",
   "paperInk": "#1c1917",
   "paperMuted": "#6a635e",
-  "paperAccent": "#7a4622"
+  "paperAccent": "#955428"
  },
  "fonts": {
   "display": "Fraunces",
@@ -23,101 +23,106 @@
  "radius": "soft",
  "home": "practice",
  "pageImages": {
-  "about": "m043",
-  "products": "m044",
-  "services": "m046",
-  "process": "m063",
-  "careers": "m064",
-  "gallery": "m065",
-  "clients": "m135",
-  "team": "m083",
+  "about": "m073",
+  "products": "m088",
+  "services": "m109",
+  "process": "m193",
+  "careers": "m214",
+  "gallery": "m003",
+  "clients": "m222",
+  "team": "m196",
   "news": "m142",
-  "blog": "m193",
-  "contact": "m198"
+  "blog": "m161",
+  "contact": "m199"
  },
  "fontPair": "own-fraunces-manrope",
  "ground": "neutral",
- "brandAccent": "#7a4622",
+ "brandAccent": "#9d592a",
  "mode": "dark",
  "rhythm": "ground-first",
  "shape": "arch",
- "cards": "glass",
- "buttons": "pill",
- "heads": "caps",
- "eyebrow": "dot",
- "texture": "none",
+ "cards": "solid",
+ "buttons": "soft",
+ "heads": "italic",
+ "eyebrow": "none",
+ "texture": "grain",
  "recipe": {
-  "hero": "editorial",
-  "about": "layers",
+  "hero": "frame",
+  "about": "quote",
   "services": "stack",
   "highlights": "photo",
   "projects": "wall",
-  "stats": "ticker",
-  "process": "zigzag",
-  "reviews": "grid",
-  "logos": "grid",
-  "cta": "accent",
-  "pageHero": "type",
-  "footer": "wordmark"
+  "stats": "band",
+  "process": "accordion",
+  "reviews": "split",
+  "logos": "wall",
+  "cta": "card",
+  "pageHero": "framed",
+  "footer": "panel"
  },
  "params": {
   "hero": {
-   "align": "center"
+   "flip": "no",
+   "orn": "none",
+   "align": "center",
+   "plane": "flat"
   },
   "about": {
-   "flip": "no",
-   "ratio": "auto",
-   "orn": "none",
-   "plane": "layered"
+   "flip": "yes",
+   "ratio": "tall",
+   "orn": "line",
+   "align": "start"
   },
   "services": {
    "flip": "no",
-   "ratio": "auto",
+   "ratio": "tall",
    "orn": "none",
    "plane": "layered"
   },
   "highlights": {
    "flip": "no",
-   "ratio": "auto",
+   "ratio": "wide",
    "orn": "none",
-   "plane": "layered"
+   "plane": "flat"
   },
   "projects": {
    "ratio": "auto",
    "orn": "none",
    "align": "center",
-   "plane": "layered"
+   "plane": "flat"
   },
   "stats": {
-   "flip": "no",
-   "orn": "none"
+   "align": "center"
   },
   "process": {
    "flip": "no",
-   "orn": "none",
-   "plane": "layered"
+   "orn": "line",
+   "align": "start"
   },
   "reviews": {
+   "flip": "no",
+   "ratio": "tall",
    "orn": "none",
-   "align": "center",
-   "plane": "layered"
+   "plane": "flat"
   },
   "logos": {
+   "orn": "none"
+  },
+  "cta": {
+   "flip": "yes",
    "orn": "none",
    "align": "center",
    "plane": "layered"
   },
-  "cta": {
-   "orn": "none",
-   "align": "center"
-  },
   "pageHero": {
+   "flip": "no",
    "orn": "none",
-   "align": "start"
+   "plane": "flat"
   },
   "footer": {
    "orn": "none",
-   "align": "center"
+   "align": "center",
+   "plane": "layered"
   },
   "motion": {
    "reveal": "rise",
@@ -126,25 +131,28 @@
  },
  "layout": {
   "hero": {
-   "variant": "editorial",
+   "variant": "frame",
    "params": {
-    "align": "center"
+    "flip": "no",
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
    }
   },
   "about": {
-   "variant": "layers",
+   "variant": "quote",
    "params": {
-    "flip": "no",
-    "ratio": "auto",
-    "orn": "none",
-    "plane": "layered"
+    "flip": "yes",
+    "ratio": "tall",
+    "orn": "line",
+    "align": "start"
    }
   },
   "services": {
    "variant": "stack",
    "params": {
     "flip": "no",
-    "ratio": "auto",
+    "ratio": "tall",
     "orn": "none",
     "plane": "layered"
    }
@@ -153,9 +161,9 @@
    "variant": "photo",
    "params": {
     "flip": "no",
-    "ratio": "auto",
+    "ratio": "wide",
     "orn": "none",
-    "plane": "layered"
+    "plane": "flat"
    }
   },
   "projects": {
@@ -164,52 +172,56 @@
     "ratio": "auto",
     "orn": "none",
     "align": "center",
-    "plane": "layered"
+    "plane": "flat"
    }
   },
   "stats": {
-   "variant": "ticker",
+   "variant": "band",
    "params": {
-    "flip": "no",
-    "orn": "none"
+    "align": "center"
    }
   },
   "process": {
-   "variant": "zigzag",
+   "variant": "accordion",
    "params": {
     "flip": "no",
-    "orn": "none",
-    "plane": "layered"
+    "orn": "line",
+    "align": "start"
    }
   },
   "reviews": {
-   "variant": "grid",
+   "variant": "split",
    "params": {
+    "flip": "no",
+    "ratio": "tall",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "logos": null,
+  "cta": {
+   "variant": "card",
+   "params": {
+    "flip": "yes",
     "orn": "none",
     "align": "center",
     "plane": "layered"
    }
   },
-  "logos": null,
-  "cta": {
-   "variant": "accent",
-   "params": {
-    "orn": "none",
-    "align": "center"
-   }
-  },
   "pageHero": {
-   "variant": "type",
+   "variant": "framed",
    "params": {
+    "flip": "no",
     "orn": "none",
-    "align": "start"
+    "plane": "flat"
    }
   },
   "footer": {
-   "variant": "wordmark",
+   "variant": "panel",
    "params": {
     "orn": "none",
-    "align": "center"
+    "align": "center",
+    "plane": "layered"
    }
   },
   "motion": {
@@ -220,5 +232,5 @@
    }
   }
  },
- "note": " (chosen by openai/gpt-oss-120b; brand colours #c09060, #c09078, #c0a878, #9d592a, #d09a40, #dca54a)"
+ "note": "The design uses a deep espresso ground and warm terracotta accents to evoke the premium, practical, and lived-in quality of Decore Designz's residential interiors, with arched shapes and grain texture adding a crafted, residential elegance. (chosen by qwen/qwen3.8-27b; brand colours #c09060, #c09078, #c0a878, #9d592a, #d09a40, #dca54a)"
 }
