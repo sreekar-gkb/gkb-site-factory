@@ -1,0 +1,211 @@
+{
+ "palette": {
+  "bg": "#161310",
+  "surface": "#211c18",
+  "raised": "#2c2620",
+  "ink": "#f2ede9",
+  "muted": "#afa8a1",
+  "accent": "#b18543",
+  "accentInk": "#161310",
+  "accentText": "#b58844",
+  "paper": "#f8f4f0",
+  "paperInk": "#1e1915",
+  "paperMuted": "#6a635e",
+  "paperAccent": "#7d5e30"
+ },
+ "fonts": {
+  "display": "Playfair Display",
+  "body": "Inter",
+  "css": "https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@400;600&display=swap",
+  "weight": 600
+ },
+ "motion": "cinematic",
+ "radius": "soft",
+ "home": "practice",
+ "pageImages": {
+  "about": "m001",
+  "products": "m001",
+  "services": "m003",
+  "process": "m004",
+  "careers": "m001",
+  "gallery": "m001",
+  "clients": "m003",
+  "team": "m004",
+  "news": "m001",
+  "blog": "m001",
+  "contact": "m003"
+ },
+ "fontPair": "own-playfair-display-inter",
+ "ground": "warm",
+ "brandAccent": "#b18543",
+ "mode": "light",
+ "rhythm": "ground-first",
+ "shape": "angled",
+ "cards": "glass",
+ "buttons": "pill",
+ "heads": "caps",
+ "eyebrow": "dot",
+ "texture": "none",
+ "recipe": {
+  "hero": "fullbleed",
+  "about": "badge",
+  "services": "stack",
+  "highlights": "icons",
+  "projects": "mosaic",
+  "stats": "band",
+  "process": "cards",
+  "reviews": "grid",
+  "logos": "cards",
+  "cta": "minimal",
+  "pageHero": "minimal",
+  "footer": "panel"
+ },
+ "params": {
+  "hero": {
+   "align": "center"
+  },
+  "about": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "line"
+  },
+  "services": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "highlights": {
+   "orn": "line"
+  },
+  "projects": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "stats": {
+   "align": "start"
+  },
+  "process": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "reviews": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "logos": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "cta": {
+   "orn": "line",
+   "align": "center"
+  },
+  "pageHero": {
+   "flip": "no",
+   "orn": "none",
+   "align": "center"
+  },
+  "footer": {
+   "orn": "none",
+   "align": "start",
+   "plane": "layered"
+  },
+  "motion": {
+   "reveal": "rise",
+   "pace": "brisk"
+  }
+ },
+ "layout": {
+  "hero": {
+   "variant": "fullbleed",
+   "params": {
+    "align": "center"
+   }
+  },
+  "about": {
+   "variant": "badge",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "line"
+   }
+  },
+  "services": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "highlights": {
+   "variant": "icons",
+   "params": {
+    "orn": "line"
+   }
+  },
+  "projects": {
+   "variant": "mosaic",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "stats": null,
+  "process": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "reviews": {
+   "variant": "grid",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "logos": null,
+  "cta": {
+   "variant": "minimal",
+   "params": {
+    "orn": "line",
+    "align": "center"
+   }
+  },
+  "pageHero": {
+   "variant": "minimal",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "align": "center"
+   }
+  },
+  "footer": {
+   "variant": "panel",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   }
+  },
+  "motion": {
+   "variant": "cinematic",
+   "params": {
+    "reveal": "rise",
+    "pace": "brisk"
+   }
+  }
+ },
+ "note": "A premium, warm‑grounded design with angled geometry and glass cards highlights Teki's interior expertise while staying distinct from competitor layouts. (chosen by openai/gpt-oss-120b; brand colours #786048, #604830, #787848, #b18543, #facc15)"
+}

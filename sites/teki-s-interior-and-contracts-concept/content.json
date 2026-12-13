@@ -1,0 +1,244 @@
+{
+ "business": {
+  "name": "Teki's Interior and Contracts",
+  "tagline": "TEKI'S Interior & Contracts — Professional interior design and contracting company specializing in modular kitchens, commercial interiors, and contract works.",
+  "description": "And create stunning interiors.",
+  "website": "https://tekisinteriorscontracts.com/",
+  "phones": [
+   "+91 63017 80982",
+   "+91 95050 45084"
+  ],
+  "emails": [
+   "tekisinteriorscontracts@gmail.com"
+  ],
+  "whatsapp": "916301780982",
+  "address": "",
+  "hours": "",
+  "socials": {},
+  "map": "",
+  "city": "Hyderabad"
+ },
+ "logo": "/media/logo.webp",
+ "hero": {
+  "heading": "Design Your Dream Home",
+  "sub": "And create stunning interiors.",
+  "image": "m001",
+  "ctas": [
+   "Call Now",
+   "Get Started"
+  ]
+ },
+ "intro": {
+  "eyebrow": "What Sets Us Apart",
+  "heading": "Our Specialties",
+  "paragraphs": [
+   "Acrylic Cream & Blue Finish Kitchens",
+   "Modern False & Floating Ceilings",
+   "Luxury Marble & Texture Finishes",
+   "Elegant White & Aqua Theme Concepts"
+  ],
+  "image": "m003",
+  "link": "Explore Designs"
+ },
+ "services": {
+  "heading": "Our Services",
+  "items": [
+   {
+    "title": "Modular Kitchen Designs",
+    "text": ""
+   },
+   {
+    "title": "Commercial Interiors",
+    "text": ""
+   },
+   {
+    "title": "Contract Works",
+    "text": ""
+   }
+  ]
+ },
+ "highlights": {
+  "heading": "Brands We Trust",
+  "items": [
+   {
+    "title": "Plywood",
+    "text": "Premium grade plywood for lasting durability"
+   },
+   {
+    "title": "Laminates / Acrylics / Veneers",
+    "text": "Stunning surface finishes for every taste"
+   },
+   {
+    "title": "Hardware & Kitchen Accessories",
+    "text": "Precision-engineered fittings & mechanisms"
+   },
+   {
+    "title": "False Ceiling",
+    "text": "Industry-standard ceiling solutions"
+   }
+  ]
+ },
+ "featured": {
+  "heading": "Our Specialties",
+  "images": [
+   "m001",
+   "m002",
+   "m004"
+  ]
+ },
+ "testimonials": {
+  "heading": "What Our Clients Say",
+  "intro": "CLIENT LOVE",
+  "items": [
+   {
+    "quote": "\"Very Good with Interiors... planning & execution was very professional.. & quite budgeted Plans.. a big kudos to Teki Interior Contracts Team!\"",
+    "name": "NAGA RAJU",
+    "role": ""
+   },
+   {
+    "quote": "\"A big thanks to the Teki's interior team for the amazing work on our home! Everything was designed perfectly as per our needs. The finish and creativity are excellent. Highly satisfied!\"",
+    "name": "JHANSI VANI NIMMAGADDA",
+    "role": ""
+   },
+   {
+    "quote": "\"They perfectly understood my requirements and turned my vision into reality with creative and practical designs.\"",
+    "name": "RAKESH BANALA",
+    "role": ""
+   },
+   {
+    "quote": "\"The interior design work was excellent, elegant finish. The team understood my requirements perfectly and delivered beyond expectations. Highly satisfied with the overall outcome.\"",
+    "name": "PRAVEEN CH",
+    "role": ""
+   },
+   {
+    "quote": "\"So much obliged and thankful to the whole Tekis Contracts team. Very good Designs and the staff are very friendly and their detailing was very professional. Mainly thankful to Director Mr. Teki Rajiv garu, who is a very humble person.\"",
+    "name": "SINDHUJA ANUPOJU",
+    "role": ""
+   },
+   {
+    "quote": "\"Really it's amazing... Teki's interior designers are doing their best with very comfortable, affordable and very reasonable prices compared to other contractors. Felt very happy to be a fully satisfied customer!\"",
+    "name": "RAM MOHAN",
+    "role": ""
+   },
+   {
+    "quote": "\"A beautifully designed modern bedroom that perfectly blends elegance, comfort, and functionality with smart space utilization. We are fully satisfied with Teki's Interiors and Contracts.\"",
+    "name": "SINDHUJA DHARMAVARAPU",
+    "role": ""
+   }
+  ]
+ },
+ "products": {
+  "heading": "Design Your Dream Home",
+  "intro": [],
+  "groups": [
+   {
+    "title": "1 Bhk",
+    "paragraphs": [
+     "Starts at @ ₹2.34 Lakhs*"
+    ],
+    "images": [
+     "m002"
+    ]
+   },
+   {
+    "title": "2 Bhk ⭐",
+    "paragraphs": [
+     "Starts at @ ₹3.59 Lakhs*"
+    ],
+    "images": [
+     "m003"
+    ]
+   },
+   {
+    "title": "3 Bhk",
+    "paragraphs": [
+     "Starts at @ ₹4.59 Lakhs*"
+    ],
+    "images": [
+     "m004"
+    ]
+   }
+  ]
+ },
+ "process": {
+  "heading": "How It Works",
+  "intro": "",
+  "steps": [
+   {
+    "title": "Explore Designs",
+    "text": "Browse our portfolio of modular kitchens, commercial interiors, and residential projects."
+   },
+   {
+    "title": "Customize Your Space",
+    "text": "Work with our experienced team to tailor every detail with premium finishes and high-quality materials."
+   },
+   {
+    "title": "Book & Build",
+    "text": "Schedule a consultation and let us handle end-to-end project execution."
+   }
+  ]
+ },
+ "contact": {
+  "heading": "Let's Collaborate!",
+  "intro": "And create stunning interiors."
+ },
+ "labels": {},
+ "footer": {
+  "about": "We partner with industry-leading brands to ensure durability, aesthetics, and premium quality in every project.",
+  "services": [
+   "Modular Kitchen Designs",
+   "Commercial Interiors",
+   "Contract Works"
+  ]
+ },
+ "images": [
+  {
+   "id": "m001",
+   "src": "/media/m001.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Interior by Teki's Interior and Contracts, photo 1"
+  },
+  {
+   "id": "m002",
+   "src": "/media/m002.webp",
+   "w": 850,
+   "h": 567,
+   "alt": "1 Bhk by Teki's Interior and Contracts, photo 1"
+  },
+  {
+   "id": "m003",
+   "src": "/media/m003.webp",
+   "w": 1920,
+   "h": 1280,
+   "alt": "2 Bhk ⭐ by Teki's Interior and Contracts, photo 1"
+  },
+  {
+   "id": "m004",
+   "src": "/media/m004.webp",
+   "w": 1920,
+   "h": 1280,
+   "alt": "3 Bhk by Teki's Interior and Contracts, photo 1"
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "from": "/",
+   "label": "TEKI'SInterior & Contracts",
+   "kind": "home"
+  }
+ ],
+ "menu": [
+  {
+   "label": "TEKI'SInterior & Contracts",
+   "path": "/",
+   "children": []
+  },
+  {
+   "label": "Home",
+   "path": "/",
+   "children": []
+  }
+ ]
+}

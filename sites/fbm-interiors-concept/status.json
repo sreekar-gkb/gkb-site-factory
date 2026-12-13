@@ -1,46 +1,46 @@
 {
- "started": "2026-12-13T10:31:22.169Z",
+ "started": "2026-12-13T12:31:00.441Z",
  "steps": [
   {
    "name": "Pick the next business",
    "ok": true,
    "seconds": 0,
-   "exit": 0
+   "reused": true
   },
   {
    "name": "Harvest their website (slow, polite)",
    "ok": true,
-   "seconds": 414,
-   "exit": 0
+   "seconds": 0,
+   "reused": true
   },
   {
    "name": "Screenshot their current site",
    "ok": true,
-   "seconds": 458,
-   "exit": 0
+   "seconds": 0,
+   "reused": true
   },
   {
-   "name": "AI content map",
+   "name": "Content from the earlier map",
    "ok": true,
-   "seconds": 223,
+   "seconds": 0,
    "exit": 0
   },
   {
    "name": "AI design spec",
    "ok": true,
-   "seconds": 6,
-   "exit": 0
+   "seconds": 0,
+   "reused": true
   },
   {
    "name": "Build the site",
    "ok": true,
-   "seconds": 16,
+   "seconds": 23,
    "exit": 0
   },
   {
    "name": "Verify (16 checks)",
    "ok": false,
-   "seconds": 342,
+   "seconds": 400,
    "exit": 1
   },
   {
@@ -52,13 +52,13 @@
   {
    "name": "Build the site (fix 1 (16 checks))",
    "ok": true,
-   "seconds": 15,
+   "seconds": 24,
    "exit": 0
   },
   {
    "name": "Verify after fix 1 (16 checks)",
    "ok": false,
-   "seconds": 342,
+   "seconds": 388,
    "exit": 1
   },
   {
@@ -70,13 +70,13 @@
   {
    "name": "Build the site (fix 2 (16 checks))",
    "ok": true,
-   "seconds": 15,
+   "seconds": 25,
    "exit": 0
   },
   {
    "name": "Verify after fix 2 (16 checks)",
    "ok": false,
-   "seconds": 337,
+   "seconds": 398,
    "exit": 1
   },
   {
@@ -88,37 +88,30 @@
   {
    "name": "Build the site (fix 3 (16 checks))",
    "ok": true,
-   "seconds": 15,
+   "seconds": 24,
    "exit": 0
   },
   {
    "name": "Verify after fix 3 (16 checks)",
    "ok": false,
-   "seconds": 333,
+   "seconds": 390,
    "exit": 1
   },
   {
    "name": "Side-by-side comparison",
    "ok": true,
-   "seconds": 43,
+   "seconds": 48,
    "exit": 0
   }
  ],
  "resumedFrom": "build",
  "attempts": [
   {
-   "name": "HomeStyles Interiors",
-   "website": "https://www.homestyles.in/",
-   "outcome": "failed",
-   "why": "verification failed",
-   "minutes": 14
-  },
-  {
    "name": "FBM Interiors",
    "website": "https://fbminteriors.com/",
    "outcome": "failed",
    "why": "verification failed",
-   "minutes": 56
+   "minutes": 29
   }
  ],
  "target": {
@@ -137,5 +130,5 @@
  },
  "outcome": "failed",
  "why": "verification failed",
- "finished": "2026-12-13T11:27:44.679Z"
+ "finished": "2026-12-13T12:59:41.922Z"
 }
