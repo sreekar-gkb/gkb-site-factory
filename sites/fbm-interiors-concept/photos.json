@@ -1,0 +1,37 @@
+{
+ "source": "gemini-3.8-flash",
+ "hero": "m001",
+ "intro": "m004",
+ "featured": [
+  "m022",
+  "m023",
+  "m025",
+  "m035",
+  "m062",
+  "m064",
+  "m069",
+  "m078"
+ ],
+ "logos": [
+  "m011",
+  "m012",
+  "m013",
+  "m014",
+  "m015",
+  "m016",
+  "m017"
+ ],
+ "people": [],
+ "decorative": [
+  "m018",
+  "m019",
+  "m021",
+  "m080",
+  "m084",
+  "m087",
+  "m088",
+  "m089",
+  "m092"
+ ],
+ "notes": "Good collection of modern residential interiors and design renders highlighting comprehensive home fit-outs."
+}

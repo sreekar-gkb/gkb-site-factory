@@ -1,42 +1,78 @@
 {
  "photos": {
-  "source": "size rules (no vision model)",
-  "hero": "m043",
-  "intro": "m001",
+  "source": "gemini-3.8-flash",
+  "hero": "m001",
+  "intro": "m077",
   "featured": [
-   "m077",
-   "m058",
-   "m010",
-   "m011",
-   "m012",
-   "m013",
-   "m014",
-   "m003"
+   "m003",
+   "m005",
+   "m009",
+   "m018",
+   "m025",
+   "m026",
+   "m043",
+   "m058"
   ],
   "logos": [
    "m038",
    "m061"
   ],
-  "people": [],
+  "people": [
+   "m045",
+   "m046"
+  ],
   "decorative": [
+   "m011",
+   "m012",
+   "m013",
+   "m014",
+   "m031",
+   "m032",
+   "m033",
+   "m034",
+   "m035",
+   "m036",
    "m037",
    "m038",
-   "m039"
-  ]
+   "m039",
+   "m044",
+   "m081"
+  ],
+  "notes": "Includes several high-resolution wide interior shots alongside YouTube video thumbnails, service icons, and floor plan schematics."
  },
  "rounds": [
   {
    "round": 1,
+   "model": "@cf/openai/gpt-oss-120b",
+   "problems": [
+    "process: [\"/about\",13] is a photo group, not text"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 2,
+   "model": "gemini-3.8-flash",
+   "problems": [
+    "the about text has only 13 words while their site has paragraphs of 127 words: point intro.paragraphs / aboutPage.intro to their full about paragraphs"
+   ],
+   "unused": 4,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 3,
    "model": "gemini-3.8-flash",
    "problems": [],
-   "unused": 7,
+   "unused": 6,
    "bigUnused": 0,
    "dropped": []
   }
  ],
  "result": {
   "dropped": [],
-  "photos": "80/83",
+  "photos": "68/83",
   "sections": [
    "hero",
    "intro",
@@ -47,11 +83,11 @@
    "gallery",
    "contact"
   ],
-  "unused": 7,
+  "unused": 6,
   "pages": [
    "/ (home)",
    "/services (services + more)",
-   "/about (about)",
+   "/about (about + more)",
    "/kitchens (gallery + more)",
    "/bathrooms (gallery)",
    "/interiors (gallery)",

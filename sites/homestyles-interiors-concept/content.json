@@ -24,73 +24,71 @@
  },
  "logo": "/media/logo.webp",
  "hero": {
-  "heading": "Elevate your lifestyle",
-  "sub": "For all your home or office needs, we offer comprehensive interior design, renovations, modular solutions,",
-  "image": "m043",
+  "heading": "Home Styles Designs - Find Your Source of Inspiration",
+  "sub": "Elevate your lifestyle",
+  "image": "m001",
   "ctas": [
-   "Book 3D Design Session",
+   "Call Now",
    "Get Free Quote"
   ]
  },
  "intro": {
-  "eyebrow": "About Us",
-  "heading": "About HomeStyles",
+  "eyebrow": "About",
+  "heading": "The ultimate styles hub for fulfilling all your interior desires",
   "paragraphs": [
-   "Trust Homestyles for comfort-driven solutions that enhance your space with integrity and reliability",
-   "At HomeStyles, our commitment to excellence extends beyond mere aesthetics; it encompasses a steadfast dedication to quality in every aspect of our products and services. With our HomeStyles Quality Guarantee, we pledge to uphold the highest standards of craftsmanship, durability, and functionality in all our offerings. From meticulously selecting premium materials to employing skilled artisans and employing rigorous quality control measures, we ensure that each item bearing the HomeStyles name embodies superior quality and reliability.",
-   "Our guarantee not only safeguards your investment but also provides you with peace of mind, knowing that your home is adorned with furnishings and decor of exceptional quality and enduring beauty. At HomeStyles, we stand behind our products wholeheartedly, because we believe that every home deserves nothing less than the very best."
+   "The process of creating a HomeStyles masterpiece is a carefully orchestrated journey, blending creativity with precision engineering. It begins with meticulous planning, where ideas are transformed into detailed designs. Skilled craftsmen then bring these designs to life, using the finest materials and traditional techniques passed down through generations. Alongside, cutting-edge technology plays its part, enhancing efficiency and precision at every stage.",
+   "Rigorous quality checks ensure that each piece meets our exacting standards before it graces your home. Finally, with a touch of artistry and attention to detail, every HomeStyles creation is ready to elevate your living space to new heights of elegance and sophistication."
   ],
-  "image": "m001",
+  "image": "m077",
   "link": "Read more"
  },
  "services": {
-  "heading": "Our Services",
+  "heading": "We offer a comprehensive range of services",
   "items": [
    {
-    "title": "Bespoke Luxury Interiors",
-    "text": "Crafting opulent living experiences tailored to you"
+    "title": "Electrical",
+    "text": ""
    },
    {
-    "title": "Modular Interior",
-    "text": "Customizable kitchen wardrobe, cabinetry units"
+    "title": "Painting",
+    "text": ""
    },
    {
-    "title": "Turnkey",
-    "text": "From floor to ceiling, we've got you covered."
+    "title": "Plumbing",
+    "text": ""
    },
    {
-    "title": "Renovation Mastery",
-    "text": "Breathing new life into your cherished spaces"
+    "title": "Flooring & Wall tiling",
+    "text": ""
    },
    {
-    "title": "Rent Ready Interiors",
-    "text": "Ensuring attractiveness for potential tenants"
+    "title": "False Ceiling",
+    "text": ""
    },
    {
-    "title": "Commercial Interior",
-    "text": "Crafting functional and inspiring work environments"
+    "title": "Civil Work",
+    "text": ""
    }
   ]
  },
  "featured": {
-  "heading": "Style Your Home's Aesthetic with Inspiring Ideas",
+  "heading": "Trendy Themes Redefine Your Space with Style",
   "images": [
-   "m077",
-   "m058",
-   "m010",
-   "m011",
-   "m012",
-   "m013",
-   "m014",
-   "m003"
+   "m003",
+   "m026",
+   "m009",
+   "m018",
+   "m025",
+   "m005"
   ]
  },
  "aboutPage": {
   "heading": "About HomeStyles",
   "intro": [
-   "Trust Homestyles for comfort-driven solutions that enhance your space with integrity and reliability",
    "The process of creating a HomeStyles masterpiece is a carefully orchestrated journey, blending creativity with precision engineering. It begins with meticulous planning, where ideas are transformed into detailed designs. Skilled craftsmen then bring these designs to life, using the finest materials and traditional techniques passed down through generations. Alongside, cutting-edge technology plays its part, enhancing efficiency and precision at every stage.",
-   "Rigorous quality checks ensure that each piece meets our exacting standards before it graces your home. Finally, with a touch of artistry and attention to detail, every HomeStyles creation is ready to elevate your living space to new heights of elegance and sophistication."
+   "Rigorous quality checks ensure that each piece meets our exacting standards before it graces your home. Finally, with a touch of artistry and attention to detail, every HomeStyles creation is ready to elevate your living space to new heights of elegance and sophistication.",
+   "At HomeStyles, our commitment to excellence extends beyond mere aesthetics; it encompasses a steadfast dedication to quality in every aspect of our products and services. With our HomeStyles Quality Guarantee, we pledge to uphold the highest standards of craftsmanship, durability, and functionality in all our offerings. From meticulously selecting premium materials to employing skilled artisans and employing rigorous quality control measures, we ensure that each item bearing the HomeStyles name embodies superior quality and reliability.",
+   "Our guarantee not only safeguards your investment but also provides you with peace of mind, knowing that your home is adorned with furnishings and decor of exceptional quality and enduring beauty. At HomeStyles, we stand behind our products wholeheartedly, because we believe that every home deserves nothing less than the very best."
   ],
   "sections": [
    {
@@ -102,10 +100,7 @@
    }
   ],
   "images": [
-   "m044",
-   "m045",
-   "m046",
-   "m047"
+   "m043"
   ]
  },
  "process": {
@@ -127,6 +122,10 @@
    {
     "title": "The Finishing Touches",
     "text": "In the realm of interior design, the finishing touches are the brushstrokes that bring a space to life. Whether it's a carefully curated selection of accessories, the placement of accent pieces, or the subtle interplay of textures and colors, these final details add depth, personality, and warmth to a room. From plush throw pillows and luxurious rugs to statement lighting fixtures and captivating artwork, each element is thoughtfully chosen to enhance the overall ambiance and create a cohesive, inviting atmosphere."
+   },
+   {
+    "title": "Our Quality Guarantee",
+    "text": "At HomeStyles, our commitment to excellence extends beyond mere aesthetics; it encompasses a steadfast dedication to quality in every aspect of our products and services. With our HomeStyles Quality Guarantee, we pledge to uphold the highest standards of craftsmanship, durability, and functionality in all our offerings. From meticulously selecting premium materials to employing skilled artisans and employing rigorous quality control measures, we ensure that each item bearing the HomeStyles name embodies superior quality and reliability. Our guarantee not only safeguards your investment but also provides you with peace of mind, knowing that your home is adorned with furnishings and decor of exceptional quality and enduring beauty. At HomeStyles, we stand behind our products wholeheartedly, because we believe that every home deserves nothing less than the very best."
    }
   ]
  },
@@ -135,7 +134,7 @@
    {
     "title": "Modular Kitchen Designs",
     "images": [
-     "m058",
+     "m048",
      "m049",
      "m050",
      "m051",
@@ -145,7 +144,7 @@
      "m055",
      "m056",
      "m057",
-     "m048"
+     "m058"
     ]
    },
    {
@@ -189,20 +188,20 @@
  },
  "labels": {
   "about": "About",
-  "services": "Services",
-  "process": "Process",
+  "services": "Our Services",
+  "process": "Our Process",
   "gallery": "Portfolio",
-  "contact": "Contact"
+  "contact": "Contact Us"
  },
  "footer": {
   "about": "Trust Homestyles for comfort-driven solutions that enhance your space with integrity and reliability",
   "services": [
-   "Bespoke Luxury Interiors",
-   "Modular Interior",
-   "Turnkey",
-   "Renovation Mastery",
-   "Rent Ready Interiors",
-   "Commercial Interior"
+   "Electrical",
+   "Painting",
+   "Plumbing",
+   "Flooring & Wall tiling",
+   "False Ceiling",
+   "Civil Work"
   ]
  },
  "images": [
@@ -275,34 +274,6 @@
    "w": 1280,
    "h": 720,
    "alt": "The ultimate styles hub for fulfilling all your interior desires by HomeStyles Interiors, photo 1"
-  },
-  {
-   "id": "m011",
-   "src": "/media/m011.webp",
-   "w": 1280,
-   "h": 720,
-   "alt": "The ultimate styles hub for fulfilling all your interior desires by HomeStyles Interiors, photo 2"
-  },
-  {
-   "id": "m012",
-   "src": "/media/m012.webp",
-   "w": 1280,
-   "h": 720,
-   "alt": "The ultimate styles hub for fulfilling all your interior desires by HomeStyles Interiors, photo 3"
-  },
-  {
-   "id": "m013",
-   "src": "/media/m013.webp",
-   "w": 1280,
-   "h": 720,
-   "alt": "The ultimate styles hub for fulfilling all your interior desires by HomeStyles Interiors, photo 4"
-  },
-  {
-   "id": "m014",
-   "src": "/media/m014.webp",
-   "w": 1280,
-   "h": 720,
-   "alt": "The ultimate styles hub for fulfilling all your interior desires by HomeStyles Interiors, photo 5"
   },
   {
    "id": "m015",
@@ -417,48 +388,6 @@
    "alt": "We offer a comprehensive range of services by HomeStyles Interiors, photo 2"
   },
   {
-   "id": "m031",
-   "src": "/media/m031.webp",
-   "w": 468,
-   "h": 476,
-   "alt": "Electrical by HomeStyles Interiors, photo 1"
-  },
-  {
-   "id": "m032",
-   "src": "/media/m032.webp",
-   "w": 468,
-   "h": 476,
-   "alt": "Electrical by HomeStyles Interiors, photo 2"
-  },
-  {
-   "id": "m033",
-   "src": "/media/m033.webp",
-   "w": 490,
-   "h": 464,
-   "alt": "Electrical by HomeStyles Interiors, photo 3"
-  },
-  {
-   "id": "m034",
-   "src": "/media/m034.webp",
-   "w": 468,
-   "h": 476,
-   "alt": "Electrical by HomeStyles Interiors, photo 4"
-  },
-  {
-   "id": "m035",
-   "src": "/media/m035.webp",
-   "w": 490,
-   "h": 464,
-   "alt": "Electrical by HomeStyles Interiors, photo 5"
-  },
-  {
-   "id": "m036",
-   "src": "/media/m036.webp",
-   "w": 468,
-   "h": 476,
-   "alt": "Electrical by HomeStyles Interiors, photo 6"
-  },
-  {
    "id": "m040",
    "src": "/media/m040.webp",
    "w": 400,
@@ -484,35 +413,28 @@
    "src": "/media/m043.webp",
    "w": 1440,
    "h": 900,
-   "alt": "Interior by HomeStyles Interiors, photo 40"
-  },
-  {
-   "id": "m044",
-   "src": "/media/m044.webp",
-   "w": 360,
-   "h": 465,
-   "alt": "Interior by HomeStyles Interiors, photo 41"
+   "alt": "Interior by HomeStyles Interiors, photo 30"
   },
   {
    "id": "m045",
    "src": "/media/m045.webp",
    "w": 360,
    "h": 465,
-   "alt": "Interior by HomeStyles Interiors, photo 42"
+   "alt": "About by HomeStyles Interiors, photo 1"
   },
   {
    "id": "m046",
    "src": "/media/m046.webp",
    "w": 360,
    "h": 493,
-   "alt": "Interior by HomeStyles Interiors, photo 43"
+   "alt": "About by HomeStyles Interiors, photo 2"
   },
   {
    "id": "m047",
    "src": "/media/m047.webp",
    "w": 360,
    "h": 493,
-   "alt": "Interior by HomeStyles Interiors, photo 44"
+   "alt": "About by HomeStyles Interiors, photo 3"
   },
   {
    "id": "m048",
@@ -729,42 +651,35 @@
    "src": "/media/m078.webp",
    "w": 231,
    "h": 514,
-   "alt": "The ultimate styles hub for fulfilling all your interior desires by HomeStyles Interiors, photo 6"
+   "alt": "The ultimate styles hub for fulfilling all your interior desires by HomeStyles Interiors, photo 2"
   },
   {
    "id": "m079",
    "src": "/media/m079.webp",
    "w": 231,
    "h": 514,
-   "alt": "The ultimate styles hub for fulfilling all your interior desires by HomeStyles Interiors, photo 7"
+   "alt": "The ultimate styles hub for fulfilling all your interior desires by HomeStyles Interiors, photo 3"
   },
   {
    "id": "m080",
    "src": "/media/m080.webp",
    "w": 231,
    "h": 512,
-   "alt": "The ultimate styles hub for fulfilling all your interior desires by HomeStyles Interiors, photo 8"
-  },
-  {
-   "id": "m081",
-   "src": "/media/m081.webp",
-   "w": 231,
-   "h": 512,
-   "alt": "The ultimate styles hub for fulfilling all your interior desires by HomeStyles Interiors, photo 9"
+   "alt": "The ultimate styles hub for fulfilling all your interior desires by HomeStyles Interiors, photo 4"
   },
   {
    "id": "m082",
    "src": "/media/m082.webp",
    "w": 231,
    "h": 512,
-   "alt": "The ultimate styles hub for fulfilling all your interior desires by HomeStyles Interiors, photo 10"
+   "alt": "The ultimate styles hub for fulfilling all your interior desires by HomeStyles Interiors, photo 5"
   },
   {
    "id": "m083",
    "src": "/media/m083.webp",
    "w": 231,
    "h": 512,
-   "alt": "The ultimate styles hub for fulfilling all your interior desires by HomeStyles Interiors, photo 11"
+   "alt": "The ultimate styles hub for fulfilling all your interior desires by HomeStyles Interiors, photo 6"
   }
  ],
  "pages": [
@@ -785,7 +700,8 @@
    "path": "/about",
    "from": "/about",
    "label": "About",
-   "kind": "about"
+   "kind": "about",
+   "more": "about-more"
   },
   {
    "path": "/kitchens",
@@ -948,6 +864,24 @@
       "m040",
       "m041",
       "m042"
+     ]
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "about-more",
+   "title": "About",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m045",
+      "m046",
+      "m047"
      ]
     }
    ],
@@ -1247,14 +1181,9 @@
      "list": [],
      "images": [
       "m010",
-      "m011",
-      "m012",
-      "m013",
-      "m014",
       "m078",
       "m079",
       "m080",
-      "m081",
       "m082",
       "m083"
      ]
@@ -1319,14 +1248,7 @@
      "heading": "Electrical",
      "paragraphs": [],
      "list": [],
-     "images": [
-      "m031",
-      "m032",
-      "m033",
-      "m034",
-      "m035",
-      "m036"
-     ]
+     "images": []
     },
     {
      "heading": "Painting",

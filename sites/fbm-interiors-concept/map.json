@@ -1,0 +1,456 @@
+{
+ "decorative": [
+  "m018",
+  "m019",
+  "m021",
+  "m080",
+  "m084",
+  "m087",
+  "m088",
+  "m089",
+  "m092"
+ ],
+ "business": {
+  "phones": [
+   "+919030743336"
+  ],
+  "emails": [
+   "info@fbminteriors.com"
+  ],
+  "address": [
+   "/contact-us",
+   4,
+   2
+  ]
+ },
+ "description": [
+  "/about-us-2",
+  6
+ ],
+ "hero": {
+  "heading": [
+   "/",
+   5
+  ],
+  "sub": [
+   "/about-us-2",
+   13
+  ],
+  "image": "m001",
+  "ctas": [
+   "Book Consultation",
+   "Explore Services"
+  ]
+ },
+ "stats": {
+  "items": [
+   [
+    "15+",
+    "Years of Experience"
+   ],
+   [
+    "350+",
+    "Completed Projects"
+   ]
+  ]
+ },
+ "intro": {
+  "eyebrow": "About Us",
+  "heading": [
+   "/",
+   12
+  ],
+  "paragraphs": [
+   [
+    "/",
+    13
+   ],
+   [
+    "/",
+    14
+   ]
+  ],
+  "image": "m004",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": [
+   "/",
+   17
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     19
+    ],
+    "text": [
+     "/",
+     20
+    ],
+    "image": "m005"
+   },
+   {
+    "title": [
+     "/",
+     23
+    ],
+    "text": [
+     "/",
+     24
+    ],
+    "image": "m006"
+   },
+   {
+    "title": [
+     "/",
+     27
+    ],
+    "text": [
+     "/",
+     28
+    ],
+    "image": "m007"
+   },
+   {
+    "title": [
+     "/",
+     31
+    ],
+    "text": [
+     "/",
+     32
+    ],
+    "image": "m008"
+   },
+   {
+    "title": [
+     "/",
+     34
+    ],
+    "text": [
+     "/",
+     35
+    ],
+    "image": "m009"
+   },
+   {
+    "title": [
+     "/",
+     37
+    ],
+    "image": "m010"
+   }
+  ]
+ },
+ "featured": {
+  "heading": [
+   "/",
+   38
+  ],
+  "images": [
+   "m022",
+   "m023",
+   "m025",
+   "m035",
+   "m062",
+   "m064",
+   "m069",
+   "m078"
+  ]
+ },
+ "aboutPage": {
+  "heading": [
+   "/about-us-2",
+   0
+  ],
+  "intro": [
+   [
+    "/about-us-2",
+    6
+   ],
+   [
+    "/about-us-2",
+    7
+   ]
+  ],
+  "sections": [
+   {
+    "heading": [
+     "/about-us-2",
+     2
+    ],
+    "paragraphs": [
+     [
+      "/about-us-2",
+      3
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about-us-2",
+     9
+    ],
+    "paragraphs": [
+     [
+      "/about-us-2",
+      10
+     ],
+     [
+      "/about-us-2",
+      11
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about-us-2",
+     12
+    ],
+    "paragraphs": [
+     [
+      "/about-us-2",
+      13
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about-us-2",
+     14
+    ],
+    "paragraphs": [
+     [
+      "/about-us-2",
+      15
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about-us-2",
+     17
+    ],
+    "paragraphs": [
+     [
+      "/about-us-2",
+      18
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/",
+     40
+    ],
+    "paragraphs": [
+     [
+      "/",
+      41
+     ]
+    ]
+   }
+  ],
+  "images": [
+   "m020",
+   "m022",
+   "m023"
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": [
+     "/gallery",
+     2
+    ],
+    "images": [
+     [
+      "/gallery",
+      3
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/gallery",
+     4
+    ],
+    "images": [
+     [
+      "/gallery",
+      5
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/gallery",
+     6
+    ],
+    "images": [
+     [
+      "/gallery",
+      7
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/gallery",
+     8
+    ],
+    "images": [
+     [
+      "/gallery",
+      9
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/gallery",
+     10
+    ],
+    "images": [
+     [
+      "/gallery",
+      11
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/portfolio/wallpapers",
+     0
+    ],
+    "images": [
+     [
+      "/portfolio/wallpapers",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ "blog": {
+  "posts": [
+   [
+    "m090",
+    [
+     "/category/architect",
+     4
+    ],
+    [
+     "/category/architect",
+     5
+    ]
+   ],
+   [
+    "m091",
+    [
+     "/category/architect",
+     8
+    ],
+    [
+     "/category/architect",
+     9
+    ]
+   ],
+   [
+    "m090",
+    [
+     "/category/architect",
+     11
+    ],
+    [
+     "/category/architect",
+     12
+    ]
+   ],
+   [
+    "m091",
+    [
+     "/category/architect",
+     13
+    ],
+    [
+     "/category/architect",
+     14
+    ]
+   ],
+   [
+    "m090",
+    [
+     "/category/architect",
+     15
+    ],
+    [
+     "/category/architect",
+     16
+    ]
+   ],
+   [
+    "m091",
+    [
+     "/category/architect",
+     17
+    ],
+    [
+     "/category/architect",
+     18
+    ]
+   ]
+  ]
+ },
+ "contact": {
+  "heading": [
+   "/contact-us",
+   2
+  ],
+  "intro": [
+   "/contact-us",
+   3
+  ]
+ },
+ "labels": {
+  "about": "About Us",
+  "services": "Services",
+  "gallery": "Gallery",
+  "blog": "Blog",
+  "contact": "Contact Us"
+ },
+ "footer": {
+  "about": [
+   "/about-us-2",
+   6
+  ],
+  "services": [
+   [
+    "/",
+    19
+   ],
+   [
+    "/",
+    23
+   ],
+   [
+    "/",
+    27
+   ],
+   [
+    "/",
+    31
+   ],
+   [
+    "/",
+    34
+   ],
+   [
+    "/",
+    37
+   ]
+  ]
+ }
+}

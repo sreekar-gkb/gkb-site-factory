@@ -1,0 +1,96 @@
+{
+ "photos": {
+  "source": "gemini-3.8-flash",
+  "hero": "m001",
+  "intro": "m004",
+  "featured": [
+   "m022",
+   "m023",
+   "m025",
+   "m035",
+   "m062",
+   "m064",
+   "m069",
+   "m078"
+  ],
+  "logos": [
+   "m011",
+   "m012",
+   "m013",
+   "m014",
+   "m015",
+   "m016",
+   "m017"
+  ],
+  "people": [],
+  "decorative": [
+   "m018",
+   "m019",
+   "m021",
+   "m080",
+   "m084",
+   "m087",
+   "m088",
+   "m089",
+   "m092"
+  ],
+  "notes": "Good collection of modern residential interiors and design renders highlighting comprehensive home fit-outs."
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "model": "gemini-3.8-flash",
+   "problems": [],
+   "unused": 14,
+   "bigUnused": 5,
+   "dropped": []
+  },
+  {
+   "round": 2,
+   "model": "gemini-3.8-flash",
+   "problems": [],
+   "unused": 8,
+   "bigUnused": 0,
+   "dropped": []
+  }
+ ],
+ "result": {
+  "dropped": [],
+  "photos": "74/92",
+  "sections": [
+   "hero",
+   "intro",
+   "services",
+   "featured",
+   "stats",
+   "aboutPage",
+   "gallery",
+   "blog",
+   "contact"
+  ],
+  "unused": 8,
+  "pages": [
+   "/ (home)",
+   "/about-us-2 (about + more)",
+   "/services (services + more)",
+   "/gallery (gallery + more)",
+   "/contact-us (contact + more)",
+   "/california-mansion-residence (page)",
+   "/aga-khan-award-2023-see-the-best-shots (page)",
+   "/space-optimization-is-now-considered-as-art (page)",
+   "/most-expensive-house-in-the-us (page)",
+   "/space-optimization-is-now-considered-as-art-2 (page)",
+   "/aga-khan-award-2023-see-the-best-shots-2 (page)",
+   "/space-optimization-is-now-considered-as-art-3 (page)",
+   "/recent-trends-in-designing-space-interiors-2023 (page)",
+   "/the-energy-efficient-dwell-house (page)",
+   "/transforming-spaces-for-maximum-utility (page)",
+   "/embracing-minimalism-in-space-design (page)",
+   "/team-details (page)",
+   "/blog-grid (blog + more)",
+   "/portfolio/wallpapers (gallery + more)",
+   "/service/what-we-do (page)"
+  ],
+  "pageNotes": []
+ }
+}

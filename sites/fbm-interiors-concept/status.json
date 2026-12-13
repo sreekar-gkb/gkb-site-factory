@@ -1,0 +1,141 @@
+{
+ "started": "2026-12-13T10:31:22.169Z",
+ "steps": [
+  {
+   "name": "Pick the next business",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Harvest their website (slow, polite)",
+   "ok": true,
+   "seconds": 414,
+   "exit": 0
+  },
+  {
+   "name": "Screenshot their current site",
+   "ok": true,
+   "seconds": 458,
+   "exit": 0
+  },
+  {
+   "name": "AI content map",
+   "ok": true,
+   "seconds": 223,
+   "exit": 0
+  },
+  {
+   "name": "AI design spec",
+   "ok": true,
+   "seconds": 6,
+   "exit": 0
+  },
+  {
+   "name": "Build the site",
+   "ok": true,
+   "seconds": 16,
+   "exit": 0
+  },
+  {
+   "name": "Verify (16 checks)",
+   "ok": false,
+   "seconds": 342,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 1 (16 checks)",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 1 (16 checks))",
+   "ok": true,
+   "seconds": 15,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 1 (16 checks)",
+   "ok": false,
+   "seconds": 342,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 2 (16 checks)",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 2 (16 checks))",
+   "ok": true,
+   "seconds": 15,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 2 (16 checks)",
+   "ok": false,
+   "seconds": 337,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 3 (16 checks)",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 3 (16 checks))",
+   "ok": true,
+   "seconds": 15,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 3 (16 checks)",
+   "ok": false,
+   "seconds": 333,
+   "exit": 1
+  },
+  {
+   "name": "Side-by-side comparison",
+   "ok": true,
+   "seconds": 43,
+   "exit": 0
+  }
+ ],
+ "resumedFrom": "build",
+ "attempts": [
+  {
+   "name": "HomeStyles Interiors",
+   "website": "https://www.homestyles.in/",
+   "outcome": "failed",
+   "why": "verification failed",
+   "minutes": 14
+  },
+  {
+   "name": "FBM Interiors",
+   "website": "https://fbminteriors.com/",
+   "outcome": "failed",
+   "why": "verification failed",
+   "minutes": 56
+  }
+ ],
+ "target": {
+  "slug": "060-fbm-interiors",
+  "name": "FBM Interiors",
+  "website": "https://fbminteriors.com/",
+  "score": 66,
+  "reach": 48.2,
+  "rank": 8,
+  "project": "fbm-interiors-concept",
+  "gate": {
+   "pages": 6,
+   "words": 952,
+   "photos": 80
+  }
+ },
+ "outcome": "failed",
+ "why": "verification failed",
+ "finished": "2026-12-13T11:27:44.679Z"
+}

@@ -1,0 +1,204 @@
+{
+ "palette": {
+  "bg": "#161310",
+  "surface": "#211c18",
+  "raised": "#2c2620",
+  "ink": "#f2ede9",
+  "muted": "#afa8a1",
+  "accent": "#6b1111",
+  "accentInk": "#ffffff",
+  "accentText": "#e76666",
+  "paper": "#f8f0f0",
+  "paperInk": "#1e1915",
+  "paperMuted": "#67605c",
+  "paperAccent": "#6b1111"
+ },
+ "fonts": {
+  "display": "Lato",
+  "body": "Lato",
+  "css": "https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap",
+  "weight": 700
+ },
+ "motion": "cinematic",
+ "radius": "round",
+ "home": "practice",
+ "pageImages": {
+  "about": "m022",
+  "products": "m023",
+  "services": "m001",
+  "process": "m001",
+  "careers": "m001",
+  "gallery": "m001",
+  "clients": "m001",
+  "team": "m001",
+  "news": "m081",
+  "blog": "m001",
+  "contact": "m001"
+ },
+ "fontPair": "own-lato",
+ "ground": "warm",
+ "brandAccent": "#6b1111",
+ "mode": "light",
+ "rhythm": "ground-first",
+ "shape": "pill",
+ "cards": "glass",
+ "buttons": "pill",
+ "heads": "italic",
+ "eyebrow": "dot",
+ "texture": "none",
+ "recipe": {
+  "hero": "fullbleed",
+  "about": "layers",
+  "services": "stack",
+  "highlights": "cards",
+  "projects": "wall",
+  "stats": "ticker",
+  "process": "cards",
+  "reviews": "spotlight",
+  "logos": "cards",
+  "cta": "photo",
+  "pageHero": "framed",
+  "footer": "panel"
+ },
+ "params": {
+  "hero": {
+   "align": "center"
+  },
+  "about": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "layered"
+  },
+  "services": {
+   "flip": "no",
+   "ratio": "tall",
+   "orn": "none",
+   "plane": "layered"
+  },
+  "highlights": {
+   "orn": "none",
+   "align": "start",
+   "plane": "layered"
+  },
+  "projects": {
+   "ratio": "auto",
+   "orn": "none",
+   "align": "center",
+   "plane": "flat"
+  },
+  "stats": {
+   "flip": "no",
+   "orn": "none"
+  },
+  "process": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "reviews": {
+   "orn": "none",
+   "align": "start"
+  },
+  "logos": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "cta": {
+   "ratio": "tall",
+   "align": "start"
+  },
+  "pageHero": {
+   "flip": "no",
+   "orn": "none",
+   "plane": "layered"
+  },
+  "footer": {
+   "orn": "none",
+   "align": "center",
+   "plane": "layered"
+  },
+  "motion": {
+   "reveal": "rise",
+   "pace": "brisk"
+  }
+ },
+ "layout": {
+  "hero": {
+   "variant": "fullbleed",
+   "params": {
+    "align": "center"
+   }
+  },
+  "about": {
+   "variant": "layers",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   }
+  },
+  "services": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "ratio": "tall",
+    "orn": "none",
+    "plane": "layered"
+   }
+  },
+  "highlights": null,
+  "projects": {
+   "variant": "wall",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   }
+  },
+  "stats": {
+   "variant": "ticker",
+   "params": {
+    "flip": "no",
+    "orn": "none"
+   }
+  },
+  "process": null,
+  "reviews": null,
+  "logos": null,
+  "cta": {
+   "variant": "photo",
+   "params": {
+    "ratio": "tall",
+    "align": "start"
+   }
+  },
+  "pageHero": {
+   "variant": "framed",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "layered"
+   }
+  },
+  "footer": {
+   "variant": "panel",
+   "params": {
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   }
+  },
+  "motion": {
+   "variant": "cinematic",
+   "params": {
+    "reveal": "rise",
+    "pace": "brisk"
+   }
+  }
+ },
+ "note": "The design uses warm, luxurious tones, premium glass cards and rounded elements that echo FBM Interiors’ rich red palette and 15‑year legacy of elegant craftsmanship. (chosen by openai/gpt-oss-120b; brand colours #901818, #c01818, #a81818, #d5191a, #a886cd)"
+}

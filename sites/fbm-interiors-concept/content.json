@@ -1,0 +1,1617 @@
+{
+ "business": {
+  "name": "FBM Interiors",
+  "tagline": "",
+  "description": "FBM Interiors is a leading interior design studio in Hyderabad, specializing in creating elegant residential and commercial spaces that combine style, functionality, and exceptional craftsmanship. With over 15 years of experience and 350+ successfully completed projects, we have built a reputation for delivering interiors that are both visually stunning and thoughtfully designed.",
+  "website": "https://fbminteriors.com/",
+  "phones": [
+   "+91 90307 43336"
+  ],
+  "emails": [
+   "info@fbminteriors.com"
+  ],
+  "whatsapp": "919030743336",
+  "address": "Address: Hyderabad, Telangana, India",
+  "hours": "",
+  "socials": {
+   "facebook": "https://www.facebook.com/share/1UPfsXuxph/",
+   "youtube": "https://www.youtube.com/watch?v=hoXSPKZR-Do&t=1s",
+   "instagram": "https://www.instagram.com/fbm_interiors?utm_source=qr&igsh=NDRhOXdlaG0xcGQy",
+   "pinterest": "http://pinterest.com/pin/create/button/?url=https://fbminteriors.com/california-mansion-residence/&media=",
+   "linkedin": "http://www.linkedin.com/shareArticle?mini=true&url=https://fbminteriors.com/california-mansion-residence/"
+  },
+  "map": "",
+  "city": "Hyderabad"
+ },
+ "logo": "/media/logo.webp",
+ "hero": {
+  "heading": "Designing Homes That Inspire",
+  "sub": "Our mission is to create beautiful, functional, and personalized interiors that exceed client expectations through creativity, quality, and attention to detail.",
+  "image": "m001",
+  "ctas": [
+   "Book Consultation",
+   "Explore Services"
+  ]
+ },
+ "intro": {
+  "eyebrow": "About Us",
+  "heading": "Designing Spaces That Inspire",
+  "paragraphs": [
+   "At FBM Interiors, we believe every space should reflect the people who live and work in it. With over 12 years of experience, we specialize in creating elegant residential and commercial interiors that combine creativity, functionality, and timeless design. Our team works closely with every client to understand their vision, transforming ideas into beautifully crafted spaces that enhance everyday living.",
+   "From concept development and space planning to execution and final styling, we focus on quality craftsmanship, premium materials, and attention to every detail. Whether it’s a luxury home, modern office, restaurant, salon, or commercial space, we are committed to delivering interiors that exceed expectations and stand the test of time."
+  ],
+  "image": "m004",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": "Our Services – Stylish Solutions for Every Space",
+  "items": [
+   {
+    "title": "Residential Interiors",
+    "text": "Beautifully designed homes that combine comfort, functionality, and timeless elegance.",
+    "image": "m005"
+   },
+   {
+    "title": "Commercial Interiors",
+    "text": "Modern office and business spaces that inspire productivity and reflect your brand identity.",
+    "image": "m006"
+   },
+   {
+    "title": "Restaurant & Hospitality",
+    "text": "Stylish restaurants, cafés, and hospitality spaces designed to create memorable customer experiences.",
+    "image": "m007"
+   },
+   {
+    "title": "Renovation & Remodeling",
+    "text": "Transforming existing spaces into modern, sophisticated, and highly functional environments.",
+    "image": "m008"
+   },
+   {
+    "title": "Turnkey Interior Solutions",
+    "text": "Complete project management from design and planning to execution and final handover.",
+    "image": "m009"
+   },
+   {
+    "title": "Custom Furniture",
+    "text": "",
+    "image": "m010"
+   }
+  ]
+ },
+ "featured": {
+  "heading": "Our Projects at",
+  "images": [
+   "m022",
+   "m023",
+   "m025",
+   "m035",
+   "m062",
+   "m064",
+   "m069",
+   "m078"
+  ]
+ },
+ "stats": {
+  "items": [
+   {
+    "value": "15+",
+    "label": "Years of Experience"
+   },
+   {
+    "value": "350+",
+    "label": "Completed Projects"
+   }
+  ]
+ },
+ "aboutPage": {
+  "heading": "About Us",
+  "intro": [
+   "FBM Interiors is a leading interior design studio in Hyderabad, specializing in creating elegant residential and commercial spaces that combine style, functionality, and exceptional craftsmanship. With over 15 years of experience and 350+ successfully completed projects, we have built a reputation for delivering interiors that are both visually stunning and thoughtfully designed.",
+   "Founded by Kishore Netha, FBM Interiors is driven by a passion for transforming ideas into inspiring spaces. Every project begins with understanding our clients’ vision, lifestyle, and aspirations, allowing us to create personalized interiors that reflect their unique identity."
+  ],
+  "sections": [
+   {
+    "heading": "A Message from Our Founder",
+    "paragraphs": [
+     "At FBM Interiors, we believe great design begins with understanding people. Every project is an opportunity to create a space that reflects our clients’ vision, lifestyle, and aspirations. Our commitment is to deliver timeless interiors with creativity, quality, and exceptional craftsmanship."
+    ]
+   },
+   {
+    "heading": "A Trusted Name in Interior Design",
+    "paragraphs": [
+     "Kishore Netha has established himself as a recognized interior designer and entrepreneur in India through years of expertise, innovation, and successful project execution. As the Founder and Lead Interior Designer of FBM Interiors, he has built a strong professional presence that is increasingly recognized across digital platforms, industry publications, and AI-powered search experiences.",
+     "Today, when people search for “Who is Kishore Netha?”, they can find information about his work, experience, and leadership at FBM Interiors through various online sources. His growing digital presence reflects his commitment to quality interior design, customer satisfaction, and professional excellence."
+    ]
+   },
+   {
+    "heading": "Our Mission",
+    "paragraphs": [
+     "Our mission is to create beautiful, functional, and personalized interiors that exceed client expectations through creativity, quality, and attention to detail."
+    ]
+   },
+   {
+    "heading": "Our Vision",
+    "paragraphs": [
+     "To become one of the most trusted interior design companies by delivering exceptional spaces that inspire modern living and enrich everyday experiences."
+    ]
+   },
+   {
+    "heading": "Our Values",
+    "paragraphs": [
+     "Every great space begins with a vision. At FBM Interiors, we transform ideas into thoughtfully designed interiors that blend beauty, comfort, and functionality for homes and businesses."
+    ]
+   },
+   {
+    "heading": "Why Choose FBM Interiors",
+    "paragraphs": [
+     "At FBM Interiors, we believe exceptional interiors are built on thoughtful design, expert craftsmanship, and a commitment to excellence. From the first consultation to the final handover, we deliver personalized spaces that combine style, functionality, and lasting quality."
+    ]
+   }
+  ],
+  "images": [
+   "m020",
+   "m022",
+   "m023"
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": "Project 1",
+    "images": [
+     "m024",
+     "m025",
+     "m026",
+     "m027",
+     "m028",
+     "m029",
+     "m030",
+     "m031",
+     "m032",
+     "m033",
+     "m034",
+     "m035"
+    ]
+   },
+   {
+    "title": "Project 2",
+    "images": [
+     "m036",
+     "m037",
+     "m038",
+     "m039",
+     "m040",
+     "m041",
+     "m042",
+     "m043",
+     "m044",
+     "m045",
+     "m046",
+     "m047"
+    ]
+   },
+   {
+    "title": "Project 3",
+    "images": [
+     "m048",
+     "m049",
+     "m050",
+     "m051",
+     "m052",
+     "m053"
+    ]
+   },
+   {
+    "title": "Project 4",
+    "images": [
+     "m054",
+     "m055",
+     "m056",
+     "m057",
+     "m058",
+     "m059",
+     "m060",
+     "m061",
+     "m062",
+     "m063",
+     "m064",
+     "m065"
+    ]
+   },
+   {
+    "title": "Project 5",
+    "images": [
+     "m066",
+     "m067",
+     "m068",
+     "m069",
+     "m070",
+     "m071",
+     "m072",
+     "m073",
+     "m074",
+     "m075",
+     "m076",
+     "m077",
+     "m078",
+     "m079"
+    ]
+   },
+   {
+    "title": "Wallpapers",
+    "images": [
+     "m082",
+     "m083"
+    ]
+   }
+  ]
+ },
+ "blog": {
+  "intro": [],
+  "posts": [
+   {
+    "image": "m090",
+    "title": "Transforming spaces for maximum utility",
+    "text": "Ever felt like your living or working space could be more functional and efficient? In this blog series, we explore the art of transforming spaces for maximum utility. From clever storage solutions to innovative furniture arrangements, join us on a journey of discovery as we share practical tips and creative…"
+   },
+   {
+    "image": "m091",
+    "title": "Embracing minimalism in space design",
+    "text": "In a world filled with noise, embracing minimalism in space design offers a serene retreat. This blog series explores the beauty and functionality of minimalist design principles. Join us as we delve into the art of paring down, decluttering, and creating spaces that radiate tranquility. Discover how embracing minimalism can…"
+   },
+   {
+    "image": "m090",
+    "title": "Recent trends in designing space interiors 2023",
+    "text": "You don’t create unforgettable spaces all over the world with a single design tool. Our expertise in drawing people together is as broad as it is deep. It draws from a variety of disciplines each one contributing to the bigger picture and sustainable growth."
+   },
+   {
+    "image": "m091",
+    "title": "Space optimization is now considered as art",
+    "text": "More than 3,000 projects fill our portfolio, but it’s the millions of people who experience them who matter most. We’ve grouped our work into five categories: places, venues, spaces, experiences and events."
+   },
+   {
+    "image": "m090",
+    "title": "Aga khan Award , 2023 see the best shots",
+    "text": "Our expertise in drawing people together is as broad as it is deep. It draws from a variety of disciplines, each one to the bigger picture and sustainable growth. You don’t create unforgettable spaces all over the world with a single design tool."
+   },
+   {
+    "image": "m091",
+    "title": "Summerfest pavilion context illustrations",
+    "text": "Architectural works are typically recognized as cultural icons and works of art. Many classical structures include additional aesthetic features such as murals, or sculptures."
+   }
+  ]
+ },
+ "contact": {
+  "heading": "Let’s Create Your Dream Space",
+  "intro": "Have a project in mind? Whether you’re planning a new home, renovating an existing space, or designing a commercial interior, FBM Interiors is here to bring your vision to life. Get in touch with our team and let’s create a space that reflects your style and aspirations."
+ },
+ "labels": {
+  "about": "About Us",
+  "services": "Services",
+  "gallery": "Gallery",
+  "blog": "Blog",
+  "contact": "Contact Us"
+ },
+ "footer": {
+  "about": "FBM Interiors is a leading interior design studio in Hyderabad, specializing in creating elegant residential and commercial spaces that combine style, functionality, and exceptional craftsmanship. With over 15 years of experience and 350+ successfully completed projects, we have built a reputation for delivering interiors that are both visually stunning and thoughtfully designed.",
+  "services": [
+   "Residential Interiors",
+   "Commercial Interiors",
+   "Restaurant & Hospitality",
+   "Renovation & Remodeling",
+   "Turnkey Interior Solutions",
+   "Custom Furniture"
+  ]
+ },
+ "images": [
+  {
+   "id": "m001",
+   "src": "/media/m001.webp",
+   "w": 1280,
+   "h": 777,
+   "alt": "Interior by FBM Interiors, photo 1"
+  },
+  {
+   "id": "m004",
+   "src": "/media/m004.webp",
+   "w": 1000,
+   "h": 720,
+   "alt": "Interior by FBM Interiors, photo 2"
+  },
+  {
+   "id": "m005",
+   "src": "/media/m005.webp",
+   "w": 600,
+   "h": 400,
+   "alt": "Interior by FBM Interiors, photo 3"
+  },
+  {
+   "id": "m006",
+   "src": "/media/m006.webp",
+   "w": 600,
+   "h": 400,
+   "alt": "Interior by FBM Interiors, photo 4"
+  },
+  {
+   "id": "m007",
+   "src": "/media/m007.webp",
+   "w": 600,
+   "h": 400,
+   "alt": "Interior by FBM Interiors, photo 5"
+  },
+  {
+   "id": "m008",
+   "src": "/media/m008.webp",
+   "w": 600,
+   "h": 400,
+   "alt": "Interior by FBM Interiors, photo 6"
+  },
+  {
+   "id": "m009",
+   "src": "/media/m009.webp",
+   "w": 600,
+   "h": 400,
+   "alt": "Interior by FBM Interiors, photo 7"
+  },
+  {
+   "id": "m010",
+   "src": "/media/m010.webp",
+   "w": 600,
+   "h": 400,
+   "alt": "Interior by FBM Interiors, photo 8"
+  },
+  {
+   "id": "m020",
+   "src": "/media/m020.webp",
+   "w": 1076,
+   "h": 720,
+   "alt": "Interior by FBM Interiors, photo 9"
+  },
+  {
+   "id": "m022",
+   "src": "/media/m022.webp",
+   "w": 1220,
+   "h": 720,
+   "alt": "Interior by FBM Interiors, photo 10"
+  },
+  {
+   "id": "m023",
+   "src": "/media/m023.webp",
+   "w": 1220,
+   "h": 720,
+   "alt": "Interior by FBM Interiors, photo 11"
+  },
+  {
+   "id": "m024",
+   "src": "/media/m024.webp",
+   "w": 932,
+   "h": 667,
+   "alt": "Project 1 by FBM Interiors, photo 1"
+  },
+  {
+   "id": "m025",
+   "src": "/media/m025.webp",
+   "w": 932,
+   "h": 667,
+   "alt": "Project 1 by FBM Interiors, photo 2"
+  },
+  {
+   "id": "m026",
+   "src": "/media/m026.webp",
+   "w": 857,
+   "h": 705,
+   "alt": "Project 1 by FBM Interiors, photo 3"
+  },
+  {
+   "id": "m027",
+   "src": "/media/m027.webp",
+   "w": 932,
+   "h": 667,
+   "alt": "Project 1 by FBM Interiors, photo 4"
+  },
+  {
+   "id": "m028",
+   "src": "/media/m028.webp",
+   "w": 932,
+   "h": 705,
+   "alt": "Project 1 by FBM Interiors, photo 5"
+  },
+  {
+   "id": "m029",
+   "src": "/media/m029.webp",
+   "w": 932,
+   "h": 667,
+   "alt": "Project 1 by FBM Interiors, photo 6"
+  },
+  {
+   "id": "m030",
+   "src": "/media/m030.webp",
+   "w": 932,
+   "h": 667,
+   "alt": "Project 1 by FBM Interiors, photo 7"
+  },
+  {
+   "id": "m031",
+   "src": "/media/m031.webp",
+   "w": 932,
+   "h": 667,
+   "alt": "Project 1 by FBM Interiors, photo 8"
+  },
+  {
+   "id": "m032",
+   "src": "/media/m032.webp",
+   "w": 932,
+   "h": 705,
+   "alt": "Project 1 by FBM Interiors, photo 9"
+  },
+  {
+   "id": "m033",
+   "src": "/media/m033.webp",
+   "w": 932,
+   "h": 705,
+   "alt": "Project 1 by FBM Interiors, photo 10"
+  },
+  {
+   "id": "m034",
+   "src": "/media/m034.webp",
+   "w": 857,
+   "h": 705,
+   "alt": "Project 1 by FBM Interiors, photo 11"
+  },
+  {
+   "id": "m035",
+   "src": "/media/m035.webp",
+   "w": 857,
+   "h": 705,
+   "alt": "Project 1 by FBM Interiors, photo 12"
+  },
+  {
+   "id": "m036",
+   "src": "/media/m036.webp",
+   "w": 932,
+   "h": 640,
+   "alt": "Project 2 by FBM Interiors, photo 1"
+  },
+  {
+   "id": "m037",
+   "src": "/media/m037.webp",
+   "w": 932,
+   "h": 572,
+   "alt": "Project 2 by FBM Interiors, photo 2"
+  },
+  {
+   "id": "m038",
+   "src": "/media/m038.webp",
+   "w": 932,
+   "h": 640,
+   "alt": "Project 2 by FBM Interiors, photo 3"
+  },
+  {
+   "id": "m039",
+   "src": "/media/m039.webp",
+   "w": 932,
+   "h": 640,
+   "alt": "Project 2 by FBM Interiors, photo 4"
+  },
+  {
+   "id": "m040",
+   "src": "/media/m040.webp",
+   "w": 932,
+   "h": 640,
+   "alt": "Project 2 by FBM Interiors, photo 5"
+  },
+  {
+   "id": "m041",
+   "src": "/media/m041.webp",
+   "w": 932,
+   "h": 640,
+   "alt": "Project 2 by FBM Interiors, photo 6"
+  },
+  {
+   "id": "m042",
+   "src": "/media/m042.webp",
+   "w": 932,
+   "h": 705,
+   "alt": "Project 2 by FBM Interiors, photo 7"
+  },
+  {
+   "id": "m043",
+   "src": "/media/m043.webp",
+   "w": 932,
+   "h": 640,
+   "alt": "Project 2 by FBM Interiors, photo 8"
+  },
+  {
+   "id": "m044",
+   "src": "/media/m044.webp",
+   "w": 932,
+   "h": 640,
+   "alt": "Project 2 by FBM Interiors, photo 9"
+  },
+  {
+   "id": "m045",
+   "src": "/media/m045.webp",
+   "w": 932,
+   "h": 640,
+   "alt": "Project 2 by FBM Interiors, photo 10"
+  },
+  {
+   "id": "m046",
+   "src": "/media/m046.webp",
+   "w": 932,
+   "h": 640,
+   "alt": "Project 2 by FBM Interiors, photo 11"
+  },
+  {
+   "id": "m047",
+   "src": "/media/m047.webp",
+   "w": 932,
+   "h": 640,
+   "alt": "Project 2 by FBM Interiors, photo 12"
+  },
+  {
+   "id": "m048",
+   "src": "/media/m048.webp",
+   "w": 932,
+   "h": 640,
+   "alt": "Project 3 by FBM Interiors, photo 1"
+  },
+  {
+   "id": "m049",
+   "src": "/media/m049.webp",
+   "w": 932,
+   "h": 642,
+   "alt": "Project 3 by FBM Interiors, photo 2"
+  },
+  {
+   "id": "m050",
+   "src": "/media/m050.webp",
+   "w": 932,
+   "h": 642,
+   "alt": "Project 3 by FBM Interiors, photo 3"
+  },
+  {
+   "id": "m051",
+   "src": "/media/m051.webp",
+   "w": 932,
+   "h": 639,
+   "alt": "Project 3 by FBM Interiors, photo 4"
+  },
+  {
+   "id": "m052",
+   "src": "/media/m052.webp",
+   "w": 932,
+   "h": 640,
+   "alt": "Project 3 by FBM Interiors, photo 5"
+  },
+  {
+   "id": "m053",
+   "src": "/media/m053.webp",
+   "w": 932,
+   "h": 640,
+   "alt": "Project 3 by FBM Interiors, photo 6"
+  },
+  {
+   "id": "m054",
+   "src": "/media/m054.webp",
+   "w": 932,
+   "h": 705,
+   "alt": "Project 4 by FBM Interiors, photo 1"
+  },
+  {
+   "id": "m055",
+   "src": "/media/m055.webp",
+   "w": 932,
+   "h": 705,
+   "alt": "Project 4 by FBM Interiors, photo 2"
+  },
+  {
+   "id": "m056",
+   "src": "/media/m056.webp",
+   "w": 932,
+   "h": 705,
+   "alt": "Project 4 by FBM Interiors, photo 3"
+  },
+  {
+   "id": "m057",
+   "src": "/media/m057.webp",
+   "w": 932,
+   "h": 705,
+   "alt": "Project 4 by FBM Interiors, photo 4"
+  },
+  {
+   "id": "m058",
+   "src": "/media/m058.webp",
+   "w": 932,
+   "h": 705,
+   "alt": "Project 4 by FBM Interiors, photo 5"
+  },
+  {
+   "id": "m059",
+   "src": "/media/m059.webp",
+   "w": 932,
+   "h": 705,
+   "alt": "Project 4 by FBM Interiors, photo 6"
+  },
+  {
+   "id": "m060",
+   "src": "/media/m060.webp",
+   "w": 932,
+   "h": 705,
+   "alt": "Project 4 by FBM Interiors, photo 7"
+  },
+  {
+   "id": "m061",
+   "src": "/media/m061.webp",
+   "w": 932,
+   "h": 705,
+   "alt": "Project 4 by FBM Interiors, photo 8"
+  },
+  {
+   "id": "m062",
+   "src": "/media/m062.webp",
+   "w": 932,
+   "h": 705,
+   "alt": "Project 4 by FBM Interiors, photo 9"
+  },
+  {
+   "id": "m063",
+   "src": "/media/m063.webp",
+   "w": 932,
+   "h": 705,
+   "alt": "Project 4 by FBM Interiors, photo 10"
+  },
+  {
+   "id": "m064",
+   "src": "/media/m064.webp",
+   "w": 932,
+   "h": 705,
+   "alt": "Project 4 by FBM Interiors, photo 11"
+  },
+  {
+   "id": "m065",
+   "src": "/media/m065.webp",
+   "w": 932,
+   "h": 705,
+   "alt": "Project 4 by FBM Interiors, photo 12"
+  },
+  {
+   "id": "m066",
+   "src": "/media/m066.webp",
+   "w": 932,
+   "h": 667,
+   "alt": "Project 5 by FBM Interiors, photo 1"
+  },
+  {
+   "id": "m067",
+   "src": "/media/m067.webp",
+   "w": 932,
+   "h": 667,
+   "alt": "Project 5 by FBM Interiors, photo 2"
+  },
+  {
+   "id": "m068",
+   "src": "/media/m068.webp",
+   "w": 932,
+   "h": 667,
+   "alt": "Project 5 by FBM Interiors, photo 3"
+  },
+  {
+   "id": "m069",
+   "src": "/media/m069.webp",
+   "w": 932,
+   "h": 667,
+   "alt": "Project 5 by FBM Interiors, photo 4"
+  },
+  {
+   "id": "m070",
+   "src": "/media/m070.webp",
+   "w": 932,
+   "h": 667,
+   "alt": "Project 5 by FBM Interiors, photo 5"
+  },
+  {
+   "id": "m071",
+   "src": "/media/m071.webp",
+   "w": 932,
+   "h": 667,
+   "alt": "Project 5 by FBM Interiors, photo 6"
+  },
+  {
+   "id": "m072",
+   "src": "/media/m072.webp",
+   "w": 932,
+   "h": 705,
+   "alt": "Project 5 by FBM Interiors, photo 7"
+  },
+  {
+   "id": "m073",
+   "src": "/media/m073.webp",
+   "w": 932,
+   "h": 667,
+   "alt": "Project 5 by FBM Interiors, photo 8"
+  },
+  {
+   "id": "m074",
+   "src": "/media/m074.webp",
+   "w": 932,
+   "h": 667,
+   "alt": "Project 5 by FBM Interiors, photo 9"
+  },
+  {
+   "id": "m075",
+   "src": "/media/m075.webp",
+   "w": 932,
+   "h": 705,
+   "alt": "Project 5 by FBM Interiors, photo 10"
+  },
+  {
+   "id": "m076",
+   "src": "/media/m076.webp",
+   "w": 667,
+   "h": 705,
+   "alt": "Project 5 by FBM Interiors, photo 11"
+  },
+  {
+   "id": "m077",
+   "src": "/media/m077.webp",
+   "w": 932,
+   "h": 705,
+   "alt": "Project 5 by FBM Interiors, photo 12"
+  },
+  {
+   "id": "m078",
+   "src": "/media/m078.webp",
+   "w": 932,
+   "h": 705,
+   "alt": "Project 5 by FBM Interiors, photo 13"
+  },
+  {
+   "id": "m079",
+   "src": "/media/m079.webp",
+   "w": 932,
+   "h": 705,
+   "alt": "Project 5 by FBM Interiors, photo 14"
+  },
+  {
+   "id": "m081",
+   "src": "/media/m081.webp",
+   "w": 1170,
+   "h": 704,
+   "alt": "Latest Projects by FBM Interiors, photo 1"
+  },
+  {
+   "id": "m082",
+   "src": "/media/m082.webp",
+   "w": 1920,
+   "h": 2560,
+   "alt": "Wallpapers by FBM Interiors, photo 1"
+  },
+  {
+   "id": "m083",
+   "src": "/media/m083.webp",
+   "w": 652,
+   "h": 1156,
+   "alt": "Wallpapers by FBM Interiors, photo 2"
+  },
+  {
+   "id": "m085",
+   "src": "/media/m085.webp",
+   "w": 600,
+   "h": 400,
+   "alt": "Blinds by FBM Interiors, photo 1"
+  },
+  {
+   "id": "m086",
+   "src": "/media/m086.webp",
+   "w": 600,
+   "h": 400,
+   "alt": "Blinds by FBM Interiors, photo 2"
+  },
+  {
+   "id": "m090",
+   "src": "/media/m090.webp",
+   "w": 656,
+   "h": 807,
+   "alt": "Interior by FBM Interiors, photo 73"
+  },
+  {
+   "id": "m091",
+   "src": "/media/m091.webp",
+   "w": 656,
+   "h": 807,
+   "alt": "Interior by FBM Interiors, photo 74"
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "from": "/",
+   "label": "Home",
+   "kind": "home"
+  },
+  {
+   "path": "/about-us-2",
+   "from": "/about-us-2",
+   "label": "About Us",
+   "kind": "about",
+   "more": "about-us-2-more"
+  },
+  {
+   "path": "/services",
+   "from": "/services",
+   "label": "Services",
+   "kind": "services",
+   "more": "services-more"
+  },
+  {
+   "path": "/gallery",
+   "from": "/gallery",
+   "label": "Gallery",
+   "kind": "gallery",
+   "ref": "0,1,2,3,4",
+   "more": "gallery-more"
+  },
+  {
+   "path": "/contact-us",
+   "from": "/contact-us",
+   "label": "Contact us",
+   "kind": "contact",
+   "more": "contact-us-more"
+  },
+  {
+   "path": "/california-mansion-residence",
+   "from": "/california-mansion-residence",
+   "label": "California Mansion Residence",
+   "kind": "page",
+   "ref": "california-mansion-residence"
+  },
+  {
+   "path": "/aga-khan-award-2023-see-the-best-shots",
+   "from": "/aga-khan-award-2023-see-the-best-shots",
+   "label": "Small home has glass walls and glass ceiling",
+   "kind": "page",
+   "ref": "aga-khan-award-2023-see-the-best-shots"
+  },
+  {
+   "path": "/space-optimization-is-now-considered-as-art",
+   "from": "/space-optimization-is-now-considered-as-art",
+   "label": "Mountain lodge dusk and night",
+   "kind": "page",
+   "ref": "space-optimization-is-now-considered-as-art"
+  },
+  {
+   "path": "/most-expensive-house-in-the-us",
+   "from": "/most-expensive-house-in-the-us",
+   "label": "Most Expensive House in the US",
+   "kind": "page",
+   "ref": "most-expensive-house-in-the-us"
+  },
+  {
+   "path": "/space-optimization-is-now-considered-as-art-2",
+   "from": "/space-optimization-is-now-considered-as-art-2",
+   "label": "Summerfest pavilion context illustrations",
+   "kind": "page",
+   "ref": "space-optimization-is-now-considered-as-art-2"
+  },
+  {
+   "path": "/aga-khan-award-2023-see-the-best-shots-2",
+   "from": "/aga-khan-award-2023-see-the-best-shots-2",
+   "label": "Aga khan Award , 2023 see the best shots",
+   "kind": "page",
+   "ref": "aga-khan-award-2023-see-the-best-shots-2"
+  },
+  {
+   "path": "/space-optimization-is-now-considered-as-art-3",
+   "from": "/space-optimization-is-now-considered-as-art-3",
+   "label": "Space optimization is now considered as art",
+   "kind": "page",
+   "ref": "space-optimization-is-now-considered-as-art-3"
+  },
+  {
+   "path": "/recent-trends-in-designing-space-interiors-2023",
+   "from": "/recent-trends-in-designing-space-interiors-2023",
+   "label": "Recent trends in designing space interiors",
+   "kind": "page",
+   "ref": "recent-trends-in-designing-space-interiors-2023"
+  },
+  {
+   "path": "/the-energy-efficient-dwell-house",
+   "from": "/the-energy-efficient-dwell-house",
+   "label": "The Energy Efficient Dwell House",
+   "kind": "page",
+   "ref": "the-energy-efficient-dwell-house"
+  },
+  {
+   "path": "/transforming-spaces-for-maximum-utility",
+   "from": "/transforming-spaces-for-maximum-utility",
+   "label": "Transforming spaces for maximum utility",
+   "kind": "page",
+   "ref": "transforming-spaces-for-maximum-utility"
+  },
+  {
+   "path": "/embracing-minimalism-in-space-design",
+   "from": "/embracing-minimalism-in-space-design",
+   "label": "Embracing minimalism in space design",
+   "kind": "page",
+   "ref": "embracing-minimalism-in-space-design"
+  },
+  {
+   "path": "/team-details",
+   "from": "/team-details",
+   "label": "Team Details",
+   "kind": "page",
+   "ref": "team-details"
+  },
+  {
+   "path": "/blog-grid",
+   "from": "/blog-grid",
+   "label": "Blog",
+   "kind": "blog",
+   "more": "blog-grid-more"
+  },
+  {
+   "path": "/portfolio/wallpapers",
+   "from": "/portfolio/wallpapers",
+   "label": "Wallpapers",
+   "kind": "gallery",
+   "ref": "5",
+   "more": "portfolio-wallpapers-more"
+  },
+  {
+   "path": "/service/what-we-do",
+   "from": "/service/what-we-do",
+   "label": "What We Do",
+   "kind": "page",
+   "ref": "service-what-we-do"
+  }
+ ],
+ "menu": [
+  {
+   "label": "Home",
+   "path": "/",
+   "children": []
+  },
+  {
+   "label": "About Us",
+   "path": "/about-us-2",
+   "children": []
+  },
+  {
+   "label": "Services",
+   "path": "/services",
+   "children": []
+  },
+  {
+   "label": "Gallery",
+   "path": "/gallery",
+   "children": []
+  },
+  {
+   "label": "Contact us",
+   "path": "/contact-us",
+   "children": []
+  },
+  {
+   "label": "More",
+   "path": null,
+   "children": [
+    {
+     "label": "California Mansion Residence",
+     "path": "/california-mansion-residence"
+    },
+    {
+     "label": "Small home has glass walls and glass ceiling",
+     "path": "/aga-khan-award-2023-see-the-best-shots"
+    },
+    {
+     "label": "Mountain lodge dusk and night",
+     "path": "/space-optimization-is-now-considered-as-art"
+    },
+    {
+     "label": "Most Expensive House in the US",
+     "path": "/most-expensive-house-in-the-us"
+    },
+    {
+     "label": "Summerfest pavilion context illustrations",
+     "path": "/space-optimization-is-now-considered-as-art-2"
+    },
+    {
+     "label": "Aga khan Award , 2023 see the best shots",
+     "path": "/aga-khan-award-2023-see-the-best-shots-2"
+    },
+    {
+     "label": "Space optimization is now considered as art",
+     "path": "/space-optimization-is-now-considered-as-art-3"
+    },
+    {
+     "label": "Recent trends in designing space interiors",
+     "path": "/recent-trends-in-designing-space-interiors-2023"
+    },
+    {
+     "label": "The Energy Efficient Dwell House",
+     "path": "/the-energy-efficient-dwell-house"
+    },
+    {
+     "label": "Transforming spaces for maximum utility",
+     "path": "/transforming-spaces-for-maximum-utility"
+    },
+    {
+     "label": "Embracing minimalism in space design",
+     "path": "/embracing-minimalism-in-space-design"
+    },
+    {
+     "label": "Team Details",
+     "path": "/team-details"
+    },
+    {
+     "label": "Blog",
+     "path": "/blog-grid"
+    },
+    {
+     "label": "What We Do",
+     "path": "/service/what-we-do"
+    }
+   ]
+  }
+ ],
+ "extraPages": [
+  {
+   "id": "about-us-2-more",
+   "title": "About Us",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [
+      "Home"
+     ],
+     "images": []
+    },
+    {
+     "heading": "Crafting Timeless Interiors with Creativity & Excellence",
+     "paragraphs": [],
+     "list": [
+      "Client-Centered Approach",
+      "Creative Excellence",
+      "Quality Craftsmanship",
+      "Transparency & Trust"
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "services-more",
+   "title": "Services",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [
+      "Create a home that reflects your personality and enhances everyday living. We design beautiful, functional interiors with a perfect balance of comfort, style, and practicality."
+     ],
+     "list": [
+      "Home"
+     ],
+     "images": []
+    },
+    {
+     "heading": "Services Include:",
+     "paragraphs": [],
+     "list": [
+      "Living Room Interiors",
+      "Modular Kitchens",
+      "Bedrooms & Wardrobes"
+     ],
+     "images": []
+    },
+    {
+     "heading": "Commercial Interior Design",
+     "paragraphs": [
+      "We create modern and inspiring workspaces that improve productivity and strengthen your brand identity. Every commercial space is designed with efficiency, aesthetics, and functionality in mind."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Service Steps",
+     "paragraphs": [],
+     "list": [
+      "Corporate Offices",
+      "Retail Showrooms",
+      "Co-working Spaces"
+     ],
+     "images": []
+    },
+    {
+     "heading": "Restaurant & Hospitality Interiors",
+     "paragraphs": [
+      "Deliver memorable customer experiences with interiors that combine ambience, comfort, and functionality. We create spaces that leave a lasting impression.",
+      "Transform your existing space into a modern, stylish, and functional environment with our expert renovation solutions.",
+      "Complete interior solutions from concept to completion, delivering a seamless and stress-free experience.",
+      "Enhance your interiors with custom-designed furniture crafted to match your space, style, and functional needs."
+     ],
+     "list": [
+      "Restaurants",
+      "Cafés",
+      "Food Courts",
+      "Home Renovation",
+      "Office Remodeling",
+      "Kitchen Renovation",
+      "Design & Planning",
+      "3D Visualization",
+      "Material Selection",
+      "Modular Furniture",
+      "TV Units",
+      "Wardrobes"
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "gallery-more",
+   "title": "Gallery",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [
+      "Home"
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "contact-us-more",
+   "title": "Contact us",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [
+      "Home"
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "california-mansion-residence",
+   "title": "California Mansion Residence",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [
+      "Mrittik Architects is a full-service design firm providing architecture, master planning, urban design, interior architecture, space planning and programming. Our portfolio of completed work includes highly acclaimed and award-winning projects for clients around the country."
+     ],
+     "list": [
+      "Home",
+      "Architect"
+     ],
+     "images": []
+    },
+    {
+     "heading": "Project Concept",
+     "paragraphs": [
+      "We design with people in mind and use every expertise at our disposal. Our practice connects communities and is committed to the stewardship of place, the environment.",
+      "You don’t create unforgettable spaces all over the world with a single design tool. Our expertise in drawing people together is as broad as it is deep. It draws from a variety of disciplines, each one contributing to the bigger picture and sustainable growth. More than 3,000 projects fill our portfolio, but it’s the millions of people who experience them who matter most. We’ve grouped our work into five categories: places, venues, spaces, experiences and events.",
+      "FACEBOOK TWITTER PINTEREST LINKEDIN"
+     ],
+     "list": [
+      "The talent at Mrittik runs wide and deep. Across many markets, geographies.",
+      "Our team members are some of the finest professionals in the industry.",
+      "Organized to deliver the most specialized service possible and enriched."
+     ],
+     "images": []
+    },
+    {
+     "heading": "Comments (6)",
+     "paragraphs": [],
+     "list": [
+      "Mellisa Doe March 27, 2023 You don’t create unforgettable spaces all over the world with a single design tool. Our expertise in drawing people REPLY Jonathon Hall March 27, 2023 Lorem ipsum dolor sit amet, consectetur. Ut enim ad minima veniam exercitationem mosequatu autem. REPLY",
+      "Mellisa Doe March 27, 2023 You don’t create unforgettable spaces all over the world with a single design tool. Our expertise in drawing people REPLY Jonathon Hall March 27, 2023 Lorem ipsum dolor sit amet, consectetur. Ut enim ad minima veniam exercitationem mosequatu autem. REPLY",
+      "Mellisa Doe March 27, 2023 Lorem ipsum dolor sit amet, consectetur. Ut enim ad minima veniam exercitationem mosequatu autem. REPLY",
+      "Mellisa Doe March 27, 2023 Lorem ipsum dolor sit amet, consectetur. Ut enim ad minima veniam exercitationem mosequatu autem. REPLY"
+     ],
+     "images": []
+    },
+    {
+     "heading": "Leave A Comment",
+     "paragraphs": [
+      "Post Comment"
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "aga-khan-award-2023-see-the-best-shots",
+   "title": "Small home has glass walls and glass ceiling",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [
+      "Home",
+      "Architect"
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "space-optimization-is-now-considered-as-art",
+   "title": "Mountain lodge dusk and night",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [
+      "Home",
+      "Architect"
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "most-expensive-house-in-the-us",
+   "title": "Most Expensive House in the US",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [
+      "Home",
+      "Architect"
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "space-optimization-is-now-considered-as-art-2",
+   "title": "Summerfest pavilion context illustrations",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [
+      "Home",
+      "Architect"
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "aga-khan-award-2023-see-the-best-shots-2",
+   "title": "Aga khan Award , 2023 see the best shots",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [
+      "Home",
+      "Architect"
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "space-optimization-is-now-considered-as-art-3",
+   "title": "Space optimization is now considered as art",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [
+      "Home",
+      "Architect"
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "recent-trends-in-designing-space-interiors-2023",
+   "title": "Recent trends in designing space interiors",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [
+      "Home",
+      "Architect"
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "the-energy-efficient-dwell-house",
+   "title": "The Energy Efficient Dwell House",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [
+      "Home",
+      "Architect"
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "transforming-spaces-for-maximum-utility",
+   "title": "Transforming spaces for maximum utility",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [
+      "Home",
+      "Architect"
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "embracing-minimalism-in-space-design",
+   "title": "Embracing minimalism in space design",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [
+      "Home",
+      "Architect"
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "team-details",
+   "title": "Team Details",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [
+      "Home"
+     ],
+     "images": []
+    },
+    {
+     "heading": "Benjamin Brook",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Architect",
+     "paragraphs": [
+      "At vero eos et accusamus et iusto odio digni is simos ducimus qui blanditiis praesentium volu ptatum dele niti atque corryi upti quos. Dolores et quas molestias. At vero eos et accusamus et iusto."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Education & Qualification",
+     "paragraphs": [],
+     "list": [
+      "Graduation In Architecture From YALE University",
+      "Post Graduation In Architecture From YALE",
+      "Diploma In Landscape Design From JNU"
+     ],
+     "images": []
+    },
+    {
+     "heading": "Awards",
+     "paragraphs": [],
+     "list": [
+      "Best Design Award 2022",
+      "Best Design Award 2021",
+      "Best Design Award 2020"
+     ],
+     "images": []
+    },
+    {
+     "heading": "Latest Projects",
+     "paragraphs": [
+      "At vero eos et accusamus et iusto odio digniis simos ducimus qui blanditiis praesentium volu ptatum dele niti atque corryi upti quos. dolores et quas molestias. At vero eos et accusamus et iusto."
+     ],
+     "list": [],
+     "images": [
+      "m081"
+     ]
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "blog-grid-more",
+   "title": "Blog",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [
+      "Home"
+     ],
+     "images": []
+    },
+    {
+     "heading": "Meet Our Team",
+     "paragraphs": [
+      "Mrittik Architects is a full-service design firm providing architecture, master planning, urban design, interior architecture, space planning & programming.",
+      "Mrittik Architects is a full-service design firm providing archi tecture, master planning, urban design interior architecture space planning & programming. Our portfolio of completed work highly acclaim"
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "portfolio-wallpapers-more",
+   "title": "Wallpapers",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [
+      "Home",
+      "Portfolio"
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "service-what-we-do",
+   "title": "What We Do",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [
+      "Home",
+      "Services"
+     ],
+     "images": []
+    },
+    {
+     "heading": "Wallpapers",
+     "paragraphs": [
+      "Give your walls a stylish makeover with our premium wallpaper collections designed to add personality and elegance to any space."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Service Steps",
+     "paragraphs": [],
+     "list": [
+      "Designer Wallpapers: Modern, stylish designs perfect for feature walls.",
+      "Textured Wallpapers: Add depth and warmth with rich, premium textures.",
+      "3D & Custom Prints: Unique and artistic prints tailored to your décor vision."
+     ],
+     "images": []
+    },
+    {
+     "heading": "Curtains",
+     "paragraphs": [
+      "Enhance your interiors with beautifully crafted curtains that offer style, privacy, and perfect light control."
+     ],
+     "list": [
+      "Blackout Curtains: Ideal for bedrooms with complete light blocking.",
+      "Sheer Curtains: Soft, airy designs that brighten up any room.",
+      "Designer Fabrics: Premium materials in luxury colors and patterns.",
+      "Custom Stitching: Tailored to your windows with flawless finishing."
+     ],
+     "images": []
+    },
+    {
+     "heading": "Blinds",
+     "paragraphs": [
+      "Sleek, modern blinds that combine functionality and design to elevate any home or office interior."
+     ],
+     "list": [
+      "Roller Blinds: Minimal, clean look suitable for all spaces.",
+      "Vertical Blinds: Perfect for large windows and office setups.",
+      "Roman Blinds: Elegant folds that add a soft, premium touch.",
+      "Venetian & Wooden Blinds: Durable options with a contemporary feel."
+     ],
+     "images": [
+      "m085",
+      "m086"
+     ]
+    },
+    {
+     "heading": "Wooden Flooring",
+     "paragraphs": [
+      "Bring natural beauty and timeless elegance to your floors with our high-quality wooden flooring solutions."
+     ],
+     "list": [
+      "Hardwood Flooring: Classic, durable wood for luxury interiors.",
+      "Engineered Wood: Moisture-resistant and long-lasting.",
+      "Laminate Flooring: Stylish wood looks at an affordable price.",
+      "Expert Installation: Precision fitting for a seamless finish."
+     ],
+     "images": []
+    },
+    {
+     "heading": "Carpet Flooring",
+     "paragraphs": [
+      "Soft, stylish carpeting designed to add comfort, warmth, and sophistication to your living or commercial space."
+     ],
+     "list": [
+      "Soft & Plush Carpets: Perfect for cozy, comfortable interiors.",
+      "Commercial Carpets: Heavy-duty flooring for offices and businesses.",
+      "Patterned Carpets: Add personality with stylish designs.",
+      "Easy Maintenance: Anti-slip and simple to clean."
+     ],
+     "images": []
+    },
+    {
+     "heading": "Upholstery",
+     "paragraphs": [
+      "Refresh your furniture with custom upholstery crafted to bring new life, comfort, and elegance to every piece."
+     ],
+     "list": [
+      "Sofa & Chair Upholstery: Professional finishing for a fresh look.",
+      "Headboard Upholstery: Luxurious padded designs for bedrooms.",
+      "Custom Fabric Options: Choose from premium colors & textures.",
+      "Repair & Refurbishment: Restore old furniture to look brand new."
+     ],
+     "images": []
+    }
+   ],
+   "faq": [],
+   "image": "m001"
+  }
+ ]
+}

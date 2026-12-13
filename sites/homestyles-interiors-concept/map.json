@@ -1,8 +1,20 @@
 {
  "decorative": [
+  "m011",
+  "m012",
+  "m013",
+  "m014",
+  "m031",
+  "m032",
+  "m033",
+  "m034",
+  "m035",
+  "m036",
   "m037",
   "m038",
-  "m039"
+  "m039",
+  "m044",
+  "m081"
  ],
  "business": {
   "phones": [
@@ -24,109 +36,108 @@
  "hero": {
   "heading": [
    "/",
-   2
+   3
   ],
   "sub": [
    "/",
-   25
+   2
   ],
-  "image": "m043",
+  "image": "m001",
   "ctas": [
-   "Book 3D Design Session",
+   "Call Now",
    "Get Free Quote"
   ]
  },
  "intro": {
-  "eyebrow": "About Us",
+  "eyebrow": "About",
   "heading": [
-   "/about",
-   0
+   "/",
+   24
   ],
   "paragraphs": [
    [
     "/about",
-    1
+    4
+   ]
+  ],
+  "image": "m077",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": [
+   "/",
+   47
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     49
+    ]
+   },
+   {
+    "title": [
+     "/",
+     50
+    ]
+   },
+   {
+    "title": [
+     "/",
+     51
+    ]
+   },
+   {
+    "title": [
+     "/",
+     52
+    ]
+   },
+   {
+    "title": [
+     "/",
+     53
+    ]
+   },
+   {
+    "title": [
+     "/",
+     54
+    ]
+   }
+  ]
+ },
+ "aboutPage": {
+  "heading": [
+   "/about",
+   0
+  ],
+  "intro": [
+   [
+    "/about",
+    4
    ],
    [
     "/about",
     18
    ]
   ],
-  "image": "m001",
-  "link": "Read more"
- },
- "services": {
-  "heading": [
-   "/services",
-   0
-  ],
-  "items": [
+  "sections": [
    {
-    "title": [
-     "/page-12",
-     28
+    "heading": [
+     "/about",
+     17
     ],
-    "text": [
-     "/page-12",
-     29
-    ],
-    "image": "m078"
-   },
-   {
-    "title": [
-     "/page-12",
-     32
-    ],
-    "text": [
-     "/page-12",
-     34
-    ],
-    "image": "m079"
-   },
-   {
-    "title": [
-     "/page-12",
-     36
-    ],
-    "text": [
-     "/page-12",
-     38
-    ],
-    "image": "m080"
-   },
-   {
-    "title": [
-     "/page-12",
-     40
-    ],
-    "text": [
-     "/page-12",
-     41
-    ],
-    "image": "m081"
-   },
-   {
-    "title": [
-     "/page-12",
-     43
-    ],
-    "text": [
-     "/page-12",
-     44
-    ],
-    "image": "m082"
-   },
-   {
-    "title": [
-     "/page-12",
-     46
-    ],
-    "text": [
-     "/page-12",
-     47
-    ],
-    "image": "m083"
+    "paragraphs": [
+     [
+      "/about",
+      18
+     ]
+    ]
    }
+  ],
+  "images": [
+   "m043"
   ]
  },
  "process": {
@@ -174,43 +185,31 @@
      "/about",
      15
     ]
-   ]
-  ]
- },
- "aboutPage": {
-  "heading": [
-   "/about",
-   0
-  ],
-  "intro": [
-   [
-    "/about",
-    1
    ],
    [
-    "/about",
-    4
-   ]
-  ],
-  "sections": [
-   {
-    "heading": [
+    [
      "/about",
      17
     ],
-    "paragraphs": [
-     [
-      "/about",
-      18
-     ]
+    [
+     "/about",
+     18
     ]
-   }
+   ]
+  ]
+ },
+ "featured": {
+  "heading": [
+   "/",
+   27
   ],
   "images": [
-   "m044",
-   "m045",
-   "m046",
-   "m047"
+   "m003",
+   "m005",
+   "m009",
+   "m018",
+   "m025",
+   "m026"
   ]
  },
  "gallery": {
@@ -265,22 +264,6 @@
    }
   ]
  },
- "featured": {
-  "heading": [
-   "/",
-   4
-  ],
-  "images": [
-   "m077",
-   "m058",
-   "m010",
-   "m011",
-   "m012",
-   "m013",
-   "m014",
-   "m003"
-  ]
- },
  "contact": {
   "heading": [
    "/",
@@ -293,10 +276,10 @@
  },
  "labels": {
   "about": "About",
-  "services": "Services",
-  "process": "Process",
+  "services": "Our Services",
+  "process": "Our Process",
   "gallery": "Portfolio",
-  "contact": "Contact"
+  "contact": "Contact Us"
  },
  "footer": {
   "about": [
@@ -305,28 +288,28 @@
   ],
   "services": [
    [
-    "/page-12",
-    28
+    "/",
+    49
    ],
    [
-    "/page-12",
-    32
+    "/",
+    50
    ],
    [
-    "/page-12",
-    36
+    "/",
+    51
    ],
    [
-    "/page-12",
-    40
+    "/",
+    52
    ],
    [
-    "/page-12",
-    43
+    "/",
+    53
    ],
    [
-    "/page-12",
-    46
+    "/",
+    54
    ]
   ]
  }

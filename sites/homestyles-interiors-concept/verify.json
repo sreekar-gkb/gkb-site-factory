@@ -1,17 +1,17 @@
 {
  "passed": false,
- "at": "2026-12-13T09:41:14.202Z",
+ "at": "2026-12-13T10:44:21.310Z",
  "lighthouse": {
-  "perf": 96,
+  "perf": 97,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 2.5,
+  "lcp_s": 2.4,
   "cls": 0,
   "tbt_ms": 0,
-  "weight_kb": 428,
+  "weight_kb": 405,
   "runs": [
-   96,
-   96,
+   97,
+   97,
    97
   ]
  },
@@ -27,12 +27,12 @@
    "details": ""
   },
   {
-   "check": "all 80 photos appear and load",
+   "check": "all 68 photos appear and load",
    "pass": false,
-   "details": "missing 6 /media/m078.webp /media/m079.webp /media/m080.webp /media/m081.webp /media/m082.webp /media/m083.webp; broken 0 "
+   "details": "missing 5 /media/m078.webp /media/m079.webp /media/m080.webp /media/m082.webp /media/m083.webp; broken 0 "
   },
   {
-   "check": "all 255 text blocks and contact facts present",
+   "check": "all 252 text blocks and contact facts present",
    "pass": true,
    "details": ""
   },
@@ -84,12 +84,12 @@
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 0.84 s, 363 KB loaded before scrolling (158 KB JS)"
+   "details": "LCP 0.47 s, 392 KB loaded before scrolling (158 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
    "pass": true,
-   "details": "1212 chars"
+   "details": "884 chars"
   },
   {
    "check": "every photo, frame and section has its content (phone and desktop, every page)",
@@ -129,7 +129,7 @@
   {
    "check": "every page on a phone: no layout shift, right-sized photos, light first load",
    "pass": true,
-   "details": "heaviest: /page-12 1076 KB"
+   "details": "heaviest: /page-12 858 KB"
   },
   {
    "check": "no console or network errors",
@@ -139,12 +139,12 @@
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "393 frames, 95th percentile 16.7 ms, 0 over 50 ms"
+   "details": "394 frames, 95th percentile 16.7 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":96,\"a11y\":100,\"bp\":100,\"lcp_s\":2.5,\"cls\":0,\"tbt_ms\":0,\"weight_kb\":428,\"runs\":[96,96,97]}"
+   "details": "{\"perf\":97,\"a11y\":100,\"bp\":100,\"lcp_s\":2.4,\"cls\":0,\"tbt_ms\":0,\"weight_kb\":405,\"runs\":[97,97,97]}"
   }
  ]
 }
