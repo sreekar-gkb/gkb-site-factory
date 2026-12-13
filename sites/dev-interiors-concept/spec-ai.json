@@ -1,0 +1,633 @@
+{
+ "brandTheme": {
+  "fonts": "Titillium Web + Open Sans (for their Segoe UI) (theirs: {\"heading\":\"\\\"Titillium Web\\\", sans-serif\",\"body\":\"-apple-system, BlinkMacSystemFont, \\\"Segoe UI\\\", Roboto, \\\"Helvetica Neue\\\", Arial, sans-serif, \\\"Apple Color Emoji\\\", \\\"Segoe UI Emoji\\\", \\\"Segoe UI Symbol\\\"\"})",
+  "mode": "dark",
+  "ground": "neutral",
+  "measured": {
+   "mode": "dark",
+   "light": 0.05,
+   "main": "#000000",
+   "dark": "#000000"
+  }
+ },
+ "brandColours": [
+  "#187878",
+  "#f0a860",
+  "#90c0c0",
+  "#007bff",
+  "#ee914f",
+  "#e1965b"
+ ],
+ "round1": {
+  "choice": {
+   "accent": "#005f5f",
+   "ground": "neutral",
+   "fontPair": "own-titillium-web-open-sans",
+   "motion": "drift",
+   "radius": "soft",
+   "mode": "dark",
+   "rhythm": "ground-first",
+   "shape": "pill",
+   "cards": "glass",
+   "buttons": "pill",
+   "heads": "caps",
+   "eyebrow": "none",
+   "texture": "grain",
+   "recipe": {
+    "hero": "columns",
+    "about": "layers",
+    "services": "stack",
+    "highlights": "photo",
+    "projects": "wall",
+    "stats": "ticker",
+    "process": "cards",
+    "reviews": "grid",
+    "logos": "cards",
+    "cta": "card",
+    "pageHero": "framed",
+    "footer": "panel"
+   },
+   "params": {
+    "hero": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    },
+    "about": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "layered"
+    },
+    "services": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "layered"
+    },
+    "highlights": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "layered"
+    },
+    "projects": {
+     "ratio": "auto",
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    },
+    "stats": {
+     "flip": "no",
+     "orn": "none"
+    },
+    "process": {
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    },
+    "reviews": {
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    },
+    "logos": {
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    },
+    "cta": {
+     "flip": "no",
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    },
+    "pageHero": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "layered"
+    },
+    "footer": {
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    },
+    "motion": {
+     "reveal": "rise",
+     "pace": "even"
+    }
+   },
+   "why": "The premium, dark‑mode layout with soft rounded elements, glass cards and a unique column‑hero showcases Dev Interiors’ modern, elegant aesthetic while highlighting their extensive service range.",
+   "model": "openai/gpt-oss-120b"
+  },
+  "problems": []
+ },
+ "layouts": {
+  "hero": {
+   "variant": "columns",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "about": {
+   "variant": "layers",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "services": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "highlights": {
+   "variant": "photo",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "projects": {
+   "variant": "wall",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "stats": {
+   "variant": "ticker",
+   "params": {
+    "flip": "no",
+    "orn": "none"
+   },
+   "why": "model"
+  },
+  "process": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "reviews": {
+   "variant": "grid",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "logos": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "cta": {
+   "variant": "card",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "pageHero": {
+   "variant": "framed",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "footer": {
+   "variant": "panel",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "motion": {
+   "variant": "drift",
+   "params": {
+    "reveal": "rise",
+    "pace": "even"
+   },
+   "why": "model"
+  }
+ },
+ "capacity": {
+  "hero": {
+   "variants": 9,
+   "unusedVariants": 0,
+   "layouts": 324,
+   "usedLayouts": 13,
+   "unusedLayouts": 311
+  },
+  "about": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 312,
+   "usedLayouts": 11,
+   "unusedLayouts": 301
+  },
+  "services": {
+   "variants": 8,
+   "unusedVariants": 0,
+   "layouts": 352,
+   "usedLayouts": 13,
+   "unusedLayouts": 339
+  },
+  "highlights": {
+   "variants": 7,
+   "unusedVariants": 1,
+   "layouts": 156,
+   "usedLayouts": 7,
+   "unusedLayouts": 149
+  },
+  "projects": {
+   "variants": 8,
+   "unusedVariants": 2,
+   "layouts": 352,
+   "usedLayouts": 7,
+   "unusedLayouts": 345
+  },
+  "stats": {
+   "variants": 6,
+   "unusedVariants": 1,
+   "layouts": 114,
+   "usedLayouts": 9,
+   "unusedLayouts": 105
+  },
+  "process": {
+   "variants": 6,
+   "unusedVariants": 2,
+   "layouts": 88,
+   "usedLayouts": 4,
+   "unusedLayouts": 84
+  },
+  "reviews": {
+   "variants": 6,
+   "unusedVariants": 1,
+   "layouts": 128,
+   "usedLayouts": 5,
+   "unusedLayouts": 123
+  },
+  "logos": {
+   "variants": 6,
+   "unusedVariants": 3,
+   "layouts": 64,
+   "usedLayouts": 3,
+   "unusedLayouts": 61
+  },
+  "cta": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 88,
+   "usedLayouts": 13,
+   "unusedLayouts": 75
+  },
+  "pageHero": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 154,
+   "usedLayouts": 12,
+   "unusedLayouts": 142
+  },
+  "footer": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 56,
+   "usedLayouts": 12,
+   "unusedLayouts": 44
+  },
+  "motion": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 48,
+   "usedLayouts": 13,
+   "unusedLayouts": 35
+  }
+ },
+ "spec": {
+  "palette": {
+   "bg": "#141312",
+   "surface": "#1e1c1a",
+   "raised": "#292624",
+   "ink": "#f2ede9",
+   "muted": "#afa8a1",
+   "accent": "#005f5f",
+   "accentInk": "#ffffff",
+   "accentText": "#00a1a1",
+   "paper": "#f0f8f8",
+   "paperInk": "#1c1917",
+   "paperMuted": "#6a635e",
+   "paperAccent": "#005f5f"
+  },
+  "fonts": {
+   "display": "Titillium Web",
+   "body": "Open Sans",
+   "css": "https://fonts.googleapis.com/css2?family=Titillium+Web:wght@600&family=Open+Sans:wght@400;600&display=swap",
+   "weight": 600
+  },
+  "motion": "drift",
+  "radius": "soft",
+  "home": "practice",
+  "pageImages": {
+   "about": "m031",
+   "products": "m129",
+   "services": "m130",
+   "process": "m034",
+   "careers": "m140",
+   "gallery": "m138",
+   "clients": "m139",
+   "team": "m137",
+   "news": "m012",
+   "blog": "m038",
+   "contact": "m022"
+  },
+  "fontPair": "own-titillium-web-open-sans",
+  "ground": "neutral",
+  "brandAccent": "#005f5f",
+  "mode": "dark",
+  "rhythm": "ground-first",
+  "shape": "pill",
+  "cards": "glass",
+  "buttons": "pill",
+  "heads": "caps",
+  "eyebrow": "none",
+  "texture": "grain",
+  "recipe": {
+   "hero": "columns",
+   "about": "layers",
+   "services": "stack",
+   "highlights": "photo",
+   "projects": "wall",
+   "stats": "ticker",
+   "process": "cards",
+   "reviews": "grid",
+   "logos": "cards",
+   "cta": "card",
+   "pageHero": "framed",
+   "footer": "panel"
+  },
+  "params": {
+   "hero": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "about": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "services": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "highlights": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "projects": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "stats": {
+    "flip": "no",
+    "orn": "none"
+   },
+   "process": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "reviews": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "logos": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "cta": {
+    "flip": "no",
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "pageHero": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "footer": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "motion": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "columns",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "about": {
+    "variant": "layers",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "layered"
+    }
+   },
+   "services": {
+    "variant": "stack",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "layered"
+    }
+   },
+   "highlights": {
+    "variant": "photo",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "layered"
+    }
+   },
+   "projects": {
+    "variant": "wall",
+    "params": {
+     "ratio": "auto",
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    }
+   },
+   "stats": {
+    "variant": "ticker",
+    "params": {
+     "flip": "no",
+     "orn": "none"
+    }
+   },
+   "process": {
+    "variant": "cards",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    }
+   },
+   "reviews": {
+    "variant": "grid",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    }
+   },
+   "logos": {
+    "variant": "cards",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    }
+   },
+   "cta": {
+    "variant": "card",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    }
+   },
+   "pageHero": {
+    "variant": "framed",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "layered"
+    }
+   },
+   "footer": {
+    "variant": "panel",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    }
+   },
+   "motion": {
+    "variant": "drift",
+    "params": {
+     "reveal": "rise",
+     "pace": "even"
+    }
+   }
+  },
+  "note": "The premium, dark‑mode layout with soft rounded elements, glass cards and a unique column‑hero showcases Dev Interiors’ modern, elegant aesthetic while highlighting their extensive service range. (chosen by openai/gpt-oss-120b; brand colours #187878, #f0a860, #90c0c0, #007bff, #ee914f, #e1965b)"
+ },
+ "contrast": [
+  {
+   "pair": "ink on bg",
+   "ratio": 15.96
+  },
+  {
+   "pair": "muted on bg",
+   "ratio": 7.9
+  },
+  {
+   "pair": "muted on surface",
+   "ratio": 7.23
+  },
+  {
+   "pair": "accentText on bg",
+   "ratio": 5.84
+  },
+  {
+   "pair": "accentText on surface",
+   "ratio": 5.35
+  },
+  {
+   "pair": "accentInk on accent",
+   "ratio": 7.49
+  },
+  {
+   "pair": "paperInk on paper",
+   "ratio": 16.23
+  },
+  {
+   "pair": "paperMuted on paper",
+   "ratio": 5.48
+  },
+  {
+   "pair": "paperAccent on paper",
+   "ratio": 6.95
+  },
+  {
+   "pair": "paperMuted on paperSurface",
+   "ratio": 4.75
+  },
+  {
+   "pair": "paperAccent on paperSurface",
+   "ratio": 6.03
+  }
+ ]
+}

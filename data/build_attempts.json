@@ -195,9 +195,15 @@
   "lastOutcome": "verification failed"
  },
  "184-luxus-india-pvt--ltd": {
-  "failed": 1,
+  "failed": 2,
   "passed": 0,
   "last": "2026-12-13",
   "lastOutcome": "Harvest their website (slow, polite) failed (exit 2)"
+ },
+ "047-dev-interiors": {
+  "failed": 1,
+  "passed": 0,
+  "last": "2026-12-13",
+  "lastOutcome": "verification failed"
  }
 }

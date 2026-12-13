@@ -1,0 +1,245 @@
+{
+ "palette": {
+  "bg": "#141312",
+  "surface": "#1e1c1a",
+  "raised": "#292624",
+  "ink": "#f2ede9",
+  "muted": "#afa8a1",
+  "accent": "#005f5f",
+  "accentInk": "#ffffff",
+  "accentText": "#00a1a1",
+  "paper": "#f0f8f8",
+  "paperInk": "#1c1917",
+  "paperMuted": "#6a635e",
+  "paperAccent": "#005f5f"
+ },
+ "fonts": {
+  "display": "Titillium Web",
+  "body": "Open Sans",
+  "css": "https://fonts.googleapis.com/css2?family=Titillium+Web:wght@600&family=Open+Sans:wght@400;600&display=swap",
+  "weight": 600
+ },
+ "motion": "drift",
+ "radius": "soft",
+ "home": "practice",
+ "pageImages": {
+  "about": "m031",
+  "products": "m129",
+  "services": "m130",
+  "process": "m034",
+  "careers": "m140",
+  "gallery": "m138",
+  "clients": "m139",
+  "team": "m137",
+  "news": "m012",
+  "blog": "m012",
+  "contact": "m012"
+ },
+ "fontPair": "own-titillium-web-open-sans",
+ "ground": "neutral",
+ "brandAccent": "#005f5f",
+ "mode": "dark",
+ "rhythm": "ground-first",
+ "shape": "pill",
+ "cards": "glass",
+ "buttons": "pill",
+ "heads": "caps",
+ "eyebrow": "none",
+ "texture": "grain",
+ "recipe": {
+  "hero": "columns",
+  "about": "layers",
+  "services": "stack",
+  "highlights": "photo",
+  "projects": "wall",
+  "stats": "ticker",
+  "process": "cards",
+  "reviews": "grid",
+  "logos": "cards",
+  "cta": "card",
+  "pageHero": "framed",
+  "footer": "panel"
+ },
+ "params": {
+  "hero": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "about": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "layered"
+  },
+  "services": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "layered"
+  },
+  "highlights": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "layered"
+  },
+  "projects": {
+   "ratio": "auto",
+   "orn": "none",
+   "align": "start",
+   "plane": "layered"
+  },
+  "stats": {
+   "flip": "no",
+   "orn": "none"
+  },
+  "process": {
+   "orn": "none",
+   "align": "start",
+   "plane": "layered"
+  },
+  "reviews": {
+   "orn": "none",
+   "align": "start",
+   "plane": "layered"
+  },
+  "logos": {
+   "orn": "none",
+   "align": "start",
+   "plane": "layered"
+  },
+  "cta": {
+   "flip": "no",
+   "orn": "none",
+   "align": "start",
+   "plane": "layered"
+  },
+  "pageHero": {
+   "flip": "no",
+   "orn": "none",
+   "plane": "layered"
+  },
+  "footer": {
+   "orn": "none",
+   "align": "start",
+   "plane": "layered"
+  },
+  "motion": {
+   "reveal": "rise",
+   "pace": "even"
+  }
+ },
+ "layout": {
+  "hero": {
+   "variant": "columns",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "about": {
+   "variant": "layers",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   }
+  },
+  "services": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   }
+  },
+  "highlights": {
+   "variant": "photo",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   }
+  },
+  "projects": {
+   "variant": "wall",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   }
+  },
+  "stats": {
+   "variant": "ticker",
+   "params": {
+    "flip": "no",
+    "orn": "none"
+   }
+  },
+  "process": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   }
+  },
+  "reviews": {
+   "variant": "grid",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   }
+  },
+  "logos": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   }
+  },
+  "cta": {
+   "variant": "card",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   }
+  },
+  "pageHero": {
+   "variant": "framed",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "layered"
+   }
+  },
+  "footer": {
+   "variant": "panel",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   }
+  },
+  "motion": {
+   "variant": "drift",
+   "params": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  }
+ },
+ "note": "The premium, dark‑mode layout with soft rounded elements, glass cards and a unique column‑hero showcases Dev Interiors’ modern, elegant aesthetic while highlighting their extensive service range. (chosen by openai/gpt-oss-120b; brand colours #187878, #f0a860, #90c0c0, #007bff, #ee914f, #e1965b)"
+}

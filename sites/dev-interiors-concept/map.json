@@ -1,0 +1,1266 @@
+{
+ "decorative": [
+  "m037",
+  "m038",
+  "m148",
+  "m149",
+  "m150",
+  "m151"
+ ],
+ "business": {
+  "phones": [
+   "+91 9133332131"
+  ],
+  "emails": [
+   "naveen@devinteriordesigns.com"
+  ],
+  "address": [
+   "/contact-us",
+   5
+  ]
+ },
+ "description": [
+  "/about-us",
+  9
+ ],
+ "hero": {
+  "heading": [
+   "/",
+   5
+  ],
+  "sub": [
+   "/",
+   7
+  ],
+  "image": "m127",
+  "ctas": [
+   "Call Now",
+   "Contact Us"
+  ]
+ },
+ "stats": {
+  "items": [
+   [
+    "12+",
+    [
+     "/",
+     87
+    ]
+   ],
+   [
+    "438+",
+    [
+     "/",
+     89
+    ]
+   ],
+   [
+    "36+",
+    [
+     "/",
+     91
+    ]
+   ],
+   [
+    "250+",
+    [
+     "/",
+     93
+    ]
+   ]
+  ]
+ },
+ "intro": {
+  "eyebrow": "About Us",
+  "heading": [
+   "/",
+   10
+  ],
+  "paragraphs": [
+   [
+    "/",
+    11
+   ],
+   [
+    "/",
+    12
+   ],
+   [
+    "/",
+    14
+   ],
+   [
+    "/",
+    15
+   ],
+   [
+    "/",
+    16
+   ],
+   [
+    "/",
+    17
+   ]
+  ],
+  "image": "m012",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": [
+   "/about-us",
+   39
+  ],
+  "items": [
+   {
+    "title": [
+     "/modular-kitchen-designers-in-secunderabad",
+     1
+    ],
+    "text": [
+     "/modular-kitchen-designers-in-secunderabad",
+     10
+    ],
+    "image": "m013"
+   },
+   {
+    "title": [
+     "/home-renovation-services-in-secunderabad",
+     1
+    ],
+    "text": [
+     "/home-renovation-services-in-secunderabad",
+     5
+    ],
+    "image": "m041"
+   },
+   {
+    "title": [
+     "/customized-false-ceiling-designs-in-secunderabad",
+     1
+    ],
+    "text": [
+     "/customized-false-ceiling-designs-in-secunderabad",
+     5
+    ],
+    "image": "m042"
+   },
+   {
+    "title": [
+     "/painting-services-secunderabad",
+     1
+    ],
+    "text": [
+     "/painting-services-secunderabad",
+     5
+    ],
+    "image": "m043"
+   },
+   {
+    "title": [
+     "/lighting",
+     1
+    ],
+    "text": [
+     "/lighting",
+     17
+    ],
+    "image": "m044"
+   },
+   {
+    "title": [
+     "/modular-furniture-designers-in-secunderabad",
+     1
+    ],
+    "text": [
+     "/modular-furniture-designers-in-secunderabad",
+     5
+    ],
+    "image": "m045"
+   },
+   {
+    "title": [
+     "/seating-solution",
+     1
+    ],
+    "text": [
+     "/seating-solution",
+     9
+    ],
+    "image": "m018"
+   },
+   {
+    "title": [
+     "/glass-cabin",
+     1
+    ],
+    "text": [
+     "/glass-cabin",
+     9
+    ],
+    "image": "m020"
+   },
+   {
+    "title": [
+     "/civil-works",
+     1
+    ],
+    "text": [
+     "/civil-works",
+     10
+    ],
+    "image": "m048"
+   },
+   {
+    "title": [
+     "/plumbline-works",
+     1
+    ],
+    "text": [
+     "/plumbline-works",
+     9
+    ],
+    "image": "m051"
+   },
+   {
+    "title": [
+     "/water-proofing",
+     1
+    ],
+    "text": [
+     "/water-proofing",
+     9
+    ],
+    "image": "m057"
+   },
+   {
+    "title": [
+     "/flooring-solution",
+     1
+    ],
+    "text": [
+     "/flooring-solution",
+     9
+    ],
+    "image": "m060"
+   }
+  ]
+ },
+ "servicePages": [
+  {
+   "title": [
+    "/modular-kitchen-designers-in-secunderabad",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/modular-kitchen-designers-in-secunderabad",
+     10
+    ],
+    [
+     "/modular-kitchen-designers-in-secunderabad",
+     11
+    ],
+    [
+     "/modular-kitchen-designers-in-secunderabad",
+     13
+    ],
+    [
+     "/",
+     57
+    ],
+    [
+     "/",
+     60
+    ],
+    [
+     "/",
+     63
+    ],
+    [
+     "/",
+     66
+    ],
+    [
+     "/",
+     69
+    ]
+   ],
+   "list": [
+    "/modular-kitchen-designers-in-secunderabad",
+    15
+   ],
+   "images": [
+    "m041"
+   ]
+  },
+  {
+   "title": [
+    "/home-renovation-services-in-secunderabad",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/home-renovation-services-in-secunderabad",
+     5
+    ],
+    [
+     "/home-renovation-services-in-secunderabad",
+     6
+    ],
+    [
+     "/home-renovation-services-in-secunderabad",
+     8
+    ],
+    [
+     "/home-renovation-services-in-secunderabad",
+     9
+    ],
+    [
+     "/home-renovation-services-in-secunderabad",
+     11
+    ],
+    [
+     "/",
+     74
+    ],
+    [
+     "/",
+     77
+    ],
+    [
+     "/",
+     80
+    ],
+    [
+     "/",
+     82
+    ]
+   ],
+   "list": [
+    "/home-renovation-services-in-secunderabad",
+    13
+   ],
+   "images": [
+    "m041"
+   ]
+  },
+  {
+   "title": [
+    "/customized-false-ceiling-designs-in-secunderabad",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/customized-false-ceiling-designs-in-secunderabad",
+     5
+    ],
+    [
+     "/customized-false-ceiling-designs-in-secunderabad",
+     7
+    ],
+    [
+     "/customized-false-ceiling-designs-in-secunderabad",
+     8
+    ],
+    [
+     "/customized-false-ceiling-designs-in-secunderabad",
+     10
+    ]
+   ],
+   "list": [
+    "/customized-false-ceiling-designs-in-secunderabad",
+    12
+   ],
+   "images": [
+    "m041"
+   ]
+  },
+  {
+   "title": [
+    "/painting-services-secunderabad",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/painting-services-secunderabad",
+     5
+    ],
+    [
+     "/painting-services-secunderabad",
+     6
+    ],
+    [
+     "/painting-services-secunderabad",
+     8
+    ]
+   ],
+   "list": [
+    "/painting-services-secunderabad",
+    10
+   ],
+   "images": [
+    "m041"
+   ]
+  },
+  {
+   "title": [
+    "/lighting",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/lighting",
+     5
+    ],
+    [
+     "/lighting",
+     17
+    ],
+    [
+     "/lighting",
+     20
+    ]
+   ],
+   "list": [
+    "/lighting",
+    52
+   ],
+   "images": [
+    "m041"
+   ]
+  },
+  {
+   "title": [
+    "/modular-furniture-designers-in-secunderabad",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/modular-furniture-designers-in-secunderabad",
+     5
+    ],
+    [
+     "/modular-furniture-designers-in-secunderabad",
+     6
+    ],
+    [
+     "/modular-furniture-designers-in-secunderabad",
+     9
+    ],
+    [
+     "/",
+     48
+    ]
+   ],
+   "list": [
+    "/modular-furniture-designers-in-secunderabad",
+    12
+   ],
+   "images": [
+    "m041"
+   ]
+  },
+  {
+   "title": [
+    "/seating-solution",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/seating-solution",
+     5
+    ],
+    [
+     "/seating-solution",
+     9
+    ],
+    [
+     "/seating-solution",
+     13
+    ]
+   ],
+   "list": [
+    "/seating-solution",
+    45
+   ],
+   "images": [
+    "m041"
+   ]
+  },
+  {
+   "title": [
+    "/solar-energy-solutions",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/solar-energy-solutions",
+     5
+    ],
+    [
+     "/solar-energy-solutions",
+     9
+    ],
+    [
+     "/solar-energy-solutions",
+     13
+    ]
+   ],
+   "list": [
+    "/solar-energy-solutions",
+    42
+   ],
+   "images": [
+    "m041"
+   ]
+  },
+  {
+   "title": [
+    "/glass-cabin",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/glass-cabin",
+     5
+    ],
+    [
+     "/glass-cabin",
+     9
+    ],
+    [
+     "/glass-cabin",
+     14
+    ]
+   ],
+   "list": [
+    "/glass-cabin",
+    48
+   ],
+   "images": [
+    "m041"
+   ]
+  },
+  {
+   "title": [
+    "/signing-solution",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/signing-solution",
+     5
+    ],
+    [
+     "/signing-solution",
+     9
+    ],
+    [
+     "/signing-solution",
+     15
+    ]
+   ],
+   "list": [
+    "/signing-solution",
+    42
+   ],
+   "images": [
+    "m041"
+   ]
+  },
+  {
+   "title": [
+    "/civil-works",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/civil-works",
+     5
+    ],
+    [
+     "/civil-works",
+     10
+    ],
+    [
+     "/civil-works",
+     14
+    ]
+   ],
+   "list": [
+    "/civil-works",
+    45
+   ],
+   "images": [
+    "m046"
+   ]
+  },
+  {
+   "title": [
+    "/plumbline-works",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/plumbline-works",
+     4
+    ],
+    [
+     "/plumbline-works",
+     9
+    ],
+    [
+     "/plumbline-works",
+     15
+    ]
+   ],
+   "list": [
+    "/plumbline-works",
+    41
+   ],
+   "images": [
+    "m046"
+   ]
+  },
+  {
+   "title": [
+    "/electrical-works",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/electrical-works",
+     4
+    ]
+   ],
+   "images": [
+    "m046"
+   ]
+  },
+  {
+   "title": [
+    "/water-proofing",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/water-proofing",
+     4
+    ],
+    [
+     "/water-proofing",
+     9
+    ],
+    [
+     "/water-proofing",
+     15
+    ]
+   ],
+   "list": [
+    "/water-proofing",
+    39
+   ],
+   "images": [
+    "m046"
+   ]
+  },
+  {
+   "title": [
+    "/flooring-solution",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/flooring-solution",
+     4
+    ],
+    [
+     "/flooring-solution",
+     9
+    ],
+    [
+     "/flooring-solution",
+     15
+    ]
+   ],
+   "list": [
+    "/flooring-solution",
+    41
+   ],
+   "images": [
+    "m046"
+   ]
+  },
+  {
+   "title": [
+    "/internet-clients",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/internet-clients",
+     4
+    ],
+    [
+     "/internet-clients",
+     9
+    ],
+    [
+     "/internet-clients",
+     15
+    ]
+   ],
+   "list": [
+    "/internet-clients",
+    47
+   ],
+   "images": [
+    "m046"
+   ]
+  },
+  {
+   "title": [
+    "/networking-works",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/networking-works",
+     4
+    ],
+    [
+     "/networking-works",
+     10
+    ],
+    [
+     "/networking-works",
+     15
+    ]
+   ],
+   "list": [
+    "/networking-works",
+    45
+   ],
+   "images": [
+    "m046"
+   ]
+  },
+  {
+   "title": [
+    "/cctv-solution",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/cctv-solution",
+     4
+    ],
+    [
+     "/cctv-solution",
+     10
+    ],
+    [
+     "/cctv-solution",
+     16
+    ]
+   ],
+   "list": [
+    "/cctv-solution",
+    45
+   ],
+   "images": [
+    "m046"
+   ]
+  },
+  {
+   "title": [
+    "/biometric",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/biometric",
+     4
+    ],
+    [
+     "/biometric",
+     10
+    ],
+    [
+     "/biometric",
+     16
+    ]
+   ],
+   "list": [
+    "/biometric",
+    50
+   ],
+   "images": [
+    "m046"
+   ]
+  },
+  {
+   "title": [
+    "/home-office-wifi",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/home-office-wifi",
+     4
+    ]
+   ],
+   "images": [
+    "m046"
+   ]
+  }
+ ],
+ "highlights": {
+  "heading": [
+   "/about-us",
+   59
+  ],
+  "items": [
+   {
+    "title": [
+     "/about-us",
+     60
+    ],
+    "text": [
+     "/about-us",
+     61
+    ]
+   },
+   {
+    "title": [
+     "/about-us",
+     62
+    ],
+    "text": [
+     "/about-us",
+     63
+    ]
+   },
+   {
+    "title": [
+     "/about-us",
+     64
+    ],
+    "text": [
+     "/about-us",
+     65
+    ]
+   },
+   {
+    "title": [
+     "/about-us",
+     66
+    ],
+    "text": [
+     "/about-us",
+     67
+    ]
+   }
+  ]
+ },
+ "featured": {
+  "heading": [
+   "/",
+   84
+  ],
+  "images": [
+   "m031",
+   "m129",
+   "m130",
+   "m034",
+   "m140",
+   "m138",
+   "m139",
+   "m137"
+  ]
+ },
+ "testimonials": {
+  "heading": [
+   "/",
+   96
+  ],
+  "intro": [
+   "/",
+   97
+  ],
+  "items": [
+   [
+    [
+     "/",
+     99
+    ],
+    [
+     "/",
+     100
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     102
+    ],
+    [
+     "/",
+     103
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     105
+    ],
+    [
+     "/",
+     106
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     108
+    ],
+    [
+     "/",
+     109
+    ],
+    null
+   ]
+  ]
+ },
+ "clients": {
+  "heading": [
+   "/",
+   94
+  ],
+  "logos": [
+   "m023",
+   "m024",
+   "m025",
+   "m026",
+   "m027",
+   "m028",
+   "m029",
+   "m030"
+  ]
+ },
+ "aboutPage": {
+  "heading": [
+   "/about-us",
+   1
+  ],
+  "intro": [
+   [
+    "/about-us",
+    6
+   ],
+   [
+    "/about-us",
+    9
+   ],
+   [
+    "/about-us",
+    10
+   ]
+  ],
+  "sections": [
+   {
+    "heading": [
+     "/",
+     22
+    ],
+    "paragraphs": [
+     [
+      "/",
+      23
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/",
+     25
+    ],
+    "paragraphs": [
+     [
+      "/",
+      26
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/",
+     28
+    ],
+    "paragraphs": [
+     [
+      "/",
+      29
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about-us",
+     11
+    ],
+    "paragraphs": [
+     [
+      "/about-us",
+      13
+     ],
+     [
+      "/about-us",
+      15
+     ],
+     [
+      "/about-us",
+      17
+     ],
+     [
+      "/about-us",
+      19
+     ],
+     [
+      "/about-us",
+      21
+     ],
+     [
+      "/about-us",
+      23
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about-us",
+     25
+    ],
+    "paragraphs": [
+     [
+      "/about-us",
+      26
+     ],
+     [
+      "/",
+      50
+     ],
+     [
+      "/",
+      52
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/",
+     45
+    ],
+    "paragraphs": [
+     [
+      "/",
+      46
+     ],
+     [
+      "/",
+      42
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about-us",
+     29
+    ],
+    "paragraphs": [
+     [
+      "/about-us",
+      30
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about-us",
+     33
+    ],
+    "paragraphs": [
+     [
+      "/about-us",
+      34
+     ]
+    ]
+   }
+  ],
+  "images": [
+   "m009",
+   "m010",
+   "m011",
+   "m039"
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": [
+     "/gallery",
+     1
+    ],
+    "images": [
+     [
+      "/gallery",
+      3
+     ]
+    ]
+   }
+  ]
+ },
+ "blog": {
+  "posts": [
+   [
+    "m124",
+    [
+     "/blog",
+     5
+    ],
+    [
+     "/blog",
+     6
+    ]
+   ],
+   [
+    "m125",
+    [
+     "/blog",
+     10
+    ],
+    [
+     "/blog",
+     11
+    ]
+   ],
+   [
+    "m126",
+    [
+     "/blog",
+     14
+    ],
+    [
+     "/blog",
+     15
+    ]
+   ],
+   [
+    "m127",
+    [
+     "/blog",
+     18
+    ],
+    [
+     "/blog",
+     19
+    ]
+   ],
+   [
+    "m128",
+    [
+     "/blog",
+     22
+    ],
+    [
+     "/blog",
+     23
+    ]
+   ],
+   [
+    "m129",
+    [
+     "/blog",
+     26
+    ],
+    [
+     "/blog",
+     27
+    ]
+   ],
+   [
+    "m130",
+    [
+     "/blog",
+     30
+    ],
+    [
+     "/blog",
+     31
+    ]
+   ],
+   [
+    "m131",
+    [
+     "/blog",
+     34
+    ],
+    [
+     "/blog",
+     35
+    ]
+   ]
+  ]
+ },
+ "contact": {
+  "heading": [
+   "/contact-us",
+   1
+  ],
+  "intro": [
+   "/",
+   111
+  ]
+ },
+ "labels": {
+  "about": "About us",
+  "gallery": "Gallery",
+  "contact": "Contact Us",
+  "blog": "Blog"
+ },
+ "footer": {
+  "about": [
+   "/",
+   117
+  ],
+  "services": [
+   [
+    "/modular-kitchen-designers-in-secunderabad",
+    1
+   ],
+   [
+    "/home-renovation-services-in-secunderabad",
+    1
+   ],
+   [
+    "/customized-false-ceiling-designs-in-secunderabad",
+    1
+   ],
+   [
+    "/painting-services-secunderabad",
+    1
+   ],
+   [
+    "/lighting",
+    1
+   ],
+   [
+    "/modular-furniture-designers-in-secunderabad",
+    1
+   ]
+  ]
+ }
+}

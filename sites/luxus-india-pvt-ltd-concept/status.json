@@ -1,5 +1,5 @@
 {
- "started": "2026-12-13T00:31:45.542Z",
+ "started": "2026-12-13T04:31:01.821Z",
  "steps": [
   {
    "name": "Pick the next business",
@@ -10,24 +10,17 @@
   {
    "name": "Harvest their website (slow, polite)",
    "ok": false,
-   "seconds": 2720,
+   "seconds": 2597,
    "exit": 2
   }
  ],
  "attempts": [
   {
-   "name": "Decore Designz Interior Designer Studio",
-   "website": "https://decoredesignz.com/",
-   "outcome": "failed",
-   "why": "verification failed",
-   "minutes": 70
-  },
-  {
    "name": "Luxus India Pvt. Ltd.",
    "website": "https://luxus-india.com/",
    "outcome": "failed",
    "why": "Harvest their website (slow, polite) failed (exit 2)",
-   "minutes": 115
+   "minutes": 43
   }
  ],
  "target": {
@@ -46,5 +39,5 @@
  },
  "outcome": "failed",
  "why": "Harvest their website (slow, polite) failed (exit 2)",
- "finished": "2026-12-13T02:27:02.873Z"
+ "finished": "2026-12-13T05:14:24.475Z"
 }

@@ -1,0 +1,110 @@
+{
+ "started": "2026-12-13T04:31:01.821Z",
+ "steps": [
+  {
+   "name": "Pick the next business",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Harvest their website (slow, polite)",
+   "ok": true,
+   "seconds": 400,
+   "exit": 0
+  },
+  {
+   "name": "Screenshot their current site",
+   "ok": true,
+   "seconds": 783,
+   "exit": 0
+  },
+  {
+   "name": "AI content map",
+   "ok": true,
+   "seconds": 190,
+   "exit": 0
+  },
+  {
+   "name": "AI design spec",
+   "ok": true,
+   "seconds": 6,
+   "exit": 0
+  },
+  {
+   "name": "Build the site",
+   "ok": true,
+   "seconds": 22,
+   "exit": 0
+  },
+  {
+   "name": "Verify (16 checks)",
+   "ok": false,
+   "seconds": 969,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 1 (16 checks)",
+   "ok": true,
+   "seconds": 178,
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 1 (16 checks))",
+   "ok": true,
+   "seconds": 25,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 1 (16 checks)",
+   "ok": false,
+   "seconds": 994,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 2 (16 checks)",
+   "ok": false,
+   "seconds": 0,
+   "exit": 3
+  },
+  {
+   "name": "Side-by-side comparison",
+   "ok": true,
+   "seconds": 57,
+   "exit": 0
+  }
+ ],
+ "attempts": [
+  {
+   "name": "Luxus India Pvt. Ltd.",
+   "website": "https://luxus-india.com/",
+   "outcome": "failed",
+   "why": "Harvest their website (slow, polite) failed (exit 2)",
+   "minutes": 43
+  },
+  {
+   "name": "Dev Interiors",
+   "website": "https://www.devinteriors.in/",
+   "outcome": "failed",
+   "why": "verification failed",
+   "minutes": 104
+  }
+ ],
+ "target": {
+  "slug": "047-dev-interiors",
+  "name": "Dev Interiors",
+  "website": "https://www.devinteriors.in/",
+  "score": 65.2,
+  "reach": 71.6,
+  "rank": 40,
+  "project": "dev-interiors-concept",
+  "gate": {
+   "pages": 7,
+   "words": 6215,
+   "photos": 41
+  }
+ },
+ "outcome": "failed",
+ "why": "verification failed",
+ "finished": "2026-12-13T06:14:49.349Z"
+}
