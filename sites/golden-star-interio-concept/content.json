@@ -1,0 +1,876 @@
+{
+ "business": {
+  "name": "Golden Star Interio",
+  "tagline": "Searching for a interior designing & Architecture, visit on Golden Star Interio for a best architecture in your own thoughts and fulfill dreams interior.",
+  "description": "Golden Star Interio is a full service architecture and interior design firm, specializing in commercial and residential design. we provide complete range of architectural services required to take a project from programming through construction. We also offer urban planning and furniture services. And though our focus is the built environment, we’re committed to total design solutions – balancing buildings, branding, and experiences. Here at Golden Star Interio, we specialize in creating unique interiors, TRADITIONAL or CONTEMPORARY or an ECLECTIC MIX. Great emphasis is placed on understanding our clients' needs before arriving at design solutions aimed at surpassing expectations. As a result we have an enviable list of clients who return to us time and again for all their interior design requirements. Golden Star Interio is a full service architecture and interior design firm, specializing in commercial and residential design. we provide complete range of architectural services required to take a project from programming through construction. We also offer urban planning and furniture services. And though our focus is the built environment, we’re committed to total design solutions – balancing buildings, branding, and experiences.",
+  "website": "https://www.goldenstarinterio.in/",
+  "phones": [
+   "+91 81424 24544",
+   "+91 98491 51573"
+  ],
+  "emails": [
+   "info@goldenstarinterio.in",
+   "mdshafeeq15@gmail.com"
+  ],
+  "whatsapp": "918142424544",
+  "address": "1-11-136, New Bowenpally, Hyderabad., Bowenpally, Telangana 500011",
+  "hours": "",
+  "socials": {
+   "facebook": "https://www.facebook.com/GSinteriohyd/",
+   "instagram": "https://www.instagram.com/goldenstarinterio/",
+   "youtube": "https://www.youtube.com/channel/UCJJa2KDhvCUlI_30k_NYLQw/featured"
+  },
+  "map": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d15223.468035253629!2d78.4733802!3d17.4660783!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x252554e7f593f02e!2sGolden%20Star%20Interio!5e0!3m2!1sen!2sin!4v1643551543982!5m2!1sen!2sin",
+  "city": "Hyderabad"
+ },
+ "logo": "/media/logo.webp",
+ "hero": {
+  "heading": "Welcome to Golden Star Interio",
+  "sub": "Golden Star Interio is a full service architecture and interior design firm, specializing in commercial and residential design. we provide complete range of architectural services required to take a project from programming through construction. We also offer urban planning and furniture services. And though our focus is the built environment, we’re committed to total design solutions – balancing buildings, branding, and experiences. Here at Golden Star Interio, we specialize in creating unique interiors, TRADITIONAL or CONTEMPORARY or an ECLECTIC MIX. Great emphasis is placed on understanding our clients' needs before arriving at design solutions aimed at surpassing expectations. As a result we have an enviable list of clients who return to us time and again for all their interior design requirements. Golden Star Interio is a full service architecture and interior design firm, specializing in commercial and residential design. we provide complete range of architectural services required to take a project from programming through construction. We also offer urban planning and furniture services. And though our focus is the built environment, we’re committed to total design solutions – balancing buildings, branding, and experiences.",
+  "image": "m052",
+  "ctas": [
+   "Book Appointment",
+   "Get Suggestions"
+  ]
+ },
+ "intro": {
+  "eyebrow": "About Us",
+  "heading": "Who we are",
+  "paragraphs": [
+   "Golden Star Interio designers successfully participate in projects from the initial concepts, furniture and decorative item selections, decorative material selections, construction document production, budgeting, city submittals, project coordination - always with precision, professionalism, attention to detail, exceptional customer service and expert project management skills. Founded in 2014, Golden Star Interio provides one stop interiors and decor solutions in Hyderabad and other cities.",
+   "Being a decade old company in the silicon city our Design firm is consistently recognized for its business acumen and its variety of innovative design solutions that impeccably blend functional and aesthetic needs. Be it classy, warm and vibrant home interiors or elegant, edgy but equally tranquil office interior spaces or effective and functional commercial interior spaces we deliver it all."
+  ],
+  "image": "m047",
+  "link": "Read More"
+ },
+ "services": {
+  "heading": "What We Do",
+  "items": [
+   {
+    "title": "False ceilling",
+    "text": "Understanding the requirements of clients, we are engaged in offering an exclusive range of Wooden False Ceilings. These ceilings are highly appreciated by the clients for their excellent look, supreme durability and elegant design. Offered ceilings can easily be obtained from us in various specifications as per the demand of the clients. Additionally, these ceilings also undergoes quality check test to offer a perfect quality range.",
+    "image": "m023"
+   },
+   {
+    "title": "Modular Kitchen",
+    "text": "Golden Star Interio particularized in Modular Kitchen units evolution and Kitchen interior design We have centuries of satisfied clients for modular kitchen implementation in Hyderabad. We develop magnetic kitchen cabinets using seasoned wood and Ferro cement slab. It allows for longer life, shrinkage, avoids expansion, warping etc. The finished product will be in the instinctive look, Stained, Laminated or Painted with Poly urethane coating. Painting is done at Dust free vacuum painting",
+    "image": "m024"
+   },
+   {
+    "title": "Wardrobes",
+    "text": "Golden Star Interio offering an excellent range of Wardrobes. The offered Cupboard is designed by our Golden Star Interio professionals by making use of superior quality aluminium and innovative technology. Widely appreciated for its high reliability and cost-effectiveness, we provide this Aluminium Sliding Cupboard in different attractive designs and sizes as per the needs of our clients.",
+    "image": "m025"
+   },
+   {
+    "title": "TV Unit",
+    "text": "Jett compact TV unit is an amalgamation of elegant looks and modern functionality. Finely structured body and sleek metal legs make it exemplary furniture that can blend in with any decor. The ample of storage options in this TV Unit are a definite plus. It is finely crafted from premium-quality Sheesham wood and metal. Three finish options available in this are honey, walnut and teak.",
+    "image": "m026"
+   },
+   {
+    "title": "Cabins",
+    "text": "Golden Star Interio leading maufacturer and supplier of Office Cabin Furniture. We offer Office Cabin Furniture to our esteemed clients available in varied shapes, sizes and designs. These are made using high quality raw material. Keeping in mind the space constraints in the office, Our company also offers customized solutions to our clients at minimal prices.",
+    "image": "m027"
+   },
+   {
+    "title": "Moduler Partitions",
+    "text": "Modular partition walls are a configuration of walls that are pre-assembled into your desired design. These modular office partition systems can then be quickly put into place when and where a private office, meeting room, or conference room is needed. We are offering a wide variety of office work station that suits the working environment for various companies, industries and various other organizations. Our office work station are fabricated from best quality wood that provides long service life. The skilled artisans and designers in our firm plan the office work station with various aesthetic designs and sizes with perfect finishing",
+    "image": "m028"
+   },
+   {
+    "title": "Aluminum Partitions",
+    "text": "Aluminum Partitions offered comprise enchanting range that is offered in best available finish choices as per the specific choices of the customers. Providing the best balance between quality and costs, these aluminum partitions are highly preferred to be used at homes as well as at commercial spaces like hotels and restaurants. Perfectly suiting different tastes of customers, these partitions can also be provided in customer specified design standards that provide for enhanced surrounding décor feel.",
+    "image": "m029"
+   },
+   {
+    "title": "Beds",
+    "text": "A single bed for the stag or a double bed for the couple - you’ll find the one you need right here. Our king-size beds are perfect for snuggling or when you both need more room to stretch. Many of our beds also have smart storage options so you can tuck away bed linen, extra pillows and quilts. Our cots and children’s beds will keep your little one safe and comfortable through the night. And with our collection of sofa-beds, guests are always welcome to stay overnight.",
+    "image": "m030"
+   },
+   {
+    "title": "Granite",
+    "text": "Owing to our years of industry experience, we are offering a wide range of Granite. The provided granite is cut and polished by our skilled professionals using the modern techniques. This granite is available in various beautiful patterns as per the demands of our clients. Owing to its wonderful look and optimum finish, the offered granite is widely demanded by our clients. Moreover, the provided granite can be availed by our clients at most reasonable price.",
+    "image": "m031"
+   },
+   {
+    "title": "Electrical Works",
+    "text": "we are engrossed in the business of offering Electrical Works to our clients. Credited and valued due to their reasonable rates, these services are widely praised and appreciated amongst our clients. More to this, our adroit workers are rendering these services in the most planned manner. Our organization is rendering Electrical Work. This service is completed at low prices. This service is handled by professionals who have affluent industry practice and skill. Additionally, this service is widely admired in the market for their timely completion.",
+    "image": "m032"
+   },
+   {
+    "title": "Work Stations",
+    "text": "With several years of experience in the industry, we are able to manufacture, supply, distribute, wholesale and trade high grade Work Station. We provide very comfortable, stylish and durable work stations which are made from finest quality range of raw materials. Our work stations are perfect for various corporate offices for productive and conducive environment. These work stations have smooth and polished structures which are easy to maintain and use. We provide these work stations to our clients at very economical range of prices. Features: Stylish Easy to maintain Comfortable to use Long lasting",
+    "image": "m034"
+   },
+   {
+    "title": "Wooden flooring",
+    "text": "Are you looking for a floor of real beauty, then a real Chocolate Wooden Flooring can meet all your requirements. Available in a wide range of different species, stains and finishes we will almost certainly have a floor to meet you requirements. Features: High gloss finish Scratch resistance Durability",
+    "image": "m035"
+   }
+  ]
+ },
+ "featured": {
+  "heading": "Golden Star Interio",
+  "images": [
+   "m044",
+   "m045",
+   "m046",
+   "m048",
+   "m049",
+   "m050",
+   "m074",
+   "m078"
+  ]
+ },
+ "stats": {
+  "items": [
+   {
+    "value": "35000 SFT",
+    "label": "As We Designed"
+   },
+   {
+    "value": "30+",
+    "label": "Projects Designed"
+   },
+   {
+    "value": "5+",
+    "label": "Cities We Offer Services"
+   },
+   {
+    "value": "248+",
+    "label": "Happy Clients"
+   }
+  ]
+ },
+ "testimonials": {
+  "heading": "Testimonial",
+  "intro": "",
+  "items": [
+   {
+    "quote": "I am extremely happy with the interior design services provided by golden Star interio. i have already recommended them to every one in my social circle.",
+    "name": "Shekhar Nayak",
+    "role": ""
+   },
+   {
+    "quote": "Entrusted with interiors of our flat. This includes carpentry, false ceiling and electrical work. The carpenters were very cooperative, had innovative ideas. False ceiling is excellently done. All the personnel are obedient, were able to understand our views and completed the work on time. We are highly satisfied with the nature and work of this interiors. Special thanks to Mr shafeeq",
+    "name": "Raghu Ram Reddy",
+    "role": ""
+   },
+   {
+    "quote": "This interior company is the best. They will do work on time and labor behavior is friendly and also extremely beneficial and the way their supervisor help customers are also adequate Highly recommended for golden Star Interio",
+    "name": "Anji reddy",
+    "role": ""
+   },
+   {
+    "quote": "Excellent piece of art! You guys have done a tremendous job. I am so glad that I have chosen the best. Would like to give full marks and recommend to everyone as well. Well-done by Mr. Shafiq.",
+    "name": "BY MOHAMMAD AKHIL",
+    "role": ""
+   }
+  ]
+ },
+ "aboutPage": {
+  "heading": "Who we are",
+  "intro": [
+   "Golden Star Interio designers successfully participate in projects from the initial concepts, furniture and decorative item selections",
+   "Golden Star Interio designers successfully participate in projects from the initial concepts, furniture and decorative item selections, decorative material selections, construction document production, budgeting, city submittals, project coordination - always with precision, professionalism, attention to detail, exceptional customer service and expert project management skills. Founded in 2014, Golden Star Interio provides one stop interiors and decor solutions in Hyderabad and other cities.",
+   "Being a decade old company in the silicon city our Design firm is consistently recognized for its business acumen and its variety of innovative design solutions that impeccably blend functional and aesthetic needs. Be it classy, warm and vibrant home interiors or elegant, edgy but equally tranquil office interior spaces or effective and functional commercial interior spaces we deliver it all."
+  ],
+  "sections": [
+   {
+    "heading": "Our Vision",
+    "paragraphs": [
+     "To stand as best interior designers in Hyderabad (India), as we spread our business in other parts of Andhra Pradesh and Telangana. Our sole aim as leading interior designers in Hyderabad is to implement innovative ideas while designing your space and to provide our customers with high quality interior design services. We assist our clients in building their brand value in the market and put their thought into the practical use with our explicit home interior design."
+    ]
+   },
+   {
+    "heading": "Why Choose Golden Star Interio",
+    "paragraphs": [
+     "1. Own Manufacturing Facility. 2. Product quality. 3. Professional designer’s team. 4. Wide range of options to choose like PU, Acrylic, Veneer, and Laminate. 5. Customization according to the needs of the Customer. 6. Professionally Trained Personnel for Best space management solutions. 7. Post sales assistance and service. 8. Quality Assurance."
+    ]
+   }
+  ],
+  "images": [
+   "m047",
+   "m052"
+  ]
+ },
+ "process": {
+  "heading": "How It Works",
+  "intro": "",
+  "steps": [
+   {
+    "title": "Book Appointment",
+    "text": "Book An Appointment At Your Convenient Time"
+   },
+   {
+    "title": "Site Visit",
+    "text": "Our Interior Designers Will Visit Site"
+   },
+   {
+    "title": "Get Suggestions",
+    "text": "Get Suggestions Our Interior Designers Will Suggest Good Designe's For You"
+   },
+   {
+    "title": "Estimation & Execution",
+    "text": "We Offers Best Deals & Smooth Execution On Time"
+   }
+  ]
+ },
+ "team": {
+  "heading": "Our Founder",
+  "members": [
+   {
+    "name": "MOHAMMAD SHAFEEQ (Managing Director and Owner)",
+    "role": "MOHAMMAD SHAFEEQ (Managing Director and Owner)",
+    "paragraphs": [
+     "To stand as best interior designers in Hyderabad (India), as we spread our business in other parts of Andhra Pradesh and Telangana. Our sole aim as leading interior designers in Hyderabad is to implement innovative ideas while designing your space and to provide our customers with high quality interior design services. We assist our clients in building their brand value in the market and put their thought into the practical use with our explicit home interior design."
+    ],
+    "image": "m022"
+   }
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": "Golden Star Interio",
+    "images": [
+     "m044",
+     "m045",
+     "m046",
+     "m047",
+     "m048",
+     "m049",
+     "m050",
+     "m052",
+     "m054",
+     "m055",
+     "m061",
+     "m063",
+     "m064",
+     "m065",
+     "m066",
+     "m067",
+     "m068",
+     "m069",
+     "m070",
+     "m071",
+     "m072",
+     "m073",
+     "m074",
+     "m075",
+     "m076",
+     "m077",
+     "m078",
+     "m079"
+    ]
+   }
+  ]
+ },
+ "contact": {
+  "heading": "Get A Quote",
+  "intro": "Golden Star Interio designers successfully participate in projects from the initial concepts, furniture and decorative item selections"
+ },
+ "labels": {
+  "about": "About Us",
+  "services": "What We Do",
+  "process": "How It Works",
+  "gallery": "Completed Projects",
+  "contact": "Contact Us"
+ },
+ "footer": {
+  "about": "Golden Star Interio designers successfully participate in projects from the initial concepts, furniture and decorative item selections, decorative material selections, construction document production, budgeting, city submittals, project coordination - always with precision, professionalism, attention to detail, exceptional customer service and expert project management skills. Founded in 2014, Golden Star Interio provides one stop interiors and decor solutions in Hyderabad and other cities. Being a decade old company in the silicon city our Design firm is consistently recognized for its business acumen and its variety of innovative design solutions that impeccably blend functional and aesthetic needs. Be it classy, warm and vibrant home interiors or elegant, edgy but equally tranquil office interior spaces or effective and functional commercial interior spaces we deliver it all.",
+  "services": [
+   "False ceilling",
+   "Modular Kitchen",
+   "Wardrobes",
+   "TV Unit",
+   "Cabins",
+   "Moduler Partitions"
+  ]
+ },
+ "images": [
+  {
+   "id": "m022",
+   "src": "/media/m022.webp",
+   "w": 350,
+   "h": 384,
+   "alt": "MOHAMMAD SHAFEEQ (Managing Director and Owner), MOHAMMAD SHAFEEQ (Managing Director and Owner)"
+  },
+  {
+   "id": "m023",
+   "src": "/media/m023.webp",
+   "w": 870,
+   "h": 359,
+   "alt": "Interior by Golden Star Interio, photo 2"
+  },
+  {
+   "id": "m024",
+   "src": "/media/m024.webp",
+   "w": 870,
+   "h": 359,
+   "alt": "Interior by Golden Star Interio, photo 3"
+  },
+  {
+   "id": "m025",
+   "src": "/media/m025.webp",
+   "w": 870,
+   "h": 359,
+   "alt": "Interior by Golden Star Interio, photo 4"
+  },
+  {
+   "id": "m026",
+   "src": "/media/m026.webp",
+   "w": 870,
+   "h": 359,
+   "alt": "Interior by Golden Star Interio, photo 5"
+  },
+  {
+   "id": "m027",
+   "src": "/media/m027.webp",
+   "w": 870,
+   "h": 359,
+   "alt": "Interior by Golden Star Interio, photo 6"
+  },
+  {
+   "id": "m028",
+   "src": "/media/m028.webp",
+   "w": 870,
+   "h": 359,
+   "alt": "Interior by Golden Star Interio, photo 7"
+  },
+  {
+   "id": "m029",
+   "src": "/media/m029.webp",
+   "w": 870,
+   "h": 359,
+   "alt": "Interior by Golden Star Interio, photo 8"
+  },
+  {
+   "id": "m030",
+   "src": "/media/m030.webp",
+   "w": 870,
+   "h": 359,
+   "alt": "Interior by Golden Star Interio, photo 9"
+  },
+  {
+   "id": "m031",
+   "src": "/media/m031.webp",
+   "w": 870,
+   "h": 359,
+   "alt": "Interior by Golden Star Interio, photo 10"
+  },
+  {
+   "id": "m032",
+   "src": "/media/m032.webp",
+   "w": 870,
+   "h": 359,
+   "alt": "Interior by Golden Star Interio, photo 11"
+  },
+  {
+   "id": "m034",
+   "src": "/media/m034.webp",
+   "w": 870,
+   "h": 359,
+   "alt": "Interior by Golden Star Interio, photo 12"
+  },
+  {
+   "id": "m035",
+   "src": "/media/m035.webp",
+   "w": 870,
+   "h": 359,
+   "alt": "Interior by Golden Star Interio, photo 13"
+  },
+  {
+   "id": "m042",
+   "src": "/media/m042.webp",
+   "w": 1000,
+   "h": 513,
+   "alt": "Process by Golden Star Interio, photo 1"
+  },
+  {
+   "id": "m043",
+   "src": "/media/m043.webp",
+   "w": 1920,
+   "h": 1219,
+   "alt": "Home Automation by Golden Star Interio"
+  },
+  {
+   "id": "m044",
+   "src": "/media/m044.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Golden Star Interio by Golden Star Interio, photo 1"
+  },
+  {
+   "id": "m045",
+   "src": "/media/m045.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Golden Star Interio by Golden Star Interio, photo 2"
+  },
+  {
+   "id": "m046",
+   "src": "/media/m046.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Golden Star Interio by Golden Star Interio, photo 3"
+  },
+  {
+   "id": "m047",
+   "src": "/media/m047.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Golden Star Interio by Golden Star Interio, photo 4"
+  },
+  {
+   "id": "m048",
+   "src": "/media/m048.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Golden Star Interio by Golden Star Interio, photo 5"
+  },
+  {
+   "id": "m049",
+   "src": "/media/m049.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Golden Star Interio by Golden Star Interio, photo 6"
+  },
+  {
+   "id": "m050",
+   "src": "/media/m050.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Golden Star Interio by Golden Star Interio, photo 7"
+  },
+  {
+   "id": "m052",
+   "src": "/media/m052.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Golden Star Interio by Golden Star Interio, photo 8"
+  },
+  {
+   "id": "m054",
+   "src": "/media/m054.webp",
+   "w": 1920,
+   "h": 960,
+   "alt": "Golden Star Interio by Golden Star Interio, photo 9"
+  },
+  {
+   "id": "m055",
+   "src": "/media/m055.webp",
+   "w": 500,
+   "h": 303,
+   "alt": "Golden Star Interio by Golden Star Interio, photo 10"
+  },
+  {
+   "id": "m061",
+   "src": "/media/m061.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Golden Star Interio by Golden Star Interio, photo 11"
+  },
+  {
+   "id": "m063",
+   "src": "/media/m063.webp",
+   "w": 1536,
+   "h": 1167,
+   "alt": "Golden Star Interio by Golden Star Interio, photo 12"
+  },
+  {
+   "id": "m064",
+   "src": "/media/m064.webp",
+   "w": 1521,
+   "h": 1167,
+   "alt": "Golden Star Interio by Golden Star Interio, photo 13"
+  },
+  {
+   "id": "m065",
+   "src": "/media/m065.webp",
+   "w": 1536,
+   "h": 1167,
+   "alt": "Golden Star Interio by Golden Star Interio, photo 14"
+  },
+  {
+   "id": "m066",
+   "src": "/media/m066.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Golden Star Interio by Golden Star Interio, photo 15"
+  },
+  {
+   "id": "m067",
+   "src": "/media/m067.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Golden Star Interio by Golden Star Interio, photo 16"
+  },
+  {
+   "id": "m068",
+   "src": "/media/m068.webp",
+   "w": 1890,
+   "h": 1080,
+   "alt": "Golden Star Interio by Golden Star Interio, photo 17"
+  },
+  {
+   "id": "m069",
+   "src": "/media/m069.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Golden Star Interio by Golden Star Interio, photo 18"
+  },
+  {
+   "id": "m070",
+   "src": "/media/m070.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Golden Star Interio by Golden Star Interio, photo 19"
+  },
+  {
+   "id": "m071",
+   "src": "/media/m071.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Golden Star Interio by Golden Star Interio, photo 20"
+  },
+  {
+   "id": "m072",
+   "src": "/media/m072.webp",
+   "w": 600,
+   "h": 400,
+   "alt": "Golden Star Interio by Golden Star Interio, photo 21"
+  },
+  {
+   "id": "m073",
+   "src": "/media/m073.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Golden Star Interio by Golden Star Interio, photo 22"
+  },
+  {
+   "id": "m074",
+   "src": "/media/m074.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Golden Star Interio by Golden Star Interio, photo 23"
+  },
+  {
+   "id": "m075",
+   "src": "/media/m075.webp",
+   "w": 1920,
+   "h": 1280,
+   "alt": "Golden Star Interio by Golden Star Interio, photo 24"
+  },
+  {
+   "id": "m076",
+   "src": "/media/m076.webp",
+   "w": 1536,
+   "h": 1167,
+   "alt": "Golden Star Interio by Golden Star Interio, photo 25"
+  },
+  {
+   "id": "m077",
+   "src": "/media/m077.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Golden Star Interio by Golden Star Interio, photo 26"
+  },
+  {
+   "id": "m078",
+   "src": "/media/m078.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Golden Star Interio by Golden Star Interio, photo 27"
+  },
+  {
+   "id": "m079",
+   "src": "/media/m079.webp",
+   "w": 1920,
+   "h": 2560,
+   "alt": "Golden Star Interio by Golden Star Interio, photo 28"
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "from": "/",
+   "label": "Home",
+   "kind": "home"
+  },
+  {
+   "path": "/about-us",
+   "from": "/about-us",
+   "label": "About Us",
+   "kind": "about"
+  },
+  {
+   "path": "/interiors-design-in-hyderabad",
+   "from": "/interiors-design-in-hyderabad",
+   "label": "Interior Design",
+   "kind": "services",
+   "more": "interiors-design-in-hyderabad-more"
+  },
+  {
+   "path": "/3d-design-in-hyderabad",
+   "from": "/3d-design-in-hyderabad",
+   "label": "3D design",
+   "kind": "page",
+   "ref": "3d-design-in-hyderabad"
+  },
+  {
+   "path": "/architecture-services-in-hyderabad",
+   "from": "/architecture-services-in-hyderabad",
+   "label": "Architecture",
+   "kind": "page",
+   "ref": "architecture-services-in-hyderabad"
+  },
+  {
+   "path": "/process",
+   "from": "/process",
+   "label": "Process",
+   "kind": "process",
+   "more": "process-more"
+  },
+  {
+   "path": "/home-automation",
+   "from": "/home-automation",
+   "label": "Home Automation",
+   "kind": "page",
+   "ref": "home-automation"
+  },
+  {
+   "path": "/completed-projects",
+   "from": "/completed-projects",
+   "label": "Completed Projects",
+   "kind": "gallery"
+  },
+  {
+   "path": "/contact-us",
+   "from": "/contact-us",
+   "label": "Contact",
+   "kind": "page",
+   "ref": "contact-us"
+  },
+  {
+   "path": "/get-a-quote",
+   "from": "/get-a-quote",
+   "label": "Get A Quote",
+   "kind": "contact"
+  }
+ ],
+ "menu": [
+  {
+   "label": "Home",
+   "path": "/",
+   "children": []
+  },
+  {
+   "label": "About Us",
+   "path": "/about-us",
+   "children": []
+  },
+  {
+   "label": "Our Services",
+   "path": null,
+   "children": [
+    {
+     "label": "Interior Design",
+     "path": "/interiors-design-in-hyderabad"
+    },
+    {
+     "label": "3D design",
+     "path": "/3d-design-in-hyderabad"
+    },
+    {
+     "label": "Architecture",
+     "path": "/architecture-services-in-hyderabad"
+    }
+   ]
+  },
+  {
+   "label": "Process",
+   "path": "/process",
+   "children": []
+  },
+  {
+   "label": "Home Automation",
+   "path": "/home-automation",
+   "children": []
+  },
+  {
+   "label": "Completed Projects",
+   "path": "/completed-projects",
+   "children": []
+  },
+  {
+   "label": "Contact",
+   "path": "/contact-us",
+   "children": []
+  },
+  {
+   "label": "Get A Quote",
+   "path": "/get-a-quote",
+   "children": []
+  }
+ ],
+ "extraPages": [
+  {
+   "id": "interiors-design-in-hyderabad-more",
+   "title": "Interior Design",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Fabrication",
+     "paragraphs": [
+      "Being a quality oriented organization; we are engaged in providing a quality assured range of Fabrication Work. These are engineered under the firm direction of expert quality controllers. Our offered range of MS Fabrication Work is highly acclaimed among our clients. Our products ranges are defect less and for that we test them on different quality parameters. Our entire products ranges are acknowledge for their unique attributes."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Glass Design",
+     "paragraphs": [
+      "In order to cater the different needs of our esteemed clients, we are involved in providing the best series of Designer Glass. The mentioned range is fabricated using quality certified factor inputs adhering by the industry set norms. We make sure our clients that the supplied range is quality verified on various quality measures to meet the global norms."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Conference Halls",
+     "paragraphs": [
+      "We are among the prominent manufacturers and suppliers of Conference Room in the industry. Owing to their optimal design, high load bearing capacity and outstanding finish, these chairs are highly appreciated by the customers. Optimum quality materials are procured from established vendors of the industry for manufacturing these chairs."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "3d-design-in-hyderabad",
+   "title": "3D design",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "3D Design",
+     "paragraphs": [
+      "3D Architectural designing is a process of making images that exactly reflects the planned atmosphere. Acute provides you some latest 3D trendy designs, which have great quality output and are also easy to execute. We also provide our services with on time delivery and competitive prices. Our services include 3D Architectural Elevation Services, 3D Architecture Planning Services, 3D Architectural Designing Services, Exterior and Interior Building Architectural Services, Constructions and Turnkey projects completed by the best professionals catering to all the requirement of our clients."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "architecture-services-in-hyderabad",
+   "title": "Architecture",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Floor Plans",
+     "paragraphs": [
+      "Architecture and building engineering, a floor plan is a drawing to scale, showing a view from above, of the relationships between rooms, spaces, traffic patterns, and other physical features at one level of a structure. Dimensions are usually drawn between the walls to specify room sizes and wall lengths. Floor plans may also include details of fixtures like sinks, water heaters, furnaces, etc.",
+      "Floor plans may include notes for construction to specify finishes, construction methods, or symbols for electrical items. 2 m), as opposed to an elevation which is a measured plane projected from the side of a building, along its height, or a section or cross section where a building is cut along an axis to reveal the interior structure. 3D floor plans 3D floor plan can be defined as a virtual model of a building floor plan.",
+      "It is often used to better convey architectural plans to individuals not familiar with floor plans. Despite the purpose of floor plans originally being to depict 3D layouts in a 2D manner, technological expansion has made rendering 3D models much more cost effective. 3D plans show a better depth of image and are often complimented by 3D furniture in the room. This allows a greater appreciation of scale than with traditional 2D floor plans."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Elevations",
+     "paragraphs": [
+      "ELEVATION PLAN An elevation drawing is an orthographic projection drawing that shows one side of the house. The purpose of an elevation drawing is to show the finished appearance of a given side of the house and furnish vertical height dimensions. Four elevations are customarily drawn, one for each side of the house. elevation drawing is a first angle projection that shows all parts of the building as seen from a particular direction with the perspective flattened."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "GHMC/HMDA Building Permission",
+     "paragraphs": [
+      "Golden Star Interio is a full service architecture and interior design firm, specializing in commercial and residential design. we provide complete range of architectural services required to take a project from programming through construction. We also offer urban planning and furniture services. And though our focus is the built environment, we’re committed to total design solutions – balancing buildings, branding, and experiences.",
+      "Here at Golden Star Interio, we specialize in creating unique interiors, TRADITIONAL or CONTEMPORARY or an ECLECTIC MIX. Great emphasis is placed on understanding our clients' needs before arriving at design solutions aimed at surpassing expectations. As a result we have an enviable list of clients who return to us time and again for all their interior design requirements.",
+      "Golden Star Interio is a full service architecture and interior design firm, specializing in commercial and residential design. we provide complete range of architectural services required to take a project from programming through construction. We also offer urban planning and furniture services. And though our focus is the built environment, we’re committed to total design solutions – balancing buildings, branding, and experiences."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "process-more",
+   "title": "Process",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [
+      "Meet the interior designer Once you have shortlisted an interior designer, try and understand his/her aesthetic sense and work methodology. Remember you are on the lookout for a designer who is receptive to your ideas and design needs and will work within your comfort zone. Establishing clear communication will go a long way in strengthening mutual trust before actual work on the project begins. Set a clear budget Nothing is in place if the budget has not been decided.",
+      "Defining budget and timelines are paramount as most misunderstandings arise from lack of clarity on one or both these counts. It’s imperative that your interior designer and you thrash out the financial minutiae and project timelines right at the beginning to avoid any confusion at a later stage. While some designers ask for a fixed fee for all services, others charge an hourly rate. Some designers may ask for what is known as ‘cost-plus’.",
+      "This fee is charged to buy furnishings and décor items, and the designer also adds a mark-up to this. In some cases, designers use a combination of fee structures, such as charging a fixed fee to develop the initial plan and a cost-plus to execute it. Insist on designs and inventory As a client, you have the right and responsibility to ask for a visual representation of the project that may be in the form of designs and blue print.",
+      "Ensure that the design of the house is in accordance with local and municipal laws. It is vital to understand the structure of the house to avoid any mistakes that might land you in a spot of bother later. Why to do it yourself? ” Here’s some food for thought. When to do it yourself? You’re on a budget: Dealing with budget constraints does not mean you have to compromise on the final look and feel of your space.",
+      "Instead of seeking professional help, the idea is to allocate maximum funds towards high-quality purchases for your home. A word of caution though: Make sure you have a clear vision for the interior style you want to incorporate in your home before you begin. You’re passionate, creative, and have an eye for design: If you find yourself immersed in interior design blogs and magazines – pinning ideas for inspiration, then this might just be the perfect opportunity for your creativity to express itself.",
+      "You’re looking to make modest design changes or quick refreshes for singular spaces, for example, a kitchen revamp or a bedroom makeover: Small scale projects present the perfect opportunity for the DIY’er in you. You want to be flexible with timelines: Projects developed by professionals are executed on specific timelines and estimates. This means you need to have the cash reserves to ensure that the project flow isn’t disturbed.",
+      "On the other hand, when you do it yourself you have the flexibility to pace things, based on your cash flow and the expenses for the month."
+     ],
+     "list": [],
+     "images": [
+      "m042"
+     ]
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "home-automation",
+   "title": "Home Automation",
+   "intro": [
+    "Golden Star Interio is a home automation company in Hyderabad having strength in the design and development of IoT smart home, intelligent automation, shading solutions, and energy management systems. Golden Star Interio envision to converge, technology with day to day living and make life more Comfortable, Convenient keeping Safety and Security in mind. We are passionate about adding value to living and transform the way people live.",
+    "We at Golden Star Interio, build the solution that leverages technology in providing smart home solutions that is cost-effective, reduce carbon footprint, and conserve energy. Thereby making mother earth a more livable place. Examples for Smart Home scenario: Schedule your lights, fan, curtains, blinds, skylight, and any other gadgets. Pre-schedule the time in your app so that curtains, blinds do its job automatically.",
+    "For example, you can program the curtains to close at 10 pm, and open at 6 am. Just ask Alexa to “turn on all lights”, “turn off all lights ” or “Alexa, dim living room lights to 50 percent”. Or you can also control specific rooms lights, by saying “Alexa, change the living room light colour to pink”, “Alexa, turn on the fan to speed 2”, “Alexa, turn on/off lights in Kitchen” or “Alexa, turn on the fan in the living room”.",
+    "Additionally, this can be done through your smartphone with the live/real picture status update. Command Alexa to close or open curtains, blinds. For example “Alexa, open curtain in the living room”, “Alexa, close curtain in kids room”. Program your Insect Screens to close automatically at 5 pm & open at 6 am. Therefore prevents mosquitoes from entering the house in the evening times.",
+    "Advantages of Home Automation : Ease of operations & Convenience : You can operate using multiple choices and also voice commands. You can manage all your devices from wherever you are. It provides you with a convenient daily life. Alexa Integration : Command Alexa to operate all your lighting, curtain/blinds, TV, and other electronic devices. The convenience factor is huge here. Safety and Security : You can monitor your home from any part of the world.",
+    "With cloud and sensor network, the system gives you intrusion alert on your smartphone when someone enters your house in your absence. Saves Energy and Time : The sensor is integrated with the system and hence can check your lighting and other electronic devices are turned off when you are not at home. This saves both energy and time. Comfortability : You can view or operate the devices from the comfort of your smartphone from any part of the world.",
+    "Home Automation will have control over all your lighting, curtain/blinds, TV, heating, and other electronic items and check whether it is turned on or off. Therefore enhances peace of mind."
+   ],
+   "sections": [],
+   "faq": [],
+   "image": "m043"
+  },
+  {
+   "id": "contact-us",
+   "title": "Contact",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Office Address",
+     "paragraphs": [],
+     "list": [
+      "1-11-136, New Bowenpally, Hyderabad., Bowenpally, Telangana 500011"
+     ],
+     "images": []
+    },
+    {
+     "heading": "Email",
+     "paragraphs": [],
+     "list": [
+      "info@goldenstarinterio.in",
+      "mdshafeeq15@gmail.com"
+     ],
+     "images": []
+    },
+    {
+     "heading": "Phone",
+     "paragraphs": [],
+     "list": [
+      "+91 8142424544",
+      "+91 9849151573"
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  }
+ ]
+}

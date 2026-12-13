@@ -1,0 +1,223 @@
+{
+ "palette": {
+  "bg": "#0c101a",
+  "surface": "#111827",
+  "raised": "#182035",
+  "ink": "#e9ebf2",
+  "muted": "#a1a6af",
+  "accent": "#b00000",
+  "accentInk": "#ffffff",
+  "accentText": "#ff4040",
+  "paper": "#f8f0f0",
+  "paperInk": "#101623",
+  "paperMuted": "#60646d",
+  "paperAccent": "#b00000"
+ },
+ "fonts": {
+  "display": "Poppins",
+  "body": "Roboto",
+  "css": "https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Roboto:wght@400;600&display=swap",
+  "weight": 600
+ },
+ "motion": "drift",
+ "radius": "sharp",
+ "home": "practice",
+ "pageImages": {
+  "about": "m044",
+  "products": "m045",
+  "services": "m046",
+  "process": "m048",
+  "careers": "m049",
+  "gallery": "m050",
+  "clients": "m074",
+  "team": "m078",
+  "news": "m043",
+  "blog": "m047",
+  "contact": "m054"
+ },
+ "fontPair": "own-poppins-roboto",
+ "ground": "navy",
+ "brandAccent": "#b00000",
+ "mode": "light",
+ "rhythm": "ground-first",
+ "shape": "arch",
+ "cards": "glass",
+ "buttons": "pill",
+ "heads": "italic",
+ "eyebrow": "none",
+ "texture": "grain",
+ "recipe": {
+  "hero": "frame",
+  "about": "layers",
+  "services": "stack",
+  "highlights": "cards",
+  "projects": "mosaic",
+  "stats": "ticker",
+  "process": "cards",
+  "reviews": "grid",
+  "logos": "cards",
+  "cta": "photo",
+  "pageHero": "framed",
+  "footer": "panel"
+ },
+ "params": {
+  "hero": {
+   "flip": "no",
+   "orn": "none",
+   "align": "center",
+   "plane": "flat"
+  },
+  "about": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "layered"
+  },
+  "services": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "layered"
+  },
+  "highlights": {
+   "orn": "none",
+   "align": "start",
+   "plane": "layered"
+  },
+  "projects": {
+   "orn": "none",
+   "align": "center",
+   "plane": "layered"
+  },
+  "stats": {
+   "flip": "no",
+   "orn": "none"
+  },
+  "process": {
+   "orn": "none",
+   "align": "start",
+   "plane": "layered"
+  },
+  "reviews": {
+   "orn": "none",
+   "align": "start",
+   "plane": "layered"
+  },
+  "logos": {
+   "orn": "none",
+   "align": "start",
+   "plane": "layered"
+  },
+  "cta": {
+   "ratio": "tall",
+   "align": "start"
+  },
+  "pageHero": {
+   "flip": "no",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "footer": {
+   "orn": "none",
+   "align": "start",
+   "plane": "layered"
+  },
+  "motion": {
+   "reveal": "rise",
+   "pace": "even"
+  }
+ },
+ "layout": {
+  "hero": {
+   "variant": "frame",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   }
+  },
+  "about": {
+   "variant": "layers",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   }
+  },
+  "services": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   }
+  },
+  "highlights": null,
+  "projects": {
+   "variant": "mosaic",
+   "params": {
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   }
+  },
+  "stats": {
+   "variant": "ticker",
+   "params": {
+    "flip": "no",
+    "orn": "none"
+   }
+  },
+  "process": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   }
+  },
+  "reviews": {
+   "variant": "grid",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   }
+  },
+  "logos": null,
+  "cta": {
+   "variant": "photo",
+   "params": {
+    "ratio": "tall",
+    "align": "start"
+   }
+  },
+  "pageHero": {
+   "variant": "framed",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "footer": {
+   "variant": "panel",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   }
+  },
+  "motion": {
+   "variant": "drift",
+   "params": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  }
+ },
+ "note": " (chosen by openai/gpt-oss-120b; brand colours #f00808, #604830, #d86018, #ffeb00, #233049, #ff5c00)"
+}

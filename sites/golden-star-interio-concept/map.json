@@ -1,0 +1,521 @@
+{
+ "decorative": [
+  "m001",
+  "m002",
+  "m003",
+  "m004",
+  "m005",
+  "m006",
+  "m007",
+  "m008",
+  "m009",
+  "m010",
+  "m011",
+  "m012",
+  "m013",
+  "m014",
+  "m015",
+  "m016",
+  "m017",
+  "m018",
+  "m019",
+  "m021",
+  "m031",
+  "m032",
+  "m033",
+  "m034",
+  "m035",
+  "m036",
+  "m037",
+  "m038",
+  "m039",
+  "m040",
+  "m041",
+  "m051",
+  "m053",
+  "m056",
+  "m057",
+  "m058",
+  "m059",
+  "m060",
+  "m062",
+  "m080"
+ ],
+ "business": {
+  "phones": [
+   "8142424544",
+   "9849151573"
+  ],
+  "emails": [
+   "info@goldenstarinterio.in",
+   "mdshafeeq15@gmail.com"
+  ],
+  "address": [
+   "/contact-us",
+   1,
+   0
+  ]
+ },
+ "description": [
+  "/architecture-services-in-hyderabad",
+  8
+ ],
+ "hero": {
+  "heading": [
+   "/",
+   10
+  ],
+  "sub": [
+   "/architecture-services-in-hyderabad",
+   8
+  ],
+  "image": "m052",
+  "ctas": [
+   "Book Appointment",
+   "Get Suggestions"
+  ]
+ },
+ "stats": {
+  "items": [
+   [
+    "35000 SFT",
+    [
+     "/",
+     50
+    ]
+   ],
+   [
+    "30+",
+    [
+     "/",
+     52
+    ]
+   ],
+   [
+    "5+",
+    [
+     "/",
+     54
+    ]
+   ],
+   [
+    "248+",
+    [
+     "/",
+     56
+    ]
+   ]
+  ]
+ },
+ "intro": {
+  "eyebrow": "About Us",
+  "heading": [
+   "/about-us",
+   1
+  ],
+  "paragraphs": [
+   [
+    "/",
+    11
+   ]
+  ],
+  "image": "m047",
+  "link": "Read More"
+ },
+ "services": {
+  "heading": [
+   "/",
+   21
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     23
+    ],
+    "text": [
+     "/interiors-design-in-hyderabad",
+     2
+    ],
+    "image": "m023"
+   },
+   {
+    "title": [
+     "/",
+     26
+    ],
+    "text": [
+     "/interiors-design-in-hyderabad",
+     5
+    ],
+    "image": "m024"
+   },
+   {
+    "title": [
+     "/",
+     28
+    ],
+    "text": [
+     "/interiors-design-in-hyderabad",
+     8
+    ],
+    "image": "m025"
+   },
+   {
+    "title": [
+     "/",
+     30
+    ],
+    "text": [
+     "/interiors-design-in-hyderabad",
+     11
+    ],
+    "image": "m026"
+   },
+   {
+    "title": [
+     "/",
+     32
+    ],
+    "text": [
+     "/interiors-design-in-hyderabad",
+     14
+    ],
+    "image": "m027"
+   },
+   {
+    "title": [
+     "/",
+     34
+    ],
+    "text": [
+     "/interiors-design-in-hyderabad",
+     17
+    ],
+    "image": "m028"
+   },
+   {
+    "title": [
+     "/interiors-design-in-hyderabad",
+     19
+    ],
+    "text": [
+     "/interiors-design-in-hyderabad",
+     20
+    ],
+    "image": "m029"
+   },
+   {
+    "title": [
+     "/",
+     38
+    ],
+    "text": [
+     "/interiors-design-in-hyderabad",
+     23
+    ],
+    "image": "m030"
+   },
+   {
+    "title": [
+     "/",
+     44
+    ],
+    "text": [
+     "/interiors-design-in-hyderabad",
+     26
+    ],
+    "image": "m031"
+   },
+   {
+    "title": [
+     "/",
+     42
+    ],
+    "text": [
+     "/interiors-design-in-hyderabad",
+     29
+    ],
+    "image": "m032"
+   },
+   {
+    "title": [
+     "/interiors-design-in-hyderabad",
+     33
+    ],
+    "text": [
+     "/interiors-design-in-hyderabad",
+     34
+    ],
+    "image": "m034"
+   },
+   {
+    "title": [
+     "/interiors-design-in-hyderabad",
+     36
+    ],
+    "text": [
+     "/interiors-design-in-hyderabad",
+     37
+    ],
+    "image": "m035"
+   }
+  ]
+ },
+ "process": {
+  "heading": [
+   "/",
+   12
+  ],
+  "steps": [
+   [
+    [
+     "/",
+     13
+    ],
+    [
+     "/",
+     14
+    ]
+   ],
+   [
+    [
+     "/",
+     15
+    ],
+    [
+     "/",
+     16
+    ]
+   ],
+   [
+    [
+     "/",
+     17
+    ],
+    [
+     "/",
+     18
+    ]
+   ],
+   [
+    [
+     "/",
+     19
+    ],
+    [
+     "/",
+     20
+    ]
+   ]
+  ]
+ },
+ "featured": {
+  "heading": [
+   "/completed-projects",
+   1
+  ],
+  "images": [
+   "m044",
+   "m045",
+   "m046",
+   "m048",
+   "m049",
+   "m050",
+   "m074",
+   "m078"
+  ]
+ },
+ "testimonials": {
+  "heading": [
+   "/",
+   57
+  ],
+  "items": [
+   [
+    [
+     "/",
+     59
+    ],
+    [
+     "/",
+     58
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     61
+    ],
+    [
+     "/",
+     60
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     63
+    ],
+    [
+     "/",
+     62
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     65
+    ],
+    [
+     "/",
+     64
+    ],
+    null
+   ]
+  ]
+ },
+ "aboutPage": {
+  "heading": [
+   "/about-us",
+   1
+  ],
+  "intro": [
+   [
+    "/about-us",
+    2
+   ],
+   [
+    "/about-us",
+    3
+   ]
+  ],
+  "sections": [
+   {
+    "heading": [
+     "/about-us",
+     5
+    ],
+    "paragraphs": [
+     [
+      "/about-us",
+      6
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about-us",
+     8
+    ],
+    "paragraphs": [
+     [
+      "/about-us",
+      9
+     ]
+    ]
+   }
+  ],
+  "images": [
+   "m047",
+   "m052"
+  ]
+ },
+ "team": {
+  "heading": [
+   "/about-us",
+   10
+  ],
+  "members": [
+   {
+    "name": [
+     "/about-us",
+     12
+    ],
+    "role": [
+     "/about-us",
+     12
+    ],
+    "paragraphs": [
+     [
+      "/about-us",
+      6
+     ]
+    ],
+    "image": "m022"
+   }
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": [
+     "/completed-projects",
+     1
+    ],
+    "images": [
+     [
+      "/completed-projects",
+      0
+     ],
+     [
+      "/completed-projects",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ "contact": {
+  "heading": [
+   "/get-a-quote",
+   1
+  ],
+  "intro": [
+   "/get-a-quote",
+   2
+  ]
+ },
+ "labels": {
+  "about": "About Us",
+  "services": "What We Do",
+  "process": "How It Works",
+  "gallery": "Completed Projects",
+  "contact": "Contact Us"
+ },
+ "footer": {
+  "about": [
+   "/about-us",
+   3
+  ],
+  "services": [
+   [
+    "/",
+    23
+   ],
+   [
+    "/",
+    26
+   ],
+   [
+    "/",
+    28
+   ],
+   [
+    "/",
+    30
+   ],
+   [
+    "/",
+    32
+   ],
+   [
+    "/",
+    34
+   ]
+  ]
+ }
+}

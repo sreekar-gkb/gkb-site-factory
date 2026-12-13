@@ -225,6 +225,18 @@
   "lastOutcome": "verification failed"
  },
  "069-teki-s-interior-and-contra": {
+  "failed": 2,
+  "passed": 0,
+  "last": "2026-12-13",
+  "lastOutcome": "verification failed"
+ },
+ "097-eleganzee-interiors": {
+  "passed": 0,
+  "failed": 2,
+  "unreachable": "net::ERR_CERT_AUTHORITY_INVALID at http://eleganzeeinteriors.com/",
+  "at": "2026-12-13T14:33:54.467Z"
+ },
+ "128-golden-star-interio": {
   "failed": 1,
   "passed": 0,
   "last": "2026-12-13",

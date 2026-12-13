@@ -1,0 +1,121 @@
+{
+ "photos": {
+  "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
+  "hero": "m052",
+  "intro": "m047",
+  "featured": [
+   "m044",
+   "m045",
+   "m046",
+   "m048",
+   "m049",
+   "m050",
+   "m074",
+   "m078"
+  ],
+  "logos": [
+   "m014",
+   "m015",
+   "m016",
+   "m017",
+   "m020",
+   "m042",
+   "m055"
+  ],
+  "people": [
+   "m022",
+   "m023"
+  ],
+  "decorative": [
+   "m001",
+   "m002",
+   "m003",
+   "m004",
+   "m005",
+   "m006",
+   "m007",
+   "m008",
+   "m009",
+   "m010",
+   "m011",
+   "m012",
+   "m013",
+   "m018",
+   "m019",
+   "m021",
+   "m031",
+   "m032",
+   "m033",
+   "m034",
+   "m035",
+   "m036",
+   "m037",
+   "m038",
+   "m039",
+   "m040",
+   "m041",
+   "m051",
+   "m053",
+   "m056",
+   "m057",
+   "m058",
+   "m059",
+   "m060",
+   "m062",
+   "m080"
+  ],
+  "notes": "Most photos are high-quality, but some have low resolution or are not relevant to interior design projects."
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "model": "gemini-3.8-flash",
+   "problems": [],
+   "unused": 5,
+   "bigUnused": 1,
+   "dropped": []
+  },
+  {
+   "round": 2,
+   "model": "gemini-3.8-flash",
+   "problems": [],
+   "unused": 4,
+   "bigUnused": 0,
+   "dropped": []
+  }
+ ],
+ "result": {
+  "dropped": [],
+  "photos": "43/80",
+  "sections": [
+   "hero",
+   "intro",
+   "services",
+   "featured",
+   "stats",
+   "testimonials",
+   "aboutPage",
+   "process",
+   "team",
+   "gallery",
+   "contact"
+  ],
+  "unused": 4,
+  "pages": [
+   "/ (home)",
+   "/about-us (about)",
+   "/interiors-design-in-hyderabad (services + more)",
+   "/3d-design-in-hyderabad (page)",
+   "/architecture-services-in-hyderabad (page)",
+   "/process (process + more)",
+   "/home-automation (page)",
+   "/completed-projects (gallery)",
+   "/contact-us (page)",
+   "/get-a-quote (contact)"
+  ],
+  "pageNotes": [
+   "team: their site has no page for it, so it is shown on the home page",
+   "menu: / (\"Home\") repeats a menu entry: left out of the menu"
+  ]
+ }
+}
