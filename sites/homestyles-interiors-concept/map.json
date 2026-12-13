@@ -1,0 +1,333 @@
+{
+ "decorative": [
+  "m037",
+  "m038",
+  "m039"
+ ],
+ "business": {
+  "phones": [
+   "+91-7702157730",
+   "+917702157732"
+  ],
+  "emails": [
+   "info@homestyles.in"
+  ],
+  "address": [
+   "/",
+   61
+  ]
+ },
+ "description": [
+  "/about",
+  1
+ ],
+ "hero": {
+  "heading": [
+   "/",
+   2
+  ],
+  "sub": [
+   "/",
+   25
+  ],
+  "image": "m043",
+  "ctas": [
+   "Book 3D Design Session",
+   "Get Free Quote"
+  ]
+ },
+ "intro": {
+  "eyebrow": "About Us",
+  "heading": [
+   "/about",
+   0
+  ],
+  "paragraphs": [
+   [
+    "/about",
+    1
+   ],
+   [
+    "/about",
+    18
+   ]
+  ],
+  "image": "m001",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": [
+   "/services",
+   0
+  ],
+  "items": [
+   {
+    "title": [
+     "/page-12",
+     28
+    ],
+    "text": [
+     "/page-12",
+     29
+    ],
+    "image": "m078"
+   },
+   {
+    "title": [
+     "/page-12",
+     32
+    ],
+    "text": [
+     "/page-12",
+     34
+    ],
+    "image": "m079"
+   },
+   {
+    "title": [
+     "/page-12",
+     36
+    ],
+    "text": [
+     "/page-12",
+     38
+    ],
+    "image": "m080"
+   },
+   {
+    "title": [
+     "/page-12",
+     40
+    ],
+    "text": [
+     "/page-12",
+     41
+    ],
+    "image": "m081"
+   },
+   {
+    "title": [
+     "/page-12",
+     43
+    ],
+    "text": [
+     "/page-12",
+     44
+    ],
+    "image": "m082"
+   },
+   {
+    "title": [
+     "/page-12",
+     46
+    ],
+    "text": [
+     "/page-12",
+     47
+    ],
+    "image": "m083"
+   }
+  ]
+ },
+ "process": {
+  "heading": [
+   "/about",
+   3
+  ],
+  "steps": [
+   [
+    [
+     "/about",
+     6
+    ],
+    [
+     "/about",
+     7
+    ]
+   ],
+   [
+    [
+     "/about",
+     9
+    ],
+    [
+     "/about",
+     10
+    ]
+   ],
+   [
+    [
+     "/about",
+     11
+    ],
+    [
+     "/about",
+     12
+    ]
+   ],
+   [
+    [
+     "/about",
+     14
+    ],
+    [
+     "/about",
+     15
+    ]
+   ]
+  ]
+ },
+ "aboutPage": {
+  "heading": [
+   "/about",
+   0
+  ],
+  "intro": [
+   [
+    "/about",
+    1
+   ],
+   [
+    "/about",
+    4
+   ]
+  ],
+  "sections": [
+   {
+    "heading": [
+     "/about",
+     17
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      18
+     ]
+    ]
+   }
+  ],
+  "images": [
+   "m044",
+   "m045",
+   "m046",
+   "m047"
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": [
+     "/kitchens",
+     0
+    ],
+    "images": [
+     [
+      "/kitchens",
+      2
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/bathrooms",
+     0
+    ],
+    "images": [
+     [
+      "/bathrooms",
+      1
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/interiors",
+     0
+    ],
+    "images": [
+     [
+      "/interiors",
+      1
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/exteriors",
+     0
+    ],
+    "images": [
+     [
+      "/exteriors",
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ "featured": {
+  "heading": [
+   "/",
+   4
+  ],
+  "images": [
+   "m077",
+   "m058",
+   "m010",
+   "m011",
+   "m012",
+   "m013",
+   "m014",
+   "m003"
+  ]
+ },
+ "contact": {
+  "heading": [
+   "/",
+   60
+  ],
+  "intro": [
+   "/",
+   61
+  ]
+ },
+ "labels": {
+  "about": "About",
+  "services": "Services",
+  "process": "Process",
+  "gallery": "Portfolio",
+  "contact": "Contact"
+ },
+ "footer": {
+  "about": [
+   "/about",
+   1
+  ],
+  "services": [
+   [
+    "/page-12",
+    28
+   ],
+   [
+    "/page-12",
+    32
+   ],
+   [
+    "/page-12",
+    36
+   ],
+   [
+    "/page-12",
+    40
+   ],
+   [
+    "/page-12",
+    43
+   ],
+   [
+    "/page-12",
+    46
+   ]
+  ]
+ }
+}

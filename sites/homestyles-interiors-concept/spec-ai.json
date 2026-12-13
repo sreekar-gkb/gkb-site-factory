@@ -1,0 +1,568 @@
+{
+ "brandTheme": {
+  "fonts": "Arimo (for their Arial) (theirs: {\"heading\":\"poppins-semibold, poppins, sans-serif\",\"body\":\"Arial, Helvetica, sans-serif\"})",
+  "mode": "dark",
+  "ground": "neutral",
+  "measured": {
+   "mode": "dark",
+   "light": 0.18,
+   "main": "#000000",
+   "dark": "#000000"
+  }
+ },
+ "brandColours": [
+  "#a89030",
+  "#c09030",
+  "#c09048",
+  "#b18a33",
+  "#fe6161",
+  "#eb595f"
+ ],
+ "round1": {
+  "choice": {
+   "accent": "#a89030",
+   "ground": "neutral",
+   "fontPair": "own-arimo",
+   "motion": "drift",
+   "radius": "soft",
+   "mode": "dark",
+   "rhythm": "ground-first",
+   "shape": "arch",
+   "cards": "solid",
+   "buttons": "soft",
+   "heads": "normal",
+   "eyebrow": "index",
+   "texture": "grain",
+   "recipe": {
+    "hero": "arch",
+    "about": "panel",
+    "services": "stack",
+    "highlights": "cards",
+    "projects": "mosaic",
+    "stats": "band",
+    "process": "zigzag",
+    "reviews": "spotlight",
+    "logos": "wall",
+    "cta": "card",
+    "pageHero": "framed",
+    "footer": "panel"
+   },
+   "params": {
+    "hero": {
+     "flip": "no",
+     "orn": "line",
+     "plane": "layered"
+    },
+    "about": {
+     "flip": "yes",
+     "ratio": "wide",
+     "orn": "line",
+     "plane": "layered"
+    },
+    "services": {
+     "flip": "no",
+     "ratio": "tall",
+     "orn": "none",
+     "plane": "layered"
+    },
+    "highlights": {
+     "flip": "no",
+     "ratio": "wide",
+     "orn": "none",
+     "plane": "layered"
+    },
+    "projects": {
+     "orn": "grid",
+     "align": "start",
+     "plane": "flat"
+    },
+    "stats": {
+     "align": "center"
+    },
+    "process": {
+     "flip": "no",
+     "orn": "line",
+     "plane": "flat"
+    },
+    "reviews": {
+     "orn": "none",
+     "align": "center"
+    },
+    "logos": {
+     "orn": "none"
+    },
+    "cta": {
+     "flip": "no",
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    },
+    "pageHero": {
+     "flip": "no",
+     "orn": "line",
+     "plane": "layered"
+    },
+    "footer": {
+     "orn": "none",
+     "align": "center",
+     "plane": "layered"
+    },
+    "motion": {
+     "reveal": "rise",
+     "pace": "even"
+    }
+   },
+   "why": "The design leverages the brand's gold accents and 'integrity' messaging through a warm, dark espresso palette with arched shapes and grain texture, creating a premium, residential feel that distinguishes it from competitors using lighter or cooler tones.",
+   "model": "qwen/qwen3.8-27b"
+  },
+  "problems": []
+ },
+ "layouts": {
+  "hero": {
+   "variant": "arch",
+   "params": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "layered"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "about": {
+   "variant": "panel",
+   "params": {
+    "flip": "yes",
+    "ratio": "wide",
+    "orn": "line",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "services": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "ratio": "tall",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "highlights": {
+   "variant": "cards",
+   "shown": false
+  },
+  "projects": {
+   "variant": "mosaic",
+   "params": {
+    "orn": "grid",
+    "align": "start",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "stats": {
+   "variant": "band",
+   "shown": false
+  },
+  "process": {
+   "variant": "zigzag",
+   "params": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "reviews": {
+   "variant": "spotlight",
+   "shown": false
+  },
+  "logos": {
+   "variant": "wall",
+   "shown": false
+  },
+  "cta": {
+   "variant": "card",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "pageHero": {
+   "variant": "framed",
+   "params": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "footer": {
+   "variant": "panel",
+   "params": {
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "motion": {
+   "variant": "drift",
+   "params": {
+    "reveal": "rise",
+    "pace": "even"
+   },
+   "why": "model"
+  }
+ },
+ "capacity": {
+  "hero": {
+   "variants": 9,
+   "unusedVariants": 0,
+   "layouts": 324,
+   "usedLayouts": 13,
+   "unusedLayouts": 311
+  },
+  "about": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 312,
+   "usedLayouts": 11,
+   "unusedLayouts": 301
+  },
+  "services": {
+   "variants": 8,
+   "unusedVariants": 0,
+   "layouts": 352,
+   "usedLayouts": 13,
+   "unusedLayouts": 339
+  },
+  "highlights": {
+   "variants": 7,
+   "unusedVariants": 2,
+   "layouts": 156,
+   "usedLayouts": 6,
+   "unusedLayouts": 150
+  },
+  "projects": {
+   "variants": 8,
+   "unusedVariants": 2,
+   "layouts": 352,
+   "usedLayouts": 7,
+   "unusedLayouts": 345
+  },
+  "stats": {
+   "variants": 6,
+   "unusedVariants": 2,
+   "layouts": 114,
+   "usedLayouts": 8,
+   "unusedLayouts": 106
+  },
+  "process": {
+   "variants": 6,
+   "unusedVariants": 2,
+   "layouts": 88,
+   "usedLayouts": 4,
+   "unusedLayouts": 84
+  },
+  "reviews": {
+   "variants": 6,
+   "unusedVariants": 2,
+   "layouts": 128,
+   "usedLayouts": 4,
+   "unusedLayouts": 124
+  },
+  "logos": {
+   "variants": 6,
+   "unusedVariants": 4,
+   "layouts": 64,
+   "usedLayouts": 2,
+   "unusedLayouts": 62
+  },
+  "cta": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 88,
+   "usedLayouts": 13,
+   "unusedLayouts": 75
+  },
+  "pageHero": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 154,
+   "usedLayouts": 12,
+   "unusedLayouts": 142
+  },
+  "footer": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 56,
+   "usedLayouts": 12,
+   "unusedLayouts": 44
+  },
+  "motion": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 48,
+   "usedLayouts": 13,
+   "unusedLayouts": 35
+  }
+ },
+ "spec": {
+  "palette": {
+   "bg": "#141312",
+   "surface": "#1e1c1a",
+   "raised": "#292624",
+   "ink": "#f2ede9",
+   "muted": "#afa8a1",
+   "accent": "#a89030",
+   "accentInk": "#141312",
+   "accentText": "#a89030",
+   "paper": "#f8f6f0",
+   "paperInk": "#1c1917",
+   "paperMuted": "#6a635e",
+   "paperAccent": "#746422"
+  },
+  "fonts": {
+   "display": "Arimo",
+   "body": "Arimo",
+   "css": "https://fonts.googleapis.com/css2?family=Arimo:wght@400;600&display=swap",
+   "weight": 600
+  },
+  "motion": "drift",
+  "radius": "soft",
+  "home": "practice",
+  "pageImages": {
+   "about": "m077",
+   "products": "m058",
+   "services": "m010",
+   "process": "m011",
+   "careers": "m012",
+   "gallery": "m013",
+   "clients": "m014",
+   "team": "m003",
+   "news": "m001",
+   "blog": "m077",
+   "contact": "m058"
+  },
+  "fontPair": "own-arimo",
+  "ground": "neutral",
+  "brandAccent": "#a89030",
+  "mode": "dark",
+  "rhythm": "ground-first",
+  "shape": "arch",
+  "cards": "solid",
+  "buttons": "soft",
+  "heads": "normal",
+  "eyebrow": "index",
+  "texture": "grain",
+  "recipe": {
+   "hero": "arch",
+   "about": "panel",
+   "services": "stack",
+   "highlights": "cards",
+   "projects": "mosaic",
+   "stats": "band",
+   "process": "zigzag",
+   "reviews": "spotlight",
+   "logos": "wall",
+   "cta": "card",
+   "pageHero": "framed",
+   "footer": "panel"
+  },
+  "params": {
+   "hero": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "layered"
+   },
+   "about": {
+    "flip": "yes",
+    "ratio": "wide",
+    "orn": "line",
+    "plane": "layered"
+   },
+   "services": {
+    "flip": "no",
+    "ratio": "tall",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "highlights": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "projects": {
+    "orn": "grid",
+    "align": "start",
+    "plane": "flat"
+   },
+   "stats": {
+    "align": "center"
+   },
+   "process": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "flat"
+   },
+   "reviews": {
+    "orn": "none",
+    "align": "center"
+   },
+   "logos": {
+    "orn": "none"
+   },
+   "cta": {
+    "flip": "no",
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "pageHero": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "layered"
+   },
+   "footer": {
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   },
+   "motion": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "arch",
+    "params": {
+     "flip": "no",
+     "orn": "line",
+     "plane": "layered"
+    }
+   },
+   "about": {
+    "variant": "panel",
+    "params": {
+     "flip": "yes",
+     "ratio": "wide",
+     "orn": "line",
+     "plane": "layered"
+    }
+   },
+   "services": {
+    "variant": "stack",
+    "params": {
+     "flip": "no",
+     "ratio": "tall",
+     "orn": "none",
+     "plane": "layered"
+    }
+   },
+   "highlights": null,
+   "projects": {
+    "variant": "mosaic",
+    "params": {
+     "orn": "grid",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "stats": null,
+   "process": {
+    "variant": "zigzag",
+    "params": {
+     "flip": "no",
+     "orn": "line",
+     "plane": "flat"
+    }
+   },
+   "reviews": null,
+   "logos": null,
+   "cta": {
+    "variant": "card",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    }
+   },
+   "pageHero": {
+    "variant": "framed",
+    "params": {
+     "flip": "no",
+     "orn": "line",
+     "plane": "layered"
+    }
+   },
+   "footer": {
+    "variant": "panel",
+    "params": {
+     "orn": "none",
+     "align": "center",
+     "plane": "layered"
+    }
+   },
+   "motion": {
+    "variant": "drift",
+    "params": {
+     "reveal": "rise",
+     "pace": "even"
+    }
+   }
+  },
+  "note": "The design leverages the brand's gold accents and 'integrity' messaging through a warm, dark espresso palette with arched shapes and grain texture, creating a premium, residential feel that distinguishes it from competitors using lighter or cooler tones. (chosen by qwen/qwen3.8-27b; brand colours #a89030, #c09030, #c09048, #b18a33, #fe6161, #eb595f)"
+ },
+ "contrast": [
+  {
+   "pair": "ink on bg",
+   "ratio": 15.96
+  },
+  {
+   "pair": "muted on bg",
+   "ratio": 7.9
+  },
+  {
+   "pair": "muted on surface",
+   "ratio": 7.23
+  },
+  {
+   "pair": "accentText on bg",
+   "ratio": 5.92
+  },
+  {
+   "pair": "accentText on surface",
+   "ratio": 5.42
+  },
+  {
+   "pair": "accentInk on accent",
+   "ratio": 5.92
+  },
+  {
+   "pair": "paperInk on paper",
+   "ratio": 16.18
+  },
+  {
+   "pair": "paperMuted on paper",
+   "ratio": 5.46
+  },
+  {
+   "pair": "paperAccent on paper",
+   "ratio": 5.41
+  },
+  {
+   "pair": "paperMuted on paperSurface",
+   "ratio": 4.77
+  },
+  {
+   "pair": "paperAccent on paperSurface",
+   "ratio": 4.73
+  }
+ ]
+}

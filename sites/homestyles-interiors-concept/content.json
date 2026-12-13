@@ -1,0 +1,1400 @@
+{
+ "business": {
+  "name": "HomeStyles Interiors",
+  "tagline": "Trust Homestyles for comfort-driven solutions that enhance your space with integrity and reliability",
+  "description": "Trust Homestyles for comfort-driven solutions that enhance your space with integrity and reliability",
+  "website": "https://www.homestyles.in/",
+  "phones": [
+   "+91 77021 57730",
+   "+91 77021 57732"
+  ],
+  "emails": [
+   "info@homestyles.in"
+  ],
+  "whatsapp": "917702157732",
+  "address": "Homestyles , My Scape Weave, Behind Continental Hospital, Financial District, Hyderabad, Telangana, India 500032 Phone: +91-7702157732",
+  "hours": "",
+  "socials": {},
+  "map": "",
+  "city": "Hyderabad",
+  "geo": {
+   "lat": 17.419967,
+   "lng": 78.328691
+  }
+ },
+ "logo": "/media/logo.webp",
+ "hero": {
+  "heading": "Elevate your lifestyle",
+  "sub": "For all your home or office needs, we offer comprehensive interior design, renovations, modular solutions,",
+  "image": "m043",
+  "ctas": [
+   "Book 3D Design Session",
+   "Get Free Quote"
+  ]
+ },
+ "intro": {
+  "eyebrow": "About Us",
+  "heading": "About HomeStyles",
+  "paragraphs": [
+   "Trust Homestyles for comfort-driven solutions that enhance your space with integrity and reliability",
+   "At HomeStyles, our commitment to excellence extends beyond mere aesthetics; it encompasses a steadfast dedication to quality in every aspect of our products and services. With our HomeStyles Quality Guarantee, we pledge to uphold the highest standards of craftsmanship, durability, and functionality in all our offerings. From meticulously selecting premium materials to employing skilled artisans and employing rigorous quality control measures, we ensure that each item bearing the HomeStyles name embodies superior quality and reliability.",
+   "Our guarantee not only safeguards your investment but also provides you with peace of mind, knowing that your home is adorned with furnishings and decor of exceptional quality and enduring beauty. At HomeStyles, we stand behind our products wholeheartedly, because we believe that every home deserves nothing less than the very best."
+  ],
+  "image": "m001",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": "Our Services",
+  "items": [
+   {
+    "title": "Bespoke Luxury Interiors",
+    "text": "Crafting opulent living experiences tailored to you"
+   },
+   {
+    "title": "Modular Interior",
+    "text": "Customizable kitchen wardrobe, cabinetry units"
+   },
+   {
+    "title": "Turnkey",
+    "text": "From floor to ceiling, we've got you covered."
+   },
+   {
+    "title": "Renovation Mastery",
+    "text": "Breathing new life into your cherished spaces"
+   },
+   {
+    "title": "Rent Ready Interiors",
+    "text": "Ensuring attractiveness for potential tenants"
+   },
+   {
+    "title": "Commercial Interior",
+    "text": "Crafting functional and inspiring work environments"
+   }
+  ]
+ },
+ "featured": {
+  "heading": "Style Your Home's Aesthetic with Inspiring Ideas",
+  "images": [
+   "m077",
+   "m058",
+   "m010",
+   "m011",
+   "m012",
+   "m013",
+   "m014",
+   "m003"
+  ]
+ },
+ "aboutPage": {
+  "heading": "About HomeStyles",
+  "intro": [
+   "Trust Homestyles for comfort-driven solutions that enhance your space with integrity and reliability",
+   "The process of creating a HomeStyles masterpiece is a carefully orchestrated journey, blending creativity with precision engineering. It begins with meticulous planning, where ideas are transformed into detailed designs. Skilled craftsmen then bring these designs to life, using the finest materials and traditional techniques passed down through generations. Alongside, cutting-edge technology plays its part, enhancing efficiency and precision at every stage.",
+   "Rigorous quality checks ensure that each piece meets our exacting standards before it graces your home. Finally, with a touch of artistry and attention to detail, every HomeStyles creation is ready to elevate your living space to new heights of elegance and sophistication."
+  ],
+  "sections": [
+   {
+    "heading": "Our Quality Guarantee",
+    "paragraphs": [
+     "At HomeStyles, our commitment to excellence extends beyond mere aesthetics; it encompasses a steadfast dedication to quality in every aspect of our products and services. With our HomeStyles Quality Guarantee, we pledge to uphold the highest standards of craftsmanship, durability, and functionality in all our offerings. From meticulously selecting premium materials to employing skilled artisans and employing rigorous quality control measures, we ensure that each item bearing the HomeStyles name embodies superior quality and reliability.",
+     "Our guarantee not only safeguards your investment but also provides you with peace of mind, knowing that your home is adorned with furnishings and decor of exceptional quality and enduring beauty. At HomeStyles, we stand behind our products wholeheartedly, because we believe that every home deserves nothing less than the very best."
+    ]
+   }
+  ],
+  "images": [
+   "m044",
+   "m045",
+   "m046",
+   "m047"
+  ]
+ },
+ "process": {
+  "heading": "Our Process",
+  "intro": "",
+  "steps": [
+   {
+    "title": "Preconstruction Design",
+    "text": "Pre-construction design, incorporating both 2D and 3D techniques, forms the blueprint for successful building projects. Through meticulous 2D drafting, architects outline floor plans and elevations, while 3D modeling adds depth and realism, aiding in visualization. This approach fosters effective communication, enables informed decision-making, and ensures alignment with the client's vision, setting the stage for a smooth transition to construction."
+   },
+   {
+    "title": "Design & Construction Estimate",
+    "text": "The Design & Construction Estimate serves as a vital blueprint for bringing architectural visions into reality. This comprehensive process involves meticulous planning, precise calculations, and expert analysis to determine the scope, timeline, and cost of a construction project."
+   },
+   {
+    "title": "On-Site Consultations",
+    "text": "Architects, engineers, interior designers, and construction managers conducts on-site consultations to gain insights into existing conditions, such as terrain, infrastructure, and environmental factors. They engage in collaborative discussions with clients to understand their vision, preferences, and practical requirements, enabling them to propose feasible solutions and strategies."
+   },
+   {
+    "title": "The Finishing Touches",
+    "text": "In the realm of interior design, the finishing touches are the brushstrokes that bring a space to life. Whether it's a carefully curated selection of accessories, the placement of accent pieces, or the subtle interplay of textures and colors, these final details add depth, personality, and warmth to a room. From plush throw pillows and luxurious rugs to statement lighting fixtures and captivating artwork, each element is thoughtfully chosen to enhance the overall ambiance and create a cohesive, inviting atmosphere."
+   }
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": "Modular Kitchen Designs",
+    "images": [
+     "m058",
+     "m049",
+     "m050",
+     "m051",
+     "m052",
+     "m053",
+     "m054",
+     "m055",
+     "m056",
+     "m057",
+     "m048"
+    ]
+   },
+   {
+    "title": "Bathrooms",
+    "images": [
+     "m059",
+     "m060",
+     "m061",
+     "m062",
+     "m063",
+     "m064"
+    ]
+   },
+   {
+    "title": "Interiors",
+    "images": [
+     "m065",
+     "m066",
+     "m067",
+     "m068",
+     "m069",
+     "m070"
+    ]
+   },
+   {
+    "title": "Exteriors",
+    "images": [
+     "m071",
+     "m072",
+     "m073",
+     "m074",
+     "m075",
+     "m076"
+    ]
+   }
+  ]
+ },
+ "contact": {
+  "heading": "Our Location",
+  "intro": "Homestyles , My Scape Weave, Behind Continental Hospital, Financial District, Hyderabad, Telangana, India 500032 Phone: +91-7702157732"
+ },
+ "labels": {
+  "about": "About",
+  "services": "Services",
+  "process": "Process",
+  "gallery": "Portfolio",
+  "contact": "Contact"
+ },
+ "footer": {
+  "about": "Trust Homestyles for comfort-driven solutions that enhance your space with integrity and reliability",
+  "services": [
+   "Bespoke Luxury Interiors",
+   "Modular Interior",
+   "Turnkey",
+   "Renovation Mastery",
+   "Rent Ready Interiors",
+   "Commercial Interior"
+  ]
+ },
+ "images": [
+  {
+   "id": "m001",
+   "src": "/media/m001.webp",
+   "w": 1628,
+   "h": 772,
+   "alt": "Interior by HomeStyles Interiors, photo 1"
+  },
+  {
+   "id": "m002",
+   "src": "/media/m002.webp",
+   "w": 466,
+   "h": 464,
+   "alt": "Style Your Home's Aesthetic with Inspiring Ideas by HomeStyles Interiors, photo 1"
+  },
+  {
+   "id": "m003",
+   "src": "/media/m003.webp",
+   "w": 880,
+   "h": 464,
+   "alt": "Style Your Home's Aesthetic with Inspiring Ideas by HomeStyles Interiors, photo 2"
+  },
+  {
+   "id": "m004",
+   "src": "/media/m004.webp",
+   "w": 434,
+   "h": 464,
+   "alt": "Style Your Home's Aesthetic with Inspiring Ideas by HomeStyles Interiors, photo 3"
+  },
+  {
+   "id": "m005",
+   "src": "/media/m005.webp",
+   "w": 844,
+   "h": 448,
+   "alt": "Style Your Home's Aesthetic with Inspiring Ideas by HomeStyles Interiors, photo 4"
+  },
+  {
+   "id": "m006",
+   "src": "/media/m006.webp",
+   "w": 444,
+   "h": 448,
+   "alt": "Get the Price to Elevate Your Entire Home Interior by HomeStyles Interiors, photo 1"
+  },
+  {
+   "id": "m007",
+   "src": "/media/m007.webp",
+   "w": 466,
+   "h": 464,
+   "alt": "Get the Price to Elevate Your Entire Home Interior by HomeStyles Interiors, photo 2"
+  },
+  {
+   "id": "m008",
+   "src": "/media/m008.webp",
+   "w": 466,
+   "h": 464,
+   "alt": "Get the Price to Elevate Your Entire Home Interior by HomeStyles Interiors, photo 3"
+  },
+  {
+   "id": "m009",
+   "src": "/media/m009.webp",
+   "w": 832,
+   "h": 426,
+   "alt": "Get the Price to Elevate Your Entire Home Interior by HomeStyles Interiors, photo 4"
+  },
+  {
+   "id": "m010",
+   "src": "/media/m010.webp",
+   "w": 1280,
+   "h": 720,
+   "alt": "The ultimate styles hub for fulfilling all your interior desires by HomeStyles Interiors, photo 1"
+  },
+  {
+   "id": "m011",
+   "src": "/media/m011.webp",
+   "w": 1280,
+   "h": 720,
+   "alt": "The ultimate styles hub for fulfilling all your interior desires by HomeStyles Interiors, photo 2"
+  },
+  {
+   "id": "m012",
+   "src": "/media/m012.webp",
+   "w": 1280,
+   "h": 720,
+   "alt": "The ultimate styles hub for fulfilling all your interior desires by HomeStyles Interiors, photo 3"
+  },
+  {
+   "id": "m013",
+   "src": "/media/m013.webp",
+   "w": 1280,
+   "h": 720,
+   "alt": "The ultimate styles hub for fulfilling all your interior desires by HomeStyles Interiors, photo 4"
+  },
+  {
+   "id": "m014",
+   "src": "/media/m014.webp",
+   "w": 1280,
+   "h": 720,
+   "alt": "The ultimate styles hub for fulfilling all your interior desires by HomeStyles Interiors, photo 5"
+  },
+  {
+   "id": "m015",
+   "src": "/media/m015.webp",
+   "w": 582,
+   "h": 450,
+   "alt": "Trendy Themes Redefine Your Space with Style by HomeStyles Interiors, photo 1"
+  },
+  {
+   "id": "m016",
+   "src": "/media/m016.webp",
+   "w": 502,
+   "h": 386,
+   "alt": "Trendy Themes Redefine Your Space with Style by HomeStyles Interiors, photo 2"
+  },
+  {
+   "id": "m017",
+   "src": "/media/m017.webp",
+   "w": 566,
+   "h": 438,
+   "alt": "Trendy Themes Redefine Your Space with Style by HomeStyles Interiors, photo 3"
+  },
+  {
+   "id": "m018",
+   "src": "/media/m018.webp",
+   "w": 580,
+   "h": 400,
+   "alt": "Trendy Themes Redefine Your Space with Style by HomeStyles Interiors, photo 4"
+  },
+  {
+   "id": "m019",
+   "src": "/media/m019.webp",
+   "w": 536,
+   "h": 414,
+   "alt": "Trendy Themes Redefine Your Space with Style by HomeStyles Interiors, photo 5"
+  },
+  {
+   "id": "m020",
+   "src": "/media/m020.webp",
+   "w": 552,
+   "h": 400,
+   "alt": "Trendy Themes Redefine Your Space with Style by HomeStyles Interiors, photo 6"
+  },
+  {
+   "id": "m021",
+   "src": "/media/m021.webp",
+   "w": 542,
+   "h": 420,
+   "alt": "Unlock Pricing to Elevate Your Entire Home Interior by HomeStyles Interiors, photo 1"
+  },
+  {
+   "id": "m022",
+   "src": "/media/m022.webp",
+   "w": 502,
+   "h": 386,
+   "alt": "Unlock Pricing to Elevate Your Entire Home Interior by HomeStyles Interiors, photo 2"
+  },
+  {
+   "id": "m023",
+   "src": "/media/m023.webp",
+   "w": 520,
+   "h": 402,
+   "alt": "To further explore themes, consult our designer for free by HomeStyles Interiors, photo 1"
+  },
+  {
+   "id": "m024",
+   "src": "/media/m024.webp",
+   "w": 552,
+   "h": 424,
+   "alt": "To further explore themes, consult our designer for free by HomeStyles Interiors, photo 2"
+  },
+  {
+   "id": "m025",
+   "src": "/media/m025.webp",
+   "w": 538,
+   "h": 416,
+   "alt": "To further explore themes, consult our designer for free by HomeStyles Interiors, photo 3"
+  },
+  {
+   "id": "m026",
+   "src": "/media/m026.webp",
+   "w": 502,
+   "h": 386,
+   "alt": "To further explore themes, consult our designer for free by HomeStyles Interiors, photo 4"
+  },
+  {
+   "id": "m027",
+   "src": "/media/m027.webp",
+   "w": 520,
+   "h": 402,
+   "alt": "To further explore themes, consult our designer for free by HomeStyles Interiors, photo 5"
+  },
+  {
+   "id": "m028",
+   "src": "/media/m028.webp",
+   "w": 606,
+   "h": 428,
+   "alt": "To further explore themes, consult our designer for free by HomeStyles Interiors, photo 6"
+  },
+  {
+   "id": "m029",
+   "src": "/media/m029.webp",
+   "w": 532,
+   "h": 412,
+   "alt": "We offer a comprehensive range of services by HomeStyles Interiors, photo 1"
+  },
+  {
+   "id": "m030",
+   "src": "/media/m030.webp",
+   "w": 552,
+   "h": 400,
+   "alt": "We offer a comprehensive range of services by HomeStyles Interiors, photo 2"
+  },
+  {
+   "id": "m031",
+   "src": "/media/m031.webp",
+   "w": 468,
+   "h": 476,
+   "alt": "Electrical by HomeStyles Interiors, photo 1"
+  },
+  {
+   "id": "m032",
+   "src": "/media/m032.webp",
+   "w": 468,
+   "h": 476,
+   "alt": "Electrical by HomeStyles Interiors, photo 2"
+  },
+  {
+   "id": "m033",
+   "src": "/media/m033.webp",
+   "w": 490,
+   "h": 464,
+   "alt": "Electrical by HomeStyles Interiors, photo 3"
+  },
+  {
+   "id": "m034",
+   "src": "/media/m034.webp",
+   "w": 468,
+   "h": 476,
+   "alt": "Electrical by HomeStyles Interiors, photo 4"
+  },
+  {
+   "id": "m035",
+   "src": "/media/m035.webp",
+   "w": 490,
+   "h": 464,
+   "alt": "Electrical by HomeStyles Interiors, photo 5"
+  },
+  {
+   "id": "m036",
+   "src": "/media/m036.webp",
+   "w": 468,
+   "h": 476,
+   "alt": "Electrical by HomeStyles Interiors, photo 6"
+  },
+  {
+   "id": "m040",
+   "src": "/media/m040.webp",
+   "w": 400,
+   "h": 300,
+   "alt": "Create your dream home. Tell us about your project today. by HomeStyles Interiors, photo 1"
+  },
+  {
+   "id": "m041",
+   "src": "/media/m041.webp",
+   "w": 400,
+   "h": 300,
+   "alt": "Create your dream home. Tell us about your project today. by HomeStyles Interiors, photo 2"
+  },
+  {
+   "id": "m042",
+   "src": "/media/m042.webp",
+   "w": 400,
+   "h": 300,
+   "alt": "Create your dream home. Tell us about your project today. by HomeStyles Interiors, photo 3"
+  },
+  {
+   "id": "m043",
+   "src": "/media/m043.webp",
+   "w": 1440,
+   "h": 900,
+   "alt": "Interior by HomeStyles Interiors, photo 40"
+  },
+  {
+   "id": "m044",
+   "src": "/media/m044.webp",
+   "w": 360,
+   "h": 465,
+   "alt": "Interior by HomeStyles Interiors, photo 41"
+  },
+  {
+   "id": "m045",
+   "src": "/media/m045.webp",
+   "w": 360,
+   "h": 465,
+   "alt": "Interior by HomeStyles Interiors, photo 42"
+  },
+  {
+   "id": "m046",
+   "src": "/media/m046.webp",
+   "w": 360,
+   "h": 493,
+   "alt": "Interior by HomeStyles Interiors, photo 43"
+  },
+  {
+   "id": "m047",
+   "src": "/media/m047.webp",
+   "w": 360,
+   "h": 493,
+   "alt": "Interior by HomeStyles Interiors, photo 44"
+  },
+  {
+   "id": "m048",
+   "src": "/media/m048.webp",
+   "w": 361,
+   "h": 217,
+   "alt": "Modular Kitchen Designs by HomeStyles Interiors, photo 1"
+  },
+  {
+   "id": "m049",
+   "src": "/media/m049.webp",
+   "w": 362,
+   "h": 217,
+   "alt": "Modular Kitchen Designs by HomeStyles Interiors, photo 2"
+  },
+  {
+   "id": "m050",
+   "src": "/media/m050.webp",
+   "w": 753,
+   "h": 452,
+   "alt": "Modular Kitchen Designs by HomeStyles Interiors, photo 3"
+  },
+  {
+   "id": "m051",
+   "src": "/media/m051.webp",
+   "w": 497,
+   "h": 332,
+   "alt": "Modular Kitchen Designs by HomeStyles Interiors, photo 4"
+  },
+  {
+   "id": "m052",
+   "src": "/media/m052.webp",
+   "w": 497,
+   "h": 337,
+   "alt": "Modular Kitchen Designs by HomeStyles Interiors, photo 5"
+  },
+  {
+   "id": "m053",
+   "src": "/media/m053.webp",
+   "w": 544,
+   "h": 272,
+   "alt": "Modular Kitchen Designs by HomeStyles Interiors, photo 6"
+  },
+  {
+   "id": "m054",
+   "src": "/media/m054.webp",
+   "w": 544,
+   "h": 371,
+   "alt": "Modular Kitchen Designs by HomeStyles Interiors, photo 7"
+  },
+  {
+   "id": "m055",
+   "src": "/media/m055.webp",
+   "w": 706,
+   "h": 416,
+   "alt": "Modular Kitchen Designs by HomeStyles Interiors, photo 8"
+  },
+  {
+   "id": "m056",
+   "src": "/media/m056.webp",
+   "w": 344,
+   "h": 227,
+   "alt": "Modular Kitchen Designs by HomeStyles Interiors, photo 9"
+  },
+  {
+   "id": "m057",
+   "src": "/media/m057.webp",
+   "w": 332,
+   "h": 227,
+   "alt": "Modular Kitchen Designs by HomeStyles Interiors, photo 10"
+  },
+  {
+   "id": "m058",
+   "src": "/media/m058.webp",
+   "w": 1280,
+   "h": 867,
+   "alt": "Modular Kitchen Designs by HomeStyles Interiors, photo 11"
+  },
+  {
+   "id": "m059",
+   "src": "/media/m059.webp",
+   "w": 412,
+   "h": 412,
+   "alt": "Bathrooms by HomeStyles Interiors, photo 1"
+  },
+  {
+   "id": "m060",
+   "src": "/media/m060.webp",
+   "w": 412,
+   "h": 412,
+   "alt": "Bathrooms by HomeStyles Interiors, photo 2"
+  },
+  {
+   "id": "m061",
+   "src": "/media/m061.webp",
+   "w": 412,
+   "h": 412,
+   "alt": "Bathrooms by HomeStyles Interiors, photo 3"
+  },
+  {
+   "id": "m062",
+   "src": "/media/m062.webp",
+   "w": 412,
+   "h": 412,
+   "alt": "Bathrooms by HomeStyles Interiors, photo 4"
+  },
+  {
+   "id": "m063",
+   "src": "/media/m063.webp",
+   "w": 412,
+   "h": 412,
+   "alt": "Bathrooms by HomeStyles Interiors, photo 5"
+  },
+  {
+   "id": "m064",
+   "src": "/media/m064.webp",
+   "w": 412,
+   "h": 412,
+   "alt": "Bathrooms by HomeStyles Interiors, photo 6"
+  },
+  {
+   "id": "m065",
+   "src": "/media/m065.webp",
+   "w": 412,
+   "h": 412,
+   "alt": "Interiors by HomeStyles Interiors, photo 1"
+  },
+  {
+   "id": "m066",
+   "src": "/media/m066.webp",
+   "w": 412,
+   "h": 412,
+   "alt": "Interiors by HomeStyles Interiors, photo 2"
+  },
+  {
+   "id": "m067",
+   "src": "/media/m067.webp",
+   "w": 412,
+   "h": 412,
+   "alt": "Interiors by HomeStyles Interiors, photo 3"
+  },
+  {
+   "id": "m068",
+   "src": "/media/m068.webp",
+   "w": 412,
+   "h": 412,
+   "alt": "Interiors by HomeStyles Interiors, photo 4"
+  },
+  {
+   "id": "m069",
+   "src": "/media/m069.webp",
+   "w": 412,
+   "h": 412,
+   "alt": "Interiors by HomeStyles Interiors, photo 5"
+  },
+  {
+   "id": "m070",
+   "src": "/media/m070.webp",
+   "w": 412,
+   "h": 412,
+   "alt": "Interiors by HomeStyles Interiors, photo 6"
+  },
+  {
+   "id": "m071",
+   "src": "/media/m071.webp",
+   "w": 638,
+   "h": 638,
+   "alt": "Exteriors by HomeStyles Interiors, photo 1"
+  },
+  {
+   "id": "m072",
+   "src": "/media/m072.webp",
+   "w": 309,
+   "h": 309,
+   "alt": "Exteriors by HomeStyles Interiors, photo 2"
+  },
+  {
+   "id": "m073",
+   "src": "/media/m073.webp",
+   "w": 309,
+   "h": 309,
+   "alt": "Exteriors by HomeStyles Interiors, photo 3"
+  },
+  {
+   "id": "m074",
+   "src": "/media/m074.webp",
+   "w": 638,
+   "h": 638,
+   "alt": "Exteriors by HomeStyles Interiors, photo 4"
+  },
+  {
+   "id": "m075",
+   "src": "/media/m075.webp",
+   "w": 638,
+   "h": 316,
+   "alt": "Exteriors by HomeStyles Interiors, photo 5"
+  },
+  {
+   "id": "m076",
+   "src": "/media/m076.webp",
+   "w": 638,
+   "h": 638,
+   "alt": "Exteriors by HomeStyles Interiors, photo 6"
+  },
+  {
+   "id": "m077",
+   "src": "/media/m077.webp",
+   "w": 1628,
+   "h": 772,
+   "alt": "Home by HomeStyles Interiors"
+  },
+  {
+   "id": "m078",
+   "src": "/media/m078.webp",
+   "w": 231,
+   "h": 514,
+   "alt": "The ultimate styles hub for fulfilling all your interior desires by HomeStyles Interiors, photo 6"
+  },
+  {
+   "id": "m079",
+   "src": "/media/m079.webp",
+   "w": 231,
+   "h": 514,
+   "alt": "The ultimate styles hub for fulfilling all your interior desires by HomeStyles Interiors, photo 7"
+  },
+  {
+   "id": "m080",
+   "src": "/media/m080.webp",
+   "w": 231,
+   "h": 512,
+   "alt": "The ultimate styles hub for fulfilling all your interior desires by HomeStyles Interiors, photo 8"
+  },
+  {
+   "id": "m081",
+   "src": "/media/m081.webp",
+   "w": 231,
+   "h": 512,
+   "alt": "The ultimate styles hub for fulfilling all your interior desires by HomeStyles Interiors, photo 9"
+  },
+  {
+   "id": "m082",
+   "src": "/media/m082.webp",
+   "w": 231,
+   "h": 512,
+   "alt": "The ultimate styles hub for fulfilling all your interior desires by HomeStyles Interiors, photo 10"
+  },
+  {
+   "id": "m083",
+   "src": "/media/m083.webp",
+   "w": 231,
+   "h": 512,
+   "alt": "The ultimate styles hub for fulfilling all your interior desires by HomeStyles Interiors, photo 11"
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "from": "/",
+   "label": "Home",
+   "kind": "home"
+  },
+  {
+   "path": "/services",
+   "from": "/services",
+   "label": "Services",
+   "kind": "services",
+   "more": "services-more"
+  },
+  {
+   "path": "/about",
+   "from": "/about",
+   "label": "About",
+   "kind": "about"
+  },
+  {
+   "path": "/kitchens",
+   "from": "/kitchens",
+   "label": "Kitchens",
+   "kind": "gallery",
+   "ref": "0",
+   "more": "kitchens-more"
+  },
+  {
+   "path": "/bathrooms",
+   "from": "/bathrooms",
+   "label": "Bathrooms",
+   "kind": "gallery",
+   "ref": "1"
+  },
+  {
+   "path": "/interiors",
+   "from": "/interiors",
+   "label": "Interiors",
+   "kind": "gallery",
+   "ref": "2"
+  },
+  {
+   "path": "/exteriors",
+   "from": "/exteriors",
+   "label": "Exteriors",
+   "kind": "gallery",
+   "ref": "3"
+  },
+  {
+   "path": "/members-area/info/profile",
+   "from": "/members-area/info/profile",
+   "label": "info03046985",
+   "kind": "page",
+   "ref": "members-area-info-profile"
+  },
+  {
+   "path": "/blog",
+   "from": "/blog",
+   "label": "All Posts",
+   "kind": "page",
+   "ref": "blog"
+  },
+  {
+   "path": "/policies",
+   "from": "/policies",
+   "label": "Policies",
+   "kind": "page",
+   "ref": "policies"
+  },
+  {
+   "path": "/cookies-policy",
+   "from": "/cookies-policy",
+   "label": "Cookies Policy",
+   "kind": "page",
+   "ref": "cookies-policy"
+  },
+  {
+   "path": "/privacy-policy",
+   "from": "/privacy-policy",
+   "label": "Privacy Policy",
+   "kind": "faq",
+   "ref": "privacy-policy"
+  },
+  {
+   "path": "/page-12",
+   "from": "/page-12",
+   "label": "Home",
+   "kind": "page",
+   "ref": "page-12"
+  }
+ ],
+ "menu": [
+  {
+   "label": "Home",
+   "path": "/",
+   "children": []
+  },
+  {
+   "label": "Services",
+   "path": "/services",
+   "children": []
+  },
+  {
+   "label": "Videos",
+   "path": "/page-12",
+   "children": []
+  },
+  {
+   "label": "Contact Us",
+   "path": "/page-12",
+   "children": []
+  },
+  {
+   "label": "About",
+   "path": "/about",
+   "children": []
+  },
+  {
+   "label": "Kitchens",
+   "path": "/kitchens",
+   "children": []
+  },
+  {
+   "label": "Bathrooms",
+   "path": "/bathrooms",
+   "children": []
+  },
+  {
+   "label": "Interiors",
+   "path": "/interiors",
+   "children": []
+  },
+  {
+   "label": "Exteriors",
+   "path": "/exteriors",
+   "children": []
+  },
+  {
+   "label": "More",
+   "path": null,
+   "children": [
+    {
+     "label": "info03046985",
+     "path": "/members-area/info/profile"
+    },
+    {
+     "label": "All Posts",
+     "path": "/blog"
+    },
+    {
+     "label": "Policies",
+     "path": "/policies"
+    },
+    {
+     "label": "Cookies Policy",
+     "path": "/cookies-policy"
+    },
+    {
+     "label": "Privacy Policy",
+     "path": "/privacy-policy"
+    }
+   ]
+  }
+ ],
+ "extraPages": [
+  {
+   "id": "services-more",
+   "title": "Services",
+   "intro": [
+    "Our services encompass a comprehensive range of offerings tailored to meet your needs across various aspects"
+   ],
+   "sections": [
+    {
+     "heading": "Create your dream home. Tell us about your project today.",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m040",
+      "m041",
+      "m042"
+     ]
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "kitchens-more",
+   "title": "Kitchens",
+   "intro": [
+    "We specialize in crafting modular kitchen designs that seamlessly blend functionality with impeccable style. Our diverse portfolio encompasses a spectrum of options, from sleek, minimalist interiors to intricately detailed layouts. Whether you envision an Island, Parallel, Straight, L-Shape, U-Shape, Open, Galley, or any other unique kitchen configuration, we are dedicated to tailoring an interior design that precisely suits your home.",
+    "Every one of our contemporary kitchen designs is fully customizable, ensuring alignment with your budget and available space. Embark on a journey through our collection of top-tier kitchen designs, and let us elevate your space to new heights."
+   ],
+   "sections": [],
+   "faq": []
+  },
+  {
+   "id": "members-area-info-profile",
+   "title": "info03046985",
+   "intro": [
+    "More actions"
+   ],
+   "sections": [
+    {
+     "heading": "Profile",
+     "paragraphs": [
+      "Join date: Apr 21, 2024"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "There’s nothing to show here yet",
+     "paragraphs": [
+      "When this member adds info about themselves, you’ll see it here."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "blog",
+   "title": "All Posts",
+   "intro": [
+    "Check back soon",
+    "Once posts are published, you’ll see them here."
+   ],
+   "sections": [],
+   "faq": []
+  },
+  {
+   "id": "policies",
+   "title": "Policies",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [
+      "The Terms of Use outlined herein, encompassing Customer Dos and Don’ts, HomeStyles Quality Promise, Cancellation Policy, Return, Exchange & Refund Policy, Payment Policy, and Privacy Policy (referred to collectively as the “Terms”), govern the utilization of this website www.homestyles.in (“Site”) and any affiliated software or mobile applications (collectively, the “Platform”), as well as the services provided by HOME STYLES through the Platform (collectively referred to as “Services”).",
+      "These Terms apply to all individuals accessing the Platform and/or Services (referred to collectively as “Users” and each as a “User,” “you,” “your,” or “yours”) and constitute a legally binding agreement between each User and HomeStyles. Prior to registering with HomeStyles or accessing any materials, information, purchasing products, or utilizing services on the Platform, it is imperative to carefully review these Terms. If you do not agree to any of the terms or the Privacy Policy, refrain from using this Platform and its associated services. Your acceptance of the Terms is indicated by clicking the “I Accept” button provided on the Platform. By registering on the Platform, you affirm that you possess the legal capacity to enter into contracts and conduct transactions on the Platform.",
+      "Certain areas or functionalities of the Platform and/or Services may be subject to distinct policies, standards, or guidelines, or may necessitate Users to consent to additional terms and conditions as published on the Platform or through a separate written agreement.",
+      "HomeStyles retains the right, at its sole discretion, to modify any portion of the Terms at any time. Users are advised to periodically revisit the relevant page containing the terms and conditions of the Platform or Services to review the current applicable terms and conditions and stay informed of any revisions to which they are bound. Should any changes occur to the Terms, Users will either be notified via email to their registered email address with HomeStyles or through posting the modifications on the relevant page of the Platform, along with updating the “Last Updated” date at the top of said page to reflect the effective date of the change. However, any alterations will not be applied retrospectively. The continued utilization of the Platform and/or Services following any such modifications constitutes acceptance of the latest version of the Terms."
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "cookies-policy",
+   "title": "Cookies Policy",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [
+      "This Cookies Policy explains what Cookies are and how We use them. You should read this policy so You can understand what type of cookies We use, or the information We collect using Cookies and how that information is used.",
+      "Cookies do not typically contain any information that personally identifies a user, but personal information that We store about You may be linked to the information stored in and obtained from Cookies. For further information on how We use, store and keep your personal data secure, see our Privacy Policy, if and when We make it available within the Website or on our website.",
+      "We do not store sensitive personal information, such as mailing addresses, account passwords, etc. in the Cookies We use.",
+      "Interpretation and Definitions",
+      "Interpretation",
+      "The words whose initial letters are capitalized have meanings defined under the following conditions. The following definitions shall have the same meaning regardless of whether they appear in singular or in plural.",
+      "Definitions",
+      "For the purposes of this Cookies Policy:",
+      "The use of the Cookies",
+      "Type of Cookies We Use",
+      "Cookies can be \"Persistent\" or \"Session\" Cookies. Persistent Cookies remain on your personal computer or mobile device when You go offline, while Session Cookies are deleted as soon as You close your web browser.",
+      "Where required by law, We will request your consent before using Cookies that are not strictly necessary. Strictly necessary Cookies are used to provide the Website and cannot be switched off in our systems.",
+      "We use both session and persistent Cookies for the purposes set out below:",
+      "Your Choices Regarding Cookies",
+      "If You prefer to avoid the use of Cookies on the Website, first You must disable the use of Cookies in your browser and then delete the Cookies saved in your browser associated with the Website. You may use this option for preventing the use of Cookies at any time.",
+      "If You do not accept Our Cookies, You may experience some inconvenience in your use of the Website and some features may not function properly.",
+      "If You'd like to delete Cookies or instruct your web browser to delete or refuse Cookies, please visit the help pages of your web browser.",
+      "For any other web browser, please visit your web browser's official web pages.",
+      "Changes to this Cookies Policy",
+      "We may update this Cookies Policy from time to time.",
+      "Contact Us",
+      "If you have any questions about this Cookies Policy, You can contact us:"
+     ],
+     "list": [
+      "Firm (referred to as either \"the Firm\", “HomeStyles”, \"We\", \"Us\" or \"Our\" in this Cookies Policy) refers to HomeStyles Interiors, Hyderabad, Telangana.",
+      "Cookies means small files that are placed on Your computer, mobile device or any other device by a website, containing details of your browsing history on that website among its many uses.",
+      "Website refers to HomeStyles, accessible from www.homestyles.in.",
+      "You means the individual accessing or using the Website, or a company, or any legal entity on behalf of which such individual is accessing or using the Website, as applicable.",
+      "Necessary / Essential Cookies Type: Session Cookies Administered by: Us Purpose: These Cookies are essential to provide You with services available through the Website and to enable You to use some of its features. They help to authenticate users and prevent fraudulent use of user accounts (as applicable). Without these Cookies, the services that You have asked for cannot be provided, and We only use these Cookies to provide You with those services.",
+      "Functionality Cookies Type: Persistent Cookies Administered by: Us Purpose: These Cookies allow Us to remember choices You make when You use the Website, such as remembering your login details or language preference (as applicable). The purpose of these Cookies is to provide You with a more personal experience and to avoid You having to re-enter your preferences every time You use the Website.",
+      "For the Chrome web browser, please visit this page from Google: https://support.google.com/accounts/answer/32050",
+      "For the Microsoft Edge browser, please visit this page from Microsoft: https://support.microsoft.com/microsoft-edge/delete-cookies-in-microsoft-edge-63947406-40ac-c3b8-57b9-2a946a29ae09",
+      "For the Firefox web browser, please visit this page from Mozilla: https://support.mozilla.org/en-US/kb/delete-cookies-remove-info-websites-stored",
+      "For the Safari web browser, please visit this page from Apple: https://support.apple.com/guide/safari/manage-cookies-and-website-data-sfri11471/mac",
+      "By email: info@homestyles.in",
+      "By visiting this page on our website: www.homestyles.in",
+      "By phone: +91-7702157730"
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "privacy-policy",
+   "title": "Privacy Policy",
+   "intro": [
+    "Welcome to HomeStyles Interiors privacy policy (referred to as “Policy”).",
+    "HomeStyles Interiors, a registered partnership firm, (“HomeStyles”, “we”, “our” or “us”), is engaged in providing end-to-end interior designing services. This Policy outlines our practices in relation to the collection, storage, usage, processing, and disclosure of personal data that you have chosen to share with us when you access, use, or otherwise interact with our website available at www.homestyles.in (“Platform”), avail products or services that HomeStyles offers you on or through the Platform (collectively, the “Services”).",
+    "At HomeStyles, we are committed to respecting your privacy and protecting your personal data. In order to provide you with access to the Services, we have to collect and process certain data about you. This Policy explains how we process and use your personal data.",
+    "By using the Services, you confirm that you have read and agreed to be bound by this Policy and consent to the process activities described under this Policy.",
+    "1. BACKGROUND AND KEY INFORMATION",
+    "(a) About Us:",
+    "The Services are made available to you by HomeStyles. If you have any questions about this Policy, how we process or handle your personal data, or otherwise, you may reach out to us with your queries, grievances, feedback, and comments at info@homestyles.in.",
+    "(b) How this Policy applies:",
+    "This Policy applies to individuals who access or use our website or other products or services made available by us or prospective customers of our products and services (hereafter, “Users”).",
+    "By using the Services, you consent to the collection, storage, usage, and disclosure of your personal data, as described in and collected by us, in accordance with this Policy.",
+    "(c) Third-Party Links:",
+    "The Platform may include links to third-party websites, plug-ins, applications, and services. Clicking on those links or enabling those connections may allow third parties to collect or share data about you. We do not control these third-party websites and are not responsible for their privacy statements. When you leave the Platform or otherwise access such websites, plug-ins, applications, and services, we encourage you to read the privacy policy made available by the third party.",
+    "2. PERSONAL DATA THAT WE COLLECT",
+    "(a) When you use the Services as a User, we collect different types of personal data about you. This includes but is not limited to:",
+    "Contact Data, such as your email addresses and mobile numbers.",
+    "Identity and Profile Data, such as your name.",
+    "Marketing and Communications Data, such as email address, information posted in service requests, offers, feedback, comments, pictures and discussions in our blog and chat boxes, responses to user surveys and polls, if any, your preferences in receiving marketing communications from us, and your communication preferences.",
+    "Technical Data, which includes your IP address, browser type, internet service provider, details of operating system, access time, page views, device ID, device type, frequency of visiting our Platform and use of the Platform, clicks, date and time stamps, location data, and other technology on the devices that you use to access the Platform.",
+    "Usage Data, which includes information about how you use the Services, your activity on the Platform, booking history, user taps and clicks, user interests, time spent on the Platform and page views."
+   ],
+   "sections": [],
+   "faq": [
+    {
+     "q": "(b) What happens if I refuse to provide my personal data?",
+     "a": [
+      "Where we need to collect personal data by law, or under the terms of a contract (such as the Terms), and you fail to provide that data when requested, we may not be able to perform the contract (for example, to provide you with the Services). In this case, we may have to cancel or limit your access to the Services, but we will, where reasonably practical, notify you if this is the case at the time."
+     ]
+    },
+    {
+     "q": "3. HOW DO WE COLLECT PERSONAL DATA?",
+     "a": [
+      "We use different methods to collect personal data from and about you through:",
+      "Direct Interactions. You provide us your personal data when you interact with us. This includes personal data you provide when you, for example:",
+      "use the Platform or the Services;",
+      "enter a promotion, user poll, or online surveys;",
+      "request marketing communications to be sent to you; or",
+      "report a problem with the Platform and/or our Services, give us feedback, contact us, or provide testimonials.",
+      "Automated technologies or interactions. We automatically collect Technical Data about your equipment, browsing actions, and patterns each time you use the Platform. We collect this personal data by using cookies, web beacons, pixel tags, server logs, and other similar technologies. We may also receive Technical Data about you if you visit other websites that employ our cookies.",
+      "Third parties or publicly available sources. We will receive personal data about you from various third parties, including, without limitation:",
+      "Technical Data from analytics providers such as Facebook, and advertising networks;",
+      "Our business partners through which you access the Platform, such as payment providers, social media services, or applications or websites who use our APIs or whose API we use;",
+      "Background verifiers;",
+      "Credit information from credit bureaus (to the extent permitted by law);",
+      "Identity and profile-related data from publicly available sources; and",
+      "Marketing service providers."
+     ]
+    },
+    {
+     "q": "4. HOW DO WE USE YOUR PERSONAL DATA?",
+     "a": [
+      "(a) We will only use your personal data when the law allows us to do so. Most commonly, we will use your personal data where we need to provide our Services, or where we need to comply with a legal obligation. We use your personal data for the following purposes:",
+      "to provide the Services to you including providing you with end-to-end interior design and execution services;",
+      "to monitor your activities on the Platform;",
+      "to monitor trends and personalise your experience;",
+      "to improve the functionality of our Services based on the information and feedback we receive from you;",
+      "for product development and testing;",
+      "to improve customer service to effectively respond to your Service requests, grievances, and support needs;",
+      "to develop new product features and also facilitate financial solutions and insurance, if any, that are connected to our Services;",
+      "to send periodic notifications to manage our relationship with you including to notify you of changes to our Services, and to receive occasional firm news and updates related to us or the Services;",
+      "to assist with the management of the Services offered to you, including to send you information and updates about the Services you have availed;",
+      "to administer and protect our business and the Platform, including for troubleshooting, data analysis, system testing, and performing internal operations;",
+      "to improve our business and delivery models;",
+      "to perform our obligations that arise out of the arrangement we are about to enter or have entered with you;",
+      "to enforce our Terms;",
+      "to market our Services to you;",
+      "to comply with our legal obligations; and",
+      "to respond to court orders, establish or exercise our legal rights, or defend ourselves against legal claims.",
+      "(b) You agree and acknowledge that by using our Services or accessing the Platform, you authorise us to contact you via email, phone, or otherwise. This is to enable us to provide the Services, provide you with marketing material, and ensure that you are aware of all the features of the Services. Further, you also expressly agree and authorize HomeStyles to contact you for the purpose of offering or inviting your interest in availing other products or services offered by third parties through means including but not limited to telephone, SMS (short messaging service), electronic mail (e-mail), WhatsApp or any other messaging service/mobile application or any other physical, electronic or digital means/mode.",
+      "(c) You agree and acknowledge that any and all information pertaining to you, whether or not you directly provide it to us (via the Services or otherwise), including but not limited to personal correspondence such as emails, instructions from you, etc., may be collected, compiled, and shared by us in order to render the Services to you. This may include but not be limited to vendors, social media companies, third-party service providers, storage providers, data analytics providers, consultants, lawyers, and auditors.",
+      "(d) You agree and acknowledge that we may share data without your consent when it is required by law or by any court or government agency or authority to disclose such information. Such disclosures are made in good faith and belief that it is reasonably necessary to do so for enforcing this Policy or the Terms, or in order to comply with any applicable laws and regulations.",
+      "5. COOKIES",
+      "(a) We use cookies to distinguish you from other users of our Platform and remember your preferences. This helps us to provide you with a seamless user experience when you use our Platform and also allows us to improve our Services.",
+      "(b) For further information about the cookies we use, please refer to our Cookie Policy, available at [www.homestyles.in/cookies-policy] [Note to Nishant: Cookie policy URL to be inserted before publishing this Policy]",
+      "6. DISCLOSURES OF YOUR PERSONAL DATA",
+      "(a) We may share your personal data with third parties set out below for the purposes set out in Clause 4:",
+      "(i) External third parties such as:",
+      "trusted third parties such as our associate partners (if any), and service providers that provide services for us or on our behalf. This includes hosting and operating our Platform, providing marketing assistance, conducting our business, processing payments and transaction-related processes, transmitting content and enabling us to provide the Services to our end-users or customers;",
+      "analytic service providers and advertising networks that conduct web analytics to help us improve our Platform and Services. These analytics providers may use cookies and other technologies to perform their services; and,",
+      "regulators and other bodies, as required by law or regulation.",
+      "(b) We require all third parties to respect the security of your personal data and to treat it in accordance with the law.",
+      "7. ACCESS AND UPDATING YOUR PERSONAL DATA",
+      "You hereby warrant that all personal data that you provide us with is accurate, up-to-date, and true. When you use our Services, we make our best efforts to provide you with the ability to access and correct inaccurate or deficient data, subject to any legal requirements.",
+      "8. TRANSFERS OF YOUR PERSONAL DATA",
+      "(a) We comply with applicable laws in respect of the storage and transfers of personal data. As a part of your use of the Services, the information and personal data you provide to us may be transferred to and stored in countries other than the country you are based in. This may happen if any of our servers are from time to time located in a country other than the one you are based, or one of our service providers is located in a country other than the one you are based in.",
+      "(b) By submitting your information and personal data to us, you agree to the transfer, storage, and processing of such information and personal data in the manner described above.",
+      "9. DATA SECURITY",
+      "We implement appropriate security measures to protect your personal data from unauthorised access, and follow standards prescribed by applicable law.",
+      "10. DATA RETENTION",
+      "(a) You agree and acknowledge that your personal data will continue to be stored and retained by us for as long as necessary to fulfil our stated purpose(s) and for a reasonable period after completion of your access to the Services to comply with our legal rights and obligations.",
+      "(b) In some circumstances, we may aggregate your personal data (so that it can no longer be associated with you) for research or statistical purposes, in which case we may use this information indefinitely without further notice to you.",
+      "11.BUSINESS TRANSITIONS",
+      "You are aware that in the event we go through a business transition, such as a conversion to a company under the applicable laws, merger, acquisition by another organisation, or sale of all or a portion of our assets, your personal data might be among the assets transferred.",
+      "2.OPT OUT",
+      "If you wish to opt out or you do not wish to be contacted over telephonic calls, kindly send an email to info@homestyles.in from your email address along with your contact number. Upon receipt of this email, your telephone number(s) will be removed from all our telemarketing calling lists within 15 working days.",
+      "13.UPDATES TO THIS POLICY",
+      "(a) We regularly review and may occasionally update our Policy. If we make changes to this Policy, we will notify you of the changes through the Platform or through other means, such as email. We encourage you to periodically review this Policy for the latest information on our privacy practices.",
+      "(b) It is also important that the personal data we hold about you is accurate and current. Please keep us informed if your personal data changes during your relationship with us.",
+      "(c) To the extent permitted under applicable law, by accessing our Platform or Services after such notice, you consent to updates made to this Policy.",
+      "If you have any query or concerns regarding this Privacy Policy, you may always submit such concerns via email to info@homestyles.in."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "page-12",
+   "title": "Home",
+   "intro": [
+    "Book 3D Design Session",
+    "Transform your space into luxury"
+   ],
+   "sections": [
+    {
+     "heading": "Home Styles Designs - Find Your Source of Inspiration",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Style Your Home's Aesthetic with Inspiring Ideas",
+     "paragraphs": [
+      "Master Bedroom",
+      "Kitchen",
+      "Kids Room",
+      "Living Room",
+      "Get Free Quote"
+     ],
+     "list": [],
+     "images": [
+      "m002",
+      "m003",
+      "m004",
+      "m005"
+     ]
+    },
+    {
+     "heading": "Get the Price to Elevate Your Entire Home Interior",
+     "paragraphs": [
+      "Pooja Room",
+      "Office Room",
+      "Foyer Room",
+      "Multipurpose Room"
+     ],
+     "list": [],
+     "images": [
+      "m006",
+      "m007",
+      "m008",
+      "m009"
+     ]
+    },
+    {
+     "heading": "The ultimate styles hub for fulfilling all your interior desires",
+     "paragraphs": [
+      "For all your home or office needs, we offer comprehensive interior design, renovations, modular solutions,",
+      "and a wide range of furniture and decor",
+      "Bespoke Luxury Interiors",
+      "Crafting opulent living experiences tailored to you",
+      "Know More",
+      "Modular Interior",
+      "Concept",
+      "Customizable kitchen wardrobe, cabinetry units",
+      "Turnkey",
+      "Interior Solutions",
+      "From floor to ceiling, we've got you covered.",
+      "Renovation Mastery",
+      "Breathing new life into your cherished spaces",
+      "Rent Ready Interiors",
+      "Ensuring attractiveness for potential tenants",
+      "Commercial Interior",
+      "Crafting functional and inspiring work environments"
+     ],
+     "list": [],
+     "images": [
+      "m010",
+      "m011",
+      "m012",
+      "m013",
+      "m014",
+      "m078",
+      "m079",
+      "m080",
+      "m081",
+      "m082",
+      "m083"
+     ]
+    },
+    {
+     "heading": "Trendy Themes Redefine Your Space with Style",
+     "paragraphs": [
+      "Scandinavian",
+      "Regal Opulence",
+      "Minimalist",
+      "Vintage"
+     ],
+     "list": [],
+     "images": [
+      "m015",
+      "m016",
+      "m017",
+      "m018",
+      "m019",
+      "m020"
+     ]
+    },
+    {
+     "heading": "Unlock Pricing to Elevate Your Entire Home Interior",
+     "paragraphs": [
+      "Consult Designer"
+     ],
+     "list": [],
+     "images": [
+      "m021",
+      "m022"
+     ]
+    },
+    {
+     "heading": "To further explore themes, consult our designer for free",
+     "paragraphs": [
+      "Coastal",
+      "Transition",
+      "Industrial",
+      "Contemporary"
+     ],
+     "list": [],
+     "images": [
+      "m023",
+      "m024",
+      "m025",
+      "m026",
+      "m027",
+      "m028"
+     ]
+    },
+    {
+     "heading": "We offer a comprehensive range of services",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m029",
+      "m030"
+     ]
+    },
+    {
+     "heading": "Electrical",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m031",
+      "m032",
+      "m033",
+      "m034",
+      "m035",
+      "m036"
+     ]
+    },
+    {
+     "heading": "Painting",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Plumbing",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Flooring & Wall tiling",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "False Ceiling",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Civil Work",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Our Comprehensive Range of HomeStyles Solutions",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "To learn more about HomeStyles solutions, talk to one of our designers.",
+     "paragraphs": [
+      "Talk to Desinger"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Frequently asked questions",
+     "paragraphs": [
+      "Home Interior Design"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Our Location",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Homestyles , My Scape Weave, Behind Continental Hospital, Financial District, Hyderabad, Telangana, India 500032 Phone: +91-7702157732",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": [],
+   "image": "m077"
+  }
+ ]
+}

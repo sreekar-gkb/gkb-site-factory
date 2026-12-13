@@ -1,0 +1,25 @@
+{
+ "source": "size rules (no vision model)",
+ "hero": "m043",
+ "intro": "m001",
+ "featured": [
+  "m077",
+  "m058",
+  "m010",
+  "m011",
+  "m012",
+  "m013",
+  "m014",
+  "m003"
+ ],
+ "logos": [
+  "m038",
+  "m061"
+ ],
+ "people": [],
+ "decorative": [
+  "m037",
+  "m038",
+  "m039"
+ ]
+}

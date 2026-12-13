@@ -1,0 +1,72 @@
+{
+ "photos": {
+  "source": "size rules (no vision model)",
+  "hero": "m043",
+  "intro": "m001",
+  "featured": [
+   "m077",
+   "m058",
+   "m010",
+   "m011",
+   "m012",
+   "m013",
+   "m014",
+   "m003"
+  ],
+  "logos": [
+   "m038",
+   "m061"
+  ],
+  "people": [],
+  "decorative": [
+   "m037",
+   "m038",
+   "m039"
+  ]
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "model": "gemini-3.8-flash",
+   "problems": [],
+   "unused": 7,
+   "bigUnused": 0,
+   "dropped": []
+  }
+ ],
+ "result": {
+  "dropped": [],
+  "photos": "80/83",
+  "sections": [
+   "hero",
+   "intro",
+   "services",
+   "featured",
+   "aboutPage",
+   "process",
+   "gallery",
+   "contact"
+  ],
+  "unused": 7,
+  "pages": [
+   "/ (home)",
+   "/services (services + more)",
+   "/about (about)",
+   "/kitchens (gallery + more)",
+   "/bathrooms (gallery)",
+   "/interiors (gallery)",
+   "/exteriors (gallery)",
+   "/members-area/info/profile (page)",
+   "/blog (page)",
+   "/policies (page)",
+   "/cookies-policy (page)",
+   "/privacy-policy (faq)",
+   "/page-12 (page)"
+  ],
+  "pageNotes": [
+   "process: their site has no page for it, so it is shown on the home page",
+   "contact: their site has no page for it, so it is shown on the home page",
+   "menu: / (\"Home\") repeats a menu entry: left out of the menu"
+  ]
+ }
+}

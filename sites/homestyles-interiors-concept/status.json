@@ -1,0 +1,141 @@
+{
+ "started": "2026-12-13T08:31:17.939Z",
+ "steps": [
+  {
+   "name": "Pick the next business",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Harvest their website (slow, polite)",
+   "ok": true,
+   "seconds": 248,
+   "exit": 0
+  },
+  {
+   "name": "Screenshot their current site",
+   "ok": true,
+   "seconds": 1665,
+   "exit": 0
+  },
+  {
+   "name": "AI content map",
+   "ok": true,
+   "seconds": 101,
+   "exit": 0
+  },
+  {
+   "name": "AI design spec",
+   "ok": true,
+   "seconds": 9,
+   "exit": 0
+  },
+  {
+   "name": "Build the site",
+   "ok": true,
+   "seconds": 20,
+   "exit": 0
+  },
+  {
+   "name": "Verify (16 checks)",
+   "ok": false,
+   "seconds": 277,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 1 (16 checks)",
+   "ok": true,
+   "seconds": 61,
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 1 (16 checks))",
+   "ok": true,
+   "seconds": 19,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 1 (16 checks)",
+   "ok": false,
+   "seconds": 277,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 2 (16 checks)",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 2 (16 checks))",
+   "ok": true,
+   "seconds": 11,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 2 (16 checks)",
+   "ok": false,
+   "seconds": 274,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 3 (16 checks)",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 3 (16 checks))",
+   "ok": true,
+   "seconds": 11,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 3 (16 checks)",
+   "ok": false,
+   "seconds": 275,
+   "exit": 1
+  },
+  {
+   "name": "Side-by-side comparison",
+   "ok": true,
+   "seconds": 41,
+   "exit": 0
+  }
+ ],
+ "resumedFrom": "build",
+ "attempts": [
+  {
+   "name": "Dmor Interiors",
+   "website": "https://www.dmorinteriors.com/",
+   "outcome": "failed",
+   "why": "verification failed",
+   "minutes": 16
+  },
+  {
+   "name": "HomeStyles Interiors",
+   "website": "https://www.homestyles.in/",
+   "outcome": "failed",
+   "why": "verification failed",
+   "minutes": 71
+  }
+ ],
+ "target": {
+  "slug": "187-homestyles-interiors",
+  "name": "HomeStyles Interiors",
+  "website": "https://www.homestyles.in/",
+  "score": 65.8,
+  "reach": 63.2,
+  "rank": 29,
+  "project": "homestyles-interiors-concept",
+  "gate": {
+   "pages": 1,
+   "words": 318,
+   "photos": 11
+  }
+ },
+ "outcome": "failed",
+ "why": "verification failed",
+ "finished": "2026-12-13T09:41:54.903Z"
+}

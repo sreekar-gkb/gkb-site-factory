@@ -1,35 +1,35 @@
 {
- "started": "2026-12-13T06:30:51.807Z",
+ "started": "2026-12-13T08:31:17.939Z",
  "steps": [
   {
    "name": "Pick the next business",
    "ok": true,
    "seconds": 0,
-   "exit": 0
+   "reused": true
   },
   {
    "name": "Harvest their website (slow, polite)",
    "ok": true,
-   "seconds": 160,
-   "exit": 0
+   "seconds": 0,
+   "reused": true
   },
   {
    "name": "Screenshot their current site",
    "ok": true,
-   "seconds": 303,
-   "exit": 0
+   "seconds": 0,
+   "reused": true
   },
   {
-   "name": "AI content map",
+   "name": "Content from the earlier map",
    "ok": true,
-   "seconds": 223,
+   "seconds": 0,
    "exit": 0
   },
   {
    "name": "AI design spec",
    "ok": true,
-   "seconds": 6,
-   "exit": 0
+   "seconds": 0,
+   "reused": true
   },
   {
    "name": "Build the site",
@@ -40,7 +40,7 @@
   {
    "name": "Verify (16 checks)",
    "ok": false,
-   "seconds": 225,
+   "seconds": 214,
    "exit": 1
   },
   {
@@ -52,13 +52,13 @@
   {
    "name": "Build the site (fix 1 (16 checks))",
    "ok": true,
-   "seconds": 14,
+   "seconds": 11,
    "exit": 0
   },
   {
    "name": "Verify after fix 1 (16 checks)",
    "ok": false,
-   "seconds": 220,
+   "seconds": 215,
    "exit": 1
   },
   {
@@ -70,13 +70,13 @@
   {
    "name": "Build the site (fix 2 (16 checks))",
    "ok": true,
-   "seconds": 14,
+   "seconds": 11,
    "exit": 0
   },
   {
    "name": "Verify after fix 2 (16 checks)",
    "ok": false,
-   "seconds": 213,
+   "seconds": 214,
    "exit": 1
   },
   {
@@ -88,37 +88,30 @@
   {
    "name": "Build the site (fix 3 (16 checks))",
    "ok": true,
-   "seconds": 14,
+   "seconds": 11,
    "exit": 0
   },
   {
    "name": "Verify after fix 3 (16 checks)",
    "ok": false,
-   "seconds": 207,
+   "seconds": 213,
    "exit": 1
   },
   {
    "name": "Side-by-side comparison",
    "ok": true,
-   "seconds": 47,
+   "seconds": 48,
    "exit": 0
   }
  ],
  "resumedFrom": "build",
  "attempts": [
   {
-   "name": "Dev Interiors",
-   "website": "https://www.devinteriors.in/",
-   "outcome": "failed",
-   "why": "verification failed",
-   "minutes": 14
-  },
-  {
    "name": "Dmor Interiors",
    "website": "https://www.dmorinteriors.com/",
    "outcome": "failed",
    "why": "verification failed",
-   "minutes": 42
+   "minutes": 16
   }
  ],
  "target": {
@@ -137,5 +130,5 @@
  },
  "outcome": "failed",
  "why": "verification failed",
- "finished": "2026-12-13T07:12:23.173Z"
+ "finished": "2026-12-13T08:47:05.071Z"
 }
