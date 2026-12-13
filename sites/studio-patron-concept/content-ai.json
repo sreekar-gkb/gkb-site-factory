@@ -1,0 +1,103 @@
+{
+ "photos": {
+  "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
+  "hero": "m002",
+  "intro": "m014",
+  "featured": [
+   "m044",
+   "m052",
+   "m060",
+   "m063",
+   "m072",
+   "m084",
+   "m086"
+  ],
+  "logos": [
+   "m021",
+   "m026",
+   "m027",
+   "m028",
+   "m029",
+   "m030",
+   "m051"
+  ],
+  "people": [],
+  "decorative": [
+   "m003",
+   "m004",
+   "m005",
+   "m006",
+   "m007",
+   "m008",
+   "m015",
+   "m017",
+   "m018",
+   "m019",
+   "m020",
+   "m022",
+   "m023",
+   "m032",
+   "m033",
+   "m035",
+   "m050",
+   "m090",
+   "m091"
+  ],
+  "notes": "Most photos are high-quality, but some have low resolution or are not interior design related."
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "model": "gemini-3.8-flash",
+   "error": "Expected ',' or ']' after array element in JSON at position 3276 (line 164 column 19)"
+  },
+  {
+   "round": 2,
+   "model": "@cf/openai/gpt-oss-120b",
+   "problems": [],
+   "unused": 22,
+   "bigUnused": 2,
+   "dropped": []
+  },
+  {
+   "round": 3,
+   "model": "gemini-3.7-flash",
+   "problems": [],
+   "unused": 19,
+   "bigUnused": 0,
+   "dropped": []
+  }
+ ],
+ "result": {
+  "dropped": [],
+  "photos": "72/91",
+  "sections": [
+   "hero",
+   "intro",
+   "services",
+   "highlights",
+   "featured",
+   "stats",
+   "aboutPage",
+   "servicePages",
+   "clients"
+  ],
+  "unused": 19,
+  "pages": [
+   "/ (home)",
+   "/about (about)",
+   "/kitchen (service + more)",
+   "/wadrobe (service + more)",
+   "/shop (page)",
+   "/t-c (page)",
+   "/page-6 (page)",
+   "/living-room (page)",
+   "/kitchen-layout (page)",
+   "/wadrobe-layout (page)"
+  ],
+  "pageNotes": [
+   "clients: their site has no page for it, so it is shown on the home page",
+   "menu: / (\"Home\") repeats a menu entry: left out of the menu"
+  ]
+ }
+}

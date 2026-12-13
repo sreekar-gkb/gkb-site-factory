@@ -1,0 +1,214 @@
+{
+ "palette": {
+  "bg": "#141312",
+  "surface": "#1e1c1a",
+  "raised": "#292624",
+  "ink": "#f2ede9",
+  "muted": "#afa8a1",
+  "accent": "#d4a02a",
+  "accentInk": "#141312",
+  "accentText": "#d4a02a",
+  "paper": "#f8f5f0",
+  "paperInk": "#1c1917",
+  "paperMuted": "#6a635e",
+  "paperAccent": "#7f5f19"
+ },
+ "fonts": {
+  "display": "Open Sans",
+  "body": "Open Sans",
+  "css": "https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&display=swap",
+  "weight": 600
+ },
+ "motion": "drift",
+ "radius": "soft",
+ "home": "showcase",
+ "pageImages": {
+  "about": "m044",
+  "products": "m052",
+  "services": "m060",
+  "process": "m063",
+  "careers": "m002",
+  "gallery": "m002",
+  "clients": "m002",
+  "team": "m001",
+  "news": "m002",
+  "blog": "m040",
+  "contact": "m039"
+ },
+ "fontPair": "own-open-sans",
+ "ground": "neutral",
+ "brandAccent": "#d4a02a",
+ "mode": "light",
+ "rhythm": "ground-first",
+ "shape": "pill",
+ "cards": "glass",
+ "buttons": "pill",
+ "heads": "caps",
+ "eyebrow": "dot",
+ "texture": "grain",
+ "recipe": {
+  "hero": "fullbleed",
+  "about": "stack",
+  "services": "stack",
+  "highlights": "photo",
+  "projects": "mosaic",
+  "stats": "band",
+  "process": "cards",
+  "reviews": "spotlight",
+  "logos": "cards",
+  "cta": "accent",
+  "pageHero": "centered",
+  "footer": "panel"
+ },
+ "params": {
+  "hero": {
+   "align": "center"
+  },
+  "about": {
+   "flip": "no",
+   "orn": "line",
+   "plane": "layered"
+  },
+  "services": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "line",
+   "plane": "layered"
+  },
+  "highlights": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "line",
+   "plane": "layered"
+  },
+  "projects": {
+   "orn": "line",
+   "align": "center",
+   "plane": "layered"
+  },
+  "stats": {
+   "align": "center"
+  },
+  "process": {
+   "orn": "line",
+   "align": "center",
+   "plane": "layered"
+  },
+  "reviews": {
+   "orn": "line",
+   "align": "center"
+  },
+  "logos": {
+   "orn": "line",
+   "align": "center",
+   "plane": "layered"
+  },
+  "cta": {
+   "orn": "none",
+   "align": "center"
+  },
+  "pageHero": {
+   "ratio": "auto",
+   "orn": "line",
+   "plane": "layered"
+  },
+  "footer": {
+   "orn": "line",
+   "align": "center",
+   "plane": "layered"
+  },
+  "motion": {
+   "reveal": "rise",
+   "pace": "even"
+  }
+ },
+ "layout": {
+  "hero": {
+   "variant": "fullbleed",
+   "params": {
+    "align": "center"
+   }
+  },
+  "about": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "layered"
+   }
+  },
+  "services": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "line",
+    "plane": "layered"
+   }
+  },
+  "highlights": {
+   "variant": "photo",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "line",
+    "plane": "layered"
+   }
+  },
+  "projects": {
+   "variant": "mosaic",
+   "params": {
+    "orn": "line",
+    "align": "center",
+    "plane": "layered"
+   }
+  },
+  "stats": {
+   "variant": "band",
+   "params": {
+    "align": "center"
+   }
+  },
+  "process": null,
+  "reviews": null,
+  "logos": {
+   "variant": "cards",
+   "params": {
+    "orn": "line",
+    "align": "center",
+    "plane": "layered"
+   }
+  },
+  "cta": {
+   "variant": "accent",
+   "params": {
+    "orn": "none",
+    "align": "center"
+   }
+  },
+  "pageHero": {
+   "variant": "centered",
+   "params": {
+    "ratio": "auto",
+    "orn": "line",
+    "plane": "layered"
+   }
+  },
+  "footer": {
+   "variant": "panel",
+   "params": {
+    "orn": "line",
+    "align": "center",
+    "plane": "layered"
+   }
+  },
+  "motion": {
+   "variant": "drift",
+   "params": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  }
+ },
+ "note": "The design uses a dark, warm ground with premium glass cards and pill‑shaped elements, echoing Studio Patron’s focus on wellbeing and luxury while staying true to its gold accent palette. (chosen by openai/gpt-oss-120b; brand colours #1f2937, #f9d260, #fbbf24, #ffcc33)"
+}

@@ -1,0 +1,439 @@
+{
+ "decorative": [
+  "m003",
+  "m004",
+  "m005",
+  "m006",
+  "m007",
+  "m015",
+  "m017",
+  "m018",
+  "m019",
+  "m020",
+  "m022",
+  "m023",
+  "m032",
+  "m035",
+  "m050",
+  "m090",
+  "m091",
+  "m008",
+  "m033"
+ ],
+ "business": {
+  "phones": [
+   "7207105444"
+  ],
+  "emails": [
+   "care@studiopatron.in"
+  ],
+  "address": [
+   "/t-c",
+   27
+  ]
+ },
+ "description": [
+  "/",
+  41
+ ],
+ "hero": {
+  "heading": [
+   "/",
+   1
+  ],
+  "sub": [
+   "/",
+   2
+  ],
+  "image": "m002",
+  "ctas": [
+   "Call Now",
+   "Book Free Consultation"
+  ]
+ },
+ "stats": {
+  "items": [
+   [
+    "45",
+    [
+     "/",
+     9
+    ]
+   ],
+   [
+    "12",
+    [
+     "/",
+     11
+    ]
+   ],
+   [
+    "40+",
+    "Years of Family Legacy"
+   ]
+  ]
+ },
+ "intro": {
+  "eyebrow": "About",
+  "heading": [
+   "/",
+   14
+  ],
+  "paragraphs": [
+   [
+    "/",
+    36
+   ],
+   [
+    "/",
+    37
+   ],
+   [
+    "/",
+    38
+   ],
+   [
+    "/",
+    39
+   ]
+  ],
+  "image": "m014",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": [
+   "/",
+   16
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     17,
+     0
+    ]
+   },
+   {
+    "title": [
+     "/",
+     17,
+     1
+    ]
+   },
+   {
+    "title": [
+     "/",
+     17,
+     2
+    ]
+   },
+   {
+    "title": [
+     "/",
+     17,
+     3
+    ]
+   },
+   {
+    "title": [
+     "/",
+     17,
+     4
+    ]
+   },
+   {
+    "title": [
+     "/",
+     17,
+     5
+    ]
+   },
+   {
+    "title": [
+     "/",
+     17,
+     6
+    ]
+   },
+   {
+    "title": [
+     "/",
+     17,
+     7
+    ]
+   },
+   {
+    "title": [
+     "/",
+     17,
+     8
+    ]
+   }
+  ]
+ },
+ "servicePages": [
+  {
+   "title": [
+    "/kitchen",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/kitchen",
+     6
+    ],
+    [
+     "/kitchen",
+     9
+    ],
+    [
+     "/kitchen",
+     12
+    ],
+    [
+     "/kitchen",
+     24
+    ]
+   ],
+   "list": [
+    "/kitchen",
+    4
+   ],
+   "images": [
+    "m034",
+    "m036",
+    "m013",
+    "m037",
+    "m038",
+    "m039",
+    "m040",
+    "m041",
+    "m042",
+    "m043",
+    "m044"
+   ]
+  },
+  {
+   "title": [
+    "/wadrobe",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/wadrobe",
+     6
+    ],
+    [
+     "/wadrobe",
+     9
+    ],
+    [
+     "/wadrobe",
+     12
+    ],
+    [
+     "/wadrobe",
+     24
+    ]
+   ],
+   "list": [
+    "/wadrobe",
+    4
+   ],
+   "images": [
+    "m062",
+    "m064",
+    "m065",
+    "m066",
+    "m067",
+    "m068",
+    "m069",
+    "m070",
+    "m071"
+   ]
+  }
+ ],
+ "highlights": {
+  "heading": [
+   "/",
+   7
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     9
+    ],
+    "text": [
+     "/",
+     36
+    ]
+   },
+   {
+    "title": [
+     "/",
+     11
+    ],
+    "text": [
+     "/",
+     43
+    ]
+   },
+   {
+    "title": [
+     "/",
+     13
+    ],
+    "text": [
+     "/",
+     39
+    ]
+   }
+  ]
+ },
+ "featured": {
+  "heading": [
+   "/",
+   30
+  ],
+  "images": [
+   "m044",
+   "m052",
+   "m060",
+   "m063",
+   "m072",
+   "m084",
+   "m086"
+  ]
+ },
+ "clients": {
+  "heading": [
+   "/",
+   33
+  ],
+  "names": [],
+  "logos": [
+   "m016",
+   "m021",
+   "m024"
+  ]
+ },
+ "aboutPage": {
+  "heading": [
+   "/about",
+   4
+  ],
+  "intro": [
+   [
+    "/about",
+    5
+   ],
+   [
+    "/about",
+    6
+   ],
+   [
+    "/about",
+    7
+   ],
+   [
+    "/about",
+    8
+   ]
+  ],
+  "sections": [
+   {
+    "heading": [
+     "/about",
+     2
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      3
+     ],
+     [
+      "/about",
+      5
+     ],
+     [
+      "/about",
+      6
+     ],
+     [
+      "/about",
+      7
+     ],
+     [
+      "/about",
+      8
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/",
+     42
+    ],
+    "paragraphs": [
+     [
+      "/",
+      43
+     ],
+     [
+      "/",
+      44
+     ]
+    ]
+   }
+  ],
+  "images": [
+   "m033"
+  ]
+ },
+ "labels": {
+  "about": "About Us",
+  "services": "Our Services",
+  "gallery": "Portfolio",
+  "clients": "Partners",
+  "contact": "Contact Us"
+ },
+ "footer": {
+  "about": [
+   "/about",
+   7
+  ],
+  "services": [
+   [
+    "/",
+    17,
+    0
+   ],
+   [
+    "/",
+    17,
+    1
+   ],
+   [
+    "/",
+    17,
+    2
+   ],
+   [
+    "/",
+    17,
+    3
+   ],
+   [
+    "/",
+    17,
+    4
+   ],
+   [
+    "/",
+    17,
+    7
+   ]
+  ]
+ }
+}
