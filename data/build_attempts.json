@@ -243,9 +243,15 @@
   "lastOutcome": "verification failed"
  },
  "146-studio-patron": {
-  "failed": 1,
+  "failed": 2,
   "passed": 0,
   "last": "2026-12-13",
   "lastOutcome": "verification failed"
+ },
+ "38-cutting-edge-design-studio": {
+  "failed": 1,
+  "passed": 0,
+  "last": "2026-12-13",
+  "lastOutcome": "Harvest their website (slow, polite) failed (exit 2)"
  }
 }

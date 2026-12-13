@@ -1,0 +1,51 @@
+{
+ "started": "2026-12-13T18:31:35.232Z",
+ "steps": [
+  {
+   "name": "Pick the next business",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Harvest their website (slow, polite)",
+   "ok": false,
+   "seconds": 243,
+   "exit": 2
+  }
+ ],
+ "resumedFrom": "build",
+ "attempts": [
+  {
+   "name": "STUDIO PATRON",
+   "website": "https://www.studiopatron.in/",
+   "outcome": "failed",
+   "why": "verification failed",
+   "minutes": 10
+  },
+  {
+   "name": "CUTTING EDGE DESIGN STUDIO",
+   "website": "https://cuttingedgeds.com/",
+   "outcome": "failed",
+   "why": "Harvest their website (slow, polite) failed (exit 2)",
+   "minutes": 14
+  }
+ ],
+ "target": {
+  "slug": "38-cutting-edge-design-studio",
+  "name": "CUTTING EDGE DESIGN STUDIO",
+  "website": "https://cuttingedgeds.com/",
+  "score": 68,
+  "reach": 82,
+  "rank": 43,
+  "project": "cutting-edge-design-studio-concept",
+  "gate": {
+   "pages": 5,
+   "words": 656,
+   "photos": 41
+  }
+ },
+ "outcome": "failed",
+ "why": "Harvest their website (slow, polite) failed (exit 2)",
+ "finished": "2026-12-13T18:45:56.403Z"
+}
