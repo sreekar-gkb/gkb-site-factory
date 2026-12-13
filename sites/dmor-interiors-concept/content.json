@@ -1,0 +1,940 @@
+{
+ "business": {
+  "name": "Dmor Interiors",
+  "tagline": "Dmor Interiors, best interior design company in Hyderabad offers interior desing services for residential and commercial both. Free Consultation & Budgeting.",
+  "description": "At D'mor, we’ve been transforming spaces and enriching lives for over 10 years. Specializing in residential, commercial, hospital interiors, and landscaping projects, our expert team has successfully completed 200+ projects, creating beautiful and functional environments for a wide range of happy clients.",
+  "website": "https://www.dmorinteriors.com/",
+  "phones": [
+   "+91 89770 66990"
+  ],
+  "emails": [
+   "support@dmorinterios.com",
+   "support@dmorinteriors.com"
+  ],
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "socials": {},
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d951.1756967054406!2d78.37441186952633!3d17.521695677843717!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb8d3a633fb22d%3A0xe89f2f5b01fd55e6!2sDmor%20Interiors!5e0!3m2!1sen!2sin!4v1744485772759!5m2!1sen!2sin",
+  "city": "Hyderabad"
+ },
+ "logo": "/media/logo.webp",
+ "hero": {
+  "heading": "Design Your Dream Home With Us",
+  "sub": "Creative concepts, stunning designs, and flawless on-site execution guaranteed",
+  "image": "m001",
+  "ctas": [
+   "Get Free Consultation",
+   "Discover Now"
+  ]
+ },
+ "intro": {
+  "eyebrow": "About Us",
+  "heading": "We Design Experiences That Last",
+  "paragraphs": [
+   "At D'mor, we’ve been transforming spaces and enriching lives for over 10 years. Specializing in residential, commercial, hospital interiors, and landscaping projects, our expert team has successfully completed 200+ projects, creating beautiful and functional environments for a wide range of happy clients.",
+   "Our signature design process blends creativity, functionality, and personalized attention. Whether you're looking to refresh a space, remodel your home, or develop a new commercial layout, D’mor ensures a smooth and enjoyable journey from concept to completion.",
+   "Every project begins with a deep understanding of your needs, followed by thoughtful planning and flawless execution. Our designs reflect your lifestyle, elevate comfort, and add timeless value to your spaces."
+  ],
+  "image": "m002",
+  "link": "Learn More"
+ },
+ "services": {
+  "heading": "Our Services",
+  "items": [
+   {
+    "title": "Interior Design",
+    "text": "Customized interior solutions tailored to reflect your taste, comfort, and lifestyle.",
+    "image": "m021"
+   },
+   {
+    "title": "House Re-Design",
+    "text": "We transform existing spaces into stylish, functional, and modern dream homes",
+    "image": "m018"
+   },
+   {
+    "title": "Landscape Designs",
+    "text": "Beautiful outdoor spaces with thoughtful plant, stone, and layout combinations.",
+    "image": "m022"
+   },
+   {
+    "title": "Retail & Commercial Spaces",
+    "text": "Creative, engaging store and office designs that attract and retain customers.",
+    "image": "m023"
+   },
+   {
+    "title": "Decor & Styling",
+    "text": "Artistic decor with perfect color balance, textures, and spatial harmony.",
+    "image": "m025"
+   },
+   {
+    "title": "2D/3D Layouts",
+    "text": "Visualize your space better with detailed 2D drafts and 3D models.",
+    "image": "m020"
+   }
+  ]
+ },
+ "highlights": {
+  "heading": "Why Choose Dmor Interiors?",
+  "items": [
+   {
+    "title": "We Design For",
+    "text": "Homes (apartments, villas, duplexes)"
+   },
+   {
+    "title": "Why Choose Dmor Interiors?",
+    "text": "10+ years of experience in interior transformation"
+   },
+   {
+    "title": "Creating Impactful Experiences for Brands and Businesses",
+    "text": "Brand-centric solutions that go beyond aesthetics and drive customer engagement, loyalty, and business growth."
+   }
+  ]
+ },
+ "featured": {
+  "heading": "Explore Our Ongoing and Completed Projects",
+  "images": [
+   "m012",
+   "m005",
+   "m006",
+   "m007",
+   "m008",
+   "m004",
+   "m019",
+   "m024"
+  ]
+ },
+ "stats": {
+  "items": [
+   {
+    "value": "10+",
+    "label": "10+ years of experience in interior transformation"
+   },
+   {
+    "value": "200+",
+    "label": "Plus Projects Completed"
+   }
+  ]
+ },
+ "testimonials": {
+  "heading": "OUR TESTIMONIAL",
+  "intro": "WHAT THEY SAY’S ABOUT US",
+  "items": [
+   {
+    "quote": "I recently had the pleasure of working with D'Mor Interior Studio to design and decorate my home. Their team was so professional, creative, and attentive to my needs. They listened to my ideas and brought my vision to life. The final result is a beautiful, functional, and comfortable home that I love. I highly recommend them for their expertise, passion, and commitment to customer satisfaction. Thank you, D'Mor Interior Studio, for helping me to create my dream home!",
+    "name": "Balle Nikhil",
+    "role": "Our Client"
+   },
+   {
+    "quote": "No words to elaborate the happiness that we had of giving the interiors work to DMOR interiors owners swapna and nagamani madam. They are simply exceptional and down to earth. Very important to note is timely completion of work and the workers are very hard working and cooperative. This Dmor has excellent team to go with them without any second thought The quality of work they did is exceptional and we are very happy to share our experience. Perfection of work with no compromise is the key of their success.",
+    "name": "Rajendra and Vijayasree",
+    "role": "Our Clients"
+   },
+   {
+    "quote": "I had the pleasure of getting my Interiors done with the same team 7 years ago, under the name of Sai Akhil Interiors and was more than satisfied with their professionalism and artistry. Very glad to know that they have reinvented themselves as D'Mor Interiors and are launching themselves in a big way. I wish them a great success and would wish to work with them again for my requirements in the near future. All the best Team D'Mor.",
+    "name": "Anil Nishtala",
+    "role": ""
+   }
+  ]
+ },
+ "aboutPage": {
+  "heading": "About Us",
+  "intro": [
+   "At D'mor, we’ve been transforming spaces and enriching lives for over 10 years. Specializing in residential, commercial, hospital interiors, and landscaping projects, our expert team has successfully completed 200+ projects, creating beautiful and functional environments for a wide range of happy clients.",
+   "Our signature design process blends creativity, functionality, and personalized attention. Whether you're looking to refresh a space, remodel your home, or develop a new commercial layout, D’mor ensures a smooth and enjoyable journey from concept to completion.",
+   "Every project begins with a deep understanding of your needs, followed by thoughtful planning and flawless execution. Our designs reflect your lifestyle, elevate comfort, and add timeless value to your spaces.",
+   "At D’mor, we don’t just design spaces — we design experiences."
+  ],
+  "sections": [
+   {
+    "heading": "Why Choose Dmor Interiors?",
+    "paragraphs": [
+     "10+ years of experience in interior transformation",
+     "Personalized approach for every project",
+     "Skilled team of Creative & interior designers",
+     "On-time project delivery",
+     "Transparent pricing"
+    ]
+   }
+  ],
+  "images": [
+   "m002",
+   "m012"
+  ]
+ },
+ "servicePages": [
+  {
+   "slug": "interior-design",
+   "title": "Interior Design",
+   "paragraphs": [
+    "At Dmor Interiors, we believe interior design is not just about decorating—it’s about creating experiences. Our team crafts customized interiors that reflect your lifestyle, maximize functionality, and enhance the aesthetic appeal of every space, be it residential or commercial, across Hyderabad",
+    "From cozy 2BHK apartments to luxury villas and corporate offices, our designers tailor every project to meet individual tastes and practical requirements. Our in-house team collaborates with skilled craftsmen and suppliers to ensure quality delivery at every stage."
+   ],
+   "list": [
+    "Residential and commercial interior expertise",
+    "Functional designs with artistic elegance",
+    "Bespoke furniture, color schemes & lighting plans",
+    "Space-saving smart storage solutions",
+    "Premium finishes with a balance of style & comfort",
+    "Timely execution and end-to-end project handling",
+    "Transparent pricing with material clarity"
+   ],
+   "images": [
+    "m021",
+    "m019"
+   ]
+  },
+  {
+   "slug": "house-re-design",
+   "title": "House Re-Design",
+   "paragraphs": [
+    "At Dmor Interiors, we specialize in House Re-Design services across Hyderabad, including areas like Gachibowli, Kondapur, Bachupally, Kukatpally, and Banjara Hills. Whether you're looking to refresh your existing home or reimagine it completely, our expert design team brings a perfect blend of aesthetics, functionality, and comfort.",
+    "We focus on understanding your lifestyle and personal tastes to create a home that reflects you. From cozy apartments to luxurious villas, we redefine spaces to breathe new life into your home.",
+    "Let us turn your space into something extraordinary with thoughtful redesign and styling."
+   ],
+   "list": [
+    "Complete home transformation & spatial planning",
+    "Color schemes, furniture revamp, and lighting overhaul",
+    "Structural modifications to optimize space",
+    "Styling with modern, minimalistic, or traditional themes",
+    "Budget-friendly redesigns with premium results"
+   ],
+   "images": [
+    "m018",
+    "m019"
+   ]
+  },
+  {
+   "slug": "landscape-design",
+   "title": "Landscape Design",
+   "paragraphs": [
+    "Landscape design is more than just beautifying outdoor spaces—it's about creating functional, balanced, and immersive environments that enhance lifestyle, comfort, and value. At D’Mor, we bring together creativity, technical precision, and sustainability to design landscapes that reflect your vision while respecting nature.",
+    "Whether it's a villa garden, farmhouse, resort, apartment community, or commercial property, our landscape design services are tailored to fit the space, style, and purpose of your outdoor area.",
+    "What sets D’Mor apart is our holistic and hands-on approach to landscape planning. Our expert team of landscape architects, civil planners, horticulturists, and designers work in harmony to bring your dream space to life.",
+    "At D’Mor, we don’t just design landscapes—we create outdoor experiences. Whether you're envisioning a luxury poolside garden or a cozy backyard retreat, we transform your ideas into lush, vibrant, and sustainable realities."
+   ],
+   "list": [
+    "📐 Site Planning and Concept Development – Laying the foundation with zoning, topography, and user-flow insights.",
+    "🌳 Plant Selection and Plantation Design – Choosing flora that thrive in your climate and suit your aesthetic.",
+    "🚪 Hardscape Features – Pathways, driveways, pergolas, fountains, and architectural accents.",
+    "🪑 Outdoor Furniture Layouts – Strategically planned seating zones, lounges, and deck arrangements.",
+    "💧 Water Features – Enhancing ambiance with swimming pools, ponds, and cascading waterfalls.",
+    "🔥 Campfire and Outdoor Party Area Designs – Creating warm, social zones for entertaining under the stars.",
+    "🌿 Vertical Gardens and Rooftop Landscaping – Making use of vertical and terrace spaces for lush green escapes.",
+    "💡 Outdoor Lighting Design – Accentuating key features and ensuring safety after dark.",
+    "💧 Irrigation and Drainage Planning – Ensuring sustainable maintenance with efficient water management."
+   ],
+   "images": [
+    "m022",
+    "m018"
+   ]
+  },
+  {
+   "slug": "retail-and-commercial-spaces",
+   "title": "Retail & Commercial Spaces",
+   "paragraphs": [
+    "Whether it's a boutique store, a high-street showroom, or a large commercial complex, your space should reflect your brand's story and serve functional excellence. At D'Mor, we create spaces that not only attract but convert footfall into lasting customer relationships.",
+    "At D’Mor, we don’t just design commercial spaces — we create experiences that convert visitors into loyal customers and elevate your brand identity. Here’s why we’re the trusted choice for retail stores, showrooms, cafes, salons, offices, and other commercial environments"
+   ],
+   "list": [
+    "Storefront & Facade Design – The exterior is your first brand impression. We craft facades that are visually stunning and inviting, ensuring brand recall from the street itself.",
+    "Display & Product Layouts – We curate strategic product placement that enhances visibility, accessibility, and encourages impulse buying or focused browsing.",
+    "Customer Flow Planning – Seamless circulation is key. We plan routes and layouts that guide the customer journey effectively across the store or space.",
+    "Lighting & Ambience – Good lighting sets the mood. Our design uses ambient, task, and accent lighting to boost your brand’s vibe and product display.",
+    "Signage & Branding Integration – We seamlessly integrate logos, signages, and brand colors across the interior to maintain a consistent and professional brand identity.",
+    "Waiting & Lounge Areas – We design relaxing, stylish waiting spaces that enhance customer experience, especially for service-based or luxury retail."
+   ],
+   "images": [
+    "m023",
+    "m024"
+   ]
+  },
+  {
+   "slug": "decor-and-styling",
+   "title": "Decor & Styling",
+   "paragraphs": [
+    "At D’Mor, we believe that styling is the soul of a space — it’s what transforms a house into a home, a store into an experience, and an office into a powerhouse of creativity. Here’s why clients trust us for exceptional decor and styling services:",
+    "We craft personalized décor themes based on your lifestyle, taste, and aspirations. Whether you dream of a cozy bohemian nook or a sleek, minimalist corporate space, our designers bring your vision to life beautifully.",
+    "At D’Mor, no detail is too small. From carefully curated artwork and statement pieces to cushions, rugs, vases, and lighting, every item is thoughtfully chosen to harmonize with your overall theme.",
+    "Want a rustic farmhouse vibe? A luxurious modern aesthetic? A vibrant ethnic touch? We specialize in themed styling to match your preferred mood — perfect for homes, restaurants, offices, retail stores, and hospitality spaces.",
+    "We design every corner to look flawless in real life and on camera — perfect for hospitality businesses, influencers, show homes, and anyone who values aesthetics."
+   ],
+   "list": [],
+   "images": [
+    "m025",
+    "m026",
+    "m027"
+   ]
+  },
+  {
+   "slug": "2d-and-3d-layouts",
+   "title": "2D & 3D Layouts",
+   "paragraphs": [
+    "At D'More, we believe a great design starts with a great plan. Our 2D and 3D layouts provide a strong foundation for your project, offering accurate, detailed, and stunningly realistic representations before a single nail is driven or tile is placed. Whether it's a cozy home, a commercial outlet, or a grand landscaping project, our layout services ensure flawless execution and complete alignment with your vision."
+   ],
+   "list": [
+    "📐 Site Survey and Measurements – Accurate capturing of site dimensions, levels, and utilities.",
+    "📝 Requirement Analysis – Detailed understanding of client preferences, needs, and goals.",
+    "📄 2D Floor Plans – Precise space planning with furniture placement, pathways, and zoning.",
+    "🎨 3D Views and Perspectives – Realistic walkthroughs, renders, and bird’s-eye views for better visualization.",
+    "🔧 Technical Drawings for Execution – Detailed construction documents for seamless site work."
+   ],
+   "images": [
+    "m020"
+   ]
+  }
+ ],
+ "process": {
+  "heading": "Our Process",
+  "intro": "",
+  "steps": [
+   {
+    "title": "1. Idea Understand client needs, brainstorm concepts, explore creative space planning ideas.",
+    "text": "1. Consultation & Concept – We understand your requirements and inspiration."
+   },
+   {
+    "title": "2. Design Develop detailed drawings, select materials, create realistic 3D visualizations",
+    "text": "3. Material & Mood Board – Helping you visualize your dream space."
+   },
+   {
+    "title": "3. Excecution Coordinate with site teams, monitor progress, ensure perfect design implementation.",
+    "text": "4. Execution – From carpentry to false ceiling, we handle it all."
+   }
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": "Completed Projects",
+    "images": [
+     "m004",
+     "m005"
+    ]
+   },
+   {
+    "title": "On-Going Projects",
+    "images": [
+     "m006",
+     "m007",
+     "m008"
+    ]
+   }
+  ]
+ },
+ "contact": {
+  "heading": "Contact Us",
+  "intro": "Sunday to Saturday 09:00 to 18:30"
+ },
+ "labels": {
+  "about": "About Us",
+  "services": "Our Services",
+  "gallery": "Projects",
+  "contact": "Contact Us"
+ },
+ "footer": {
+  "about": "At D'mor, we’ve been transforming spaces and enriching lives for over 10 years. Specializing in residential, commercial, hospital interiors, and landscaping projects, our expert team has successfully completed 200+ projects, creating beautiful and functional environments for a wide range of happy clients.",
+  "services": [
+   "Interior Design",
+   "House Re-Design",
+   "Landscape Designs",
+   "Retail & Commercial Spaces",
+   "Decor & Styling",
+   "2D/3D Layouts"
+  ]
+ },
+ "images": [
+  {
+   "id": "m001",
+   "src": "/media/m001.webp",
+   "w": 1920,
+   "h": 900,
+   "alt": "Interior by Dmor Interiors, photo 1"
+  },
+  {
+   "id": "m002",
+   "src": "/media/m002.webp",
+   "w": 570,
+   "h": 706,
+   "alt": "Interior by Dmor Interiors, photo 2"
+  },
+  {
+   "id": "m004",
+   "src": "/media/m004.webp",
+   "w": 600,
+   "h": 450,
+   "alt": "Completed Projects by Dmor Interiors, photo 1"
+  },
+  {
+   "id": "m005",
+   "src": "/media/m005.webp",
+   "w": 600,
+   "h": 450,
+   "alt": "Completed Projects by Dmor Interiors, photo 2"
+  },
+  {
+   "id": "m006",
+   "src": "/media/m006.webp",
+   "w": 600,
+   "h": 400,
+   "alt": "On-Going Projects by Dmor Interiors, photo 1"
+  },
+  {
+   "id": "m007",
+   "src": "/media/m007.webp",
+   "w": 600,
+   "h": 400,
+   "alt": "On-Going Projects by Dmor Interiors, photo 2"
+  },
+  {
+   "id": "m008",
+   "src": "/media/m008.webp",
+   "w": 600,
+   "h": 400,
+   "alt": "On-Going Projects by Dmor Interiors, photo 3"
+  },
+  {
+   "id": "m009",
+   "src": "/media/m009.webp",
+   "w": 450,
+   "h": 500,
+   "alt": "Meet Our Leadership Team by Dmor Interiors, photo 1"
+  },
+  {
+   "id": "m010",
+   "src": "/media/m010.webp",
+   "w": 450,
+   "h": 500,
+   "alt": "Meet Our Leadership Team by Dmor Interiors, photo 2"
+  },
+  {
+   "id": "m011",
+   "src": "/media/m011.webp",
+   "w": 450,
+   "h": 500,
+   "alt": "Meet Our Leadership Team by Dmor Interiors, photo 3"
+  },
+  {
+   "id": "m012",
+   "src": "/media/m012.webp",
+   "w": 960,
+   "h": 892,
+   "alt": "Interior by Dmor Interiors, photo 11"
+  },
+  {
+   "id": "m018",
+   "src": "/media/m018.webp",
+   "w": 590,
+   "h": 476,
+   "alt": "House Re-Design by Dmor Interiors, photo 1"
+  },
+  {
+   "id": "m019",
+   "src": "/media/m019.webp",
+   "w": 590,
+   "h": 476,
+   "alt": "Interior Design by Dmor Interiors, photo 2"
+  },
+  {
+   "id": "m020",
+   "src": "/media/m020.webp",
+   "w": 518,
+   "h": 501,
+   "alt": "2D & 3D Layouts by Dmor Interiors, photo 1"
+  },
+  {
+   "id": "m021",
+   "src": "/media/m021.webp",
+   "w": 900,
+   "h": 476,
+   "alt": "Interior Design by Dmor Interiors, photo 1"
+  },
+  {
+   "id": "m022",
+   "src": "/media/m022.webp",
+   "w": 900,
+   "h": 476,
+   "alt": "Landscape Design by Dmor Interiors, photo 1"
+  },
+  {
+   "id": "m023",
+   "src": "/media/m023.webp",
+   "w": 900,
+   "h": 476,
+   "alt": "Retail & Commercial Spaces by Dmor Interiors, photo 1"
+  },
+  {
+   "id": "m024",
+   "src": "/media/m024.webp",
+   "w": 590,
+   "h": 476,
+   "alt": "Retail & Commercial Spaces by Dmor Interiors, photo 2"
+  },
+  {
+   "id": "m025",
+   "src": "/media/m025.webp",
+   "w": 900,
+   "h": 476,
+   "alt": "Decor & Styling by Dmor Interiors, photo 1"
+  },
+  {
+   "id": "m026",
+   "src": "/media/m026.webp",
+   "w": 590,
+   "h": 476,
+   "alt": "Decor & Styling by Dmor Interiors, photo 2"
+  },
+  {
+   "id": "m027",
+   "src": "/media/m027.webp",
+   "w": 590,
+   "h": 476,
+   "alt": "Decor & Styling by Dmor Interiors, photo 3"
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "from": "/",
+   "label": "Home",
+   "kind": "home"
+  },
+  {
+   "path": "/about",
+   "from": "/about",
+   "label": "About Us",
+   "kind": "about",
+   "more": "about-more"
+  },
+  {
+   "path": "/services",
+   "from": "/services",
+   "label": "Services",
+   "kind": "service",
+   "ref": "house-re-design"
+  },
+  {
+   "path": "/projects",
+   "from": "/projects",
+   "label": "Project",
+   "kind": "gallery",
+   "more": "projects-more"
+  },
+  {
+   "path": "/team",
+   "from": "/team",
+   "label": "Our Team",
+   "kind": "page",
+   "ref": "team"
+  },
+  {
+   "path": "/pricing",
+   "from": "/pricing",
+   "label": "Plans",
+   "kind": "page",
+   "ref": "pricing"
+  },
+  {
+   "path": "/faq",
+   "from": "/faq",
+   "label": "Faq",
+   "kind": "faq",
+   "ref": "faq"
+  },
+  {
+   "path": "/contact",
+   "from": "/contact",
+   "label": "Contact",
+   "kind": "contact"
+  },
+  {
+   "path": "/estimator/index",
+   "from": "/estimator/index",
+   "label": "Quick Estimation",
+   "kind": "page",
+   "ref": "estimator-index"
+  },
+  {
+   "path": "/interior-design",
+   "from": "/interior-design",
+   "label": "Interior Design",
+   "kind": "service",
+   "ref": "interior-design",
+   "more": "interior-design-more"
+  },
+  {
+   "path": "/landscape-design",
+   "from": "/landscape-design",
+   "label": "Landscape Design",
+   "kind": "service",
+   "ref": "landscape-design",
+   "more": "landscape-design-more"
+  },
+  {
+   "path": "/retail-commercial",
+   "from": "/retail-commercial",
+   "label": "Retail & Commercial Spaces",
+   "kind": "service",
+   "ref": "retail-and-commercial-spaces"
+  },
+  {
+   "path": "/decor-styling",
+   "from": "/decor-styling",
+   "label": "Decor & Styling",
+   "kind": "service",
+   "ref": "decor-and-styling"
+  },
+  {
+   "path": "/2d-3d-layout",
+   "from": "/2d-3d-layout",
+   "label": "2D & 3D Layouts",
+   "kind": "service",
+   "ref": "2d-and-3d-layouts",
+   "more": "2d-3d-layout-more"
+  }
+ ],
+ "menu": [
+  {
+   "label": "Home",
+   "path": "/",
+   "children": []
+  },
+  {
+   "label": "About Us",
+   "path": "/about",
+   "children": []
+  },
+  {
+   "label": "Services",
+   "path": "/services",
+   "children": []
+  },
+  {
+   "label": "Project",
+   "path": "/projects",
+   "children": []
+  },
+  {
+   "label": "Our Team",
+   "path": "/team",
+   "children": []
+  },
+  {
+   "label": "Plans",
+   "path": "/pricing",
+   "children": []
+  },
+  {
+   "label": "Faq",
+   "path": "/faq",
+   "children": []
+  },
+  {
+   "label": "Contact",
+   "path": "/contact",
+   "children": []
+  },
+  {
+   "label": "More",
+   "path": null,
+   "children": [
+    {
+     "label": "Quick Estimation",
+     "path": "/estimator/index"
+    }
+   ]
+  }
+ ],
+ "extraPages": [
+  {
+   "id": "about-more",
+   "title": "About Us",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Meet Our Leadership Team",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m009",
+      "m010",
+      "m011"
+     ]
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "projects-more",
+   "title": "Project",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Project",
+     "paragraphs": [
+      "Our current interior projects in progress"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Bachupally",
+     "paragraphs": [
+      "Some of our successfully completed interior design projects"
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "team",
+   "title": "Our Team",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Team",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Meet Our Leadership Team",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m009",
+      "m010",
+      "m011"
+     ]
+    }
+   ],
+   "faq": [],
+   "image": "m001"
+  },
+  {
+   "id": "pricing",
+   "title": "Plans",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Standard",
+     "paragraphs": [
+      "Smart, functional, and elegant design within a modest budget."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Ideal for Compact Homes",
+     "paragraphs": [
+      "GET STARTED"
+     ],
+     "list": [
+      "Space planning & layout suggestions",
+      "Basic 2D and 3D design views",
+      "Material and color consultation",
+      "Lighting and furniture ideas",
+      "Decor and styling support",
+      "Perfect for 1BHK/2BHK spaces"
+     ],
+     "images": []
+    },
+    {
+     "heading": "Premium",
+     "paragraphs": [
+      "Personalized and detailed design with premium features and finishes."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Tailored for Family Homes",
+     "paragraphs": [],
+     "list": [
+      "Includes all Standard package features",
+      "Custom furniture and decor design",
+      "Premium materials and finishes",
+      "Mood boards & style themes",
+      "Site supervision at key stages",
+      "Best for 2BHK/3BHK or duplex homes"
+     ],
+     "images": []
+    },
+    {
+     "heading": "Luxury",
+     "paragraphs": [
+      "High-end design with bespoke styling and complete turnkey execution."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "For Premium & Elite Spaces",
+     "paragraphs": [],
+     "list": [
+      "Everything from Premium package",
+      "Turnkey execution",
+      "Smart home consultation",
+      "Landscape and outdoor planning",
+      "Luxury materials and signature styling",
+      "Ideal for villas, bungalows"
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "faq",
+   "title": "Faq",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Faq",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m020"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "1. What services do you offer?",
+     "a": [
+      "We offer house re-design, interior design, landscaping, decor, 2D/3D layout plans, and retail/commercial space design."
+     ]
+    },
+    {
+     "q": "2. How much does an interior design project cost?",
+     "a": [
+      "Cost depends on project size, materials, and customization. We offer free consultations and estimates."
+     ]
+    },
+    {
+     "q": "3. Do you handle both design and execution?",
+     "a": [
+      "Yes, we manage the entire process—from concept to final execution and styling."
+     ]
+    },
+    {
+     "q": "4. How long does a typical project take?",
+     "a": [
+      "Timelines vary by project, but most residential interiors take 4 to 12 weeks."
+     ]
+    },
+    {
+     "q": "5. Do you provide 3D views before execution?",
+     "a": [
+      "Yes, we provide 2D layouts and 3D renders to help you visualize your space"
+     ]
+    },
+    {
+     "q": "6. What is the first step to start a project?",
+     "a": [
+      "Just book a consultation! We’ll discuss your needs, space, and design vision."
+     ]
+    }
+   ],
+   "image": "m001"
+  },
+  {
+   "id": "estimator-index",
+   "title": "Quick Estimation",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Estimate Your Project Cost",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "interior-design-more",
+   "title": "Interior Design",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Our Interior Design Process",
+     "paragraphs": [
+      "Let Dmor Interiors bring your dream interior to life in Hyderabad!"
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "landscape-design-more",
+   "title": "Landscape Design",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Why D’Mor is Efficient in Landscape Design",
+     "paragraphs": [],
+     "list": [
+      "Years of Experience – Proven expertise in Residential, Commercial & Hospitality Landscape Projects.",
+      "Customized Solutions – Tailored to suit your site conditions, design preferences, and lifestyle needs.",
+      "End-to-End Execution – We handle everything from concept to completion, including sourcing and labor management.",
+      "Efficient Project Management – Timely delivery with clear budgeting and seamless coordination."
+     ],
+     "images": []
+    },
+    {
+     "heading": "How We Analyze Your Space and Requirements",
+     "paragraphs": [
+      "Before we sketch your garden or outdoor area, we deeply analyze your space, lifestyle needs, and budget. Our process includes:"
+     ],
+     "list": [
+      "Site Survey – Measurement, slope analysis, sun direction, and soil type evaluation.",
+      "Client Consultation – Understanding your preferences, functional needs, and creative vision.",
+      "Budget Planning – Smart and scalable designs"
+     ],
+     "images": []
+    },
+    {
+     "heading": "Bring Your Outdoors to Life with D’Mor",
+     "paragraphs": [
+      "This requirement-based zoning ensures functionality, aesthetics, and optimized use of space."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Ready to transform your space?",
+     "paragraphs": [
+      "Contact us today for a personalized landscape consultation!"
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "2d-3d-layout-more",
+   "title": "2D & 3D Layouts",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Why Choose D'More for 2D & 3D Layouts?",
+     "paragraphs": [],
+     "list": [
+      "🎯 Highly Accurate Planning and Measurements",
+      "🎨 Realistic, Customized 3D Renders",
+      "🔥 Fast Turnaround and Revisions",
+      "💬 Smooth Collaboration with Architects, MEP Teams, and Vendors",
+      "📈 Project Success from Design to Execution"
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  }
+ ]
+}

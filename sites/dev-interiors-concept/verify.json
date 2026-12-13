@@ -1,18 +1,18 @@
 {
  "passed": false,
- "at": "2026-12-13T06:13:52.323Z",
+ "at": "2026-12-13T06:43:56.012Z",
  "lighthouse": {
-  "perf": 92,
+  "perf": 93,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 3,
+  "lcp_s": 2.9,
   "cls": 0,
-  "tbt_ms": 14,
+  "tbt_ms": 9,
   "weight_kb": 639,
   "runs": [
    92,
-   92,
-   92
+   93,
+   93
   ]
  },
  "results": [
@@ -74,7 +74,7 @@
   {
    "check": "page transition (nav click) works",
    "pass": false,
-   "details": "url http://127.0.0.1:45171/, wanted an inner page in the menu"
+   "details": "url http://127.0.0.1:40101/, wanted an inner page in the menu"
   },
   {
    "check": "navigation reads well (one row, no overlaps, no repeats, real labels)",
@@ -84,7 +84,7 @@
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 0.52 s, 574 KB loaded before scrolling (158 KB JS)"
+   "details": "LCP 0.50 s, 574 KB loaded before scrolling (158 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
@@ -139,12 +139,12 @@
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "341 frames, 95th percentile 16.8 ms, 0 over 50 ms"
+   "details": "294 frames, 95th percentile 16.8 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":92,\"a11y\":100,\"bp\":100,\"lcp_s\":3,\"cls\":0,\"tbt_ms\":14,\"weight_kb\":639,\"runs\":[92,92,92]}"
+   "details": "{\"perf\":93,\"a11y\":100,\"bp\":100,\"lcp_s\":2.9,\"cls\":0,\"tbt_ms\":9,\"weight_kb\":639,\"runs\":[92,93,93]}"
   }
  ]
 }

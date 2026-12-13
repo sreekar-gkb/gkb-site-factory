@@ -1,0 +1,614 @@
+{
+ "decorative": [
+  "m003",
+  "m013",
+  "m014",
+  "m015",
+  "m016",
+  "m017",
+  "m028",
+  "m029",
+  "m030"
+ ],
+ "business": {
+  "phones": [
+   "+91 89770 66990"
+  ],
+  "emails": [
+   "support@dmorinterios.com",
+   "support@dmorinteriors.com"
+  ]
+ },
+ "description": [
+  "/",
+  15
+ ],
+ "hero": {
+  "heading": [
+   "/",
+   4
+  ],
+  "sub": [
+   "/",
+   5
+  ],
+  "image": "m001",
+  "ctas": [
+   "Get Free Consultation",
+   "Discover Now"
+  ]
+ },
+ "stats": {
+  "items": [
+   [
+    "10+",
+    [
+     "/services",
+     10,
+     0
+    ]
+   ],
+   [
+    "200+",
+    [
+     "/about",
+     12
+    ]
+   ]
+  ]
+ },
+ "intro": {
+  "eyebrow": "About Us",
+  "heading": [
+   "/",
+   14
+  ],
+  "paragraphs": [
+   [
+    "/",
+    15
+   ],
+   [
+    "/",
+    16
+   ],
+   [
+    "/",
+    17
+   ]
+  ],
+  "image": "m002",
+  "link": "Learn More"
+ },
+ "services": {
+  "heading": [
+   "/",
+   21
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     23
+    ],
+    "text": [
+     "/",
+     24
+    ],
+    "image": "m021"
+   },
+   {
+    "title": [
+     "/",
+     25
+    ],
+    "text": [
+     "/",
+     26
+    ],
+    "image": "m018"
+   },
+   {
+    "title": [
+     "/",
+     27
+    ],
+    "text": [
+     "/",
+     28
+    ],
+    "image": "m022"
+   },
+   {
+    "title": [
+     "/",
+     29
+    ],
+    "text": [
+     "/",
+     30
+    ],
+    "image": "m023"
+   },
+   {
+    "title": [
+     "/",
+     31
+    ],
+    "text": [
+     "/",
+     32
+    ],
+    "image": "m025"
+   },
+   {
+    "title": [
+     "/",
+     33
+    ],
+    "text": [
+     "/",
+     34
+    ],
+    "image": "m020"
+   }
+  ]
+ },
+ "servicePages": [
+  {
+   "title": [
+    "/interior-design",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/interior-design",
+     3
+    ],
+    [
+     "/interior-design",
+     6
+    ]
+   ],
+   "list": [
+    "/interior-design",
+    5
+   ],
+   "images": [
+    "m021",
+    "m019"
+   ]
+  },
+  {
+   "title": [
+    "/services",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/services",
+     4
+    ],
+    [
+     "/services",
+     8
+    ],
+    [
+     "/services",
+     11
+    ]
+   ],
+   "list": [
+    "/services",
+    7
+   ],
+   "images": [
+    "m018",
+    "m019"
+   ]
+  },
+  {
+   "title": [
+    "/landscape-design",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/landscape-design",
+     3
+    ],
+    [
+     "/landscape-design",
+     4
+    ],
+    [
+     "/landscape-design",
+     8
+    ],
+    [
+     "/landscape-design",
+     15
+    ]
+   ],
+   "list": [
+    "/landscape-design",
+    6
+   ],
+   "images": [
+    "m022",
+    "m018"
+   ]
+  },
+  {
+   "title": [
+    "/retail-commercial",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/retail-commercial",
+     4
+    ],
+    [
+     "/retail-commercial",
+     7
+    ]
+   ],
+   "list": [
+    "/retail-commercial",
+    6
+   ],
+   "images": [
+    "m023",
+    "m024"
+   ]
+  },
+  {
+   "title": [
+    "/decor-styling",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/decor-styling",
+     3
+    ],
+    [
+     "/decor-styling",
+     6
+    ],
+    [
+     "/decor-styling",
+     8
+    ],
+    [
+     "/decor-styling",
+     10
+    ],
+    [
+     "/decor-styling",
+     12
+    ]
+   ],
+   "images": [
+    "m025",
+    "m026",
+    "m027"
+   ]
+  },
+  {
+   "title": [
+    "/2d-3d-layout",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/2d-3d-layout",
+     3
+    ]
+   ],
+   "list": [
+    "/2d-3d-layout",
+    5
+   ],
+   "images": [
+    "m020"
+   ]
+  }
+ ],
+ "highlights": {
+  "heading": [
+   "/services",
+   9
+  ],
+  "items": [
+   {
+    "title": [
+     "/interior-design",
+     7
+    ],
+    "text": [
+     "/interior-design",
+     8,
+     0
+    ]
+   },
+   {
+    "title": [
+     "/services",
+     9
+    ],
+    "text": [
+     "/services",
+     10,
+     0
+    ]
+   },
+   {
+    "title": [
+     "/retail-commercial",
+     3
+    ],
+    "text": [
+     "/retail-commercial",
+     8,
+     1
+    ]
+   }
+  ]
+ },
+ "featured": {
+  "heading": [
+   "/",
+   36
+  ],
+  "images": [
+   "m004",
+   "m005",
+   "m006",
+   "m007",
+   "m008",
+   "m012",
+   "m019",
+   "m024"
+  ]
+ },
+ "testimonials": {
+  "heading": [
+   "/",
+   75
+  ],
+  "intro": [
+   "/",
+   76
+  ],
+  "items": [
+   [
+    [
+     "/about",
+     19
+    ],
+    [
+     "/about",
+     20
+    ],
+    [
+     "/about",
+     21
+    ]
+   ],
+   [
+    [
+     "/about",
+     22
+    ],
+    [
+     "/about",
+     23
+    ],
+    [
+     "/about",
+     24
+    ]
+   ],
+   [
+    [
+     "/about",
+     25
+    ],
+    [
+     "/about",
+     26
+    ],
+    null
+   ]
+  ]
+ },
+ "process": {
+  "heading": [
+   "/",
+   71
+  ],
+  "steps": [
+   [
+    [
+     "/",
+     73,
+     0
+    ],
+    [
+     "/interior-design",
+     10,
+     0
+    ]
+   ],
+   [
+    [
+     "/",
+     73,
+     1
+    ],
+    [
+     "/interior-design",
+     10,
+     2
+    ]
+   ],
+   [
+    [
+     "/",
+     73,
+     2
+    ],
+    [
+     "/interior-design",
+     10,
+     3
+    ]
+   ]
+  ]
+ },
+ "aboutPage": {
+  "heading": [
+   "/about",
+   1
+  ],
+  "intro": [
+   [
+    "/about",
+    5
+   ],
+   [
+    "/about",
+    6
+   ],
+   [
+    "/about",
+    7
+   ],
+   [
+    "/about",
+    8
+   ]
+  ],
+  "sections": [
+   {
+    "heading": [
+     "/services",
+     9
+    ],
+    "paragraphs": [
+     [
+      "/services",
+      10,
+      0
+     ],
+     [
+      "/services",
+      10,
+      1
+     ],
+     [
+      "/services",
+      10,
+      2
+     ],
+     [
+      "/services",
+      10,
+      3
+     ],
+     [
+      "/services",
+      10,
+      4
+     ]
+    ]
+   }
+  ],
+  "images": [
+   "m002",
+   "m012"
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": [
+     "/",
+     38
+    ],
+    "images": [
+     "m004",
+     "m005"
+    ]
+   },
+   {
+    "title": [
+     "/",
+     50
+    ],
+    "images": [
+     "m006",
+     "m007",
+     "m008"
+    ]
+   }
+  ]
+ },
+ "contact": {
+  "heading": [
+   "/contact",
+   1
+  ],
+  "intro": [
+   "/contact",
+   4
+  ]
+ },
+ "labels": {
+  "about": "About Us",
+  "services": "Our Services",
+  "gallery": "Projects",
+  "contact": "Contact Us"
+ },
+ "pages": {
+  "/faq": "faq",
+  "/projects": "gallery",
+  "/pricing": "page",
+  "/estimator/index": "page",
+  "/team": "page"
+ },
+ "footer": {
+  "about": [
+   "/",
+   15
+  ],
+  "services": [
+   [
+    "/",
+    23
+   ],
+   [
+    "/",
+    25
+   ],
+   [
+    "/",
+    27
+   ],
+   [
+    "/",
+    29
+   ],
+   [
+    "/",
+    31
+   ],
+   [
+    "/",
+    33
+   ]
+  ]
+ }
+}

@@ -1,0 +1,604 @@
+{
+ "brandTheme": {
+  "fonts": "Commissioner + Poppins (theirs: {\"heading\":\"Commissioner, sans-serif\",\"body\":\"Poppins, \\\"Segoe UI\\\", sans-serif\"})",
+  "mode": "dark",
+  "ground": "neutral",
+  "measured": {
+   "mode": "dark",
+   "light": 0,
+   "main": "#0e0e0e",
+   "dark": "#0e0e0e"
+  }
+ },
+ "brandColours": [
+  "#c0c060",
+  "#d8d890",
+  "#c0c078",
+  "#c9a24d",
+  "#df8133"
+ ],
+ "round1": {
+  "choice": {
+   "accent": "#c9a24d",
+   "ground": "neutral",
+   "fontPair": "own-commissioner-poppins",
+   "motion": "drift",
+   "radius": "soft",
+   "mode": "dark",
+   "rhythm": "ground-first",
+   "shape": "arch",
+   "cards": "glass",
+   "buttons": "pill",
+   "heads": "italic",
+   "eyebrow": "dot",
+   "texture": "none",
+   "recipe": {
+    "hero": "arch",
+    "about": "badge",
+    "services": "stack",
+    "highlights": "photo",
+    "projects": "mosaic",
+    "stats": "band",
+    "process": "cards",
+    "reviews": "grid",
+    "logos": "cards",
+    "cta": "card",
+    "pageHero": "centered",
+    "footer": "panel"
+   },
+   "params": {
+    "hero": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "flat"
+    },
+    "about": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "line"
+    },
+    "services": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "layered"
+    },
+    "highlights": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "layered"
+    },
+    "projects": {
+     "orn": "none",
+     "align": "center",
+     "plane": "layered"
+    },
+    "stats": {
+     "align": "center"
+    },
+    "process": {
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    },
+    "reviews": {
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    },
+    "logos": {
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    },
+    "cta": {
+     "flip": "no",
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    },
+    "pageHero": {
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "layered"
+    },
+    "footer": {
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    },
+    "motion": {
+     "reveal": "rise",
+     "pace": "even"
+    }
+   },
+   "why": "A dark‑espresso ground with soft rounded cues and glassy cards gives D'mor a premium, tactile feel that highlights its gold accent while showcasing its 10‑year legacy and high‑end residential/commercial portfolio.",
+   "model": "openai/gpt-oss-120b"
+  },
+  "problems": []
+ },
+ "layouts": {
+  "hero": {
+   "variant": "arch",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "about": {
+   "variant": "badge",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "line"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "services": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "highlights": {
+   "variant": "photo",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "projects": {
+   "variant": "mosaic",
+   "params": {
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "stats": {
+   "variant": "band",
+   "params": {
+    "align": "center"
+   },
+   "why": "model"
+  },
+  "process": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "reviews": {
+   "variant": "grid",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "logos": {
+   "variant": "cards",
+   "shown": false
+  },
+  "cta": {
+   "variant": "card",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "pageHero": {
+   "variant": "centered",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "footer": {
+   "variant": "panel",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "motion": {
+   "variant": "drift",
+   "params": {
+    "reveal": "rise",
+    "pace": "even"
+   },
+   "why": "model"
+  }
+ },
+ "capacity": {
+  "hero": {
+   "variants": 9,
+   "unusedVariants": 0,
+   "layouts": 324,
+   "usedLayouts": 13,
+   "unusedLayouts": 311
+  },
+  "about": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 312,
+   "usedLayouts": 11,
+   "unusedLayouts": 301
+  },
+  "services": {
+   "variants": 8,
+   "unusedVariants": 0,
+   "layouts": 352,
+   "usedLayouts": 13,
+   "unusedLayouts": 339
+  },
+  "highlights": {
+   "variants": 7,
+   "unusedVariants": 1,
+   "layouts": 156,
+   "usedLayouts": 7,
+   "unusedLayouts": 149
+  },
+  "projects": {
+   "variants": 8,
+   "unusedVariants": 2,
+   "layouts": 352,
+   "usedLayouts": 7,
+   "unusedLayouts": 345
+  },
+  "stats": {
+   "variants": 6,
+   "unusedVariants": 1,
+   "layouts": 114,
+   "usedLayouts": 9,
+   "unusedLayouts": 105
+  },
+  "process": {
+   "variants": 6,
+   "unusedVariants": 2,
+   "layouts": 88,
+   "usedLayouts": 4,
+   "unusedLayouts": 84
+  },
+  "reviews": {
+   "variants": 6,
+   "unusedVariants": 1,
+   "layouts": 128,
+   "usedLayouts": 5,
+   "unusedLayouts": 123
+  },
+  "logos": {
+   "variants": 6,
+   "unusedVariants": 4,
+   "layouts": 64,
+   "usedLayouts": 2,
+   "unusedLayouts": 62
+  },
+  "cta": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 88,
+   "usedLayouts": 13,
+   "unusedLayouts": 75
+  },
+  "pageHero": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 154,
+   "usedLayouts": 12,
+   "unusedLayouts": 142
+  },
+  "footer": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 56,
+   "usedLayouts": 12,
+   "unusedLayouts": 44
+  },
+  "motion": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 48,
+   "usedLayouts": 13,
+   "unusedLayouts": 35
+  }
+ },
+ "spec": {
+  "palette": {
+   "bg": "#141312",
+   "surface": "#1e1c1a",
+   "raised": "#292624",
+   "ink": "#f2ede9",
+   "muted": "#afa8a1",
+   "accent": "#c9a24d",
+   "accentInk": "#141312",
+   "accentText": "#c9a24d",
+   "paper": "#f8f5f0",
+   "paperInk": "#1c1917",
+   "paperMuted": "#6a635e",
+   "paperAccent": "#7b6025"
+  },
+  "fonts": {
+   "display": "Commissioner",
+   "body": "Poppins",
+   "css": "https://fonts.googleapis.com/css2?family=Commissioner:wght@600&family=Poppins:wght@400;600&display=swap",
+   "weight": 600
+  },
+  "motion": "drift",
+  "radius": "soft",
+  "home": "practice",
+  "pageImages": {
+   "about": "m005",
+   "products": "m007",
+   "services": "m012",
+   "process": "m019",
+   "careers": "m020",
+   "gallery": "m021",
+   "clients": "m023",
+   "team": "m024",
+   "news": "m022",
+   "blog": "m025",
+   "contact": "m005"
+  },
+  "fontPair": "own-commissioner-poppins",
+  "ground": "neutral",
+  "brandAccent": "#c9a24d",
+  "mode": "dark",
+  "rhythm": "ground-first",
+  "shape": "arch",
+  "cards": "glass",
+  "buttons": "pill",
+  "heads": "italic",
+  "eyebrow": "dot",
+  "texture": "none",
+  "recipe": {
+   "hero": "arch",
+   "about": "badge",
+   "services": "stack",
+   "highlights": "photo",
+   "projects": "mosaic",
+   "stats": "band",
+   "process": "cards",
+   "reviews": "grid",
+   "logos": "cards",
+   "cta": "card",
+   "pageHero": "centered",
+   "footer": "panel"
+  },
+  "params": {
+   "hero": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "about": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "line"
+   },
+   "services": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "highlights": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "projects": {
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   },
+   "stats": {
+    "align": "center"
+   },
+   "process": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "reviews": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "logos": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "cta": {
+    "flip": "no",
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "pageHero": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "footer": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "motion": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "arch",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "about": {
+    "variant": "badge",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "line"
+    }
+   },
+   "services": {
+    "variant": "stack",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "layered"
+    }
+   },
+   "highlights": {
+    "variant": "photo",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "layered"
+    }
+   },
+   "projects": {
+    "variant": "mosaic",
+    "params": {
+     "orn": "none",
+     "align": "center",
+     "plane": "layered"
+    }
+   },
+   "stats": {
+    "variant": "band",
+    "params": {
+     "align": "center"
+    }
+   },
+   "process": {
+    "variant": "cards",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    }
+   },
+   "reviews": {
+    "variant": "grid",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    }
+   },
+   "logos": null,
+   "cta": {
+    "variant": "card",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    }
+   },
+   "pageHero": {
+    "variant": "centered",
+    "params": {
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "layered"
+    }
+   },
+   "footer": {
+    "variant": "panel",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    }
+   },
+   "motion": {
+    "variant": "drift",
+    "params": {
+     "reveal": "rise",
+     "pace": "even"
+    }
+   }
+  },
+  "note": "A dark‑espresso ground with soft rounded cues and glassy cards gives D'mor a premium, tactile feel that highlights its gold accent while showcasing its 10‑year legacy and high‑end residential/commercial portfolio. (chosen by openai/gpt-oss-120b; brand colours #c0c060, #d8d890, #c0c078, #c9a24d, #df8133)"
+ },
+ "contrast": [
+  {
+   "pair": "ink on bg",
+   "ratio": 15.96
+  },
+  {
+   "pair": "muted on bg",
+   "ratio": 7.9
+  },
+  {
+   "pair": "muted on surface",
+   "ratio": 7.23
+  },
+  {
+   "pair": "accentText on bg",
+   "ratio": 7.74
+  },
+  {
+   "pair": "accentText on surface",
+   "ratio": 7.09
+  },
+  {
+   "pair": "accentInk on accent",
+   "ratio": 7.74
+  },
+  {
+   "pair": "paperInk on paper",
+   "ratio": 16.08
+  },
+  {
+   "pair": "paperMuted on paper",
+   "ratio": 5.43
+  },
+  {
+   "pair": "paperAccent on paper",
+   "ratio": 5.45
+  },
+  {
+   "pair": "paperMuted on paperSurface",
+   "ratio": 4.74
+  },
+  {
+   "pair": "paperAccent on paperSurface",
+   "ratio": 4.76
+  }
+ ]
+}

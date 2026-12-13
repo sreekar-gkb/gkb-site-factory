@@ -1,0 +1,33 @@
+{
+ "source": "gemini-3.8-flash",
+ "hero": "m001",
+ "intro": "m018",
+ "featured": [
+  "m005",
+  "m007",
+  "m012",
+  "m019",
+  "m020",
+  "m021",
+  "m023",
+  "m024"
+ ],
+ "logos": [],
+ "people": [
+  "m009",
+  "m010",
+  "m011"
+ ],
+ "decorative": [
+  "m003",
+  "m013",
+  "m014",
+  "m015",
+  "m016",
+  "m017",
+  "m028",
+  "m029",
+  "m030"
+ ],
+ "notes": "Features several high-quality modern residential renders and photos alongside some dark corrupted banners and client testimonial portraits."
+}
