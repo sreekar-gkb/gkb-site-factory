@@ -1,0 +1,224 @@
+{
+ "palette": {
+  "bg": "#141312",
+  "surface": "#1e1c1a",
+  "raised": "#292624",
+  "ink": "#f2ede9",
+  "muted": "#afa8a1",
+  "accent": "#7a4622",
+  "accentInk": "#ffffff",
+  "accentText": "#cb7d46",
+  "paper": "#f8f3f0",
+  "paperInk": "#1c1917",
+  "paperMuted": "#6a635e",
+  "paperAccent": "#7a4622"
+ },
+ "fonts": {
+  "display": "Fraunces",
+  "body": "Manrope",
+  "css": "https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Manrope:wght@400;600&display=swap",
+  "weight": 600
+ },
+ "motion": "drift",
+ "radius": "soft",
+ "home": "practice",
+ "pageImages": {
+  "about": "m043",
+  "products": "m044",
+  "services": "m046",
+  "process": "m063",
+  "careers": "m064",
+  "gallery": "m065",
+  "clients": "m135",
+  "team": "m083",
+  "news": "m142",
+  "blog": "m193",
+  "contact": "m198"
+ },
+ "fontPair": "own-fraunces-manrope",
+ "ground": "neutral",
+ "brandAccent": "#7a4622",
+ "mode": "dark",
+ "rhythm": "ground-first",
+ "shape": "arch",
+ "cards": "glass",
+ "buttons": "pill",
+ "heads": "caps",
+ "eyebrow": "dot",
+ "texture": "none",
+ "recipe": {
+  "hero": "editorial",
+  "about": "layers",
+  "services": "stack",
+  "highlights": "photo",
+  "projects": "wall",
+  "stats": "ticker",
+  "process": "zigzag",
+  "reviews": "grid",
+  "logos": "grid",
+  "cta": "accent",
+  "pageHero": "type",
+  "footer": "wordmark"
+ },
+ "params": {
+  "hero": {
+   "align": "center"
+  },
+  "about": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "layered"
+  },
+  "services": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "layered"
+  },
+  "highlights": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "layered"
+  },
+  "projects": {
+   "ratio": "auto",
+   "orn": "none",
+   "align": "center",
+   "plane": "layered"
+  },
+  "stats": {
+   "flip": "no",
+   "orn": "none"
+  },
+  "process": {
+   "flip": "no",
+   "orn": "none",
+   "plane": "layered"
+  },
+  "reviews": {
+   "orn": "none",
+   "align": "center",
+   "plane": "layered"
+  },
+  "logos": {
+   "orn": "none",
+   "align": "center",
+   "plane": "layered"
+  },
+  "cta": {
+   "orn": "none",
+   "align": "center"
+  },
+  "pageHero": {
+   "orn": "none",
+   "align": "start"
+  },
+  "footer": {
+   "orn": "none",
+   "align": "center"
+  },
+  "motion": {
+   "reveal": "rise",
+   "pace": "even"
+  }
+ },
+ "layout": {
+  "hero": {
+   "variant": "editorial",
+   "params": {
+    "align": "center"
+   }
+  },
+  "about": {
+   "variant": "layers",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   }
+  },
+  "services": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   }
+  },
+  "highlights": {
+   "variant": "photo",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   }
+  },
+  "projects": {
+   "variant": "wall",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   }
+  },
+  "stats": {
+   "variant": "ticker",
+   "params": {
+    "flip": "no",
+    "orn": "none"
+   }
+  },
+  "process": {
+   "variant": "zigzag",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "layered"
+   }
+  },
+  "reviews": {
+   "variant": "grid",
+   "params": {
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   }
+  },
+  "logos": null,
+  "cta": {
+   "variant": "accent",
+   "params": {
+    "orn": "none",
+    "align": "center"
+   }
+  },
+  "pageHero": {
+   "variant": "type",
+   "params": {
+    "orn": "none",
+    "align": "start"
+   }
+  },
+  "footer": {
+   "variant": "wordmark",
+   "params": {
+    "orn": "none",
+    "align": "center"
+   }
+  },
+  "motion": {
+   "variant": "drift",
+   "params": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  }
+ },
+ "note": " (chosen by openai/gpt-oss-120b; brand colours #c09060, #c09078, #c0a878, #9d592a, #d09a40, #dca54a)"
+}

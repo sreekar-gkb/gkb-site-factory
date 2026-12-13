@@ -1,0 +1,592 @@
+{
+ "brandTheme": {
+  "fonts": "Fraunces + Manrope (theirs: {\"heading\":\"Fraunces, Georgia, serif\",\"body\":\"Manrope, sans-serif\"})",
+  "mode": "dark",
+  "ground": "neutral",
+  "measured": {
+   "mode": "dark",
+   "light": 0.02,
+   "main": "#000000",
+   "dark": "#000000"
+  }
+ },
+ "brandColours": [
+  "#c09060",
+  "#c09078",
+  "#c0a878",
+  "#9d592a",
+  "#d09a40",
+  "#dca54a"
+ ],
+ "round1": {
+  "choice": {
+   "accent": "#7a4622",
+   "ground": "neutral",
+   "fontPair": "own-fraunces-manrope",
+   "motion": "drift",
+   "radius": "soft",
+   "mode": "dark",
+   "rhythm": "ground-first",
+   "shape": "arch",
+   "cards": "glass",
+   "buttons": "pill",
+   "heads": "caps",
+   "eyebrow": "dot",
+   "texture": "none",
+   "recipe": {
+    "hero": "editorial",
+    "about": "layers",
+    "services": "stack",
+    "highlights": "photo",
+    "projects": "wall",
+    "stats": "ticker",
+    "process": "zigzag",
+    "reviews": "grid",
+    "logos": "grid",
+    "cta": "accent",
+    "pageHero": "type",
+    "footer": "wordmark"
+   },
+   "params": {
+    "hero": {
+     "align": "center"
+    },
+    "about": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "layered"
+    },
+    "services": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "layered"
+    },
+    "highlights": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "layered"
+    },
+    "projects": {
+     "ratio": "auto",
+     "orn": "none",
+     "align": "center",
+     "plane": "layered"
+    },
+    "stats": {
+     "flip": "no",
+     "orn": "none"
+    },
+    "process": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "layered"
+    },
+    "reviews": {
+     "orn": "none",
+     "align": "center",
+     "plane": "layered"
+    },
+    "logos": {
+     "orn": "none",
+     "align": "center",
+     "plane": "layered"
+    },
+    "cta": {
+     "orn": "none",
+     "align": "center"
+    },
+    "pageHero": {
+     "orn": "none",
+     "align": "start"
+    },
+    "footer": {
+     "orn": "none",
+     "align": "center"
+    },
+    "motion": {
+     "reveal": "rise",
+     "pace": "even"
+    }
+   },
+   "model": "openai/gpt-oss-120b"
+  },
+  "problems": []
+ },
+ "layouts": {
+  "hero": {
+   "variant": "editorial",
+   "params": {
+    "align": "center"
+   },
+   "why": "model"
+  },
+  "about": {
+   "variant": "layers",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "services": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "highlights": {
+   "variant": "photo",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "projects": {
+   "variant": "wall",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "stats": {
+   "variant": "ticker",
+   "params": {
+    "flip": "no",
+    "orn": "none"
+   },
+   "why": "model"
+  },
+  "process": {
+   "variant": "zigzag",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "why": "steps is used by home-swarga-concept"
+  },
+  "reviews": {
+   "variant": "grid",
+   "params": {
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "logos": {
+   "variant": "grid",
+   "shown": false
+  },
+  "cta": {
+   "variant": "accent",
+   "params": {
+    "orn": "none",
+    "align": "center"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "pageHero": {
+   "variant": "type",
+   "params": {
+    "orn": "none",
+    "align": "start"
+   },
+   "why": "model"
+  },
+  "footer": {
+   "variant": "wordmark",
+   "params": {
+    "orn": "none",
+    "align": "center"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "motion": {
+   "variant": "drift",
+   "params": {
+    "reveal": "rise",
+    "pace": "even"
+   },
+   "why": "model"
+  }
+ },
+ "capacity": {
+  "hero": {
+   "variants": 9,
+   "unusedVariants": 0,
+   "layouts": 324,
+   "usedLayouts": 13,
+   "unusedLayouts": 311
+  },
+  "about": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 312,
+   "usedLayouts": 11,
+   "unusedLayouts": 301
+  },
+  "services": {
+   "variants": 8,
+   "unusedVariants": 0,
+   "layouts": 352,
+   "usedLayouts": 13,
+   "unusedLayouts": 339
+  },
+  "highlights": {
+   "variants": 7,
+   "unusedVariants": 1,
+   "layouts": 156,
+   "usedLayouts": 7,
+   "unusedLayouts": 149
+  },
+  "projects": {
+   "variants": 8,
+   "unusedVariants": 2,
+   "layouts": 352,
+   "usedLayouts": 7,
+   "unusedLayouts": 345
+  },
+  "stats": {
+   "variants": 6,
+   "unusedVariants": 1,
+   "layouts": 114,
+   "usedLayouts": 9,
+   "unusedLayouts": 105
+  },
+  "process": {
+   "variants": 6,
+   "unusedVariants": 2,
+   "layouts": 88,
+   "usedLayouts": 4,
+   "unusedLayouts": 84
+  },
+  "reviews": {
+   "variants": 6,
+   "unusedVariants": 1,
+   "layouts": 128,
+   "usedLayouts": 5,
+   "unusedLayouts": 123
+  },
+  "logos": {
+   "variants": 6,
+   "unusedVariants": 4,
+   "layouts": 64,
+   "usedLayouts": 2,
+   "unusedLayouts": 62
+  },
+  "cta": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 88,
+   "usedLayouts": 13,
+   "unusedLayouts": 75
+  },
+  "pageHero": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 154,
+   "usedLayouts": 12,
+   "unusedLayouts": 142
+  },
+  "footer": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 56,
+   "usedLayouts": 12,
+   "unusedLayouts": 44
+  },
+  "motion": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 48,
+   "usedLayouts": 13,
+   "unusedLayouts": 35
+  }
+ },
+ "spec": {
+  "palette": {
+   "bg": "#141312",
+   "surface": "#1e1c1a",
+   "raised": "#292624",
+   "ink": "#f2ede9",
+   "muted": "#afa8a1",
+   "accent": "#7a4622",
+   "accentInk": "#ffffff",
+   "accentText": "#cb7d46",
+   "paper": "#f8f3f0",
+   "paperInk": "#1c1917",
+   "paperMuted": "#6a635e",
+   "paperAccent": "#7a4622"
+  },
+  "fonts": {
+   "display": "Fraunces",
+   "body": "Manrope",
+   "css": "https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Manrope:wght@400;600&display=swap",
+   "weight": 600
+  },
+  "motion": "drift",
+  "radius": "soft",
+  "home": "practice",
+  "pageImages": {
+   "about": "m043",
+   "products": "m044",
+   "services": "m046",
+   "process": "m063",
+   "careers": "m064",
+   "gallery": "m065",
+   "clients": "m135",
+   "team": "m083",
+   "news": "m142",
+   "blog": "m193",
+   "contact": "m198"
+  },
+  "fontPair": "own-fraunces-manrope",
+  "ground": "neutral",
+  "brandAccent": "#7a4622",
+  "mode": "dark",
+  "rhythm": "ground-first",
+  "shape": "arch",
+  "cards": "glass",
+  "buttons": "pill",
+  "heads": "caps",
+  "eyebrow": "dot",
+  "texture": "none",
+  "recipe": {
+   "hero": "editorial",
+   "about": "layers",
+   "services": "stack",
+   "highlights": "photo",
+   "projects": "wall",
+   "stats": "ticker",
+   "process": "zigzag",
+   "reviews": "grid",
+   "logos": "grid",
+   "cta": "accent",
+   "pageHero": "type",
+   "footer": "wordmark"
+  },
+  "params": {
+   "hero": {
+    "align": "center"
+   },
+   "about": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "services": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "highlights": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "projects": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   },
+   "stats": {
+    "flip": "no",
+    "orn": "none"
+   },
+   "process": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "reviews": {
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   },
+   "logos": {
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   },
+   "cta": {
+    "orn": "none",
+    "align": "center"
+   },
+   "pageHero": {
+    "orn": "none",
+    "align": "start"
+   },
+   "footer": {
+    "orn": "none",
+    "align": "center"
+   },
+   "motion": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "editorial",
+    "params": {
+     "align": "center"
+    }
+   },
+   "about": {
+    "variant": "layers",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "layered"
+    }
+   },
+   "services": {
+    "variant": "stack",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "layered"
+    }
+   },
+   "highlights": {
+    "variant": "photo",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "layered"
+    }
+   },
+   "projects": {
+    "variant": "wall",
+    "params": {
+     "ratio": "auto",
+     "orn": "none",
+     "align": "center",
+     "plane": "layered"
+    }
+   },
+   "stats": {
+    "variant": "ticker",
+    "params": {
+     "flip": "no",
+     "orn": "none"
+    }
+   },
+   "process": {
+    "variant": "zigzag",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "layered"
+    }
+   },
+   "reviews": {
+    "variant": "grid",
+    "params": {
+     "orn": "none",
+     "align": "center",
+     "plane": "layered"
+    }
+   },
+   "logos": null,
+   "cta": {
+    "variant": "accent",
+    "params": {
+     "orn": "none",
+     "align": "center"
+    }
+   },
+   "pageHero": {
+    "variant": "type",
+    "params": {
+     "orn": "none",
+     "align": "start"
+    }
+   },
+   "footer": {
+    "variant": "wordmark",
+    "params": {
+     "orn": "none",
+     "align": "center"
+    }
+   },
+   "motion": {
+    "variant": "drift",
+    "params": {
+     "reveal": "rise",
+     "pace": "even"
+    }
+   }
+  },
+  "note": " (chosen by openai/gpt-oss-120b; brand colours #c09060, #c09078, #c0a878, #9d592a, #d09a40, #dca54a)"
+ },
+ "contrast": [
+  {
+   "pair": "ink on bg",
+   "ratio": 15.96
+  },
+  {
+   "pair": "muted on bg",
+   "ratio": 7.9
+  },
+  {
+   "pair": "muted on surface",
+   "ratio": 7.23
+  },
+  {
+   "pair": "accentText on bg",
+   "ratio": 5.8
+  },
+  {
+   "pair": "accentText on surface",
+   "ratio": 5.31
+  },
+  {
+   "pair": "accentInk on accent",
+   "ratio": 7.7
+  },
+  {
+   "pair": "paperInk on paper",
+   "ratio": 15.88
+  },
+  {
+   "pair": "paperMuted on paper",
+   "ratio": 5.36
+  },
+  {
+   "pair": "paperAccent on paper",
+   "ratio": 6.99
+  },
+  {
+   "pair": "paperMuted on paperSurface",
+   "ratio": 4.68
+  },
+  {
+   "pair": "paperAccent on paperSurface",
+   "ratio": 6.11
+  }
+ ]
+}

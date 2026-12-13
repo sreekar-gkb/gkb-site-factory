@@ -1,0 +1,50 @@
+{
+ "started": "2026-12-13T00:31:45.542Z",
+ "steps": [
+  {
+   "name": "Pick the next business",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Harvest their website (slow, polite)",
+   "ok": false,
+   "seconds": 2720,
+   "exit": 2
+  }
+ ],
+ "attempts": [
+  {
+   "name": "Decore Designz Interior Designer Studio",
+   "website": "https://decoredesignz.com/",
+   "outcome": "failed",
+   "why": "verification failed",
+   "minutes": 70
+  },
+  {
+   "name": "Luxus India Pvt. Ltd.",
+   "website": "https://luxus-india.com/",
+   "outcome": "failed",
+   "why": "Harvest their website (slow, polite) failed (exit 2)",
+   "minutes": 115
+  }
+ ],
+ "target": {
+  "slug": "184-luxus-india-pvt--ltd",
+  "name": "Luxus India Pvt. Ltd.",
+  "website": "https://luxus-india.com/",
+  "score": 65.1,
+  "reach": 78.6,
+  "rank": 42,
+  "project": "luxus-india-pvt-ltd-concept",
+  "gate": {
+   "pages": 7,
+   "words": 2560,
+   "photos": 86
+  }
+ },
+ "outcome": "failed",
+ "why": "Harvest their website (slow, polite) failed (exit 2)",
+ "finished": "2026-12-13T02:27:02.873Z"
+}

@@ -1,0 +1,113 @@
+{
+ "photos": {
+  "source": "size rules (no vision model)",
+  "hero": "m161",
+  "intro": "m045",
+  "featured": [
+   "m043",
+   "m044",
+   "m046",
+   "m063",
+   "m064",
+   "m065",
+   "m135",
+   "m083"
+  ],
+  "logos": [],
+  "people": [],
+  "decorative": [
+   "m013"
+  ]
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "model": "gemini-3.7-flash",
+   "problems": [],
+   "unused": 64,
+   "bigUnused": 24,
+   "dropped": []
+  },
+  {
+   "round": 2,
+   "model": "@cf/openai/gpt-oss-120b",
+   "problems": [
+    "aboutPage: [\"/\",79] is a list: add an item index"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 3,
+   "model": "gemini-3.8-flash",
+   "problems": [],
+   "unused": 51,
+   "bigUnused": 12,
+   "dropped": []
+  }
+ ],
+ "result": {
+  "dropped": [],
+  "photos": "296/302",
+  "sections": [
+   "hero",
+   "intro",
+   "services",
+   "highlights",
+   "featured",
+   "stats",
+   "testimonials",
+   "aboutPage",
+   "servicePages",
+   "process",
+   "team",
+   "gallery",
+   "contact"
+  ],
+  "unused": 51,
+  "pages": [
+   "/ (home)",
+   "/about-decore-designz-interior-designers-hyderabad (about + more)",
+   "/interior-design-services-in-hyderabad (page)",
+   "/designing-service (page)",
+   "/contemporary-interior-designers-in-hyderabad (faq)",
+   "/minimalist-interior-designers-in-hyderabad (faq)",
+   "/modern-interior-designers-in-hyderabad (faq)",
+   "/interior-designing-service-in-hyderabad (services + more)",
+   "/bedroom-interior-designer-in-hyderebad (service + more)",
+   "/modular-kitchen-interior-designer-in-hyderabad (service + more)",
+   "/living-room-interior-designer-in-hyderabad (service + more)",
+   "/space-saving-interior-designer-hyderabad (service + more)",
+   "/dining-room-interior-designer-in-hyderabad (service + more)",
+   "/interior-design-blog-hyderabad (page)",
+   "/interior-design-projects-in-hyderabad (gallery + more)",
+   "/contact-interior-designer-hyderabad (contact + more)",
+   "/interior-design-videos-hyderabad (page)",
+   "/home-interior-design-ideas-decore-designz (page)",
+   "/interior-design-company-in-hyderabad (process + more)",
+   "/premium-apartment-interior-design (faq)",
+   "/luxury-home-decor-ideas (page)",
+   "/best-for-kitchen-interior (page)",
+   "/villa-interior-design-photos (faq)",
+   "/residential-interior-designer-in-hyderabad (faq)",
+   "/2024-bathroom-design-trends-elevate-your-space-with-the-latest-styles (faq)",
+   "/importance-of-customized-furniture (faq)",
+   "/best-interior-designers-in-secunderabad-hyderabad-decore-designz (faq)",
+   "/bedroom-design-ideas-10x10-10x12 (faq)",
+   "/home-interior-designers-hyderabad-checklist (faq)",
+   "/interior-designer-hyderabad-brief-to-handover (faq)",
+   "/goodbye-traditional-layouts-exploring-innovative-living-room-design-ideas (page)",
+   "/material-choices-for-2bhk-and-3bhk-apartments (faq)",
+   "/vitrified-porcelain-and-ceramic-tiles (faq)",
+   "/best-interior-designers-in-hyderabad (team + more)",
+   "/top-interior-designer-in-hyderabad (faq)",
+   "/living-room-decoration-items-and-showpieces (faq)",
+   "/opulence-redefined-luxury-interior-designers-in-hyderabad (faq)",
+   "/top-living-room-interior-designing-trends-in-2027 (page)",
+   "/best-countertop-material-for-indian-kitchens (faq)",
+   "/bedroom-with-the-bed-facing-a-window (faq)"
+  ],
+  "pageNotes": []
+ }
+}
