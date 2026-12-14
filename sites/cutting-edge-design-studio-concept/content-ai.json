@@ -1,0 +1,166 @@
+{
+ "photos": {
+  "source": "gemini-3.8-flash",
+  "hero": "m036",
+  "intro": "m002",
+  "featured": [
+   "m004",
+   "m006",
+   "m012",
+   "m017",
+   "m019",
+   "m021",
+   "m024",
+   "m026"
+  ],
+  "logos": [],
+  "people": [
+   "m007",
+   "m013",
+   "m014",
+   "m028",
+   "m029",
+   "m030",
+   "m031",
+   "m032",
+   "m033",
+   "m034",
+   "m035",
+   "m038",
+   "m045"
+  ],
+  "decorative": [
+   "m001",
+   "m039",
+   "m040",
+   "m041",
+   "m042",
+   "m043",
+   "m044"
+  ],
+  "notes": "High quality, colorful interior photography showcasing residential projects alongside team portraits and blog graphics."
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "model": "gemini-3.8-flash",
+   "problems": [
+    "services.items[0].title[0] is written text (\"/difference-between-interior-design-and-interior-a...\"): point to their text with [\"/page\", block] instead",
+    "services.items[0].text[0] is written text (\"/difference-between-interior-design-and-interior-a...\"): point to their text with [\"/page\", block] instead",
+    "services.items[1].title[0] is written text (\"/difference-between-interior-design-and-interior-a...\"): point to their text with [\"/page\", block] instead",
+    "services.items[1].text[0] is written text (\"/difference-between-interior-design-and-interior-a...\"): point to their text with [\"/page\", block] instead",
+    "services.items[3].title[0] is written text (\"/the-ultimate-guide-to-the-modern-office-spaces-in...\"): point to their text with [\"/page\", block] instead",
+    "services.items[3].text[0] is written text (\"/the-ultimate-guide-to-the-modern-office-spaces-in...\"): point to their text with [\"/page\", block] instead",
+    "aboutPage.sections[1].heading[0] is written text (\"/difference-between-interior-design-and-interior-a...\"): point to their text with [\"/page\", block] instead",
+    "aboutPage.sections[1].paragraphs[0][0] is written text (\"/difference-between-interior-design-and-interior-a...\"): point to their text with [\"/page\", block] instead",
+    "footer.services[0][0] is written text (\"/difference-between-interior-design-and-interior-a...\"): point to their text with [\"/page\", block] instead",
+    "footer.services[1][0] is written text (\"/difference-between-interior-design-and-interior-a...\"): point to their text with [\"/page\", block] instead",
+    "footer.services[3][0] is written text (\"/the-ultimate-guide-to-the-modern-office-spaces-in...\"): point to their text with [\"/page\", block] instead"
+   ],
+   "unused": 40,
+   "bigUnused": 25,
+   "dropped": []
+  },
+  {
+   "round": 2,
+   "model": "@cf/openai/gpt-oss-120b",
+   "problems": [
+    "services: [\"/difference-between-interior-design-and-interior-architecture\",3] is a list: add an item index",
+    "testimonials: text pointer must be [page, block] or a string, got [[\"/\",51],[\"/\",52],null]",
+    "aboutPage: [\"/difference-between-interior-design-and-interior-architecture\",3] is a list: add an item index",
+    "services.items[0].title[0] is written text (\"/difference-between-interior-design-and-interior-a...\"): point to their text with [\"/page\", block] instead",
+    "services.items[0].text[0] is written text (\"/difference-between-interior-design-and-interior-a...\"): point to their text with [\"/page\", block] instead",
+    "services.items[2].title[0] is written text (\"/the-ultimate-guide-to-the-modern-office-spaces-in...\"): point to their text with [\"/page\", block] instead",
+    "services.items[2].text[0] is written text (\"/the-ultimate-guide-to-the-modern-office-spaces-in...\"): point to their text with [\"/page\", block] instead",
+    "aboutPage.sections[1].heading[0] is written text (\"/difference-between-interior-design-and-interior-a...\"): point to their text with [\"/page\", block] instead",
+    "aboutPage.sections[1].paragraphs[0][0] is written text (\"/difference-between-interior-design-and-interior-a...\"): point to their text with [\"/page\", block] instead",
+    "footer.services[0][0] is written text (\"/difference-between-interior-design-and-interior-a...\"): point to their text with [\"/page\", block] instead",
+    "footer.services[2][0] is written text (\"/the-ultimate-guide-to-the-modern-office-spaces-in...\"): point to their text with [\"/page\", block] instead"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 3,
+   "model": "@cf/openai/gpt-oss-120b",
+   "problems": [
+    "testimonials: text pointer must be [page, block] or a string, got [[\"/\",51],[\"/\",52],null]",
+    "hero.image m001 is a decorative image: use m036"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 4,
+   "model": "@cf/openai/gpt-oss-120b",
+   "problems": [
+    "testimonials: text pointer must be [page, block] or a string, got [[\"/\",51],[\"/\",52],null]",
+    "aboutPage: [\"/category/interior-designs\",15] is a photo group, not text"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  }
+ ],
+ "salvaged": {
+  "left": [
+   "testimonials",
+   "aboutPage"
+  ],
+  "note": "no clean map after 4 rounds: the newest map was used without these optional sections"
+ },
+ "result": {
+  "dropped": [],
+  "photos": "27/45",
+  "sections": [
+   "hero",
+   "intro",
+   "services",
+   "featured",
+   "stats",
+   "gallery",
+   "contact"
+  ],
+  "unused": 41,
+  "pages": [
+   "/ (home)",
+   "/about-us (services + more)",
+   "/blogs (page)",
+   "/contact (contact)",
+   "/projects (gallery + more)",
+   "/easy-ways-to-choose-the-best-interior-design-for-your-villa (page)",
+   "/best-coworking-space-interior-designs (page)",
+   "/great-tips-for-bringing-high-quality-in-interior-design (page)",
+   "/office-cabin-interior-designs-ideas (page)",
+   "/tips-to-design-a-happier-home-by-cutting-edge-design-studio (page)",
+   "/stylish-contemporary-interiors-for-contemporary-homes (page)",
+   "/beautiful-villa-interior-design-in-hyderabad-with-custom-elements (page)",
+   "/essential-checklist-for-your-office-interior-design-in-hyderabad (page)",
+   "/latest-home-office-designs-2020 (page)",
+   "/best-office-interior-design-ideas-to-increase-productivity (page)",
+   "/5-different-types-of-interior-designs (page)",
+   "/latest-beautiful-kitchen-interior-designs (page)",
+   "/interior-design-ideas-for-conference-rooms (page)",
+   "/modern-contemporary-office-interior-designs (page)",
+   "/color-trends-for-new-home-2020 (page)",
+   "/contemporary-interior-design-ideas-for-drawing-and-dining-room (page)",
+   "/futuristic-home-interior-design-ideas-2020 (page)",
+   "/bedroom-interior-lighting-designs-min (page)",
+   "/stylish-wardrobe-designs-for-bedroom-indian-laminate-sheets (page)",
+   "/apartment-interior-design-ideas (page)",
+   "/the-ultimate-guide-to-the-modern-office-spaces-interior-designs (page)",
+   "/importance-of-interior-designers-for-commercial-space (page)",
+   "/kitchen-cupboard-interior-design (page)",
+   "/interior-design-trends (page)",
+   "/small-kitchen-interior-design-ideas-in-indian-apartments (page)",
+   "/reasons-to-hire-a-professional-interior-designers (page)",
+   "/difference-between-interior-design-and-interior-architecture (page)",
+   "/traditional-indian-interior-designers (page)",
+   "/ideas-to-make-your-room-look-bigger (page)",
+   "/contemporary-modern-living-room-design-ideas (page)"
+  ],
+  "pageNotes": []
+ }
+}

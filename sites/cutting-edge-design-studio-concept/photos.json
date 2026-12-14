@@ -1,0 +1,41 @@
+{
+ "source": "gemini-3.8-flash",
+ "hero": "m036",
+ "intro": "m002",
+ "featured": [
+  "m004",
+  "m006",
+  "m012",
+  "m017",
+  "m019",
+  "m021",
+  "m024",
+  "m026"
+ ],
+ "logos": [],
+ "people": [
+  "m007",
+  "m013",
+  "m014",
+  "m028",
+  "m029",
+  "m030",
+  "m031",
+  "m032",
+  "m033",
+  "m034",
+  "m035",
+  "m038",
+  "m045"
+ ],
+ "decorative": [
+  "m001",
+  "m039",
+  "m040",
+  "m041",
+  "m042",
+  "m043",
+  "m044"
+ ],
+ "notes": "High quality, colorful interior photography showcasing residential projects alongside team portraits and blog graphics."
+}

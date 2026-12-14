@@ -1,0 +1,2235 @@
+{
+ "business": {
+  "name": "CUTTING EDGE DESIGN STUDIO",
+  "tagline": "Cutting Edge Design Studio, the best interior designers in Hyderabad offering innovative home, office, and modular kitchen design solutions since 2010.",
+  "description": "Founded in 2010, Cutting Edge Design Studio blends functionality, aesthetics, and visual appeal to transform spaces into immersive experiences. Our passionate team takes pride in delivering customized design solutions, whether for homes or businesses, across India. Each project reflects our commitment to quality, innovation, and attention to detail.",
+  "website": "https://cuttingedgeds.com/",
+  "phones": [
+   "+91 96180 44567",
+   "+91 80082 12354"
+  ],
+  "emails": [
+   "info@cuttingedgeds.com"
+  ],
+  "whatsapp": "",
+  "address": "Purva Summit, 2nd Floor, White Field, HITECH CITY, Hyderabad, Telangana 500081.",
+  "hours": "",
+  "socials": {
+   "facebook": "https://www.facebook.com/cuttingedgeds",
+   "x": "https://twitter.com/cuttingedgeds",
+   "pinterest": "https://in.pinterest.com/cuttingedgedesignstudio/",
+   "linkedin": "https://www.linkedin.com/company/cuttingedge-design-studio",
+   "youtube": "https://www.youtube.com/channel/UCx899NX3KTqzlzhPDQbrQiQ",
+   "instagram": "https://www.instagram.com/cuttingedge_designstudio/"
+  },
+  "map": "",
+  "city": "Hyderabad",
+  "geo": {
+   "lat": 17.453586,
+   "lng": 78.370119
+  }
+ },
+ "logo": "/media/logo.webp",
+ "hero": {
+  "heading": "Welcome to Cutting Edge Design Studio",
+  "sub": "Blending innovation and artistry with thoughtful functionality.",
+  "image": "m036",
+  "ctas": [
+   "GET STARTED",
+   "OUR PROJECTS"
+  ]
+ },
+ "intro": {
+  "eyebrow": "About",
+  "heading": "Where Every Detail Tells a Story",
+  "paragraphs": [
+   "Our work extends beyond just kitchens and wardrobes, weaving together furniture, decor and artistic accents with a unique narrative.",
+   "Founded in 2010, Cutting Edge Design Studio blends functionality, aesthetics, and visual appeal to transform spaces into immersive experiences. Our passionate team takes pride in delivering customized design solutions, whether for homes or businesses, across India. Each project reflects our commitment to quality, innovation, and attention to detail."
+  ],
+  "image": "m002",
+  "link": "LEARN MORE"
+ },
+ "services": {
+  "heading": "About Us",
+  "items": [
+   {
+    "title": "Our Process",
+    "text": "At Cutting Edge Design Studio, we believe that exceptional design goes beyond aesthetics – it’s about crafting spaces that enrich the lives of those who inhabit them. We take pride in our ability to deeply understand each client’s unique vision, offering bespoke solutions that blend practicality with breathtaking beauty. Our journey is marked by an unwavering commitment to pushing creative boundaries, while never losing sight of functionality. As we evolve, our mission remains constant: to create spaces that transcend expectations and leave an indelible impression on all who experience them.",
+    "image": "m036"
+   },
+   {
+    "title": "Our Values",
+    "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.",
+    "image": "m037"
+   },
+   {
+    "title": "Projects",
+    "text": "7500sqft at Financial District",
+    "image": "m021"
+   },
+   {
+    "title": "Let’s Design Your Vision",
+    "text": "Reach Out to Create the Extraordinary!",
+    "image": "m045"
+   }
+  ]
+ },
+ "featured": {
+  "heading": "Our Projects",
+  "images": [
+   "m003",
+   "m004",
+   "m005",
+   "m006",
+   "m007",
+   "m008"
+  ]
+ },
+ "stats": {
+  "items": [
+   {
+    "value": "15+",
+    "label": "Years of Experience"
+   },
+   {
+    "value": "800+",
+    "label": "Completed Projects"
+   }
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": "Our Projects",
+    "images": [
+     "m021",
+     "m004",
+     "m022",
+     "m023",
+     "m010",
+     "m024",
+     "m025",
+     "m026",
+     "m027"
+    ]
+   }
+  ]
+ },
+ "contact": {
+  "heading": "Contact Us",
+  "intro": "Reach Out to Create the Extraordinary!"
+ },
+ "labels": {
+  "about": "About Us",
+  "services": "Services",
+  "gallery": "Projects",
+  "blog": "Blogs",
+  "contact": "Contact Us",
+  "home": "Home"
+ },
+ "footer": {
+  "about": "Founded in 2010, Cutting Edge Design Studio blends functionality, aesthetics, and visual appeal to transform spaces into immersive experiences.",
+  "services": [
+   "Our Process",
+   "Our Values",
+   "Projects",
+   "Let’s Design Your Vision"
+  ]
+ },
+ "images": [
+  {
+   "id": "m002",
+   "src": "/media/m002.webp",
+   "w": 1159,
+   "h": 1448,
+   "alt": "Interior by CUTTING EDGE DESIGN STUDIO, photo 1"
+  },
+  {
+   "id": "m003",
+   "src": "/media/m003.webp",
+   "w": 1166,
+   "h": 1457,
+   "alt": "Interior by CUTTING EDGE DESIGN STUDIO, photo 2"
+  },
+  {
+   "id": "m004",
+   "src": "/media/m004.webp",
+   "w": 1167,
+   "h": 1459,
+   "alt": "Our Projects by CUTTING EDGE DESIGN STUDIO, photo 2"
+  },
+  {
+   "id": "m005",
+   "src": "/media/m005.webp",
+   "w": 1124,
+   "h": 1574,
+   "alt": "Interior by CUTTING EDGE DESIGN STUDIO, photo 4"
+  },
+  {
+   "id": "m006",
+   "src": "/media/m006.webp",
+   "w": 1168,
+   "h": 1752,
+   "alt": "Interior by CUTTING EDGE DESIGN STUDIO, photo 5"
+  },
+  {
+   "id": "m007",
+   "src": "/media/m007.webp",
+   "w": 1124,
+   "h": 1573,
+   "alt": "Interior by CUTTING EDGE DESIGN STUDIO, photo 6"
+  },
+  {
+   "id": "m008",
+   "src": "/media/m008.webp",
+   "w": 1168,
+   "h": 1460,
+   "alt": "Interior by CUTTING EDGE DESIGN STUDIO, photo 7"
+  },
+  {
+   "id": "m010",
+   "src": "/media/m010.webp",
+   "w": 1167,
+   "h": 1459,
+   "alt": "Our Projects by CUTTING EDGE DESIGN STUDIO, photo 5"
+  },
+  {
+   "id": "m021",
+   "src": "/media/m021.webp",
+   "w": 1167,
+   "h": 1634,
+   "alt": "Our Projects by CUTTING EDGE DESIGN STUDIO, photo 1"
+  },
+  {
+   "id": "m022",
+   "src": "/media/m022.webp",
+   "w": 1154,
+   "h": 1731,
+   "alt": "Our Projects by CUTTING EDGE DESIGN STUDIO, photo 3"
+  },
+  {
+   "id": "m023",
+   "src": "/media/m023.webp",
+   "w": 1164,
+   "h": 1455,
+   "alt": "Our Projects by CUTTING EDGE DESIGN STUDIO, photo 4"
+  },
+  {
+   "id": "m024",
+   "src": "/media/m024.webp",
+   "w": 1920,
+   "h": 2400,
+   "alt": "Our Projects by CUTTING EDGE DESIGN STUDIO, photo 6"
+  },
+  {
+   "id": "m025",
+   "src": "/media/m025.webp",
+   "w": 1159,
+   "h": 1448,
+   "alt": "Our Projects by CUTTING EDGE DESIGN STUDIO, photo 7"
+  },
+  {
+   "id": "m026",
+   "src": "/media/m026.webp",
+   "w": 1920,
+   "h": 2400,
+   "alt": "Our Projects by CUTTING EDGE DESIGN STUDIO, photo 8"
+  },
+  {
+   "id": "m027",
+   "src": "/media/m027.webp",
+   "w": 982,
+   "h": 1227,
+   "alt": "Our Projects by CUTTING EDGE DESIGN STUDIO, photo 9"
+  },
+  {
+   "id": "m028",
+   "src": "/media/m028.webp",
+   "w": 1707,
+   "h": 2560,
+   "alt": "Frequently Asked Questions by CUTTING EDGE DESIGN STUDIO, photo 8"
+  },
+  {
+   "id": "m029",
+   "src": "/media/m029.webp",
+   "w": 1707,
+   "h": 2560,
+   "alt": "Frequently Asked Questions by CUTTING EDGE DESIGN STUDIO, photo 7"
+  },
+  {
+   "id": "m030",
+   "src": "/media/m030.webp",
+   "w": 1829,
+   "h": 2560,
+   "alt": "Frequently Asked Questions by CUTTING EDGE DESIGN STUDIO, photo 1"
+  },
+  {
+   "id": "m031",
+   "src": "/media/m031.webp",
+   "w": 1829,
+   "h": 2560,
+   "alt": "Frequently Asked Questions by CUTTING EDGE DESIGN STUDIO, photo 4"
+  },
+  {
+   "id": "m032",
+   "src": "/media/m032.webp",
+   "w": 1707,
+   "h": 2560,
+   "alt": "Frequently Asked Questions by CUTTING EDGE DESIGN STUDIO, photo 6"
+  },
+  {
+   "id": "m033",
+   "src": "/media/m033.webp",
+   "w": 1707,
+   "h": 2560,
+   "alt": "Frequently Asked Questions by CUTTING EDGE DESIGN STUDIO, photo 5"
+  },
+  {
+   "id": "m034",
+   "src": "/media/m034.webp",
+   "w": 1707,
+   "h": 2560,
+   "alt": "Frequently Asked Questions by CUTTING EDGE DESIGN STUDIO, photo 2"
+  },
+  {
+   "id": "m035",
+   "src": "/media/m035.webp",
+   "w": 1697,
+   "h": 2560,
+   "alt": "Frequently Asked Questions by CUTTING EDGE DESIGN STUDIO, photo 3"
+  },
+  {
+   "id": "m036",
+   "src": "/media/m036.webp",
+   "w": 1920,
+   "h": 2400,
+   "alt": "Interior by CUTTING EDGE DESIGN STUDIO, photo 24"
+  },
+  {
+   "id": "m037",
+   "src": "/media/m037.webp",
+   "w": 1920,
+   "h": 2400,
+   "alt": "Interior by CUTTING EDGE DESIGN STUDIO, photo 25"
+  },
+  {
+   "id": "m038",
+   "src": "/media/m038.webp",
+   "w": 1600,
+   "h": 1068,
+   "alt": "Blogs by CUTTING EDGE DESIGN STUDIO, photo 1"
+  },
+  {
+   "id": "m045",
+   "src": "/media/m045.webp",
+   "w": 1600,
+   "h": 1067,
+   "alt": "Interior by CUTTING EDGE DESIGN STUDIO, photo 27"
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "from": "/",
+   "label": "Home",
+   "kind": "home"
+  },
+  {
+   "path": "/about-us",
+   "from": "/about-us",
+   "label": "About",
+   "kind": "services",
+   "more": "about-us-more"
+  },
+  {
+   "path": "/blogs",
+   "from": "/blogs",
+   "label": "Blogs",
+   "kind": "page",
+   "ref": "blogs"
+  },
+  {
+   "path": "/contact",
+   "from": "/contact",
+   "label": "Contact",
+   "kind": "contact"
+  },
+  {
+   "path": "/projects",
+   "from": "/projects",
+   "label": "Projects",
+   "kind": "gallery",
+   "more": "projects-more"
+  },
+  {
+   "path": "/easy-ways-to-choose-the-best-interior-design-for-your-villa",
+   "from": "/easy-ways-to-choose-the-best-interior-design-for-your-villa",
+   "label": "Hottest villa interior designs in 2020",
+   "kind": "page",
+   "ref": "easy-ways-to-choose-the-best-interior-design-for-your-villa"
+  },
+  {
+   "path": "/best-coworking-space-interior-designs",
+   "from": "/best-coworking-space-interior-designs",
+   "label": "Best Coworking Space Interior Designs By",
+   "kind": "page",
+   "ref": "best-coworking-space-interior-designs"
+  },
+  {
+   "path": "/great-tips-for-bringing-high-quality-in-interior-design",
+   "from": "/great-tips-for-bringing-high-quality-in-interior-design",
+   "label": "Great Tips For Bringing High Quality In",
+   "kind": "page",
+   "ref": "great-tips-for-bringing-high-quality-in-interior-design"
+  },
+  {
+   "path": "/office-cabin-interior-designs-ideas",
+   "from": "/office-cabin-interior-designs-ideas",
+   "label": "Office Cabin Interior Design Ideas 2020",
+   "kind": "page",
+   "ref": "office-cabin-interior-designs-ideas"
+  },
+  {
+   "path": "/tips-to-design-a-happier-home-by-cutting-edge-design-studio",
+   "from": "/tips-to-design-a-happier-home-by-cutting-edge-design-studio",
+   "label": "10 Tips To Design A Happier Home Interior",
+   "kind": "page",
+   "ref": "tips-to-design-a-happier-home-by-cutting-edge-design-studio"
+  },
+  {
+   "path": "/stylish-contemporary-interiors-for-contemporary-homes",
+   "from": "/stylish-contemporary-interiors-for-contemporary-homes",
+   "label": "Stylish Contemporary Interiors For",
+   "kind": "page",
+   "ref": "stylish-contemporary-interiors-for-contemporary-homes"
+  },
+  {
+   "path": "/beautiful-villa-interior-design-in-hyderabad-with-custom-elements",
+   "from": "/beautiful-villa-interior-design-in-hyderabad-with-custom-elements",
+   "label": "Beautiful Villa Interior Designs In",
+   "kind": "page",
+   "ref": "beautiful-villa-interior-design-in-hyderabad-with-custom-elements"
+  },
+  {
+   "path": "/essential-checklist-for-your-office-interior-design-in-hyderabad",
+   "from": "/essential-checklist-for-your-office-interior-design-in-hyderabad",
+   "label": "Essential Checklist For Your Office Interior",
+   "kind": "page",
+   "ref": "essential-checklist-for-your-office-interior-design-in-hyderabad"
+  },
+  {
+   "path": "/latest-home-office-designs-2020",
+   "from": "/latest-home-office-designs-2020",
+   "label": "Latest Home Office Interior Designs 2020",
+   "kind": "page",
+   "ref": "latest-home-office-designs-2020"
+  },
+  {
+   "path": "/best-office-interior-design-ideas-to-increase-productivity",
+   "from": "/best-office-interior-design-ideas-to-increase-productivity",
+   "label": "Best Office Interior Design Ideas To",
+   "kind": "page",
+   "ref": "best-office-interior-design-ideas-to-increase-productivity"
+  },
+  {
+   "path": "/5-different-types-of-interior-designs",
+   "from": "/5-different-types-of-interior-designs",
+   "label": "5 Different Types Of Interior Designs",
+   "kind": "page",
+   "ref": "5-different-types-of-interior-designs"
+  },
+  {
+   "path": "/latest-beautiful-kitchen-interior-designs",
+   "from": "/latest-beautiful-kitchen-interior-designs",
+   "label": "Latest Beautiful Kitchen Interior Designs",
+   "kind": "page",
+   "ref": "latest-beautiful-kitchen-interior-designs"
+  },
+  {
+   "path": "/interior-design-ideas-for-conference-rooms",
+   "from": "/interior-design-ideas-for-conference-rooms",
+   "label": "Criteria for interior design ideas for",
+   "kind": "page",
+   "ref": "interior-design-ideas-for-conference-rooms"
+  },
+  {
+   "path": "/modern-contemporary-office-interior-designs",
+   "from": "/modern-contemporary-office-interior-designs",
+   "label": "Modern Contemporary Office Interior Design",
+   "kind": "page",
+   "ref": "modern-contemporary-office-interior-designs"
+  },
+  {
+   "path": "/color-trends-for-new-home-2020",
+   "from": "/color-trends-for-new-home-2020",
+   "label": "Color Trends for Homes 2020",
+   "kind": "page",
+   "ref": "color-trends-for-new-home-2020"
+  },
+  {
+   "path": "/contemporary-interior-design-ideas-for-drawing-and-dining-room",
+   "from": "/contemporary-interior-design-ideas-for-drawing-and-dining-room",
+   "label": "Contemporary Interior Design Ideas For",
+   "kind": "page",
+   "ref": "contemporary-interior-design-ideas-for-drawing-and-dining-room"
+  },
+  {
+   "path": "/futuristic-home-interior-design-ideas-2020",
+   "from": "/futuristic-home-interior-design-ideas-2020",
+   "label": "Futuristic Home Interior Design Ideas 2020",
+   "kind": "page",
+   "ref": "futuristic-home-interior-design-ideas-2020"
+  },
+  {
+   "path": "/bedroom-interior-lighting-designs-min",
+   "from": "/bedroom-interior-lighting-designs-min",
+   "label": "The best bedroom interior lighting designs",
+   "kind": "page",
+   "ref": "bedroom-interior-lighting-designs-min"
+  },
+  {
+   "path": "/stylish-wardrobe-designs-for-bedroom-indian-laminate-sheets",
+   "from": "/stylish-wardrobe-designs-for-bedroom-indian-laminate-sheets",
+   "label": "Stylish Wardrobe Designs For Bedroom Indian",
+   "kind": "page",
+   "ref": "stylish-wardrobe-designs-for-bedroom-indian-laminate-sheets"
+  },
+  {
+   "path": "/apartment-interior-design-ideas",
+   "from": "/apartment-interior-design-ideas",
+   "label": "Apartment Interior Design Ideas For 2020",
+   "kind": "page",
+   "ref": "apartment-interior-design-ideas"
+  },
+  {
+   "path": "/the-ultimate-guide-to-the-modern-office-spaces-interior-designs",
+   "from": "/the-ultimate-guide-to-the-modern-office-spaces-interior-designs",
+   "label": "Modern Office Spaces Interior Design",
+   "kind": "page",
+   "ref": "the-ultimate-guide-to-the-modern-office-spaces-interior-designs"
+  },
+  {
+   "path": "/importance-of-interior-designers-for-commercial-space",
+   "from": "/importance-of-interior-designers-for-commercial-space",
+   "label": "The importance of interior designers for",
+   "kind": "page",
+   "ref": "importance-of-interior-designers-for-commercial-space"
+  },
+  {
+   "path": "/kitchen-cupboard-interior-design",
+   "from": "/kitchen-cupboard-interior-design",
+   "label": "Amazing Kitchen Cupboard Interior Design In",
+   "kind": "page",
+   "ref": "kitchen-cupboard-interior-design"
+  },
+  {
+   "path": "/interior-design-trends",
+   "from": "/interior-design-trends",
+   "label": "Interior Design Trends in 2020",
+   "kind": "page",
+   "ref": "interior-design-trends"
+  },
+  {
+   "path": "/small-kitchen-interior-design-ideas-in-indian-apartments",
+   "from": "/small-kitchen-interior-design-ideas-in-indian-apartments",
+   "label": "Small Kitchen Interior Design Ideas In",
+   "kind": "page",
+   "ref": "small-kitchen-interior-design-ideas-in-indian-apartments"
+  },
+  {
+   "path": "/reasons-to-hire-a-professional-interior-designers",
+   "from": "/reasons-to-hire-a-professional-interior-designers",
+   "label": "Reasons To Hire A Professional Interior",
+   "kind": "page",
+   "ref": "reasons-to-hire-a-professional-interior-designers"
+  },
+  {
+   "path": "/difference-between-interior-design-and-interior-architecture",
+   "from": "/difference-between-interior-design-and-interior-architecture",
+   "label": "Difference Between Interior Design And",
+   "kind": "page",
+   "ref": "difference-between-interior-design-and-interior-architecture"
+  },
+  {
+   "path": "/traditional-indian-interior-designers",
+   "from": "/traditional-indian-interior-designers",
+   "label": "Essential Elements Of Traditional Indian",
+   "kind": "page",
+   "ref": "traditional-indian-interior-designers"
+  },
+  {
+   "path": "/ideas-to-make-your-room-look-bigger",
+   "from": "/ideas-to-make-your-room-look-bigger",
+   "label": "Ideas To Make Your Room Look Bigger",
+   "kind": "page",
+   "ref": "ideas-to-make-your-room-look-bigger"
+  },
+  {
+   "path": "/contemporary-modern-living-room-design-ideas",
+   "from": "/contemporary-modern-living-room-design-ideas",
+   "label": "Contemporary Modern Style Living Room Ideas",
+   "kind": "page",
+   "ref": "contemporary-modern-living-room-design-ideas"
+  }
+ ],
+ "menu": [
+  {
+   "label": "Home",
+   "path": "/",
+   "children": []
+  },
+  {
+   "label": "About",
+   "path": "/about-us",
+   "children": []
+  },
+  {
+   "label": "Blogs",
+   "path": "/blogs",
+   "children": []
+  },
+  {
+   "label": "Contact",
+   "path": "/contact",
+   "children": []
+  },
+  {
+   "label": "Projects",
+   "path": "/projects",
+   "children": []
+  },
+  {
+   "label": "Color Trends for Homes 2020",
+   "path": "/color-trends-for-new-home-2020",
+   "children": []
+  },
+  {
+   "label": "More",
+   "path": null,
+   "children": [
+    {
+     "label": "Hottest villa interior designs in 2020",
+     "path": "/easy-ways-to-choose-the-best-interior-design-for-your-villa"
+    },
+    {
+     "label": "Best Coworking Space Interior Designs By",
+     "path": "/best-coworking-space-interior-designs"
+    },
+    {
+     "label": "Great Tips For Bringing High Quality In",
+     "path": "/great-tips-for-bringing-high-quality-in-interior-design"
+    },
+    {
+     "label": "Office Cabin Interior Design Ideas 2020",
+     "path": "/office-cabin-interior-designs-ideas"
+    },
+    {
+     "label": "10 Tips To Design A Happier Home Interior",
+     "path": "/tips-to-design-a-happier-home-by-cutting-edge-design-studio"
+    },
+    {
+     "label": "Stylish Contemporary Interiors For",
+     "path": "/stylish-contemporary-interiors-for-contemporary-homes"
+    },
+    {
+     "label": "Beautiful Villa Interior Designs In",
+     "path": "/beautiful-villa-interior-design-in-hyderabad-with-custom-elements"
+    },
+    {
+     "label": "Essential Checklist For Your Office Interior",
+     "path": "/essential-checklist-for-your-office-interior-design-in-hyderabad"
+    },
+    {
+     "label": "Latest Home Office Interior Designs 2020",
+     "path": "/latest-home-office-designs-2020"
+    },
+    {
+     "label": "Best Office Interior Design Ideas To",
+     "path": "/best-office-interior-design-ideas-to-increase-productivity"
+    },
+    {
+     "label": "5 Different Types Of Interior Designs",
+     "path": "/5-different-types-of-interior-designs"
+    },
+    {
+     "label": "Latest Beautiful Kitchen Interior Designs",
+     "path": "/latest-beautiful-kitchen-interior-designs"
+    },
+    {
+     "label": "Criteria for interior design ideas for",
+     "path": "/interior-design-ideas-for-conference-rooms"
+    },
+    {
+     "label": "Modern Contemporary Office Interior Design",
+     "path": "/modern-contemporary-office-interior-designs"
+    },
+    {
+     "label": "Contemporary Interior Design Ideas For",
+     "path": "/contemporary-interior-design-ideas-for-drawing-and-dining-room"
+    },
+    {
+     "label": "Futuristic Home Interior Design Ideas 2020",
+     "path": "/futuristic-home-interior-design-ideas-2020"
+    },
+    {
+     "label": "The best bedroom interior lighting designs",
+     "path": "/bedroom-interior-lighting-designs-min"
+    },
+    {
+     "label": "Stylish Wardrobe Designs For Bedroom Indian",
+     "path": "/stylish-wardrobe-designs-for-bedroom-indian-laminate-sheets"
+    },
+    {
+     "label": "Apartment Interior Design Ideas For 2020",
+     "path": "/apartment-interior-design-ideas"
+    },
+    {
+     "label": "Modern Office Spaces Interior Design",
+     "path": "/the-ultimate-guide-to-the-modern-office-spaces-interior-designs"
+    },
+    {
+     "label": "The importance of interior designers for",
+     "path": "/importance-of-interior-designers-for-commercial-space"
+    },
+    {
+     "label": "Amazing Kitchen Cupboard Interior Design In",
+     "path": "/kitchen-cupboard-interior-design"
+    },
+    {
+     "label": "Interior Design Trends in 2020",
+     "path": "/interior-design-trends"
+    },
+    {
+     "label": "Small Kitchen Interior Design Ideas In",
+     "path": "/small-kitchen-interior-design-ideas-in-indian-apartments"
+    },
+    {
+     "label": "Reasons To Hire A Professional Interior",
+     "path": "/reasons-to-hire-a-professional-interior-designers"
+    },
+    {
+     "label": "Difference Between Interior Design And",
+     "path": "/difference-between-interior-design-and-interior-architecture"
+    },
+    {
+     "label": "Essential Elements Of Traditional Indian",
+     "path": "/traditional-indian-interior-designers"
+    },
+    {
+     "label": "Ideas To Make Your Room Look Bigger",
+     "path": "/ideas-to-make-your-room-look-bigger"
+    },
+    {
+     "label": "Contemporary Modern Style Living Room Ideas",
+     "path": "/contemporary-modern-living-room-design-ideas"
+    }
+   ]
+  }
+ ],
+ "extraPages": [
+  {
+   "id": "about-us-more",
+   "title": "About",
+   "intro": [
+    "Lorem ipsum dolor sit amet, consec tetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis."
+   ],
+   "sections": [
+    {
+     "heading": "Frequently Asked Questions",
+     "paragraphs": [
+      "How many designers work in your office?",
+      "What kind of contracts do you provide?"
+     ],
+     "list": [],
+     "images": [
+      "m030",
+      "m034",
+      "m035",
+      "m031",
+      "m033",
+      "m032",
+      "m029",
+      "m028"
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "How long does it take to design a house?",
+     "a": [
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean porta rhoncus leo, eget iaculis arcu dapibus vel. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin porttitor, erat mollis, magna augue consectetur lorem."
+     ]
+    },
+    {
+     "q": "Do you also provide construction services?",
+     "a": [
+      "Do you accept collaborative projects"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "blogs",
+   "title": "Blogs",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [
+      "26 Aug"
+     ],
+     "list": [],
+     "images": [
+      "m038"
+     ]
+    },
+    {
+     "heading": "6 Easy Ways to Choose the Best Interior Design for Your Villa",
+     "paragraphs": [
+      "The villa owners have always been in a search for aesthetic home designs. Those artistic themes,…",
+      "READ MORE",
+      "25 Aug"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Best Co working Space Interior Designs By Cutting Edge",
+     "paragraphs": [
+      "Coworking spaces can have a great influence on your lives. These are the places where corporates…",
+      "23 Aug"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Great Tips for Bringing High Quality in Interior Design",
+     "paragraphs": [
+      "Your home should tell the story who you are, and be a collection of what you…",
+      "21 Aug"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Best Office Cabin Interior Designs 2020",
+     "paragraphs": [
+      "Offices are pretty influential. A client walks into an office and immediately starts judging the services…",
+      "27 Jul"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "10 Tips to Design a Happier Home by Cutting Edge Design Studio",
+     "paragraphs": [
+      "Listen To This Post: A home is a very vital aspect of all of our lives.…",
+      "26 Jul"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Stylish Contemporary Interiors for Contemporary Homes",
+     "paragraphs": [
+      "Listen To This Post: The contemporary interior design or style has been in homes all…",
+      "25 Jul"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Beautiful Villa Interior Design in Hyderabad With Custom Elements",
+     "paragraphs": [
+      "Listen To This Post: Your home is your sanctuary and is a representation of who you…",
+      "24 Jul"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Essential Checklist for Your Office Interior Design in Hyderabad",
+     "paragraphs": [
+      "Listen To This Post: It is not unknown that the employees in a company or…",
+      "26 Mar"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Latest home office designs 2020",
+     "paragraphs": [
+      "Listen To This Post: The factor of love added with the concept of living in…",
+      "19 Mar"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Best Office Interior Design Ideas to Increase Productivity",
+     "paragraphs": [
+      "Listen To This Post: If someone is opting for the Best Office Interior Design Ideas to…",
+      "12 Mar"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "5 Different Types of Interior Designs",
+     "paragraphs": [
+      "Listen To This Post: Are you planning to decorate or redecorate your home or…",
+      "06 Mar"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Latest Beautiful Kitchen Interior Designs",
+     "paragraphs": [
+      "Listen To This Post: “The food is as healthy as the kitchen” is a very…"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Always helping you craft the best houses",
+     "paragraphs": [
+      "GET STARTED",
+      "LEARN MORE"
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "projects-more",
+   "title": "Projects",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "The Jasti Residence",
+     "paragraphs": [
+      "A 4800sqft apartment at Myscape Mea"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "The Wave",
+     "paragraphs": [
+      "A 2800sqft Apartment at Aparna One"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "The Neesh Residence",
+     "paragraphs": [
+      "A 4070sqft residence at My Home Bhooja"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "The Aakriti Residence",
+     "paragraphs": [
+      "A 4070sqft apartment at My Home Bhooja"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "The Shilpa Residence",
+     "paragraphs": [
+      "A 7500sqft Triplex at Kolla Luxuria"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "The Kurra Residence",
+     "paragraphs": [
+      "A 6500sqft triplex at Fortune Esmeralda",
+      "A 3500sqft residence at My Home Bhooja"
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "easy-ways-to-choose-the-best-interior-design-for-your-villa",
+   "title": "Hottest villa interior designs in 2020",
+   "intro": [
+    "The villa owners have always been in a search for aesthetic home designs. Those artistic themes, beautiful wallpapers villa interior designs, and glamorous mood lights have the potential to turn a bland home to an extravagant one.",
+    "The changing decade will surely change the interior designing trends in India and abroad. Moreover, theme-based interior designs will also get into an all-new league in 2020. For instance, yoga-inspired interior, indoor trees, and some other designs have been among the trendiest interior designs all around the globe.",
+    "Saying goodbye to the decade, we’ll be looking forward to some of the hottest ways to design your villa that will surely rule 2020.",
+    "Here are some trending interior designs that we’ll see get great attention from the villa owners in 2020."
+   ],
+   "sections": [
+    {
+     "heading": "Earthy tones",
+     "paragraphs": [
+      "Earthy tones are among the most aesthetic tones one can give to his walls, ceiling, floors, furniture, etc. The perfect harmony of the shades of brown and white beautify the villa to no end and apparently, we’ll be seeing these colors in every other villa in this decade.",
+      "These colors blend perfectly with glass shelves, marble floors, stone articles, and everything that you have in your house. The interior designer companies in Hyderabad mimic the naturalism through indoor trees, shades of brown, green, and blue and give your house an entirely new look."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Biophilic designs",
+     "paragraphs": [
+      "Biophilic designs are a blend of naturalism and modernity. The rising health concerns have made these designs much popular because of their scientifically proven health benefits. Biophilic designs emphasize the use of natural elements like indoor trees, bigger windows for sunlight, fountains, paintings, etc to make your house a perfect place to dwell."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Contrasting designs",
+     "paragraphs": [
+      "Contrasting designs involve the use of contrasting colors in a single room to give the house a subtle look. For instance, using combinations like black and white, light and dark blue, etc. These contrasting shades create an aesthetic layered-effect and will definitely, make a place among the hottest interior designs in 2020."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Curvy interior designs",
+     "paragraphs": [
+      "These interior designs date back to the 60s and 70s and have made a commendable comeback in 2020. Curvy designs emphasize on using curvy furniture and articles with a slight touch of modernity. We’ll be seeing rounded furniture with asymmetric designs that’ll give your villa a unique look."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Wickers",
+     "paragraphs": [
+      "Wicker has been a popular interior design for a long time and we don’t see a chance of wickers getting out of fashion even in 2020. Wickers not only enhance the charm of your house but also keep the place warm. These articles go well with every traditional and modern interior design and thus, are worth-it design."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Pendant lights",
+     "paragraphs": [
+      "Pendant mood lighting is known for enhancing the magnificence of the villa by manifolds. Just a slight change in the lighting of your villa will transform your villa to no extent."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "The bottom line",
+     "paragraphs": [
+      "Give your villa the best and let it speak how you choose to look at the world."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "best-coworking-space-interior-designs",
+   "title": "Best Coworking Space Interior Designs By",
+   "intro": [
+    "Coworking spaces can have a great influence on your lives. These are the places where corporates will be working together, cultivating relations, meeting with the clients, and designing their future. The place where professionals will be carving a path towards their future should be beautifully designed to leave an incredible impression on the visitors. Coworking spaces being so important need a perfect, compelling design from a perfect designer.",
+    "Here are some of the trending coworking space designs that you should definitely give a try to choose the best coworking space interior designs for your coworking space."
+   ],
+   "sections": [
+    {
+     "heading": "Trending coworking space designs",
+     "paragraphs": [
+      "Here are the types of coworking space designs in 2020."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Collaboration space design",
+     "paragraphs": [
+      "Collaborative coworking space designs are a great idea if you own a large coworking space. The coworking space owners can get their space modified and designed in such a way that no space gets wasted. In other words, collaborative space designs are the coworking space designs for accommodating a large number of corporates to allow them to work in a collaborative environment. Such designs are similar to the designs of spaces like an auditorium, meeting halls, etc."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Small room designs",
+     "paragraphs": [
+      "Coworking spaces are generally crowded which might lead to reduced productivity as corporates and professionals need some personal space where they can work with peace and concentrate. Small room designs are specially designed to provide a silent space to the professionals to help them work in a peaceful environment. These rooms need not be closed rooms but can merely by a space partitioned by a glass wall."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Loner desks",
+     "paragraphs": [
+      "If small room designs don’t match your ideology of a coworking space, then loner desks can be the most appreciable alternatives to small room designs. Loner desks are individual workstations where the corporates can take up a personal desk where they can work without paying heed to the surrounding, which automatically enhances productivity. If you too want a coworking space with slight privacy, the idea can be a great coworking space interior designs."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Executive spaces",
+     "paragraphs": [
+      "Professionals differ in designations and thus demand a much more private and elite space for their work. If you have a gigantic coworking space, it’d be a great idea to accommodate an area for executive spaces. These spaces are extremely luxurious personal cabins generally designed for top-level corporates where they can work in peace, conduct meetings, meet the clients, etc."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "General tips for choosing a coworking space interior design",
+     "paragraphs": [],
+     "list": [
+      "Coworking spaces should be a balanced blend of collaboration and privacy.",
+      "Space shouldn’t look like a traditional abandoned office.",
+      "It should vibrant enough to create an atmosphere of positivity.",
+      "A coffee shop-inspired design would be a great idea."
+     ],
+     "images": []
+    },
+    {
+     "heading": "In the end",
+     "paragraphs": [
+      "Designing an office helps you give a collaborative environment along with the maximum privacy to the professionals and allow them to work without getting distracted. The design of your coworking space matters a lot. Thus, a coworking space owner shouldn’t hesitate in contacting office interior designers in Hyderabad and give a transformation to the coworking space."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "great-tips-for-bringing-high-quality-in-interior-design",
+   "title": "Great Tips For Bringing High Quality In",
+   "intro": [
+    "Your home should tell the story who you are, and be a collection of what you love.",
+    "~Nate Berkus",
+    "Houses dictate much about the people living in it and thus should be designed to bring out the utmost positivity and elegance. To Bring out the high quality interior designs Being more than just a bricked structure, our houses deserve the best care. Sometimes, simple changes in interior designing could beautify a house to no extent and that’s what the discussion revolves around. Here are some amazing tips for bringing the best out of your existing interior designers in Gachibowli and let your house say the rest."
+   ],
+   "sections": [
+    {
+     "heading": "Using pendant lights",
+     "paragraphs": [
+      "If you are planning to give an all-new aesthetic look to your house, probably, it’s time to work on the lighting of your house and surely, there’s no better option than going for pendant lighting. These lights go well with almost every interior design, which is the most appreciable highlight of these lights. Pendant lights possess an extravagant design that would surely capture the guests’ attention."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Going for shiny furniture and articles",
+     "paragraphs": [
+      "If you’re looking for something that would attract your guests, installing some shiny furniture pieces can be an excellent idea. These pieces may include bronze furniture, crystal articles, or stainless steel pieces that can be regarded as the best replacement for your old bland articles. These furniture pieces come with several color schemes and textures, helping the house owner choose these pieces to match the interior design."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Use of indoor trees and plants",
+     "paragraphs": [
+      "Indoor trees and large plants are among the most trending high-quality interior designs. The biggest reason behind this popularity is the increased health consciousness throughout the world. These trees not only enhance the quality of the air inside the house but also beautify the house to no extent. Though these lush green trees match with every shade, their magnificence gets enhanced by manifolds with light-colored or white walls."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Use of wallpaper",
+     "paragraphs": [
+      "How about an elegantly-decorated wall? Wallpapers have been much trending for a decade and we don’t see a chance of them getting out of fashion in this decade too. They’re an excellent way of giving a mesmerizing look to your house as they come with a number of unique patterns, extraordinary color shades, and elegant designs. Homeowners are also getting inclined towards nature-inspired wallpaper designs as they give an extraordinary look to your house."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Investing in artistic pieces",
+     "paragraphs": [
+      "Large abstract art pieces are known for giving an aristocratic look to the house. Besides, a good art piece with a perfect theme can beautify the room by manifolds. And again, the choice of art pieces express how you choose to look at the world and would surely grab the guests’ attention."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "The final words",
+     "paragraphs": [
+      "Let’s end the discussion from where it began. You need not spend hefty amounts to transform your house but can enhance the magnificence of the house some simple changes and replacements. We hope that these tips will prove useful and give the most elegant ambience to your house.",
+      "https://www.youtube.com/watch?v=ffBwfK96SXA&t=6s",
+      "[instagram-feed user=”cuttingedgeds”]"
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "office-cabin-interior-designs-ideas",
+   "title": "Office Cabin Interior Design Ideas 2020",
+   "intro": [
+    "Offices are pretty influential. A client walks into an office and immediately starts judging the services through the place’s interior. Those hefty board lighting, marble floors, luxurious furnishings, and much more say volumes about the office without speaking a word. Well, if this is the scenario, an office owner shouldn’t hesitate to contact a corporate interior designer to make the cabin an aesthetic place to work as well as a convincing place for the clients.",
+    "Here are some of the best office cabin interior design ideas that could be placed under the most aesthetic commercial interior designs in 2020."
+   ],
+   "sections": [
+    {
+     "heading": "Psychographic designs",
+     "paragraphs": [
+      "A cabin inhabits a struggle, compassion, hard work, morals, and a journey. Psychographic designs bring out these aspects to let the visitor know about the story of the cabin. The commercial interior designers in Hyderabad analyze the office, gather the information regarding the company’s ethnicity, morals, attitude, services, etc, and create an aesthetic design out of it. The design automatically conveys what the office is all about the office and thus, has been known for showing amazing results."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Wellness office designs",
+     "paragraphs": [
+      "We all have heard about wellness homes and wellness kitchens. These designs, as the name suggests, are known for providing the maximum health benefits to the employees through proactive behaviours and habits. Just like homes, wellness offices are also much sought-after due to the rising health consciousness.",
+      "Studies suggest that our surroundings impact 90% of our overall health and since corporate life is much of chaos, wellness office designs help the cabin owner stay active and healthy, which automatically improves productivity."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Read also: Modern Contemporary Office Interior Design",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Community designs",
+     "paragraphs": [
+      "Cultivating relations has great importance in the corporate world. Besides, employees also need time to interact with their colleagues in an open environment. Community designs are designed especially for fulfilling the social requirements. The designers accommodate space in the office where employees can sit and interact with each and other as well as with the clients, giving the employees to build relationships."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Sustainability designs",
+     "paragraphs": [
+      "These designs comprise using a great number of natural elements that are known for showing positive signs on the mental and physical health of the corporates. These designs emphasize using larger windows, indoor trees, wall paintings, and other elements to embed naturalism in the interior and give the healthiest working environment."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Minimalism-centred designs",
+     "paragraphs": [
+      "Sometimes, gaudy designs spoil the essence of a cabin rather than beautifying it. Thus, minimalism-centred designs are one of the best office cabin interior design ideas in 2020. These designs focus on simplicity and giving an elite ambience through soberness. The designers use a perfect blend of colours, geometric shapes, etc and give an elegant, yet minimalistic look to the cabin through it."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "The final words",
+     "paragraphs": [
+      "A charming office design serves as a temptation for the clients as it reflects much about your services than words do. Investing in corporate interior designs may prove to be the most fruitful investment and open new avenues towards a shinier future."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "tips-to-design-a-happier-home-by-cutting-edge-design-studio",
+   "title": "10 Tips To Design A Happier Home Interior",
+   "intro": [
+    "Listen To This Post:",
+    "Audio Player",
+    "A home is a very vital aspect of all of our lives. Everyone doesn’t get the opportunity of owning a house. Home is the one place where you can completely be yourself. You don’t have to worry about anything else in this world when you’re in your home. It is necessary that you feel happy and safe in your home. There are different ways in which you can ensure that your home is a safe and comfortable place to live. Home Interior Design can be a great approach to enhance your house’s vibe.",
+    "Don’t you want to know what steps you can take to make your dream home come to life? Let’s begin then!"
+   ],
+   "sections": [
+    {
+     "heading": "The 7 Elements of Interior Design",
+     "paragraphs": [
+      "There are about 7 elements that are considered when the interior design has to be carried out. Interior designing is all about organizing the interiors of space in such a way that it is comfortable yet aesthetically appealing.",
+      "It is most widely used in the process of Home Interior Design. When you purchase a house, it is built as per the plans and specifications of the builder. You might not be able to change the structure or the layout of the house but you sure can change the way the interiors are.",
+      "The 7 elements consist of",
+      "Space, Line, Form, Light, Color, Texture, and Pattern.",
+      "These elements have a great impact on the way that your house interiors turn out to be. Utilizing these elements efficiently should be your aim. If you want some reference then, Home Interior Designers in Hyderabad are good for the purpose.",
+      "Apart from these, some other tips can strategically help you out. Want to know more about them? Let’s get started then!"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "The Key Tips",
+     "paragraphs": [
+      "Every home has its own story to tell. You can tell your story by the way you design the interiors of your house. The designs must be based on the 7 elements of interior design that have been mentioned before.",
+      "If you want some reference then, there are various apartments Interior Designers in Hyderabad like Cutting Edge which can guide and assist you in the process. Some of the tips to make your house happier via interior designing are as follows:",
+      "1. Use Neutral Color tones for furniture. 2. Make use of both old and new things rather than just replacing the old belongings with new ones. 3. Use mirrors to brighten a place and to make it seem more elongated. 4. Choose the furnishings as per your liking and do not focus on purchasing a complete set. 5. Add a touch of nature by keeping plants indoors. 6. Use patterns and textures collectively. 7. Choose the right spot for all of your belongings and keep them organized. 8.",
+      "Focus on letting the sunlight indoors as much as possible. 9. Make more use of whites. Don’t focus on the current trends. Build a house that you want.",
+      "https://www.youtube.com/watch?v=JojjhNcIqdQ"
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "stylish-contemporary-interiors-for-contemporary-homes",
+   "title": "Stylish Contemporary Interiors For",
+   "intro": [
+    "The contemporary interior design or style has been in homes all over the world since the end of the 20th century. This design has survived the test of time and is still considered a modern option to choose from when you are renovating your house. The best part about this style is that it can be applied anywhere without seeming overbearing.",
+    "What makes contemporary interior design different from the rest is that it is characterized by simplicity and cleanness. This design does not utilize sharp and in-your-face furniture. Rather it’s more round and soft along the lines and involves a lot of textures. Let’s discuss it in detail."
+   ],
+   "sections": [
+    {
+     "heading": "Basic Rules of Contemporary Interior Design",
+     "paragraphs": [
+      "The contemporary style uses more neutral tones and black and white. You’ll find a lot of tone-on-tone palettes using browns, beige, white, etc. In most homes, you will find the walls to be more neutral with strikingly colorful or bold wall accessories on them. If you have bright colored walls, your interior designer will suggest neutrals in other places like a rug or windows. This contrast of colors is what contemporary design is all about.",
+      "After the color palette has been chosen, the designer will focus on choosing and arranging complementary furniture. The best interior designer in Hyderabad will strike the right balance to make sure your home has bold but simple and clean furniture. Contemporary uses soft, smooth, and geometric shapes. It uses Upholstered furniture that contains textures and gradients that pop because of the color scheme you follow. Ruffles, fringes, skirts, floral prints, trims, etc are a big no-no.",
+      "The lights that you use create an artistic statement, acting as the cherry on top of a cake. Here a lot of sleek and metallic finishes are used to create the effect of straight lines. Also, interior designers in Gachibowli encourage the use of a track or recessive lights that put the spotlight on your walls and pieces of art. Even the color of the lights can make your interior pop.",
+      "Interior designers say keep it as simple and classic as possible. Use tile, wood, vinyl, etc to give your floors the sleek and bare look. You can use rugs to make the floors pop out by using ones that are commercial grade. Rugs and carpets are great sources of texture and pops of color.",
+      "Don’t hesitate to use natural fibres around the house! Silk, cotton, jute, wool, linen all provide natural hues and textures to your home. Things like pillows and throws can have geometric patterns on them and even bold colours.",
+      "The most important part of contemporary interior designing is utilizing the architectural space to your advantage. You don’t need to renovate the house unnecessarily, this style adapts to your space.",
+      "All contemporary homes have clear lines that give shape to the design. For example, the line comes from the windows, the bold color scheme, the geometric patterns, and even the spaces that have been left empty. No space will look incomplete or out of place because it all ties in with the interior design of the home. Contemporary homes don’t look messy with colors spilling all over the place. It is sleeker and elegant with just the right amount of pops to make a statement!",
+      "https://www.youtube.com/watch?v=d1A0qzCDGbc"
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "beautiful-villa-interior-design-in-hyderabad-with-custom-elements",
+   "title": "Beautiful Villa Interior Designs In",
+   "intro": [
+    "Your home is your sanctuary and is a representation of who you are. Villa interior design in Hyderabad is all about giving you the villa of your dreams. They know exactly what to place where and what kind of furniture or installation fits your aesthetic needs. Every villa is unique and should fit the style of its owners. Though the designers design it, it is you that has the creative liberty to decide what your space should look like.",
+    "Given their vast amount of experience, villa interior designers in Hyderabad have noted down certain points you can incorporate when it comes to revamping your villa. They have specified the main elements in which you can add your personal touches, and they do the rest. Let’s look at them."
+   ],
+   "sections": [
+    {
+     "heading": "Make your villa beautiful",
+     "paragraphs": [
+      "Here are the aspects that all villa interior designers in Hyderabad use to give you the beautiful villa you desire:",
+      "This forms the foundation on which the rest of the design will be built. As a customer, you can demarcate your home into certain areas and specify what they are going to be used for. The designers will effectively use the space and make it count. For example, in villas with large, wall-less rooms, utilizing such empty space effectively requires the efficient and creative mind of an interior designer.",
+      "The quality of lighting is an important part of every space. You get to decide how much natural light or man-made light you wish to use in your villa and have designers work according to that. Create a specific type of ambiance in your house with brightly lit rooms. Here color schemes also become very important!",
+      "This is aesthetic- and is up to you. What kind of colors you like, what palette suits your personality and the architecture, the contrast of colors to be used, themes to be followed are all factors the custom interior designers will help you figure out and implement in your villa.",
+      "For example, designers will help you choose soothing colors for rooms that are meant to be for relaxation and rooms that are meant for getting work done.",
+      "This refers to the kind of furniture, artwork, and installations you want to have in place. Unless there is some common theme in the furniture and objects you own, setting them up on your own can be tough. You can turn those into beautiful house designs with the help of an interior designer. They will place all of your beloved things into places that add to the design, rather than take away from it.",
+      "Are you someone who loves textures and the general feel of objects? Do you want to incorporate it into your home without seeming overbearing? Well, that can be done as well. Designers will mix and match to ensure that you have a stark contrast.",
+      "It doesn’t matter what kind of style you wish to incorporate- minimalist, contemporary, traditional, industrial, etc into your villas, the top interior designer in Hyderabad can make it happen for you."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "essential-checklist-for-your-office-interior-design-in-hyderabad",
+   "title": "Essential Checklist For Your Office Interior",
+   "intro": [
+    "It is not unknown that the employees in a company or an organization spend most of their time in the office itself. It becomes like their second home. As an employee, wouldn’t you want to feel comfortable and happy in the environment that you are working in? Different aspects play a role in making your office feel like home but the major one of them is the interior design.",
+    "Interior designing is all about making the interiors of your house, office, or any other space look more appealing and aesthetic. The science behind it includes the use of various color tones, varieties in the type of lights used, objects, accessories, and many more. Making the office space more comfortable and appealing is the main goal. Across India, the Office Interior Design in Hyderabad offers one of the best services."
+   ],
+   "sections": [
+    {
+     "heading": "Importance of Office Interior Designs",
+     "paragraphs": [
+      "The interiors of an office are vital for the employees working there. They are also exciting for the clients or customers that pay a visit to the office. For employees, the interior designs can make them more comfortable to work in. For the clients and the customers, the interiors can create an impact on them. A well-maintained interior is quite appealing. It can portray professionalism, tell the story behind the company’s foundation, or be inclined towards carrying out business efficiently.",
+      "Services offered by the Office Interior Design in Hyderabad are quite efficient. You can consult them for any ideas or assistance. All-in-all, interiors are pretty important and necessary for setting up an office. Like mentioned earlier, the city of Hyderabad offers one of the best companies to carry out the task of interior design. You can hire Commercial Interior Designers in Hyderabad to carry out the task for you.",
+      "Would you like to know the three key factors about why interior designs are important in an office? Let’s have a look at them then.",
+      "Interior designs can tell you a lot about what the company or a business organization works for. They can also provide information about a company’s past, present, and the plans that they may have for the future.",
+      "As a customer, people would like to know more about your company. Having appealing interiors can be a great way to portray that information while maintaining an aesthetically pleasing environment.",
+      "As we saw earlier, employees spend most of their time working and it is necessary for them to feel comfortable and at ease. There are some great Interior Design Companies in Hyderabad that you can approach for your project."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Checklist for Office interior design",
+     "paragraphs": [
+      "Before proceeding with the interior designs for an office, there are certain aspects that you must consider. Some of them are as mentioned below."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "1. The interiors should make the office look inspiring.",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "2. Furniture should be comfortable",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "3. More storage spaces.",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "4. Clean and Tidy desks.",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "5. Touch of Greenery and Nature.",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "6. Wise choice of colors.",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "7. Use of natural sunlight.",
+     "paragraphs": [
+      "These are the basics that can add more to your office space. Working in a place that you like and are comfortable with can make you happy in your work life.",
+      "POST TAGS :",
+      "SHARE :"
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "latest-home-office-designs-2020",
+   "title": "Latest Home Office Interior Designs 2020",
+   "intro": [
+    "The factor of love added with the concept of living in our dream house is the easiest way to bring happiness around. The field of interior design has been flourishing these days that any idea of yours can easily be made into reality. A lot of home interior designers in Hyderabad are taking the industry by storm with their phenomenal creativity. Each room has its importance in influencing our mood and office rooms are the place where we should be able to find peace to work within a professional environment. An office room should be one with many intricate details put beautifully together.",
+    "The design helps to ease the stress of work and also enhances efficiency in the long run. Indeed, there are trustworthy talented home office interior design facilities available throughout Hyderabad that can help you to fulfill such requirements to perfection. 2020 is the beginning of a brand-new decade as we prepare to take huge leaps in every field including interior designing. Professionals have come together to put forward beyond imagination decor ideas."
+   ],
+   "sections": [
+    {
+     "heading": "Following are the latest concepts of office room decors that people should take into consideration:",
+     "paragraphs": [
+      "A person is likely to spend many hours in the office room. Hence it’s important to have a great location and be able to relax within the room without compromising your work needs. Its ways best to set your table in a particular direction such that it offers a view that can ease your stress. The presence of natural light and air can further enhance your progress.",
+      "This year is going to be a year where vintage accents make a comeback. Painting of one wall navy blue or having color pop cabinets can make the room attractive. Having cabinets shall keep you organized as well. Home office interior design has various new and creative ideas that should be considered by every house and office owner.",
+      "Be it a small or big room, the function should be done precisely. Hence it’s important to find a perfect spot for your table. It can be as per your comfort level as some may need it near a wall for they prefer a little privacy while others may like it in the middle of a room facing a huge window or glass panel. With the chair, one should always find something which does not stress the spine and hinders in maintaining proper posture.",
+      "This year puts behind all past expectations and is in line with a new set of textures. White heron (OC-57), crystalline (AF-485), Cushing green (HC-125) are few to mention. This combination shall give your room an immaculate appearance.",
+      "Working from your home is now made easier with the assistance of professional design. The interior designers have come a long way to match the expectations of their customers together with a fresh and vibrant approach."
+     ],
+     "list": [
+      "The setting of the room"
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "best-office-interior-design-ideas-to-increase-productivity",
+   "title": "Best Office Interior Design Ideas To",
+   "intro": [
+    "If someone is opting for the Best Office Interior Design Ideas to update and remodel the workspace, then there are certain things to be kept in mind. The customers, clients, vendors, and employees, all have equal contribution towards the upbringing of business. Hence, it’s important to plan crisply as per individual business needs.",
+    "With the Best Office Interior Ideas, it is possible to turn a dull workspace into an aesthetically pleasing accommodation. Below enlisted are some of the design layout ideas for updating the office space to a better version which will also ensure employee productivity and satisfaction.",
+    "If the workplace is devoid of proper ergonomics based furniture, then there are high chances that the environment is unattractive which eventually will affect productivity. It can affect the overall positivity of the office and create an adverse impact on the business as well. Hence, to increase productivity, the best thing to be done is to accommodate ergonomics based furniture such as an adjustable desk and chairs with lumbar support, treadmill desk, and so on. The satisfaction and good of the employees form an integral part of the company’s development.",
+    "The present-day scenario is such where the office gives more importance to collaborative work whereas the privacy of the employees should also be prioritized. So, after checking out the best Office Interior Design Ideas, it is important to plan the layout in a way where the workstations lie in a place where there are limited distractions. With the finest Office Interior Design Company in Hyderabad, it is possible to design flexible workstations that are comfortable for the employees.",
+    "All the employees in an office tend to keep their important files and documents in a systematic manner. So, it’s fruitful to provide them with adequate storage spaces which increase the work area as well. Hence, in this regard, Interior Design for Commercial Places is an essential aspect that must be taken into consideration. It’s important to take note that designing a commercial place differs from designing a residential one. It chiefly focuses on the practical side without the ignorance of style. Therefore, designing workplaces with storage space helps the employee work with ease.",
+    "With so many office layout ideas present, it’s always important to make a smart pick and choose the best firm to do the needful. Experts working with the best interior designing firms are passionate about the service they are providing. The spaces they provide and the art they create not only produce an attractive visual appeal but also render an aesthetic sense.",
+    "Interior designing companies in Hyderabad has immense popularity all around the country as they have craved an exceptional category in the niche of design for the unique blend of style and art they produce. It is very likely to meet and handle the client’s all the requirements proficiently and wisely with the expert assistance of such professionals."
+   ],
+   "sections": [],
+   "faq": []
+  },
+  {
+   "id": "5-different-types-of-interior-designs",
+   "title": "5 Different Types Of Interior Designs",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Listen To This Post:",
+     "paragraphs": [
+      "Are you planning to decorate or redecorate your home or office space? Do you need a little help in deciding what to choose? If such is the case then relying upon the services of some of the best Interior Designers in Hyderabad can fulfill this objective. Of course, you want the design of your commercial and residential space to match your personality. Here are 5 different types of interior designs that you must take into consideration.",
+      "If you are a beach person who prefers a warm and relaxing environment, the Nautical interior designing style might be perfect for you. The design comprises of cottage or coastal style décor. The color themes used are mostly white and have a touch of blue if required. Going with the coastal theme, ornamental pieces such as seashells, sailboats, navigation maps, etc. can be used. Sometimes, the look of unfinished wood is used to make the interior more natural.",
+      "Considering the different types of interior designs that are present in the market, the Nautical interior style is dominating the game and is an in trend option.",
+      "If you want to go old school, try this design. Traditional interior design is all about maintaining an old and classical style. Sober colors, wood paneling, and wooden furniture are used to keep it classy. Antique ornaments are also a major element in this type of interior design. Seeking assistance from the Best Interior Designers in Hyderabad can help you to install this elegant design.",
+      "If you are looking for something sophisticated and unique, consider this option. Modern style interior design aims to maintain simple, smooth, and beautiful aesthetics. It employs bold color contrasts, smooth surfaces (mostly wood, glass, and steel), geometric patterns and sometimes asymmetric designs made on purpose. Open floor plans and plain area rugs are sometimes used to give the space an artistic look.",
+      "Among various different types of interior designs, this module is popularly incorporated in the commercial sectors. Industrial Interior Design doesn’t need to be sophisticated or appealing. There is a certain rawness to the design and it doesn’t necessarily look complete. It makes the use of exposed brick walls, high ceilings, and metal units. Adding some kind of abstract art to the décor can also make it more interesting.",
+      "If sober and plain is not your cup of tea and flamboyance is what you are looking for then you should go for this one. Eclectic interior design is used to maintain a high energy environment, and it is quite popular among youngsters. The module also fulfills the need for interior design for commercial spaces. It uses bold colors and textures instead of somber patterns. It also provides complete freedom to be creative and make your space as quirky and fun as you want. There can also be experiments by fusing old and new styles.",
+      "These are some of the most popular interior designs for you to choose from. So make sure you choose the right décor that suits your personality and makes you happy to be in."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "latest-beautiful-kitchen-interior-designs",
+   "title": "Latest Beautiful Kitchen Interior Designs",
+   "intro": [
+    "“The food is as healthy as the kitchen” is a very accurate phrase. The kitchen resonates a lot when it comes to a home, how a kitchen looks and is maintained can tell the whole story. A beautiful looking kitchen is very pleasing to the eye and would also make the cooking sessions relaxing and cherishable. The kitchen interior design plays a huge part in enriching the kitchen experience. The kitchen design plays an important role in building mental and emotional attachment.",
+    "This, in turn, results in a wholesome environment at home. The ideal design can revolve around the needs of the customer but a few crucial and beneficial key design aspects can go a long way in an artistic look. So here are a few pointers that may be considered when designing a beautiful kitchen by appointing custom interior designers.",
+    "No, size doesn’t always matter. A smaller space doesn’t mean you can’t have a successful design. Creativity always comes into play when working with compact spaces, making use of adjustable appliances like countertops converting into storage units or shelves attached to walls or overhanging utensil hangers can help in giving your kitchen a sophisticated look. Also adding crisp colors and patterned flooring to your kitchen can give it an expansive feel. So don’t be disheartened if you have a small kitchen, embrace your space and let your creativity wild.",
+    "Choosing the colors of the walls, flooring, or appliances can impact the overall tone of the kitchen. Light colors mostly tend to have a calm and relaxing effect, which is generally preferred in a kitchen. Light colors tend to help you focus on the current task, loud colors tend to be more distracting and aren’t suitable for a kitchen setting. The natural lighting in the kitchen also plays harmoniously with light colors. Therefore color selection must be done carefully after consulting the best home interior designers in Hyderabad.",
+    "If you have always wanted a garden but couldn’t have one due to certain restrictions, then the kitchen would be a perfect place to try this out. Most of the latest kitchen interior design has a certain green element in them giving them a naturalistic feel. A touch of your favorite vegetables grown in small glass jars or a miniature garden with herbs and species can certainly be helpful in the kitchen and also improve the atmosphere within. Flowers kept near the windows can also add a pleasant fragrance to space overall.",
+    "A very important aspect when designing a space. Be it natural or artificial, adequate lighting is part of beautifying a room. A kitchen needs to have sufficient natural lighting and windows because kitchens need good ventilation for a hygienic environment. Artificial lighting also complements the space. It could be lighting to highlight a certain part of the kitchen or the overall brightness of the place. The perfect kitchen interior design requires the perfect combination of lighting.",
+    "These are some of the many points that have been considered in most of the latest kitchen interior designs. But an ideal kitchen interior must not be limited to just these points. Imagination, creativity, and ideas are a crucial part of any intricate design."
+   ],
+   "sections": [],
+   "faq": []
+  },
+  {
+   "id": "interior-design-ideas-for-conference-rooms",
+   "title": "Criteria for interior design ideas for",
+   "intro": [
+    "The office space is slowly evolving into a more friendly environment where employees can be more at ease. Co-working spaces are taking over the real estate market and the meeting rooms are shared between companies. It is often an advantage to have interior design ideas for conference rooms that meet the requirements of different companies.",
+    "But no matter how much the office space evolves, it is always the traditional office planning that sets the ambience for a conference room. The conference room is the centre of office space. It is where the planning, calls, and discussions are held where people can take important decisions on the future of the company. Training sessions, the growth and exchange of ideas and forming new business deals depend on the atmosphere in the conference room and the amenities that follow.",
+    "Interior design companies in Hyderabad often follow the traditional conference plan because it is most suited for new-age startups and corporate offices.",
+    "Here’s a list of interiors design ideas for conference rooms.",
+    "1) The Semi-Circle – Having a semi-circle can always divert attention to one single point in the room with all the members facing that point. It is a good design to keep everyone visible and connected without any space to hide. But the space is only suitable for smaller crowds and not discussions for more than 50-60 people.",
+    "2) The Oval Office – It isn’t round, it’s Oval. It’s a bigger bend that helps members participate in a bigger way. This is the most suitable style of conference rooms for bugger board meetings and is also called the boardroom style. This office ensures better participation and holds a traditional attribute to it, making it more suitable for higher officials.",
+    "3) Classroom – Self-explanatory, the classroom is rows of tables and chairs for people to sit, facing the front of the room. The speaker is always in the front of the room addressing the crowd. Custom interior designers try to improve the look of these rooms to make them more friendly and create a participative ambience.",
+    "1) The Setup – You need to make space for the technology and create a comfortable environment to work. The whiteboard, tables, laptop holders, podiums, space for wiring, telephones, modems, and even pen holders need to be planned to avoid any inconvenience during meetings.",
+    "2) The Ease of Maintenance – The best interior design ideas for conference rooms are always simpler ones. The ones where there are more space and ease of keeping the space clean are often the most sought conference room for offices.",
+    "3) Employee Engagement – You need a space that keeps your employees busy and gives them an environment to work freely. The conference room is where ideas come to life. It’s where the work starts and grows.",
+    "CONCLUSION: A well-designed conference room can help create a professional environment for the people within. It helps boost creativity and in turn, works to increase production. It is a better choice to work with a reputed interior design company like cutting edge who can help create a comfortable workspace and bring the modern office space and traditional ideas together."
+   ],
+   "sections": [],
+   "faq": []
+  },
+  {
+   "id": "modern-contemporary-office-interior-designs",
+   "title": "Modern Contemporary Office Interior Design",
+   "intro": [
+    "The modern office-goer isn’t a drab, one dimensional being with no appreciation for art and other good things in life. Stark blue lights and cubicles are a thing of the past. Today’s workplaces have recognized their employees’ wellbeing and are moving along with time. Modern contemporary office interior design is the norm now, and if your workplace hasn’t discerned that yet, it is high time to do so."
+   ],
+   "sections": [
+    {
+     "heading": "The shift in thinking: Catalyst for Change",
+     "paragraphs": [
+      "9 to 5 has been notorious for making individuals frustrated with their mundane day to day life. Employers have started catching on, and now they take extra steps to ensure that their employees are comfortable in a place where they spend a third of their day. Office ambience is an important aspect of comfort. Modern contemporary office interior design comes in exactly at this point when the employer is faced with the question."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "The holy-grail of the interior design of Commercial Spaces:",
+     "paragraphs": [
+      "The interior design of your office has the power to work for and against you. To ensure that the workplace boosts employee morale and drives them to work efficiently, special care needs to be taken to ensure that the environment is ergonomic. Sitting at the desk for long hours has proved to be detrimental to health. Interior designing companies in Hyderabad have relied on a few principles to spruce up the workplace while maintaining professionalism."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Open Offices",
+     "paragraphs": [
+      "Gone are the days when the boss was the supreme authority of everything and was above everyone else. Workspaces have evolved into being more and more collaborative in nature. Movable partitions help to switch from privacy mode to collaborative within seconds. Walls have certainly become a thing of the past."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Eco-Friendly",
+     "paragraphs": [
+      "The dull and morose tube lights no longer have to be characteristic of a typical Monday morning. Lighting can greatly affect employees’ mood and hence, their productivity. Natural light not only elevates moods but also helps you cut down the electricity bill. Replying upon modern contemporary office interior design and incorporating large windows in the planning is a great way of doing so."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Ergonomics",
+     "paragraphs": [
+      "A lot of chronic illnesses have been linked to the mere act of sitting in one place for long hours. Throwing in cushions for lumbar support is fine, but as an employer, it becomes your duty to make the workplace inherently healthier. Standing desks and napping pods are one way of going about it. Standing desks aren’t big on space, so you can save a lot of real estates this way. It is natural for employees to get tired when they work continuously on a project.",
+      "A 20-minute nap can go a long way in boosting their energy levels throughout the day. More and more offices have started making napping areas available with the application of interior design for commercial spaces.",
+      "These are some of the most relevant modern contemporary office designs which must be taken into consideration by every business organization if they wish to boost employee motivation and productivity."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "color-trends-for-new-home-2020",
+   "title": "Color Trends for Homes 2020",
+   "intro": [
+    "Upon entering any household, be it an apartment, villa, or even a one-bedroom studio, the first thing that our eyes register are the colors used on the walls. Find the Color Trends for Homes 2020. Whether you live in suburban Hyderabad or the busy urban Hub within the city, our color guide will help you decide the perfect tone for your home. Colors when chosen right, have the ability to transform any home into a warm, inviting place, one would enjoy spending time in.",
+    "In today’s feature Cutting Edge Design Studio will delve into the intricacies of color selection for all types of home. The leading trends of 2019 and variation of tones introduced this year will be our top pick in the list below. Browse through our top 3 color choices and enjoy the options we have carefully accumulated, for your choosing pleasure."
+   ],
+   "sections": [
+    {
+     "heading": "Striking Forest Green",
+     "paragraphs": [
+      "Shades of green are often inspired by nature bring the soothing properties of the scenic outdoors into your home.",
+      "Being among the leading contenders for Pantone Colour of the Year, this color officially named as “Night Watch”, fills a room with a warm welcoming vibe.",
+      "From soft subtle to moody, this color trend can work to imitate the feeling of refreshing greenery and the calming effect of nature in your home.",
+      "Cutting Edge Design Studio suggests the use of this trend for appropriately lit, large rooms, as the striking green’s intensity can overpower small spaces and make them look darker."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Living Coral",
+     "paragraphs": [
+      "Alive, yet soft, Living Coral surrounds a room with warmth and playful nourishment to provide comfort and cheerfulness within modern households.",
+      "Cordial and feisty, Living Coral has bagged the title of Pantone’s Colour of the Year 2019, for its representation of optimism and joyful pursuits.",
+      "Signifying the union of modern life, Living Coral is a nurturing color, which appears in natural surroundings while also showing its dynamic presence within social media."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Lilac Grey",
+     "paragraphs": [
+      "Along with white, grey is another neutral colour that can create a relaxing, sophisticated or even a stimulating effect, making it the go-to option for any home decor.",
+      "The colour Grey comes in an array of hues, from subtle pale shades to deep rich pigments. Dove grey is one such standard paint colour when looking for modern alternatives to plain neutral paint colour ideas, there’s something subtle about 2019’s lilac undertone added options.",
+      "Cutting Edge Design Studio designer’s favourite home interior colours revolve around changing shades of grey; an option highlighting lilac tones for a refreshing alternative.",
+      "For one, the addition of lilac works to make grey tones warmer, more gender-neutral and chirpy.",
+      "Using the designing pointers offered by Cutting Edge Design Studio, you can achieve the perfect colour palette of your desire.",
+      "For more inspiration on interior designing and décor, read our blogs in this series."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "contemporary-interior-design-ideas-for-drawing-and-dining-room",
+   "title": "Contemporary Interior Design Ideas For",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Listen To This Post:",
+     "paragraphs": [
+      "We spend most of our time in our living room or drawing room when we are at home. The living room can affect our mood and behaviour throughout the day and it could affect our work as well. There are a number of ways to make your drawing room seem much more pleasant and elegant for your everyday use. It could be a little more sunlight or even just lighting up a nice painting on the wall. It’s always the smaller designs and the little things that add to the flair of your home.",
+      "Home interior designers in Hyderabad such as cutting edge design studio employ some of the most creative and innovative interior designers who specialize in Interior Design Ideas for Drawing and Dining Room. Not only should the room emit a sense of homeliness but it should be an expression of yourself.",
+      "In the modern world where the TV room is where families decide to have dinner together, the dining room is still a better choice for bonding and having conversations between you and your family. Good interior design for dining rooms can really elevate the sophistication of the house and simply boost the need for the dining table as the spot to eat."
+     ],
+     "list": [
+      "Antiques and collectables can always add a certain grace to your drawing-room. Even antique plates and a good collection of China can really bring out your dining room. With these items, the Interior Design Ideas for Drawing and Dining Room could get that magical touch.",
+      "Keep the colors in contrast when selecting your couches, sofas, tables, pillowcases and even your drawing-room rug.",
+      "Most modern homes today have a very simple design with limiting colors and furniture as well. A black tv, on a white wall, with grey sofas and a soft white rub in the middle – this is a very common way to keep it simple and elegant. Most dining rooms are centred around the dining table. A charming wooden table with a beautiful finish can leave a very sophisticated look for your dining table and it could be surrounded by other wooden cupboards or even a nice showcase with antique cutlery, etc.",
+      "Many residential interior designers in Hyderabad would suggest an array of plants and flowers that not only bring out a natural look but add to the beauty of the room with the pot or vase they are in.",
+      "The paint you choose should really bring out the look of the items in the room. Picture a textural design on the layer of paint on your wall, and a lamp to illuminate the design. It is so simple and yet elegant in profound ways."
+     ],
+     "images": []
+    },
+    {
+     "heading": "CONCLUSION: There are a number of interior design ideas that you could use to turn your drawing and dining room into masterpieces. Get advice from our experts who will not only find a fix for your budget but also bring out the best designs to turn your house into an expression of yourself.",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "futuristic-home-interior-design-ideas-2020",
+   "title": "Futuristic Home Interior Design Ideas 2020",
+   "intro": [
+    "Home is one of the most precious things a person beholds close to his or her heart. No place can beat the soothing feeling of a home. For this reason, a home is called home sweet home. Due to this lovely attachment to our house, we must keep our home well decorated and make it look beautiful. A good and happy environment produces positive vibes. Well, if you are out of ideas of how to improve the looks of your house, then there are many ways to design your home but the most suitable one is the “trending” one i.e. latest interior design ideas 2020.",
+    "The decoration of home is a major task which is a combination of different subtasks. These subtasks are defined for a section of the home like the kitchen, drawing room, dining room, etc.",
+    "The different section requires different styles and items. The selection of design is easy but implementing it in the right manner takes lots of effort. Therefore, it is advised to hire some professionals who are best in designing your home as per your needs. One of the best interior designers in Hyderabad is from Cutting Edge. They provide self-prepared and customer optimized designs to fulfil the needs of their customers."
+   ],
+   "sections": [
+    {
+     "heading": "Here is the list of some trending interior design ideas 2020(The names given to theme are personalized to give a brief about the design):-",
+     "paragraphs": [
+      "For all the history lovers and medieval period fans, there is a theme that has been opted by many people to design their home. This consists of types of furniture and art pieces of ancient style like a small miniature of the battleship or an ancient rock-style painting on the wall. This theme does not involve a lot of time and thinking in designing and location of furniture as the décor items are enough to attract the attention of your guests to let them realize the beauty of your home.",
+      "Like the new age mobile theme, some people do like their home to be styled in dark themes. The combination of a dark background and colorful object in front produces the most contrasting vintage look. This style even looks quite professional due to its simplicity and soothing vibes. Most of the home interior designers in Hyderabad recommend this style as it requires less expenditure.",
+      "This style serves as the most favourite idea for Indians as it provides the traditional flavour to your home. This type of layout is preferred by most of the home interior designers in Hyderabad. The design that depicts the royal beauty and ethnicity of our heritage is always honoured and respected. Having royal style utensils in the kitchen and a jhoomar handing in the centre of the ceiling gives the royal touch to the home and depicts the cultural beauty of our country.",
+      "The most modern and automated interior design idea is tech twist i.e. filled with all the latest technology. If you consider yourself to be a technology lover, then this is the way you should style your home with all the latest gadgets like smart TV, dishwasher, home assistant, etc.",
+      "So, these were some of the most opted interior design ideas in 2020. There are many more and to find them, you can visit Cutting Edges to"
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "bedroom-interior-lighting-designs-min",
+   "title": "The best bedroom interior lighting designs",
+   "intro": [
+    "Lighting is a crucial part of interior design. It can add effect and enhance the beauty of a room. But what are the different kinds of lighting? How do we make them work? It isn’t as easy as buying a light bulb and fitting it in one corner of the room. It takes a creative eye to set the best lighting designs for your room. Interior designers in Hyderabad carefully study your home before setting up the lighting.",
+    "Once you understand the different kinds of lighting, you can figure out which design would suit your home better. Or, you could approach specialists such as Cutting edge design studio to help give you the best lighting designs.",
+    "1) Ambient Style – The soft glow that covers a small space is a great way to light up a room without a bright glare or flash while in use. This is more regarded as ‘natural light’ and is the best for photography. Ambient lighting is best preferred in a bedroom because it creates a relaxing environment that helps you feel better after a stressful day. Ambient lighting is also called mood lighting. Among bedroom interior lighting designs, this one tops the list.",
+    "2) Task lighting – Task lighting is self-explanatory. The lighting is used to keep people more alert and ready while working. For people who work at night, task lighting is a great way to keep yourself alert and awake. These lights brighten up the room for writing, reading, and offer lesser glare than you’d think.",
+    "3) Accent Lighting – Accent lighting is a more specific form of lighting and is used to highlight objects or parts of your room. This creates illusions and adds style in the form of shadows to enhance the look of your room. This form of lighting is useful for showpieces and artwork.",
+    "Home interior designers in Hyderabad would also run you through the specific forms of lighting to brighten up your bedroom.",
+    "1) Ceiling Lights can be elegant and provides just the right amount of light to the room. Ceiling lights are bright enough to read and dull enough to sleep through. These lights are a perfect setting for your bedroom and can be easily adjusted as per your requirements.",
+    "2) Pendant Lights are a wonderful choice for homes and smaller houses, especially if you want to light up a particular space in the house.",
+    "3) Wall Lights in the right place can be extremely convenient and brighten up your side of the room. It is convenient to operate and for two people who want to share the room.",
+    "4) Tabletop lights such as lamps and bendable glow lights are a great way to light your end so you can read a book while your partner sleeps through the night. No matter what you choose, bedroom interior lighting designs will always include tabletop lights because they add to the elegance of the room.",
+    "CONCLUSION: When you choose to work on your interior lighting, try keeping the basics intact. Use light dimmers to alter the lights as per your requirements and keep the switches nearby so you have convenience."
+   ],
+   "sections": [],
+   "faq": []
+  },
+  {
+   "id": "stylish-wardrobe-designs-for-bedroom-indian-laminate-sheets",
+   "title": "Stylish Wardrobe Designs For Bedroom Indian",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Listen To This Post:",
+     "paragraphs": [
+      "When styling your wardrobe, it important to make sure it doesn’t overcrowd the room. Having a walk-in wardrobe is a luxury that few can afford but that doesn’t mean you can’t have the elegance and beauty that comes with it! wardrobe designs for bedroom Indian laminate sheets have to meet 3 basic requirements –",
+      "1) Meet the designs of the room.",
+      "2) Be spacious enough to hold all your clothes and accessories",
+      "3) Be compartmentally sturdy to help you segregate your clothes and accessories.",
+      "Beyond these requirements lies a world of luxury that only a professional interior designer can provide. Interior design companies in Hyderabad such as cutting edge design studio are here to meet all your designing needs with experts to help guide you to a better, more elegant home design. If you are looking at Stylish Wardrobe Designs for Bedroom Indian Laminate Sheets could be the answer to all your worries. With beautiful finishing and exterior to match the layout of your room, Laminate sheets are the best choice to add panache to your bedroom."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Pro’s and Con’s of Stylish Wardrobe Designs for Bedroom, Indian Laminate Sheets",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "The Pro’s",
+     "paragraphs": [],
+     "list": [
+      "The sheets are always sturdy and easy to use making them much more convenient and lighter than wooden wardrobes.",
+      "The sheets can be colored in any shade to match the room’s atmosphere and also gives a better look than an ordinary wooden wardrobe",
+      "You can apply a matte or glossy finish to add that special look to your bedroom’s Stylish Wardrobe Designs for Bedroom Indian Laminate Sheets also allow you to stick photos and mirror if needed, without having to worry about much damage being caused to the sheet.",
+      "Residential interior designers in Hyderabad use Laminate sheets because they are cost-efficient and have a long lifespan if used right. This makes them ideal for individuals who see the home being rented out in the future.",
+      "The right textures on your laminate sheet can spruce up the look of your bedroom and make your guests envious of your home’s interiors.",
+      "You don’t have to worry about water or food causing stains on the wood because the sheets act as a covering exterior which is very easy to clean."
+     ],
+     "images": []
+    },
+    {
+     "heading": "Con’s",
+     "paragraphs": [],
+     "list": [
+      "The laminate sheets have to be replaced entirely if there is any damage to the exterior.",
+      "If the sheets are not set upright, you will be damaging the wood and the hinges of your wardrobe which could lead to unnecessary expenses.",
+      "You can’t refinish the surface like hardwood and this means if their damage over time, you will have to replace the entire exterior."
+     ],
+     "images": []
+    },
+    {
+     "heading": "CONCLUSION: In the end, you can avoid all these cons by just putting your trust in a reputed brand for interior designing. At cutting edge design studio we make sure to use the best materials and top-notch skills to give you not only the elegance your bedroom needs but the style you deserve.",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "apartment-interior-design-ideas",
+   "title": "Apartment Interior Design Ideas For 2020",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Listen to The Post:",
+     "paragraphs": [
+      "When we buy a newly constructed house, does it come with all the necessary interiors and beauty? Most of the cases, the answer is no. When you buy a newly constructed property, you only get empty houses with no wall paint, furniture, or even fancy doors. So, when you are planning to buy a house, make sure that you have apartment interior design ideas that suit the entire set up of the new house.",
+      "After you buy a house, you need to pay up to decorate the place. You need to come up with ideas that will improve the looks of the place. But everyone is not blessed with the creativity to transform the ambience of a place. So what can you do to make the place look better? The answer is to hire a professional interior designing company and hand them over the task of transforming the look of your house.",
+      "Hiring a professional interior designer will surely solve all your worries, but if you still want some apartment interior design ideas, then here are top interior decoration trends that are taking the market by a storm."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Room Partitions",
+     "paragraphs": [
+      "If you have a rectangular room which is quite large, then you can divide the room using a room partition. This partition is made from plywood and comes in different shapes and sizes."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Modular kitchen",
+     "paragraphs": [
+      "Modular kitchens have become a necessity for today’s households. So when you starting to draw up the interior decoration plan of your house, make sure that you first give most the priority to the modular kitchen design. It will be better if you hire interior design companies in Hyderabad, and they will provide you with trending designs of modular kitchens."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Aquarium Center Table",
+     "paragraphs": [
+      "Aquariums have always been the showcase of attraction for decades. You can now place a center table that has an in-built aquarium in it. This will surely give your sitting room an edge when it comes to the attractiveness of the place."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "L-Shaped Sofas",
+     "paragraphs": [
+      "Gone are the days when imperial style 3 piece sofas used to be the talk of the town. Modern interior decorators advise using L-shaped sofas, as they look compact and more stylish."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "More focus on lighting",
+     "paragraphs": [
+      "Modern interior decorators in Hyderabad focus more on lighting than on furniture. Lights can truly change the ambience of the place. And with the advent of smart lights, using the correct light at the right place will surely improve the look of the room."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Less is more beautiful",
+     "paragraphs": [
+      "Earlier interior decorators used to stuff the home with unnecessary furniture, resulting in less space for mobility. Nowadays, true beauty lies within the use of the least furniture and still makes the house look gorgeous. Space for mobility has become one of the top priorities of any customer.",
+      "Here are the top 6 trending interior design ideas that can inspire you when you planning to decorate your house. Always remember that too many decorations will ruin the place. Maintain a delicate balance and it should do the job for you."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "the-ultimate-guide-to-the-modern-office-spaces-interior-designs",
+   "title": "Modern Office Spaces Interior Design",
+   "intro": [
+    "The concept of an office has changed almost completely over the years and traditional office spaces are becoming a thing of the past. More and more offices and startups are choosing to work with co-working spaces where almost all amenities are provided to the company. But when we analyze this, we can understand all the companies share common meeting spaces and conference rooms. Custom interior designers of the modern office are consistent with different companies, but the design has to represent the company itself.",
+    "The modern office space interior designs has evolved into a very comfortable and free environment. Employees prefer to have a more homely feeling around them rather than a grey office that ties them down to a chair. The employee spends nearly 10 hours in the office and needs a reason to come back every day. It is up to the office designer to come up with the best possible design that suits the needs of the office and the employees.",
+    "1) Flexibility is key – People want more space to walk around. They want more things to interact with and a bigger space that does not feel like a jail cell. Ease of access is one of the most important features of modern office space. It’s the ability to head to a silent place or the work station whenever they want that keeps them happy in an office.",
+    "2) The Furniture Matters – Interior design for commercial spaces is made approachable depending upon the furniture in use. Modern spaces have new furniture that employees can find comfortable and elegant. The furniture is what defines the mood of the interiors. Comfortable chairs and tables at convenient heights are just some of the important decisions for interiors.",
+    "3) Sunlight – Natural light is an absolute necessity. It keeps you, employees, fresh and lets them live in the moment. It keeps your employees alert and awake. Modern office space interior designs are more directed towards a natural ambiance with plants and light that eliminate the claustrophobic feel of a traditional office.",
+    "4) Technology – The touch of technology is important to any modern office. Technology has to be planned and applied to different parts of the office to make it sleek and clean. Modern office spaces are always more spacious and with lesser walls.",
+    "Additionally, many other factors help make the office space better.",
+    "1) Plants help bring a more natural feel to the office.",
+    "2) Books and libraries are very useful for recreation.",
+    "3) Sofas and couches give employees more space to relax and rejuvenate.",
+    "4) Higher ceilings help increase the space and feel of the interiors.",
+    "CONCLUSION: Modern office spaces are looking for different ways to avoid heading into a boring or dull atmosphere. A good amount of technology and always at the right price, the modern office space could be the next step to a better office ambience. Your employees spend countless hours in the office so planning the space is vital. Adding additional recreational and relaxing features can boost your productivity. Contact interior designing experts like cutting edge design studio to help you find the perfect interiors for your office."
+   ],
+   "sections": [],
+   "faq": []
+  },
+  {
+   "id": "importance-of-interior-designers-for-commercial-space",
+   "title": "The importance of interior designers for",
+   "intro": [
+    "An office space needs to have Interior Designers for Commercial Space to find specific needs ranging from plants, bookshelves, couches, and other additional furniture. When relating the same to a house, everything from the paint and wallpaper is just a part of the interior designer’s portfolio.",
+    "When taking an office space on lease, a landlord usually provides tables and chairs only. Even purchasing a house, the house is only painted and left for occupancy. The employer and resident, in these scenarios, are limiting the use of their spaces by not having it built or designed to their personal taste or requirement."
+   ],
+   "sections": [
+    {
+     "heading": "Saves Time and money",
+     "paragraphs": [
+      "The problems one can face when moving into a new home are numerous. You can never be too sure about the regular flooring, paint job or sturdiness of the walls of your house. It is very difficult to keep track and check on these household elements before moving in. An interior designer does this for you. An interior designer works with his clients’ ideas and creates a stunning home to live in. Even with office space, setting up the office requirement from flooring to a kitchen setup reduces the employer’s distraction from work."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Working with your routine",
+     "paragraphs": [
+      "An interior designer understands your schedule and your daily routine. When a designer studies your requirements, he makes sure you are always coming home to a place that keeps you comfortable and calm. The house must represent the owner and as this is the primary goal of the interior designer. With regard to an office, the interior designer makes sure the layout of the office isn’t dull or negative. There must be a refreshing outlook in the minds of employees.",
+      "It can be as simple as placing plants around the office or even a glass window with an amazing view but done professionally by interior designers for commercial space."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Limiting objects",
+     "paragraphs": [
+      "Without the help of a professional interior designer, we tend to neglect simplicity. To the average individual, cluttering is the best form of decoration. But it tends to overcrowd and reduce space in the house or office. Office interior designers in Hyderabad such as cutting edge design studio believe in simplicity in designs at budget rates. The idea to get the best for a home or an office with limited resources.",
+      "It is a misconception that people moving into a new house do not need an interior designer. Usually, when renting out a flat or a house, they believe space is not theirs. This feeling continues and stays on even when a new house is a self-purchased by the individual. Offices try to limit expenditure by using the default furniture in the office space. But with home interior designers in Hyderabad such as cutting edge design studio, you can be assured of the best services for your interiors without blowing a hole in your pockets."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Conclusion",
+     "paragraphs": [
+      "If you are unhappy with your office or house space you need to get professional help from an interior designer. It is wrongly believed that having an interior designer will be an extra expense with no satisfaction. But if you are not excited every time you go home, it’s time you got a visit from an interior designer."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "kitchen-cupboard-interior-design",
+   "title": "Amazing Kitchen Cupboard Interior Design In",
+   "intro": [
+    "The kitchen is deemed as the most essential part of a house as it provides the source of energy for all of us. Also, anyone who is looking forward to a new house requires the kitchen to be well furnished, spacious and modern. The Amazing Kitchen Cupboard Interior Design plays a vital role here because they hold all the crockery, kitchen items, and various appliances that are used on a daily basis.",
+    "Therefore, they should be well spaced to fit the kitchenware and beautifully designed so that they attract the attention of the onlooker and complement the interior of your apartment. Various interior design companies in Hyderabad help in creating the kitchen of your dreams by providing you classy and stylish kitchen cupboard interior design."
+   ],
+   "sections": [
+    {
+     "heading": "A few popular kitchen cupboard designs are described below:",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Glass Cabinets",
+     "paragraphs": [
+      "They allow you to display your decorative crockery and invite compliments from the viewers. It highlights your collection of precious teacups, glasses, plates, etc. Glass cabinets offer a greater sense of space and depths thereby making your kitchen appear larger. They come across as elegant and sophisticated due to the universality of glass as it’s an evergreen style that appeals to people every time. The concerned homeowner can choose from a variety of glasses like plain, textured, frosted and stained."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Metal Cabinets",
+     "paragraphs": [
+      "Not only professional kitchens but private ones have also started using stainless steel cabinets. Such cabinets provide a safe surface as they do not have pores, are extremely durable, and are resistant to high temperatures. Moreover, their lustrous appearance is very attractive and gives a lovely glistening effect. Though they are used mostly in restaurant kitchens, many private home kitchens also have steel cabinets now. By giving a clean and elegant look to the kitchen space such a design fulfils your need for neatness."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Wooden Cabinets",
+     "paragraphs": [
+      "Wooden cabinets give a traditional look to your kitchen and add a touch of formality and sophistication. If made from good quality wood, these cupboards can prove to be extremely long-lasting. If you are a fan of ligneous constructions, then you must opt for this design. People who like simplicity can opt for plain wooden cabinets whereas, the seekers of carvings can find for themselves neatly and beautifully carved out wooden cabinet designs that will render a traditional look to your kitchen and uphold your taste for traditional designs.",
+      "One can choose from a great variety of wooden kitchen cupboard interior design such as alter wood, oak wood, maple wood, etc.",
+      "The colour, material, and aesthetics of the kitchen cabinets are very important components of the kitchen. The appearance of the kitchen is highly dependent on them and they should be chosen carefully to meet individual needs so that complete satisfaction is achieved. Prolific home interior designers in Hyderabad are adept at creating the kitchen of your dreams characterized by utmost excellence and style.",
+      "Contact the most worthy interior design companies in Hyderabad to carve out a special design for your kitchen cabinets. Choose wisely in order to make your kitchen a model of elegance, excellence, and neatness. Space is highly important while deciding a design for the cupboard. The cupboards should not only be stylish but spacious as well."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "interior-design-trends",
+   "title": "Interior Design Trends in 2020",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [
+      "It’s 2020, and interior design trends are becoming more beautiful than ever. The future of interior design is becoming an elegant spectrum that is slowly resonating with the need for 2020. So how do you find the best designs for the time being? How do we know that those interiors you’ve seen on social media are the way to go? It would take a lot of expertise to find the right designs that are a global sensation and also fit your interiors.",
+      "So if you are looking for new ideas and love those trending designs, we’ve made a list of points to add flair to your home and become the envy of the neighbourhood.",
+      "Blue is, in fact, the freshest new trend out there. 2020 is going to see the shade of blue that outlines your office and everything that goes with it to make it something out of a fairy tale. It is classic, elegant, and simply amazing to bring life to every room in your office. Interior design companies in Hyderabad are all set to help you work magic on those blue room ideas.",
+      "Having the right designs on the wall can set the mood of the room. 2019 saw different prints that brought out the artistic nature of the house. Colors matter, but the texture bring effect to it. You could match the furniture and turn the house into something amazing. As always, Cutting edge designs are here to help you curate unique prints for your walls.",
+      "Traditional looks will never go out of style. It isn’t about going retro- it’s about class. Custom interior designers help you choose furniture and background that shapes you home into an antique, giving it elegance and a feel of royalty.",
+      "Big houses are never a bad thing. But making space for your furniture can be the gateway into interior design trends 2020. Think about your kitchen and how you can convert your appliances to look part of the kitchen itself. It’s all about fitting things in the right place and making space seem more than it already is.",
+      "from your sofa to your dining table, curves are coming back with a bang. Bright colors and soft edges are how furniture pieces are defining themselves and standing out from the rest. Most pieces will just catch your eye. Others will find your interest. Also, don’t be surprised when they take over all your favourite e-commerce apps. They are making it happen.",
+      "CONCLUSION: Finding the right design also depends on your home. It’s about setting the right space and making sure the designs match the vibe of your home. Colour, texture and all the other factors are important, but make sure the house is a representation of you. Only then will you find happiness within the walls of your home."
+     ],
+     "list": [
+      "2. The texture is Classy –",
+      "Also Read: Modern Contemporary Office Interior Design",
+      "3. The Good Old",
+      "4. Space is everything –",
+      "5. Curves are on the Rise –"
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "small-kitchen-interior-design-ideas-in-indian-apartments",
+   "title": "Small Kitchen Interior Design Ideas In",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Listen to Post:",
+     "paragraphs": [
+      "Kitchens can make or break the beauty of the house. For this reason, when it comes to interior designing, the first priority is given to the kitchen decoration. People always look for small kitchen interior design ideas in Indian apartments that will transform the look of the house.",
+      "In order to get the best outcome, you need to hire a residential interior designer in Hyderabad. They are seasoned professionals and will be able to give you the best of ideas when it comes to revamping your kitchen.",
+      "Transforming your kitchen into a modular one can be a challenging task, especially when the size of the kitchen is small. A small kitchen requires more planning because you need to utilize each and every inch of the place. Therefore, to make your work easier, we have compiled a few small modular kitchen ideas that will make your kitchen look bigger as well as it will provide you better utility."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Corner Sinks",
+     "paragraphs": [
+      "Corners are a complete waster, as you cannot utilize corners to that extent especially in your kitchen. But now there are ways in which you can utilize the corners efficiently. Opt for a corner sink and this saves you a lot of space. Corner sinks are placed on the corners of the counter top. This will provide you more space for cutting vegetables or similar errands."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Corner drawers",
+     "paragraphs": [
+      "If you are looking for Small kitchen interior design ideas in Indian apartments, then corner drawers or racks should be included in your modular kitchen design. These drawers come with an axle and spiral racks in order to fit in the corner. So instead of wasting any corner, use these drawers to store items."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Overhead racks",
+     "paragraphs": [
+      "Make sure your entire wall is covered with overhead racks. These racks are very handy as they provide ample space to store your kitchenware. Also, add a netted rack on top of the sink, as this will act as a drying place for your washed dishes."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Wall mount for micro oven",
+     "paragraphs": [
+      "Micro oven or OTG takes up a lot of space and should be avoided being placed on the counter top. Instead, opt for a wall mount rack for the micro oven and this will save a lot of your counter top space."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Pan Hangers",
+     "paragraphs": [
+      "Pans tend to take a lot of space in racks due to their extended handle. To smartly fit everything in your small kitchen, use pan hangers, to hang your pans on the wall."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Make it look Bigger",
+     "paragraphs": [
+      "Small kitchens look very gloomy and stuff due to all the appliances and furniture in it. You can opt for light colors in order to make your kitchen look bigger. Also, as suggested by apartment interior designers in Hyderabad, add bright lights, as this will also make the place look bigger.",
+      "These are a few of the tips which you can use while revamping your small kitchen. Always remember to use each and every inch of your kitchen to improve the utility of it. Also, choose light furniture and wall colors to make your kitchen look bigger."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "reasons-to-hire-a-professional-interior-designers",
+   "title": "Reasons To Hire A Professional Interior",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Listen to post:",
+     "paragraphs": [
+      "Home is a place where you can relax and rejuvenate. Consequently, it becomes important to make sure that your home is not only functioning smoothly but is also aesthetically pleasing. Therefore, it becomes only natural that you should hire professional interior designers to enhance the beauty and functionality of your home even more.",
+      "The interior decorators in Hyderabad use the most advanced and innovative technology to make sure that your home is designed perfectly. Here are seven reasons why you must invest in professional interior designers while building and decorating your home:"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Reducing monetary wastage",
+     "paragraphs": [
+      "Have you ever bought something from a store that you thought will look pleasing at home but was quite disappointed by how it turned out in reality? It is the duty of the interior designers that they will make sure to bring only those materials home that will have a purpose, either in function or in improving the attractiveness of the home. This will reduce all the monetary wastage that you will go through otherwise with your trial-and-error method while decorating your home."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Saving time",
+     "paragraphs": [
+      "Needless to say, that once you have hired a professional interior designer, you will save yourself a lot of time and energy that would have been otherwise employed in constantly decorating and redecorating the home. With the help of their knowledge and experience about various types of homes and various themes that can be adopted, the designers will showcase only those ideas that will be most suited."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Reducing conflicts between architects and interior designers",
+     "paragraphs": [
+      "Once you have appointed interior designers, they will establish healthy communication with the architects of your homes. This will allow both of them to discuss the most suited layout for your home. Hence, when the house will be decorated after being built, it will be in the most esteemed manner.",
+      "Also read: Revamp Your Kitchen on a Budget"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Professional assessment",
+     "paragraphs": [
+      "Many businessmen often get disappointed by the outlook of the office and constantly try to improve their office environment. They need to maintain aesthetically pleasing office interiors. Therefore, hiring office interior designers in Hyderabad will allow you to get a professional assessment concerning its outlook. This will automatically grant you a delicate balance of art and science, capturing the attention of all people associated with your business operations."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Salespoint of view",
+     "paragraphs": [
+      "A beautifully decorated house will only increase the selling price of your house. In the future, if due to any reason you decide to sell your house, more and more people will be attracted to buy your house due to the aesthetic outlook it will exhibit. This will drive up the price of your house in little time."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Conclusion",
+     "paragraphs": [
+      "Designing the interiors of your homes, offices or restaurants is an important aspect of living. Life is not lived in mechanical aspects, it should also be pleasing and serene. Your homes or offices can be the exhibition of the ideas and mindset you believe in. Therefore, you should employ the best professional interior designers to make sure the same."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "difference-between-interior-design-and-interior-architecture",
+   "title": "Difference Between Interior Design And",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Listen to Post",
+     "paragraphs": [
+      "A debate has been prevailing for some time about the difference between interior design and interior architecture It has prevailed because of the narrowing difference between the two professions. Though interior architects and designers work side by side, the definition has one distinctive character.",
+      "It mainly deals with the architectural aspect of the house. They design the spacing of the house, deciding the plumbing and electrical pathways, and other such things. It also includes material selection and ventilation system. They also make changes to the ergonomics of the house according to the owner’s demand.",
+      "While interior architect deals with more technical aspects, interior design deals with space management and appearance of the house. They focus more on space functionality and creating more artistic designs. They also take care of the furniture, lighting, and other things required to make the house more aesthetically appealing.",
+      "This is the difference between interior design and interior architecture. Professional of both the profession has to work efficiently to prepare a perfect house for the owner.",
+      "Cutting edge design studio is featured as no.1 apartment interior designers in Hyderabad. In addition to that, they were enlisted in the top 10 most promising interior architects of 2017. They also got featured in the Wow magazine. They aim to provide elegant and classic designs which are visually appealing. They design the interior as per the customer’s requirement, desire, and budget.",
+      "Interior architecture and designs support each other to build the perfect home for the customer. Their role is confusing because of the topics their course includes. Interior design courses also include some interior architectural elements, and it leads to the confusion of the role related to both the profession.",
+      "But even as the line between both the professions is fading, they do have a distinctive property. Interior architectural professionals look into technical aspects like the plumbing and electrical system. They also manage the space of the house, whereas interior designers effectively use the space to make the house look more appealing."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "traditional-indian-interior-designers",
+   "title": "Essential Elements Of Traditional Indian",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Blog Podcast",
+     "paragraphs": [
+      "The traditional Indian interior designers are emerging as one of the major ways in which people choose to design their homes. People have the opportunity to appoint interior designers in Hyderabad and with the help of the designers, they can have their homes decorated professionally. Essential elements of traditional interior designing have been discussed below that you can look after while you are planning.",
+      "Colors of earthy tones such as rich browns, burnt orange and ocher yellows are used majority. Other colors like pink or blue or green are used for smaller objects in the side-lines. The key factor to remember here is that neutral colors must be used that will give an outlook of ancient or rural look.",
+      "To bring out “Indianness” at your home, use wooden furniture. The cabinets that you install must be bright in color with intricate works of ivory, mirror, stone, and beads.",
+      "No home interior design ideas can be completely authentic Indian unless they include handicraft. The availability of handicrafts has only intensified over the last few decades. The range of this lies from traditional to ultra-modern. Even one handicraft like clay pottery, diyas, bone inlay embellished boxes, etc can make your home attractive.",
+      "Many home interior designers in Hyderabad emphasize on the usage of patterns and motifs to decorate the houses, especially walls. To decorate the house in an Indian context, it is important to use either mandala motifs or paisley pattern; or nature-inspired themes using flowers, birds, and animals.",
+      "No interior design ideas can be comprehensive without utilising artworks to make the place even more aesthetically pleasing. While many people choose to put up paintings of religious context, for example, artworks depicting Raas-Lila; others choose to showcase artwork that is made locally across India, for example, Rajasthani or Madhubani.",
+      "Many types of furniture in the houses are adorned with fabrics. Therefore, it becomes natural to use such fabrics that will be more suitable to the Indian context. These ideas include using Phulkari or Kashida works for bedsheets, Chanderi as table linens and using specifically made Indian carpets.",
+      "One of the major elements of Eastern seating habits is sitting more comfortably and in a relaxed posture. If you want to design your home in an Indian manner, make sure to adopt seating patterns that adhere to this principle. Using rugs, swings are a way of allowing people to sit in a comfortable and relaxed posture.",
+      "https://www.youtube.com/watch?v=ffBwfK96SXA",
+      "While you are choosing to hire interior designers to make your home even more pleasing, it is important to pick a theme and then work on it. If you pick your theme of traditional Indian setting, then make sure that the above-mentioned elements are all included in your home interior design ideas."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "ideas-to-make-your-room-look-bigger",
+   "title": "Ideas To Make Your Room Look Bigger",
+   "intro": [
+    "With the rapid development and increasing urban population in cities like Hyderabad, the hunt for affordable living arrangement has also drastically increased.",
+    "Most apartments or building complexes, affordable to the working class population often runs low on space due to a tight economic budget.",
+    "If you live in a home short on space and are feeling disheartened due to the limitations in the area for interior designing and decorating – we have ideas that are sure to cheer you up.",
+    "In today’s feature, Cutting Edge Interior Design Studio brings to you some great space-saving ideas to enhance your living situation and help make your home opener, regardless of its shortcomings in measurement.",
+    "You will find some practical, yet lively ideas in today’s blog that will help you free up space, make the most of your home so you can effortlessly enjoy your cosy home."
+   ],
+   "sections": [
+    {
+     "heading": "Light Hues for an Airy Feel",
+     "paragraphs": [
+      "Unlike the dimensions of Hyderabad apartments, that are out of our control, we will dive into aspects of paint and color we can use to have better control over the design and decor within the household, to make it appear more open.",
+      "Murky and dark colours do have an appeal in interior designing, but they tend to make a room appear smaller.",
+      "For this very reason, Cutting Edge Interior Designers in Hyderabad recommends choosing pale, pastel tones such as white, cream, pale greys and blues to keep it light, airy and open."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Choose Petite/Low Furnishing",
+     "paragraphs": [
+      "The spacious appeal of a room depends on the height of its ceiling. Even if your home has a low ceiling, we can use this design hack to make the ceiling appear higher.",
+      "To achieve this crafty look, choose low-profile furnishings with shorter legs so it is closer to the floor.",
+      "You can further maintain a ceiling’s higher appearance, by hanging the curtain rod right at the top of the wall and accentuating the drapes with black trim to attract the eye."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Translucent Decor",
+     "paragraphs": [
+      "You can make a small room look expansive by using see-through furnishings, that bend light to blend into the background.",
+      "A modern designed glass coffee table placed in the right light in a small living room can do the trick.",
+      "For a ceiling fixture, Cutting Edge Interior Design Studio recommends cancelling thick chandeliers in favour of something translucent and airy.",
+      "This will further enhance a room’s open vibe whilst keeping it classy."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Replace Artwork with Mirror",
+     "paragraphs": [
+      "If you do not like leaving your walls bare and have plans of placing artwork to decorate your home, we suggest you replace them with beautifully framed mirrors.",
+      "Framing a large mirror and painting out the moulding to match the walls will create an architectural element that visually amplifies space.",
+      "Mirrors placed in the right lighting are a great way to broaden a room’s spacious appeal."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Unclutter Floor for Better Air Flow",
+     "paragraphs": [
+      "Minimizing room accessories with statement one-piece furniture and a patterned rug will clear out a cramped room and give it better airflow.",
+      "For a small room, you can opt-out of the standard bulky furniture and invest in fold-able or space-saving console that can double as a work surface.",
+      "Freeing up space in this way ensures flow in the main area of a tiny room’s walk-up.",
+      "Sifting through these ideas must have convinced you that a tiny area does not need to be cramped to fit in your design choice.",
+      "You can do so much more with a small space; given you have the right team beside, to guide you through this exciting process.",
+      "Using the designing pointers offered by Cutting Edge Interior Design Studio, you can achieve the right design and décor for your home.",
+      "For more inspiration on interior designing and decor, read our blogs in this series."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "contemporary-modern-living-room-design-ideas",
+   "title": "Contemporary Modern Style Living Room Ideas",
+   "intro": [
+    "In the Architectural world, Interior Design and Decor have always played a major part in transforming the overall look of homes.",
+    "Between understanding the myriad number of choices in design styles, an individual without any interior designing background could easily get confused.",
+    "As we focus on transforming your living room, in today’s blog feature, Cutting Edge Design Studio will breakdown the important elements of contemporary design to help you in your endeavour to inculcate informed design choices for the aesthetics of your home’s living room.",
+    "Whether you live in an apartment in the heart of Hyderabad or a villa in the suburbs, a contemporary style of decorating will suit your need to be up-to-date.",
+    "This style focuses mainly on aspects of simplicity, delicate sophistication and careful use of texture. Here are our top picks of contemporary living room ideas, to get the ball rolling."
+   ],
+   "sections": [
+    {
+     "heading": "1.Create An Inviting Aesthetics",
+     "paragraphs": [
+      "To create a warm and inviting ambience, use a mixture of natural light and warm lighting, for a beautifully lit living room.",
+      "You can also use reflective mirrors and tabletops to add more glow to the room’s atmosphere.",
+      "For villas with an outdoor garden or a great view, large windows can work wonders in terms of natural light, increasing the living room’s visual appeal.",
+      "The perfect balance of lighting and accessory makes for an open and inviting aesthetic."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "2.Contemporary Minimalism",
+     "paragraphs": [
+      "Seasoned interior designers and decorators in Hyderabad will tell you that a minimalistic living room is a popular choice for an urban home.",
+      "This contemporary design choice keeps the living room simple and neat.",
+      "The variation for a villa includes the standard wooden flooring and minimalistic furniture pieces to emphasize on the vacant space for ease of access and airy disposition.",
+      "Minimalistic design accommodates the use of individual statement pieces of furniture or art, to bring that extra pop of colour in the room."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "3.Colour Me Neutral",
+     "paragraphs": [
+      "Contemporary style interiors incorporate Neutrals, black, and white as the main colours. Black is often used to outline a contemporary style room.",
+      "The palette is highlighted with a bright and bold colour that play against neutrals.",
+      "With walls painted in a basic neutral, you have a wonderful backdrop for bold coloured accessories."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "4.Touch of Symmetry",
+     "paragraphs": [
+      "Cutting Edge Design Studio recommends combining an element of symmetry in the way you place your furniture and décor, can make your living room look more elegant.",
+      "Symmetry when placing the objects such as the mirrors creates a balanced look and helps keep things cohesive.",
+      "For a spacious villa, you can add plenty of earthy tones and plants for a warmer effect, while still staying true to the choice of contemporary interior décor.",
+      "Using the above design pointers provided by Cutting Edge Design Studio, you can now style your home’s living room the way a veteran interior decorator would.",
+      "For homes of this era, contemporary interiors are comfortable and welcoming. This design choice is appropriate for offices and stores, apartments, villas and traditional homes.",
+      "For more inspiration on interior designing and décor, read our blogs in this series."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  }
+ ]
+}

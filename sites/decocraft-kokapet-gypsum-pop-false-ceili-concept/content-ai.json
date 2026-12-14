@@ -1,0 +1,61 @@
+{
+ "photos": {
+  "source": "gemini-3.8-flash",
+  "hero": "m023",
+  "intro": "m021",
+  "featured": [
+   "m026",
+   "m027",
+   "m025",
+   "m028",
+   "m014",
+   "m029",
+   "m010",
+   "m005"
+  ],
+  "logos": [],
+  "people": [
+   "m018",
+   "m033"
+  ],
+  "decorative": [
+   "m015",
+   "m019",
+   "m022",
+   "m031",
+   "m035"
+  ],
+  "notes": "Good selection of false ceiling and full interior fit-out projects with several high-resolution options."
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "model": "gemini-3.8-flash",
+   "problems": [],
+   "unused": 2,
+   "bigUnused": 0,
+   "dropped": []
+  }
+ ],
+ "result": {
+  "dropped": [],
+  "photos": "23/35",
+  "sections": [
+   "hero",
+   "intro",
+   "services",
+   "highlights",
+   "featured",
+   "stats",
+   "gallery",
+   "contact"
+  ],
+  "unused": 2,
+  "pages": [
+   "/ (home)"
+  ],
+  "pageNotes": [
+   "contact: their site has no page for it, so it is shown on the home page"
+  ]
+ }
+}

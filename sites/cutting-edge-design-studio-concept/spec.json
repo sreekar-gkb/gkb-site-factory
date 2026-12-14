@@ -1,0 +1,206 @@
+{
+ "palette": {
+  "bg": "#151710",
+  "surface": "#1f2117",
+  "raised": "#2a2d1f",
+  "ink": "#eff2e9",
+  "muted": "#acafa1",
+  "accent": "#897245",
+  "accentInk": "#ffffff",
+  "accentText": "#ac915a",
+  "paper": "#f7f5f0",
+  "paperInk": "#1c1e15",
+  "paperMuted": "#616559",
+  "paperAccent": "#75623b"
+ },
+ "fonts": {
+  "display": "Open Sans",
+  "body": "Montserrat",
+  "css": "https://fonts.googleapis.com/css2?family=Open+Sans:wght@600&family=Montserrat:wght@400;600&display=swap",
+  "weight": 600
+ },
+ "motion": "drift",
+ "radius": "sharp",
+ "home": "showcase",
+ "pageImages": {
+  "about": "m004",
+  "products": "m006",
+  "services": "m021",
+  "process": "m024",
+  "careers": "m026",
+  "gallery": "m038",
+  "clients": "m045",
+  "team": "m004",
+  "news": "m006",
+  "blog": "m021",
+  "contact": "m024"
+ },
+ "fontPair": "own-open-sans-montserrat",
+ "ground": "olive",
+ "brandAccent": "#907848",
+ "mode": "light",
+ "rhythm": "ground-first",
+ "shape": "rect",
+ "cards": "outline",
+ "buttons": "square",
+ "heads": "caps",
+ "eyebrow": "index",
+ "texture": "grain",
+ "recipe": {
+  "hero": "panorama",
+  "about": "columns",
+  "services": "stack",
+  "highlights": "icons",
+  "projects": "wall",
+  "stats": "ticker",
+  "process": "zigzag",
+  "reviews": "spotlight",
+  "logos": "marquee",
+  "cta": "accent",
+  "pageHero": "framed",
+  "footer": "panel"
+ },
+ "params": {
+  "hero": {
+   "flip": "no",
+   "ratio": "wide",
+   "orn": "grid",
+   "align": "start"
+  },
+  "about": {
+   "ratio": "tall",
+   "orn": "line",
+   "align": "start",
+   "plane": "layered"
+  },
+  "services": {
+   "flip": "no",
+   "ratio": "tall",
+   "orn": "none",
+   "plane": "layered"
+  },
+  "highlights": {
+   "orn": "none"
+  },
+  "projects": {
+   "ratio": "auto",
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "stats": {
+   "flip": "no",
+   "orn": "none"
+  },
+  "process": {
+   "flip": "no",
+   "orn": "line",
+   "plane": "flat"
+  },
+  "reviews": {
+   "orn": "line",
+   "align": "start"
+  },
+  "logos": {
+   "orn": "none"
+  },
+  "cta": {
+   "orn": "ring",
+   "align": "center"
+  },
+  "pageHero": {
+   "flip": "no",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "footer": {
+   "orn": "line",
+   "align": "start",
+   "plane": "layered"
+  },
+  "motion": {
+   "reveal": "rise",
+   "pace": "even"
+  }
+ },
+ "layout": {
+  "hero": {
+   "variant": "panorama",
+   "params": {
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "grid",
+    "align": "start"
+   }
+  },
+  "about": {
+   "variant": "columns",
+   "params": {
+    "ratio": "tall",
+    "orn": "line",
+    "align": "start",
+    "plane": "layered"
+   }
+  },
+  "services": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "ratio": "tall",
+    "orn": "none",
+    "plane": "layered"
+   }
+  },
+  "highlights": null,
+  "projects": {
+   "variant": "wall",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "stats": {
+   "variant": "ticker",
+   "params": {
+    "flip": "no",
+    "orn": "none"
+   }
+  },
+  "process": null,
+  "reviews": null,
+  "logos": null,
+  "cta": {
+   "variant": "accent",
+   "params": {
+    "orn": "ring",
+    "align": "center"
+   }
+  },
+  "pageHero": {
+   "variant": "framed",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "footer": {
+   "variant": "panel",
+   "params": {
+    "orn": "line",
+    "align": "start",
+    "plane": "layered"
+   }
+  },
+  "motion": {
+   "variant": "drift",
+   "params": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  }
+ },
+ "note": "The design leverages the brand's olive and gold palette with sharp, architectural geometry and a grain texture to create a premium, immersive aesthetic that reflects their commitment to blending functionality with visual appeal. (chosen by qwen/qwen3.8-27b; brand colours #907848, #a86030, #f0c060, #3a3a1f, #a886cd, #c6d7e3)"
+}

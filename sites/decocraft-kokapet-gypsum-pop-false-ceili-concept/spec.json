@@ -1,0 +1,217 @@
+{
+ "palette": {
+  "bg": "#151710",
+  "surface": "#1f2117",
+  "raised": "#2a2d1f",
+  "ink": "#eff2e9",
+  "muted": "#acafa1",
+  "accent": "#7a6b30",
+  "accentInk": "#ffffff",
+  "accentText": "#aa9543",
+  "paper": "#f8f6f0",
+  "paperInk": "#1c1e15",
+  "paperMuted": "#64685b",
+  "paperAccent": "#73652d"
+ },
+ "fonts": {
+  "display": "Playfair Display",
+  "body": "Poppins",
+  "css": "https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@400;600&display=swap",
+  "weight": 600
+ },
+ "motion": "drift",
+ "radius": "round",
+ "home": "showcase",
+ "pageImages": {
+  "about": "m017",
+  "products": "m017",
+  "services": "m017",
+  "process": "m017",
+  "careers": "m017",
+  "gallery": "m017",
+  "clients": "m017",
+  "team": "m017",
+  "news": "m017",
+  "blog": "m017",
+  "contact": "m017"
+ },
+ "fontPair": "own-playfair-display-poppins",
+ "ground": "olive",
+ "brandAccent": "#7a6b30",
+ "mode": "light",
+ "rhythm": "ground-first",
+ "shape": "pill",
+ "cards": "glass",
+ "buttons": "pill",
+ "heads": "italic",
+ "eyebrow": "dot",
+ "texture": "grain",
+ "recipe": {
+  "hero": "panorama",
+  "about": "quote",
+  "services": "stack",
+  "highlights": "tiles",
+  "projects": "wall",
+  "stats": "inline",
+  "process": "cards",
+  "reviews": "spotlight",
+  "logos": "cards",
+  "cta": "minimal",
+  "pageHero": "framed",
+  "footer": "panel"
+ },
+ "params": {
+  "hero": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "align": "start"
+  },
+  "about": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "align": "center"
+  },
+  "services": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "layered"
+  },
+  "highlights": {
+   "orn": "line",
+   "align": "start",
+   "plane": "layered"
+  },
+  "projects": {
+   "ratio": "auto",
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "stats": {
+   "orn": "ring",
+   "align": "start"
+  },
+  "process": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "reviews": {
+   "orn": "none",
+   "align": "start"
+  },
+  "logos": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "cta": {
+   "orn": "line",
+   "align": "center"
+  },
+  "pageHero": {
+   "flip": "no",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "footer": {
+   "orn": "none",
+   "align": "start",
+   "plane": "layered"
+  },
+  "motion": {
+   "reveal": "rise",
+   "pace": "even"
+  }
+ },
+ "layout": {
+  "hero": {
+   "variant": "panorama",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start"
+   }
+  },
+  "about": {
+   "variant": "quote",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "align": "center"
+   }
+  },
+  "services": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   }
+  },
+  "highlights": {
+   "variant": "tiles",
+   "params": {
+    "orn": "line",
+    "align": "start",
+    "plane": "layered"
+   }
+  },
+  "projects": {
+   "variant": "wall",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "stats": {
+   "variant": "inline",
+   "params": {
+    "orn": "ring",
+    "align": "start"
+   }
+  },
+  "process": null,
+  "reviews": null,
+  "logos": null,
+  "cta": {
+   "variant": "minimal",
+   "params": {
+    "orn": "line",
+    "align": "center"
+   }
+  },
+  "pageHero": {
+   "variant": "framed",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "footer": {
+   "variant": "panel",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   }
+  },
+  "motion": {
+   "variant": "drift",
+   "params": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  }
+ },
+ "note": "A dark, premium palette with rounded pill elements and glass cards highlights DecoCraft’s upscale gypsum and interior finishes while staying true to its warm gold‑green brand tones. (chosen by openai/gpt-oss-120b; brand colours #a89048, #907848, #a89060, #c79e4d, #25d366)"
+}

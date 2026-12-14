@@ -1,5 +1,5 @@
 {
- "started": "2026-12-13T18:31:35.232Z",
+ "started": "2026-12-14T00:31:41.732Z",
  "steps": [
   {
    "name": "Pick the next business",
@@ -9,26 +9,66 @@
   },
   {
    "name": "Harvest their website (slow, polite)",
-   "ok": false,
-   "seconds": 243,
-   "exit": 2
+   "ok": true,
+   "seconds": 433,
+   "exit": 0
+  },
+  {
+   "name": "Screenshot their current site",
+   "ok": true,
+   "seconds": 913,
+   "exit": 0
+  },
+  {
+   "name": "AI content map",
+   "ok": true,
+   "seconds": 296,
+   "exit": 0
+  },
+  {
+   "name": "AI design spec",
+   "ok": true,
+   "seconds": 10,
+   "exit": 0
+  },
+  {
+   "name": "Build the site",
+   "ok": true,
+   "seconds": 26,
+   "exit": 0
+  },
+  {
+   "name": "Verify (16 checks)",
+   "ok": true,
+   "seconds": 451,
+   "exit": 0
+  },
+  {
+   "name": "Looks different from earlier sites",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Side-by-side comparison",
+   "ok": true,
+   "seconds": 30,
+   "exit": 0
+  },
+  {
+   "name": "AI design review",
+   "ok": true,
+   "seconds": 94,
+   "exit": 0
   }
  ],
- "resumedFrom": "build",
  "attempts": [
-  {
-   "name": "STUDIO PATRON",
-   "website": "https://www.studiopatron.in/",
-   "outcome": "failed",
-   "why": "verification failed",
-   "minutes": 10
-  },
   {
    "name": "CUTTING EDGE DESIGN STUDIO",
    "website": "https://cuttingedgeds.com/",
    "outcome": "failed",
-   "why": "Harvest their website (slow, polite) failed (exit 2)",
-   "minutes": 14
+   "why": "design review says hold: Worse than their site: home-desktop (second model: home-desktop). Both reviewers flagged: home-desktop.",
+   "minutes": 38
   }
  ],
  "target": {
@@ -46,6 +86,6 @@
   }
  },
  "outcome": "failed",
- "why": "Harvest their website (slow, polite) failed (exit 2)",
- "finished": "2026-12-13T18:45:56.403Z"
+ "why": "design review says hold: Worse than their site: home-desktop (second model: home-desktop). Both reviewers flagged: home-desktop.",
+ "finished": "2026-12-14T01:09:16.356Z"
 }

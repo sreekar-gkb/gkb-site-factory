@@ -1,0 +1,577 @@
+{
+ "brandTheme": {
+  "fonts": "Playfair Display + Poppins (theirs: {\"heading\":\"\\\"Playfair Display\\\", serif\",\"body\":\"Poppins, sans-serif\"})",
+  "mode": "light",
+  "ground": "(model)",
+  "measured": {
+   "mode": "light",
+   "light": 1,
+   "main": "#ffffff",
+   "dark": ""
+  }
+ },
+ "brandColours": [
+  "#a89048",
+  "#907848",
+  "#a89060",
+  "#c79e4d",
+  "#25d366"
+ ],
+ "reusedChoice": {
+  "from": "spec-ai.json",
+  "problems": []
+ },
+ "choice": {
+  "accent": "#7a6b30",
+  "ground": "olive",
+  "fontPair": "own-playfair-display-poppins",
+  "motion": "drift",
+  "radius": "round",
+  "mode": "light",
+  "rhythm": "ground-first",
+  "shape": "pill",
+  "cards": "glass",
+  "buttons": "pill",
+  "heads": "italic",
+  "eyebrow": "dot",
+  "texture": "grain",
+  "recipe": {
+   "hero": "panorama",
+   "about": "quote",
+   "services": "stack",
+   "highlights": "tiles",
+   "projects": "mosaic",
+   "stats": "band",
+   "process": "cards",
+   "reviews": "spotlight",
+   "logos": "cards",
+   "cta": "minimal",
+   "pageHero": "framed",
+   "footer": "panel"
+  },
+  "params": {
+   "hero": {
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "line",
+    "align": "center"
+   },
+   "about": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "align": "center"
+   },
+   "services": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "highlights": {
+    "orn": "line",
+    "align": "start",
+    "plane": "layered"
+   },
+   "projects": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "stats": {
+    "align": "center"
+   },
+   "process": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "reviews": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "logos": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "cta": {
+    "orn": "line",
+    "align": "center"
+   },
+   "pageHero": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "footer": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "motion": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  },
+  "why": "A dark, premium palette with rounded pill elements and glass cards highlights DecoCraft’s upscale gypsum and interior finishes while staying true to its warm gold‑green brand tones.",
+  "model": "openai/gpt-oss-120b"
+ },
+ "uniqueness": [
+  "looked too much like Rainbow Home Renovation: now light mode, olive ground, panorama hero, 20 of 23 choices differ",
+  "looked too much like Vamshi interiors: now light mode, olive ground, panorama hero, 17 of 23 choices differ",
+  "looked too much like Roiretni Interior: now light mode, olive ground, fullbleed hero, 17 of 23 choices differ",
+  "2 design(s) of theirs looked alike: now hero split, rhythm ground-first; heroes tried panorama, fullbleed, mosaic, frame"
+ ],
+ "layouts": {
+  "hero": {
+   "variant": "split",
+   "params": {
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "line",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "about": {
+   "variant": "quote",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "align": "center"
+   },
+   "why": "model"
+  },
+  "services": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "why": "cards is used by roiretni-interior-concept"
+  },
+  "highlights": {
+   "variant": "tiles",
+   "params": {
+    "orn": "line",
+    "align": "start",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "projects": {
+   "variant": "wall",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "stats": {
+   "variant": "band",
+   "shown": false
+  },
+  "process": {
+   "variant": "cards",
+   "shown": false
+  },
+  "reviews": {
+   "variant": "spotlight",
+   "shown": false
+  },
+  "logos": {
+   "variant": "cards",
+   "shown": false
+  },
+  "cta": {
+   "variant": "minimal",
+   "params": {
+    "orn": "line",
+    "align": "center"
+   },
+   "why": "model"
+  },
+  "pageHero": {
+   "variant": "framed",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "footer": {
+   "variant": "panel",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "motion": {
+   "variant": "drift",
+   "params": {
+    "reveal": "rise",
+    "pace": "even"
+   },
+   "why": "model"
+  }
+ },
+ "capacity": {
+  "hero": {
+   "variants": 9,
+   "unusedVariants": 0,
+   "layouts": 324,
+   "usedLayouts": 13,
+   "unusedLayouts": 311
+  },
+  "about": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 312,
+   "usedLayouts": 11,
+   "unusedLayouts": 301
+  },
+  "services": {
+   "variants": 8,
+   "unusedVariants": 0,
+   "layouts": 352,
+   "usedLayouts": 13,
+   "unusedLayouts": 339
+  },
+  "highlights": {
+   "variants": 7,
+   "unusedVariants": 1,
+   "layouts": 156,
+   "usedLayouts": 7,
+   "unusedLayouts": 149
+  },
+  "projects": {
+   "variants": 8,
+   "unusedVariants": 2,
+   "layouts": 352,
+   "usedLayouts": 7,
+   "unusedLayouts": 345
+  },
+  "stats": {
+   "variants": 6,
+   "unusedVariants": 2,
+   "layouts": 114,
+   "usedLayouts": 8,
+   "unusedLayouts": 106
+  },
+  "process": {
+   "variants": 6,
+   "unusedVariants": 3,
+   "layouts": 88,
+   "usedLayouts": 3,
+   "unusedLayouts": 85
+  },
+  "reviews": {
+   "variants": 6,
+   "unusedVariants": 2,
+   "layouts": 128,
+   "usedLayouts": 4,
+   "unusedLayouts": 124
+  },
+  "logos": {
+   "variants": 6,
+   "unusedVariants": 4,
+   "layouts": 64,
+   "usedLayouts": 2,
+   "unusedLayouts": 62
+  },
+  "cta": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 88,
+   "usedLayouts": 13,
+   "unusedLayouts": 75
+  },
+  "pageHero": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 154,
+   "usedLayouts": 12,
+   "unusedLayouts": 142
+  },
+  "footer": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 56,
+   "usedLayouts": 12,
+   "unusedLayouts": 44
+  },
+  "motion": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 48,
+   "usedLayouts": 13,
+   "unusedLayouts": 35
+  }
+ },
+ "spec": {
+  "palette": {
+   "bg": "#151710",
+   "surface": "#1f2117",
+   "raised": "#2a2d1f",
+   "ink": "#eff2e9",
+   "muted": "#acafa1",
+   "accent": "#7a6b30",
+   "accentInk": "#ffffff",
+   "accentText": "#aa9543",
+   "paper": "#f8f6f0",
+   "paperInk": "#1c1e15",
+   "paperMuted": "#64685b",
+   "paperAccent": "#73652d"
+  },
+  "fonts": {
+   "display": "Playfair Display",
+   "body": "Poppins",
+   "css": "https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@400;600&display=swap",
+   "weight": 600
+  },
+  "motion": "drift",
+  "radius": "round",
+  "home": "showcase",
+  "pageImages": {
+   "about": "m026",
+   "products": "m027",
+   "services": "m025",
+   "process": "m028",
+   "careers": "m014",
+   "gallery": "m029",
+   "clients": "m010",
+   "team": "m005",
+   "news": "m017",
+   "blog": "m026",
+   "contact": "m027"
+  },
+  "fontPair": "own-playfair-display-poppins",
+  "ground": "olive",
+  "brandAccent": "#7a6b30",
+  "mode": "light",
+  "rhythm": "ground-first",
+  "shape": "pill",
+  "cards": "glass",
+  "buttons": "pill",
+  "heads": "italic",
+  "eyebrow": "dot",
+  "texture": "grain",
+  "recipe": {
+   "hero": "split",
+   "about": "quote",
+   "services": "stack",
+   "highlights": "tiles",
+   "projects": "wall",
+   "stats": "band",
+   "process": "cards",
+   "reviews": "spotlight",
+   "logos": "cards",
+   "cta": "minimal",
+   "pageHero": "framed",
+   "footer": "panel"
+  },
+  "params": {
+   "hero": {
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "line",
+    "plane": "flat"
+   },
+   "about": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "align": "center"
+   },
+   "services": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "highlights": {
+    "orn": "line",
+    "align": "start",
+    "plane": "layered"
+   },
+   "projects": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "stats": {
+    "align": "center"
+   },
+   "process": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "reviews": {
+    "orn": "none",
+    "align": "start"
+   },
+   "logos": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "cta": {
+    "orn": "line",
+    "align": "center"
+   },
+   "pageHero": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "footer": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "motion": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "split",
+    "params": {
+     "flip": "no",
+     "ratio": "wide",
+     "orn": "line",
+     "plane": "flat"
+    }
+   },
+   "about": {
+    "variant": "quote",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "align": "center"
+    }
+   },
+   "services": {
+    "variant": "stack",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "layered"
+    }
+   },
+   "highlights": {
+    "variant": "tiles",
+    "params": {
+     "orn": "line",
+     "align": "start",
+     "plane": "layered"
+    }
+   },
+   "projects": {
+    "variant": "wall",
+    "params": {
+     "ratio": "auto",
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "stats": null,
+   "process": null,
+   "reviews": null,
+   "logos": null,
+   "cta": {
+    "variant": "minimal",
+    "params": {
+     "orn": "line",
+     "align": "center"
+    }
+   },
+   "pageHero": {
+    "variant": "framed",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "footer": {
+    "variant": "panel",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    }
+   },
+   "motion": {
+    "variant": "drift",
+    "params": {
+     "reveal": "rise",
+     "pace": "even"
+    }
+   }
+  },
+  "note": "A dark, premium palette with rounded pill elements and glass cards highlights DecoCraft’s upscale gypsum and interior finishes while staying true to its warm gold‑green brand tones. (chosen by openai/gpt-oss-120b; brand colours #a89048, #907848, #a89060, #c79e4d, #25d366)"
+ },
+ "contrast": [
+  {
+   "pair": "ink on bg",
+   "ratio": 15.96
+  },
+  {
+   "pair": "muted on bg",
+   "ratio": 8.09
+  },
+  {
+   "pair": "muted on surface",
+   "ratio": 7.3
+  },
+  {
+   "pair": "accentText on bg",
+   "ratio": 6.1
+  },
+  {
+   "pair": "accentText on surface",
+   "ratio": 5.5
+  },
+  {
+   "pair": "accentInk on accent",
+   "ratio": 5.29
+  },
+  {
+   "pair": "paperInk on paper",
+   "ratio": 15.6
+  },
+  {
+   "pair": "paperMuted on paper",
+   "ratio": 5.29
+  },
+  {
+   "pair": "paperAccent on paper",
+   "ratio": 5.36
+  },
+  {
+   "pair": "paperMuted on paperSurface",
+   "ratio": 4.62
+  },
+  {
+   "pair": "paperAccent on paperSurface",
+   "ratio": 4.68
+  }
+ ]
+}

@@ -1,0 +1,211 @@
+{
+ "decorative": [
+  "m001",
+  "m039",
+  "m040",
+  "m041",
+  "m042",
+  "m043",
+  "m044"
+ ],
+ "business": {
+  "phones": [
+   "+919618044567",
+   "+918008212354"
+  ],
+  "emails": [
+   "info@cuttingedgeds.com"
+  ],
+  "address": [
+   "/contact",
+   6,
+   0
+  ]
+ },
+ "description": [
+  "/",
+  13
+ ],
+ "hero": {
+  "heading": [
+   "/",
+   2
+  ],
+  "sub": [
+   "/",
+   3
+  ],
+  "image": "m036",
+  "ctas": [
+   "GET STARTED",
+   "OUR PROJECTS"
+  ]
+ },
+ "stats": {
+  "items": [
+   [
+    "15+",
+    [
+     "/",
+     8
+    ]
+   ],
+   [
+    "800+",
+    [
+     "/",
+     10
+    ]
+   ]
+  ]
+ },
+ "intro": {
+  "eyebrow": "About",
+  "heading": [
+   "/",
+   16
+  ],
+  "paragraphs": [
+   [
+    "/",
+    17
+   ],
+   [
+    "/",
+    13
+   ]
+  ],
+  "image": "m002",
+  "link": "LEARN MORE"
+ },
+ "services": {
+  "heading": [
+   "/",
+   12
+  ],
+  "items": [
+   {
+    "title": [
+     "/about-us",
+     6
+    ],
+    "text": [
+     "/about-us",
+     7
+    ],
+    "image": "m036"
+   },
+   {
+    "title": [
+     "/about-us",
+     12
+    ],
+    "text": [
+     "/about-us",
+     13
+    ],
+    "image": "m037"
+   },
+   {
+    "title": [
+     "/projects",
+     1
+    ],
+    "text": [
+     "/projects",
+     4
+    ],
+    "image": "m021"
+   },
+   {
+    "title": [
+     "/contact",
+     3
+    ],
+    "text": [
+     "/contact",
+     4
+    ],
+    "image": "m045"
+   }
+  ]
+ },
+ "featured": {
+  "heading": [
+   "/",
+   5
+  ],
+  "images": [
+   "m002",
+   "m003",
+   "m004",
+   "m005",
+   "m006",
+   "m007",
+   "m008"
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": [
+     "/",
+     5
+    ],
+    "images": [
+     "m021",
+     "m004",
+     "m022",
+     "m023",
+     "m010",
+     "m024",
+     "m025",
+     "m026",
+     "m027"
+    ]
+   }
+  ]
+ },
+ "contact": {
+  "heading": [
+   "/contact",
+   1
+  ],
+  "intro": [
+   "/contact",
+   4
+  ]
+ },
+ "labels": {
+  "about": "About Us",
+  "services": "Services",
+  "gallery": "Projects",
+  "blog": "Blogs",
+  "contact": "Contact Us",
+  "home": "Home"
+ },
+ "footer": {
+  "about": [
+   "/",
+   57
+  ],
+  "services": [
+   [
+    "/about-us",
+    6
+   ],
+   [
+    "/about-us",
+    12
+   ],
+   [
+    "/projects",
+    1
+   ],
+   [
+    "/contact",
+    3
+   ]
+  ]
+ }
+}
