@@ -1,14 +1,14 @@
 {
  "passed": true,
- "at": "2026-12-08T19:08:18.544Z",
+ "at": "2026-12-14T10:31:05.551Z",
  "lighthouse": {
   "perf": 99,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 2,
+  "lcp_s": 2.1,
   "cls": 0,
   "tbt_ms": 0,
-  "weight_kb": 220,
+  "weight_kb": 226,
   "url": "https://vamshi-interiors-concept.pages.dev"
  },
  "results": [
@@ -23,7 +23,7 @@
    "details": ""
   },
   {
-   "check": "all 88 photos appear and load",
+   "check": "all 87 photos appear and load",
    "pass": true,
    "details": "missing 0 ; broken 0 "
   },
@@ -80,7 +80,7 @@
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 0.61 s, 334 KB loaded before scrolling (157 KB JS)"
+   "details": "LCP 0.73 s, 354 KB loaded before scrolling (158 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
@@ -125,7 +125,7 @@
   {
    "check": "every page on a phone: no layout shift, right-sized photos, light first load",
    "pass": true,
-   "details": "heaviest: /gallery 899 KB"
+   "details": "heaviest: /gallery 905 KB"
   },
   {
    "check": "no console or network errors",
@@ -135,22 +135,22 @@
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "294 frames, 95th percentile 16.7 ms, 0 over 50 ms"
+   "details": "310 frames, 95th percentile 16.8 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":97,\"a11y\":100,\"bp\":100,\"lcp_s\":2.3,\"cls\":0,\"tbt_ms\":0,\"weight_kb\":396,\"runs\":[97,97,97]}"
+   "details": "{\"perf\":97,\"a11y\":100,\"bp\":100,\"lcp_s\":2.4,\"cls\":0,\"tbt_ms\":0,\"weight_kb\":410,\"runs\":[97,97,97]}"
   }
  ],
  "lighthouse_local": {
   "perf": 97,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 2.3,
+  "lcp_s": 2.4,
   "cls": 0,
   "tbt_ms": 0,
-  "weight_kb": 396,
+  "weight_kb": 410,
   "runs": [
    97,
    97,
