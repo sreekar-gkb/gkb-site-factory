@@ -1,0 +1,224 @@
+{
+ "palette": {
+  "bg": "#18120e",
+  "surface": "#241a14",
+  "raised": "#31231c",
+  "ink": "#f2ece9",
+  "muted": "#afa6a1",
+  "accent": "#b58a3a",
+  "accentInk": "#18120e",
+  "accentText": "#b58a3a",
+  "paper": "#f8f5f0",
+  "paperInk": "#211812",
+  "paperMuted": "#6d6460",
+  "paperAccent": "#7f6128"
+ },
+ "fonts": {
+  "display": "DM Sans",
+  "body": "DM Sans",
+  "css": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&display=swap",
+  "weight": 600
+ },
+ "motion": "drift",
+ "radius": "sharp",
+ "home": "practice",
+ "pageImages": {
+  "about": "m075",
+  "products": "m076",
+  "services": "m077",
+  "process": "m003",
+  "careers": "m005",
+  "gallery": "m006",
+  "clients": "m007",
+  "team": "m008",
+  "news": "m009",
+  "blog": "m012",
+  "contact": "m013"
+ },
+ "fontPair": "own-dm-sans",
+ "ground": "espresso",
+ "brandAccent": "#b58a3a",
+ "mode": "light",
+ "rhythm": "ground-first",
+ "shape": "angled",
+ "cards": "glass",
+ "buttons": "pill",
+ "heads": "italic",
+ "eyebrow": "dot",
+ "texture": "none",
+ "recipe": {
+  "hero": "frame",
+  "about": "layers",
+  "services": "stack",
+  "highlights": "photo",
+  "projects": "rail",
+  "stats": "ticker",
+  "process": "cards",
+  "reviews": "spotlight",
+  "logos": "cards",
+  "cta": "minimal",
+  "pageHero": "framed",
+  "footer": "panel"
+ },
+ "params": {
+  "hero": {
+   "flip": "no",
+   "orn": "line",
+   "align": "start",
+   "plane": "layered"
+  },
+  "about": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "layered"
+  },
+  "services": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "layered"
+  },
+  "highlights": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "layered"
+  },
+  "projects": {
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "layered"
+  },
+  "stats": {
+   "flip": "no",
+   "orn": "none"
+  },
+  "process": {
+   "orn": "none",
+   "align": "start",
+   "plane": "layered"
+  },
+  "reviews": {
+   "orn": "none",
+   "align": "start"
+  },
+  "logos": {
+   "orn": "none",
+   "align": "start",
+   "plane": "layered"
+  },
+  "cta": {
+   "orn": "line",
+   "align": "center"
+  },
+  "pageHero": {
+   "flip": "no",
+   "orn": "none",
+   "plane": "layered"
+  },
+  "footer": {
+   "orn": "none",
+   "align": "start",
+   "plane": "layered"
+  },
+  "motion": {
+   "reveal": "rise",
+   "pace": "even"
+  }
+ },
+ "layout": {
+  "hero": {
+   "variant": "frame",
+   "params": {
+    "flip": "no",
+    "orn": "line",
+    "align": "start",
+    "plane": "layered"
+   }
+  },
+  "about": {
+   "variant": "layers",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   }
+  },
+  "services": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   }
+  },
+  "highlights": {
+   "variant": "photo",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   }
+  },
+  "projects": {
+   "variant": "rail",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   }
+  },
+  "stats": {
+   "variant": "ticker",
+   "params": {
+    "flip": "no",
+    "orn": "none"
+   }
+  },
+  "process": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   }
+  },
+  "reviews": null,
+  "logos": null,
+  "cta": {
+   "variant": "minimal",
+   "params": {
+    "orn": "line",
+    "align": "center"
+   }
+  },
+  "pageHero": {
+   "variant": "framed",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "layered"
+   }
+  },
+  "footer": {
+   "variant": "panel",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   }
+  },
+  "motion": {
+   "variant": "drift",
+   "params": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  }
+ },
+ "note": "The design blends raw textures with refined elegance through angled geometry, glassy panels and subtle motion, echoing Zencraft’s premium, artisanal ethos. (chosen by openai/gpt-oss-120b; brand colours #c09078, #f0d8c0, #f0c090, #b58a3a)"
+}

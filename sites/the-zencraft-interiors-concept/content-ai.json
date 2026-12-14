@@ -1,0 +1,65 @@
+{
+ "photos": {
+  "source": "size rules (no vision model)",
+  "hero": "m003",
+  "intro": "m062",
+  "featured": [
+   "m075",
+   "m076",
+   "m077",
+   "m003",
+   "m005",
+   "m006",
+   "m007",
+   "m008"
+  ],
+  "logos": [],
+  "people": [],
+  "decorative": []
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "model": "gemini-3.8-flash",
+   "problems": [],
+   "unused": 16,
+   "bigUnused": 0,
+   "dropped": []
+  }
+ ],
+ "result": {
+  "dropped": [],
+  "photos": "78/85",
+  "sections": [
+   "hero",
+   "intro",
+   "services",
+   "highlights",
+   "featured",
+   "stats",
+   "aboutPage",
+   "process",
+   "team",
+   "gallery",
+   "contact"
+  ],
+  "unused": 16,
+  "pages": [
+   "/ (home)",
+   "/projects (gallery + more)",
+   "/about (about + more)",
+   "/projects/sumith (gallery)",
+   "/projects/prudhvi-bollineni-bion (gallery + more)",
+   "/projects/praveen (gallery)",
+   "/projects/dharmateja (gallery)",
+   "/projects/bharani (gallery)",
+   "/projects/ramakrishna (gallery)",
+   "/services (services + more)",
+   "/contact (contact)"
+  ],
+  "pageNotes": [
+   "process: their site has no page for it, so it is shown on the home page",
+   "team: their site has no page for it, so it is shown on the home page"
+  ]
+ }
+}

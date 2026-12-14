@@ -255,9 +255,15 @@
   "lastOutcome": "design review says hold: Worse than their site: home-desktop (second model: home-desktop). Both reviewers flagged: home-desktop."
  },
  "094-decocraft-kokapet-gypsum-p": {
+  "failed": 2,
+  "passed": 0,
+  "last": "2026-12-14",
+  "lastOutcome": "design review says hold: Worse than their site: home-desktop (second model: home-desktop, home-phone). Both reviewers flagged: home-desktop, home-phone."
+ },
+ "247-the-zencraft-interiors": {
   "failed": 1,
   "passed": 0,
   "last": "2026-12-14",
-  "lastOutcome": "still looks like bnb-associates-concept"
+  "lastOutcome": "verification failed"
  }
 }

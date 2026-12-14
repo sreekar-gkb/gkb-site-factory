@@ -1,0 +1,93 @@
+{
+ "started": "2026-12-14T02:31:31.765Z",
+ "steps": [
+  {
+   "name": "Pick the next business",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Harvest their website (slow, polite)",
+   "ok": true,
+   "seconds": 126,
+   "exit": 0
+  },
+  {
+   "name": "Screenshot their current site",
+   "ok": true,
+   "seconds": 201,
+   "exit": 0
+  },
+  {
+   "name": "AI content map",
+   "ok": true,
+   "seconds": 180,
+   "exit": 0
+  },
+  {
+   "name": "AI design spec",
+   "ok": true,
+   "seconds": 7,
+   "exit": 0
+  },
+  {
+   "name": "Build the site",
+   "ok": true,
+   "seconds": 17,
+   "exit": 0
+  },
+  {
+   "name": "Verify (16 checks)",
+   "ok": false,
+   "seconds": 320,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 1 (16 checks)",
+   "ok": false,
+   "seconds": 0,
+   "exit": 3
+  },
+  {
+   "name": "Side-by-side comparison",
+   "ok": true,
+   "seconds": 42,
+   "exit": 0
+  }
+ ],
+ "resumedFrom": "spec",
+ "attempts": [
+  {
+   "name": "DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad",
+   "website": "https://decocraftinterior.com/",
+   "outcome": "failed",
+   "why": "design review says hold: Worse than their site: home-desktop (second model: home-desktop, home-phone). Both reviewers flagged: home-desktop, home-phone.",
+   "minutes": 6
+  },
+  {
+   "name": "The Zencraft Interiors",
+   "website": "https://www.thezencraftinteriors.com/",
+   "outcome": "failed",
+   "why": "verification failed",
+   "minutes": 21
+  }
+ ],
+ "target": {
+  "slug": "247-the-zencraft-interiors",
+  "name": "The Zencraft Interiors",
+  "website": "https://www.thezencraftinteriors.com/",
+  "score": 68.6,
+  "reach": 54.7,
+  "rank": 18,
+  "project": "the-zencraft-interiors-concept",
+  "gate": {
+   "pages": 7,
+   "words": 1181,
+   "photos": 70
+  }
+ },
+ "outcome": "failed",
+ "why": "verification failed",
+ "finished": "2026-12-14T02:52:46.361Z"
+}

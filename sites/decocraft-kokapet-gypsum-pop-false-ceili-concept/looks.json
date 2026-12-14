@@ -1,5 +1,5 @@
 {
- "passed": false,
+ "passed": true,
  "limit": {
   "structure": 0.85,
   "colour": 0.9
@@ -7,43 +7,41 @@
  "compared": 12,
  "closest": [
   {
-   "site": "bnb-associates-concept",
+   "site": "idesign-interiors-and-decors-concept",
    "desktop": {
-    "structure": 0.893,
-    "colour": 0.956
+    "structure": 0.914,
+    "colour": 0.855
    },
    "phone": {
-    "structure": 0.741,
-    "colour": 0.631
-   },
-   "tooAlike": true
-  },
-  {
-   "site": "roiretni-interior-concept",
-   "desktop": {
-    "structure": 0.909,
-    "colour": 0.85
-   },
-   "phone": {
-    "structure": 0.897,
-    "colour": 0.939
+    "structure": 0.431,
+    "colour": 0.712
    },
    "tooAlike": false
   },
   {
-   "site": "nestova-interiors-concept",
+   "site": "tanmaya-interiors-concept",
    "desktop": {
-    "structure": 0.622,
-    "colour": 0.862
+    "structure": 0.878,
+    "colour": 0.885
    },
    "phone": {
-    "structure": 0.608,
-    "colour": 0.597
+    "structure": 0.33,
+    "colour": 0.84
+   },
+   "tooAlike": false
+  },
+  {
+   "site": "sn-space-studio-concept",
+   "desktop": {
+    "structure": 0.941,
+    "colour": 0.785
+   },
+   "phone": {
+    "structure": 0.923,
+    "colour": 0.864
    },
    "tooAlike": false
   }
  ],
- "alike": [
-  "bnb-associates-concept"
- ]
+ "alike": []
 }

@@ -1,0 +1,1009 @@
+{
+ "business": {
+  "name": "The Zencraft Interiors",
+  "tagline": "The Zencraft is a luxury interior design studio in Hyderabad, specializing in bespoke residential sanctuaries, commercial spaces, and architectural renovations.",
+  "description": "We are a collective of architects, interior designers, and artisans dedicated to creating uncompromising spaces that balance raw textures with refined elegance.",
+  "website": "https://www.thezencraftinteriors.com/",
+  "phones": [
+   "+91 91096 27282",
+   "+91 90631 92671",
+   "+91 95732 87143",
+   "+91910627282"
+  ],
+  "emails": [
+   "enquiry@thezencraftinteriors.com"
+  ],
+  "whatsapp": "",
+  "address": "3rd Floor, NBR Towers, Road No. 36, Jawahar Colony, Jubilee Hills, Hyderabad, Telangana 500033, India",
+  "hours": "",
+  "socials": {
+   "instagram": "https://www.instagram.com/thezencraftinteriors/"
+  },
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.611814638222!2d78.40662157684555!3d17.430407158952537!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb917e96b5aacb%3A0x47e107554558a8c1!2sThe%20Zencraft%20Interiors!5e0!3m2!1sen!2sin!4v1788435247334!5m2!1sen!2sin",
+  "city": "Hyderabad"
+ },
+ "logo": "/media/logo.webp",
+ "hero": {
+  "heading": "We design spaces you'll Love coming home to.",
+  "sub": "From the initial architectural sketches to the final placement of curated art, our services are designed to offer a seamless, turnkey transformation of your environment.",
+  "image": "m003",
+  "ctas": [
+   "Call Now",
+   "View Projects"
+  ]
+ },
+ "intro": {
+  "eyebrow": "Our Philosophy",
+  "heading": "Designing spaces with uncompromising intent.",
+  "paragraphs": [
+   "We study natural light, flow, and material warmth to craft environments that serve your daily routines effortlessly.",
+   "At The Zencraft, we believe that true luxury is not defined by excess, but by intention. Every texture we select, every light we place, and every layout we draft is rooted in a deep understanding of how you live and interact with your environment."
+  ],
+  "image": "m062",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": "Signature Services",
+  "items": [
+   {
+    "title": "Residential Sanctuaries",
+    "text": "End-to-end interior design for luxury villas and bespoke apartments. We create deeply personal spaces that balance elegant aesthetics with daily functionality.",
+    "image": "m018"
+   },
+   {
+    "title": "Commercial & Hospitality",
+    "text": "Elevating brand identities through immersive spatial design. From boutique hotels to high-end executive offices, we design spaces that captivate and convert.",
+    "image": "m019"
+   },
+   {
+    "title": "Architectural Renovation",
+    "text": "Breathing new life into existing structures. We handle structural remodeling, layout reconfiguration, and complete exterior-to-interior modernization.",
+    "image": "m020"
+   },
+   {
+    "title": "Bespoke Furniture & Styling",
+    "text": "The final layer of soul. We curate rare artifacts, source global art pieces, and design custom furniture tailored to the exact dimensions of your space.",
+    "image": "m021"
+   }
+  ]
+ },
+ "highlights": {
+  "heading": "What you see is exactly what you step into.",
+  "items": [
+   {
+    "title": "The Design",
+    "text": "Every project begins with hyper-realistic 3D rendering. We map out natural light, raw textures, and spatial flow so you know exactly how your home will feel before a single brick is moved."
+   },
+   {
+    "title": "The Execution",
+    "text": "Our on-site team operates with millimeter precision. We source the exact materials and finishes approved in the design phase, ensuring zero compromises between the digital model and the physical build."
+   },
+   {
+    "title": "The Result",
+    "text": "A flawless translation of your dream. No surprises, no scaled-back details—just a meticulously crafted space that looks and feels exactly as intended."
+   }
+  ]
+ },
+ "featured": {
+  "heading": "Selected Works.",
+  "images": [
+   "m075",
+   "m076",
+   "m077",
+   "m003",
+   "m005",
+   "m006",
+   "m007",
+   "m008"
+  ]
+ },
+ "stats": {
+  "items": [
+   {
+    "value": "1.8 M",
+    "label": "sq.ft Designed"
+   },
+   {
+    "value": "10 YRS",
+    "label": "Design Experience"
+   },
+   {
+    "value": "100 %",
+    "label": "Customized Designs"
+   },
+   {
+    "value": "430 +",
+    "label": "COMPLETED PROJECTS"
+   }
+  ]
+ },
+ "aboutPage": {
+  "heading": "Engineering the art of living beautifully.",
+  "intro": [
+   "We are a collective of architects, interior designers, and artisans dedicated to creating uncompromising spaces that balance raw textures with refined elegance."
+  ],
+  "sections": [
+   {
+    "heading": "Designing spaces that breathe with you.",
+    "paragraphs": [
+     "At The Zencraft, we believe that true luxury is not defined by excess, but by intention. Every texture we select, every light we place, and every layout we draft is rooted in a deep understanding of how you live and interact with your environment.",
+     "Our approach marries timeless architectural principles with modern sensibilities. We don't just decorate rooms; we sculpt sanctuaries that reflect your personal narrative, creating a seamless harmony between aesthetics and functionality."
+    ]
+   }
+  ],
+  "images": [
+   "m028",
+   "m006"
+  ]
+ },
+ "process": {
+  "heading": "The Zencraft Signature Approach",
+  "intro": "",
+  "steps": [
+   {
+    "title": "Discovery & Concept",
+    "text": "We begin by understanding your lifestyle, vision, and architecture, culminating in a detailed conceptual direction."
+   },
+   {
+    "title": "Spatial Planning",
+    "text": "Drafting precise 2D layouts and 3D renderings to optimize flow, natural light, and structural potential."
+   },
+   {
+    "title": "Curation & Sourcing",
+    "text": "Hand-selecting materials and bespoke furniture from our global network of artisans to fit the narrative."
+   },
+   {
+    "title": "Execution & Styling",
+    "text": "From construction oversight to the final placement of decor, delivering a completely turnkey sanctuary."
+   }
+  ]
+ },
+ "team": {
+  "heading": "The Visionary",
+  "members": [
+   {
+    "name": "MD.Sharifuddin",
+    "role": "Founder & Principal Designer",
+    "paragraphs": [
+     "With a profound appreciation for modern minimalism and timeless elegance, Sharifuddin founded The Zencraft to bridge the gap between rigorous architectural precision and intimate, highly livable design.",
+     "His unique background gives him an analytical yet deeply empathetic approach to interiors—treating every room as an ecosystem where form, function, and flow must exist in perfect, uninterrupted harmony.",
+     "Under his creative direction, The Zencraft has grown into a studio known for delivering spaces that feel exceptionally tailored, deeply personal, and uncompromisingly luxurious."
+    ],
+    "image": "m029"
+   }
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": "Sumith",
+    "images": [
+     "m030",
+     "m031",
+     "m032",
+     "m033",
+     "m034",
+     "m035",
+     "m036",
+     "m037",
+     "m038",
+     "m004",
+     "m039",
+     "m040",
+     "m041",
+     "m042",
+     "m043",
+     "m044"
+    ]
+   },
+   {
+    "title": "Prudhvi Bollineni Bion",
+    "images": [
+     "m007",
+     "m046",
+     "m047",
+     "m048",
+     "m049",
+     "m028",
+     "m050",
+     "m051",
+     "m006",
+     "m052",
+     "m053",
+     "m054"
+    ]
+   },
+   {
+    "title": "Praveen",
+    "images": [
+     "m009",
+     "m055",
+     "m056",
+     "m057",
+     "m058",
+     "m059",
+     "m003",
+     "m060",
+     "m061",
+     "m062",
+     "m063",
+     "m064"
+    ]
+   },
+   {
+    "title": "Dharmateja",
+    "images": [
+     "m065",
+     "m011",
+     "m066",
+     "m067",
+     "m068",
+     "m069"
+    ]
+   },
+   {
+    "title": "Bharani",
+    "images": [
+     "m013",
+     "m070",
+     "m071",
+     "m072",
+     "m073",
+     "m074",
+     "m075",
+     "m076"
+    ]
+   },
+   {
+    "title": "Ramakrishna",
+    "images": [
+     "m015",
+     "m077",
+     "m078",
+     "m079",
+     "m080",
+     "m081",
+     "m082",
+     "m083",
+     "m084",
+     "m085"
+    ]
+   }
+  ]
+ },
+ "contact": {
+  "heading": "Let's bring your vision to life.",
+  "intro": "Fill out the form below and our lead designer will be in touch shortly to discuss your vision."
+ },
+ "labels": {
+  "about": "About",
+  "services": "Services",
+  "process": "Methodology",
+  "gallery": "Portfolio",
+  "team": "Founder",
+  "contact": "Contact"
+ },
+ "footer": {
+  "about": "We are a collective of architects, interior designers, and artisans dedicated to creating uncompromising spaces that balance raw textures with refined elegance.",
+  "services": [
+   "Residential Sanctuaries",
+   "Commercial & Hospitality",
+   "Architectural Renovation",
+   "Bespoke Furniture & Styling"
+  ]
+ },
+ "images": [
+  {
+   "id": "m001",
+   "src": "/media/m001.webp",
+   "w": 430,
+   "h": 580,
+   "alt": "Portfolio by The Zencraft Interiors, photo 1"
+  },
+  {
+   "id": "m003",
+   "src": "/media/m003.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Praveen by The Zencraft Interiors, photo 7"
+  },
+  {
+   "id": "m004",
+   "src": "/media/m004.webp",
+   "w": 1280,
+   "h": 720,
+   "alt": "Sumith by The Zencraft Interiors, photo 10"
+  },
+  {
+   "id": "m005",
+   "src": "/media/m005.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Interior by The Zencraft Interiors, photo 4"
+  },
+  {
+   "id": "m006",
+   "src": "/media/m006.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Prudhvi Bollineni Bion by The Zencraft Interiors, photo 9"
+  },
+  {
+   "id": "m007",
+   "src": "/media/m007.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Prudhvi Bollineni Bion by The Zencraft Interiors, photo 1"
+  },
+  {
+   "id": "m008",
+   "src": "/media/m008.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Interior by The Zencraft Interiors, photo 7"
+  },
+  {
+   "id": "m009",
+   "src": "/media/m009.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Praveen by The Zencraft Interiors, photo 1"
+  },
+  {
+   "id": "m010",
+   "src": "/media/m010.webp",
+   "w": 1672,
+   "h": 941,
+   "alt": "Dharmateja"
+  },
+  {
+   "id": "m011",
+   "src": "/media/m011.webp",
+   "w": 1672,
+   "h": 941,
+   "alt": "Dharmateja by The Zencraft Interiors, photo 2"
+  },
+  {
+   "id": "m012",
+   "src": "/media/m012.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Bharani"
+  },
+  {
+   "id": "m013",
+   "src": "/media/m013.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Bharani by The Zencraft Interiors, photo 1"
+  },
+  {
+   "id": "m014",
+   "src": "/media/m014.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Ramakrishna"
+  },
+  {
+   "id": "m015",
+   "src": "/media/m015.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Ramakrishna by The Zencraft Interiors, photo 1"
+  },
+  {
+   "id": "m016",
+   "src": "/media/m016.webp",
+   "w": 1920,
+   "h": 768,
+   "alt": "Portfolio by The Zencraft Interiors, photo 1"
+  },
+  {
+   "id": "m017",
+   "src": "/media/m017.webp",
+   "w": 1536,
+   "h": 1024,
+   "alt": "Portfolio by The Zencraft Interiors, photo 2"
+  },
+  {
+   "id": "m018",
+   "src": "/media/m018.webp",
+   "w": 1672,
+   "h": 941,
+   "alt": "Interior by The Zencraft Interiors, photo 17"
+  },
+  {
+   "id": "m019",
+   "src": "/media/m019.webp",
+   "w": 1672,
+   "h": 941,
+   "alt": "Interior by The Zencraft Interiors, photo 18"
+  },
+  {
+   "id": "m020",
+   "src": "/media/m020.webp",
+   "w": 1536,
+   "h": 837,
+   "alt": "Interior by The Zencraft Interiors, photo 19"
+  },
+  {
+   "id": "m021",
+   "src": "/media/m021.webp",
+   "w": 1536,
+   "h": 1024,
+   "alt": "Interior by The Zencraft Interiors, photo 20"
+  },
+  {
+   "id": "m028",
+   "src": "/media/m028.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Prudhvi Bollineni Bion by The Zencraft Interiors, photo 6"
+  },
+  {
+   "id": "m029",
+   "src": "/media/m029.webp",
+   "w": 1920,
+   "h": 2556,
+   "alt": "MD.Sharifuddin, Founder & Principal Designer"
+  },
+  {
+   "id": "m030",
+   "src": "/media/m030.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Sumith by The Zencraft Interiors, photo 1"
+  },
+  {
+   "id": "m031",
+   "src": "/media/m031.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Sumith by The Zencraft Interiors, photo 2"
+  },
+  {
+   "id": "m032",
+   "src": "/media/m032.webp",
+   "w": 1258,
+   "h": 1026,
+   "alt": "Sumith by The Zencraft Interiors, photo 3"
+  },
+  {
+   "id": "m033",
+   "src": "/media/m033.webp",
+   "w": 1280,
+   "h": 720,
+   "alt": "Sumith by The Zencraft Interiors, photo 4"
+  },
+  {
+   "id": "m034",
+   "src": "/media/m034.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Sumith by The Zencraft Interiors, photo 5"
+  },
+  {
+   "id": "m035",
+   "src": "/media/m035.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Sumith by The Zencraft Interiors, photo 6"
+  },
+  {
+   "id": "m036",
+   "src": "/media/m036.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Sumith by The Zencraft Interiors, photo 7"
+  },
+  {
+   "id": "m037",
+   "src": "/media/m037.webp",
+   "w": 1280,
+   "h": 720,
+   "alt": "Sumith by The Zencraft Interiors, photo 8"
+  },
+  {
+   "id": "m038",
+   "src": "/media/m038.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Sumith by The Zencraft Interiors, photo 9"
+  },
+  {
+   "id": "m039",
+   "src": "/media/m039.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Sumith by The Zencraft Interiors, photo 11"
+  },
+  {
+   "id": "m040",
+   "src": "/media/m040.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Sumith by The Zencraft Interiors, photo 12"
+  },
+  {
+   "id": "m041",
+   "src": "/media/m041.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Sumith by The Zencraft Interiors, photo 13"
+  },
+  {
+   "id": "m042",
+   "src": "/media/m042.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Sumith by The Zencraft Interiors, photo 14"
+  },
+  {
+   "id": "m043",
+   "src": "/media/m043.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Sumith by The Zencraft Interiors, photo 15"
+  },
+  {
+   "id": "m044",
+   "src": "/media/m044.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Sumith by The Zencraft Interiors, photo 16"
+  },
+  {
+   "id": "m045",
+   "src": "/media/m045.webp",
+   "w": 1890,
+   "h": 1080,
+   "alt": "Prudhvi Bollineni Bion by The Zencraft Interiors, photo 1"
+  },
+  {
+   "id": "m046",
+   "src": "/media/m046.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Prudhvi Bollineni Bion by The Zencraft Interiors, photo 2"
+  },
+  {
+   "id": "m047",
+   "src": "/media/m047.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Prudhvi Bollineni Bion by The Zencraft Interiors, photo 3"
+  },
+  {
+   "id": "m048",
+   "src": "/media/m048.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Prudhvi Bollineni Bion by The Zencraft Interiors, photo 4"
+  },
+  {
+   "id": "m049",
+   "src": "/media/m049.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Prudhvi Bollineni Bion by The Zencraft Interiors, photo 5"
+  },
+  {
+   "id": "m050",
+   "src": "/media/m050.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Prudhvi Bollineni Bion by The Zencraft Interiors, photo 7"
+  },
+  {
+   "id": "m051",
+   "src": "/media/m051.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Prudhvi Bollineni Bion by The Zencraft Interiors, photo 8"
+  },
+  {
+   "id": "m052",
+   "src": "/media/m052.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Prudhvi Bollineni Bion by The Zencraft Interiors, photo 10"
+  },
+  {
+   "id": "m053",
+   "src": "/media/m053.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Prudhvi Bollineni Bion by The Zencraft Interiors, photo 11"
+  },
+  {
+   "id": "m054",
+   "src": "/media/m054.webp",
+   "w": 1600,
+   "h": 900,
+   "alt": "Prudhvi Bollineni Bion by The Zencraft Interiors, photo 12"
+  },
+  {
+   "id": "m055",
+   "src": "/media/m055.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Praveen by The Zencraft Interiors, photo 2"
+  },
+  {
+   "id": "m056",
+   "src": "/media/m056.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Praveen by The Zencraft Interiors, photo 3"
+  },
+  {
+   "id": "m057",
+   "src": "/media/m057.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Praveen by The Zencraft Interiors, photo 4"
+  },
+  {
+   "id": "m058",
+   "src": "/media/m058.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Praveen by The Zencraft Interiors, photo 5"
+  },
+  {
+   "id": "m059",
+   "src": "/media/m059.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Praveen by The Zencraft Interiors, photo 6"
+  },
+  {
+   "id": "m060",
+   "src": "/media/m060.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Praveen by The Zencraft Interiors, photo 8"
+  },
+  {
+   "id": "m061",
+   "src": "/media/m061.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Praveen by The Zencraft Interiors, photo 9"
+  },
+  {
+   "id": "m062",
+   "src": "/media/m062.webp",
+   "w": 1800,
+   "h": 2400,
+   "alt": "Praveen by The Zencraft Interiors, photo 10"
+  },
+  {
+   "id": "m063",
+   "src": "/media/m063.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Praveen by The Zencraft Interiors, photo 11"
+  },
+  {
+   "id": "m064",
+   "src": "/media/m064.webp",
+   "w": 1358,
+   "h": 1158,
+   "alt": "Praveen by The Zencraft Interiors, photo 12"
+  },
+  {
+   "id": "m065",
+   "src": "/media/m065.webp",
+   "w": 1672,
+   "h": 941,
+   "alt": "Dharmateja by The Zencraft Interiors, photo 1"
+  },
+  {
+   "id": "m066",
+   "src": "/media/m066.webp",
+   "w": 1613,
+   "h": 1080,
+   "alt": "Dharmateja by The Zencraft Interiors, photo 3"
+  },
+  {
+   "id": "m067",
+   "src": "/media/m067.webp",
+   "w": 1127,
+   "h": 1080,
+   "alt": "Dharmateja by The Zencraft Interiors, photo 4"
+  },
+  {
+   "id": "m068",
+   "src": "/media/m068.webp",
+   "w": 1126,
+   "h": 1080,
+   "alt": "Dharmateja by The Zencraft Interiors, photo 5"
+  },
+  {
+   "id": "m069",
+   "src": "/media/m069.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Dharmateja by The Zencraft Interiors, photo 6"
+  },
+  {
+   "id": "m070",
+   "src": "/media/m070.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Bharani by The Zencraft Interiors, photo 2"
+  },
+  {
+   "id": "m071",
+   "src": "/media/m071.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Bharani by The Zencraft Interiors, photo 3"
+  },
+  {
+   "id": "m072",
+   "src": "/media/m072.webp",
+   "w": 1920,
+   "h": 1057,
+   "alt": "Bharani by The Zencraft Interiors, photo 4"
+  },
+  {
+   "id": "m073",
+   "src": "/media/m073.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Bharani by The Zencraft Interiors, photo 5"
+  },
+  {
+   "id": "m074",
+   "src": "/media/m074.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Bharani by The Zencraft Interiors, photo 6"
+  },
+  {
+   "id": "m075",
+   "src": "/media/m075.webp",
+   "w": 1800,
+   "h": 2400,
+   "alt": "Bharani by The Zencraft Interiors, photo 7"
+  },
+  {
+   "id": "m076",
+   "src": "/media/m076.webp",
+   "w": 1800,
+   "h": 2400,
+   "alt": "Bharani by The Zencraft Interiors, photo 8"
+  },
+  {
+   "id": "m077",
+   "src": "/media/m077.webp",
+   "w": 1800,
+   "h": 2400,
+   "alt": "Ramakrishna by The Zencraft Interiors, photo 2"
+  },
+  {
+   "id": "m078",
+   "src": "/media/m078.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Ramakrishna by The Zencraft Interiors, photo 3"
+  },
+  {
+   "id": "m079",
+   "src": "/media/m079.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Ramakrishna by The Zencraft Interiors, photo 4"
+  },
+  {
+   "id": "m080",
+   "src": "/media/m080.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Ramakrishna by The Zencraft Interiors, photo 5"
+  },
+  {
+   "id": "m081",
+   "src": "/media/m081.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Ramakrishna by The Zencraft Interiors, photo 6"
+  },
+  {
+   "id": "m082",
+   "src": "/media/m082.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Ramakrishna by The Zencraft Interiors, photo 7"
+  },
+  {
+   "id": "m083",
+   "src": "/media/m083.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Ramakrishna by The Zencraft Interiors, photo 8"
+  },
+  {
+   "id": "m084",
+   "src": "/media/m084.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Ramakrishna by The Zencraft Interiors, photo 9"
+  },
+  {
+   "id": "m085",
+   "src": "/media/m085.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Ramakrishna by The Zencraft Interiors, photo 10"
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "from": "/",
+   "label": "Home",
+   "kind": "home"
+  },
+  {
+   "path": "/projects",
+   "from": "/projects",
+   "label": "Portfolio",
+   "kind": "gallery",
+   "more": "projects-more"
+  },
+  {
+   "path": "/about",
+   "from": "/about",
+   "label": "About",
+   "kind": "about",
+   "more": "about-more"
+  },
+  {
+   "path": "/projects/sumith",
+   "from": "/projects/sumith",
+   "label": "Sumith",
+   "kind": "gallery",
+   "ref": "0"
+  },
+  {
+   "path": "/projects/prudhvi-bollineni-bion",
+   "from": "/projects/prudhvi-bollineni-bion",
+   "label": "Prudhvi Bollineni Bion",
+   "kind": "gallery",
+   "ref": "1",
+   "more": "projects-prudhvi-bollineni-bion-more"
+  },
+  {
+   "path": "/projects/praveen",
+   "from": "/projects/praveen",
+   "label": "Praveen",
+   "kind": "gallery",
+   "ref": "2"
+  },
+  {
+   "path": "/projects/dharmateja",
+   "from": "/projects/dharmateja",
+   "label": "Dharmateja",
+   "kind": "gallery",
+   "ref": "3"
+  },
+  {
+   "path": "/projects/bharani",
+   "from": "/projects/bharani",
+   "label": "Bharani",
+   "kind": "gallery",
+   "ref": "4"
+  },
+  {
+   "path": "/projects/ramakrishna",
+   "from": "/projects/ramakrishna",
+   "label": "Ramakrishna",
+   "kind": "gallery",
+   "ref": "5"
+  },
+  {
+   "path": "/services",
+   "from": "/services",
+   "label": "Services",
+   "kind": "services",
+   "more": "services-more"
+  },
+  {
+   "path": "/contact",
+   "from": "/contact",
+   "label": "Contact",
+   "kind": "contact"
+  }
+ ],
+ "menu": [],
+ "extraPages": [
+  {
+   "id": "projects-more",
+   "title": "Portfolio",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [
+      "A curated exhibition of our most defining spaces. Each project represents our commitment to architectural purity and bespoke luxury."
+     ],
+     "list": [],
+     "images": [
+      "m001"
+     ]
+    },
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [],
+     "images": [],
+     "tiles": [
+      {
+       "image": "m010",
+       "title": "Dharmateja"
+      },
+      {
+       "image": "m012",
+       "title": "Bharani"
+      },
+      {
+       "image": "m014",
+       "title": "Ramakrishna"
+      }
+     ]
+    },
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m016",
+      "m017"
+     ]
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "about-more",
+   "title": "About",
+   "intro": [
+    "A transparent, meticulous, and collaborative journey from the first sketch to the final breathtaking reveal.",
+    "\"A space shouldn't just look beautiful; it should feel like an exhale the moment you walk through the door.\""
+   ],
+   "sections": [],
+   "faq": []
+  },
+  {
+   "id": "projects-prudhvi-bollineni-bion-more",
+   "title": "Prudhvi Bollineni Bion",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m045"
+     ]
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "services-more",
+   "title": "Services",
+   "intro": [
+    "SPACE PLANNING CUSTOM MILLWORK MATERIAL SELECTION TURNKEY INSTALLATION",
+    "BRAND TRANSLATION FLOW OPTIMIZATION ACOUSTIC DESIGN COMMERCIAL LIGHTING",
+    "STRUCTURAL DRAFTING PERMIT MANAGEMENT CONTRACTOR OVERSIGHT 3D VISUALIZATION",
+    "ART CURATION TEXTILE SOURCING CUSTOM UPHOLSTERY FINAL DECOR STYLING"
+   ],
+   "sections": [],
+   "faq": []
+  }
+ ]
+}
