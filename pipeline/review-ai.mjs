@@ -19,7 +19,11 @@ for (const f of pick) {
   for (let k = 0; k < parts && images.length < 12; k++) {
     const top = k * slice, h = Math.min(slice, meta.height - top);
     const buf = await sharp(`${DIR}/${f}`).extract({ left: 0, top, width: meta.width, height: h }).resize({ width: 1100 }).jpeg({ quality: 70 }).toBuffer();
-    images.push('data:image/jpeg;base64,' + buf.toString('base64')); names.push(`${f.replace('.png', '')} part ${k + 1}/${parts}`);
+    images.push('data:image/jpeg;base64,' + buf.toString('base64'));
+    // Says how much of the page the slice shows: "part 1/3" of a page cut after three slices read as the whole page, and
+    // both reviewers called the top 12% of a phone page "terminates abruptly" and its lower sections "missing" (run 153).
+    const from = Math.round(top / meta.height * 100), to = Math.round((top + h) / meta.height * 100);
+    names.push(`${f.replace('.png', '')} (${from}-${to}% of the page${k === parts - 1 && to < 100 ? '; the rest of the page is not shown' : ''})`);
   }
 }
 
@@ -35,6 +39,7 @@ For each page, judge the AFTER against the BEFORE:
 - Broken: empty image boxes or cards with no photo, photos stretched, pixelated or cropped so the subject is cut off, a logo
   sitting in a white or mismatched box, overlapping or cut-off text, unreadable contrast (grey text on grey cards, text over
   busy photos), giant blank areas, layout errors, placeholder text, a map with no pin, the same photo repeated.
+Each image is a slice of a tall page; its name says which part (e.g. 0-12% of the page). The page continues below the last slice shown: never report a section as missing, or a page as ending, when it could be further down. Missing text and photos are checked separately; report missing only for what the shown part of the BEFORE has and the same part of the AFTER clearly lacks.
 Ignore on purpose: the coloured strip at the top saying it is an unofficial concept, the "Talk to our expert" badge, the "Ask us" chat button and the phone call bar: they are required on every concept site. The BEFORE side may show a carousel as one slide: that is not missing content.
 - Quality: is the AFTER clearly more premium, attractive and easy to use than the BEFORE?
 Return {"pages": [{"page": "home-desktop", "verdict": "better|similar|worse", "missing": ["..."], "broken": ["..."]}],

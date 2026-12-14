@@ -47,6 +47,11 @@ for (const [kind, vp] of [['desktop', { width: 1440, height: 900 }], ['phone', {
       document.querySelectorAll('[data-reveal]').forEach(e => e.classList.add('is-in', 'rv-done'));
       // Fixed overlays (GKB badge, chat button, phone bar) would sit over content in a full-page capture.
       document.querySelectorAll('[data-gkb="watermark"], [data-gkb="chatbot"], .mbar').forEach(e => { e.style.display = 'none'; });
+      // Sticky blocks sit where a visitor at the top of the page sees them, and every photo is decoded before the
+      // capture: a full-page capture painted the photos of a sticky column as empty frames (Vicky Infra's About,
+      // dry run 152, 14 Dec 2026), and both design reviewers then held the site for "empty placeholder boxes".
+      for (const e of document.querySelectorAll('main *')) if (getComputedStyle(e).position === 'sticky') { e.style.position = 'relative'; e.style.top = 'auto'; }
+      await Promise.all([...document.images].map(i => i.decode().catch(() => {})));
     });
     await page.waitForTimeout(1200);
     if (await page.$('iframe')) await page.waitForTimeout(4000);
