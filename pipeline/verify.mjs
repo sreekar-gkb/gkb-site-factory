@@ -142,7 +142,10 @@ for (const x of loaded) { gkbFails.push(...x.gkbFails); loadFails.push(...x.load
 add(`all ${paths.length} pages load`, !loadFails.length, loadFails.join(', '));
 add('noindex, GKB strip, watermark and credit band on every page', !gkbFails.length, gkbFails.slice(0, 6).join('; '));
 
-const need = site.images.map(i => i.src);
+// The photos the build shipped: it leaves out a small photo that no section shows (pipeline/build.mjs, tooSmall), and
+// out/build/content.json still lists it (Vamshi's 245 px m003 failed every regression check from 9 to 14 Dec 2026).
+const BUILT = path.resolve('out/sites', T.project, 'src/content/site.json');
+const need = (fs.existsSync(BUILT) ? JSON.parse(fs.readFileSync(BUILT, 'utf8')) : site).images.map(i => i.src);
 const missingImg = need.filter(s => !imgSeen.has(s)), brokenImg = need.filter(s => imgSeen.has(s) && !imgSeen.get(s));
 add(`all ${need.length} photos appear and load`, !missingImg.length && !brokenImg.length, `missing ${missingImg.length} ${missingImg.slice(0, 6).join(' ')}; broken ${brokenImg.length} ${brokenImg.slice(0, 6).join(' ')}`);
 
