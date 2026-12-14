@@ -10,6 +10,7 @@
 // Usage: node pipeline/repair.mjs
 import fs from 'node:fs';
 import { spawnSync } from 'node:child_process';
+import { capMenu, MENU_MAX } from './lib/menu-cap.mjs';
 
 const read = (f, d = null) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return d; } };
 const verify = read('out/build/verify.json', {});
@@ -44,21 +45,18 @@ if (failed.some(r => /contact map pins/.test(r.check))) {
   else if (site?.business?.geo && /text search/.test(failed.find(r => /contact map/.test(r.check)).details || '')) { delete site.business.geo; fs.writeFileSync('out/build/content.json', JSON.stringify(site, null, 1)); done.push('map: coordinates looked up again'); }
 }
 
-// 2. A desktop menu that does not fit one row: fewer entries in the bar, the rest under "More".
-if (nav && /does not fit|wraps|overlaps|runs off|menu button at/.test(nav.details || '')) {
+// 2. A desktop menu that does not fit one row, or has more entries than the bar holds ("9 top-level menu entries
+//    (at most 8)": before 14 Dec 2026 nothing here matched that, and 9-entry menus failed every round): the last
+//    plain entries go under "More" (lib/menu-cap.mjs). Home, dropdowns and the way to reach them (contact) stay.
+const tooMany = nav && /top-level menu entries/.test(nav.details || '');
+if (nav && (tooMany || /does not fit|wraps|overlaps|runs off|menu button at/.test(nav.details || ''))) {
   const site = read('out/build/content.json');
   const menu = site?.menu || [];
-  // Home, dropdowns and the way to reach them (contact) stay in the bar.
-  const plain = i => menu[i] && !menu[i].children?.length && menu[i].path !== '/' && menu[i].label !== 'More' && !/contact|enquir|reach us|get in touch/i.test(menu[i].label);
-  let more = menu.find(m => m.label === 'More' && !m.path);
-  let moved = 0;
-  for (let i = menu.length - 1; i >= 0 && menu.length - (more ? 0 : 1) > 4 && moved < 2; i--) {
-    if (!plain(i)) continue;
-    const [m] = menu.splice(i, 1);
-    if (!more) { more = { label: 'More', path: null, children: [] }; menu.push(more); }
-    more.children.unshift({ label: m.label, path: m.path }); moved++;
-  }
-  if (moved) { fs.writeFileSync('out/build/content.json', JSON.stringify(site, null, 1)); done.push(`menu: ${moved} entries moved under "More"`); }
+  // Too many: down to what the check allows. Does not fit: two entries fewer in the bar each round, at least 5 kept.
+  const hasMore = menu.some(m => m.label === 'More' && !m.path);
+  const max = Math.min(MENU_MAX, tooMany ? MENU_MAX : Math.max(5, menu.length - (hasMore ? 2 : 1)));
+  const moved = capMenu(menu, max);
+  if (moved.length) { fs.writeFileSync('out/build/content.json', JSON.stringify(site, null, 1)); done.push(`menu: ${moved.length} entries moved under "More" (${moved.join(', ')})`); }
 }
 
 const log = read('out/build/fixes.json', []);

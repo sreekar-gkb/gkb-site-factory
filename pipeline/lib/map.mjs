@@ -6,6 +6,7 @@
 //   plain string   used as is: only short UI labels, or verbatim text the harvest truncated
 // Used by pipeline/map-apply.mjs (reviewed fixture maps) and pipeline/content-ai.mjs (maps written by a model).
 // applyMap() throws a readable Error on any bad pointer, and reports which harvested text it did not use.
+import { capMenu } from './menu-cap.mjs';
 
 /** Numbered harvest, as shown to people and models: "=== /about" then "3 p Our story ..." per block. */
 export function blocksText(H, { maxText = Infinity } = {}) {
@@ -586,6 +587,9 @@ function planPages(H, M, site, C) {
       const k = norm(menu[i].label);
       if (seenLabel.has(k) && !menu[i].children.length) { notes.push(`menu: a second "${menu[i].label}" entry left out`); menu.splice(i--, 1); } else seenLabel.add(k);
     }
+    // Their own menu longer than the bar holds: its last entries go under "More" (lib/menu-cap.mjs).
+    const moved = capMenu(menu);
+    if (moved.length) notes.push(`menu: their menu has more entries than one row holds: ${moved.join(', ')} under "More"`);
   }
   // Service names: a model can point service titles at their description sentences (Rainbow's footer and service
   // cards showed "Reliable and efficient plumbing services to ensure ..." as a service name). When titles are

@@ -224,13 +224,21 @@ function setup() {
 
   // Photos far from their frame's shape are shown whole (global.css .is-whole), on every screen size: phone and desktop
   // frames differ. Banners (hero, page banner, call to action) and client logos keep their crop.
+  // The blurred copy behind it is the very file the photo shows (currentSrc, already downloaded, so no new request),
+  // set once the photo has loaded. Before 14 Dec 2026 it was set at once from img.src: a lazy photo has no currentSrc
+  // yet, so every gallery photo's full-size original loaded as a CSS background, lazy or not (The Zencraft Interiors,
+  // run 147: /projects 5.1 MB, 58 originals, before scrolling on a phone).
+  const wholeBg = (img: HTMLImageElement, par: HTMLElement) => {
+    const set = () => { if (img.currentSrc) par.style.setProperty('--whole-bg', `url("${img.currentSrc}")`); };
+    if (img.complete && img.currentSrc) set(); else img.addEventListener('load', set, { once: true, signal: ac.signal });
+  };
   const wholePhotos = () => document.querySelectorAll<HTMLImageElement>('main img').forEach(img => {
     if (img.closest('[data-slot="hero"], [data-slot="pageHero"], [data-slot="cta"], [data-slot="logos"], .pswp, [data-gkb]')) return;
     const w = +(img.getAttribute('width') || 0) || img.naturalWidth, h = +(img.getAttribute('height') || 0) || img.naturalHeight;
     const b = img.getBoundingClientRect(); if (!w || !h || b.width < 80 || b.height < 80) return;
     const fr = b.width / b.height, nr = w / h, far = Math.max(fr, nr) / Math.min(fr, nr) > 1.6, par = img.parentElement!;
     if (far && (img.classList.contains('is-whole') || getComputedStyle(img).objectFit === 'cover')) {
-      img.classList.add('is-whole'); par.classList.add('has-whole'); if (getComputedStyle(img).position === 'static') img.style.position = 'relative'; if (getComputedStyle(par).position === 'static') par.style.position = 'relative'; par.style.setProperty('--whole-bg', `url("${img.currentSrc || img.src}")`);
+      img.classList.add('is-whole'); par.classList.add('has-whole'); if (getComputedStyle(img).position === 'static') img.style.position = 'relative'; if (getComputedStyle(par).position === 'static') par.style.position = 'relative'; wholeBg(img, par);
     } else if (!far && img.classList.contains('is-whole')) { img.classList.remove('is-whole'); par.classList.remove('has-whole'); }
   });
   wholePhotos(); on(window, 'resize', wholePhotos, { passive: true }); addEventListener('load', wholePhotos, { once: true });
