@@ -115,10 +115,20 @@ if (mode === 'save') {
         const c = await b.newContext({ viewport: { width: w, height: w < 768 ? 800 : 900 }, isMobile: w < 768, hasTouch: w < 768 });
         const pg = await c.newPage();
         await pg.goto(live + '/', { waitUntil: 'load', timeout: 90000 });
-        await pg.evaluate(async () => { for (let y = 0; y < document.documentElement.scrollHeight; y += 400) { scrollTo(0, y); await new Promise(r => setTimeout(r, 40)); } });
-        await pg.evaluate(() => document.querySelectorAll('[data-reveal]').forEach(e => e.classList.add('is-in', 'rv-done')));
+        // Exactly as verify.mjs shoots the rebuild: photos loaded, back at the top, every reveal done, counting numbers at
+        // their real figure, photos (and the blurred copy behind one shown whole) hidden. The live shot used to stay
+        // scrolled to the bottom, so its sticky header and the GKB strip landed mid-page and a counter read "2001" for
+        // "2015" (Vamshi failed this check every run from 9 to 14 Dec 2026 with nothing changed in its design).
+        await pg.evaluate(async () => {
+          for (let y = 0; y < document.documentElement.scrollHeight; y += 400) { scrollTo(0, y); await new Promise(r => setTimeout(r, 40)); }
+          document.querySelectorAll('img').forEach(i => { i.loading = 'eager'; });
+          await Promise.race([Promise.all([...document.images].map(i => i.complete ? 0 : new Promise(r => { i.onload = i.onerror = r; }))), new Promise(r => setTimeout(r, 8000))]);
+          scrollTo(0, 0);
+        });
+        await pg.waitForTimeout(600);
+        await pg.evaluate(() => { document.querySelectorAll('[data-reveal]').forEach(e => e.classList.add('is-in', 'rv-done')); document.querySelectorAll('[data-count][data-value]').forEach(e => { e.textContent = e.dataset.value; }); });
         await pg.waitForTimeout(300);
-        await pg.addStyleTag({ content: 'img,video,canvas,iframe{opacity:0!important}' }); await pg.waitForTimeout(200);
+        await pg.addStyleTag({ content: 'img,video,canvas,iframe,.has-whole::before{opacity:0!important}' }); await pg.waitForTimeout(200);
         const f = path.join('out/build/shots', `live-home-${w}-plain.png`);
         await pg.screenshot({ path: f, fullPage: true });
         refs[k] = await features(await thumb(f, VIEWS[k]));
