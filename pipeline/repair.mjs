@@ -18,6 +18,19 @@ const run = (...args) => spawnSync('node', args, { stdio: 'inherit', env: proces
 const done = [];
 console.log(`Failed checks: ${failed.map(r => r.check).join('; ') || 'none'}`);
 
+const nav = failed.find(r => /navigation reads well/.test(r.check));
+// 0. Content first: a fresh content map, once per site (a second failure is not a mapping slip). It rewrites
+//    content.json, so it runs before the design and menu steps below, which change content.json too (sharper photos,
+//    entries under "More"). Run after them, it undid their changes: Perfect Spaces (run 148, 14 Dec 2026) had seven
+//    banner photos swapped and lost in the same round, and failed "photos shown well" for two more rounds.
+const contentFail = failed.some(r => /text blocks|photos appear|page of their site|broken internal links|pages load|call, email and WhatsApp/.test(r.check))
+  || (nav && /not words|repeated/.test(nav.details || ''));
+const flag = 'out/build/.content-remapped';
+if (contentFail && !fs.existsSync(flag) && fs.existsSync('out/build/site/site.json')) {
+  fs.writeFileSync(flag, new Date().toISOString());
+  if (run('pipeline/content-ai.mjs') === 0) done.push('content map made again');
+}
+
 // 1. Design. Not for a live site (LOCK_DESIGN=1, set by pipeline/restyle.mjs for a rebuild): once a site is built and
 //    deployed its design is final, so only content, menu and map repairs apply to it.
 const locked = process.env.LOCK_DESIGN === '1';
@@ -32,7 +45,6 @@ if (failed.some(r => /contact map pins/.test(r.check))) {
 }
 
 // 2. A desktop menu that does not fit one row: fewer entries in the bar, the rest under "More".
-const nav = failed.find(r => /navigation reads well/.test(r.check));
 if (nav && /does not fit|wraps|overlaps|runs off|menu button at/.test(nav.details || '')) {
   const site = read('out/build/content.json');
   const menu = site?.menu || [];
@@ -47,15 +59,6 @@ if (nav && /does not fit|wraps|overlaps|runs off|menu button at/.test(nav.detail
     more.children.unshift({ label: m.label, path: m.path }); moved++;
   }
   if (moved) { fs.writeFileSync('out/build/content.json', JSON.stringify(site, null, 1)); done.push(`menu: ${moved} entries moved under "More"`); }
-}
-
-// 3. Content: a fresh content map, once per site (a second failure is not a mapping slip).
-const contentFail = failed.some(r => /text blocks|photos appear|page of their site|broken internal links|pages load|call, email and WhatsApp/.test(r.check))
-  || (nav && /not words|repeated/.test(nav.details || ''));
-const flag = 'out/build/.content-remapped';
-if (contentFail && !fs.existsSync(flag) && fs.existsSync('out/build/site/site.json')) {
-  fs.writeFileSync(flag, new Date().toISOString());
-  if (run('pipeline/content-ai.mjs') === 0) done.push('content map made again');
 }
 
 const log = read('out/build/fixes.json', []);

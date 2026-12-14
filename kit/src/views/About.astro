@@ -14,6 +14,13 @@ const dup = embedded && !!site.intro && a.intro.every(p => site.intro!.paragraph
 const sidePhotos = dup ? [] : [...new Set((site.intro && !embedded ? [site.intro.image] : []).concat(a.images))].slice(0, 2);
 // Every other About photo goes in the band below (never dropped); one or two get wide frames instead of squares.
 const stripPhotos = a.images.filter(id => !sidePhotos.includes(id));
+// The band is never wider than its smallest photo can fill sharply: one or two photos used to span the whole screen,
+// a 637 px photo shown 1,428 px wide (Perfect Spaces, run 148, 14 Dec 2026, "photos shown well" failed every round).
+// Each tile may show its photo up to 1.6x (the check fails past 1.75x). Sharp photos keep the full-width band as before.
+const stripN = Math.min(stripPhotos.length, 4);
+const stripMinW = Math.min(...stripPhotos.map(id => site.images.find(i => i.id === id)?.w || 1600));
+const stripMax = Math.round(stripMinW * 1.6 * stripN);
+const stripStyle = `--n:${stripN};max-width:min(100%, ${stripMax}px)`;
 ---
   {!dup && <section class="section on-paper">
     <div class="wrap about">
@@ -43,7 +50,7 @@ const stripPhotos = a.images.filter(id => !sidePhotos.includes(id));
   )}
 
   {stripPhotos.length > 0 && (
-    <section class:list={['strip', { 'strip--wide': stripPhotos.length <= 2 }]} data-reveal="stagger" style={`--n:${Math.min(stripPhotos.length, 4)}`}>
+    <section class:list={['strip', { 'strip--wide': stripPhotos.length <= 2 }]} data-reveal="stagger" style={stripStyle}>
       {stripPhotos.map(id => <PhotoLink id={id} group="about" sizes="(max-width: 700px) 50vw, 25vw" class="strip__item" />)}
     </section>
   )}
@@ -63,7 +70,7 @@ const stripPhotos = a.images.filter(id => !sidePhotos.includes(id));
   .about__p--1 { aspect-ratio: 1; width: 56%; margin: -28% 0 0 auto; border: 8px solid var(--bg); }
   .vals { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 24px; }
   .vals__card { padding: 44px 40px; background: var(--surface); border-radius: var(--r-lg); border-top: 1px solid var(--accent); }
-  .strip { display: grid; grid-template-columns: repeat(var(--n, 4), 1fr); gap: 6px; padding: 6px; background: var(--bg); }
+  .strip { display: grid; grid-template-columns: repeat(var(--n, 4), 1fr); gap: 6px; padding: 6px; background: var(--bg); margin-inline: auto; }
   .strip > :global(.strip__item) { aspect-ratio: 1; border-radius: 0; }
   .strip--wide > :global(.strip__item) { aspect-ratio: 16 / 7; }
   .phil { text-align: center; display: grid; justify-items: center; }

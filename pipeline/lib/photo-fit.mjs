@@ -112,6 +112,10 @@ export function prefit(site, spec) {
  */
 export function swapStretched(site, spec, details) {
   const changed = [], slots = new Set(), all = pool(site), byId = new Map(all.map(i => [i.id, i]));
+  // Per section: how many stretched photos the check named, and how many of them got a sharper photo. A section is
+  // done only when every one did: one gallery page's banner swapped used to count "pageHero" as fixed, so the other
+  // pages' 637 px banners kept their full-width layout for two more rounds (Perfect Spaces, run 148, 14 Dec 2026).
+  const tries = {}, hits = {}, hit = s => { slots.add(s); hits[s] = (hits[s] || 0) + 1; };
   // A photo traded once this round, or itself shown blurry, is not traded again: two small project photos each took
   // the one sharp photo's place in turn, so it went back where it came from, three rounds running (Roiretni, run 69).
   const traded = new Set(String(details).match(/[\w-]+(?=\.\w+ \d+px shown)/g) || []);
@@ -127,6 +131,7 @@ export function swapStretched(site, spec, details) {
       // Photos already on that page: the home page's own sections; for other pages (not known here) every photo used.
       const used = page === '/' ? usedIds(homeContent(site)) : usedIds(site);
       if (!cur || cur.w >= need) continue;
+      tries[slot] = (tries[slot] || 0) + 1;
       // The call-to-action band already takes the widest suitable photo the site has (ctaPhoto, kit/src/lib/recipe.ts):
       // renaming photos cannot make it sharper, so nothing changes here and the caller moves it to a smaller layout.
       // SN Space (run 53): three rounds swapped one 540 px CTA photo for another.
@@ -135,7 +140,7 @@ export function swapStretched(site, spec, details) {
       const list = slot === 'projects' ? site.featured?.images : slot === 'about' ? site.aboutPage?.images : null;
       if (list?.includes(id)) {
         const pick = best(list.filter(x => x !== id && !traded.has(x)).map(x => byId.get(x)).filter(Boolean), need, cur);
-        if (pick) { traded.add(pick.id); const a = list.indexOf(id), b = list.indexOf(pick.id); [list[a], list[b]] = [list[b], list[a]]; changed.push(`${slot}: ${id} and ${pick.id} (${pick.w} px) trade places`); slots.add(slot); continue; }
+        if (pick) { traded.add(pick.id); const a = list.indexOf(id), b = list.indexOf(pick.id); [list[a], list[b]] = [list[b], list[a]]; changed.push(`${slot}: ${id} and ${pick.id} (${pick.w} px) trade places`); hit(slot); continue; }
       }
       // 2. Banners may show any of their photos (the check lets a banner repeat one); other sections take one the
       //    site does not show yet, so no photo appears twice.
@@ -161,7 +166,7 @@ export function swapStretched(site, spec, details) {
           const p2 = own[0] === id && (best(own.filter(x => x !== id).map(x => byId.get(x)).filter(Boolean), need) || best(own.filter(x => x !== id).map(x => byId.get(x)).filter(Boolean), need, cur));
           if (!p2) continue;
           const k = own.indexOf(p2.id); [own[0], own[k]] = [own[k], own[0]];
-          changed.push(`pageHero on ${page}: its own ${p2.id} (${p2.w} px) comes first, before ${id} (${cur.w} px)`); slots.add(slot);
+          changed.push(`pageHero on ${page}: its own ${p2.id} (${p2.w} px) comes first, before ${id} (${cur.w} px)`); hit(slot);
           continue;
         }
         if (extra) {
@@ -170,7 +175,7 @@ export function swapStretched(site, spec, details) {
           // sharing one 200 px banner took more rounds than there are (Elaan, run 72, 8 Dec 2026).
           const same = (site.extraPages || []).filter(x => x.image === id);
           for (const x of same.length ? same : [extra]) x.image = pick.id;
-          changed.push(`pageHero on ${page}${same.length > 1 ? ` and ${same.length - 1} more pages` : ''}: ${id} (${cur.w} px, shown ${shownW} px) -> ${pick.id} (${pick.w} px)`); slots.add(slot);
+          changed.push(`pageHero on ${page}${same.length > 1 ? ` and ${same.length - 1} more pages` : ''}: ${id} (${cur.w} px, shown ${shownW} px) -> ${pick.id} (${pick.w} px)`); hit(slot);
           continue;
         }
         spec.pageImages = { ...(spec.pageImages || {}) };
@@ -186,7 +191,7 @@ export function swapStretched(site, spec, details) {
       }
       const kept = keepShown(site, id, pick.id, skip);
       changed.push(`${slot}${page !== '/' ? ` on ${page}` : ''}: ${id} (${cur.w} px, shown ${shownW} px) -> ${pick.id} (${pick.w} px)${kept}`);
-      slots.add(slot);
+      hit(slot);
     }
     // Cropped too hard ("services: m005.webp (358x269 in a 358x480 frame)"): a photo of theirs shaped like the frame
     // and large enough for it takes that place, and the layout stays. SN Space (run 48): one service, so no other
@@ -206,5 +211,5 @@ export function swapStretched(site, spec, details) {
       slots.add(slot);
     }
   }
-  return { changed, slots: [...slots] };
+  return { changed, slots: [...slots].filter(s => (hits[s] || 0) >= (tries[s] || 0)) };
 }
