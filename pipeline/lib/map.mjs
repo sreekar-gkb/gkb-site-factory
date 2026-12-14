@@ -219,6 +219,11 @@ export function applyMap(H, T, M0) {
       dropped.push(`hero.heading "${h.slice(0, 40)}" replaced by "${site.hero.heading}"`);
     }
   }
+  // Hero sub-line: a paragraph there (Elaan 292 characters, others up to 1,251) pushed the photo off a phone's first
+  // screen in every layout with the photo under or beside the text: "the hero shows no photo", 16 failed builds,
+  // 7-14 Dec 2026. The sub keeps its first sentences (about 180 characters); the rest opens the intro section, so no
+  // word of theirs is lost (the text check looks for it), or is left out when the intro already says it.
+  heroSub(site, dropped);
   // Empty or incomplete sections are dropped (the kit's schema rejects them, and an empty block looks broken).
   // Each drop is reported, so a model's wrong pointer shows up in the run's Issue instead of failing the build.
   const keepIf = (key, okay, why) => { if (site[key] && !okay(site[key])) { dropped.push(`${key}: ${why}`); delete site[key]; } };
@@ -535,13 +540,32 @@ function planPages(H, M, site, C) {
     }
     pages.push(entry);
   }
+  // One label on three or more pages is no page name (Dev Interiors, run 147, 13 Dec 2026: all 40 pages "Interiors",
+  // their dropdown's word): the menu then dropped About, Gallery, Blog and Contact as repeats and linked to no inner
+  // page ("page transition" failed every round). Such pages take their kind's name, or else a name from their path.
+  {
+    const count = new Map();
+    for (const e of pages) if (e.path !== '/') count.set(norm(e.label), (count.get(norm(e.label)) || 0) + 1);
+    const taken = new Set();
+    for (const e of pages) {
+      if (e.path === '/' || (count.get(norm(e.label)) || 0) < 3) continue;
+      const fromPath = nice((e.path.split('/').filter(Boolean).pop() || '').replace(/[-_]+/g, ' ').trim().toLowerCase().replace(/\b[a-z]/g, c => c.toUpperCase()));
+      const std = !['page', 'service', 'faq', 'gallery'].includes(e.kind) || (e.kind === 'gallery' && !e.ref) ? (site.labels?.[e.kind] || kindLabel[e.kind]) : '';
+      const name = std && !taken.has(norm(std)) ? std : fromPath && !/^page \d+$/i.test(fromPath) && /[a-z]{3}/i.test(fromPath) ? fromPath : '';
+      if (!name) continue;
+      notes.push(`pages: ${e.from} "${e.label}" is the name of ${count.get(norm(e.label))} pages: named "${name}"`);
+      taken.add(norm(name));
+      for (const x of extraPages) if ((x.id === e.ref || x.id === e.more) && x.title === e.label) x.title = name;
+      e.label = name;
+    }
+  }
   for (const [key, kind] of Object.entries(KIND_OF)) if (key !== 'services' && site[key] && !pages.some(p => p.kind === kind)) notes.push(`${key}: their site has no page for it, so it is shown on the home page`);
 
   // Their menu at concept paths. Entries for pages not harvested are left out; harvested pages the menu does not
   // list are added where they sit in their site's order, except service and gallery pages (reached from their parent).
   const toRoute = path => pages.find(p => p.from === path)?.path;
   const menu = (H.menu || []).map(m => {
-    const children = (m.children || []).map(c => ({ label: nice(c.label), path: toRoute(c.path) })).filter(c => c.path && c.label);
+    const children = (m.children || []).map(c => ({ label: nice(c.label), path: toRoute(c.path) })).filter(c => c.path && c.label && c.path !== '/'); // Home has its own entry; "Office" -> / (Dev Interiors) is a dead link
     // A dropdown parent pointing at the home page ("Services" -> #) is a label, not a link.
     const path = m.path && !(children.length && m.path === '/' && !/^home$/i.test(m.label)) ? toRoute(m.path) ?? null : null;
     return { label: nice(m.label), path, children };
@@ -620,4 +644,28 @@ function planPages(H, M, site, C) {
   site.menu = menu;
   if (extraPages.length) site.extraPages = extraPages;
   return { notes };
+}
+
+/** Shortens a paragraph-long hero sub-line (see its call in the map); exported for the unit test. */
+export function heroSub(site, dropped = [], max = 200, keep = 180) {
+  const sub = (site.hero?.sub || '').trim();
+  if (sub.length <= max) return false;
+  const sentences = sub.match(/[^.!?]+(?:[.!?]+["')\]]*|$)\s*/g) || [sub];
+  let head = '';
+  for (const x of sentences) { if (head && (head + x).trim().length > keep) break; head += x; }
+  head = head.trim();
+  // One sentence longer than the limit: cut at the last word break before it, ending with an ellipsis.
+  if (head.length > max) head = head.slice(0, keep).replace(/\s+\S*$/, '') + '…';
+  const rest = head.endsWith('…') ? sub.slice(head.length - 1).trim() : sub.slice(head.length).trim();
+  if (!rest) return false;
+  const norm = t => t.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  const intro = site.intro;
+  if (intro && Array.isArray(intro.paragraphs)) {
+    if (!norm(intro.paragraphs.join(' ')).includes(norm(rest))) intro.paragraphs.unshift(rest);
+  } else if (intro && typeof intro.text === 'string') {
+    if (!norm(intro.text).includes(norm(rest))) intro.text = `${rest}\n\n${intro.text}`.trim();
+  } else return false; // nowhere to put the rest: the sub-line stays whole
+  site.hero.sub = head;
+  dropped.push(`hero.sub shortened from ${sub.length} to ${head.length} characters; the rest opens the intro`);
+  return true;
 }

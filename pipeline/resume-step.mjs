@@ -16,8 +16,9 @@ if (read('data/redesigned.json', []).some(r => (dom && r.domain === dom) || (s.t
 const a = read('data/build_attempts.json', {})[s.target.slug] || {};
 if ((a.failed || 0) >= 2) no(`${s.target.name} has failed ${a.failed} times`);
 
-// The step that stopped it: a failed step, or the step it ran out of time before.
-const failed = (s.steps || []).find(x => !x.ok)?.name || '';
+// The step that stopped it: the last failed step (a harvest that failed once and then worked, pipeline/daily.mjs, is
+// not where it stopped), or the step it ran out of time before.
+const failed = (s.steps || []).filter(x => !x.ok).at(-1)?.name || '';
 const late = /out of time before "([^"]+)"/.exec(s.why || '')?.[1] || '';
 const name = late || failed;
 const why = s.why || '';

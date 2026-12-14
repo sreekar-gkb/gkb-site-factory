@@ -30,6 +30,13 @@ function scan(html) {
   return tags;
 }
 
+/** Whether the photo link is one of several photo tiles in the same box (a grid or strip): one fewer leaves no hole. */
+function tiles(tags, ctx, link) {
+  const k = ctx.indexOf(link), parent = ctx[k - 1], box = parent?.name === 'li' ? ctx[k - 2] : parent;
+  if (!box) return false;
+  return tags.filter(t => t.name === 'a' && /\sdata-lightbox\b/.test(t.text) && t.up.includes(box)).length >= 3;
+}
+
 export function uniquePhotos(dist, site) {
   const byId = new Map(site.images.map(i => [i.id, i]));
   const bySrc = new Map(site.images.map(i => [i.src, i]));
@@ -38,6 +45,9 @@ export function uniquePhotos(dist, site) {
   const work = new Set([site.hero?.image, ...(site.featured?.images || []), ...(site.gallery?.groups || []).flatMap(g => g.images),
     ...(site.servicePages || []).flatMap(p => p.images || []), ...(site.services?.items || []).map(s => s.image)].filter(Boolean));
   for (const m of site.team?.members || []) work.delete(m.image);
+  // Last resort for a swap: any photo of theirs but logos and team portraits (About and extra-page photos too).
+  const team = new Set((site.team?.members || []).map(m => m.image));
+  const any = new Set(site.images.map(i => i.id).filter(id => !logos.has(id) && !team.has(id) && id !== (typeof site.logo === 'string' ? site.logo : site.logo?.image)));
   const imgOf = tag => { const s = (attr(tag, 'src') || '').replace(/-(480|960)\.webp$/, '.webp'); return bySrc.get(s); };
   const srcset = i => { const sm = [480, 960].filter(w => i.w > w * 1.15); return sm.length ? [...sm.map(w => `${i.src.replace(/\.webp$/, `-${w}.webp`)} ${w}w`), `${i.src} ${i.w}w`].join(', ') : null; };
   let changes = 0;
@@ -58,14 +68,18 @@ export function uniquePhotos(dist, site) {
       if (ctx.some(a => a.name === 'nav' || a.name === 'footer' || SKIP.test(a.text))) continue;
       if (!seen.has(x.i.id)) { seen.add(x.i.id); continue; }
       // A swap: their photo not on this page yet, not a logo, closest in shape, and not much smaller.
-      const r = x.i.w / x.i.h;
-      const pick = site.images.filter(c => work.has(c.id) && !onPage.has(c.id) && !logos.has(c.id) && c.w >= Math.min(x.i.w, 700) * 0.8)
+      const r = x.i.w / x.i.h, shape = c => Math.abs(Math.log(c.w / c.h / r));
+      const cands = pool => site.images.filter(c => pool.has(c.id) && !onPage.has(c.id) && !logos.has(c.id) && c.w >= Math.min(x.i.w, 700) * 0.8)
         // At least as wide as the photo it replaces first (a smaller one would be stretched where this one fitted:
         // ISHERA, 7 Dec 2026, a 370 px photo in a 676 px frame), then the closest in shape.
-        .sort((a, b) => (a.w < x.i.w) - (b.w < x.i.w) || Math.abs(Math.log(a.w / a.h / r)) - Math.abs(Math.log(b.w / b.h / r)))[0];
+        .sort((a, b) => (a.w < x.i.w) - (b.w < x.i.w) || shape(a) - shape(b));
+      // A work photo close in shape first; then any shape (the kit shows a photo far from its frame's shape whole over
+      // a blurred copy, lib/ui.ts); then any photo of theirs. Before 14 Dec 2026 only the first: with no photo close in
+      // shape left, the repeat stayed and "photos shown well" failed every round (20 daily runs, 7-14 Dec 2026).
+      const pick = cands(work).find(c => shape(c) < 0.5) || cands(work)[0] || cands(any)[0];
       const link = [...ctx].reverse().find(a => a.name === 'a' && /\sdata-lightbox\b/.test(a.text));
       const inGallery = ctx.some(a => /\sdata-filter-item=/.test(a.text));
-      if (pick && !inGallery && Math.abs(Math.log(pick.w / pick.h / r)) < 0.5) {
+      if (pick && !inGallery) {
         onPage.add(pick.id);
         let tag = setAttr(setAttr(setAttr(x.t.text, 'src', pick.src), 'width', pick.w), 'height', pick.h);
         tag = setAttr(tag, 'alt', esc(pick.alt));
@@ -73,8 +87,9 @@ export function uniquePhotos(dist, site) {
         tag = ss ? setAttr(tag, 'srcset', ss) : tag.replace(/\ssrcset="[^"]*"/, '').replace(/\ssizes="[^"]*"/, '');
         edits.push({ start: x.t.start, end: x.t.tagEnd, text: tag });
         if (link) edits.push({ start: link.start, end: link.tagEnd, text: setAttr(setAttr(setAttr(link.text, 'href', pick.src), 'data-w', pick.w), 'data-h', pick.h) });
-      } else if (inGallery && link && link.end > link.start) {
-        // A gallery tile repeating a photo: leave it out (its list item too); a swap would file a photo under the wrong group.
+      } else if (link && link.end > link.start && (inGallery || tiles(tags, ctx, link))) {
+        // A gallery tile repeating a photo: leave it out (its list item too); a swap would file a photo under the wrong
+        // group. Any other photo tile with no photo left to swap in goes too: the photo still shows where it first did.
         const li = ctx[ctx.indexOf(link) - 1];
         const whole = li && li.name === 'li' && ctx.indexOf(link) === ctx.length - 1 ? li : link;
         if (whole.end > whole.start) edits.push({ start: whole.start, end: whole.end, text: '' });

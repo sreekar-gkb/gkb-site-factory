@@ -80,10 +80,16 @@ function setup() {
     const g = a.dataset.group;
     const list = [...document.querySelectorAll<HTMLAnchorElement>(g ? `[data-lightbox][data-group="${g}"]` : '[data-lightbox]')].filter(x => x.offsetParent !== null);
     const { default: PhotoSwipe } = await import('photoswipe');
-    new PhotoSwipe({
+    const pswp = new PhotoSwipe({
       dataSource: list.map(x => ({ src: x.href, width: Number(x.dataset.w) || 1600, height: Number(x.dataset.h) || 1200, alt: x.querySelector('img')?.alt || '' })),
       index: Math.max(0, list.indexOf(a)), bgOpacity: 0.94, showHideAnimationType: 'fade', wheelToZoom: true,
-    }).init();
+    });
+    // PhotoSwipe ignores close() while its open fade runs, so an Escape pressed then was lost and the photo stayed
+    // open (Perfect Spaces, run 150, 14 Dec 2026: "the photo lightbox does not close with Escape"). Kept for the end.
+    let closeAfter = false;
+    pswp.on('keydown', ({ originalEvent: k }) => { if (k.key === 'Escape' && !pswp.opener.isOpen) closeAfter = true; });
+    pswp.on('openingAnimationEnd', () => { if (closeAfter) pswp.close(); });
+    pswp.init();
   }));
 
   // Magnetic buttons: drift a few pixels toward the pointer (mouse only).
@@ -232,7 +238,7 @@ function setup() {
     const set = () => { if (img.currentSrc) par.style.setProperty('--whole-bg', `url("${img.currentSrc}")`); };
     if (img.complete && img.currentSrc) set(); else img.addEventListener('load', set, { once: true, signal: ac.signal });
   };
-  const wholePhotos = () => document.querySelectorAll<HTMLImageElement>('main img').forEach(img => {
+  const judge = (img: HTMLImageElement) => {
     if (img.closest('[data-slot="hero"], [data-slot="pageHero"], [data-slot="cta"], [data-slot="logos"], .pswp, [data-gkb]')) return;
     const w = +(img.getAttribute('width') || 0) || img.naturalWidth, h = +(img.getAttribute('height') || 0) || img.naturalHeight;
     const b = img.getBoundingClientRect(); if (!w || !h || b.width < 80 || b.height < 80) return;
@@ -240,7 +246,15 @@ function setup() {
     if (far && (img.classList.contains('is-whole') || getComputedStyle(img).objectFit === 'cover')) {
       img.classList.add('is-whole'); par.classList.add('has-whole'); if (getComputedStyle(img).position === 'static') img.style.position = 'relative'; if (getComputedStyle(par).position === 'static') par.style.position = 'relative'; wholeBg(img, par);
     } else if (!far && img.classList.contains('is-whole')) { img.classList.remove('is-whole'); par.classList.remove('has-whole'); }
-  });
+  };
+  // Each photo is judged again whenever its frame changes size, not only at load and on a window resize: a photo
+  // without a size yet (a closed tab or accordion, a rail before it starts, a section laid out late) was never judged,
+  // and its frame cropped it hard (services, projects, about, highlights: 27 daily runs ended on "cropped too hard",
+  // 7-14 Dec 2026). Showing it whole changes only how it fills its frame, never the frame's size: no loop.
+  const wholePhotos = () => document.querySelectorAll<HTMLImageElement>('main img').forEach(judge);
+  const sized = new ResizeObserver(es => es.forEach(e => judge(e.target as HTMLImageElement)));
+  document.querySelectorAll<HTMLImageElement>('main img').forEach(i => sized.observe(i));
+  ac.signal.addEventListener('abort', () => sized.disconnect());
   wholePhotos(); on(window, 'resize', wholePhotos, { passive: true }); addEventListener('load', wholePhotos, { once: true });
 
   document.addEventListener('astro:before-swap', () => { ac.abort(); document.body.style.overflow = ''; }, { once: true });

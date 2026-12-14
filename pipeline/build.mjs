@@ -41,8 +41,20 @@ if (site.video) {
 // "RTC Colony" matched one 10 km from Rainbow's), so every match must lie within 4 km of their PIN code's area; tried
 // as written, cleaned ("Pin:" and plot/unit prefixes removed), then each locality part with the PIN code, and at last
 // the PIN code's area itself. Rainbow's address alone gave Google nothing to pin.
-if (!site.business.map && !site.business.geo && site.business.address) {
-  const a = site.business.address, city = site.business.city || 'Hyderabad';
+// An address that names no place finer than their city, state or country ("Address: Hyderabad, Telangana, India":
+// FBM, runs 148-149, 13 Dec 2026) has nothing to pin: the contact page shows no map then (cityOnly), as a city-wide
+// search pinned nothing and failed "contact map pins the business" in every round.
+const LABEL = /^\s*(address|office|location|head office|corporate office|regd\.? office|studio)\s*[:.-]\s*/i;
+const AREA_WORDS = /^(hyderabad|secunderabad|telangana|andhra pradesh|india|\d{6}|ts|tg|ap)$/i;
+if (!site.business.map && site.business.address) {
+  const rest = site.business.address.replace(LABEL, '').split(/[,\n]/).map(s => s.trim()).filter(s => s && !AREA_WORDS.test(s));
+  const was = !!site.business.cityOnly;
+  if (!rest.length && !/\b5\d{5}\b/.test(site.business.address)) { site.business.cityOnly = true; delete site.business.geo; console.log('Map pin: their address names only their city: no map'); }
+  else delete site.business.cityOnly;
+  if (was !== !!site.business.cityOnly) fs.writeFileSync('out/build/content.json', JSON.stringify(site, null, 1));
+}
+if (!site.business.map && !site.business.geo && site.business.address && !site.business.cityOnly) {
+  const a = site.business.address.replace(LABEL, ''), city = site.business.city || 'Hyderabad';
   const geocode = async q => {
     await new Promise(res => setTimeout(res, 1100)); // Nominatim: at most one request a second
     const r = await fetch(`https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=in&q=${encodeURIComponent(q)}`,
@@ -105,6 +117,8 @@ fs.cpSync(KIT, DIR, { recursive: true, filter: s => !/[\\/](node_modules|dist|\.
     let v = spec.recipe?.[slot];
     if (!v || !L.CAT.recipe[slot][v]) { L.variants(slot).forEach(x => keep.add(slotFile(slot, x))); continue; } // legacy preset: keep the slot whole
     for (let k = 0; v && k < 8; k++, v = L.CAT.recipe[slot][v].fallback) keep.add(slotFile(slot, v));
+    // A photo too small for the variant shows in a smaller one, page by page (catalog.json photoFit, kit recipe.ts).
+    for (let x of L.CAT.photoFit?.[slot]?.smaller || []) for (let k = 0; x && k < 8; k++, x = L.CAT.recipe[slot][x].fallback) keep.add(slotFile(slot, x));
   }
   if (keep.has('FooterWordmark.astro')) keep.add('FooterColumns.astro');
   const dir = `${DIR}/src/sections`;

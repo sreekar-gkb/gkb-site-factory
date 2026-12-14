@@ -4,6 +4,7 @@
 import Img from '../components/Img.astro';
 import SectionHead from '../components/SectionHead.astro';
 import Orn from '../components/Orn.astro';
+import OneHighlight from '../components/OneHighlight.astro';
 import { site } from '../lib/site';
 import { borrowed, P } from '../lib/recipe';
 const { tone = 't-alt' } = Astro.props as { tone?: string };
@@ -14,7 +15,7 @@ const shot = borrowed('highlights')[0] ?? site.hero.image;
   <Orn />
   <div class="wrap">
     <SectionHead eyebrow={site.business.name.replace(/[™®]/g, '')} title={h.heading} align={h.items.length === 1 ? 'center' : 'split'} />
-    {h.items.length === 1 ? <p class="statement-one" data-reveal>{h.items[0].text || h.items[0].title}</p> : (
+    {h.items.length === 1 ? <OneHighlight item={h.items[0]} /> : (
       <div class="hp p-flip">
         <div class="photo shape hp__photo p-ratio" data-reveal="clip"><Img id={shot} sizes="(max-width: 900px) 100vw, 55vw" /></div>
         <ul class="hp__cards" data-reveal="stagger">

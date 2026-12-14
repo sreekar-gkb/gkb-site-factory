@@ -2,6 +2,7 @@
 // Highlights "statement": full-width rows, a large title on the left and their text on the right, divided by
 // lines that draw in as you scroll. Calm and editorial.
 import Orn from '../components/Orn.astro';
+import OneHighlight from '../components/OneHighlight.astro';
 import { site } from '../lib/site';
 import { P } from '../lib/recipe';
 const { tone = 't-alt' } = Astro.props as { tone?: string };
@@ -12,7 +13,7 @@ const h = site.highlights!;
   <div class="wrap">
     <div class="p-text"><span class="eyebrow">{site.business.name.replace(/[™®]/g, '')}</span>
     <h2 data-reveal="words">{h.heading}</h2></div>
-    {h.items.length === 1 ? <p class="statement-one hst__one" data-reveal>{h.items[0].text || h.items[0].title}</p> : <ol class="hst">
+    {h.items.length === 1 ? <OneHighlight item={h.items[0]} class="hst__one" /> : <ol class="hst">
       {h.items.map((x, i) => (
         <li class="p-text" data-reveal>
           <span class="hst__line" aria-hidden="true"><span data-draw="x"></span></span>

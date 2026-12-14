@@ -1,0 +1,13 @@
+---
+// A site with a single highlight: its title as one centred statement, its text (when it says more) below.
+// Every highlights variant used to show `text || title`, which dropped the title whenever there was text
+// (Perfect Spaces, run 148, 14 Dec 2026: "11+ Years Experience In The Interior Design Industry" missing in every
+// round of the text check).
+const { item, class: cls } = Astro.props as { item: { title: string; text?: string }; class?: string };
+const more = item.text && item.text.trim() !== item.title.trim() ? item.text : '';
+---
+<p class:list={['statement-one', cls]} data-reveal>{item.title || item.text}</p>
+{more && <p class="statement-one__text muted" data-reveal>{more}</p>}
+<style>
+  .statement-one__text { max-width: 60ch; margin: 18px auto 0; text-align: center; }
+</style>

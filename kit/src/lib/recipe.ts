@@ -69,8 +69,26 @@ export function fit(slot: string, v: string): string {
   return Object.keys(opts)[0];
 }
 
+/**
+ * The variant that can show photo `id` sharply: `v` itself when its photo frame (catalog.json photoFit widths, px on a
+ * 1440 px desktop) is at most `margin` times the photo's width, else the first of the slot's "smaller" variants that
+ * is. Page banners, the call to action and the stats band show one photo across the whole screen; their photos are
+ * often 540-800 px (Perfect Spaces, SN Space, Golden Star, Dec 2026: "stretched or blurry" in every repair round).
+ */
+type PhotoFit = { widths: Record<string, number>; smaller: string[] };
+const PF = (CAT as unknown as { photoFit?: Record<string, PhotoFit | number> }).photoFit ?? {};
+export function photoFit(slot: string, v: string, id?: string): string {
+  const t = PF[slot] as PhotoFit | undefined, margin = (PF.margin as number) ?? 1.6;
+  if (!t || !id) return v;
+  const w = site.images.find(i => i.id === id)?.w || 0;
+  const ok = (x: string) => (t.widths[x] ?? 0) <= w * margin;
+  return ok(v) ? v : t.smaller.find(x => x !== v && ok(x)) ?? t.smaller[t.smaller.length - 1];
+}
+
 const chosen = { ...PRESETS[spec.home], ...(spec.recipe as Record<string, string>) };
 export const recipe = Object.fromEntries(SLOTS.map(s => [s, fit(s, chosen[s])])) as Record<string, string>;
+// The call to action shows one photo on every page (ctaPhoto): a variant it can fill.
+recipe.cta = photoFit('cta', recipe.cta, ctaPhoto());
 
 /**
  * The photos a home section borrows (the highlights, stats and reviews photo, about's extra photos): no two sections
@@ -85,9 +103,11 @@ let lent: Map<string, string[]> | undefined;
 export function borrowed(slot: string, n = 1): string[] {
   if (!lent) {
     const want: [string, number, boolean][] = [
-      ['highlights', recipe.highlights === 'photo' ? 1 : 0, true],
-      ['stats', (recipe.stats === 'band' || recipe.stats === 'split') && !site.stats?.image ? 1 : 0, true],
-      ['reviews', recipe.reviews === 'split' ? 1 : 0, true],
+      // A section the site has no content for is not on the page: a photo lent to it was shown nowhere
+      // (Viviktha: highlights "photo" and reviews "split" with no highlights or reviews took two gallery photos).
+      ['highlights', recipe.highlights === 'photo' && site.highlights ? 1 : 0, true],
+      ['stats', (recipe.stats === 'band' || recipe.stats === 'split') && site.stats && !site.stats.image ? 1 : 0, true],
+      ['reviews', recipe.reviews === 'split' && (site as any).testimonials ? 1 : 0, true],
       ['about', recipe.about === 'stack' ? 1 : recipe.about === 'statement' || recipe.about === 'layers' ? 2 : 0, false],
     ];
     const shown = new Set([site.hero.image, site.intro?.image, ctaPhoto(), ...(site.featured?.images || []), ...site.services.items.map(s => s.image)].filter(Boolean));
@@ -111,8 +131,17 @@ export function borrowed(slot: string, n = 1): string[] {
  */
 export function homeShown(): Set<string> {
   for (const s of ['highlights', 'stats', 'reviews', 'about']) borrowed(s, 0);
-  return new Set([site.hero.image, site.intro?.image, ctaPhoto(), ...(site.featured?.images || []), ...site.services.items.map(s => s.image),
-    (site as any).stats?.image, ...[...(lent?.values() ?? [])].flat()].filter(Boolean) as string[]);
+  // Only photos the home page really shows: a CTA or stats layout without a photo shows none, and a gallery photo
+  // counted as "shown" there vanished from every page (Discounted Interior, Viviktha: "all photos appear" failed).
+  const statsPics = site.stats && STATS_PHOTO.has(statsVariant()) ? [site.stats.image ?? lent?.get('stats')?.[0] ?? site.hero.image] : [];
+  return new Set([site.hero.image, site.intro?.image, CTA_PHOTO.has(recipe.cta) ? ctaPhoto() : undefined, ...(site.featured?.images || []),
+    ...site.services.items.map(s => s.image), ...statsPics, ...[...(lent?.entries() ?? [])].filter(([k]) => k !== 'stats').flatMap(([, v]) => v)].filter(Boolean) as string[]);
+}
+/** CTA and stats layouts that show a photo. */
+const CTA_PHOTO = new Set(['card', 'photo', 'split']), STATS_PHOTO = new Set(['band', 'split']);
+/** The stats layout the home page uses: a photo too small for the full-width band moves to a smaller one (photoFit). */
+export function statsVariant(): string {
+  return photoFit('stats', recipe.stats, site.stats ? site.stats.image ?? borrowed('stats')[0] ?? site.hero.image : undefined);
 }
 export const notOnHome = (ids: string[]) => { const h = homeShown(); return ids.filter(id => !h.has(id)); };
 

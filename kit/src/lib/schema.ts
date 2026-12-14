@@ -20,7 +20,7 @@ export const SiteSchema = z.object({
     map: z.string().regex(/^(https:\/\/(www\.|maps\.)?google\.[a-z.]+\/maps\S*)?$/, 'a Google Maps embed URL').default(''),
     // Coordinates of their address (pipeline/build.mjs looks them up once, OpenStreetMap): the map's pin when there
     // is no embed of their own (Rainbow's address alone gave Google nothing to pin).
-    geo: z.object({ lat: z.number(), lng: z.number() }).optional(), socials: z.record(z.string(), z.string().url()).default({}),
+    geo: z.object({ lat: z.number(), lng: z.number() }).optional(), cityOnly: z.boolean().optional(), socials: z.record(z.string(), z.string().url()).default({}),
   }).passthrough(),
   logo: z.string().nullable().default(null),
   hero: z.object({ heading: t, sub: z.string().default(''), image: id, ctas: z.array(t).max(2).default([]) }),

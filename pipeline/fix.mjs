@@ -22,6 +22,7 @@ const failed = (verify.results || []).filter(r => !r.pass).map(r => r.check);
 const done = [], notMine = [];
 let siteChanged = false;
 const lightHeroes = ['panorama', 'frame', 'fullbleed', 'editorial']; // one photo on the first screen
+const BEHIND = ['fullbleed', 'editorial', 'frame']; // the photo fills the first screen (frame: 28% of a phone's, 47% of a desktop's, whatever the text)
 const TITLES_ONLY = L.TITLES_ONLY; // services layouts without the services' descriptions
 
 /** Move a slot to a variant (or keep its variant) with parameters no other site has, preferring `want`. */
@@ -65,7 +66,10 @@ for (const check of failed) {
     const slots = slotsIn(d, /(?:no photo: |, )(\w+)(?: \(\.|: \d+ tall cards| cards \(\.)/g).concat(slotsIn(d, /empty sections: ([\w, ]+)/g));
     let any = false; for (const s of slots) any = otherVariant(s, 'empty photo frames') || any;
     // A first screen without a real photo: a one-photo hero (the photo fills the screen).
-    if (/the hero shows no photo or scene/.test(d)) any = setSlot('hero', lightHeroes.filter(v => v !== spec.recipe.hero), {}, 'hero without a big photo') || any;
+    // Only the layouts with the photo behind the headline (fullbleed, editorial) and frame show it whatever the headline's
+    // length; panorama and frame put it under or beside the text, and a long headline pushed it off a phone's first
+    // screen (Elaan, Teki's, Aaradhya and 13 others, 7-14 Dec 2026: panorama -> frame, still "no photo", failed).
+    if (/the hero shows no photo or scene/.test(d)) any = setSlot('hero', BEHIND.filter(v => v !== spec.recipe.hero), {}, 'hero without a big photo') || setSlot('hero', lightHeroes.filter(v => v !== spec.recipe.hero), {}, 'hero without a big photo') || any;
     if (!any) notMine.push(check);
     continue;
   }

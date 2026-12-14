@@ -111,8 +111,12 @@ function record(T) {
   // Cloudflare or network trouble at deploy (exit 1) is not the business's failure: it is retried from deploy and
   // never counts toward the two failures that take a business out of the queue (SN Space, run 43).
   const infra = /Deploy to Cloudflare Pages failed \(exit 1\)/.test(why);
+  // A harvest that failed made no model calls: it does not count toward the day's tries (daily-site.yml, MAX_TRIED,
+  // the free models' quotas), only toward the business's own two failures.
+  const cheap = /^Harvest their website/.test(why);
   if (outcome === 'live') a.passed = (a.passed || 0) + 1; else if (canDeploy && !a.unreachable && !status.outOfTime && !infra) a.failed = (a.failed || 0) + 1;
   a.last = new Date().toISOString().slice(0, 10); a.lastOutcome = outcome === 'live' ? 'live' : why.slice(0, 160);
+  if (cheap) a.cheapOn = a.last; else delete a.cheapOn;
   attempts[T.slug] = a; fs.writeFileSync('data/build_attempts.json', JSON.stringify(attempts, null, 1));
   // Reviewable inputs of every run, kept in the repo (the built site itself is rebuilt from these).
   const keep = `sites/${T.project}`; fs.mkdirSync(keep, { recursive: true });
@@ -135,11 +139,13 @@ function record(T) {
   }
 }
 
-for (let n = 1; n <= MAX_BUSINESSES && !stopAll; n++) {
+// A business whose harvest failed used no model quota: the run builds another in its place (at most two extra).
+let limit = MAX_BUSINESSES;
+for (let n = 1; n <= limit && !stopAll; n++) {
   if (n > 1) {
     const mins = (Date.now() - runStart) / 60000;
     if (mins > BUDGET_MIN) { console.log(`\n${Math.round(mins)} minutes used: not starting another business today`); break; }
-    console.log(`\n######## Business ${n} of at most ${MAX_BUSINESSES}: the last one failed (${why}), building the next-worst instead`);
+    console.log(`\n######## Business ${n} of at most ${limit}: the last one failed (${why}), building the next-worst instead`);
     fs.rmSync('out/build', { recursive: true, force: true }); fs.mkdirSync('out/build', { recursive: true });
     status.steps = []; delete status.live; outcome = 'failed'; why = '';
   }
@@ -165,7 +171,14 @@ for (let n = 1; n <= MAX_BUSINESSES && !stopAll; n++) {
       fs.writeFileSync('data/build_attempts.json', JSON.stringify(attempts, null, 1)); save();
       if (slug || tries >= 5) { stopAll = true; throw Object.assign(new Error(`site does not open: ${reach.why}`), { step: 'pick' }); }
     }
-    step('Harvest their website (slow, polite)', 'node', ['build/harvest.mjs'], { timeoutMin: 60, key: 'harvest' });
+    // A harvest that finds much less than the content gate saw (exit 2) is tried once more after a pause: their server
+    // can refuse a runner's burst of requests for a while (Cutting Edge, run 143, 13 Dec 2026: page 1 only, while a
+    // later harvest read all its pages without an error).
+    if (!step('Harvest their website (slow, polite)', 'node', ['build/harvest.mjs'], { timeoutMin: 60, key: 'harvest', allowFail: true })) {
+      if (status.steps.at(-1).exit !== 2) throw Object.assign(new Error(`Harvest their website (slow, polite) failed (exit ${status.steps.at(-1).exit})`), { step: 'Harvest their website (slow, polite)' });
+      console.log('Harvest incomplete: one more try in 2 minutes'); spawnSync(process.execPath, ['-e', 'setTimeout(() => {}, 120000)']);
+      step('Harvest their website (second try)', 'node', ['build/harvest.mjs'], { timeoutMin: 60 });
+    }
     step('Screenshot their current site', 'node', ['pipeline/original.mjs'], { timeoutMin: 30, allowFail: true, key: 'original' });
     if (skip('content')) step('Content from the earlier map', 'node', ['pipeline/map-apply.mjs', 'out/build/map.json'], { timeoutMin: 2 });
     else step('AI content map', 'node', ['pipeline/content-ai.mjs'], { timeoutMin: 30 });
@@ -235,6 +248,7 @@ for (let n = 1; n <= MAX_BUSINESSES && !stopAll; n++) {
   status.attempts.push({ name: T?.name, website: T?.website, outcome, why, minutes: Math.round((Date.now() - runStart) / 60000) });
   status.outcome = outcome; status.why = why; status.finished = new Date().toISOString(); save();
   if (T) { record(T); tried.push(T.slug); }
+  if (/^Harvest their website/.test(why) && limit < MAX_BUSINESSES + 2) limit++;
   if (outcome === 'live' || outcome.startsWith('built')) break;
   from = ''; // later businesses always start fresh
 }

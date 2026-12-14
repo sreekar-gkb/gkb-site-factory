@@ -11,7 +11,7 @@ const inAddress = b.address.toLowerCase().includes(b.name.replace(/[™®]/g, ''
 const query = [inAddress ? '' : b.name.replace(/[™®]/g, ''), b.address, /hyderabad/i.test(b.address) ? '' : b.city].filter(Boolean).join(', ');
 // Order: their own embed (their listing) -> the coordinates of their address (always a pin) -> a text search (pins
 // only when Google knows them; kept as a last resort).
-const map = b.map
+const map = b.cityOnly ? '' : b.map
   || (b.geo ? `https://maps.google.com/maps?q=${b.geo.lat},${b.geo.lng}&z=16&output=embed`
   : b.address ? `https://maps.google.com/maps?q=${encodeURIComponent(query)}&z=16&output=embed` : '');
 ---

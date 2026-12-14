@@ -892,5 +892,45 @@
     "min": 0
    }
   }
+ },
+ "photoFit": {
+  "about": "How wide (px, on a 1440 px desktop) each variant shows its one photo; a variant not listed shows none. A photo shown wider than its file by more than \"margin\" looks soft (pipeline/ui-checks.mjs fails past 1.75x), so the kit shows the first of \"smaller\" that it can fill instead (src/lib/recipe.ts photoFit). pipeline/build.mjs keeps those variants in every built site.",
+  "margin": 1.6,
+  "pageHero": {
+   "widths": {
+    "photo": 1440,
+    "type": 1440,
+    "centered": 1200,
+    "framed": 1100,
+    "mosaic": 460,
+    "split": 580,
+    "minimal": 160
+   },
+   "smaller": [
+    "split",
+    "minimal"
+   ]
+  },
+  "cta": {
+   "widths": {
+    "card": 1440,
+    "photo": 1440,
+    "split": 720
+   },
+   "smaller": [
+    "split",
+    "band"
+   ]
+  },
+  "stats": {
+   "widths": {
+    "band": 1440,
+    "split": 650
+   },
+   "smaller": [
+    "split",
+    "inline"
+   ]
+  }
  }
 }

@@ -6,6 +6,8 @@ const [first, ...others] = site.careers!.sections;
 const rest = [...others.filter(s => !s.list.length), ...others.filter(s => s.list.length)];
 // The role list belongs right after the sentence that introduces it ("...may include:").
 const listAt = (s: { paragraphs: string[] }) => { const i = s.paragraphs.findIndex(p => p.trim().endsWith(':')); return i < 0 ? s.paragraphs.length - 1 : i; };
+// A role with a list and no paragraphs (Inspace: "Project Manager: 2 Positions" and its eight requirements) showed
+// neither: the list was drawn only after a paragraph; the first block's list was never drawn at all.
 ---
   <section class="section on-paper">
     <div class="wrap cr">
@@ -13,7 +15,10 @@ const listAt = (s: { paragraphs: string[] }) => { const i = s.paragraphs.findInd
         <span class="eyebrow">Careers</span>
         <h2 data-reveal>{first.heading}</h2>
       </div>
-      <div>{first.paragraphs.map((p, i) => <p class={i ? 'muted' : 'lead'} data-reveal>{p}</p>)}</div>
+      <div>
+        {first.paragraphs.map((p, i) => <p class={i ? 'muted' : 'lead'} data-reveal>{p}</p>)}
+        {first.list.length > 0 && <ul class="cr__roles">{first.list.map(r => <li><Icon name="star" size={16} />{r}</li>)}</ul>}
+      </div>
     </div>
   </section>
   <section class="section">
@@ -27,6 +32,7 @@ const listAt = (s: { paragraphs: string[] }) => { const i = s.paragraphs.findInd
               {s.list.length > 0 && i === listAt(s) && <ul class="cr__roles">{s.list.map(r => <li><Icon name="star" size={16} />{r}</li>)}</ul>}
             </>
           ))}
+          {s.list.length > 0 && !s.paragraphs.length && <ul class="cr__roles">{s.list.map(r => <li><Icon name="star" size={16} />{r}</li>)}</ul>}
         </article>
       ))}
     </div>

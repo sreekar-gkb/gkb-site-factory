@@ -131,7 +131,11 @@ export async function uiChecks({ browser, BASE, paths, site, add, watch }) {
             const realW = file && /^\d+w$/.test(file[1] || '') ? parseInt(file[1], 10) : i.naturalWidth;
             if (realW < b.width * dpr / 1.75) out.stretched.push(`${slotOf(i)}: ${name} ${realW}px shown ${Math.round(b.width)}px wide`);
             const fit = getComputedStyle(i).objectFit, slot = slotOf(i);
-            if (fit === 'cover' && !/hero|pageHero|page/i.test(slot)) {
+            // A photo behind text across the whole width (the call to action's and the stats band's backdrop) is a banner
+            // like the hero and the page banners: cropped to the band by design. Stretching still counts (above). 7-14 Dec
+            // 2026: 14 daily runs ended on a phone's tall call-to-action block over a landscape photo, in every repair round.
+            const backdrop = /^(cta|stats)$/.test(slot) && b.width >= innerWidth * 0.9;
+            if (fit === 'cover' && !backdrop && !/hero|pageHero|page/i.test(slot)) {
               const fr = b.width / b.height, nr = i.naturalWidth / i.naturalHeight, k = Math.max(fr, nr) / Math.min(fr, nr);
               if (k > 1.7) out.cropped.push(`${slot}: ${name} (${i.naturalWidth}x${i.naturalHeight} in a ${Math.round(b.width)}x${Math.round(b.height)} frame)`);
             }
@@ -165,7 +169,8 @@ export async function uiChecks({ browser, BASE, paths, site, add, watch }) {
   // ---------- 2. map pins the business ----------
   {
     const contact = (site.pages || []).find(p => p.kind === 'contact')?.path;
-    const wantMap = !!(site.business?.map || (site.business?.address || []).length);
+    // An address that names only their city has no map (pipeline/build.mjs, cityOnly).
+    const wantMap = !!(site.business?.map || (site.business?.address || []).length) && !site.business?.cityOnly;
     let pass = true, details = 'no contact page or address: no map expected';
     if (contact && wantMap) {
       const fails = [];

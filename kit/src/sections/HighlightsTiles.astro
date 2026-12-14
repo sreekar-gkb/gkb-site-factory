@@ -4,6 +4,7 @@
 import Icon from '../components/Icon.astro';
 import SectionHead from '../components/SectionHead.astro';
 import Orn from '../components/Orn.astro';
+import OneHighlight from '../components/OneHighlight.astro';
 import { site } from '../lib/site';
 import { P, lastSpan } from '../lib/recipe';
 const { tone = 't-alt' } = Astro.props as { tone?: string };
@@ -16,7 +17,7 @@ const ICONS = ['award', 'palette', 'ruler', 'shield-check', 'sparkles', 'hammer'
   <Orn />
   <div class="wrap">
     <SectionHead eyebrow={site.business.name.replace(/[™®]/g, '')} title={h.heading} align={n === 1 ? 'center' : 'split'} />
-    {n === 1 ? <p class="statement-one" data-reveal>{h.items[0].text || h.items[0].title}</p> : (
+    {n === 1 ? <OneHighlight item={h.items[0]} /> : (
       <ul class="ht" data-reveal="stagger" style={`--cols:${cols}`}>
         {h.items.map((x, i) => (
           <li class="ht__tile card p-text" data-tilt style={i === n - 1 && n > cols ? `--span:${lastSpan(n, cols)}` : undefined}>

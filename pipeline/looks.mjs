@@ -19,7 +19,12 @@ const LOOKS = process.env.KIT_LOOKS || 'registry/looks'; // KIT_LOOKS: another f
 // Both above = too alike. Calibrated 2026-12-01 on photo-free shots: the three real sites score structure 0.33-0.58,
 // colour 0.64-0.82 against each other; one business's content in another site's exact design scored 0.94 / 0.97.
 // (Identical design choices are already stopped at the design step: spec-ai requires 9 of 17 to differ.)
-const LIMIT = { structure: 0.85, colour: 0.90 };
+// Recalibrated 14 Dec 2026 on 12 live sites: two live sites people accepted as different designs score up to 0.931 /
+// 0.924 (Ishera, Nestova) and 0.901 / 0.893 (Hygge, Ishera), so the old 0.85 / 0.90 stopped designs no closer than
+// those (Inspace, Pristine, Vemanachary, Cutting Edge and two more, 8-13 Dec 2026: 0.86-0.92 / 0.90-0.96, every try).
+// A copy of one site's design with another's content still scores at or above both (0.94 / 0.97; Cutting Edge vs
+// Roiretni 0.934 / 0.971).
+const LIMIT = { structure: 0.93, colour: 0.96 };
 // A rebuild against its live site (mode self): both must stay at or above these, on desktop and phone. Calibrated
 // 8 Dec 2026 on all 8 live sites: the same design scores structure 0.885-0.983, colour 0.945-0.979 (the phone shot moves
 // a little: counters, marquees); a changed design (another font, a band turned dark) scored structure 0.36-0.55 or colour

@@ -42,7 +42,11 @@ const { tone = 't-base' } = Astro.props as { tone?: string };
   .ss p { max-width: 46ch; }
   @media (min-width: 801px) and (min-height: 640px) {
     .ss { gap: 0; }
-    .ss__item { position: sticky; top: calc(120px + var(--i) * 18px); padding-bottom: 40px; }
+    /* Room before the next card slides over: a card taller than ~430 px had its "View service" link covered by the
+       next card while it was in the middle of the screen (Luxus, Dev Interiors, Teki's, Golden Star, 13 Dec 2026:
+       "a link cannot be clicked" in every repair round). 40vh keeps a card's whole face clear while it is in view. */
+    .ss__item { position: sticky; top: calc(120px + var(--i) * 18px); padding-bottom: max(40px, 40vh); }
+    .ss__item:last-child { padding-bottom: 40px; }
   }
   @media (max-width: 800px) { .ss__card { grid-template-columns: 1fr; } }
 </style>

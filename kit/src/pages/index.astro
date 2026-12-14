@@ -21,18 +21,20 @@ import Service from '../views/Service.astro';
 import Services from '../views/Services.astro';
 import Team from '../views/Team.astro';
 import { site, spec, hasPage, route } from '../lib/site';
-import { recipe as r, overlayHero, CATALOG, count } from '../lib/recipe';
+import { recipe as r, overlayHero, CATALOG, count, statsVariant } from '../lib/recipe';
 
 // Every variant file, by name: src/sections/<Slot><Variant>.astro (variants are listed in src/design/catalog.json).
 const mods = import.meta.glob('../sections/*.astro', { eager: true }) as Record<string, { default: any }>;
 const cap = (s: string) => s[0].toUpperCase() + s.slice(1);
-const pick = (slot: string) => {
-  const m = mods[`../sections/${cap(slot)}${cap(r[slot])}.astro`];
-  if (!m) throw new Error(`recipe.${slot} = "${r[slot]}" has no src/sections/${cap(slot)}${cap(r[slot])}.astro`);
+const pick = (slot: string, v = r[slot]) => {
+  const m = mods[`../sections/${cap(slot)}${cap(v)}.astro`];
+  if (!m) throw new Error(`recipe.${slot} = "${v}" has no src/sections/${cap(slot)}${cap(v)}.astro`);
   return m.default;
 };
+// The stats band shows its photo across the screen: a photo too small for that shows in a smaller variant
+// (lib/recipe.ts statsVariant, photoFit; the same photo as StatsBand/StatsSplit take).
 const HERO = pick('hero'), ABOUT = pick('about'), SERVICES = pick('services'), HIGHLIGHTS = pick('highlights');
-const PROJECTS = pick('projects'), STATS = pick('stats'), PROCESS = pick('process'), REVIEWS = pick('reviews');
+const PROJECTS = pick('projects'), STATS = pick('stats', statsVariant()), PROCESS = pick('process'), REVIEWS = pick('reviews');
 // The logos variant only when their client list suits it (recipe.ts already applied the catalog's fallbacks).
 const LOGOS = site.clients && count('logos', CATALOG.logos[r.logos].kind) >= CATALOG.logos[r.logos].min ? pick('logos') : null;
 const logoTop = LOGOS && CATALOG.logos[r.logos].place === 'top';

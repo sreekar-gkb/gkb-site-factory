@@ -128,7 +128,8 @@ jobs:
             # Nothing to resume and nothing live today: the day is not given up. The 00:30 run may never have started
             # (GitHub dropped it on 7 Dec 2026) or both its businesses failed: a retry run builds the next business,
             # up to MAX_TRIED businesses a day (the free models' daily quotas).
-            TRIED=$(node -e "const d=new Date().toISOString().slice(0,10);const a=require('./data/build_attempts.json');console.log(Object.values(a).filter(x=>x.last===d||String(x.at||'').startsWith(d)).length)")
+            # A business whose harvest failed, or whose site did not open, used no model quota and is not counted.
+            TRIED=$(node -e "const d=new Date().toISOString().slice(0,10);const a=require('./data/build_attempts.json');console.log(Object.values(a).filter(x=>x.last===d&&x.cheapOn!==d).length)")
             if [ "$TRIED" -lt "${MAX_TRIED:-4}" ]; then echo "::notice::Nothing live today and $TRIED businesses tried: building the next business"
             else echo "Nothing live today, but $TRIED businesses were already tried: nothing more today"; echo "skip=true" >> "$GITHUB_OUTPUT"; fi
           else echo "Building the next business"; fi

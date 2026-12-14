@@ -1,9 +1,10 @@
 ---
 // Banner at the top of every inner page, in the variant this site's recipe chose (spec.recipe.pageHero):
 // src/sections/PageHero<Variant>.astro, described in src/design/catalog.json. Props: title, image (photo id), crumb.
-import { recipe } from '../lib/recipe';
+import { recipe, photoFit } from '../lib/recipe';
 const mods = import.meta.glob('../sections/PageHero*.astro', { eager: true }) as Record<string, { default: any }>;
-const v = recipe.pageHero;
+// Page by page: a banner photo too small for the chosen variant's width shows in a smaller one (lib/recipe.ts photoFit).
+const v = photoFit('pageHero', recipe.pageHero, (Astro.props as { image?: string }).image);
 const V = mods[`../sections/PageHero${v[0].toUpperCase()}${v.slice(1)}.astro`]?.default;
 if (!V) throw new Error(`recipe.pageHero = "${v}" has no src/sections/PageHero${v[0].toUpperCase()}${v.slice(1)}.astro`);
 ---
