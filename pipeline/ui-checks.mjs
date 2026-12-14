@@ -17,7 +17,7 @@
 import fs from 'node:fs';
 import { eachPage } from './lib/parallel.mjs';
 
-const GKB_PHONE = '7595022726';
+const GKB_PHONE = '9121235038';
 const digits = s => String(s || '').replace(/\D/g, '').slice(-10);
 
 export async function uiChecks({ browser, BASE, paths, site, add, watch }) {

@@ -6,8 +6,8 @@ brand. No template reuse.
 
 **Mandatory on every site (content fixed, styling adapted to each theme):**
 1. Top strip: "Unofficial redesign concept by GKB Labs. Not the official <business> website."
-2. Watermark badge, bottom-left: GKB Labs logo (white tile) + "Talk to our expert" → tel:+917595022726. Hides at the footer credit and wherever it would cover a control on phones.
-3. Footer credit band: GKB Labs logo, "Website concept, design and build", "Talk to our expert" + **+91 75950 22726**.
+2. Watermark badge, bottom-left: GKB Labs logo (white tile) + "Talk to our expert" → tel:+919121235038. Hides at the footer credit and wherever it would cover a control on phones.
+3. Footer credit band: GKB Labs logo, "Website concept, design and build", "Talk to our expert" + **+91 91212 35038**.
 Reference: `indesign-studio-concept/src/components/Watermark.tsx`; logo files `public/img/gkb-labs-logo*.png`.
 
 **Gate before building a new site:** the new design must differ from **every** row below on at least 7 of these 9

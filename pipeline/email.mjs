@@ -13,7 +13,7 @@ const site = JSON.parse(fs.readFileSync('out/build/content.json', 'utf8'));
 const verify = JSON.parse(fs.readFileSync('out/build/verify.json', 'utf8'));
 const scores = JSON.parse(fs.readFileSync('data/scores.json', 'utf8'));
 const sender = fs.existsSync('config/sender.json') ? JSON.parse(fs.readFileSync('config/sender.json', 'utf8'))
-  : { name: '<your name>', role: '<your role>', email: '<you>@gkblabs.com', company: 'GKB Labs', phone: '+91 75950 22726' };
+  : { name: '<your name>', role: '<your role>', email: '<you>@gkblabs.com', company: 'GKB Labs', phone: '+91 91212 35038' };
 const LIVE = process.env.LIVE_URL || `https://${T.project}.pages.dev`;
 
 if (!verify.passed) { console.error('Site did not pass verification: no email is drafted.'); process.exit(1); }

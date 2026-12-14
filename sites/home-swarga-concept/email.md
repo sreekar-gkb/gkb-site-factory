@@ -14,12 +14,12 @@ What is different:
 
 It is an unofficial concept: it is not listed on Google, and nothing is published under your name. If you would rather we take it down, just reply and we will.
 
-If you like it, I'd be happy to show you how it could go live on your own domain. You can reply here or call me on +91 75950 22726.
+If you like it, I'd be happy to show you how it could go live on your own domain. You can reply here or call me on +91 91212 35038.
 
 Best regards,
 <your name>
 <your role>, GKB Labs
-<you>@gkblabs.com · +91 75950 22726
+<you>@gkblabs.com · +91 91212 35038
 
 If you'd prefer not to hear from us again, reply "no thanks" and we won't contact you.
 
