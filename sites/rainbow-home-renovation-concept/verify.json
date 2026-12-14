@@ -1,14 +1,14 @@
 {
  "passed": true,
- "at": "2026-12-04T11:17:33.049Z",
+ "at": "2026-12-14T08:27:32.674Z",
  "lighthouse": {
-  "perf": 88,
+  "perf": 95,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 3,
-  "cls": 0.149,
-  "tbt_ms": 6,
-  "weight_kb": 371,
+  "lcp_s": 2.8,
+  "cls": 0,
+  "tbt_ms": 10,
+  "weight_kb": 367,
   "url": "https://rainbow-home-renovation-concept.pages.dev"
  },
  "results": [
@@ -80,7 +80,7 @@
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 1.16 s, 438 KB loaded before scrolling (157 KB JS)"
+   "details": "LCP 0.91 s, 439 KB loaded before scrolling (158 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
@@ -108,7 +108,7 @@
    "details": ""
   },
   {
-   "check": "components work (dropdowns, accordions, lightbox, forms, filters)",
+   "check": "components work (dropdowns, lightbox, accordions, cards and links, forms, filters)",
    "pass": true,
    "details": ""
   },
@@ -125,7 +125,7 @@
   {
    "check": "every page on a phone: no layout shift, right-sized photos, light first load",
    "pass": true,
-   "details": "heaviest: /contact 871 KB"
+   "details": "heaviest: /contact 874 KB"
   },
   {
    "check": "no console or network errors",
@@ -135,26 +135,26 @@
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "303 frames, 95th percentile 16.7 ms, 0 over 50 ms"
+   "details": "301 frames, 95th percentile 16.7 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":83,\"a11y\":100,\"bp\":100,\"lcp_s\":3.5,\"cls\":0.149,\"tbt_ms\":16,\"weight_kb\":581,\"runs\":[82,83,83]}"
+   "details": "{\"perf\":89,\"a11y\":100,\"bp\":100,\"lcp_s\":3.5,\"cls\":0,\"tbt_ms\":75,\"weight_kb\":581,\"runs\":[89,89,90]}"
   }
  ],
  "lighthouse_local": {
-  "perf": 83,
+  "perf": 89,
   "a11y": 100,
   "bp": 100,
   "lcp_s": 3.5,
-  "cls": 0.149,
-  "tbt_ms": 16,
+  "cls": 0,
+  "tbt_ms": 75,
   "weight_kb": 581,
   "runs": [
-   82,
-   83,
-   83
+   89,
+   89,
+   90
   ]
  }
 }

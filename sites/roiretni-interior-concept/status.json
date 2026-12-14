@@ -1,18 +1,8 @@
 {
- "started": "2026-12-09T08:42:30.497Z",
+ "started": "2026-12-14T09:12:53.990Z",
  "project": "roiretni-interior-concept",
- "change": "brand",
+ "change": "rebuild",
  "steps": [
-  {
-   "name": "Fresh look at their site (logo and colours)",
-   "ok": true,
-   "seconds": 120
-  },
-  {
-   "name": "Their logo and brand colours",
-   "ok": true,
-   "seconds": 0
-  },
   {
    "name": "Content from their map",
    "ok": true,
@@ -21,17 +11,17 @@
   {
    "name": "Build",
    "ok": true,
-   "seconds": 21
+   "seconds": 19
   },
   {
    "name": "Verify",
    "ok": true,
-   "seconds": 167
+   "seconds": 168
   },
   {
    "name": "Deploy to Cloudflare Pages (checked there, repaired if needed)",
    "ok": true,
-   "seconds": 41
+   "seconds": 46
   },
   {
    "name": "Save its look for future comparisons",

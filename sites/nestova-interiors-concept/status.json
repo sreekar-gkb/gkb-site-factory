@@ -1,5 +1,5 @@
 {
- "started": "2026-12-11T03:09:29.372Z",
+ "started": "2026-12-14T07:44:59.476Z",
  "project": "nestova-interiors-concept",
  "change": "rebuild",
  "steps": [
@@ -9,19 +9,14 @@
    "seconds": 0
   },
   {
-   "name": "Repair what failed on the live site",
-   "ok": false,
-   "seconds": 0
-  },
-  {
    "name": "Build",
    "ok": true,
-   "seconds": 19
+   "seconds": 23
   },
   {
    "name": "Verify",
    "ok": true,
-   "seconds": 170
+   "seconds": 210
   },
   {
    "name": "Deploy to Cloudflare Pages (checked there, repaired if needed)",

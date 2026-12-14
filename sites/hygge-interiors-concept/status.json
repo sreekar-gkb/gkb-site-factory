@@ -1,142 +1,35 @@
 {
- "started": "2026-12-10T02:30:51.957Z",
+ "started": "2026-12-14T09:16:46.794Z",
+ "project": "hygge-interiors-concept",
+ "change": "rebuild",
  "steps": [
   {
-   "name": "Pick the next business",
+   "name": "Content from their map",
    "ok": true,
-   "seconds": 0,
-   "exit": 0
+   "seconds": 0
   },
   {
-   "name": "Harvest their website (slow, polite)",
+   "name": "Build",
    "ok": true,
-   "seconds": 60,
-   "exit": 0
+   "seconds": 23
   },
   {
-   "name": "Screenshot their current site",
+   "name": "Verify",
    "ok": true,
-   "seconds": 64,
-   "exit": 0
-  },
-  {
-   "name": "AI content map",
-   "ok": true,
-   "seconds": 103,
-   "exit": 0
-  },
-  {
-   "name": "AI design spec",
-   "ok": true,
-   "seconds": 382,
-   "exit": 0
-  },
-  {
-   "name": "Build the site",
-   "ok": true,
-   "seconds": 17,
-   "exit": 0
-  },
-  {
-   "name": "Verify (16 checks)",
-   "ok": true,
-   "seconds": 222,
-   "exit": 0
-  },
-  {
-   "name": "Looks different from earlier sites",
-   "ok": false,
-   "seconds": 0,
-   "exit": 1
-  },
-  {
-   "name": "AI design spec, moved away from look-alikes (1)",
-   "ok": true,
-   "seconds": 10,
-   "exit": 0
-  },
-  {
-   "name": "Build the site again (1)",
-   "ok": true,
-   "seconds": 16,
-   "exit": 0
-  },
-  {
-   "name": "Verify (look-alike 1)",
-   "ok": true,
-   "seconds": 211,
-   "exit": 0
-  },
-  {
-   "name": "Looks different from earlier sites (try 2)",
-   "ok": true,
-   "seconds": 0,
-   "exit": 0
-  },
-  {
-   "name": "Side-by-side comparison",
-   "ok": true,
-   "seconds": 15,
-   "exit": 0
-  },
-  {
-   "name": "AI design review",
-   "ok": true,
-   "seconds": 74,
-   "exit": 0
+   "seconds": 245
   },
   {
    "name": "Deploy to Cloudflare Pages (checked there, repaired if needed)",
    "ok": true,
-   "seconds": 161,
-   "exit": 0
-  },
-  {
-   "name": "Draft the email (not sent)",
-   "ok": true,
-   "seconds": 0,
-   "exit": 0
+   "seconds": 79
   },
   {
    "name": "Save its look for future comparisons",
    "ok": true,
-   "seconds": 0,
-   "exit": 0
+   "seconds": 0
   }
  ],
- "resumedFrom": "build",
- "attempts": [
-  {
-   "name": "Urban Sketch Infra",
-   "website": "https://www.urbansketch.in/",
-   "outcome": "failed",
-   "why": "verification failed",
-   "minutes": 34
-  },
-  {
-   "name": "HYGGE INTERIORS",
-   "website": "https://hyggeinteriors.in/",
-   "outcome": "live",
-   "why": "",
-   "minutes": 56
-  }
- ],
- "target": {
-  "slug": "170-hygge-interiors",
-  "name": "HYGGE INTERIORS",
-  "website": "https://hyggeinteriors.in/",
-  "score": 61.3,
-  "reach": 48.2,
-  "rank": 7,
-  "project": "hygge-interiors-concept",
-  "gate": {
-   "pages": 4,
-   "words": 388,
-   "photos": 69
-  }
- },
  "outcome": "live",
- "why": "",
- "finished": "2026-12-10T03:26:52.139Z",
+ "sharedLayouts": [],
  "live": "https://hygge-interiors-concept.pages.dev"
 }

@@ -1,5 +1,5 @@
 {
- "started": "2026-12-04T13:30:27.759Z",
+ "started": "2026-12-14T08:09:12.714Z",
  "project": "home-swarga-concept",
  "change": "rebuild",
  "steps": [
@@ -11,57 +11,17 @@
   {
    "name": "Build",
    "ok": true,
-   "seconds": 20
-  },
-  {
-   "name": "Verify",
-   "ok": false,
-   "seconds": 327
-  },
-  {
-   "name": "Verify (second pass)",
-   "ok": false,
-   "seconds": 330
-  },
-  {
-   "name": "Automatic fix 1",
-   "ok": true,
-   "seconds": 0
-  },
-  {
-   "name": "Build (fix 1)",
-   "ok": true,
-   "seconds": 21
-  },
-  {
-   "name": "Verify",
-   "ok": false,
-   "seconds": 324
-  },
-  {
-   "name": "Verify (second pass)",
-   "ok": false,
-   "seconds": 331
-  },
-  {
-   "name": "Automatic fix 2",
-   "ok": true,
-   "seconds": 0
-  },
-  {
-   "name": "Build (fix 2)",
-   "ok": true,
-   "seconds": 21
+   "seconds": 18
   },
   {
    "name": "Verify",
    "ok": true,
-   "seconds": 328
+   "seconds": 271
   },
   {
    "name": "Deploy to Cloudflare Pages (checked there, repaired if needed)",
    "ok": true,
-   "seconds": 947
+   "seconds": 49
   },
   {
    "name": "Save its look for future comparisons",

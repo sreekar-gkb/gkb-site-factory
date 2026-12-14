@@ -1,5 +1,5 @@
 {
- "started": "2026-12-04T14:15:57.399Z",
+ "started": "2026-12-14T08:03:39.389Z",
  "project": "green-oak-interio-concept",
  "change": "rebuild",
  "steps": [
@@ -11,17 +11,17 @@
   {
    "name": "Build",
    "ok": true,
-   "seconds": 45
+   "seconds": 27
   },
   {
    "name": "Verify",
    "ok": true,
-   "seconds": 178
+   "seconds": 265
   },
   {
    "name": "Deploy to Cloudflare Pages (checked there, repaired if needed)",
    "ok": true,
-   "seconds": 318
+   "seconds": 40
   },
   {
    "name": "Save its look for future comparisons",
