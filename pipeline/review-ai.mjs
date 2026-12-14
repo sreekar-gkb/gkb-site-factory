@@ -26,8 +26,8 @@ for (const f of pick) {
 // Two independent free vision models review the same images. A page "worse" than theirs, or a broken or missing item on
 // a page that BOTH models flag, stops the deploy (one free model alone is too inconsistent to block on; it let Tanmaya's
 // stretched photos, white logo box and grey-on-grey cards through). With only one model available, only "worse" stops it.
-const reviewOnce = exclude => ask({
-    label: 'design review', images, maxTokens: 2500, json: true, exclude,
+const askReview = exclude => ask({
+    label: 'design review', images, maxTokens: 8000, json: true, exclude,
     system: 'You are a strict senior web designer reviewing a redesign before it is shown to a client. Each image shows the business\'s CURRENT site on the LEFT ("BEFORE") and our CONCEPT on the RIGHT ("AFTER"). Answer with JSON only.',
     user: `Images, in order: ${names.join('; ')}.
 For each page, judge the AFTER against the BEFORE:
@@ -41,11 +41,21 @@ Return {"pages": [{"page": "home-desktop", "verdict": "better|similar|worse", "m
  "verdict": "publish" (AFTER is clearly better and nothing is broken or missing) or "hold",
  "summary": "two sentences for the client"}`,
   });
+// A reply with no readable JSON goes to the next model instead of ending the review: a thinking model (Gemini 3.8 Flash)
+// spent most of 2500 tokens thinking and its JSON was cut off, so a dry run on 14 Dec 2026 (Vicky Infra, run 152) went
+// out "not reviewed". Up to four models are asked.
+async function reviewOnce(exclude) {
+  const skip = [...exclude], errs = [];
+  for (let k = 0; k < 4; k++) {
+    const r = await askReview(skip);
+    try { return { ...jsonOf(r.text), model: r.model }; } catch (e) { errs.push(`${r.model}: ${e.message}`); console.log(`  [design review] ${r.model}: ${e.message}, next model`); skip.push(r.model); }
+  }
+  throw new Error(`no readable review: ${errs.join(' | ')}`);
+}
 let review;
 try {
-  const a = await reviewOnce([]);
-  review = { ...jsonOf(a.text), model: a.model, images: names.length };
-  const b = await reviewOnce([a.model]).then(r => ({ ...jsonOf(r.text), model: r.model })).catch(e => { console.log(`Second review model unavailable (${e.message.slice(0, 120)})`); return null; });
+  review = { ...(await reviewOnce([])), images: names.length };
+  const b = await reviewOnce([review.model]).catch(e => { console.log(`Second review model unavailable (${e.message.slice(0, 120)})`); return null; });
   const issues = r => new Map((r?.pages || []).map(p => [p.page, [...(p.missing || []).map(m => `missing: ${m}`), ...(p.broken || []).map(x => `broken: ${x}`)]]));
   const ia = issues(review), ib = issues(b);
   // Agreed problems: pages where both models list something (their wording differs, so agreement is per page).
