@@ -1,15 +1,15 @@
 {
+ "decorative": [],
  "business": {
   "phones": [
-   "919699209999"
+   "+91 96992 09999"
   ],
   "emails": [
-   "info@perfectspaces.in",
-   "anil@perfectspaces.in"
+   "info@perfectspaces.in"
   ],
   "address": [
-   "/contact",
-   9
+   "/",
+   29
   ]
  },
  "description": [
@@ -19,11 +19,11 @@
  "hero": {
   "heading": [
    "/",
-   9
+   8
   ],
   "sub": [
    "/",
-   16
+   21
   ],
   "image": "m001",
   "ctas": [
@@ -35,15 +35,12 @@
   "items": [
    [
     "11+",
-    [
-     "/",
-     18
-    ]
+    "Years Experience"
    ]
   ]
  },
  "intro": {
-  "eyebrow": "About Us",
+  "eyebrow": "About",
   "heading": [
    "/",
    20
@@ -52,19 +49,15 @@
    [
     "/",
     21
-   ],
-   [
-    "/",
-    29
    ]
   ],
-  "image": "m028",
-  "link": "Learn More"
+  "image": "m003",
+  "link": "Read more"
  },
  "services": {
   "heading": [
    "/",
-   8
+   14
   ],
   "items": [
    {
@@ -155,14 +148,14 @@
    26
   ],
   "images": [
-   "m029",
-   "m030",
-   "m033",
-   "m034",
-   "m075",
-   "m076",
-   "m077",
-   "m078"
+   "m007",
+   "m008",
+   "m009",
+   "m010",
+   "m011",
+   "m012",
+   "m013",
+   "m014"
   ]
  },
  "aboutPage": {
@@ -174,10 +167,6 @@
    [
     "/about",
     6
-   ],
-   [
-    "/",
-    29
    ]
   ],
   "sections": [
@@ -190,6 +179,26 @@
      [
       "/about",
       13
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about",
+     17
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      19
+     ],
+     [
+      "/about",
+      21
+     ],
+     [
+      "/about",
+      23
      ]
     ]
    }
@@ -207,154 +216,12 @@
      2
     ],
     "images": [
-     [
-      "/gallery",
-      3
-     ]
-    ]
-   },
-   {
-    "title": [
-     "/project",
-     2
-    ],
-    "images": [
-     [
-      "/project",
-      3
-     ]
-    ]
-   },
-   {
-    "title": [
-     "/navyabuilderslbnager",
-     2
-    ],
-    "images": [
-     [
-      "/navyabuilderslbnager",
-      3
-     ]
-    ]
-   },
-   {
-    "title": [
-     "/kkgaru3bhknrt",
-     1
-    ],
-    "images": [
-     [
-      "/kkgaru3bhknrt",
-      2
-     ]
-    ]
-   },
-   {
-    "title": [
-     "/satyanarayanagarunrt",
-     1
-    ],
-    "images": [
-     [
-      "/satyanarayanagarunrt",
-      2
-     ]
-    ]
-   },
-   {
-    "title": [
-     "/simhagaruguntur",
-     1
-    ],
-    "images": [
-     [
-      "/simhagaruguntur",
-      2
-     ]
-    ]
-   },
-   {
-    "title": [
-     "/bharathi-garuhyderabad3bhk",
-     1
-    ],
-    "images": [
-     [
-      "/bharathi-garuhyderabad3bhk",
-      2
-     ]
-    ]
-   },
-   {
-    "title": [
-     "/bhaskarreddygaruvillhyderabad",
-     1
-    ],
-    "images": [
-     [
-      "/bhaskarreddygaruvillhyderabad",
-      2
-     ]
-    ]
-   },
-   {
-    "title": [
-     "/guravaiah-garu3bhknrtandhrapradesh",
-     1
-    ],
-    "images": [
-     [
-      "/guravaiah-garu3bhknrtandhrapradesh",
-      2
-     ]
-    ]
-   },
-   {
-    "title": [
-     "/harishgaruvillaremanguda",
-     1
-    ],
-    "images": [
-     [
-      "/harishgaruvillaremanguda",
-      2
-     ]
-    ]
-   },
-   {
-    "title": [
-     "/kishore-garu4bhkhyderabadsaidabad",
-     1
-    ],
-    "images": [
-     [
-      "/kishore-garu4bhkhyderabadsaidabad",
-      2
-     ]
-    ]
-   },
-   {
-    "title": [
-     "/mani-garu3bhkashokahyderabad",
-     1
-    ],
-    "images": [
-     [
-      "/mani-garu3bhkashokahyderabad",
-      2
-     ]
-    ]
-   },
-   {
-    "title": [
-     "/prasad-garu3bhknrtandhrapradesh",
-     1
-    ],
-    "images": [
-     [
-      "/prasad-garu3bhknrtandhrapradesh",
-      2
-     ]
+     "m035",
+     "m036",
+     "m037",
+     "m038",
+     "m039",
+     "m040"
     ]
    }
   ]
@@ -366,13 +233,14 @@
   ],
   "intro": [
    "/contact",
-   9
+   2
   ]
  },
  "labels": {
   "about": "About Us",
-  "gallery": "Gallery",
+  "services": "Services",
   "process": "How We Work",
+  "gallery": "Portfolio",
   "contact": "Contact Us"
  },
  "footer": {
@@ -398,6 +266,5 @@
     25
    ]
   ]
- },
- "decorative": []
+ }
 }

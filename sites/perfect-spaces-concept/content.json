@@ -8,11 +8,10 @@
    "+91 96992 09999"
   ],
   "emails": [
-   "info@perfectspaces.in",
-   "anil@perfectspaces.in"
+   "info@perfectspaces.in"
   ],
   "whatsapp": "+919699209999",
-  "address": "THE NEST apartment, AR infra & developers B2 Block , Flat no : 105 Survey no : 196/AA,195/E & 197/3 Sri Laxmi Nagar colony, Rajendra Nagar mandal , Manikonda, Near Manikonda marri chetu, R.R Dist - 500089 Hyderabad Telangana",
+  "address": "THE NEST apartment, AR infra & developers B2 Block , Flat no : 105 Survey no : 196/AA,195/E & 197/3 Sri Laxmi Nagar colony, Rajendra Nagar mandal , Manikonda, Near Manikonda marri chetu, R.R Dist - 500089 Hyderabad Telangana.",
   "hours": "",
   "socials": {
    "x": "https://twitter.com/perfectspaces02",
@@ -24,8 +23,8 @@
  },
  "logo": "/media/logo.webp",
  "hero": {
-  "heading": "Make Your Home Better",
-  "sub": "LIVE THE DREAM",
+  "heading": "Creative Interior Design",
+  "sub": "Perfect spaces is a pioneer in providing interior designing services all over India and located in Hyderabad.",
   "image": "m001",
   "ctas": [
    "Call Now",
@@ -33,14 +32,13 @@
   ]
  },
  "intro": {
-  "eyebrow": "About Us",
+  "eyebrow": "About",
   "heading": "We Are The Best Interior Designing Firm In Your City",
   "paragraphs": [
-   "Perfect spaces is a pioneer in providing interior designing services all over India and located in Hyderabad.",
-   "THE NEST apartment, AR infra & developers B2 Block , Flat no : 105 Survey no : 196/AA,195/E & 197/3 Sri Laxmi Nagar colony, Rajendra Nagar mandal , Manikonda, Near Manikonda marri chetu, R.R Dist - 500089 Hyderabad Telangana."
+   "Perfect spaces is a pioneer in providing interior designing services all over India and located in Hyderabad."
   ],
-  "image": "m028",
-  "link": "Learn More"
+  "image": "m003",
+  "link": "Read more"
  },
  "services": {
   "heading": "Creative Interior Design",
@@ -75,14 +73,14 @@
  "featured": {
   "heading": "Our Projects",
   "images": [
-   "m029",
-   "m030",
-   "m033",
-   "m034",
-   "m075",
-   "m076",
-   "m077",
-   "m078"
+   "m007",
+   "m008",
+   "m009",
+   "m010",
+   "m011",
+   "m012",
+   "m013",
+   "m014"
   ]
  },
  "stats": {
@@ -96,14 +94,21 @@
  "aboutPage": {
   "heading": "About Us",
   "intro": [
-   "Perfect spaces is a pioneer in providing interior designing services all over India and located in Hyderabad.",
-   "THE NEST apartment, AR infra & developers B2 Block , Flat no : 105 Survey no : 196/AA,195/E & 197/3 Sri Laxmi Nagar colony, Rajendra Nagar mandal , Manikonda, Near Manikonda marri chetu, R.R Dist - 500089 Hyderabad Telangana."
+   "Perfect spaces is a pioneer in providing interior designing services all over India and located in Hyderabad."
   ],
   "sections": [
    {
     "heading": "Why Choose Us?",
     "paragraphs": [
      "Modern and Minimalistic designs CREATIVITY at its best by making PERFECT use of available SPACE"
+    ]
+   },
+   {
+    "heading": "How We Work",
+    "paragraphs": [
+     "Our expert designers are well trained and equipped with major modern interior designing tools that help us provide you with innovative solutions and unique Interior decor plans that stand out.",
+     "We are a one-stop-shop solution to all your interior designing needs and our computer imaging will offer you detailed views of the complete commercial/residence project. Our talented designer team will work with the clients to custom design their spaces.",
+     "Our construction lead will ensure a perfect execution onsite per the agreed timelines."
     ]
    }
   ],
@@ -140,622 +145,20 @@
      "m037",
      "m038",
      "m039",
-     "m040",
-     "m041",
-     "m042",
-     "m043",
-     "m044",
-     "m045",
-     "m046",
-     "m047",
-     "m048",
-     "m049",
-     "m050",
-     "m051",
-     "m052",
-     "m053",
-     "m054",
-     "m055",
-     "m056",
-     "m057",
-     "m058",
-     "m059",
-     "m060",
-     "m061",
-     "m062",
-     "m063",
-     "m064",
-     "m065",
-     "m066",
-     "m067",
-     "m068",
-     "m069",
-     "m070",
-     "m071",
-     "m072",
-     "m073",
-     "m074",
-     "m075",
-     "m076",
-     "m077",
-     "m078",
-     "m079",
-     "m080",
-     "m081",
-     "m082",
-     "m083",
-     "m084",
-     "m085",
-     "m030",
-     "m086",
-     "m087",
-     "m088",
-     "m089",
-     "m090",
-     "m091",
-     "m092",
-     "m093",
-     "m094",
-     "m095",
-     "m096",
-     "m097",
-     "m098",
-     "m099",
-     "m100",
-     "m101",
-     "m102",
-     "m103",
-     "m104"
-    ]
-   },
-   {
-    "title": "Our Projects",
-    "images": [
-     "m007",
-     "m008",
-     "m009",
-     "m010",
-     "m011",
-     "m012",
-     "m013",
-     "m014",
-     "m015",
-     "m016",
-     "m017",
-     "m018",
-     "m019",
-     "m020",
-     "m021",
-     "m022",
-     "m023",
-     "m024",
-     "m025",
-     "m026",
-     "m027",
-     "m033",
-     "m034",
-     "m028",
-     "m029",
-     "m030"
-    ]
-   },
-   {
-    "title": "Ramarao garu 3bhk flat Navya builders LB Nagar",
-    "images": [
-     "m105",
-     "m106",
-     "m107",
-     "m108",
-     "m109",
-     "m110",
-     "m111",
-     "m112",
-     "m113",
-     "m114",
-     "m115",
-     "m116",
-     "m117",
-     "m118",
-     "m119",
-     "m120",
-     "m121",
-     "m122",
-     "m123",
-     "m124",
-     "m125",
-     "m126",
-     "m127",
-     "m128",
-     "m129",
-     "m130",
-     "m131",
-     "m132",
-     "m133",
-     "m134"
-    ]
-   },
-   {
-    "title": "KK garu 3bhk NRT Andhra Pradesh 2600sft",
-    "images": [
-     "m135",
-     "m136",
-     "m137",
-     "m138",
-     "m139",
-     "m140",
-     "m141",
-     "m142",
-     "m143",
-     "m144",
-     "m145",
-     "m146",
-     "m147",
-     "m148",
-     "m149",
-     "m150",
-     "m151",
-     "m152",
-     "m153",
-     "m154",
-     "m155",
-     "m156",
-     "m157",
-     "m158",
-     "m159",
-     "m160",
-     "m161",
-     "m162",
-     "m163",
-     "m164",
-     "m165",
-     "m166",
-     "m167",
-     "m168"
-    ]
-   },
-   {
-    "title": "Satyanarayana garu NRT Villa 5800sft",
-    "images": [
-     "m169",
-     "m170",
-     "m171",
-     "m172",
-     "m173",
-     "m174",
-     "m175",
-     "m176",
-     "m177",
-     "m178",
-     "m179",
-     "m180",
-     "m181",
-     "m182",
-     "m183",
-     "m184",
-     "m185",
-     "m186",
-     "m187",
-     "m188",
-     "m189",
-     "m190",
-     "m191",
-     "m192",
-     "m193",
-     "m194",
-     "m195",
-     "m196",
-     "m197",
-     "m198",
-     "m199",
-     "m200",
-     "m201",
-     "m202",
-     "m203"
-    ]
-   },
-   {
-    "title": "Simha Garu Guntur",
-    "images": [
-     "m204",
-     "m205",
-     "m206",
-     "m207",
-     "m208",
-     "m209",
-     "m210",
-     "m211",
-     "m212",
-     "m213",
-     "m214",
-     "m215",
-     "m216",
-     "m217",
-     "m218",
-     "m219",
-     "m220",
-     "m221",
-     "m222",
-     "m223",
-     "m224",
-     "m225",
-     "m226",
-     "m227",
-     "m228",
-     "m229",
-     "m230",
-     "m231",
-     "m232",
-     "m233",
-     "m234",
-     "m235"
-    ]
-   },
-   {
-    "title": "Bharathi Garu Hyderabad 3bhk",
-    "images": [
-     "m239",
-     "m240",
-     "m241",
-     "m242",
-     "m243",
-     "m244",
-     "m245",
-     "m246",
-     "m247",
-     "m248",
-     "m249",
-     "m250",
-     "m251",
-     "m252",
-     "m253",
-     "m254",
-     "m255",
-     "m256",
-     "m257",
-     "m258",
-     "m259",
-     "m260",
-     "m261",
-     "m262",
-     "m263",
-     "m264",
-     "m265",
-     "m266",
-     "m267",
-     "m268",
-     "m269",
-     "m270",
-     "m271",
-     "m272",
-     "m273",
-     "m274",
-     "m275",
-     "m276",
-     "m277"
-    ]
-   },
-   {
-    "title": "Bhaskar Reddy Garu Villa Hyderabad",
-    "images": [
-     "m278",
-     "m279",
-     "m280",
-     "m281",
-     "m282",
-     "m283",
-     "m284",
-     "m285",
-     "m286",
-     "m287",
-     "m288",
-     "m289",
-     "m290",
-     "m291",
-     "m292",
-     "m293",
-     "m294",
-     "m295",
-     "m296",
-     "m297",
-     "m298",
-     "m299",
-     "m300",
-     "m301",
-     "m302",
-     "m303",
-     "m304",
-     "m305",
-     "m306",
-     "m307",
-     "m308",
-     "m309",
-     "m310",
-     "m311",
-     "m312",
-     "m313",
-     "m314",
-     "m315",
-     "m316",
-     "m317",
-     "m318",
-     "m319",
-     "m320",
-     "m321",
-     "m322",
-     "m323",
-     "m324",
-     "m325",
-     "m326",
-     "m327",
-     "m328",
-     "m329",
-     "m330",
-     "m331",
-     "m332"
-    ]
-   },
-   {
-    "title": "Guravaiah Garu 3bhk NRT Andhra Pradesh",
-    "images": [
-     "m333",
-     "m334",
-     "m335",
-     "m336",
-     "m337",
-     "m338",
-     "m339",
-     "m340",
-     "m341",
-     "m342",
-     "m343",
-     "m344",
-     "m345",
-     "m346",
-     "m347",
-     "m348",
-     "m349",
-     "m350",
-     "m351",
-     "m352",
-     "m353",
-     "m354",
-     "m355",
-     "m356",
-     "m357",
-     "m358",
-     "m359",
-     "m360",
-     "m361",
-     "m362",
-     "m363",
-     "m364",
-     "m365",
-     "m366",
-     "m367",
-     "m368",
-     "m369",
-     "m370",
-     "m371",
-     "m372",
-     "m373"
-    ]
-   },
-   {
-    "title": "Harish garu villa remanguda",
-    "images": [
-     "m374",
-     "m375",
-     "m376",
-     "m377",
-     "m378",
-     "m379",
-     "m380",
-     "m381",
-     "m382",
-     "m383",
-     "m384",
-     "m385",
-     "m386",
-     "m387",
-     "m388",
-     "m389",
-     "m390",
-     "m391",
-     "m392",
-     "m393",
-     "m394",
-     "m395",
-     "m396",
-     "m397",
-     "m398",
-     "m399",
-     "m400",
-     "m401",
-     "m402",
-     "m403",
-     "m404",
-     "m405",
-     "m406",
-     "m407",
-     "m408",
-     "m409",
-     "m410",
-     "m411",
-     "m412",
-     "m413",
-     "m414",
-     "m415",
-     "m416",
-     "m417",
-     "m418",
-     "m419"
-    ]
-   },
-   {
-    "title": "Kishore Garu 4bhk Hyderabad Saidabad",
-    "images": [
-     "m420",
-     "m421",
-     "m422",
-     "m423",
-     "m424",
-     "m425",
-     "m426",
-     "m427",
-     "m428",
-     "m429",
-     "m430",
-     "m431",
-     "m432",
-     "m433",
-     "m434",
-     "m435",
-     "m436",
-     "m437",
-     "m438",
-     "m439",
-     "m440",
-     "m441",
-     "m442",
-     "m443",
-     "m444",
-     "m445",
-     "m446",
-     "m447",
-     "m448",
-     "m449",
-     "m450",
-     "m451",
-     "m452",
-     "m453",
-     "m454",
-     "m455",
-     "m456",
-     "m457",
-     "m458",
-     "m459",
-     "m460",
-     "m461",
-     "m462",
-     "m463",
-     "m464",
-     "m465",
-     "m466",
-     "m467",
-     "m468",
-     "m469",
-     "m470",
-     "m471",
-     "m472",
-     "m473",
-     "m474",
-     "m475",
-     "m476",
-     "m477",
-     "m478"
-    ]
-   },
-   {
-    "title": "Mani Garu 3bhk Ashoka Hyderabad",
-    "images": [
-     "m479",
-     "m480",
-     "m481",
-     "m482",
-     "m483",
-     "m484",
-     "m485",
-     "m486",
-     "m487",
-     "m488",
-     "m489",
-     "m490",
-     "m491",
-     "m492",
-     "m493",
-     "m494",
-     "m495",
-     "m496",
-     "m497",
-     "m498",
-     "m499",
-     "m500",
-     "m501",
-     "m502"
-    ]
-   },
-   {
-    "title": "Prasad Garu 3bhk NRT Andhra Pradesh",
-    "images": [
-     "m503",
-     "m504",
-     "m505",
-     "m506",
-     "m507",
-     "m508",
-     "m509",
-     "m510",
-     "m511",
-     "m512",
-     "m513",
-     "m514",
-     "m515",
-     "m516",
-     "m517",
-     "m518",
-     "m519",
-     "m520",
-     "m521",
-     "m522",
-     "m523",
-     "m524",
-     "m525",
-     "m526",
-     "m527",
-     "m528",
-     "m529",
-     "m530",
-     "m531",
-     "m532",
-     "m533",
-     "m534",
-     "m535",
-     "m536",
-     "m537",
-     "m538",
-     "m539",
-     "m540",
-     "m541",
-     "m542",
-     "m543",
-     "m544",
-     "m545",
-     "m546",
-     "m547",
-     "m548",
-     "m549",
-     "m550",
-     "m551",
-     "m552",
-     "m553",
-     "m554",
-     "m555",
-     "m556",
-     "m557",
-     "m558",
-     "m559"
+     "m040"
     ]
    }
   ]
  },
  "contact": {
   "heading": "Contact Us",
-  "intro": "THE NEST apartment, AR infra & developers B2 Block , Flat no : 105 Survey no : 196/AA,195/E & 197/3 Sri Laxmi Nagar colony, Rajendra Nagar mandal , Manikonda, Near Manikonda marri chetu, R.R Dist - 500089 Hyderabad Telangana"
+  "intro": "Sri Laxmi Nagar colony, Rajendra Nagar mandal , Manikonda"
  },
  "labels": {
   "about": "About Us",
-  "gallery": "Gallery",
+  "services": "Services",
   "process": "How We Work",
+  "gallery": "Portfolio",
   "contact": "Contact Us"
  },
  "footer": {
@@ -774,6 +177,13 @@
    "w": 1920,
    "h": 895,
    "alt": "Interior by PERFECT SPACES, photo 1"
+  },
+  {
+   "id": "m003",
+   "src": "/media/m003.webp",
+   "w": 1920,
+   "h": 895,
+   "alt": "Interior by PERFECT SPACES, photo 2"
   },
   {
    "id": "m007",
@@ -836,70 +246,70 @@
    "src": "/media/m015.webp",
    "w": 1110,
    "h": 714,
-   "alt": "Our Projects by PERFECT SPACES, photo 9"
+   "alt": "Harish garu Villa remanguda Telangana - 5400 sft by PERFECT SPACES, photo 1"
   },
   {
    "id": "m016",
    "src": "/media/m016.webp",
    "w": 1110,
    "h": 714,
-   "alt": "Our Projects by PERFECT SPACES, photo 10"
+   "alt": "Kishore garu 4bhk Hyderabad saidabad- 6300 sft by PERFECT SPACES, photo 1"
   },
   {
    "id": "m017",
    "src": "/media/m017.webp",
    "w": 1110,
    "h": 714,
-   "alt": "Our Projects by PERFECT SPACES, photo 11"
+   "alt": "Ashoka builders manikonda Hyderabad - 2600 sft by PERFECT SPACES, photo 1"
   },
   {
    "id": "m018",
    "src": "/media/m018.webp",
    "w": 1110,
    "h": 714,
-   "alt": "Our Projects by PERFECT SPACES, photo 12"
+   "alt": "Prasad garu 3bhk NRT Andhra Pradesh - 2600 sft by PERFECT SPACES, photo 1"
   },
   {
    "id": "m019",
    "src": "/media/m019.webp",
    "w": 1110,
    "h": 714,
-   "alt": "Our Projects by PERFECT SPACES, photo 13"
+   "alt": "Raj garu Villa Vijayawada Andhra Pradesh - 6400 sft by PERFECT SPACES, photo 1"
   },
   {
    "id": "m020",
    "src": "/media/m020.webp",
    "w": 1110,
    "h": 714,
-   "alt": "Our Projects by PERFECT SPACES, photo 14"
+   "alt": "Green planet guntur Andhra Pradesh - 2800 sft by PERFECT SPACES, photo 1"
   },
   {
    "id": "m021",
    "src": "/media/m021.webp",
    "w": 1110,
    "h": 714,
-   "alt": "Our Projects by PERFECT SPACES, photo 15"
+   "alt": "Seshagiri rao garu 3bhk NRT Andhra Pradesh - 2600 sft by PERFECT SPACES, photo 1"
   },
   {
    "id": "m022",
    "src": "/media/m022.webp",
    "w": 1110,
    "h": 714,
-   "alt": "Our Projects by PERFECT SPACES, photo 16"
+   "alt": "TVR garu Villa Guntur Andhra Pradesh - 5800 sft by PERFECT SPACES, photo 1"
   },
   {
    "id": "m023",
    "src": "/media/m023.webp",
    "w": 1110,
    "h": 714,
-   "alt": "Our Projects by PERFECT SPACES, photo 17"
+   "alt": "SVRS brundavanam 3bhk Hyderabad - 1800 sft by PERFECT SPACES, photo 1"
   },
   {
    "id": "m024",
    "src": "/media/m024.webp",
    "w": 1110,
    "h": 714,
-   "alt": "Our Projects by PERFECT SPACES, photo 18"
+   "alt": "Sree Aditya manikonda Hyderabad - 2600 sft by PERFECT SPACES, photo 1"
   },
   {
    "id": "m025",
@@ -941,14 +351,14 @@
    "src": "/media/m030.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Our Gallery by PERFECT SPACES, photo 52"
+   "alt": "Our Projects by PERFECT SPACES, photo 26"
   },
   {
    "id": "m031",
    "src": "/media/m031.webp",
    "w": 637,
    "h": 714,
-   "alt": "Interior by PERFECT SPACES, photo 26"
+   "alt": "Interior by PERFECT SPACES, photo 27"
   },
   {
    "id": "m032",
@@ -1018,448 +428,448 @@
    "src": "/media/m041.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Our Gallery by PERFECT SPACES, photo 7"
+   "alt": "Gallery by PERFECT SPACES, photo 1"
   },
   {
    "id": "m042",
    "src": "/media/m042.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Our Gallery by PERFECT SPACES, photo 8"
+   "alt": "Gallery by PERFECT SPACES, photo 2"
   },
   {
    "id": "m043",
    "src": "/media/m043.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Our Gallery by PERFECT SPACES, photo 9"
+   "alt": "Gallery by PERFECT SPACES, photo 3"
   },
   {
    "id": "m044",
    "src": "/media/m044.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Our Gallery by PERFECT SPACES, photo 10"
+   "alt": "Gallery by PERFECT SPACES, photo 4"
   },
   {
    "id": "m045",
    "src": "/media/m045.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Our Gallery by PERFECT SPACES, photo 11"
+   "alt": "Gallery by PERFECT SPACES, photo 5"
   },
   {
    "id": "m046",
    "src": "/media/m046.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Our Gallery by PERFECT SPACES, photo 12"
+   "alt": "Gallery by PERFECT SPACES, photo 6"
   },
   {
    "id": "m047",
    "src": "/media/m047.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Our Gallery by PERFECT SPACES, photo 13"
+   "alt": "Gallery by PERFECT SPACES, photo 7"
   },
   {
    "id": "m048",
    "src": "/media/m048.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Our Gallery by PERFECT SPACES, photo 14"
+   "alt": "Gallery by PERFECT SPACES, photo 8"
   },
   {
    "id": "m049",
    "src": "/media/m049.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Our Gallery by PERFECT SPACES, photo 15"
+   "alt": "Gallery by PERFECT SPACES, photo 9"
   },
   {
    "id": "m050",
    "src": "/media/m050.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Our Gallery by PERFECT SPACES, photo 16"
+   "alt": "Gallery by PERFECT SPACES, photo 10"
   },
   {
    "id": "m051",
    "src": "/media/m051.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Our Gallery by PERFECT SPACES, photo 17"
+   "alt": "Gallery by PERFECT SPACES, photo 11"
   },
   {
    "id": "m052",
    "src": "/media/m052.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Our Gallery by PERFECT SPACES, photo 18"
+   "alt": "Gallery by PERFECT SPACES, photo 12"
   },
   {
    "id": "m053",
    "src": "/media/m053.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Our Gallery by PERFECT SPACES, photo 19"
+   "alt": "Gallery by PERFECT SPACES, photo 13"
   },
   {
    "id": "m054",
    "src": "/media/m054.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Our Gallery by PERFECT SPACES, photo 20"
+   "alt": "Gallery by PERFECT SPACES, photo 14"
   },
   {
    "id": "m055",
    "src": "/media/m055.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Our Gallery by PERFECT SPACES, photo 21"
+   "alt": "Gallery by PERFECT SPACES, photo 15"
   },
   {
    "id": "m056",
    "src": "/media/m056.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Our Gallery by PERFECT SPACES, photo 22"
+   "alt": "Gallery by PERFECT SPACES, photo 16"
   },
   {
    "id": "m057",
    "src": "/media/m057.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Our Gallery by PERFECT SPACES, photo 23"
+   "alt": "Gallery by PERFECT SPACES, photo 17"
   },
   {
    "id": "m058",
    "src": "/media/m058.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Our Gallery by PERFECT SPACES, photo 24"
+   "alt": "Gallery by PERFECT SPACES, photo 18"
   },
   {
    "id": "m059",
    "src": "/media/m059.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Our Gallery by PERFECT SPACES, photo 25"
+   "alt": "Gallery by PERFECT SPACES, photo 19"
   },
   {
    "id": "m060",
    "src": "/media/m060.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Our Gallery by PERFECT SPACES, photo 26"
+   "alt": "Gallery by PERFECT SPACES, photo 20"
   },
   {
    "id": "m061",
    "src": "/media/m061.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Our Gallery by PERFECT SPACES, photo 27"
+   "alt": "Gallery by PERFECT SPACES, photo 21"
   },
   {
    "id": "m062",
    "src": "/media/m062.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Our Gallery by PERFECT SPACES, photo 28"
+   "alt": "Gallery by PERFECT SPACES, photo 22"
   },
   {
    "id": "m063",
    "src": "/media/m063.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Our Gallery by PERFECT SPACES, photo 29"
+   "alt": "Gallery by PERFECT SPACES, photo 23"
   },
   {
    "id": "m064",
    "src": "/media/m064.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Our Gallery by PERFECT SPACES, photo 30"
+   "alt": "Gallery by PERFECT SPACES, photo 24"
   },
   {
    "id": "m065",
    "src": "/media/m065.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Our Gallery by PERFECT SPACES, photo 31"
+   "alt": "Gallery by PERFECT SPACES, photo 25"
   },
   {
    "id": "m066",
    "src": "/media/m066.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Our Gallery by PERFECT SPACES, photo 32"
+   "alt": "Gallery by PERFECT SPACES, photo 26"
   },
   {
    "id": "m067",
    "src": "/media/m067.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Our Gallery by PERFECT SPACES, photo 33"
+   "alt": "Gallery by PERFECT SPACES, photo 27"
   },
   {
    "id": "m068",
    "src": "/media/m068.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Our Gallery by PERFECT SPACES, photo 34"
+   "alt": "Gallery by PERFECT SPACES, photo 28"
   },
   {
    "id": "m069",
    "src": "/media/m069.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Our Gallery by PERFECT SPACES, photo 35"
+   "alt": "Gallery by PERFECT SPACES, photo 29"
   },
   {
    "id": "m070",
    "src": "/media/m070.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Our Gallery by PERFECT SPACES, photo 36"
+   "alt": "Gallery by PERFECT SPACES, photo 30"
   },
   {
    "id": "m071",
    "src": "/media/m071.webp",
    "w": 624,
    "h": 519,
-   "alt": "Our Gallery by PERFECT SPACES, photo 37"
+   "alt": "Gallery by PERFECT SPACES, photo 31"
   },
   {
    "id": "m072",
    "src": "/media/m072.webp",
    "w": 624,
    "h": 527,
-   "alt": "Our Gallery by PERFECT SPACES, photo 38"
+   "alt": "Gallery by PERFECT SPACES, photo 32"
   },
   {
    "id": "m073",
    "src": "/media/m073.webp",
    "w": 624,
    "h": 527,
-   "alt": "Our Gallery by PERFECT SPACES, photo 39"
+   "alt": "Gallery by PERFECT SPACES, photo 33"
   },
   {
    "id": "m074",
    "src": "/media/m074.webp",
    "w": 624,
    "h": 635,
-   "alt": "Our Gallery by PERFECT SPACES, photo 40"
+   "alt": "Gallery by PERFECT SPACES, photo 34"
   },
   {
    "id": "m075",
    "src": "/media/m075.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Our Gallery by PERFECT SPACES, photo 41"
+   "alt": "Gallery by PERFECT SPACES, photo 35"
   },
   {
    "id": "m076",
    "src": "/media/m076.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Our Gallery by PERFECT SPACES, photo 42"
+   "alt": "Gallery by PERFECT SPACES, photo 36"
   },
   {
    "id": "m077",
    "src": "/media/m077.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Our Gallery by PERFECT SPACES, photo 43"
+   "alt": "Gallery by PERFECT SPACES, photo 37"
   },
   {
    "id": "m078",
    "src": "/media/m078.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Our Gallery by PERFECT SPACES, photo 44"
+   "alt": "Gallery by PERFECT SPACES, photo 38"
   },
   {
    "id": "m079",
    "src": "/media/m079.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Our Gallery by PERFECT SPACES, photo 45"
+   "alt": "Gallery by PERFECT SPACES, photo 39"
   },
   {
    "id": "m080",
    "src": "/media/m080.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Our Gallery by PERFECT SPACES, photo 46"
+   "alt": "Gallery by PERFECT SPACES, photo 40"
   },
   {
    "id": "m081",
    "src": "/media/m081.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Our Gallery by PERFECT SPACES, photo 47"
+   "alt": "Gallery by PERFECT SPACES, photo 41"
   },
   {
    "id": "m082",
    "src": "/media/m082.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Our Gallery by PERFECT SPACES, photo 48"
+   "alt": "Gallery by PERFECT SPACES, photo 42"
   },
   {
    "id": "m083",
    "src": "/media/m083.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Our Gallery by PERFECT SPACES, photo 49"
+   "alt": "Gallery by PERFECT SPACES, photo 43"
   },
   {
    "id": "m084",
    "src": "/media/m084.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Our Gallery by PERFECT SPACES, photo 50"
+   "alt": "Gallery by PERFECT SPACES, photo 44"
   },
   {
    "id": "m085",
    "src": "/media/m085.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Our Gallery by PERFECT SPACES, photo 51"
+   "alt": "Gallery by PERFECT SPACES, photo 45"
   },
   {
    "id": "m086",
    "src": "/media/m086.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Our Gallery by PERFECT SPACES, photo 53"
+   "alt": "Gallery by PERFECT SPACES, photo 46"
   },
   {
    "id": "m087",
    "src": "/media/m087.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Our Gallery by PERFECT SPACES, photo 54"
+   "alt": "Gallery by PERFECT SPACES, photo 47"
   },
   {
    "id": "m088",
    "src": "/media/m088.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Our Gallery by PERFECT SPACES, photo 55"
+   "alt": "Gallery by PERFECT SPACES, photo 48"
   },
   {
    "id": "m089",
    "src": "/media/m089.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Our Gallery by PERFECT SPACES, photo 56"
+   "alt": "Gallery by PERFECT SPACES, photo 49"
   },
   {
    "id": "m090",
    "src": "/media/m090.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Our Gallery by PERFECT SPACES, photo 57"
+   "alt": "Gallery by PERFECT SPACES, photo 50"
   },
   {
    "id": "m091",
    "src": "/media/m091.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Our Gallery by PERFECT SPACES, photo 58"
+   "alt": "Gallery by PERFECT SPACES, photo 51"
   },
   {
    "id": "m092",
    "src": "/media/m092.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Our Gallery by PERFECT SPACES, photo 59"
+   "alt": "Gallery by PERFECT SPACES, photo 52"
   },
   {
    "id": "m093",
    "src": "/media/m093.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Our Gallery by PERFECT SPACES, photo 60"
+   "alt": "Gallery by PERFECT SPACES, photo 53"
   },
   {
    "id": "m094",
    "src": "/media/m094.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Our Gallery by PERFECT SPACES, photo 61"
+   "alt": "Gallery by PERFECT SPACES, photo 54"
   },
   {
    "id": "m095",
    "src": "/media/m095.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Our Gallery by PERFECT SPACES, photo 62"
+   "alt": "Gallery by PERFECT SPACES, photo 55"
   },
   {
    "id": "m096",
    "src": "/media/m096.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Our Gallery by PERFECT SPACES, photo 63"
+   "alt": "Gallery by PERFECT SPACES, photo 56"
   },
   {
    "id": "m097",
    "src": "/media/m097.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Our Gallery by PERFECT SPACES, photo 64"
+   "alt": "Gallery by PERFECT SPACES, photo 57"
   },
   {
    "id": "m098",
    "src": "/media/m098.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Our Gallery by PERFECT SPACES, photo 65"
+   "alt": "Gallery by PERFECT SPACES, photo 58"
   },
   {
    "id": "m099",
    "src": "/media/m099.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Our Gallery by PERFECT SPACES, photo 66"
+   "alt": "Gallery by PERFECT SPACES, photo 59"
   },
   {
    "id": "m100",
    "src": "/media/m100.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Our Gallery by PERFECT SPACES, photo 67"
+   "alt": "Gallery by PERFECT SPACES, photo 60"
   },
   {
    "id": "m101",
    "src": "/media/m101.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Our Gallery by PERFECT SPACES, photo 68"
+   "alt": "Gallery by PERFECT SPACES, photo 61"
   },
   {
    "id": "m102",
    "src": "/media/m102.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Our Gallery by PERFECT SPACES, photo 69"
+   "alt": "Gallery by PERFECT SPACES, photo 62"
   },
   {
    "id": "m103",
    "src": "/media/m103.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Our Gallery by PERFECT SPACES, photo 70"
+   "alt": "Gallery by PERFECT SPACES, photo 63"
   },
   {
    "id": "m104",
    "src": "/media/m104.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Our Gallery by PERFECT SPACES, photo 71"
+   "alt": "Gallery by PERFECT SPACES, photo 64"
   },
   {
    "id": "m105",
@@ -4665,50 +4075,49 @@
    "path": "/project",
    "from": "/project",
    "label": "Projects",
-   "kind": "gallery",
-   "ref": "1"
+   "kind": "page",
+   "ref": "project"
   },
   {
    "path": "/gallery",
    "from": "/gallery",
    "label": "Gallery",
    "kind": "gallery",
-   "ref": "0"
+   "more": "gallery-more"
   },
   {
    "path": "/contact",
    "from": "/contact",
    "label": "Contact Us",
-   "kind": "contact",
-   "more": "contact-more"
+   "kind": "contact"
   },
   {
    "path": "/navyabuilderslbnager",
    "from": "/navyabuilderslbnager",
-   "label": "Ramarao garu 3bhk flat Navya builders LB",
-   "kind": "gallery",
-   "ref": "2"
+   "label": "Ramarao Garu 3Bhk Flat Navya Builders Lb",
+   "kind": "page",
+   "ref": "navyabuilderslbnager"
   },
   {
    "path": "/kkgaru3bhknrt",
    "from": "/kkgaru3bhknrt",
-   "label": "KK garu 3bhk NRT Andhra Pradesh 2600sft",
-   "kind": "gallery",
-   "ref": "3"
+   "label": "Kk Garu 3Bhk Nrt",
+   "kind": "page",
+   "ref": "kkgaru3bhknrt"
   },
   {
    "path": "/satyanarayanagarunrt",
    "from": "/satyanarayanagarunrt",
-   "label": "Satyanarayana garu NRT Villa 5800sft",
-   "kind": "gallery",
-   "ref": "4"
+   "label": "Satyanarayana Garu Nrt",
+   "kind": "page",
+   "ref": "satyanarayanagarunrt"
   },
   {
    "path": "/simhagaruguntur",
    "from": "/simhagaruguntur",
    "label": "Simha Garu Guntur",
-   "kind": "gallery",
-   "ref": "5"
+   "kind": "page",
+   "ref": "simhagaruguntur"
   },
   {
    "path": "/anilgaru3bhkgunturs",
@@ -4720,52 +4129,51 @@
   {
    "path": "/bharathi-garuhyderabad3bhk",
    "from": "/bharathi-garuhyderabad3bhk",
-   "label": "Bharathi Garu Hyderabad 3bhk",
-   "kind": "gallery",
-   "ref": "6"
+   "label": "Bharathi Garu",
+   "kind": "page",
+   "ref": "bharathi-garuhyderabad3bhk"
   },
   {
    "path": "/bhaskarreddygaruvillhyderabad",
    "from": "/bhaskarreddygaruvillhyderabad",
-   "label": "Bhaskar Reddy Garu Villa Hyderabad",
-   "kind": "gallery",
-   "ref": "7"
+   "label": "Bhaskar Reddy Garu",
+   "kind": "page",
+   "ref": "bhaskarreddygaruvillhyderabad"
   },
   {
    "path": "/guravaiah-garu3bhknrtandhrapradesh",
    "from": "/guravaiah-garu3bhknrtandhrapradesh",
-   "label": "Guravaiah Garu 3bhk NRT Andhra Pradesh",
-   "kind": "gallery",
-   "ref": "8"
+   "label": "Guravaiah Garu",
+   "kind": "page",
+   "ref": "guravaiah-garu3bhknrtandhrapradesh"
   },
   {
    "path": "/harishgaruvillaremanguda",
    "from": "/harishgaruvillaremanguda",
-   "label": "Harish garu villa remanguda",
-   "kind": "gallery",
-   "ref": "9"
+   "label": "Harish Garu",
+   "kind": "page",
+   "ref": "harishgaruvillaremanguda"
   },
   {
    "path": "/kishore-garu4bhkhyderabadsaidabad",
    "from": "/kishore-garu4bhkhyderabadsaidabad",
-   "label": "Kishore Garu 4bhk Hyderabad Saidabad",
-   "kind": "gallery",
-   "ref": "10",
-   "more": "kishore-garu4bhkhyderabadsaidabad-more"
+   "label": "Kishore Garu",
+   "kind": "page",
+   "ref": "kishore-garu4bhkhyderabadsaidabad"
   },
   {
    "path": "/mani-garu3bhkashokahyderabad",
    "from": "/mani-garu3bhkashokahyderabad",
-   "label": "Mani Garu 3bhk Ashoka Hyderabad",
-   "kind": "gallery",
-   "ref": "11"
+   "label": "Mani Garu",
+   "kind": "page",
+   "ref": "mani-garu3bhkashokahyderabad"
   },
   {
    "path": "/prasad-garu3bhknrtandhrapradesh",
    "from": "/prasad-garu3bhknrtandhrapradesh",
-   "label": "Prasad Garu 3bhk NRT Andhra Pradesh",
-   "kind": "gallery",
-   "ref": "12"
+   "label": "Prasad Garu",
+   "kind": "page",
+   "ref": "prasad-garu3bhknrtandhrapradesh"
   },
   {
    "path": "/raj-garu-villavijayawadaandhrapradesh",
@@ -4904,8 +4312,52 @@
    "path": null,
    "children": [
     {
+     "label": "Ramarao Garu 3Bhk Flat Navya Builders Lb",
+     "path": "/navyabuilderslbnager"
+    },
+    {
+     "label": "Kk Garu 3Bhk Nrt",
+     "path": "/kkgaru3bhknrt"
+    },
+    {
+     "label": "Satyanarayana Garu Nrt",
+     "path": "/satyanarayanagarunrt"
+    },
+    {
+     "label": "Simha Garu Guntur",
+     "path": "/simhagaruguntur"
+    },
+    {
      "label": "Anil Garu",
      "path": "/anilgaru3bhkgunturs"
+    },
+    {
+     "label": "Bharathi Garu",
+     "path": "/bharathi-garuhyderabad3bhk"
+    },
+    {
+     "label": "Bhaskar Reddy Garu",
+     "path": "/bhaskarreddygaruvillhyderabad"
+    },
+    {
+     "label": "Guravaiah Garu",
+     "path": "/guravaiah-garu3bhknrtandhrapradesh"
+    },
+    {
+     "label": "Harish Garu",
+     "path": "/harishgaruvillaremanguda"
+    },
+    {
+     "label": "Kishore Garu",
+     "path": "/kishore-garu4bhkhyderabadsaidabad"
+    },
+    {
+     "label": "Mani Garu",
+     "path": "/mani-garu3bhkashokahyderabad"
+    },
+    {
+     "label": "Prasad Garu",
+     "path": "/prasad-garu3bhknrtandhrapradesh"
     },
     {
      "label": "Raj Garu",
@@ -4985,17 +4437,407 @@
       "Customer Satisfaction"
      ],
      "images": []
+    },
+    {
+     "heading": "Kishore garu 4bhk Hyderabad saidabad- 6300 sft",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m016"
+     ]
+    },
+    {
+     "heading": "Ashoka builders manikonda Hyderabad - 2600 sft",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m017"
+     ]
+    },
+    {
+     "heading": "Prasad garu 3bhk NRT Andhra Pradesh - 2600 sft",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m018"
+     ]
+    },
+    {
+     "heading": "Raj garu Villa Vijayawada Andhra Pradesh - 6400 sft",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m019"
+     ]
+    },
+    {
+     "heading": "Green planet guntur Andhra Pradesh - 2800 sft",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m020"
+     ]
+    },
+    {
+     "heading": "Seshagiri rao garu 3bhk NRT Andhra Pradesh - 2600 sft",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m021"
+     ]
+    },
+    {
+     "heading": "TVR garu Villa Guntur Andhra Pradesh - 5800 sft",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m022"
+     ]
+    },
+    {
+     "heading": "SVRS brundavanam 3bhk Hyderabad - 1800 sft",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m023"
+     ]
+    },
+    {
+     "heading": "Sree Aditya manikonda Hyderabad - 2600 sft",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m024"
+     ]
+    },
+    {
+     "heading": "Harish garu Villa remanguda Telangana - 5400 sft",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m015"
+     ]
     }
    ],
    "faq": []
   },
   {
-   "id": "contact-more",
-   "title": "Contact Us",
+   "id": "project",
+   "title": "Projects",
    "intro": [
-    "Sri Laxmi Nagar colony, Rajendra Nagar mandal , Manikonda"
+    "Home Projects"
    ],
-   "sections": [],
+   "sections": [
+    {
+     "heading": "Our Projects",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m007",
+      "m008",
+      "m009",
+      "m010",
+      "m011",
+      "m012",
+      "m013",
+      "m014",
+      "m015",
+      "m016",
+      "m017",
+      "m018",
+      "m019",
+      "m020",
+      "m021",
+      "m022",
+      "m023",
+      "m024",
+      "m025",
+      "m026",
+      "m027",
+      "m033",
+      "m034",
+      "m028",
+      "m029",
+      "m030"
+     ]
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "gallery-more",
+   "title": "Gallery",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m041",
+      "m042",
+      "m043",
+      "m044",
+      "m045",
+      "m046",
+      "m047",
+      "m048",
+      "m049",
+      "m050",
+      "m051",
+      "m052",
+      "m053",
+      "m054",
+      "m055",
+      "m056",
+      "m057",
+      "m058",
+      "m059",
+      "m060",
+      "m061",
+      "m062",
+      "m063",
+      "m064",
+      "m065",
+      "m066",
+      "m067",
+      "m068",
+      "m069",
+      "m070",
+      "m071",
+      "m072",
+      "m073",
+      "m074",
+      "m075",
+      "m076",
+      "m077",
+      "m078",
+      "m079",
+      "m080",
+      "m081",
+      "m082",
+      "m083",
+      "m084",
+      "m085",
+      "m086",
+      "m087",
+      "m088",
+      "m089",
+      "m090",
+      "m091",
+      "m092",
+      "m093",
+      "m094",
+      "m095",
+      "m096",
+      "m097",
+      "m098",
+      "m099",
+      "m100",
+      "m101",
+      "m102",
+      "m103",
+      "m104"
+     ]
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "navyabuilderslbnager",
+   "title": "Ramarao Garu 3Bhk Flat Navya Builders Lb",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Our Projects",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Ramarao garu 3bhk flat Navya builders LB Nagar",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m105",
+      "m106",
+      "m107",
+      "m108",
+      "m109",
+      "m110",
+      "m111",
+      "m112",
+      "m113",
+      "m114",
+      "m115",
+      "m116",
+      "m117",
+      "m118",
+      "m119",
+      "m120",
+      "m121",
+      "m122",
+      "m123",
+      "m124",
+      "m125",
+      "m126",
+      "m127",
+      "m128",
+      "m129",
+      "m130",
+      "m131",
+      "m132",
+      "m133",
+      "m134"
+     ]
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "kkgaru3bhknrt",
+   "title": "Kk Garu 3Bhk Nrt",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "KK garu 3bhk NRT Andhra Pradesh 2600sft",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m135",
+      "m136",
+      "m137",
+      "m138",
+      "m139",
+      "m140",
+      "m141",
+      "m142",
+      "m143",
+      "m144",
+      "m145",
+      "m146",
+      "m147",
+      "m148",
+      "m149",
+      "m150",
+      "m151",
+      "m152",
+      "m153",
+      "m154",
+      "m155",
+      "m156",
+      "m157",
+      "m158",
+      "m159",
+      "m160",
+      "m161",
+      "m162",
+      "m163",
+      "m164",
+      "m165",
+      "m166",
+      "m167",
+      "m168"
+     ]
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "satyanarayanagarunrt",
+   "title": "Satyanarayana Garu Nrt",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Satyanarayana garu NRT Villa 5800sft",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m169",
+      "m170",
+      "m171",
+      "m172",
+      "m173",
+      "m174",
+      "m175",
+      "m176",
+      "m177",
+      "m178",
+      "m179",
+      "m180",
+      "m181",
+      "m182",
+      "m183",
+      "m184",
+      "m185",
+      "m186",
+      "m187",
+      "m188",
+      "m189",
+      "m190",
+      "m191",
+      "m192",
+      "m193",
+      "m194",
+      "m195",
+      "m196",
+      "m197",
+      "m198",
+      "m199",
+      "m200",
+      "m201",
+      "m202",
+      "m203"
+     ]
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "simhagaruguntur",
+   "title": "Simha Garu Guntur",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m204",
+      "m205",
+      "m206",
+      "m207",
+      "m208",
+      "m209",
+      "m210",
+      "m211",
+      "m212",
+      "m213",
+      "m214",
+      "m215",
+      "m216",
+      "m217",
+      "m218",
+      "m219",
+      "m220",
+      "m221",
+      "m222",
+      "m223",
+      "m224",
+      "m225",
+      "m226",
+      "m227",
+      "m228",
+      "m229",
+      "m230",
+      "m231",
+      "m232",
+      "m233",
+      "m234",
+      "m235"
+     ]
+    }
+   ],
    "faq": []
   },
   {
@@ -5014,16 +4856,434 @@
      ]
     }
    ],
-   "faq": [],
-   "image": "m001"
+   "faq": []
   },
   {
-   "id": "kishore-garu4bhkhyderabadsaidabad-more",
-   "title": "Kishore Garu 4bhk Hyderabad Saidabad",
-   "intro": [
-    "© Perfect Spaces . All Rights Reserved. Designed by The Patterns Company"
+   "id": "bharathi-garuhyderabad3bhk",
+   "title": "Bharathi Garu",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Bharathi Garu Hyderabad 3bhk",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m239",
+      "m240",
+      "m241",
+      "m242",
+      "m243",
+      "m244",
+      "m245",
+      "m246",
+      "m247",
+      "m248",
+      "m249",
+      "m250",
+      "m251",
+      "m252",
+      "m253",
+      "m254",
+      "m255",
+      "m256",
+      "m257",
+      "m258",
+      "m259",
+      "m260",
+      "m261",
+      "m262",
+      "m263",
+      "m264",
+      "m265",
+      "m266",
+      "m267",
+      "m268",
+      "m269",
+      "m270",
+      "m271",
+      "m272",
+      "m273",
+      "m274",
+      "m275",
+      "m276",
+      "m277"
+     ]
+    }
    ],
-   "sections": [],
+   "faq": []
+  },
+  {
+   "id": "bhaskarreddygaruvillhyderabad",
+   "title": "Bhaskar Reddy Garu",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Bhaskar Reddy Garu Villa Hyderabad",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m278",
+      "m279",
+      "m280",
+      "m281",
+      "m282",
+      "m283",
+      "m284",
+      "m285",
+      "m286",
+      "m287",
+      "m288",
+      "m289",
+      "m290",
+      "m291",
+      "m292",
+      "m293",
+      "m294",
+      "m295",
+      "m296",
+      "m297",
+      "m298",
+      "m299",
+      "m300",
+      "m301",
+      "m302",
+      "m303",
+      "m304",
+      "m305",
+      "m306",
+      "m307",
+      "m308",
+      "m309",
+      "m310",
+      "m311",
+      "m312",
+      "m313",
+      "m314",
+      "m315",
+      "m316",
+      "m317",
+      "m318",
+      "m319",
+      "m320",
+      "m321",
+      "m322",
+      "m323",
+      "m324",
+      "m325",
+      "m326",
+      "m327",
+      "m328",
+      "m329",
+      "m330",
+      "m331",
+      "m332"
+     ]
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "guravaiah-garu3bhknrtandhrapradesh",
+   "title": "Guravaiah Garu",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Guravaiah Garu 3bhk NRT Andhra Pradesh",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m333",
+      "m334",
+      "m335",
+      "m336",
+      "m337",
+      "m338",
+      "m339",
+      "m340",
+      "m341",
+      "m342",
+      "m343",
+      "m344",
+      "m345",
+      "m346",
+      "m347",
+      "m348",
+      "m349",
+      "m350",
+      "m351",
+      "m352",
+      "m353",
+      "m354",
+      "m355",
+      "m356",
+      "m357",
+      "m358",
+      "m359",
+      "m360",
+      "m361",
+      "m362",
+      "m363",
+      "m364",
+      "m365",
+      "m366",
+      "m367",
+      "m368",
+      "m369",
+      "m370",
+      "m371",
+      "m372",
+      "m373"
+     ]
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "harishgaruvillaremanguda",
+   "title": "Harish Garu",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Harish garu villa remanguda",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m374",
+      "m375",
+      "m376",
+      "m377",
+      "m378",
+      "m379",
+      "m380",
+      "m381",
+      "m382",
+      "m383",
+      "m384",
+      "m385",
+      "m386",
+      "m387",
+      "m388",
+      "m389",
+      "m390",
+      "m391",
+      "m392",
+      "m393",
+      "m394",
+      "m395",
+      "m396",
+      "m397",
+      "m398",
+      "m399",
+      "m400",
+      "m401",
+      "m402",
+      "m403",
+      "m404",
+      "m405",
+      "m406",
+      "m407",
+      "m408",
+      "m409",
+      "m410",
+      "m411",
+      "m412",
+      "m413",
+      "m414",
+      "m415",
+      "m416",
+      "m417",
+      "m418",
+      "m419"
+     ]
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "kishore-garu4bhkhyderabadsaidabad",
+   "title": "Kishore Garu",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Kishore Garu 4bhk Hyderabad Saidabad",
+     "paragraphs": [
+      "© Perfect Spaces . All Rights Reserved. Designed by The Patterns Company"
+     ],
+     "list": [],
+     "images": [
+      "m420",
+      "m421",
+      "m422",
+      "m423",
+      "m424",
+      "m425",
+      "m426",
+      "m427",
+      "m428",
+      "m429",
+      "m430",
+      "m431",
+      "m432",
+      "m433",
+      "m434",
+      "m435",
+      "m436",
+      "m437",
+      "m438",
+      "m439",
+      "m440",
+      "m441",
+      "m442",
+      "m443",
+      "m444",
+      "m445",
+      "m446",
+      "m447",
+      "m448",
+      "m449",
+      "m450",
+      "m451",
+      "m452",
+      "m453",
+      "m454",
+      "m455",
+      "m456",
+      "m457",
+      "m458",
+      "m459",
+      "m460",
+      "m461",
+      "m462",
+      "m463",
+      "m464",
+      "m465",
+      "m466",
+      "m467",
+      "m468",
+      "m469",
+      "m470",
+      "m471",
+      "m472",
+      "m473",
+      "m474",
+      "m475",
+      "m476",
+      "m477",
+      "m478"
+     ]
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "mani-garu3bhkashokahyderabad",
+   "title": "Mani Garu",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Mani Garu 3bhk Ashoka Hyderabad",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m479",
+      "m480",
+      "m481",
+      "m482",
+      "m483",
+      "m484",
+      "m485",
+      "m486",
+      "m487",
+      "m488",
+      "m489",
+      "m490",
+      "m491",
+      "m492",
+      "m493",
+      "m494",
+      "m495",
+      "m496",
+      "m497",
+      "m498",
+      "m499",
+      "m500",
+      "m501",
+      "m502"
+     ]
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "prasad-garu3bhknrtandhrapradesh",
+   "title": "Prasad Garu",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Prasad Garu 3bhk NRT Andhra Pradesh",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m503",
+      "m504",
+      "m505",
+      "m506",
+      "m507",
+      "m508",
+      "m509",
+      "m510",
+      "m511",
+      "m512",
+      "m513",
+      "m514",
+      "m515",
+      "m516",
+      "m517",
+      "m518",
+      "m519",
+      "m520",
+      "m521",
+      "m522",
+      "m523",
+      "m524",
+      "m525",
+      "m526",
+      "m527",
+      "m528",
+      "m529",
+      "m530",
+      "m531",
+      "m532",
+      "m533",
+      "m534",
+      "m535",
+      "m536",
+      "m537",
+      "m538",
+      "m539",
+      "m540",
+      "m541",
+      "m542",
+      "m543",
+      "m544",
+      "m545",
+      "m546",
+      "m547",
+      "m548",
+      "m549",
+      "m550",
+      "m551",
+      "m552",
+      "m553",
+      "m554",
+      "m555",
+      "m556",
+      "m557",
+      "m558",
+      "m559"
+     ]
+    }
+   ],
    "faq": []
   },
   {

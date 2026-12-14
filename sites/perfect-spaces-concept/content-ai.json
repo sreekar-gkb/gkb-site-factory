@@ -22,7 +22,7 @@
  "rounds": [
   {
    "round": 1,
-   "model": "gemini-3.8-flash",
+   "model": "gemini-3.7-flash",
    "problems": [],
    "unused": 7,
    "bigUnused": 1,
@@ -31,15 +31,35 @@
   {
    "round": 2,
    "model": "@cf/openai/gpt-oss-120b",
-   "problems": [],
+   "problems": [
+    "stats value \"/,17\" does not appear in their text: remove it"
+   ],
    "unused": 6,
    "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 3,
+   "model": "@cf/openai/gpt-oss-120b",
+   "problems": [
+    "stats value \"/,17\" does not appear in their text: remove it"
+   ],
+   "unused": 7,
+   "bigUnused": 1,
+   "dropped": []
+  },
+  {
+   "round": 4,
+   "model": "@cf/openai/gpt-oss-120b",
+   "problems": [],
+   "unused": 7,
+   "bigUnused": 1,
    "dropped": []
   }
  ],
  "result": {
   "dropped": [],
-  "photos": "554/559",
+  "photos": "555/559",
   "sections": [
    "hero",
    "intro",
@@ -52,25 +72,25 @@
    "gallery",
    "contact"
   ],
-  "unused": 6,
+  "unused": 7,
   "pages": [
    "/ (home)",
    "/about (about + more)",
-   "/project (gallery)",
-   "/gallery (gallery)",
-   "/contact (contact + more)",
-   "/navyabuilderslbnager (gallery)",
-   "/kkgaru3bhknrt (gallery)",
-   "/satyanarayanagarunrt (gallery)",
-   "/simhagaruguntur (gallery)",
+   "/project (page)",
+   "/gallery (gallery + more)",
+   "/contact (contact)",
+   "/navyabuilderslbnager (page)",
+   "/kkgaru3bhknrt (page)",
+   "/satyanarayanagarunrt (page)",
+   "/simhagaruguntur (page)",
    "/anilgaru3bhkgunturs (page)",
-   "/bharathi-garuhyderabad3bhk (gallery)",
-   "/bhaskarreddygaruvillhyderabad (gallery)",
-   "/guravaiah-garu3bhknrtandhrapradesh (gallery)",
-   "/harishgaruvillaremanguda (gallery)",
-   "/kishore-garu4bhkhyderabadsaidabad (gallery + more)",
-   "/mani-garu3bhkashokahyderabad (gallery)",
-   "/prasad-garu3bhknrtandhrapradesh (gallery)",
+   "/bharathi-garuhyderabad3bhk (page)",
+   "/bhaskarreddygaruvillhyderabad (page)",
+   "/guravaiah-garu3bhknrtandhrapradesh (page)",
+   "/harishgaruvillaremanguda (page)",
+   "/kishore-garu4bhkhyderabadsaidabad (page)",
+   "/mani-garu3bhkashokahyderabad (page)",
+   "/prasad-garu3bhknrtandhrapradesh (page)",
    "/raj-garu-villavijayawadaandhrapradesh (page)",
    "/seshagirigaru3bhknrtandhrapradesh (page)",
    "/seshagiriraogaru3bhknrtandhrapradesh (page)",
