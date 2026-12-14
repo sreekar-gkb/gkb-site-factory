@@ -1,0 +1,141 @@
+{
+ "started": "2026-12-14T04:31:11.212Z",
+ "steps": [
+  {
+   "name": "Pick the next business",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Harvest their website (slow, polite)",
+   "ok": true,
+   "seconds": 843,
+   "exit": 0
+  },
+  {
+   "name": "Screenshot their current site",
+   "ok": false,
+   "seconds": 1800,
+   "exit": 1
+  },
+  {
+   "name": "AI content map",
+   "ok": true,
+   "seconds": 232,
+   "exit": 0
+  },
+  {
+   "name": "AI design spec",
+   "ok": true,
+   "seconds": 5,
+   "exit": 0
+  },
+  {
+   "name": "Build the site",
+   "ok": true,
+   "seconds": 51,
+   "exit": 0
+  },
+  {
+   "name": "Verify (16 checks)",
+   "ok": false,
+   "seconds": 765,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 1 (16 checks)",
+   "ok": true,
+   "seconds": 116,
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 1 (16 checks))",
+   "ok": true,
+   "seconds": 53,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 1 (16 checks)",
+   "ok": false,
+   "seconds": 827,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 2 (16 checks)",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 2 (16 checks))",
+   "ok": true,
+   "seconds": 53,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 2 (16 checks)",
+   "ok": false,
+   "seconds": 840,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 3 (16 checks)",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 3 (16 checks))",
+   "ok": true,
+   "seconds": 54,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 3 (16 checks)",
+   "ok": false,
+   "seconds": 812,
+   "exit": 1
+  },
+  {
+   "name": "Side-by-side comparison",
+   "ok": true,
+   "seconds": 51,
+   "exit": 0
+  }
+ ],
+ "resumedFrom": "build",
+ "attempts": [
+  {
+   "name": "The Zencraft Interiors",
+   "website": "https://www.thezencraftinteriors.com/",
+   "outcome": "failed",
+   "why": "verification failed",
+   "minutes": 8
+  },
+  {
+   "name": "PERFECT SPACES",
+   "website": "https://perfectspaces.in/",
+   "outcome": "failed",
+   "why": "verification failed",
+   "minutes": 116
+  }
+ ],
+ "target": {
+  "slug": "17-perfect-spaces",
+  "name": "PERFECT SPACES",
+  "website": "https://perfectspaces.in/",
+  "score": 69.3,
+  "reach": 64.8,
+  "rank": 32,
+  "project": "perfect-spaces-concept",
+  "gate": {
+   "pages": 7,
+   "words": 601,
+   "photos": 169
+  }
+ },
+ "outcome": "failed",
+ "why": "verification failed",
+ "finished": "2026-12-14T06:27:26.638Z"
+}

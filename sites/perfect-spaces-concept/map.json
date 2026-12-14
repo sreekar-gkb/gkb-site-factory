@@ -1,0 +1,403 @@
+{
+ "business": {
+  "phones": [
+   "919699209999"
+  ],
+  "emails": [
+   "info@perfectspaces.in",
+   "anil@perfectspaces.in"
+  ],
+  "address": [
+   "/contact",
+   9
+  ]
+ },
+ "description": [
+  "/",
+  21
+ ],
+ "hero": {
+  "heading": [
+   "/",
+   9
+  ],
+  "sub": [
+   "/",
+   16
+  ],
+  "image": "m001",
+  "ctas": [
+   "Call Now",
+   "Learn More"
+  ]
+ },
+ "stats": {
+  "items": [
+   [
+    "11+",
+    [
+     "/",
+     18
+    ]
+   ]
+  ]
+ },
+ "intro": {
+  "eyebrow": "About Us",
+  "heading": [
+   "/",
+   20
+  ],
+  "paragraphs": [
+   [
+    "/",
+    21
+   ],
+   [
+    "/",
+    29
+   ]
+  ],
+  "image": "m028",
+  "link": "Learn More"
+ },
+ "services": {
+  "heading": [
+   "/",
+   8
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     22
+    ]
+   },
+   {
+    "title": [
+     "/",
+     23
+    ]
+   },
+   {
+    "title": [
+     "/",
+     24
+    ]
+   },
+   {
+    "title": [
+     "/",
+     25
+    ]
+   }
+  ]
+ },
+ "highlights": {
+  "heading": [
+   "/about",
+   11
+  ],
+  "items": [
+   {
+    "title": [
+     "/about",
+     12
+    ],
+    "text": [
+     "/about",
+     13
+    ]
+   }
+  ]
+ },
+ "process": {
+  "heading": [
+   "/about",
+   17
+  ],
+  "steps": [
+   [
+    [
+     "/about",
+     18
+    ],
+    [
+     "/about",
+     19
+    ]
+   ],
+   [
+    [
+     "/about",
+     20
+    ],
+    [
+     "/about",
+     21
+    ]
+   ],
+   [
+    [
+     "/about",
+     22
+    ],
+    [
+     "/about",
+     23
+    ]
+   ]
+  ]
+ },
+ "featured": {
+  "heading": [
+   "/",
+   26
+  ],
+  "images": [
+   "m029",
+   "m030",
+   "m033",
+   "m034",
+   "m075",
+   "m076",
+   "m077",
+   "m078"
+  ]
+ },
+ "aboutPage": {
+  "heading": [
+   "/about",
+   0
+  ],
+  "intro": [
+   [
+    "/about",
+    6
+   ],
+   [
+    "/",
+    29
+   ]
+  ],
+  "sections": [
+   {
+    "heading": [
+     "/about",
+     11
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      13
+     ]
+    ]
+   }
+  ],
+  "images": [
+   "m031",
+   "m032"
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": [
+     "/gallery",
+     2
+    ],
+    "images": [
+     [
+      "/gallery",
+      3
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/project",
+     2
+    ],
+    "images": [
+     [
+      "/project",
+      3
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/navyabuilderslbnager",
+     2
+    ],
+    "images": [
+     [
+      "/navyabuilderslbnager",
+      3
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/kkgaru3bhknrt",
+     1
+    ],
+    "images": [
+     [
+      "/kkgaru3bhknrt",
+      2
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/satyanarayanagarunrt",
+     1
+    ],
+    "images": [
+     [
+      "/satyanarayanagarunrt",
+      2
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/simhagaruguntur",
+     1
+    ],
+    "images": [
+     [
+      "/simhagaruguntur",
+      2
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/bharathi-garuhyderabad3bhk",
+     1
+    ],
+    "images": [
+     [
+      "/bharathi-garuhyderabad3bhk",
+      2
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/bhaskarreddygaruvillhyderabad",
+     1
+    ],
+    "images": [
+     [
+      "/bhaskarreddygaruvillhyderabad",
+      2
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/guravaiah-garu3bhknrtandhrapradesh",
+     1
+    ],
+    "images": [
+     [
+      "/guravaiah-garu3bhknrtandhrapradesh",
+      2
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/harishgaruvillaremanguda",
+     1
+    ],
+    "images": [
+     [
+      "/harishgaruvillaremanguda",
+      2
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/kishore-garu4bhkhyderabadsaidabad",
+     1
+    ],
+    "images": [
+     [
+      "/kishore-garu4bhkhyderabadsaidabad",
+      2
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/mani-garu3bhkashokahyderabad",
+     1
+    ],
+    "images": [
+     [
+      "/mani-garu3bhkashokahyderabad",
+      2
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/prasad-garu3bhknrtandhrapradesh",
+     1
+    ],
+    "images": [
+     [
+      "/prasad-garu3bhknrtandhrapradesh",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ "contact": {
+  "heading": [
+   "/contact",
+   0
+  ],
+  "intro": [
+   "/contact",
+   9
+  ]
+ },
+ "labels": {
+  "about": "About Us",
+  "gallery": "Gallery",
+  "process": "How We Work",
+  "contact": "Contact Us"
+ },
+ "footer": {
+  "about": [
+   "/",
+   21
+  ],
+  "services": [
+   [
+    "/",
+    22
+   ],
+   [
+    "/",
+    23
+   ],
+   [
+    "/",
+    24
+   ],
+   [
+    "/",
+    25
+   ]
+  ]
+ },
+ "decorative": []
+}

@@ -1,17 +1,17 @@
 {
  "passed": false,
- "at": "2026-12-14T02:52:04.418Z",
+ "at": "2026-12-14T04:38:14.319Z",
  "lighthouse": {
-  "perf": 96,
+  "perf": 95,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 2.6,
+  "lcp_s": 2.8,
   "cls": 0,
-  "tbt_ms": 0,
+  "tbt_ms": 13,
   "weight_kb": 1010,
   "runs": [
-   96,
-   96,
+   95,
+   95,
    96
   ]
  },
@@ -84,7 +84,7 @@
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 0.76 s, 951 KB loaded before scrolling (65 KB JS)"
+   "details": "LCP 0.99 s, 951 KB loaded before scrolling (65 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
@@ -112,7 +112,7 @@
    "details": ""
   },
   {
-   "check": "components work (dropdowns, filters, rails, lightbox, cards and links, forms)",
+   "check": "components work (dropdowns, rails, filters, lightbox, cards and links, forms)",
    "pass": true,
    "details": ""
   },
@@ -139,12 +139,12 @@
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "341 frames, 95th percentile 16.8 ms, 0 over 50 ms"
+   "details": "388 frames, 95th percentile 16.8 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":96,\"a11y\":100,\"bp\":100,\"lcp_s\":2.6,\"cls\":0,\"tbt_ms\":0,\"weight_kb\":1010,\"runs\":[96,96,96]}"
+   "details": "{\"perf\":95,\"a11y\":100,\"bp\":100,\"lcp_s\":2.8,\"cls\":0,\"tbt_ms\":13,\"weight_kb\":1010,\"runs\":[95,95,96]}"
   }
  ]
 }

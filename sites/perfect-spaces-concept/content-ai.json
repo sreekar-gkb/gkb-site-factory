@@ -1,0 +1,102 @@
+{
+ "photos": {
+  "source": "size rules (no vision model)",
+  "hero": "m001",
+  "intro": "m028",
+  "featured": [
+   "m029",
+   "m030",
+   "m033",
+   "m034",
+   "m075",
+   "m076",
+   "m077",
+   "m078"
+  ],
+  "logos": [
+   "m006"
+  ],
+  "people": [],
+  "decorative": []
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "model": "gemini-3.8-flash",
+   "problems": [],
+   "unused": 7,
+   "bigUnused": 1,
+   "dropped": []
+  },
+  {
+   "round": 2,
+   "model": "@cf/openai/gpt-oss-120b",
+   "problems": [],
+   "unused": 6,
+   "bigUnused": 0,
+   "dropped": []
+  }
+ ],
+ "result": {
+  "dropped": [],
+  "photos": "554/559",
+  "sections": [
+   "hero",
+   "intro",
+   "services",
+   "highlights",
+   "featured",
+   "stats",
+   "aboutPage",
+   "process",
+   "gallery",
+   "contact"
+  ],
+  "unused": 6,
+  "pages": [
+   "/ (home)",
+   "/about (about + more)",
+   "/project (gallery)",
+   "/gallery (gallery)",
+   "/contact (contact + more)",
+   "/navyabuilderslbnager (gallery)",
+   "/kkgaru3bhknrt (gallery)",
+   "/satyanarayanagarunrt (gallery)",
+   "/simhagaruguntur (gallery)",
+   "/anilgaru3bhkgunturs (page)",
+   "/bharathi-garuhyderabad3bhk (gallery)",
+   "/bhaskarreddygaruvillhyderabad (gallery)",
+   "/guravaiah-garu3bhknrtandhrapradesh (gallery)",
+   "/harishgaruvillaremanguda (gallery)",
+   "/kishore-garu4bhkhyderabadsaidabad (gallery + more)",
+   "/mani-garu3bhkashokahyderabad (gallery)",
+   "/prasad-garu3bhknrtandhrapradesh (gallery)",
+   "/raj-garu-villavijayawadaandhrapradesh (page)",
+   "/seshagirigaru3bhknrtandhrapradesh (page)",
+   "/seshagiriraogaru3bhknrtandhrapradesh (page)",
+   "/tvrgaruvillagunturandhrapradesh (page)",
+   "/anilgaru3bhkntr (page)",
+   "/vamsigaru4bhkmanikondahyderabad (page)",
+   "/satyamgaru2bhknrt (page)",
+   "/dsr-classe-4bhk-hyderabad (page)",
+   "/rnp-stellar-3bhk-kondapur (page)",
+   "/aditya-athena-3bhk-2100sft (page)",
+   "/jayabheri-3bhk-2200-sft (page)",
+   "/myra-villas-kollur-hyderabad-duplex-3400-sft (page)",
+   "/myra-villas-3600sft-kollur-hyderabad (page)",
+   "/fwdlodha-3bhk (page)",
+   "/rnp-stellar (page)"
+  ],
+  "pageNotes": [
+   "pages: /seshagirigaru3bhknrtandhrapradesh has headings only on their site",
+   "pages: /seshagiriraogaru3bhknrtandhrapradesh has headings only on their site",
+   "pages: /tvrgaruvillagunturandhrapradesh has headings only on their site",
+   "pages: /anilgaru3bhkntr has headings only on their site",
+   "pages: /vamsigaru4bhkmanikondahyderabad has headings only on their site",
+   "pages: /satyamgaru2bhknrt has headings only on their site",
+   "pages: /rnp-stellar-3bhk-kondapur has headings only on their site",
+   "pages: /fwdlodha-3bhk has headings only on their site",
+   "process: their site has no page for it, so it is shown on the home page"
+  ]
+ }
+}

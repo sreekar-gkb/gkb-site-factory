@@ -1,0 +1,212 @@
+{
+ "palette": {
+  "bg": "#141312",
+  "surface": "#1e1c1a",
+  "raised": "#292624",
+  "ink": "#f2ede9",
+  "muted": "#afa8a1",
+  "accent": "#6b9c30",
+  "accentInk": "#141312",
+  "accentText": "#6ea031",
+  "paper": "#f4f8f0",
+  "paperInk": "#1c1917",
+  "paperMuted": "#6a635e",
+  "paperAccent": "#4b6d21"
+ },
+ "fonts": {
+  "display": "Montserrat",
+  "body": "Montserrat",
+  "css": "https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap",
+  "weight": 600
+ },
+ "motion": "lively",
+ "radius": "soft",
+ "home": "practice",
+ "pageImages": {
+  "about": "m079",
+  "products": "m089",
+  "services": "m171",
+  "process": "m177",
+  "careers": "m183",
+  "gallery": "m187",
+  "clients": "m200",
+  "team": "m203",
+  "news": "m001",
+  "blog": "m035",
+  "contact": "m036"
+ },
+ "fontPair": "own-montserrat",
+ "ground": "neutral",
+ "brandAccent": "#6b9c30",
+ "mode": "light",
+ "rhythm": "ground-first",
+ "shape": "arch",
+ "cards": "glass",
+ "buttons": "pill",
+ "heads": "italic",
+ "eyebrow": "none",
+ "texture": "none",
+ "recipe": {
+  "hero": "fullbleed",
+  "about": "statement",
+  "services": "stack",
+  "highlights": "cards",
+  "projects": "mosaic",
+  "stats": "band",
+  "process": "cards",
+  "reviews": "spotlight",
+  "logos": "cards",
+  "cta": "minimal",
+  "pageHero": "split",
+  "footer": "panel"
+ },
+ "params": {
+  "hero": {
+   "align": "center"
+  },
+  "about": {
+   "orn": "none",
+   "plane": "flat"
+  },
+  "services": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "layered"
+  },
+  "highlights": {
+   "orn": "none",
+   "align": "center",
+   "plane": "layered"
+  },
+  "projects": {
+   "orn": "none",
+   "align": "center",
+   "plane": "layered"
+  },
+  "stats": {
+   "align": "center"
+  },
+  "process": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "reviews": {
+   "orn": "none",
+   "align": "center"
+  },
+  "logos": {
+   "orn": "none",
+   "align": "center",
+   "plane": "flat"
+  },
+  "cta": {
+   "orn": "line",
+   "align": "center"
+  },
+  "pageHero": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "ring",
+   "plane": "flat"
+  },
+  "footer": {
+   "orn": "none",
+   "align": "center",
+   "plane": "layered"
+  },
+  "motion": {
+   "reveal": "rise",
+   "pace": "brisk"
+  }
+ },
+ "layout": {
+  "hero": {
+   "variant": "fullbleed",
+   "params": {
+    "align": "center"
+   }
+  },
+  "about": {
+   "variant": "statement",
+   "params": {
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "services": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   }
+  },
+  "highlights": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   }
+  },
+  "projects": {
+   "variant": "mosaic",
+   "params": {
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   }
+  },
+  "stats": {
+   "variant": "band",
+   "params": {
+    "align": "center"
+   }
+  },
+  "process": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "reviews": null,
+  "logos": null,
+  "cta": {
+   "variant": "minimal",
+   "params": {
+    "orn": "line",
+    "align": "center"
+   }
+  },
+  "pageHero": {
+   "variant": "split",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "ring",
+    "plane": "flat"
+   }
+  },
+  "footer": {
+   "variant": "panel",
+   "params": {
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   }
+  },
+  "motion": {
+   "variant": "lively",
+   "params": {
+    "reveal": "rise",
+    "pace": "brisk"
+   }
+  }
+ },
+ "note": "A light, airy layout with premium glass cards, soft corners and italic headings lets Perfect Spaces showcase its green brand and upscale interior expertise while staying distinct from competitor designs. (chosen by openai/gpt-oss-120b; brand colours #90c048, #a8c048, #a8d848, #9ecc47)"
+}
