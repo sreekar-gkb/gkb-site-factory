@@ -47,6 +47,7 @@ sites/<project>/  inputs and results of every run: map, spec, photo roles, check
 data/         businesses, scores, queue, redesigned, build_attempts, discovery plan
 registry/     kit-sites.json (design and per-slot layout of every site built; uniqueness), looks/, DESIGN_REGISTRY.md
 discover/ audit/ gate/   finding, scoring and gating businesses
+sheet/        Apps Script for the contacts Google Sheet; new live sites are added to it (sheet/README.md)
 ```
 
 ## Secrets
@@ -54,6 +55,8 @@ GitHub Models needs no secret: the workflows pass their own token (`permissions:
 `GEMINI_API_KEY`, `GROQ_API_KEY`, `OPENROUTER_API_KEY` (free models), `CLOUDFLARE_API_TOKEN` (Account ›
 Cloudflare Pages › Edit) and `CLOUDFLARE_ACCOUNT_ID`. Without the Cloudflare pair the daily run builds, checks
 and reviews but does not deploy.
+`SHEET_WEBHOOK_URL`: the contacts sheet's Apps Script web app (sheet/README.md); without it new sites are not added
+to the sheet.
 
 ## Run locally
 `npm ci && (cd kit && npm ci)`, keys in the environment, then `node pipeline/daily.mjs` (or `DEPLOY=0`).

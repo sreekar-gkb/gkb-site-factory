@@ -228,6 +228,13 @@ jobs:
           CLIQ_WEBHOOK_TOKEN: ${{ secrets.CLIQ_WEBHOOK_TOKEN }}
           CLIQ_CHANNEL: ${{ secrets.CLIQ_CHANNEL }}
         run: node pipeline/cliq-report.mjs daily || true
+      # A site that went live is added to the contacts Google Sheet (pipeline/sheet-add.mjs, sheet/README.md); never
+      # fails the run, and sends nothing without the SHEET_WEBHOOK_URL secret.
+      - name: Add to the contacts sheet
+        if: always() && steps.guard.outputs.skip != 'true' && env.DRY_RUN != '1'
+        env:
+          SHEET_WEBHOOK_URL: ${{ secrets.SHEET_WEBHOOK_URL }}
+        run: node pipeline/sheet-add.mjs daily || true
       # Cloudflare or network trouble (not a failed check: those are repaired in the run) is retried at once, from the
       # deploy step, once; anything else waits for the next retry run (every 2 hours).
       - name: Retry at once after Cloudflare or network trouble
