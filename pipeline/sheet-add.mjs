@@ -4,6 +4,7 @@
 //   node pipeline/sheet-add.mjs daily              after Daily site: the site, if it went live
 //   node pipeline/sheet-add.mjs all                every live site in registry/kit-sites.json (the sheet skips known ones)
 //   node pipeline/sheet-add.mjs project <project>  one live site
+//   node pipeline/sheet-add.mjs rows               every live site's row as JSON (sends nothing; used by the daily sheet check)
 // Needs SHEET_WEBHOOK_URL; without it nothing is sent. SHEET_DRY=1 prints instead of sending. Never fails a run.
 import fs from 'node:fs';
 
@@ -68,4 +69,7 @@ if (mode === 'daily') {
   await send((read('registry/kit-sites.json') || []).filter(x => x.url).map(x => siteRow(x.project, x.url)));
 } else if (mode === 'project' && arg) {
   await send([siteRow(arg)]);
-} else if (mode) console.log('Usage: node pipeline/sheet-add.mjs daily | all | project <project>');
+} else if (mode === 'rows') {
+  // Every live site's row as JSON, sends nothing: for the daily sheet check that runs in Claude.
+  console.log(JSON.stringify((read('registry/kit-sites.json') || []).filter(x => x.url).map(x => siteRow(x.project, x.url)), null, 1));
+} else if (mode) console.log('Usage: node pipeline/sheet-add.mjs daily | all | rows | project <project>');
