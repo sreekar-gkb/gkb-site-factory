@@ -86,9 +86,14 @@ function setup() {
     });
     // PhotoSwipe ignores close() while its open fade runs, so an Escape pressed then was lost and the photo stayed
     // open (Perfect Spaces, run 150, 14 Dec 2026: "the photo lightbox does not close with Escape"). Kept for the end.
+    // Our own listener, registered before init(): PhotoSwipe attaches its keyboard listener only after its
+    // decode delay (50-250 ms), so an Escape in that window — easy on a fast local server, regress run 33,
+    // Rainbow /page-22 — never reaches PhotoSwipe at all, including via its 'keydown' event. Ours catches it.
     let closeAfter = false;
-    pswp.on('keydown', ({ originalEvent: k }) => { if (k.key === 'Escape' && !pswp.opener.isOpen) closeAfter = true; });
+    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape' && !pswp.opener.isOpen) closeAfter = true; };
+    document.addEventListener('keydown', onKey);
     pswp.on('openingAnimationEnd', () => { if (closeAfter) pswp.close(); });
+    pswp.on('destroy', () => document.removeEventListener('keydown', onKey));
     pswp.init();
   }));
 
