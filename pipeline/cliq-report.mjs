@@ -1,8 +1,9 @@
-// Posts deployed links to the Zoho Cliq channel, and nothing else: a run that did not deploy sends no message
-// (15 Dec 2026: the channel is kept clean, links only). pipeline/notify-cliq.mjs sends it; nothing is sent without
-// its secrets. Failures and details stay in the run's GitHub Issue.
+// Posts a new site's link to the Zoho Cliq channel, and nothing else (15 Dec 2026: the channel holds success links
+// only, each once). A run that did not deploy sends nothing; a restyle redeploys a link already posted, so it sends
+// nothing either. pipeline/notify-cliq.mjs sends it; nothing is sent without its secrets. Failures and details stay
+// in the run's GitHub Issue.
 //   node pipeline/cliq-report.mjs daily     after Daily site: out/build/status.json + target.json
-//   node pipeline/cliq-report.mjs restyle   after Restyle a live site: out/restyle/<project>/status.json per project
+//   node pipeline/cliq-report.mjs restyle   after Restyle a live site: sends nothing (its link is already in the channel)
 //   node pipeline/cliq-report.mjs all       every live site and its link (registry/kit-sites.json)
 import fs from 'node:fs';
 import { sendCliq } from './notify-cliq.mjs';
@@ -17,11 +18,7 @@ if (mode === 'daily') {
   if (s.outcome === 'live' && s.live) lines.push(`✅ *Site of the day: ${T?.name || 'site'}*`, s.live);
   else console.log(`Cliq: not live${s.why ? ` (${short(s.why)})` : ''}, nothing sent`);
 } else if (mode === 'restyle') {
-  const dirs = fs.existsSync('out/restyle') ? fs.readdirSync('out/restyle').filter(d => fs.existsSync(`out/restyle/${d}/status.json`)) : [];
-  for (const d of dirs) {
-    const s = read(`out/restyle/${d}/status.json`) || {}, name = read(`out/restyle/${d}/target.json`)?.name || d;
-    if (s.outcome === 'live' && s.live) lines.push(`✅ *Restyle: ${name}*`, s.live);
-  }
+  console.log('Cliq: a restyle keeps the same link, already posted: nothing sent');
 } else if (mode === 'all') {
   const live = (read('registry/kit-sites.json') || []).filter(x => x.url);
   lines.push(`*All live sites (${live.length})*`, ...live.map((x, i) => `${i + 1}. ${x.name}: ${x.url}`));
