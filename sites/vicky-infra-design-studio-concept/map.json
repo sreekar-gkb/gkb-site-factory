@@ -1,0 +1,1027 @@
+{
+ "decorative": [
+  "m031",
+  "m050"
+ ],
+ "business": {
+  "phones": [
+   "8886864081"
+  ],
+  "emails": [
+   "vickyinfradesignstudio@gmail.com"
+  ],
+  "address": [
+   "/contact",
+   18
+  ]
+ },
+ "description": [
+  "/about",
+  1
+ ],
+ "hero": {
+  "heading": [
+   "/",
+   1
+  ],
+  "sub": [
+   "/",
+   2
+  ],
+  "image": "m046",
+  "ctas": [
+   "Call Now",
+   "Explore Services"
+  ]
+ },
+ "stats": {
+  "items": [
+   [
+    "500+",
+    "Homes Delivered"
+   ],
+   [
+    "5+",
+    "Years Experience"
+   ],
+   [
+    "30 Days",
+    "Assured Delivery"
+   ]
+  ]
+ },
+ "intro": {
+  "eyebrow": "About Us",
+  "heading": [
+   "/about",
+   0
+  ],
+  "paragraphs": [
+   [
+    "/about",
+    1
+   ],
+   [
+    "/about",
+    2
+   ],
+   [
+    "/about",
+    3
+   ]
+  ],
+  "image": "m003",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": [
+   "/",
+   7
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     10
+    ],
+    "text": [
+     "/",
+     11
+    ],
+    "image": "m002"
+   },
+   {
+    "title": [
+     "/",
+     13
+    ],
+    "text": [
+     "/",
+     14
+    ],
+    "image": "m003"
+   },
+   {
+    "title": [
+     "/",
+     16
+    ],
+    "text": [
+     "/",
+     17
+    ],
+    "image": "m004"
+   },
+   {
+    "title": [
+     "/",
+     19
+    ],
+    "text": [
+     "/",
+     20
+    ],
+    "image": "m005"
+   },
+   {
+    "title": [
+     "/",
+     22
+    ],
+    "text": [
+     "/",
+     23
+    ],
+    "image": "m006"
+   },
+   {
+    "title": [
+     "/",
+     25
+    ],
+    "text": [
+     "/",
+     26
+    ],
+    "image": "m007"
+   },
+   {
+    "title": [
+     "/",
+     28
+    ],
+    "text": [
+     "/",
+     29
+    ],
+    "image": "m008"
+   },
+   {
+    "title": [
+     "/",
+     31
+    ],
+    "text": [
+     "/",
+     32
+    ],
+    "image": "m009"
+   },
+   {
+    "title": [
+     "/",
+     34
+    ],
+    "text": [
+     "/",
+     35
+    ],
+    "image": "m010"
+   },
+   {
+    "title": [
+     "/",
+     37
+    ],
+    "text": [
+     "/",
+     38
+    ],
+    "image": "m011"
+   },
+   {
+    "title": [
+     "/",
+     40
+    ],
+    "text": [
+     "/",
+     41
+    ],
+    "image": "m012"
+   },
+   {
+    "title": [
+     "/",
+     43
+    ],
+    "text": [
+     "/",
+     44
+    ],
+    "image": "m013"
+   }
+  ]
+ },
+ "servicePages": [
+  {
+   "title": [
+    "/services/modular-kitchen",
+    2
+   ],
+   "paragraphs": [
+    [
+     "/services/modular-kitchen",
+     3
+    ],
+    [
+     "/services/modular-kitchen",
+     6
+    ]
+   ],
+   "images": [
+    "m002",
+    "m032",
+    "m033",
+    "m034",
+    "m028"
+   ]
+  },
+  {
+   "title": [
+    "/services/master-bedroom-design",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/services/master-bedroom-design",
+     2
+    ],
+    [
+     "/services/master-bedroom-design",
+     4
+    ],
+    [
+     "/services/master-bedroom-design",
+     11
+    ]
+   ],
+   "images": [
+    "m003",
+    "m020",
+    "m035",
+    "m036",
+    "m037"
+   ]
+  },
+  {
+   "title": [
+    "/services/children-bedroom-design",
+    0
+   ],
+   "paragraphs": [
+    [
+     "/services/children-bedroom-design",
+     1
+    ],
+    [
+     "/services/children-bedroom-design",
+     3
+    ],
+    [
+     "/services/children-bedroom-design",
+     13
+    ]
+   ],
+   "images": [
+    "m004",
+    "m038",
+    "m039",
+    "m040",
+    "m041"
+   ]
+  },
+  {
+   "title": [
+    "/services/false-ceiling-solutions",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/services/false-ceiling-solutions",
+     5
+    ],
+    [
+     "/services/false-ceiling-solutions",
+     6
+    ],
+    [
+     "/services/false-ceiling-solutions",
+     7
+    ],
+    [
+     "/services/false-ceiling-solutions",
+     8
+    ],
+    [
+     "/services/false-ceiling-solutions",
+     9
+    ],
+    [
+     "/services/false-ceiling-solutions",
+     10
+    ]
+   ],
+   "images": [
+    "m005",
+    "m042",
+    "m043",
+    "m044",
+    "m045"
+   ]
+  },
+  {
+   "title": [
+    "/services/tv-units",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/services/tv-units",
+     5
+    ],
+    [
+     "/services/tv-units",
+     6
+    ],
+    [
+     "/services/tv-units",
+     7
+    ],
+    [
+     "/services/tv-units",
+     8
+    ],
+    [
+     "/services/tv-units",
+     9
+    ],
+    [
+     "/services/tv-units",
+     10
+    ]
+   ],
+   "images": [
+    "m006",
+    "m046",
+    "m047",
+    "m048",
+    "m049"
+   ]
+  },
+  {
+   "title": [
+    "/services/3d-design",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/services/3d-design",
+     5
+    ],
+    [
+     "/services/3d-design",
+     6
+    ],
+    [
+     "/services/3d-design",
+     7
+    ],
+    [
+     "/services/3d-design",
+     8
+    ],
+    [
+     "/services/3d-design",
+     9
+    ],
+    [
+     "/services/3d-design",
+     10
+    ]
+   ],
+   "images": [
+    "m007",
+    "m051"
+   ]
+  },
+  {
+   "title": [
+    "/services/professional-painting",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/services/professional-painting",
+     5
+    ],
+    [
+     "/services/professional-painting",
+     6
+    ],
+    [
+     "/services/professional-painting",
+     7
+    ],
+    [
+     "/services/professional-painting",
+     8
+    ],
+    [
+     "/services/professional-painting",
+     9
+    ],
+    [
+     "/services/professional-painting",
+     10
+    ]
+   ],
+   "images": [
+    "m008",
+    "m052",
+    "m053"
+   ]
+  },
+  {
+   "title": [
+    "/services/electrical-solutions",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/services/electrical-solutions",
+     5
+    ],
+    [
+     "/services/electrical-solutions",
+     6
+    ],
+    [
+     "/services/electrical-solutions",
+     7
+    ],
+    [
+     "/services/electrical-solutions",
+     8
+    ],
+    [
+     "/services/electrical-solutions",
+     9
+    ],
+    [
+     "/services/electrical-solutions",
+     10
+    ]
+   ],
+   "images": [
+    "m009",
+    "m054",
+    "m055"
+   ]
+  },
+  {
+   "title": [
+    "/services/custom-wardrobes",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/services/custom-wardrobes",
+     5
+    ],
+    [
+     "/services/custom-wardrobes",
+     6
+    ],
+    [
+     "/services/custom-wardrobes",
+     7
+    ],
+    [
+     "/services/custom-wardrobes",
+     8
+    ],
+    [
+     "/services/custom-wardrobes",
+     9
+    ],
+    [
+     "/services/custom-wardrobes",
+     10
+    ]
+   ],
+   "images": [
+    "m010",
+    "m056",
+    "m057",
+    "m058",
+    "m059"
+   ]
+  },
+  {
+   "title": [
+    "/services/turnkey-contracting",
+    1
+   ],
+   "paragraphs": [
+    [
+     "/services/turnkey-contracting",
+     5
+    ],
+    [
+     "/services/turnkey-contracting",
+     6
+    ],
+    [
+     "/services/turnkey-contracting",
+     7
+    ],
+    [
+     "/services/turnkey-contracting",
+     8
+    ],
+    [
+     "/services/turnkey-contracting",
+     9
+    ],
+    [
+     "/services/turnkey-contracting",
+     10
+    ]
+   ],
+   "images": [
+    "m011",
+    "m060",
+    "m061"
+   ]
+  },
+  {
+   "title": [
+    "/services/villa-interiors",
+    0
+   ],
+   "paragraphs": [
+    [
+     "/services/villa-interiors",
+     1
+    ],
+    [
+     "/services/villa-interiors",
+     6
+    ],
+    [
+     "/services/villa-interiors",
+     19
+    ]
+   ],
+   "images": [
+    "m012",
+    "m030",
+    "m062",
+    "m063",
+    "m049"
+   ]
+  },
+  {
+   "title": [
+    "/services/commercial-interiors",
+    0
+   ],
+   "paragraphs": [
+    [
+     "/services/commercial-interiors",
+     1
+    ],
+    [
+     "/services/commercial-interiors",
+     6
+    ],
+    [
+     "/services/commercial-interiors",
+     19
+    ]
+   ],
+   "images": [
+    "m013",
+    "m064",
+    "m065"
+   ]
+  }
+ ],
+ "highlights": {
+  "heading": [
+   "/",
+   60
+  ],
+  "items": [
+   {
+    "title": [
+     "/about",
+     12
+    ],
+    "text": [
+     "/about",
+     13
+    ]
+   },
+   {
+    "title": [
+     "/about",
+     14
+    ],
+    "text": [
+     "/about",
+     15
+    ]
+   },
+   {
+    "title": [
+     "/about",
+     16
+    ],
+    "text": [
+     "/about",
+     17
+    ]
+   },
+   {
+    "title": [
+     "/about",
+     18
+    ],
+    "text": [
+     "/about",
+     19
+    ]
+   }
+  ]
+ },
+ "featured": {
+  "heading": [
+   "/",
+   48
+  ],
+  "images": [
+   "m002",
+   "m006",
+   "m013",
+   "m020",
+   "m023",
+   "m048",
+   "m064",
+   "m004"
+  ]
+ },
+ "testimonials": {
+  "heading": [
+   "/",
+   68
+  ],
+  "intro": [
+   "/",
+   69
+  ],
+  "items": [
+   [
+    [
+     "/",
+     70
+    ],
+    [
+     "/",
+     71
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     72
+    ],
+    [
+     "/",
+     73
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     74
+    ],
+    [
+     "/",
+     75
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     76
+    ],
+    [
+     "/",
+     77
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     78
+    ],
+    [
+     "/",
+     79
+    ],
+    null
+   ]
+  ]
+ },
+ "process": {
+  "heading": [
+   "/services",
+   114
+  ],
+  "steps": [
+   [
+    [
+     "/services",
+     116
+    ],
+    [
+     "/services",
+     117
+    ]
+   ],
+   [
+    [
+     "/services",
+     118
+    ],
+    [
+     "/services",
+     119
+    ]
+   ],
+   [
+    [
+     "/services",
+     120
+    ],
+    [
+     "/services",
+     121
+    ]
+   ],
+   [
+    [
+     "/services",
+     122
+    ],
+    [
+     "/services",
+     123
+    ]
+   ],
+   [
+    [
+     "/services",
+     124
+    ],
+    [
+     "/services",
+     125
+    ]
+   ]
+  ]
+ },
+ "team": {
+  "heading": [
+   "/about",
+   30
+  ],
+  "members": [
+   {
+    "name": [
+     "/about",
+     32
+    ],
+    "role": [
+     "/about",
+     33
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      34
+     ]
+    ]
+   },
+   {
+    "name": [
+     "/about",
+     35
+    ],
+    "role": [
+     "/about",
+     36
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      37
+     ]
+    ]
+   },
+   {
+    "name": [
+     "/about",
+     38
+    ],
+    "role": [
+     "/about",
+     39
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      40
+     ]
+    ]
+   }
+  ]
+ },
+ "aboutPage": {
+  "heading": [
+   "/about",
+   0
+  ],
+  "intro": [
+   [
+    "/about",
+    1
+   ],
+   [
+    "/about",
+    2
+   ],
+   [
+    "/about",
+    3
+   ]
+  ],
+  "sections": [
+   {
+    "heading": [
+     "/about",
+     6
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      7
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about",
+     8
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      9
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about",
+     10
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      11
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about",
+     20
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      21
+     ],
+     [
+      "/about",
+      23
+     ],
+     [
+      "/about",
+      25
+     ],
+     [
+      "/about",
+      27
+     ],
+     [
+      "/about",
+      29
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/",
+     48
+    ],
+    "paragraphs": [
+     [
+      "/",
+      49
+     ],
+     [
+      "/",
+      51
+     ]
+    ]
+   }
+  ],
+  "images": [
+   "m001",
+   "m014",
+   "m015"
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": [
+     "/gallery",
+     0
+    ],
+    "images": [
+     [
+      "/gallery",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ "contact": {
+  "heading": [
+   "/contact",
+   0
+  ],
+  "intro": [
+   "/contact",
+   1
+  ]
+ },
+ "labels": {
+  "about": "About Us",
+  "services": "Services",
+  "gallery": "Portfolio",
+  "contact": "Contact Us"
+ },
+ "footer": {
+  "about": [
+   "/",
+   2
+  ],
+  "services": [
+   [
+    "/",
+    10
+   ],
+   [
+    "/",
+    13
+   ],
+   [
+    "/",
+    19
+   ],
+   [
+    "/",
+    34
+   ],
+   [
+    "/",
+    37
+   ],
+   [
+    "/",
+    40
+   ]
+  ]
+ }
+}

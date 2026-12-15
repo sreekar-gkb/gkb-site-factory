@@ -1,5 +1,5 @@
 {
- "started": "2026-12-14T06:30:51.682Z",
+ "started": "2026-12-15T00:32:17.799Z",
  "steps": [
   {
    "name": "Pick the next business",
@@ -10,25 +10,23 @@
   {
    "name": "Harvest their website (slow, polite)",
    "ok": false,
-   "seconds": 172,
+   "seconds": 5,
+   "exit": 2
+  },
+  {
+   "name": "Harvest their website (second try)",
+   "ok": false,
+   "seconds": 5,
    "exit": 2
   }
  ],
- "resumedFrom": "build",
  "attempts": [
-  {
-   "name": "PERFECT SPACES",
-   "website": "https://perfectspaces.in/",
-   "outcome": "failed",
-   "why": "verification failed",
-   "minutes": 29
-  },
   {
    "name": "NA Interior Studio LLP",
    "website": "https://www.nainteriorstudio.in/",
    "outcome": "failed",
-   "why": "Harvest their website (slow, polite) failed (exit 2)",
-   "minutes": 32
+   "why": "Harvest their website (second try) failed (exit 2)",
+   "minutes": 2
   }
  ],
  "target": {
@@ -46,6 +44,6 @@
   }
  },
  "outcome": "failed",
- "why": "Harvest their website (slow, polite) failed (exit 2)",
- "finished": "2026-12-14T07:03:08.590Z"
+ "why": "Harvest their website (second try) failed (exit 2)",
+ "finished": "2026-12-15T00:34:28.340Z"
 }

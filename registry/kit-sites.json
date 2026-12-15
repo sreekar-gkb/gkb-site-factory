@@ -2101,5 +2101,200 @@
   },
   "built": "2026-12-10",
   "restyled": "2026-12-14"
+ },
+ {
+  "project": "vicky-infra-design-studio-concept",
+  "slug": "127-vicky-infra-design-studio",
+  "name": "Vicky Infra Design Studio",
+  "url": "https://vicky-infra-design-studio-concept.pages.dev",
+  "fontPair": "own-playfair-display-inter",
+  "ground": "olive",
+  "accent": "#a89030",
+  "mode": "light",
+  "shape": "soft",
+  "cards": "lifted",
+  "buttons": "pill",
+  "heads": "italic",
+  "eyebrow": "dot",
+  "texture": "grain",
+  "rhythm": "ground-first",
+  "recipe": {
+   "hero": "editorial",
+   "about": "layers",
+   "services": "stack",
+   "highlights": "tiles",
+   "projects": "rail",
+   "stats": "band",
+   "process": "cards",
+   "reviews": "grid",
+   "logos": "cards",
+   "cta": "card",
+   "pageHero": "framed",
+   "footer": "panel"
+  },
+  "motion": "drift",
+  "params": {
+   "hero": {
+    "align": "center"
+   },
+   "about": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "line",
+    "plane": "flat"
+   },
+   "services": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "highlights": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "projects": {
+    "ratio": "tall",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "stats": {
+    "align": "start"
+   },
+   "process": {
+    "orn": "line",
+    "align": "start",
+    "plane": "flat"
+   },
+   "reviews": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "logos": {
+    "orn": "line",
+    "align": "start",
+    "plane": "flat"
+   },
+   "cta": {
+    "flip": "no",
+    "orn": "ring",
+    "align": "start",
+    "plane": "flat"
+   },
+   "pageHero": {
+    "flip": "yes",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "footer": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "motion": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "editorial",
+    "params": {
+     "align": "center"
+    }
+   },
+   "about": {
+    "variant": "layers",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "line",
+     "plane": "flat"
+    }
+   },
+   "services": {
+    "variant": "stack",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "highlights": {
+    "variant": "tiles",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "projects": {
+    "variant": "rail",
+    "params": {
+     "ratio": "tall",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "stats": {
+    "variant": "band",
+    "params": {
+     "align": "start"
+    }
+   },
+   "process": {
+    "variant": "cards",
+    "params": {
+     "orn": "line",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "reviews": {
+    "variant": "grid",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "logos": null,
+   "cta": {
+    "variant": "card",
+    "params": {
+     "flip": "no",
+     "orn": "ring",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "pageHero": {
+    "variant": "framed",
+    "params": {
+     "flip": "yes",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "footer": {
+    "variant": "panel",
+    "params": {
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    }
+   },
+   "motion": {
+    "variant": "drift",
+    "params": {
+     "reveal": "rise",
+     "pace": "even"
+    }
+   }
+  },
+  "built": "2026-12-15"
  }
 ]

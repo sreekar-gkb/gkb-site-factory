@@ -1,0 +1,1730 @@
+{
+ "business": {
+  "name": "Vicky Infra Design Studio",
+  "tagline": "Transform your space with Vicky Infra Design Studio - Leading interior design company in Hyderabad. Specializing in modular kitchens, false ceilings, TV units,",
+  "description": "Founded with a passion for creating beautiful, functional spaces, Vicky Infra Design Studio has been transforming homes and commercial spaces across Hyderabad for over 5 years.",
+  "website": "https://vickyinfradesignstudio.com/",
+  "phones": [
+   "+91 88868 64081"
+  ],
+  "emails": [
+   "vickyinfradesignstudio@gmail.com"
+  ],
+  "whatsapp": "918886864081",
+  "address": "Satyam Enclave, Kompally, Hyderabad",
+  "hours": "Mon - Sat: 9:00 AM - 7:00 PM",
+  "socials": {
+   "facebook": "https://www.facebook.com/profile.php?id=61578274652577",
+   "instagram": "https://www.instagram.com/vicky_infra_design_studio/profilecard/?igsh=aXl4MGpyMmZkNQ==",
+   "linkedin": "https://www.linkedin.com/in/vicky-infra-design-studio-769298374"
+  },
+  "map": "",
+  "city": "Hyderabad",
+  "geo": {
+   "lat": 17.535487,
+   "lng": 78.509698
+  }
+ },
+ "logo": "/media/logo.webp",
+ "hero": {
+  "heading": "Transform Your Space Into Dreams",
+  "sub": "Create stunning, functional interiors that reflect your personality. From modular kitchens to complete home makeovers, we bring your vision to life with premium quality and attention to detail.",
+  "image": "m046",
+  "ctas": [
+   "Call Now",
+   "Explore Services"
+  ]
+ },
+ "intro": {
+  "eyebrow": "About Us",
+  "heading": "About Vicky Infra",
+  "paragraphs": [
+   "Founded with a passion for creating beautiful, functional spaces, Vicky Infra Design Studio has been transforming homes and commercial spaces across Hyderabad for over 5 years.",
+   "We believe that great design isn't just about aesthetics—it's about creating spaces that enhance your lifestyle, reflect your personality, and provide comfort for years to come. Our approach combines creativity with functionality, ensuring every project is both beautiful and practical.",
+   "From our base in Kompally, Hyderabad, we've had the privilege of working with homeowners, architects, and developers to create spaces that truly make a difference in people's lives."
+  ],
+  "image": "m003",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": "Our Premium Services",
+  "items": [
+   {
+    "title": "Modular Kitchen",
+    "text": "Custom-designed modern kitchens with premium materials and smart storage solutions.",
+    "image": "m002"
+   },
+   {
+    "title": "Master Bedroom Design",
+    "text": "Luxurious master bedroom designs that create a perfect sanctuary for rest and relaxation.",
+    "image": "m003"
+   },
+   {
+    "title": "Children Bedroom Design",
+    "text": "Fun, safe, and functional bedroom designs that grow with your child's imagination.",
+    "image": "m004"
+   },
+   {
+    "title": "False Ceiling Solutions",
+    "text": "Elegant ceiling designs that enhance lighting and create stunning visual appeal.",
+    "image": "m005"
+   },
+   {
+    "title": "TV Units & Entertainment Centers",
+    "text": "Entertainment centers that combine style with functionality for your living space.",
+    "image": "m006"
+   },
+   {
+    "title": "3D Design & Visualization",
+    "text": "Realistic 3D visualizations to help you see your dream space before construction.",
+    "image": "m007"
+   },
+   {
+    "title": "Professional Painting",
+    "text": "Professional painting services with premium paints and expert color consultation.",
+    "image": "m008"
+   },
+   {
+    "title": "Electrical Solutions",
+    "text": "Complete electrical solutions including lighting design and smart home automation.",
+    "image": "m009"
+   },
+   {
+    "title": "Custom Wardrobes",
+    "text": "Custom wardrobes designed to maximize space and organize your belongings perfectly.",
+    "image": "m010"
+   },
+   {
+    "title": "Turnkey Contracting",
+    "text": "Complete end-to-end project management from design to final handover.",
+    "image": "m011"
+   },
+   {
+    "title": "Villa Interiors",
+    "text": "Luxury villa interior designs that combine elegance with contemporary living.",
+    "image": "m012"
+   },
+   {
+    "title": "Commercial Interiors",
+    "text": "Professional commercial spaces designed for productivity and brand excellence.",
+    "image": "m013"
+   }
+  ]
+ },
+ "highlights": {
+  "heading": "Why Choose Vicky Infra Design Studio?",
+  "items": [
+   {
+    "title": "Quality First",
+    "text": "We never compromise on quality. Every material, every finish, every detail is chosen with care."
+   },
+   {
+    "title": "Timely Delivery",
+    "text": "Respect for your time is paramount. We deliver projects on schedule without compromising quality."
+   },
+   {
+    "title": "Innovation",
+    "text": "We stay ahead of design trends and incorporate the latest technologies for modern living."
+   },
+   {
+    "title": "Client-Centric",
+    "text": "Your vision guides our design process. We listen, understand, and deliver exactly what you envision."
+   }
+  ]
+ },
+ "featured": {
+  "heading": "Our Featured Projects",
+  "images": [
+   "m020",
+   "m023",
+   "m048",
+   "m064"
+  ]
+ },
+ "stats": {
+  "items": [
+   {
+    "value": "500+",
+    "label": "Homes Delivered"
+   },
+   {
+    "value": "5+",
+    "label": "Years Experience"
+   },
+   {
+    "value": "30 Days",
+    "label": "Assured Delivery"
+   }
+  ]
+ },
+ "testimonials": {
+  "heading": "What Our Clients Say",
+  "intro": "Don't just take our word for it. Here's what our satisfied clients have to say about their experience with us.",
+  "items": [
+   {
+    "quote": "\"Really very satisfying work done and finishing is like amazing, the most appreciative point is interaction with customer is very good and time to time updates were shared regarding work outlook. Apart from this the time maintenance is outstanding in the perfect deals. In a word the word is just mesmerizing finnal look is beyond standard in the promised timming. Work is just out of speech..👌👌\"",
+    "name": "Google Review",
+    "role": ""
+   },
+   {
+    "quote": "\"We are really satisfied your work and material also very good ,Time to time updated . Excellent and Really appreciated your work\"",
+    "name": "Saritha Reddy",
+    "role": ""
+   },
+   {
+    "quote": "\"Vicky Infra Design Studio exceeded my expectations! Their team delivered exceptional design solutions, blending creativity with functionality. The attention to detail and commitment to quality were impressive. Highly recommend for innovative and client-centric design services.\"",
+    "name": "Neeraj Kumar",
+    "role": ""
+   },
+   {
+    "quote": "\"I recently worked with Vicky Infra Design Studio for a home renovation project, and I couldn't be happier with the results! Their team was professional, responsive, and attentive to our needs. From conceptualization to completion, they ensured that every detail was meticulously taken care of. The final result exceeded our expectations, and our home now looks stunning.\"",
+    "name": "Karthik edits official",
+    "role": ""
+   },
+   {
+    "quote": "\"I think this business was excellent and v v good planing to organise to serveval to all the Coustomer s Worth for money and all the best for your future grap i think you can do it very shortly Tan q 🤝🤝🤝🤝🤝🤝\"",
+    "name": "Ram Babu",
+    "role": ""
+   }
+  ]
+ },
+ "aboutPage": {
+  "heading": "About Vicky Infra",
+  "intro": [
+   "Founded with a passion for creating beautiful, functional spaces, Vicky Infra Design Studio has been transforming homes and commercial spaces across Hyderabad for over 5 years.",
+   "We believe that great design isn't just about aesthetics—it's about creating spaces that enhance your lifestyle, reflect your personality, and provide comfort for years to come. Our approach combines creativity with functionality, ensuring every project is both beautiful and practical.",
+   "From our base in Kompally, Hyderabad, we've had the privilege of working with homeowners, architects, and developers to create spaces that truly make a difference in people's lives."
+  ],
+  "sections": [
+   {
+    "heading": "Our Mission",
+    "paragraphs": [
+     "To transform spaces into beautiful, functional environments that enhance the quality of life for our clients. We're committed to delivering exceptional design solutions that combine aesthetics, functionality, and sustainability."
+    ]
+   },
+   {
+    "heading": "Our Vision",
+    "paragraphs": [
+     "To be recognized as the leading interior design studio in Hyderabad, known for innovative designs, exceptional quality, and unparalleled customer service. We envision creating spaces that inspire and delight for generations."
+    ]
+   },
+   {
+    "heading": "Our Core Values",
+    "paragraphs": [
+     "These principles guide everything we do, from the initial consultation to the final handover of your dream space."
+    ]
+   },
+   {
+    "heading": "Our Journey",
+    "paragraphs": [
+     "From humble beginnings to becoming a trusted name in interior design, here's how we've grown over the years.",
+     "Started with a vision to transform spaces and create beautiful homes.",
+     "Reached our first major milestone with 100 successfully completed projects.",
+     "Expanded our services to include turnkey contracting and commercial projects.",
+     "Celebrating over 500 happy clients and continuing to grow our impact."
+    ]
+   },
+   {
+    "heading": "Our Featured Projects",
+    "paragraphs": [
+     "Explore our portfolio of stunning interior transformations. Each project showcases our commitment to excellence and attention to detail.",
+     "These projects represent our expertise in creating beautiful, functional spaces that reflect our clients' unique personalities and lifestyles. From modern minimalism to traditional elegance, we bring every vision to life."
+    ]
+   }
+  ],
+  "images": [
+   "m001",
+   "m014",
+   "m015"
+  ]
+ },
+ "servicePages": [
+  {
+   "slug": "transform-your-kitchen-dreams-into-reality",
+   "title": "Transform Your Kitchen Dreams Into Reality",
+   "paragraphs": [
+    "Experience the perfect blend of functionality and aesthetics with our custom modular kitchen designs.",
+    "Our modular kitchens incorporate advanced technology and premium materials for superior functionality."
+   ],
+   "list": [],
+   "images": [
+    "m002",
+    "m032",
+    "m033",
+    "m034",
+    "m028"
+   ]
+  },
+  {
+   "slug": "create-your-perfect-master-bedroom-sanctuary",
+   "title": "Create Your Perfect Master Bedroom Sanctuary",
+   "paragraphs": [
+    "Transform your bedroom into a luxurious retreat that reflects your personality and provides ultimate comfort.",
+    "Our master bedroom designs incorporate advanced planning and luxury materials for ultimate comfort.",
+    "Discover how our master bedroom designs enhance your daily life and well-being."
+   ],
+   "list": [],
+   "images": [
+    "m003",
+    "m020",
+    "m035",
+    "m036",
+    "m037"
+   ]
+  },
+  {
+   "slug": "children-bedroom-design",
+   "title": "Children Bedroom Design",
+   "paragraphs": [
+    "Create magical, safe, and functional spaces where your children can sleep, play, and grow. Our children's bedroom designs combine creativity with practicality to nurture young minds.",
+    "We understand that children's bedrooms are more than just sleeping spaces. They're environments for growth, creativity, and imagination.",
+    "From toddler rooms to teenage havens, we create spaces that evolve with your child's needs and preferences."
+   ],
+   "list": [],
+   "images": [
+    "m004",
+    "m038",
+    "m039",
+    "m040",
+    "m041"
+   ]
+  },
+  {
+   "slug": "elevate-your-space-with-designer-ceilings",
+   "title": "Elevate Your Space with Designer Ceilings",
+   "paragraphs": [
+    "False ceilings have evolved from being merely functional elements to becoming the crowning glory of interior design. At Vicky Infra Design Studio, we specialize in creating stunning ceiling solutions that not only enhance the visual appeal of your space but also solve practical challenges like lighting integration, acoustics, and climate control.",
+    "Our false ceiling designs serve multiple purposes beyond aesthetics. They provide an excellent platform for installing modern LED lighting systems, creating layered illumination that can dramatically transform the ambiance of any room. Whether you want subtle cove lighting for a romantic dinner setting or bright task lighting for a home office, our ceiling designs accommodate all your lighting needs seamlessly.",
+    "We understand that every space has unique requirements. In bedrooms, we focus on creating serene, cocoon-like environments with soft lighting and smooth finishes. For living areas, we design dynamic ceilings that can serve as conversation starters while maintaining functionality. In commercial spaces, we prioritize acoustics and maintenance accessibility while ensuring the design reflects your brand identity.",
+    "Our expertise extends across various materials and techniques. From classic gypsum board installations to intricate POP (Plaster of Paris) work, we choose the right material based on your space's requirements, budget, and design goals. Our team is skilled in creating everything from simple step ceilings to complex geometric patterns and even curved, flowing designs that add architectural interest.",
+    "Safety and durability are paramount in our installations. We use only ISI-certified materials and follow strict quality protocols. Our false ceilings are designed to withstand humidity, temperature variations, and normal wear and tear while maintaining their appearance for years. We also ensure proper ventilation and include maintenance access panels where necessary.",
+    "The installation process is carefully planned to minimize disruption to your daily routine. Our experienced craftsmen work efficiently and cleanly, ensuring that your space remains livable throughout the project. We coordinate with electricians and other trades to ensure seamless integration of all systems within the ceiling structure."
+   ],
+   "list": [],
+   "images": [
+    "m005",
+    "m042",
+    "m043",
+    "m044",
+    "m045"
+   ]
+  },
+  {
+   "slug": "designer-tv-units-and-entertainment-centers",
+   "title": "Designer TV Units & Entertainment Centers",
+   "paragraphs": [
+    "In today's entertainment-focused homes, the TV unit has evolved from a simple stand to a sophisticated entertainment center that serves as the focal point of your living space. At Vicky Infra Design Studio, we design TV units that seamlessly blend form and function, creating organized, stylish spaces that enhance your viewing experience while maintaining the aesthetic appeal of your room.",
+    "Our TV unit designs address the common challenge of cable management that plagues most entertainment setups. We incorporate intelligent routing systems that keep all wires and cables hidden while maintaining easy access for maintenance and upgrades. This results in a clean, clutter-free appearance that allows your entertainment center to be a design feature rather than an eyesore.",
+    "Understanding that modern entertainment systems involve multiple components – gaming consoles, sound systems, streaming devices, and media storage – we design comprehensive storage solutions. Each component gets its designated space with proper ventilation, easy access, and protection from dust and damage. Our designs accommodate current equipment while providing flexibility for future additions.",
+    "We pay special attention to the viewing experience itself. Our TV units are designed considering optimal viewing angles, ambient lighting effects, and room acoustics. We can integrate LED backlighting behind the TV to reduce eye strain and create a cinematic ambiance. For larger rooms, we design entertainment walls that make the TV appear as a seamless part of the architectural design.",
+    "Material selection is crucial for TV units as they need to support significant weight while looking elegant. We use engineered wood, premium laminates, and metal accents to create units that are both sturdy and stylish. Our finishes range from contemporary high-gloss to warm wood textures, ensuring your TV unit complements your interior design theme perfectly.",
+    "Installation is handled with precision, considering wall mounting requirements, electrical connections, and proper weight distribution. Our experienced team ensures that your TV unit is not only beautiful but also safe and functional for years to come. We also provide guidance on optimal placement and can coordinate with electricians for perfect integration."
+   ],
+   "list": [],
+   "images": [
+    "m006",
+    "m046",
+    "m047",
+    "m048",
+    "m049"
+   ]
+  },
+  {
+   "slug": "see-your-dreams-in-3d-reality",
+   "title": "See Your Dreams in 3D Reality",
+   "paragraphs": [
+    "Imagine being able to walk through your redesigned space before a single piece of furniture is moved or a wall is painted. At Vicky Infra Design Studio, our cutting-edge 3D design and visualization services make this possible, eliminating guesswork and ensuring you're completely confident in your design decisions before any construction begins.",
+    "Our 3D visualization process begins with detailed measurements and understanding of your space, followed by creating accurate digital models that serve as the foundation for all design work. We use professional-grade software that allows us to create photorealistic renderings that are so detailed, you can see how light filters through windows at different times of day, how textures look under various lighting conditions, and how colors interact with each other.",
+    "What sets our 3D design service apart is the level of detail and accuracy we achieve. Every element in your visualization – from the grain pattern in wood furniture to the way fabric drapes on upholstery – is rendered with precision. This attention to detail ensures that what you see in the 3D model is exactly what you'll get in your finished space.",
+    "We create multiple views of each space, allowing you to see your design from various angles and perspectives. This comprehensive visual approach helps you understand how the design flows from room to room and how different elements work together to create a cohesive aesthetic. You can virtually walk through your space, examining every corner and detail.",
+    "Our design process is highly collaborative. We present initial 3D models for your review and incorporate your feedback through unlimited revisions until you're completely satisfied. This iterative approach ensures that the final design perfectly matches your vision and lifestyle needs. We can easily swap out materials, colors, and furniture pieces in the 3D model, allowing you to explore different options quickly.",
+    "Beyond just showing you how your space will look, our 3D models serve as precise blueprints for construction and installation teams. This reduces errors during implementation and ensures that the final result matches the approved design exactly. The detailed visualizations also help contractors understand the project requirements clearly, leading to smoother execution and better results."
+   ],
+   "list": [],
+   "images": [
+    "m007",
+    "m051"
+   ]
+  },
+  {
+   "slug": "transform-walls-with-professional-painting",
+   "title": "Transform Walls with Professional Painting",
+   "paragraphs": [
+    "A fresh coat of paint can completely transform any space, but the difference between amateur and professional painting is dramatic. At Vicky Infra Design Studio, our professional painting services combine expert craftsmanship, premium materials, and meticulous attention to detail to deliver results that enhance your space's beauty and durability for years to come.",
+    "Our painting process begins long before the first brushstroke. We conduct thorough surface preparation, which is the foundation of any lasting paint job. This includes cleaning, sanding, filling cracks and holes, and applying appropriate primers. Many DIY projects fail because this crucial step is rushed or skipped entirely. Our experienced painters understand that proper preparation is what separates a professional finish from an amateur attempt.",
+    "Color selection can make or break your interior design, which is why we offer comprehensive color consultation services. Our experts understand color psychology, how different lighting affects color appearance, and how to create cohesive color schemes that flow naturally throughout your space. We consider factors like room size, natural light, existing furnishings, and your personal preferences to recommend colors that will make you love your space.",
+    "We exclusively use premium paint brands known for their durability, coverage, and color retention. These high-quality paints not only look better initially but maintain their appearance longer, resisting fading, chipping, and wear. Our paint selection includes eco-friendly options with low VOC content, ensuring your indoor air quality remains healthy while achieving beautiful results.",
+    "Our expertise extends beyond basic wall painting to include specialized techniques like textured finishes, decorative painting, and accent walls. Whether you want a subtle texture to add visual interest or a bold accent wall to serve as a focal point, our skilled painters can execute complex techniques that add character and sophistication to your space.",
+    "Quality control is paramount in our painting process. We protect your furniture and floors with premium drop cloths and plastic sheeting, ensure clean, straight lines with professional-grade painter's tape, and conduct thorough final inspections to guarantee perfection. Our commitment to cleanliness means we leave your space ready to enjoy immediately, with no cleanup required from you."
+   ],
+   "list": [],
+   "images": [
+    "m008",
+    "m052",
+    "m053"
+   ]
+  },
+  {
+   "slug": "modern-electrical-solutions-for-smart-homes",
+   "title": "Modern Electrical Solutions for Smart Homes",
+   "paragraphs": [
+    "Modern homes demand electrical systems that go far beyond basic lighting and power outlets. At Vicky Infra Design Studio, our electrical solutions integrate cutting-edge technology with safety-first design principles to create smart, efficient, and future-ready electrical systems that enhance your lifestyle while reducing energy consumption and operational costs.",
+    "Our approach to electrical design begins with a comprehensive assessment of your current and future power needs. We consider everything from basic lighting and appliances to advanced home automation systems, electric vehicle charging stations, and renewable energy integration. This forward-thinking approach ensures your electrical system can adapt to changing technology and lifestyle requirements without major overhauls.",
+    "Safety is our paramount concern in all electrical work. We strictly adhere to Indian electrical codes and international safety standards, using only ISI-certified components and following proper installation procedures. Our systems include advanced safety features like RCBO (Residual Current Breaker with Overcurrent) protection, surge protection devices, and properly designed earthing systems that protect your family and property from electrical hazards.",
+    "Smart home automation is increasingly becoming a standard expectation rather than a luxury. Our electrical solutions seamlessly integrate smart switches, dimmers, sensors, and control systems that allow you to manage lighting, fans, and appliances remotely through smartphone apps or voice commands. These systems not only provide convenience but also contribute significantly to energy savings through intelligent scheduling and usage monitoring.",
+    "LED lighting design is a specialty area where we excel, creating layered lighting schemes that enhance the ambiance while minimizing energy consumption. We design systems that incorporate ambient, task, and accent lighting, each controllable independently to create the perfect atmosphere for any occasion. Our LED solutions can reduce lighting energy consumption by up to 80% compared to traditional incandescent lighting.",
+    "For homes and businesses requiring uninterrupted power supply, we design and install emergency backup systems including inverters, UPS systems, and generator integration. Our backup solutions are tailored to your critical power needs, ensuring seamless transition during power outages and protecting sensitive electronics from power fluctuations."
+   ],
+   "list": [],
+   "images": [
+    "m009",
+    "m054",
+    "m055"
+   ]
+  },
+  {
+   "slug": "custom-wardrobes-that-maximize-space",
+   "title": "Custom Wardrobes That Maximize Space",
+   "paragraphs": [
+    "A well-designed wardrobe is more than just storage – it's a personal organization system that simplifies your daily routine and enhances your bedroom's aesthetics. At Vicky Infra Design Studio, we create custom wardrobes that are precisely tailored to your clothing collection, lifestyle habits, and space constraints, ensuring every item has its perfect place.",
+    "Our wardrobe design process begins with understanding your storage needs through detailed consultation. We assess your clothing types, accessories, seasonal storage requirements, and daily usage patterns. This comprehensive analysis allows us to create internal configurations that maximize efficiency – from dedicated sections for hanging clothes of different lengths to specialized compartments for shoes, ties, scarves, and jewelry.",
+    "Space optimization is at the heart of our design philosophy. Whether you have a spacious walk-in closet or a compact bedroom corner, we design wardrobes that utilize every inch effectively. Our solutions include floor-to-ceiling designs that maximize vertical space, corner wardrobes that make use of awkward angles, and sliding door systems that don't require clearance space like traditional hinged doors.",
+    "The choice of materials and hardware significantly impacts both the durability and functionality of your wardrobe. We use premium-grade engineered wood that resists warping and moisture damage, combined with high-quality hardware from trusted brands. Our soft-close mechanisms ensure smooth, quiet operation, while adjustable shelving systems allow you to reconfigure storage as your needs change over time.",
+    "Aesthetics play a crucial role in our wardrobe designs. We offer a wide range of finishes, from classic wood grains to contemporary high-gloss surfaces, ensuring your wardrobe complements your bedroom's overall design theme. Mirror integration not only serves functional purposes but also helps create an illusion of larger space, making your bedroom feel more expansive and bright.",
+    "Modern wardrobe design incorporates intelligent features that enhance usability. We include LED lighting systems that automatically illuminate when doors are opened, making it easy to find items even in low light conditions. Pull-out drawers, rotating shoe racks, and accessory organizers transform your wardrobe into a highly functional dressing area that rivals professional boutique storage systems."
+   ],
+   "list": [],
+   "images": [
+    "m010",
+    "m056",
+    "m057",
+    "m058",
+    "m059"
+   ]
+  },
+  {
+   "slug": "complete-turnkey-interior-solutions",
+   "title": "Complete Turnkey Interior Solutions",
+   "paragraphs": [
+    "Embarking on an interior design project can be overwhelming – coordinating multiple vendors, managing timelines, ensuring quality standards, and staying within budget. At Vicky Infra Design Studio, our turnkey contracting services eliminate all these challenges by providing you with a single point of contact for your entire interior transformation journey, from initial concept to final handover.",
+    "Our turnkey approach means we handle every aspect of your project, including design development, material procurement, vendor coordination, quality control, timeline management, and project execution. This comprehensive service model ensures seamless communication, consistent quality standards, and adherence to agreed timelines and budgets. You can focus on your daily life while we transform your space exactly as envisioned.",
+    "Project management is at the core of our turnkey services. Our experienced project managers create detailed schedules, coordinate between different trades, monitor progress daily, and provide regular updates to keep you informed throughout the process. We use proven project management methodologies that have been refined through hundreds of successful projects, ensuring efficient resource utilization and timely completion.",
+    "Quality control is maintained through rigorous inspection processes at every stage of the project. Our quality assurance team conducts regular site visits, material inspections, and workmanship evaluations to ensure everything meets our high standards and your expectations. We address any issues immediately, preventing small problems from becoming major delays or quality compromises.",
+    "Material sourcing is handled through our established network of trusted suppliers and manufacturers. We leverage our relationships and bulk purchasing power to secure premium materials at competitive prices, passing the cost benefits to our clients. Our procurement team ensures all materials meet quality specifications and are delivered on schedule to prevent project delays.",
+    "Our skilled workforce includes experienced carpenters, electricians, painters, and other specialists who work as a coordinated team under expert supervision. Regular training programs ensure our craftsmen stay updated with the latest techniques and quality standards. This integrated approach results in superior workmanship and faster project completion compared to managing multiple independent contractors."
+   ],
+   "list": [],
+   "images": [
+    "m011",
+    "m060",
+    "m061"
+   ]
+  },
+  {
+   "slug": "villa-interiors",
+   "title": "Villa Interiors",
+   "paragraphs": [
+    "Transform your villa into a masterpiece of luxury living with our comprehensive interior design services. From architectural planning to the finest finishing touches, we create spaces that reflect sophistication and comfort.",
+    "Our villa interior services combine advanced technology with luxury design to create exceptional living spaces.",
+    "Experience the advantages of choosing our premium villa interior design services."
+   ],
+   "list": [],
+   "images": [
+    "m012",
+    "m030",
+    "m062",
+    "m063",
+    "m049"
+   ]
+  },
+  {
+   "slug": "commercial-interiors",
+   "title": "Commercial Interiors",
+   "paragraphs": [
+    "Design professional commercial spaces that inspire productivity and reflect your brand excellence. From corporate offices to retail spaces, we create environments that drive business success.",
+    "Our commercial interior services integrate modern technology with functional design for optimal business environments.",
+    "Discover how our commercial interior design services can transform your business environment."
+   ],
+   "list": [],
+   "images": [
+    "m013",
+    "m064",
+    "m065"
+   ]
+  }
+ ],
+ "process": {
+  "heading": "Our Process",
+  "intro": "",
+  "steps": [
+   {
+    "title": "Consultation",
+    "text": "Free initial consultation to understand your needs, preferences, and budget."
+   },
+   {
+    "title": "Design & Planning",
+    "text": "Create detailed 3D designs and project timeline with material specifications."
+   },
+   {
+    "title": "Approval & Agreement",
+    "text": "Review designs, finalize details, and sign the project agreement."
+   },
+   {
+    "title": "Execution",
+    "text": "Professional installation with regular quality checks and progress updates."
+   },
+   {
+    "title": "Handover",
+    "text": "Final inspection, cleanup, and project handover with warranty documentation."
+   }
+  ]
+ },
+ "team": {
+  "heading": "Meet Our Team",
+  "members": [
+   {
+    "name": "Vicky",
+    "role": "Founder & Lead Designer",
+    "paragraphs": [
+     "With over 5 years of experience, Vicky leads our design team with passion and expertise."
+    ]
+   },
+   {
+    "name": "Design Team",
+    "role": "Interior Designers",
+    "paragraphs": [
+     "Our certified designers bring creativity and technical expertise to every project."
+    ]
+   },
+   {
+    "name": "Project Managers",
+    "role": "Execution Specialists",
+    "paragraphs": [
+     "Ensuring seamless project delivery from concept to completion."
+    ]
+   }
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": "Our Portfolio",
+    "images": [
+     "m014",
+     "m015",
+     "m016",
+     "m017",
+     "m006",
+     "m018",
+     "m019",
+     "m020",
+     "m021",
+     "m005",
+     "m022",
+     "m001",
+     "m023",
+     "m024",
+     "m025",
+     "m026",
+     "m027",
+     "m028",
+     "m029",
+     "m030"
+    ]
+   }
+  ]
+ },
+ "contact": {
+  "heading": "Get In Touch",
+  "intro": "Ready to transform your space? Let's discuss your vision and create something extraordinary together. Our team is here to guide you through every step of your interior design journey."
+ },
+ "labels": {
+  "about": "About Us",
+  "services": "Services",
+  "gallery": "Portfolio",
+  "contact": "Contact Us"
+ },
+ "footer": {
+  "about": "Create stunning, functional interiors that reflect your personality. From modular kitchens to complete home makeovers, we bring your vision to life with premium quality and attention to detail.",
+  "services": [
+   "Modular Kitchen",
+   "Master Bedroom Design",
+   "False Ceiling Solutions",
+   "Custom Wardrobes",
+   "Turnkey Contracting",
+   "Villa Interiors"
+  ]
+ },
+ "images": [
+  {
+   "id": "m001",
+   "src": "/media/m001.webp",
+   "w": 1920,
+   "h": 1277,
+   "alt": "Our Portfolio by Vicky Infra Design Studio, photo 12"
+  },
+  {
+   "id": "m002",
+   "src": "/media/m002.webp",
+   "w": 1920,
+   "h": 1277,
+   "alt": "Transform Your Kitchen Dreams Into Reality by Vicky Infra Design Studio, photo 1"
+  },
+  {
+   "id": "m003",
+   "src": "/media/m003.webp",
+   "w": 1920,
+   "h": 1277,
+   "alt": "Create Your Perfect Master Bedroom Sanctuary by Vicky Infra Design Studio, photo 1"
+  },
+  {
+   "id": "m004",
+   "src": "/media/m004.webp",
+   "w": 1920,
+   "h": 1277,
+   "alt": "Children Bedroom Design by Vicky Infra Design Studio, photo 1"
+  },
+  {
+   "id": "m005",
+   "src": "/media/m005.webp",
+   "w": 1920,
+   "h": 1276,
+   "alt": "Elevate Your Space with Designer Ceilings by Vicky Infra Design Studio, photo 1"
+  },
+  {
+   "id": "m006",
+   "src": "/media/m006.webp",
+   "w": 1920,
+   "h": 1277,
+   "alt": "Designer TV Units & Entertainment Centers by Vicky Infra Design Studio, photo 1"
+  },
+  {
+   "id": "m007",
+   "src": "/media/m007.webp",
+   "w": 850,
+   "h": 567,
+   "alt": "See Your Dreams in 3D Reality by Vicky Infra Design Studio, photo 1"
+  },
+  {
+   "id": "m008",
+   "src": "/media/m008.webp",
+   "w": 612,
+   "h": 408,
+   "alt": "Transform Walls with Professional Painting by Vicky Infra Design Studio, photo 1"
+  },
+  {
+   "id": "m009",
+   "src": "/media/m009.webp",
+   "w": 612,
+   "h": 408,
+   "alt": "Modern Electrical Solutions for Smart Homes by Vicky Infra Design Studio, photo 1"
+  },
+  {
+   "id": "m010",
+   "src": "/media/m010.webp",
+   "w": 1277,
+   "h": 1920,
+   "alt": "Custom Wardrobes That Maximize Space by Vicky Infra Design Studio, photo 1"
+  },
+  {
+   "id": "m011",
+   "src": "/media/m011.webp",
+   "w": 626,
+   "h": 418,
+   "alt": "Complete Turnkey Interior Solutions by Vicky Infra Design Studio, photo 1"
+  },
+  {
+   "id": "m012",
+   "src": "/media/m012.webp",
+   "w": 1064,
+   "h": 708,
+   "alt": "Villa Interiors by Vicky Infra Design Studio, photo 1"
+  },
+  {
+   "id": "m013",
+   "src": "/media/m013.webp",
+   "w": 1920,
+   "h": 1097,
+   "alt": "Commercial Interiors by Vicky Infra Design Studio, photo 1"
+  },
+  {
+   "id": "m014",
+   "src": "/media/m014.webp",
+   "w": 1920,
+   "h": 1277,
+   "alt": "Our Portfolio by Vicky Infra Design Studio, photo 1"
+  },
+  {
+   "id": "m015",
+   "src": "/media/m015.webp",
+   "w": 1920,
+   "h": 1277,
+   "alt": "Our Portfolio by Vicky Infra Design Studio, photo 2"
+  },
+  {
+   "id": "m016",
+   "src": "/media/m016.webp",
+   "w": 1920,
+   "h": 1277,
+   "alt": "Our Portfolio by Vicky Infra Design Studio, photo 3"
+  },
+  {
+   "id": "m017",
+   "src": "/media/m017.webp",
+   "w": 1920,
+   "h": 1277,
+   "alt": "Our Portfolio by Vicky Infra Design Studio, photo 4"
+  },
+  {
+   "id": "m018",
+   "src": "/media/m018.webp",
+   "w": 1920,
+   "h": 1278,
+   "alt": "Our Portfolio by Vicky Infra Design Studio, photo 6"
+  },
+  {
+   "id": "m019",
+   "src": "/media/m019.webp",
+   "w": 1920,
+   "h": 1278,
+   "alt": "Our Portfolio by Vicky Infra Design Studio, photo 7"
+  },
+  {
+   "id": "m020",
+   "src": "/media/m020.webp",
+   "w": 1920,
+   "h": 1276,
+   "alt": "Create Your Perfect Master Bedroom Sanctuary by Vicky Infra Design Studio, photo 2"
+  },
+  {
+   "id": "m021",
+   "src": "/media/m021.webp",
+   "w": 1920,
+   "h": 1276,
+   "alt": "Our Portfolio by Vicky Infra Design Studio, photo 9"
+  },
+  {
+   "id": "m022",
+   "src": "/media/m022.webp",
+   "w": 1920,
+   "h": 1276,
+   "alt": "Our Portfolio by Vicky Infra Design Studio, photo 11"
+  },
+  {
+   "id": "m023",
+   "src": "/media/m023.webp",
+   "w": 1920,
+   "h": 1277,
+   "alt": "Our Portfolio by Vicky Infra Design Studio, photo 13"
+  },
+  {
+   "id": "m024",
+   "src": "/media/m024.webp",
+   "w": 1920,
+   "h": 1277,
+   "alt": "Our Portfolio by Vicky Infra Design Studio, photo 14"
+  },
+  {
+   "id": "m025",
+   "src": "/media/m025.webp",
+   "w": 1440,
+   "h": 1920,
+   "alt": "Our Portfolio by Vicky Infra Design Studio, photo 15"
+  },
+  {
+   "id": "m026",
+   "src": "/media/m026.webp",
+   "w": 1440,
+   "h": 1920,
+   "alt": "Our Portfolio by Vicky Infra Design Studio, photo 16"
+  },
+  {
+   "id": "m027",
+   "src": "/media/m027.webp",
+   "w": 1440,
+   "h": 1920,
+   "alt": "Our Portfolio by Vicky Infra Design Studio, photo 17"
+  },
+  {
+   "id": "m028",
+   "src": "/media/m028.webp",
+   "w": 1920,
+   "h": 1440,
+   "alt": "Transform Your Kitchen Dreams Into Reality by Vicky Infra Design Studio, photo 5"
+  },
+  {
+   "id": "m029",
+   "src": "/media/m029.webp",
+   "w": 1064,
+   "h": 708,
+   "alt": "Our Portfolio by Vicky Infra Design Studio, photo 19"
+  },
+  {
+   "id": "m030",
+   "src": "/media/m030.webp",
+   "w": 1064,
+   "h": 708,
+   "alt": "Villa Interiors by Vicky Infra Design Studio, photo 2"
+  },
+  {
+   "id": "m032",
+   "src": "/media/m032.webp",
+   "w": 1824,
+   "h": 1213,
+   "alt": "Transform Your Kitchen Dreams Into Reality by Vicky Infra Design Studio, photo 2"
+  },
+  {
+   "id": "m033",
+   "src": "/media/m033.webp",
+   "w": 1920,
+   "h": 1276,
+   "alt": "Transform Your Kitchen Dreams Into Reality by Vicky Infra Design Studio, photo 3"
+  },
+  {
+   "id": "m034",
+   "src": "/media/m034.webp",
+   "w": 1920,
+   "h": 1277,
+   "alt": "Transform Your Kitchen Dreams Into Reality by Vicky Infra Design Studio, photo 4"
+  },
+  {
+   "id": "m035",
+   "src": "/media/m035.webp",
+   "w": 1824,
+   "h": 1213,
+   "alt": "Create Your Perfect Master Bedroom Sanctuary by Vicky Infra Design Studio, photo 3"
+  },
+  {
+   "id": "m036",
+   "src": "/media/m036.webp",
+   "w": 1440,
+   "h": 1920,
+   "alt": "Create Your Perfect Master Bedroom Sanctuary by Vicky Infra Design Studio, photo 4"
+  },
+  {
+   "id": "m037",
+   "src": "/media/m037.webp",
+   "w": 1920,
+   "h": 1440,
+   "alt": "Create Your Perfect Master Bedroom Sanctuary by Vicky Infra Design Studio, photo 5"
+  },
+  {
+   "id": "m038",
+   "src": "/media/m038.webp",
+   "w": 1920,
+   "h": 1277,
+   "alt": "Children Bedroom Design by Vicky Infra Design Studio, photo 2"
+  },
+  {
+   "id": "m039",
+   "src": "/media/m039.webp",
+   "w": 1920,
+   "h": 1277,
+   "alt": "Children Bedroom Design by Vicky Infra Design Studio, photo 3"
+  },
+  {
+   "id": "m040",
+   "src": "/media/m040.webp",
+   "w": 1920,
+   "h": 1277,
+   "alt": "Children Bedroom Design by Vicky Infra Design Studio, photo 4"
+  },
+  {
+   "id": "m041",
+   "src": "/media/m041.webp",
+   "w": 1920,
+   "h": 1277,
+   "alt": "Children Bedroom Design by Vicky Infra Design Studio, photo 5"
+  },
+  {
+   "id": "m042",
+   "src": "/media/m042.webp",
+   "w": 1920,
+   "h": 1276,
+   "alt": "Elevate Your Space with Designer Ceilings by Vicky Infra Design Studio, photo 2"
+  },
+  {
+   "id": "m043",
+   "src": "/media/m043.webp",
+   "w": 1920,
+   "h": 1276,
+   "alt": "Elevate Your Space with Designer Ceilings by Vicky Infra Design Studio, photo 3"
+  },
+  {
+   "id": "m044",
+   "src": "/media/m044.webp",
+   "w": 1920,
+   "h": 1277,
+   "alt": "Elevate Your Space with Designer Ceilings by Vicky Infra Design Studio, photo 4"
+  },
+  {
+   "id": "m045",
+   "src": "/media/m045.webp",
+   "w": 1440,
+   "h": 1920,
+   "alt": "Elevate Your Space with Designer Ceilings by Vicky Infra Design Studio, photo 5"
+  },
+  {
+   "id": "m046",
+   "src": "/media/m046.webp",
+   "w": 1920,
+   "h": 1276,
+   "alt": "Designer TV Units & Entertainment Centers by Vicky Infra Design Studio, photo 2"
+  },
+  {
+   "id": "m047",
+   "src": "/media/m047.webp",
+   "w": 1920,
+   "h": 1276,
+   "alt": "Designer TV Units & Entertainment Centers by Vicky Infra Design Studio, photo 3"
+  },
+  {
+   "id": "m048",
+   "src": "/media/m048.webp",
+   "w": 1920,
+   "h": 1440,
+   "alt": "Designer TV Units & Entertainment Centers by Vicky Infra Design Studio, photo 4"
+  },
+  {
+   "id": "m049",
+   "src": "/media/m049.webp",
+   "w": 1064,
+   "h": 708,
+   "alt": "Designer TV Units & Entertainment Centers by Vicky Infra Design Studio, photo 5"
+  },
+  {
+   "id": "m051",
+   "src": "/media/m051.webp",
+   "w": 1080,
+   "h": 654,
+   "alt": "See Your Dreams in 3D Reality by Vicky Infra Design Studio, photo 2"
+  },
+  {
+   "id": "m052",
+   "src": "/media/m052.webp",
+   "w": 612,
+   "h": 425,
+   "alt": "Transform Walls with Professional Painting by Vicky Infra Design Studio, photo 2"
+  },
+  {
+   "id": "m053",
+   "src": "/media/m053.webp",
+   "w": 612,
+   "h": 408,
+   "alt": "Transform Walls with Professional Painting by Vicky Infra Design Studio, photo 3"
+  },
+  {
+   "id": "m054",
+   "src": "/media/m054.webp",
+   "w": 612,
+   "h": 408,
+   "alt": "Modern Electrical Solutions for Smart Homes by Vicky Infra Design Studio, photo 2"
+  },
+  {
+   "id": "m055",
+   "src": "/media/m055.webp",
+   "w": 612,
+   "h": 409,
+   "alt": "Modern Electrical Solutions for Smart Homes by Vicky Infra Design Studio, photo 3"
+  },
+  {
+   "id": "m056",
+   "src": "/media/m056.webp",
+   "w": 1920,
+   "h": 1276,
+   "alt": "Custom Wardrobes That Maximize Space by Vicky Infra Design Studio, photo 2"
+  },
+  {
+   "id": "m057",
+   "src": "/media/m057.webp",
+   "w": 1920,
+   "h": 1277,
+   "alt": "Custom Wardrobes That Maximize Space by Vicky Infra Design Studio, photo 3"
+  },
+  {
+   "id": "m058",
+   "src": "/media/m058.webp",
+   "w": 1920,
+   "h": 1440,
+   "alt": "Custom Wardrobes That Maximize Space by Vicky Infra Design Studio, photo 4"
+  },
+  {
+   "id": "m059",
+   "src": "/media/m059.webp",
+   "w": 1440,
+   "h": 1920,
+   "alt": "Custom Wardrobes That Maximize Space by Vicky Infra Design Studio, photo 5"
+  },
+  {
+   "id": "m060",
+   "src": "/media/m060.webp",
+   "w": 1000,
+   "h": 725,
+   "alt": "Complete Turnkey Interior Solutions by Vicky Infra Design Studio, photo 2"
+  },
+  {
+   "id": "m061",
+   "src": "/media/m061.webp",
+   "w": 715,
+   "h": 378,
+   "alt": "Complete Turnkey Interior Solutions by Vicky Infra Design Studio, photo 3"
+  },
+  {
+   "id": "m062",
+   "src": "/media/m062.webp",
+   "w": 1064,
+   "h": 708,
+   "alt": "Villa Interiors by Vicky Infra Design Studio, photo 3"
+  },
+  {
+   "id": "m063",
+   "src": "/media/m063.webp",
+   "w": 1064,
+   "h": 708,
+   "alt": "Villa Interiors by Vicky Infra Design Studio, photo 4"
+  },
+  {
+   "id": "m064",
+   "src": "/media/m064.webp",
+   "w": 1920,
+   "h": 1280,
+   "alt": "Commercial Interiors by Vicky Infra Design Studio, photo 2"
+  },
+  {
+   "id": "m065",
+   "src": "/media/m065.webp",
+   "w": 1920,
+   "h": 1097,
+   "alt": "Commercial Interiors by Vicky Infra Design Studio, photo 3"
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "from": "/",
+   "label": "Home",
+   "kind": "home"
+  },
+  {
+   "path": "/about",
+   "from": "/about",
+   "label": "About Us",
+   "kind": "about",
+   "more": "about-more"
+  },
+  {
+   "path": "/gallery",
+   "from": "/gallery",
+   "label": "Gallery",
+   "kind": "gallery",
+   "more": "gallery-more"
+  },
+  {
+   "path": "/contact",
+   "from": "/contact",
+   "label": "Contact",
+   "kind": "contact",
+   "more": "contact-more"
+  },
+  {
+   "path": "/services",
+   "from": "/services",
+   "label": "Our Premium Services",
+   "kind": "process",
+   "more": "services-more"
+  },
+  {
+   "path": "/services/modular-kitchen",
+   "from": "/services/modular-kitchen",
+   "label": "Transform Your Kitchen Dreams Into Reality",
+   "kind": "service",
+   "ref": "transform-your-kitchen-dreams-into-reality",
+   "more": "services-modular-kitchen-more"
+  },
+  {
+   "path": "/services/master-bedroom-design",
+   "from": "/services/master-bedroom-design",
+   "label": "Create Your Perfect Master Bedroom Sanctuary",
+   "kind": "service",
+   "ref": "create-your-perfect-master-bedroom-sanctuary",
+   "more": "services-master-bedroom-design-more"
+  },
+  {
+   "path": "/services/children-bedroom-design",
+   "from": "/services/children-bedroom-design",
+   "label": "Children Bedroom Design",
+   "kind": "service",
+   "ref": "children-bedroom-design",
+   "more": "services-children-bedroom-design-more"
+  },
+  {
+   "path": "/services/false-ceiling-solutions",
+   "from": "/services/false-ceiling-solutions",
+   "label": "Elevate Your Space with Designer Ceilings",
+   "kind": "service",
+   "ref": "elevate-your-space-with-designer-ceilings",
+   "more": "services-false-ceiling-solutions-more"
+  },
+  {
+   "path": "/services/tv-units",
+   "from": "/services/tv-units",
+   "label": "Designer TV Units & Entertainment Centers",
+   "kind": "service",
+   "ref": "designer-tv-units-and-entertainment-centers",
+   "more": "services-tv-units-more"
+  },
+  {
+   "path": "/services/3d-design",
+   "from": "/services/3d-design",
+   "label": "See Your Dreams in 3D Reality",
+   "kind": "service",
+   "ref": "see-your-dreams-in-3d-reality",
+   "more": "services-3d-design-more"
+  },
+  {
+   "path": "/services/professional-painting",
+   "from": "/services/professional-painting",
+   "label": "Transform Walls with Professional Painting",
+   "kind": "service",
+   "ref": "transform-walls-with-professional-painting",
+   "more": "services-professional-painting-more"
+  },
+  {
+   "path": "/services/electrical-solutions",
+   "from": "/services/electrical-solutions",
+   "label": "Modern Electrical Solutions for Smart Homes",
+   "kind": "service",
+   "ref": "modern-electrical-solutions-for-smart-homes",
+   "more": "services-electrical-solutions-more"
+  },
+  {
+   "path": "/services/custom-wardrobes",
+   "from": "/services/custom-wardrobes",
+   "label": "Custom Wardrobes That Maximize Space",
+   "kind": "service",
+   "ref": "custom-wardrobes-that-maximize-space",
+   "more": "services-custom-wardrobes-more"
+  },
+  {
+   "path": "/services/turnkey-contracting",
+   "from": "/services/turnkey-contracting",
+   "label": "Complete Turnkey Interior Solutions",
+   "kind": "service",
+   "ref": "complete-turnkey-interior-solutions",
+   "more": "services-turnkey-contracting-more"
+  },
+  {
+   "path": "/services/villa-interiors",
+   "from": "/services/villa-interiors",
+   "label": "Villa Interiors",
+   "kind": "service",
+   "ref": "villa-interiors",
+   "more": "services-villa-interiors-more"
+  },
+  {
+   "path": "/services/commercial-interiors",
+   "from": "/services/commercial-interiors",
+   "label": "Commercial Interiors",
+   "kind": "service",
+   "ref": "commercial-interiors",
+   "more": "services-commercial-interiors-more"
+  }
+ ],
+ "menu": [
+  {
+   "label": "Home",
+   "path": "/",
+   "children": []
+  },
+  {
+   "label": "About Us",
+   "path": "/about",
+   "children": []
+  },
+  {
+   "label": "Gallery",
+   "path": "/gallery",
+   "children": []
+  },
+  {
+   "label": "Contact",
+   "path": "/contact",
+   "children": []
+  },
+  {
+   "label": "Our Premium Services",
+   "path": "/services",
+   "children": []
+  }
+ ],
+ "extraPages": [
+  {
+   "id": "about-more",
+   "title": "About Us",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "500+ Projects",
+     "paragraphs": [
+      "Our passionate team of designers, project managers, and craftspeople work together to bring your vision to life."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Ready to Work With Us?",
+     "paragraphs": [
+      "Let's discuss your project and see how we can transform your space into something extraordinary.",
+      "Get Started Today View Our Services"
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "gallery-more",
+   "title": "Gallery",
+   "intro": [
+    "Explore our collection of stunning interior designs that showcase our commitment to creating beautiful, functional spaces that reflect our clients' unique personalities."
+   ],
+   "sections": [
+    {
+     "heading": "Ready to Transform Your Space?",
+     "paragraphs": [
+      "Let us create a beautiful, functional space that reflects your unique style and meets your needs."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "contact-more",
+   "title": "Contact",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Send Us a Message",
+     "paragraphs": [
+      "Fill out the form below and we'll get back to you within 24 hours with a personalized consultation."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Contact Information",
+     "paragraphs": [
+      "Reach out to us through any of these channels. We're here to help bring your design vision to life."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "services-more",
+   "title": "Our Premium Services",
+   "intro": [
+    "From concept to completion, we offer comprehensive interior design services that transform your space into a masterpiece of functionality and beauty. Each service is crafted with precision and delivered with excellence."
+   ],
+   "sections": [
+    {
+     "heading": "Modular Kitchen Design",
+     "paragraphs": [
+      "Transform your cooking space with our custom-designed modular kitchens that blend style with functionality."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Professional Excellence",
+     "paragraphs": [
+      "Expert craftsmanship with attention to every detail",
+      "Starting from ₹80 per sq ft",
+      "Create stunning visual appeal with our elegant false ceiling designs that enhance lighting and acoustics.",
+      "Design entertainment spaces that combine style with smart storage and cable management solutions.",
+      "See your dream space before construction with our photorealistic 3D designs and virtual walkthroughs.",
+      "Starting from ₹25 per sq ft",
+      "Transform your walls with premium paints and expert application techniques for a flawless finish.",
+      "Complete electrical services including modern lighting design and smart home automation systems.",
+      "Starting from ₹1,200 per sq ft",
+      "Maximize your storage with custom-designed wardrobes that organize your belongings perfectly.",
+      "Complete end-to-end project management from design conceptualization to final handover.",
+      "We follow a systematic approach to ensure your project is completed to perfection, on time, and within budget."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Our Guarantees",
+     "paragraphs": [
+      "We stand behind our work with comprehensive warranties and guarantees that give you peace of mind."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Quality Guarantee",
+     "paragraphs": [
+      "5-year warranty on all structural work and premium materials",
+      "Projects completed on schedule with penalty clause for delays"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Certified Materials",
+     "paragraphs": [
+      "Only ISI certified and branded materials used in all projects"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "After-Sales Support",
+     "paragraphs": [
+      "24/7 customer support and maintenance services post completion"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Ready to Transform Your Space?",
+     "paragraphs": [
+      "Get a free consultation and personalized quote for your dream interior project. Our experts are ready to bring your vision to life."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "services-modular-kitchen-more",
+   "title": "Transform Your Kitchen Dreams Into Reality",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Key Benefits",
+     "paragraphs": [
+      "Experience the advantages of choosing our premium modular kitchen solutions."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Our Kitchen Projects",
+     "paragraphs": [
+      "Explore our portfolio of stunning modular kitchen designs that combine style with functionality."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Ready to Design Your Dream Kitchen?",
+     "paragraphs": [
+      "Let's create a kitchen that perfectly suits your cooking style and lifestyle needs."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "services-master-bedroom-design-more",
+   "title": "Create Your Perfect Master Bedroom Sanctuary",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Bedroom Transformations",
+     "paragraphs": [
+      "Discover how we create personalized sanctuaries for rest and relaxation."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Transform Your Master Bedroom Today",
+     "paragraphs": [
+      "Let us create a personalized bedroom sanctuary that reflects your style and enhances your daily life."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "services-children-bedroom-design-more",
+   "title": "Children Bedroom Design",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Child-Safe Materials",
+     "paragraphs": [
+      "Non-toxic, eco-friendly materials that are safe for children's health and well-being."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Creative Themes",
+     "paragraphs": [
+      "Fun and imaginative designs that inspire creativity and learning in children."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Functional Furniture",
+     "paragraphs": [
+      "Space-saving furniture solutions designed specifically for growing children."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Vibrant Colors",
+     "paragraphs": [
+      "Bright, cheerful color schemes that create a positive and energizing environment.",
+      "Ample storage for toys and clothes"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Our Children Bedroom Projects",
+     "paragraphs": [
+      "Explore our portfolio of enchanting children's bedrooms that balance fun, functionality, and safety."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Ready to Create Your Child's Dream Room?",
+     "paragraphs": [
+      "Let's design a bedroom that grows with your child and creates lasting memories."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "services-false-ceiling-solutions-more",
+   "title": "Elevate Your Space with Designer Ceilings",
+   "intro": [
+    "Transform ordinary ceilings into architectural masterpieces with our innovative false ceiling solutions."
+   ],
+   "sections": [
+    {
+     "heading": "Ceiling Design Portfolio",
+     "paragraphs": [
+      "Explore our diverse range of false ceiling installations across different spaces"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Ready to Transform Your Ceiling?",
+     "paragraphs": [
+      "Let our ceiling design experts create stunning solutions that enhance your space's beauty and functionality."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "services-tv-units-more",
+   "title": "Designer TV Units & Entertainment Centers",
+   "intro": [
+    "Create the perfect entertainment hub with our custom-designed TV units that blend style with smart functionality."
+   ],
+   "sections": [
+    {
+     "heading": "TV Unit Design Gallery",
+     "paragraphs": [
+      "Discover our range of entertainment center designs for different spaces and styles"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Design Your Perfect Entertainment Center",
+     "paragraphs": [
+      "Let us create a custom TV unit that transforms your entertainment experience while enhancing your living space."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "services-3d-design-more",
+   "title": "See Your Dreams in 3D Reality",
+   "intro": [
+    "Experience your future space with stunning 3D visualizations that bring your interior design dreams to life."
+   ],
+   "sections": [
+    {
+     "heading": "3D Visualization Portfolio",
+     "paragraphs": [
+      "Experience the power of visualization with our photorealistic 3D designs"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Visualize Your Dream Space Today",
+     "paragraphs": [
+      "Get stunning 3D visualizations that help you make confident design decisions and see your space transformation before it happens."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "services-professional-painting-more",
+   "title": "Transform Walls with Professional Painting",
+   "intro": [
+    "Experience the difference of expert painting services with premium materials and flawless finishes."
+   ],
+   "sections": [
+    {
+     "heading": "Painting Transformations",
+     "paragraphs": [
+      "See the dramatic impact of professional painting on different spaces"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Ready for a Professional Paint Makeover?",
+     "paragraphs": [
+      "Transform your space with our expert painting services and premium materials that deliver lasting beauty."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "services-electrical-solutions-more",
+   "title": "Modern Electrical Solutions for Smart Homes",
+   "intro": [
+    "Upgrade to intelligent electrical systems that combine safety, efficiency, and modern convenience."
+   ],
+   "sections": [
+    {
+     "heading": "Electrical Installation Gallery",
+     "paragraphs": [
+      "Professional electrical installations that combine safety with modern aesthetics"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Upgrade to Smart Electrical Systems",
+     "paragraphs": [
+      "Experience the convenience and efficiency of modern electrical solutions designed for today's smart homes."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "services-custom-wardrobes-more",
+   "title": "Custom Wardrobes That Maximize Space",
+   "intro": [
+    "Transform your storage with perfectly designed wardrobes that organize your belongings beautifully and efficiently."
+   ],
+   "sections": [
+    {
+     "heading": "Storage Benefits",
+     "paragraphs": [
+      "40% more storage than standard designs"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Wardrobe Design Gallery",
+     "paragraphs": [
+      "Explore our custom wardrobe solutions designed for maximum organization and style"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Design Your Dream Wardrobe Today",
+     "paragraphs": [
+      "Create a personalized storage solution that keeps your belongings organized while enhancing your bedroom's beauty."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "services-turnkey-contracting-more",
+   "title": "Complete Turnkey Interior Solutions",
+   "intro": [
+    "From concept to completion - experience hassle-free interior transformation with our comprehensive project management."
+   ],
+   "sections": [
+    {
+     "heading": "Client Benefits",
+     "paragraphs": [
+      "Single point of contact for entire project"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Complete Project Gallery",
+     "paragraphs": [
+      "Experience our end-to-end interior transformations across different spaces"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Ready for Your Complete Transformation?",
+     "paragraphs": [
+      "Experience the convenience of our turnkey interior solutions that handle everything from design to completion with guaranteed results."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "services-villa-interiors-more",
+   "title": "Villa Interiors",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Luxury Living",
+     "paragraphs": [
+      "Transform your villa into a luxury sanctuary with premium finishes"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Architectural Excellence",
+     "paragraphs": [
+      "Award-winning designs that enhance property value by 25-30%"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Quality Assurance",
+     "paragraphs": [
+      "Premium materials with 10-year structural warranty"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Timely Completion",
+     "paragraphs": [
+      "Project completion within agreed timeline with milestone tracking"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Our Villa Portfolio",
+     "paragraphs": [
+      "Explore our collection of stunning villa interiors that showcase our commitment to luxury and excellence."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Ready to Transform Your Villa?",
+     "paragraphs": [
+      "Let our experts create a luxury villa interior that exceeds your expectations. Contact us today for a personalized consultation."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "services-commercial-interiors-more",
+   "title": "Commercial Interiors",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Professional Excellence",
+     "paragraphs": [
+      "Create impressive commercial spaces that reflect your brand values"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Employee Productivity",
+     "paragraphs": [
+      "Boost productivity by 25% with optimized workspace design"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Business Growth",
+     "paragraphs": [
+      "Professional interiors that attract clients and talent"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Industry Standards",
+     "paragraphs": [
+      "Compliance with commercial building codes and safety standards"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Our Commercial Portfolio",
+     "paragraphs": [
+      "Explore our collection of professional commercial interiors designed for business success."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Ready to Elevate Your Business Space?",
+     "paragraphs": [
+      "Transform your commercial space into a professional environment that drives success. Contact us for a comprehensive consultation."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  }
+ ]
+}

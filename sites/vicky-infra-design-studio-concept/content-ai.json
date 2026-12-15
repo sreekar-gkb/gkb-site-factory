@@ -1,0 +1,94 @@
+{
+ "photos": {
+  "source": "gemini-3.8-flash",
+  "hero": "m046",
+  "intro": "m003",
+  "featured": [
+   "m002",
+   "m006",
+   "m013",
+   "m020",
+   "m023",
+   "m048",
+   "m064",
+   "m004"
+  ],
+  "logos": [],
+  "people": [
+   "m008",
+   "m009",
+   "m011",
+   "m052",
+   "m053",
+   "m054",
+   "m055",
+   "m060",
+   "m061"
+  ],
+  "decorative": [
+   "m031",
+   "m050"
+  ],
+  "notes": "Good collection of high-resolution residential and commercial interiors mixed with some generic construction and tradesperson stock imagery."
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "model": "gemini-3.8-flash",
+   "problems": [],
+   "unused": 15,
+   "bigUnused": 1,
+   "dropped": []
+  },
+  {
+   "round": 2,
+   "model": "gemini-3.8-flash",
+   "problems": [],
+   "unused": 13,
+   "bigUnused": 0,
+   "dropped": []
+  }
+ ],
+ "result": {
+  "dropped": [],
+  "photos": "63/65",
+  "sections": [
+   "hero",
+   "intro",
+   "services",
+   "highlights",
+   "featured",
+   "stats",
+   "testimonials",
+   "aboutPage",
+   "servicePages",
+   "process",
+   "team",
+   "gallery",
+   "contact"
+  ],
+  "unused": 13,
+  "pages": [
+   "/ (home)",
+   "/about (about + more)",
+   "/gallery (gallery + more)",
+   "/contact (contact + more)",
+   "/services (process + more)",
+   "/services/modular-kitchen (service + more)",
+   "/services/master-bedroom-design (service + more)",
+   "/services/children-bedroom-design (service + more)",
+   "/services/false-ceiling-solutions (service + more)",
+   "/services/tv-units (service + more)",
+   "/services/3d-design (service + more)",
+   "/services/professional-painting (service + more)",
+   "/services/electrical-solutions (service + more)",
+   "/services/custom-wardrobes (service + more)",
+   "/services/turnkey-contracting (service + more)",
+   "/services/villa-interiors (service + more)",
+   "/services/commercial-interiors (service + more)"
+  ],
+  "pageNotes": [
+   "team: their site has no page for it, so it is shown on the home page"
+  ]
+ }
+}

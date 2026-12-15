@@ -1,0 +1,226 @@
+{
+ "palette": {
+  "bg": "#151710",
+  "surface": "#1f2117",
+  "raised": "#2a2d1f",
+  "ink": "#eff2e9",
+  "muted": "#acafa1",
+  "accent": "#a89030",
+  "accentInk": "#151710",
+  "accentText": "#ac9331",
+  "paper": "#f8f6f0",
+  "paperInk": "#1c1e15",
+  "paperMuted": "#64685b",
+  "paperAccent": "#746422"
+ },
+ "fonts": {
+  "display": "Playfair Display",
+  "body": "Inter",
+  "css": "https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@400;600&display=swap",
+  "weight": 600
+ },
+ "motion": "drift",
+ "radius": "soft",
+ "home": "practice",
+ "pageImages": {
+  "about": "m002",
+  "products": "m006",
+  "services": "m013",
+  "process": "m020",
+  "careers": "m023",
+  "gallery": "m048",
+  "clients": "m064",
+  "team": "m004",
+  "news": "m001",
+  "blog": "m003",
+  "contact": "m005"
+ },
+ "fontPair": "own-playfair-display-inter",
+ "ground": "olive",
+ "brandAccent": "#a89030",
+ "mode": "light",
+ "rhythm": "ground-first",
+ "shape": "soft",
+ "cards": "lifted",
+ "buttons": "pill",
+ "heads": "italic",
+ "eyebrow": "dot",
+ "texture": "grain",
+ "recipe": {
+  "hero": "editorial",
+  "about": "layers",
+  "services": "stack",
+  "highlights": "tiles",
+  "projects": "rail",
+  "stats": "band",
+  "process": "cards",
+  "reviews": "grid",
+  "logos": "cards",
+  "cta": "card",
+  "pageHero": "framed",
+  "footer": "panel"
+ },
+ "params": {
+  "hero": {
+   "align": "center"
+  },
+  "about": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "line",
+   "plane": "flat"
+  },
+  "services": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "highlights": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "projects": {
+   "ratio": "tall",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "stats": {
+   "align": "start"
+  },
+  "process": {
+   "orn": "line",
+   "align": "start",
+   "plane": "flat"
+  },
+  "reviews": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "logos": {
+   "orn": "line",
+   "align": "start",
+   "plane": "flat"
+  },
+  "cta": {
+   "flip": "no",
+   "orn": "ring",
+   "align": "start",
+   "plane": "flat"
+  },
+  "pageHero": {
+   "flip": "yes",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "footer": {
+   "orn": "none",
+   "align": "center",
+   "plane": "flat"
+  },
+  "motion": {
+   "reveal": "rise",
+   "pace": "even"
+  }
+ },
+ "layout": {
+  "hero": {
+   "variant": "editorial",
+   "params": {
+    "align": "center"
+   }
+  },
+  "about": {
+   "variant": "layers",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "line",
+    "plane": "flat"
+   }
+  },
+  "services": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "highlights": {
+   "variant": "tiles",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "projects": {
+   "variant": "rail",
+   "params": {
+    "ratio": "tall",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "stats": {
+   "variant": "band",
+   "params": {
+    "align": "start"
+   }
+  },
+  "process": {
+   "variant": "cards",
+   "params": {
+    "orn": "line",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "reviews": {
+   "variant": "grid",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "logos": null,
+  "cta": {
+   "variant": "card",
+   "params": {
+    "flip": "no",
+    "orn": "ring",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "pageHero": {
+   "variant": "framed",
+   "params": {
+    "flip": "yes",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "footer": {
+   "variant": "panel",
+   "params": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   }
+  },
+  "motion": {
+   "variant": "drift",
+   "params": {
+    "reveal": "rise",
+    "pace": "even"
+   }
+  }
+ },
+ "note": "The design direction chosen for Vicky Infra Design Studio exudes luxury and sophistication, reflecting the company's passion for creating beautiful and functional spaces. (chosen by @cf/meta/llama-4-scout-17b-16e-instruct; brand colours #304818, #787830, #a89030, #3a593a, #fbbd23, #2e472e)"
+}

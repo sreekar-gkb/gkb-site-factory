@@ -1,0 +1,32 @@
+{
+ "source": "gemini-3.8-flash",
+ "hero": "m046",
+ "intro": "m003",
+ "featured": [
+  "m002",
+  "m006",
+  "m013",
+  "m020",
+  "m023",
+  "m048",
+  "m064",
+  "m004"
+ ],
+ "logos": [],
+ "people": [
+  "m008",
+  "m009",
+  "m011",
+  "m052",
+  "m053",
+  "m054",
+  "m055",
+  "m060",
+  "m061"
+ ],
+ "decorative": [
+  "m031",
+  "m050"
+ ],
+ "notes": "Good collection of high-resolution residential and commercial interiors mixed with some generic construction and tradesperson stock imagery."
+}
