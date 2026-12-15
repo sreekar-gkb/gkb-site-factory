@@ -20,6 +20,17 @@ for (let round = 0; ; round++) {
   if (!fs.existsSync(`out/build/verify-${where}.json`)) { console.log(`The ${where} check on Cloudflare crashed without a result: Cloudflare or network trouble`); process.exit(1); }
   // The failed Cloudflare check becomes the result to repair from (repair.mjs and fix.mjs read verify.json).
   fs.copyFileSync(`out/build/verify-${where}.json`, 'out/build/verify.json');
+  // Host-check failures are serving problems, not design/content ones: no repair round can fix them, and
+  // calling repair anyway wasted rebuilds before exiting 2 (a strike). A missing noindex header on the host
+  // is a build/_headers fault (exit 2, counted — a code fix resets it via the fingerprint); byte/HTTP
+  // serving mismatches are Cloudflare propagation trouble (exit 1: retried from deploy, no strike).
+  const hostFailed = (JSON.parse(fs.readFileSync('out/build/verify.json', 'utf8')).results || []).filter(r => !r.pass).map(r => r.check);
+  const HOST_ONLY = /served unchanged|noindex header on every page|opens without errors on the host/;
+  if (hostFailed.length && hostFailed.every(n => HOST_ONLY.test(n))) {
+    if (hostFailed.some(n => /noindex header/.test(n))) { console.log(`The ${where} check lost the noindex header on Cloudflare (build/_headers fault, not repairable here): ${hostFailed.join('; ')}`); process.exit(2); }
+    console.log(`The ${where} check failed only on serving (${hostFailed.join('; ')}): Cloudflare trouble, retrying from deploy`);
+    process.exit(1);
+  }
   console.log(`\n=== Repair ${round + 1}: the ${where} check on Cloudflare failed`);
   if (node('pipeline/repair.mjs') !== 0) { console.log('Nothing to repair automatically'); process.exit(2); }
   if (node('pipeline/build.mjs') !== 0) process.exit(2);

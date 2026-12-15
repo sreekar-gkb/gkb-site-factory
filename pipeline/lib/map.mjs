@@ -124,15 +124,30 @@ export function applyMap(H, T, M0) {
   if (!M.services?.items?.length) errors.push('services: items is required (at least one service, e.g. {"title": ["/page", block, item]})');
   const fallbackImg = H.images[0]?.id;
 
+  // Contact facts are pinned to the harvest: a model-supplied literal (name, phone, email, city, address)
+  // that does not appear in their own pages is dropped and reported, never shipped — verify checks links
+  // against this same content.json, so an invented fact would otherwise pass every check (15 Dec 2026 audit).
+  const pinned = []; // dropped literals, reported to the caller as feedback — never thrown (a salvage map must stay usable)
+  const harvestRaw = H.pages.flatMap(p => p.blocks.flatMap(b => (b.t === 'list' ? b.items : b.t === 'img' ? [] : [b.text || '']))).join(' ');
+  const harvestNorm = harvestRaw.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  const harvestDigits = harvestRaw.replace(/\D/g, '');
+  const inHarvest = s => { const n = normTxtOf(s); return !!n && harvestNorm.includes(n); };
+  const normTxtOf = s => String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  const phoneKept = p => { const d = String(p).replace(/\D/g, '').slice(-10); return d.length === 10 && ((H.business.phones || []).some(h => h.replace(/\D/g, '').slice(-10) === d) || harvestDigits.includes(d)); };
+  const emailKept = e => { const v = String(e || '').trim().toLowerCase(); return !!v && ((H.business.emails || []).includes(v) || harvestRaw.toLowerCase().includes(v)); };
+
   const site = {
     business: must('business', () => ({
       ...H.business, ...(M.business || {}),
-      name: (M.business?.name ?? H.business.name).replace(/\s+/g, ' ').trim(),
+      name: (() => { const n = (M.business?.name || '').replace(/\s+/g, ' ').trim(); if (n && (inHarvest(n) || normTxtOf(n) === normTxtOf(H.business.name))) return n; if (n) pinned.push(`business.name "${n}" is not in their harvest: kept "${H.business.name}"`); return H.business.name; })(),
       website: T.website.replace(/Default\/Pages\/default\.aspx$/i, ''),
-      city: M.business?.city ?? 'Hyderabad',
-      phones: (M.business?.phones ?? H.business.phones).map(fmtPhone),
-      emails: M.business?.emails ?? H.business.emails,
-      address: (() => { const a = M.business?.address ? tx(M.business.address) : ''; return looksLikeAddress(a) ? a : H.business.address; })(),
+      city: (() => { const c = M.business?.city || ''; if (c && inHarvest(c)) return c.trim(); if (c) pinned.push(`business.city "${c}" is not in their harvest: kept "${H.business.city || ''}"`); return H.business.city || ''; })(),
+      phones: (() => { const kept = []; for (const p of (M.business?.phones ?? H.business.phones)) { if (phoneKept(p)) kept.push(fmtPhone(p)); else pinned.push(`business.phones "${p}" is not in their harvest: dropped`); } return kept.length ? kept : H.business.phones.map(fmtPhone); })(),
+      emails: (() => { const kept = []; for (const e of (M.business?.emails ?? H.business.emails)) { if (emailKept(e)) kept.push(String(e).trim().toLowerCase()); else pinned.push(`business.emails "${e}" is not in their harvest: dropped`); } return kept.length ? kept : H.business.emails; })(),
+      whatsapp: H.business.whatsapp || '',
+      hours: H.business.hours || '',
+      geo: H.business.geo,
+      address: (() => { const a = M.business?.address ? tx(M.business.address) : ''; return looksLikeAddress(a) && inHarvest(a) ? a : H.business.address; })(),
       // Their own map embed: kept only when it is a Google Maps URL (the kit shows it as is).
       map: /^https:\/\/(www\.|maps\.)?google\.[a-z.]+\/maps/.test(H.business.map || '') ? H.business.map : '',
       socials: Object.fromEntries(Object.entries(H.business.socials).filter(([, u]) => { try { return new URL(u).pathname.replace(/\/$/, '').length > 1; } catch { return false; } })),
@@ -316,7 +331,7 @@ export function applyMap(H, T, M0) {
     unused.push({ ptr: [p.path, i], t: b.t, words, text: t.slice(0, 140) });
   });
   const usedPhotos = used.size, allPhotos = H.images.length;
-  return { site, unused, usedPhotos, allPhotos, dropped, pageNotes };
+  return { site, unused, usedPhotos, allPhotos, dropped, pageNotes, pinned };
 }
 
 // ---------- pages: one concept page per page of their site ----------

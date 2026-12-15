@@ -7,6 +7,7 @@
 const REPO = 'sreekar-gkb/gkb-site-factory';
 
 // Cron (UTC) -> workflows to start. Same times as the workflows' old GitHub schedules.
+// KEEP IN STEP with the crons in wrangler.toml ([triggers]) — a cron with no entry here throws.
 const JOBS = {
   '30 0 * * *': [['daily-site.yml', { trigger: 'daily' }]],          // 06:00 IST: the day's run
   '30 2-22/2 * * *': [['daily-site.yml', { trigger: 'retry' }]],     // every 2 hours: resume or finish the day
@@ -30,10 +31,28 @@ async function dispatch(env, workflow, inputs) {
   }
 }
 
+// A dispatch failure used to be visible only in Cloudflare logs: if GitHub's API or the workflow inputs
+// drift (e.g. "trigger" renamed), the factory stops silently. Post to ALERT_WEBHOOK_URL when configured
+// (any endpoint accepting JSON {text, workflow, cron, error}); without it, the throw still fails the
+// invocation so Cloudflare's own error alerting sees it.
+async function alert(env, workflow, cron, error) {
+  console.error(`dispatch failed for ${workflow} (cron ${cron}): ${error.message}`);
+  if (!env.ALERT_WEBHOOK_URL) return;
+  try {
+    await fetch(env.ALERT_WEBHOOK_URL, {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ text: `gkb-site-factory scheduler: could not start ${workflow} (cron ${cron}): ${error.message}`, workflow, cron, error: String(error.message).slice(0, 500) }),
+    });
+  } catch (e) { console.error(`alert webhook itself failed: ${e.message}`); }
+}
+
 export default {
   async scheduled(event, env) {
     const jobs = JOBS[event.cron];
     if (!jobs) throw new Error(`no job for cron "${event.cron}"`);
-    for (const [workflow, inputs] of jobs) await dispatch(env, workflow, inputs);
+    for (const [workflow, inputs] of jobs) {
+      try { await dispatch(env, workflow, inputs); }
+      catch (e) { await alert(env, workflow, event.cron, e); throw e; }
+    }
   },
 };

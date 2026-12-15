@@ -33,8 +33,11 @@ if (v?.passed) {
   process.exit(0);
 }
 
-const results = v ? v.results.filter(r => !r.pass) : [];
-const failed = v ? results.map(r => `- **${r.check}**${r.details ? `: ${String(r.details).slice(0, 300)}` : ''}`) : ['- the check did not run'];
+// No result at all is a crashed check (browser/runner trouble), not a failing site: starting a rebuild or
+// ageing its Issue toward needs-person over a crash would punish the site for our infrastructure (15 Dec audit).
+if (!v) { console.log(`${P}: the check produced no result (crash or network): nothing started, Issue untouched; tomorrow's check decides.`); process.exit(0); }
+const results = v.results.filter(r => !r.pass);
+const failed = results.map(r => `- **${r.check}**${r.details ? `: ${String(r.details).slice(0, 300)}` : ''}`);
 const body = `${URL_} failed the daily check.\n\n${failed.join('\n')}\n\nRun: ${run}`;
 // What failed, for the repair step (pipeline/restyle.mjs FIX_CHECKS: "check::details|check::details").
 const fixChecks = results.map(r => `${r.check}::${String(r.details || '').replace(/[|\n]/g, ' ').slice(0, 300)}`).join('|').slice(0, 3000);

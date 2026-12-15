@@ -19,11 +19,12 @@ const at = (rev, f) => { try { return sh(`git show ${rev}:${f}`); } catch { retu
 // What this run changed, per file.
 const KEYED = { 'registry/kit-sites.json': 'project', 'data/redesigned.json': 'domain' }; // arrays of records
 const MAPS = ['data/build_attempts.json']; // objects keyed by business
-const mine = {};
+const mine = {}, mineBase = {};
 for (const f of [...Object.keys(KEYED), ...MAPS]) {
   if (!fs.existsSync(f)) continue;
   const now = readJson(fs.readFileSync(f, 'utf8'), null), was = readJson(at(base, f), Array.isArray(now) ? [] : {});
   if (now == null) continue;
+  mineBase[f] = was;
   if (Array.isArray(now)) {
     const k = KEYED[f], before = new Map(was.map(r => [r[k], JSON.stringify(r)]));
     mine[f] = now.filter(r => before.get(r[k]) !== JSON.stringify(r));
@@ -49,7 +50,16 @@ for (let attempt = 1; attempt <= 6; attempt++) {
       const cur = readJson(fs.existsSync(f) ? fs.readFileSync(f, 'utf8') : '', Array.isArray(v) ? [] : {});
       let out;
       if (Array.isArray(v)) { const k = KEYED[f]; out = [...cur]; for (const r of v) { const i = out.findIndex(x => x[k] === r[k]); if (i >= 0) out[i] = r; else out.push(r); } }
-      else out = { ...cur, ...v };
+      else {
+        // Counters merge by delta against the base this run started from: another run's strikes/passes recorded
+        // meanwhile (latest main) are kept, this run's increment is added — a plain overwrite lost them.
+        out = { ...cur }; const was = mineBase[f] || {};
+        for (const [k, r] of Object.entries(v)) {
+          const c = cur[k] || {}, b = was[k] || {};
+          const delta = fld => Math.max(0, (r[fld] || 0) - (b[fld] || 0));
+          out[k] = { ...c, ...r, failed: (c.failed || 0) + delta('failed'), total: (c.total || 0) + delta('total'), passed: (c.passed || 0) + delta('passed') };
+        }
+      }
       fs.writeFileSync(f, JSON.stringify(out, null, 1) + (f.startsWith('registry/') ? '\n' : ''));
     }
     sh('node pipeline/library.mjs');

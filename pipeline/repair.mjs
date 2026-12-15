@@ -26,7 +26,7 @@ const nav = failed.find(r => /navigation reads well/.test(r.check));
 //    banner photos swapped and lost in the same round, and failed "photos shown well" for two more rounds.
 const contentFail = failed.some(r => /text blocks|photos appear|page of their site|broken internal links|pages load|call, email and WhatsApp/.test(r.check))
   || (nav && /not words|repeated/.test(nav.details || ''));
-const flag = 'out/build/.content-remapped';
+const flag = 'out/build/content-remapped.json'; // not a dotfile: the workflow's artifact glob (out/build/*.json) must carry it into a resumed run
 if (contentFail && !fs.existsSync(flag) && fs.existsSync('out/build/site/site.json')) {
   fs.writeFileSync(flag, new Date().toISOString());
   if (run('pipeline/content-ai.mjs') === 0) done.push('content map made again');

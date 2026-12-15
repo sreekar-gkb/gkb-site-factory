@@ -44,16 +44,32 @@ const RUN_START = Date.now(), DEADLINE_MIN = Number(process.env.DEADLINE_MIN || 
 // Gemini answered 503), plus about 15 min to deploy (Cloudflare preview check, production check, Lighthouse) and
 // up to two repair rounds; a second business is started only before BUDGET_MIN.
 const minutesLeft = () => DEADLINE_MIN - (Date.now() - RUN_START) / 60000;
+// Secrets are scoped per step: steps that browse their (untrusted) website in Chromium — harvest,
+// screenshots, comparison, the site build — run with no API/deploy keys in their environment at all.
+ // Only model steps (and ship, whose repair round may remap content) keep them.
+const SECRET_KEYS = ['GEMINI_API_KEY', 'GROQ_API_KEY', 'OPENROUTER_API_KEY', 'GITHUB_MODELS_TOKEN', 'CLOUDFLARE_API_TOKEN', 'CLOUDFLARE_ACCOUNT_ID', 'CLOUDFLARE_AI_TOKEN'];
+const MODEL_STEP = /AI content map|AI design spec|AI design review|Automatic fix|Deploy to Cloudflare/;
+function stepEnv(name) {
+  const env = { ...process.env };
+  if (!MODEL_STEP.test(name)) for (const k of SECRET_KEYS) delete env[k];
+  return env;
+}
 function step(name, cmd, args, { timeoutMin = 60, allowFail = false, key = '' } = {}) {
   if (key && skip(key)) { console.log(`\n=== ${name}: reused from the earlier run`); status.steps.push({ name, ok: true, seconds: 0, reused: true }); save(); return true; }
   if (minutesLeft() < 4) throw Object.assign(new Error(`out of time before "${name}" (${DEADLINE_MIN}-minute limit): resume this run from here`), { step: name, outOfTime: true });
   timeoutMin = Math.min(timeoutMin, Math.floor(minutesLeft()));
   const t0 = Date.now();
   console.log(`\n=== ${name}`);
-  const r = spawnSync(cmd, args, { stdio: 'inherit', timeout: timeoutMin * 60000, env: process.env, shell: process.platform === 'win32' });
-  const s = { name, ok: r.status === 0, seconds: Math.round((Date.now() - t0) / 1000), exit: r.status ?? String(r.signal || r.error?.message) };
-  status.steps.push(s); save();
-  if (!s.ok && !allowFail) throw Object.assign(new Error(`${name} failed (exit ${s.exit})`), { step: name });
+  const r = spawnSync(cmd, args, { stdio: 'inherit', timeout: timeoutMin * 60000, env: stepEnv(name), shell: process.platform === 'win32' });
+  const timedOut = r.error?.code === 'ETIMEDOUT';
+  const s = { name, ok: r.status === 0, seconds: Math.round((Date.now() - t0) / 1000), exit: r.status ?? String(r.signal || r.error?.message), ...(timedOut ? { timedOut: true } : {}) };
+  status.steps.push(s);
+  // A step killed by the run's own clock is out-of-time, not a failed check: it must not strike the business
+  // (record() already exempts status.outOfTime) and the run stops here so a retry resumes it.
+  if (timedOut) status.outOfTime = true;
+  if (!s.ok && allowFail) (status.degraded ??= []).push({ name, exit: s.exit, timedOut: timedOut || undefined });
+  save();
+  if (!s.ok && !allowFail) throw Object.assign(new Error(timedOut ? `out of time during "${name}" (${DEADLINE_MIN}-minute limit): resume this run from here` : `${name} failed (exit ${s.exit})`), { step: name, ...(timedOut ? { outOfTime: true } : {}) });
   return s.ok;
 }
 
@@ -127,7 +143,8 @@ function record(T) {
   attempts[T.slug] = a; fs.writeFileSync('data/build_attempts.json', JSON.stringify(attempts, null, 1));
   // Reviewable inputs of every run, kept in the repo (the built site itself is rebuilt from these).
   const keep = `sites/${T.project}`; fs.mkdirSync(keep, { recursive: true });
-  for (const f of ['target.json', 'map.json', 'content.json', 'spec.json', 'looks.json', 'photos.json', 'content-ai.json', 'spec-ai.json', 'verify.json', 'review.json', 'deploy.json', 'email.md', 'status.json'])
+  // email.md is deliberately NOT committed: it holds the recipient's address and the full draft (PII in git history).
+  for (const f of ['target.json', 'map.json', 'content.json', 'spec.json', 'looks.json', 'photos.json', 'content-ai.json', 'spec-ai.json', 'verify.json', 'review.json', 'deploy.json', 'status.json'])
     if (fs.existsSync(`out/build/${f}`)) fs.copyFileSync(`out/build/${f}`, `${keep}/${f}`);
   if (outcome === 'live') {
     const spec = read('out/build/spec.json');
@@ -154,7 +171,7 @@ for (let n = 1; n <= limit && !stopAll; n++) {
     if (mins > BUDGET_MIN) { console.log(`\n${Math.round(mins)} minutes used: not starting another business today`); break; }
     console.log(`\n######## Business ${n} of at most ${limit}: the last one failed (${why}), building the next-worst instead`);
     fs.rmSync('out/build', { recursive: true, force: true }); fs.mkdirSync('out/build', { recursive: true });
-    status.steps = []; delete status.live; outcome = 'failed'; why = '';
+    status.steps = []; delete status.live; delete status.outOfTime; delete status.degraded; outcome = 'failed'; why = '';
   }
   process.env.PICK_EXCLUDE = tried.join(',');
   try {
@@ -248,11 +265,12 @@ for (let n = 1; n <= limit && !stopAll; n++) {
     }
   } catch (e) {
     why = e.message;
-    if (e.outOfTime) { stopAll = true; status.outOfTime = true; } // no new business; not held against this one
+    if (e.outOfTime || status.outOfTime) { stopAll = true; status.outOfTime = true; if (!e.outOfTime) why = `${why} (stopped by the run deadline; resumable, not counted against this business)`; } // no new business; not held against this one
     console.log(`\nSTOPPED: ${why}`);
   }
   const T = read('out/build/target.json');
-  status.attempts.push({ name: T?.name, website: T?.website, outcome, why, minutes: Math.round((Date.now() - runStart) / 60000) });
+  const failedChecks = outcome === 'live' ? [] : (read('out/build/verify.json', {}).results || []).filter(r => !r.pass).map(r => r.check);
+  status.attempts.push({ name: T?.name, website: T?.website, outcome, why, ...(failedChecks.length ? { failedChecks } : {}), minutes: Math.round((Date.now() - runStart) / 60000) });
   status.outcome = outcome; status.why = why; status.finished = new Date().toISOString(); save();
   if (T) { record(T); tried.push(T.slug); }
   if (/^Harvest their website/.test(why) && limit < MAX_BUSINESSES + 2) limit++;
@@ -269,16 +287,20 @@ if (T) lines.push(`Their site: ${T.website} (audit score ${T.score}/100)${status
 if (why) lines.push(`\n**Stopped at:** ${why}`);
 // Deploy checks the site on Cloudflare (preview, then production): what failed there, and whether it was rolled back.
 { const dj = read('out/build/deploy.json'); if (dj?.failed) lines.push(`\n**Check on Cloudflare (${dj.stage}) failed**${dj.rollback ? ` (${dj.rollback})` : ' (production unchanged)'}:\n${dj.failed.map(f => `- ${f}`).join('\n')}`); }
-if (status.attempts.length > 1) lines.push(`\n**Tried today:** ${status.attempts.map(x => `${x.name}: ${x.outcome}${x.why ? ` (${x.why.slice(0, 120)})` : ''}`).join('; ')}`);
+if (status.attempts.length > 1) lines.push(`\n**Tried today:** ${status.attempts.map(x => `${x.name}: ${x.outcome}${x.why ? ` (${x.why.slice(0, 120)})` : ''}${x.failedChecks?.length ? ` [failed checks: ${x.failedChecks.join(', ')}]` : ''}`).join('; ')}`);
 if (status.skipped?.length) lines.push(`\n**Skipped (their site does not open):** ${status.skipped.map(x => `${x.name} (${x.website}): ${x.why}`).join('; ')}`);
+if (status.degraded?.length) lines.push(`\n**Degraded steps (the run continued without them):** ${status.degraded.map(d => `${d.name} (${d.timedOut ? 'timed out' : `exit ${d.exit}`})`).join('; ')}`);
+if (status.looksSkipped) lines.push(`\n**Looks check could not run: this design's difference from earlier sites was not verified.**`);
 lines.push('\n### Steps\n| Step | Result | Time |\n|---|---|---|', ...status.steps.map(s => `| ${s.name} | ${s.ok ? 'ok' : `failed (${s.exit})`} | ${s.seconds} s |`));
 const looks = read('out/build/looks.json');
 if (looks) lines.push(`
 ### Looks different
 ${looks.passed ? 'PASS' : '**TOO ALIKE**'}: compared with ${looks.compared} earlier sites; closest: ${(looks.closest || []).map(r => `${r.site} (layout ${r.desktop.structure}, colour ${r.desktop.colour})`).join(', ') || 'none'} (limit: both over ${looks.limit?.structure})`);
 if (verify?.results) lines.push('\n### Checks\n' + verify.results.map(r => `- ${r.pass ? 'PASS' : '**FAIL**'} ${r.check}${r.details ? `: ${String(r.details).slice(0, 160)}` : ''}`).join('\n'));
-if (review) lines.push(`\n### Design review (${review.model || 'no model'}): ${review.verdict}\n${review.summary || review.reason || ''}` +
-  (review.pages || []).map(p => `\n- ${p.page}: ${p.verdict}${(p.missing || []).length ? `; missing: ${p.missing.join('; ')}` : ''}${(p.broken || []).length ? `; broken: ${p.broken.join('; ')}` : ''}`).join(''));
+// Model free-text goes into the Issue as plain text (a hostile site's words must not become markdown/links there).
+const plain = s => String(s || '').replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/^[ \t]{0,3}[#>]+ ?/gm, '').replace(/https?:\/\/\S+/g, '[link]');
+if (review) lines.push(`\n### Design review (${review.model || 'no model'}): ${review.verdict}\n${plain(review.summary || review.reason || '')}` +
+  (review.pages || []).map(p => `\n- ${p.page}: ${p.verdict}${(p.missing || []).length ? `; missing: ${p.missing.map(plain).join('; ')}` : ''}${(p.broken || []).length ? `; broken: ${p.broken.map(plain).join('; ')}` : ''}`).join(''));
 // Library capacity (spec-ai.json): a slot with fewer than 10 layouts no site has used needs new variants soon.
 const sai = read('out/build/spec-ai.json');
 const lowSlots = Object.entries(sai?.capacity || {}).filter(([, v]) => v.unusedLayouts < 10);

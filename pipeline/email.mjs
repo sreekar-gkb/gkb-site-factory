@@ -21,7 +21,10 @@ const to = site.business.emails[0];
 if (!to) { console.error('No email address on their site: goes to the call/WhatsApp list instead.'); process.exit(2); }
 
 const old = scores.find(s => s.slug === T.slug)?.lighthouse || null;
-const now = verify.lighthouse;
+// Live Lighthouse missing (deploy.mjs flags it): the numbers in verify.json are then local-runner timings,
+// not measured over the internet, so no speed claim may use them.
+const now = verify.lighthouse_live_missing ? null : verify.lighthouse;
+if (!now) console.log('No live Lighthouse numbers: speed claims suppressed (local numbers are not presented as measured).');
 const name = site.business.name.replace(/[™®]/g, '').trim();
 
 // Up to three improvements, strongest first, only where both numbers exist and the gain is real.

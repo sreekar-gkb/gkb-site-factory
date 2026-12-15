@@ -39,9 +39,14 @@ else if (process.env.DESIGN_UNLOCK !== 'yes') {
   process.exit(1);
 }
 const save = () => fs.writeFileSync('out/build/status.json', JSON.stringify(status, null, 1));
+// Secrets scoped per step (as in pipeline/daily.mjs): browsing/build steps get none; model and deploy steps keep theirs.
+const SECRET_KEYS = ['GEMINI_API_KEY', 'GROQ_API_KEY', 'OPENROUTER_API_KEY', 'GITHUB_MODELS_TOKEN', 'CLOUDFLARE_API_TOKEN', 'CLOUDFLARE_ACCOUNT_ID', 'CLOUDFLARE_AI_TOKEN'];
+const MODEL_STEP = /New design|Repair what failed|Automatic fix|Deploy to Cloudflare/;
 function step(name, cmd, args, { allowFail = false, env = {}, cwd } = {}) {
   const t0 = Date.now(); console.log(`\n=== ${name}`);
-  const r = spawnSync(cmd, args, { stdio: 'inherit', env: { ...process.env, ...env }, cwd, timeout: 75 * 60000 }); // 75: deploying with two repair rounds
+  const stepEnv = { ...process.env, ...env };
+  if (!MODEL_STEP.test(name)) for (const k of SECRET_KEYS) delete stepEnv[k];
+  const r = spawnSync(cmd, args, { stdio: 'inherit', env: stepEnv, cwd, timeout: 75 * 60000 }); // 75: deploying with two repair rounds
   const s = { name, ok: r.status === 0, seconds: Math.round((Date.now() - t0) / 1000) };
   status.steps.push(s); save();
   if (!s.ok && !allowFail) throw new Error(`${name} failed`);

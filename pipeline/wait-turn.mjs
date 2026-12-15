@@ -23,8 +23,14 @@ for (let shown = ''; ;) {
   let ahead = [];
   try {
     for (const w of WORKFLOWS) {
-      const { workflow_runs = [] } = await api(`actions/workflows/${w}/runs?per_page=50`);
-      ahead.push(...workflow_runs.filter(r => r.id !== me.id && r.status !== 'completed' && before(r) && Date.now() - Date.parse(r.created_at) < STALE_H * 3600e3));
+      // Paginate until every run created before ours has been seen (runs are newest-first): a burst of short
+      // newer runs must not push a still-running earlier run past the first page and break the FIFO order.
+      for (let page = 1; page <= 10; page++) {
+        const { workflow_runs = [] } = await api(`actions/workflows/${w}/runs?per_page=100&page=${page}`);
+        if (!workflow_runs.length) break;
+        ahead.push(...workflow_runs.filter(r => r.id !== me.id && r.status !== 'completed' && before(r) && Date.now() - Date.parse(r.created_at) < STALE_H * 3600e3));
+        if (Date.parse(workflow_runs[workflow_runs.length - 1].created_at) < mine[0]) break;
+      }
     }
   } catch (e) { console.log(`${e.message}: checking again`); ahead = null; }
   if (ahead && !ahead.length) { console.log(`Our turn (waited ${Math.round((Date.now() - t0) / 60000)} min)`); break; }
