@@ -164,7 +164,7 @@ try {
   fs.writeFileSync('out/build/verify.json', JSON.stringify(verify, null, 1));
   console.log('Lighthouse (live):', JSON.stringify(verify.lighthouse));
 } catch (e) {
-  // Marked, so pipeline/email.mjs does not present local-runner numbers as measured over the internet.
+  // Marked in verify.json/deploy.json, so nothing downstream presents local-runner numbers as measured live.
   verify.lighthouse_live_missing = true;
   try { fs.writeFileSync('out/build/verify.json', JSON.stringify(verify, null, 1)); } catch { /* the flag is best-effort */ }
   console.log(`Lighthouse on the live URL did not run (${e.message.slice(0, 200)}); the email must not claim live speed numbers.`);

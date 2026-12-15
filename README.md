@@ -1,8 +1,8 @@
 # GKB Site Factory
 
 Finds interior-design businesses with weak websites, rebuilds one site a day from their own content and
-photos, checks it, deploys it to Cloudflare Pages (hidden from search engines) and drafts an outreach email
-for a person to approve. Everything runs in GitHub Actions; no PC needs to be on.
+photos, checks it and deploys it to Cloudflare Pages (hidden from search engines). Everything runs in
+GitHub Actions; no PC needs to be on. (No email automation: outreach is done outside this pipeline.)
 
 ## The daily run (`Daily site`, 06:00 IST)
 `pipeline/daily.mjs`, one business per day:
@@ -20,7 +20,6 @@ for a person to approve. Everything runs in GitHub Actions; no PC needs to be on
 | Side-by-side with their current site | `pipeline/compare.mjs` | code |
 | Design review against their site; "hold" stops the deploy | `pipeline/review-ai.mjs` | free vision model |
 | Deploy: preview, then production, each checked on Cloudflare (every built file served unchanged, noindex, every page opens without errors; about 1 min), Lighthouse on the live URL | `pipeline/deploy.mjs` + `pipeline/lib/host-check.mjs` | code (wrangler) |
-| Email draft (never sent) | `pipeline/email.mjs` | fixed template, measured facts only |
 | Record + Issue with the live link and the draft | `pipeline/daily.mjs`, workflow | code |
 
 When fewer than 7 businesses are left, the run starts the refill: `Discover new businesses` → `Audit new
@@ -43,7 +42,7 @@ kit/          the Astro site kit every concept is built from (read kit/AGENTS.md
               parameter with the layouts still unused, written by `node pipeline/library.mjs`)
 pipeline/     daily run steps (above); fixtures/ = reviewed maps and specs used as examples and tests
 build/        harvest.mjs, llm.mjs (free-model client: Gemini, Cloudflare Workers AI, OpenRouter, Groq, GitHub Models), pick.py
-sites/<project>/  inputs and results of every run: map, spec, photo roles, checks, review, email draft
+sites/<project>/  inputs and results of every run: map, spec, photo roles, checks, review
 data/         businesses, scores, queue, redesigned, build_attempts, discovery plan
 registry/     kit-sites.json (design and per-slot layout of every site built; uniqueness), looks/, DESIGN_REGISTRY.md
 discover/ audit/ gate/   finding, scoring and gating businesses

@@ -1,13 +1,13 @@
-// The daily run: one business, from the queue to a live concept site and an email draft for approval.
+// The daily run: one business, from the queue to a live concept site. (No email automation: drafts were
+// removed 15 Dec 2026 at the owner's request; outreach happens outside this pipeline.)
 //   pick -> harvest their site -> screenshot their site -> AI content map -> AI design spec -> build ->
-//   verify (15 checks) -> side-by-side comparison -> AI design review -> deploy (Cloudflare Pages) ->
-//   email draft (never sent) -> record
+//   verify (15 checks) -> side-by-side comparison -> AI design review -> deploy (Cloudflare Pages) -> record
 // Every step's result lands in out/build/status.json; out/build/summary.md is the GitHub Issue body.
 // A failed check or a "hold" from the design review stops before deploy; nothing half-finished goes live.
 // Usage: node pipeline/daily.mjs [slug]      (slug: build that queue entry instead of the next one)
 //        FROM_STEP=build node pipeline/daily.mjs   resume: out/build already holds an earlier run's files
 //        (harvest, map, spec...); steps before FROM_STEP are skipped. Steps: content, spec, build, verify, review, deploy
-//        DEPLOY=0 node pipeline/daily.mjs    (everything except deploy, email and record)
+//        DEPLOY=0 node pipeline/daily.mjs    (everything except deploy and record)
 import fs from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import { worthRerun } from './lib/verify-result.mjs';
@@ -143,7 +143,7 @@ function record(T) {
   attempts[T.slug] = a; fs.writeFileSync('data/build_attempts.json', JSON.stringify(attempts, null, 1));
   // Reviewable inputs of every run, kept in the repo (the built site itself is rebuilt from these).
   const keep = `sites/${T.project}`; fs.mkdirSync(keep, { recursive: true });
-  // email.md is deliberately NOT committed: it holds the recipient's address and the full draft (PII in git history).
+  // No email draft is generated or committed (removed 15 Dec 2026: no email automation in this pipeline).
   for (const f of ['target.json', 'map.json', 'content.json', 'spec.json', 'looks.json', 'photos.json', 'content-ai.json', 'spec-ai.json', 'verify.json', 'review.json', 'deploy.json', 'status.json'])
     if (fs.existsSync(`out/build/${f}`)) fs.copyFileSync(`out/build/${f}`, `${keep}/${f}`);
   if (outcome === 'live') {
@@ -259,8 +259,7 @@ for (let n = 1; n <= limit && !stopAll; n++) {
         throw Object.assign(new Error(code === 2 ? 'failed its checks on Cloudflare and could not be repaired automatically' : `Deploy to Cloudflare Pages failed (exit ${code})`), { step: 'deploy' });
       }
       status.live = read('out/build/deploy.json')?.live;
-      outcome = 'live'; // live from here on: the two steps below can fail (or run out of time) without undoing that
-      try { step('Draft the email (not sent)', 'node', ['pipeline/email.mjs'], { timeoutMin: 2, allowFail: true }); } catch (e) { console.log(`Email draft skipped: ${e.message}`); }
+      outcome = 'live'; // live from here on: the step below can fail (or run out of time) without undoing that
       try { step('Save its look for future comparisons', 'node', ['pipeline/looks.mjs', 'save'], { timeoutMin: 2, allowFail: true }); } catch (e) { console.log(`Look not saved: ${e.message}`); }
     }
   } catch (e) {
@@ -311,7 +310,6 @@ const fixes = read('out/build/fixes.json');
 if (fixes?.length) lines.push(`\n### Automatic fixes\n${fixes.map((f, i) => `- Round ${i + 1}: failed ${f.failed.join(', ') || '-'}; changed ${f.changed.join('; ') || 'nothing'}${f.notFixable.length ? `; not a design problem: ${f.notFixable.join(', ')}` : ''}`).join('\n')}`);
 if (cai?.result) lines.push(`\n### Content\n${cai.result.photos} photos used; sections: ${cai.result.sections.join(', ')}; photo roles by ${cai.photos?.source}; map rounds: ${cai.rounds.length}${cai.result.dropped?.length ? `\nDropped as empty: ${cai.result.dropped.join('; ')}` : ''}`);
 if (usage) lines.push(`\n### Models\n${usage.requests} requests: ${Object.entries(usage.by_model || {}).map(([m, n]) => `${m} x${n}`).join(', ')}${usage.rate_limited ? `; rate-limited ${usage.rate_limited}x` : ''}`);
-if (fs.existsSync('out/build/email.md')) lines.push('\n### Email draft (NOT sent: approve and send it yourself)\n' + fs.readFileSync('out/build/email.md', 'utf8'));
 lines.push('\nScreenshots (before/after) are in this run\'s artifact "site-<run>".');
 fs.writeFileSync('out/build/summary.md', lines.join('\n'));
 console.log(`\nOutcome: ${outcome}${why ? ` (${why})` : ''}`);

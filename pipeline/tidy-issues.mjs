@@ -1,6 +1,6 @@
 // Keeps the repository's open Issues to the ones that need someone (run at the end of the Daily site, Restyle and
 // Check live sites workflows). Every close gets a comment saying why.
-//   "Site of the day ...: live"     stays open, labelled awaiting-approval: it holds the email draft for approval
+//   "Site of the day ...: live"     stays open, labelled awaiting-approval: a person reviews the live link
 //                                   (an older live report of the same business is closed as superseded)
 //   "Site of the day ...: <other>"  closed when that business went live since, has a newer report, or was given up
 //                                   (failed twice); the newest open failure stays until a retry settles it
@@ -23,7 +23,7 @@ const givenUp = name => { const q = queue.find(r => norm(r.name) === norm(name))
 const issues = JSON.parse(gh('issue', 'list', '--state', 'open', '--limit', '200', '--json', 'number,title,body,labels'))
   .sort((a, b) => a.number - b.number);
 const close = (i, why) => { console.log(`close #${i.number} ${i.title}: ${why}`); if (!dry) gh('issue', 'close', String(i.number), '--comment', why); };
-try { if (!dry) gh('label', 'create', 'awaiting-approval', '--color', 'FBCA04', '--description', 'Live site: the email draft waits for approval'); } catch { /* exists */ }
+try { if (!dry) gh('label', 'create', 'awaiting-approval', '--color', 'FBCA04', '--description', 'Live site: a person reviews the live link'); } catch { /* exists */ }
 
 // Site of the day reports.
 const daily = issues.map(i => ({ ...i, m: /^Site of the day (\d{4}-\d\d-\d\d): (.+): ([^:]+)$/.exec(i.title) })).filter(i => i.m);

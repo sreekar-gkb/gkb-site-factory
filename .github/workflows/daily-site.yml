@@ -1,7 +1,7 @@
 name: Daily site (one business, queue to live link)
 # Every day: the worst-scoring business in the queue is harvested, mapped and designed by free models, built,
 # verified, compared with their current site, reviewed, deployed to Cloudflare Pages (noindex) and reported as
-# an Issue with the live link and an email draft. Nothing is emailed: the draft waits for approval.
+# an Issue with the live link. (No email automation since 15 Dec 2026.)
 # When fewer than 7 businesses are left in the queue, it starts a refill (discover -> audit -> content gate).
 on:
   # No GitHub schedule: it dropped most runs (7-8 Dec 2026). The Cloudflare Worker in scheduler/ starts the 06:00 IST
