@@ -249,12 +249,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          LEFT=$(python3 -c "
-          import json
-          from urllib.parse import urlparse
-          d=lambda u: urlparse(u or '').netloc.lower().removeprefix('www.')
-          q=json.load(open('data/queue.json')).get('queue',[]); done={r.get('domain') for r in json.load(open('data/redesigned.json'))}
-          a=json.load(open('data/build_attempts.json'))
-          print(sum(1 for r in q if d(r['website']) not in done and a.get(r['slug'],{}).get('failed',0)<2))")
+          LEFT=$(python3 build/pick.py --left)
           echo "Businesses left in the queue: $LEFT"
           if [ "$LEFT" -lt 7 ]; then gh workflow run discover.yml -f searches=4 && echo "Refill started (discover -> audit -> content gate)"; fi

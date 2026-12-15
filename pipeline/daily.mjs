@@ -11,6 +11,7 @@
 import fs from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import { worthRerun } from './lib/verify-result.mjs';
+import { codeFingerprint } from './lib/code-fp.mjs';
 
 const slug = process.argv[2] || '';
 const canDeploy = process.env.DEPLOY !== '0';
@@ -114,7 +115,13 @@ function record(T) {
   // A harvest that failed made no model calls: it does not count toward the day's tries (daily-site.yml, MAX_TRIED,
   // the free models' quotas), only toward the business's own two failures.
   const cheap = /^Harvest their website/.test(why);
-  if (outcome === 'live') a.passed = (a.passed || 0) + 1; else if (canDeploy && !a.unreachable && !status.outOfTime && !infra) a.failed = (a.failed || 0) + 1;
+  // Strikes are per code version (lib/code-fp.mjs): failures under older code are forgiven, so a fix
+  // landing actually gets the businesses it fixes retried instead of leaving them excluded for good.
+  const fp = codeFingerprint();
+  if (a.total === undefined) a.total = a.failed || 0; // pre-fingerprint records: their strikes are their total
+  if (a.code !== fp) a.failed = 0;
+  a.code = fp;
+  if (outcome === 'live') a.passed = (a.passed || 0) + 1; else if (canDeploy && !a.unreachable && !status.outOfTime && !infra) { a.failed = (a.failed || 0) + 1; a.total++; }
   a.last = new Date().toISOString().slice(0, 10); a.lastOutcome = outcome === 'live' ? 'live' : why.slice(0, 160);
   if (cheap) a.cheapOn = a.last; else delete a.cheapOn;
   attempts[T.slug] = a; fs.writeFileSync('data/build_attempts.json', JSON.stringify(attempts, null, 1));
@@ -167,7 +174,7 @@ for (let n = 1; n <= limit && !stopAll; n++) {
       console.log(`Their site does not open (${reach.why}): skipping ${status.target.name}`);
       (status.skipped ??= []).push({ name: status.target.name, website: status.target.website, why: reach.why });
       const attempts = read('data/build_attempts.json', {});
-      attempts[status.target.slug] = { ...(attempts[status.target.slug] || { passed: 0 }), failed: 2, unreachable: reach.why, at: new Date().toISOString() };
+      attempts[status.target.slug] = { ...(attempts[status.target.slug] || { passed: 0 }), failed: 2, unreachable: reach.why, code: codeFingerprint(), at: new Date().toISOString() };
       fs.writeFileSync('data/build_attempts.json', JSON.stringify(attempts, null, 1)); save();
       if (slug || tries >= 5) { stopAll = true; throw Object.assign(new Error(`site does not open: ${reach.why}`), { step: 'pick' }); }
     }

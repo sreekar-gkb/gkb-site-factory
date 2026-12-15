@@ -87,6 +87,18 @@ function extract() {
     const HIDDEN_CONTENT = /accordion|tab|collapse|faq|panel|slide|carousel|swiper|slick|owl|gallery|lightbox/i;
     const visit = (el, hiddenOk = false) => {
       if (el.nodeType !== 1) return;
+      // A <button> is chrome (its label is UI), but gallery/lightbox cards are often <button><img>…</button>
+      // (NA Interior Studio's portfolio, run 153: every portfolio photo sat in a button, so the harvest
+      // found 14 images where the content gate saw 36 and the run stopped as "incomplete" — twice).
+      // Its text stays skipped; its photos are content, collected with the same size rule as a bare <img>.
+      if (el.tagName === 'BUTTON') {
+        el.querySelectorAll('img').forEach(im => {
+          const r = im.getBoundingClientRect();
+          const w = im.naturalWidth || r.width, h = im.naturalHeight || r.height;
+          if (hiddenOk || !im.complete || (Math.max(w, r.width) >= 100 && Math.max(h, r.height) >= 80)) pushImg(bestSrc(im), Math.round(w), Math.round(h), im.alt || im.title || '');
+        });
+        return;
+      }
       if (skipChrome && el.matches(CHROME)) return;
       if (el.matches('script, style, noscript, template, svg, iframe')) return;
       const idc = (el.id || '') + ' ' + (typeof el.className === 'string' ? el.className : '');

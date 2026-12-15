@@ -9,7 +9,7 @@ for a person to approve. Everything runs in GitHub Actions; no PC needs to be on
 
 | Step | Script | Who decides |
 |---|---|---|
-| Pick the worst-scoring business in the queue not yet built | `build/pick.py` | code |
+| Pick the worst-scoring business in the queue not yet built | `build/pick.py` | code (a business is dropped after 2 failures under the same code — `pipeline/lib/code-fp.mjs` — so a landed fix gets it retried; at most 6 failures in all) |
 | Harvest every page, text block, photo, contact detail and their menu (slow, polite) | `build/harvest.mjs` | code |
 | Screenshot their current site (desktop + phone) | `pipeline/original.mjs` | code |
 | Photo roles (hero, featured, logos, decorative) from contact sheets | `pipeline/content-ai.mjs` | free vision model, size rules as fallback |

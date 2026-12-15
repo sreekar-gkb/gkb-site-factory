@@ -10,6 +10,7 @@
 // Env: GH_TOKEN. Usage: node pipeline/tidy-issues.mjs [--dry]
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
+import { attemptState } from './lib/code-fp.mjs';
 
 const dry = process.argv.includes('--dry');
 const gh = (...a) => execFileSync('gh', a, { encoding: 'utf8' }).trim();
@@ -17,7 +18,7 @@ const read = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } 
 const live = read('data/redesigned.json', []), attempts = read('data/build_attempts.json', {}), queue = read('data/queue.json', {}).queue || [];
 const norm = s => String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 const isLive = name => live.some(r => norm(r.name) === norm(name));
-const givenUp = name => { const q = queue.find(r => norm(r.name) === norm(name)); return q && (attempts[q.slug]?.failed || 0) >= 2; };
+const givenUp = name => { const q = queue.find(r => norm(r.name) === norm(name)); return q && attemptState(attempts[q.slug]).givenUp; };
 
 const issues = JSON.parse(gh('issue', 'list', '--state', 'open', '--limit', '200', '--json', 'number,title,body,labels'))
   .sort((a, b) => a.number - b.number);
@@ -35,7 +36,7 @@ for (const i of daily) {
     else if (!i.labels.some(l => l.name === 'awaiting-approval')) { console.log(`label #${i.number} awaiting-approval`); if (!dry) gh('issue', 'edit', String(i.number), '--add-label', 'awaiting-approval'); }
   } else if (isLive(name)) close(i, `${name} is live now (see its live report): this ${outcome} run is settled.`);
   else if (newer.length) close(i, `Superseded by #${newer.at(-1).number}, a newer run for ${name}.`);
-  else if (givenUp(name)) close(i, `${name} failed twice and was taken out of the queue (data/build_attempts.json).`);
+  else if (givenUp(name)) close(i, `${name} was given up under the current code and taken out of the queue (data/build_attempts.json).`);
 }
 
 // Restyle reports: outcome from the first line of the body ("## Restyle <name>: <outcome>").

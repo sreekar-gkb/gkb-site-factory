@@ -7,6 +7,7 @@
 import fs from 'node:fs';
 import sharp from 'sharp';
 import { ask, jsonOf } from '../build/llm.mjs';
+import { reviewGate } from './lib/review-verdict.mjs';
 
 const DIR = 'out/build/compare';
 const files = fs.existsSync(DIR) ? fs.readdirSync(DIR).filter(f => /\.png$/.test(f) && !f.startsWith('_')) : [];
@@ -27,15 +28,17 @@ for (const f of pick) {
   }
 }
 
-// Two independent free vision models review the same images. A page "worse" than theirs, or a broken or missing item on
-// a page that BOTH models flag, stops the deploy (one free model alone is too inconsistent to block on; it let Tanmaya's
-// stretched photos, white logo box and grey-on-grey cards through). With only one model available, only "worse" stops it.
+// Two independent free vision models review the same images. With both available, only what both agree on stops the
+// deploy: the same page called "worse", or something broken on the same page (lib/review-verdict.mjs; one free model
+// alone is too inconsistent to block on — it let Tanmaya's stretched photos, white logo box and grey-on-grey cards
+// through — and "missing" never blocks, as verify.mjs has already proved content completeness in code).
+// With only one model available, only its "worse" stops it.
 const askReview = exclude => ask({
     label: 'design review', images, maxTokens: 8000, json: true, exclude,
     system: 'You are a strict senior web designer reviewing a redesign before it is shown to a client. Each image shows the business\'s CURRENT site on the LEFT ("BEFORE") and our CONCEPT on the RIGHT ("AFTER"). Answer with JSON only.',
     user: `Images, in order: ${names.join('; ')}.
 For each page, judge the AFTER against the BEFORE:
-- Missing: any section, photo set, text block or feature of theirs that the AFTER lacks.
+- Missing (advisory only — completeness is verified separately in code, and our page orders sections differently, so list it but do not call a page "worse" for this alone): any section, photo set, text block or feature of theirs that the AFTER lacks.
 - Broken: empty image boxes or cards with no photo, photos stretched, pixelated or cropped so the subject is cut off, a logo
   sitting in a white or mismatched box, overlapping or cut-off text, unreadable contrast (grey text on grey cards, text over
   busy photos), giant blank areas, layout errors, placeholder text, a map with no pin, the same photo repeated.
@@ -43,7 +46,7 @@ Each image is a slice of a tall page; its name says which part (e.g. 0-12% of th
 Ignore on purpose: the coloured strip at the top saying it is an unofficial concept, the "Talk to our expert" badge, the "Ask us" chat button and the phone call bar: they are required on every concept site. The BEFORE side may show a carousel as one slide: that is not missing content.
 - Quality: is the AFTER clearly more premium, attractive and easy to use than the BEFORE?
 Return {"pages": [{"page": "home-desktop", "verdict": "better|similar|worse", "missing": ["..."], "broken": ["..."]}],
- "verdict": "publish" (AFTER is clearly better and nothing is broken or missing) or "hold",
+ "verdict": "publish" (AFTER is clearly better and nothing is broken; missing items alone do not hold) or "hold",
  "summary": "two sentences for the client"}`,
   });
 // A reply with no readable JSON goes to the next model instead of ending the review: a thinking model (Gemini 3.8 Flash)
@@ -61,17 +64,15 @@ let review;
 try {
   review = { ...(await reviewOnce([])), images: names.length };
   const b = await reviewOnce([review.model]).catch(e => { console.log(`Second review model unavailable (${e.message.slice(0, 120)})`); return null; });
-  const issues = r => new Map((r?.pages || []).map(p => [p.page, [...(p.missing || []).map(m => `missing: ${m}`), ...(p.broken || []).map(x => `broken: ${x}`)]]));
-  const ia = issues(review), ib = issues(b);
-  // Agreed problems: pages where both models list something (their wording differs, so agreement is per page).
-  const agreed = b ? [...ia].filter(([pg, l]) => l.length && (ib.get(pg) || []).length).map(([pg, l]) => `${pg}: ${l.join('; ')} | second model: ${ib.get(pg).join('; ')}`) : [];
-  const worse = (review.pages || []).filter(p => p.verdict === 'worse').map(p => p.page);
+  // The gate itself (lib/review-verdict.mjs): with two models, only what both agree on blocks, and
+  // "missing" never does — verify.mjs already proved content completeness in code (run 153).
+  const gate = reviewGate(review, b);
   const worseB = (b?.pages || []).filter(p => p.verdict === 'worse').map(p => p.page);
   review.second = b ? { model: b.model, pages: b.pages } : null;
-  review.agreed = agreed;
-  review.verdict = worse.length || agreed.length ? 'hold' : 'publish';
+  review.agreed = gate.agreed;
+  review.verdict = gate.verdict;
   review.summary = review.verdict === 'hold'
-    ? `${worse.length ? `Worse than their site: ${worse.join(', ')}${worseB.length ? ` (second model: ${worseB.join(', ') || 'none'})` : ''}. ` : ''}${agreed.length ? `Both reviewers flagged: ${agreed.map(x => x.split(':')[0]).join(', ')}.` : ''}`
+    ? `${gate.worse.length ? `Worse than their site: ${gate.worse.join(', ')}${worseB.length ? ` (second model: ${worseB.join(', ') || 'none'})` : ''}. ` : ''}${gate.agreed.length ? `Both reviewers found broken pages: ${gate.brokenBoth.join(', ')}.` : ''}`
     : review.summary;
   review.notes = (review.pages || []).flatMap(p => [...(p.missing || []).map(m => `${p.page} missing: ${m}`), ...(p.broken || []).map(x => `${p.page}: ${x}`)]);
 } catch (e) {

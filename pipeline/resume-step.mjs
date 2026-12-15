@@ -4,6 +4,7 @@
 // there was anything to reuse (pick, harvest: a fresh run handles those). The reason goes to stderr.
 // Usage: node pipeline/resume-step.mjs <status.json>
 import fs from 'node:fs';
+import { attemptState } from './lib/code-fp.mjs';
 
 const read = (f, d = null) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return d; } };
 const no = why => { console.error(`Not resuming: ${why}`); process.exit(0); };
@@ -14,7 +15,10 @@ if (s.outcome === 'live' || String(s.outcome).startsWith('built')) no(`it ended 
 const dom = (() => { try { return new URL(s.target.website).hostname.replace(/^www\./, ''); } catch { return ''; } })();
 if (read('data/redesigned.json', []).some(r => (dom && r.domain === dom) || (s.target.project && r.project === s.target.project))) no(`${s.target.name} is already live`);
 const a = read('data/build_attempts.json', {})[s.target.slug] || {};
-if ((a.failed || 0) >= 2) no(`${s.target.name} has failed ${a.failed} times`);
+if (a.unreachable) no(`${s.target.name}'s site does not open (${a.unreachable})`);
+// Strikes under older code do not count (lib/code-fp.mjs): a resume after a fix landed is the point.
+const st = attemptState(a);
+if (!st.eligible) no(`${s.target.name} is given up under the current code (${st.strikes} strikes this code, ${st.total} attempts in all)`);
 
 // The step that stopped it: the last failed step (a harvest that failed once and then worked, pipeline/daily.mjs, is
 // not where it stopped), or the step it ran out of time before.
