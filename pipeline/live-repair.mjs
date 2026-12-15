@@ -6,12 +6,11 @@
 //   fails, day 2    the rebuild did not fix it: the Issue is marked needs-person; nothing more is started, so nothing
 //                   loops. A live design is never redesigned automatically: only a person starts a redesign.
 //   no kept harvest a rebuild is not possible: the Issue says so (needs-person)
-// Each failing site, and each site that passes again with its Issue still open, is messaged in the Zoho Cliq channel
-// (pipeline/notify-cliq.mjs; nothing is sent without CLIQ_WEBHOOK_TOKEN and CLIQ_CHANNEL). Routine passes are not.
-// Env: GH_TOKEN, PROJECT, LIVE_URL, REPAIR (no = report only), CLIQ_*. Usage: node pipeline/live-repair.mjs
+// Nothing goes to the Zoho Cliq channel from here: it carries deployed links only (15 Dec 2026). Failures and repairs
+// are in the GitHub Issue; a repair that deploys posts its link from the restyle run (pipeline/cliq-report.mjs).
+// Env: GH_TOKEN, PROJECT, LIVE_URL, REPAIR (no = report only). Usage: node pipeline/live-repair.mjs
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
-import { sendCliq } from './notify-cliq.mjs';
 
 const { PROJECT: P, LIVE_URL: URL_ } = process.env;
 const repairOn = process.env.REPAIR !== 'no';
@@ -31,7 +30,6 @@ const run = `${process.env.GITHUB_SERVER_URL}/${process.env.GITHUB_REPOSITORY}/a
 if (v?.passed) {
   if (repairOn) for (const i of open) gh('issue', 'close', String(i.number), '--comment', `${URL_} passes every check again (${run}).`);
   console.log(`${P}: passes${open.length && repairOn ? `; closed #${open.map(i => i.number).join(', #')}` : ''}`);
-  if (open.length) await sendCliq(`✅ *Live check: ${P}* fixed\n${URL_}`);
   process.exit(0);
 }
 
@@ -40,34 +38,27 @@ const failed = v ? results.map(r => `- **${r.check}**${r.details ? `: ${String(r
 const body = `${URL_} failed the daily check.\n\n${failed.join('\n')}\n\nRun: ${run}`;
 // What failed, for the repair step (pipeline/restyle.mjs FIX_CHECKS: "check::details|check::details").
 const fixChecks = results.map(r => `${r.check}::${String(r.details || '').replace(/[|\n]/g, ' ').slice(0, 300)}`).join('|').slice(0, 3000);
-// One short Cliq message per failing site: the site, its link and what happens next (details in the Issue).
-const cliq = next => sendCliq([`❌ *Live check failed: ${P}*`, URL_, `Next: ${next}`].join('\n'));
 const repair = change => gh('workflow', 'run', 'restyle-site.yml', '-f', `project=${P}`, '-f', `change=${change}`, '-f', 'deploy=yes', '-f', `fixes=${fixChecks}`);
 
 if (!repairOn) {
   console.log(`${P}: failing (report only, no repair):\n${failed.join('\n')}`);
-  await cliq('nothing (report-only run)');
 } else if (open.length) {
   const i = open[0], has = n => i.labels.some(l => l.name === n);
   if (has('needs-person')) {
     gh('issue', 'comment', String(i.number), '--body', `Still failing.\n\n${body}`);
     console.log(`${P}: still failing (needs-person, #${i.number})`);
-    await cliq(`needs a person (Issue #${i.number})`);
   } else {
     // Day 2: the rebuild did not fix it. A person decides; the live design stays as it is. A live site is never
     // redesigned automatically (7 Dec 2026: Nestova's approved design was about to be replaced over one covered link).
     gh('issue', 'comment', String(i.number), '--body', `Still failing after the automatic rebuild: needs a person. The live design is kept as it is; nothing is redesigned automatically.\n\n${body}`);
     gh('issue', 'edit', String(i.number), '--add-label', 'needs-person');
     console.log(`${P}: still failing; #${i.number} marked needs-person`);
-    await cliq(`the rebuild did not fix it: needs a person, the live design is kept (Issue #${i.number})`);
   }
 } else if (!haveHarvest) {
   gh('issue', 'create', '--title', title, '--label', 'live-check', '--label', 'needs-person', '--body', `${body}\n\nNo kept harvest for ${P} (release "harvests"), so it cannot be rebuilt automatically.`);
   console.log(`${P}: failing, no kept harvest: Issue opened (needs-person)`);
-  await cliq('no kept harvest, so it cannot be rebuilt automatically: needs a person');
 } else {
   repair('rebuild');
   gh('issue', 'create', '--title', title, '--label', 'live-check', '--body', `${body}\n\nStarted an automatic repair (Restyle a live site, change "rebuild", with these failed checks repaired first). It deploys only when every check passes, on the preview and on production. Tomorrow's check closes this Issue if it worked; if not, it goes to a person (a live design is never replaced automatically).`);
   console.log(`${P}: failing: repair started, Issue opened`);
-  await cliq('an automatic rebuild has started; it deploys only when every check passes');
 }
