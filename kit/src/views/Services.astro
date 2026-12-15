@@ -25,7 +25,7 @@ const d = site.serviceDetails;
         </div>
         <div class="tabs__panels">
           {d.tabs.map((t, i) => (
-            <div role="tabpanel" id={`panel-${i}`} aria-labelledby={`tab-${i}`} class="tabs__panel" tabindex="0">
+            <div role="tabpanel" id={`panel-${i}`} aria-labelledby={`tab-${i}`} class="tabs__panel" tabindex="0" hidden={i > 0}>
               {t.image && <div class="photo tabs__img"><Img id={t.image} sizes="(max-width: 900px) 100vw, 55vw" /></div>}
               <h3>{t.title}</h3>
               {t.paragraphs.map(p => <p class="muted">{p}</p>)}
@@ -33,6 +33,7 @@ const d = site.serviceDetails;
           ))}
         </div>
       </div>
+      <noscript><style>.tabs__panel[hidden] { display: block !important; }</style></noscript>
     </section>
   )}
 <style>

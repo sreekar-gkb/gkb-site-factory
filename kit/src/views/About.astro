@@ -58,7 +58,7 @@ const stripStyle = `--n:${stripN};max-width:min(100%, ${stripMax}px)`;
   {a.closing && (
     <section class="section on-paper">
       <div class="wrap phil" data-reveal>
-        <span class="eyebrow">{a.closing.heading}</span>
+        <h2 class="sec-heading">{a.closing.heading}</h2>
         {a.closing.paragraphs.map(p => <blockquote class:list={{ long: p.length > 220 }}>{p}</blockquote>)}
       </div>
     </section>
@@ -74,7 +74,7 @@ const stripStyle = `--n:${stripN};max-width:min(100%, ${stripMax}px)`;
   .strip > :global(.strip__item) { aspect-ratio: 1; border-radius: 0; }
   .strip--wide > :global(.strip__item) { aspect-ratio: 16 / 7; }
   .phil { text-align: center; display: grid; justify-items: center; }
-  .phil .eyebrow::after { content: ''; width: 36px; height: 1px; background: currentColor; }
+  .phil .sec-heading::after { content: ''; width: 36px; height: 1px; background: currentColor; }
   .phil blockquote { margin: 0; max-width: 34ch; font: 400 clamp(1.6rem, 1.6vw + 1.1rem, 2.5rem)/1.4 var(--font-display); }
   .phil blockquote.long { max-width: 52ch; font-size: clamp(1.25rem, .8vw + 1rem, 1.7rem); line-height: 1.6; }
   @media (max-width: 900px) { .about { grid-template-columns: 1fr; } .about__photos { position: static; max-width: 520px; } .strip { grid-template-columns: 1fr 1fr; } }

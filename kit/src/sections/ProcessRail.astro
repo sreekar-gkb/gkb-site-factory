@@ -14,7 +14,7 @@ const p = site.process!;
     <div class="prr">
       <div class="prr__rail" aria-hidden="true"><span data-draw="x"></span></div>
       <ol class="prr__steps" data-reveal="stagger" style={`--n:${p.steps.length}`}>
-        {p.steps.map(s => <li class="p-text"><span class="prr__dot" aria-hidden="true"></span><h3>{s.title}</h3></li>)}
+        {p.steps.map(s => <li class="p-text"><span class="prr__dot" aria-hidden="true"></span><h3>{s.title}</h3>{s.text && <p class="prr__text">{s.text}</p>}</li>)}
       </ol>
     </div>
   </div>
@@ -27,6 +27,7 @@ const p = site.process!;
   .prr__steps li:hover .prr__dot { background: var(--accent); transform: scale(1.3); }
   :global([data-align="center"]) .prr__dot { margin-inline: auto; }
   .prr__steps h3 { font-size: clamp(1.02rem, .4vw + .95rem, 1.2rem); line-height: 1.3; margin: 0; }
+  .prr__text { margin: 0; color: var(--muted); font-size: .92rem; line-height: 1.55; }
   .prr__rail { position: absolute; left: 9px; right: 0; top: 32px; height: 1px; background: var(--line); }
   .prr__rail span { position: absolute; inset: 0; background: var(--accent-text); transform-origin: left center; }
   :global([data-align="center"]) .prr__rail { left: calc(50% / var(--n)); right: calc(50% / var(--n)); }

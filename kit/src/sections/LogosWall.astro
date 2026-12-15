@@ -12,8 +12,8 @@ const c = site.clients!;
   <section class:list={['section--tight', tone]} {...P('logos')}>
     <Orn />
     <div class="wrap">
-      <p class="eyebrow lw__h">{c.heading}</p>
-      <ul class="lw" data-reveal="stagger">{c.logos.slice(0, 12).map(id => <li><Img id={id} sizes="200px" /></li>)}</ul>
+      <h2 class="sec-heading lw__h">{c.heading}</h2>
+      <ul class="lw" data-reveal="stagger">{c.logos.map(id => <li><Img id={id} sizes="200px" /></li>)}</ul>
       {c.names.length > 0 && links.clients && <p class="lw__more"><a class="link-arrow" href={links.clients}>{label('clientsMore', 'All clients')} <Icon name="arrow" size={16} /></a></p>}
     </div>
   </section>

@@ -15,7 +15,7 @@ const showHead = !!t.heading && norm(t.heading) !== norm(pageTitle);
       <div class:list={['wrap', 'tm2', { 'tm2--flip': k % 2 === 1, 'tm2--solo': !m.image }]}>
         {m.image && <div class="tm2__media frame" data-reveal><div class="photo tm2__photo"><Img id={m.image} sizes="(max-width: 900px) 90vw, 36vw" /></div></div>}
         <div>
-          {m.role && <span class="eyebrow">{m.role}</span>}
+          {m.role && <span class="sec-heading">{m.role}</span>}
           <h2 data-reveal>{m.name}</h2>
           {m.paragraphs.map((p, i) => <p class={i ? 'muted' : 'lead'} data-reveal>{p}</p>)}
         </div>

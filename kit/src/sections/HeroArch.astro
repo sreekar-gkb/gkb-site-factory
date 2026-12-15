@@ -27,7 +27,7 @@ const second = photoPool([hero.image])[0];
         <div class="depth" data-depth-layer><Img id={hero.image} eager sizes="(max-width: 900px) 90vw, 40vw" alt="" class="ha__img" /></div>
       </div>
       {second && <div class="ha__second photo" data-parallax="-0.18"><Img id={second} sizes="(max-width: 900px) 40vw, 18vw" alt="" /></div>}
-      <Badge text={`${site.business.name.replace(/[™®]/g, '')} · ${site.business.city}`} icon="sofa" class="ha__badge" />
+      <Badge text={site.business.city ? `${site.business.name.replace(/[™®]/g, '')} · ${site.business.city}` : site.business.name.replace(/[™®]/g, '')} icon="sofa" class="ha__badge" />
     </div>
   </div>
 </section>

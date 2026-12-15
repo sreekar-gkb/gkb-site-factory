@@ -56,11 +56,21 @@ export function count(slot: string, kind = 'either'): number {
   }
 }
 
+/** Lossy variants, guarded here as well as in the design step (pipeline/lib/layouts.mjs): a legacy or
+ *  hand-edited spec naming one must not silently drop content (services list/bento show titles only;
+ *  full-screen heroes blow a weak photo up to full width). Their catalog fallbacks end at the lossy
+ *  variant itself, so the guard jumps straight to a safe one. */
+const TITLES_ONLY = new Set(['list', 'bento']);
+const WIDE_HEROES = new Set(['fullbleed', 'editorial', 'panorama']);
+const sharpestLandscape = () => Math.max(0, ...site.images.filter(i => i.w && i.h && i.w / i.h >= 1.1 && i.w / i.h <= 2.8 && !(site.clients?.logos || []).includes(i.id)).map(i => i.w));
+
 /** The variant actually shown: the chosen one if their content suits it, else its fallback (catalog.json), in a chain. */
 export function fit(slot: string, v: string): string {
   const opts = CATALOG[slot];
   let cur = Object.prototype.hasOwnProperty.call(opts, v) ? v : Object.keys(opts)[0];
   for (let k = 0; k < 8; k++) {
+    if (slot === 'services' && TITLES_ONLY.has(cur) && site.services.items.some(s => s.text?.trim())) { cur = 'cards'; continue; }
+    if (slot === 'hero' && WIDE_HEROES.has(cur) && sharpestLandscape() < 1100) { cur = 'split'; continue; }
     const o = opts[cur];
     const ok = count(slot, o.kind) >= o.min && (!o.stats || !!site.stats);
     if (ok || !o.fallback) return cur;

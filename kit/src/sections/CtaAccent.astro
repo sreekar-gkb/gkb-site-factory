@@ -20,7 +20,7 @@ const heading = site.hero.ctas[1] ?? site.hero.ctas[0] ?? 'Get in touch';
         <a class="btn btn--ghost" href={links.contact}>Enquiry form</a>
       </div>
     </div>
-    <div class="ca__badge"><Badge text={`${site.business.name.replace(/[™®]/g, '')} · ${site.business.city}`} icon="phone-call" size={170} /></div>
+    <div class="ca__badge"><Badge text={site.business.city ? `${site.business.name.replace(/[™®]/g, '')} · ${site.business.city}` : site.business.name.replace(/[™®]/g, '')} icon="phone-call" size={170} /></div>
   </div>
 </section>
 <style>

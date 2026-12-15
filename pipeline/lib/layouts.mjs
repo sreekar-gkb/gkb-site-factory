@@ -76,11 +76,25 @@ export function fits(site, slot, v, { photos = true } = {}) {
   if (photos && slot === 'services' && TITLES_ONLY.has(v) && site.services?.items?.some(s => s.text?.trim())) return false;
   return !!o && count(site, slot, o.kind) >= o.min && (!o.stats || !!site.stats);
 }
-/** The variant a site actually shows for a choice (the catalog's fallback chain, as recipe.ts fit). */
+/** Legacy spec.home presets (mirrors kit/src/lib/recipe.ts PRESETS: keep in step). */
+export const PRESETS = {
+  showcase: { hero: 'fullbleed', about: 'badge', services: 'cards', highlights: 'icons', projects: 'grid', stats: 'band', process: 'steps', reviews: 'carousel', logos: 'wall', cta: 'band', pageHero: 'photo', footer: 'columns' },
+  practice: { hero: 'split', about: 'stack', services: 'list', highlights: 'cards', projects: 'mosaic', stats: 'inline', process: 'rail', reviews: 'spotlight', logos: 'marquee', cta: 'band', pageHero: 'photo', footer: 'columns' },
+};
+/** The variant a site actually shows for a choice (the catalog's fallback chain, as recipe.ts fit).
+ *  Lossy variants are jumped over explicitly (their chains end at the lossy variant): titles-only
+ *  services when descriptions exist go to cards, a full-screen hero without a sharp enough photo to split. */
 export function shownVariant(site, slot, v) {
   if (slot === 'motion') return v;
   let cur = CAT.recipe[slot][v] ? v : variants(slot)[0];
-  for (let k = 0; k < 8 && !fits(site, slot, cur, { photos: false }) && CAT.recipe[slot][cur].fallback; k++) cur = CAT.recipe[slot][cur].fallback;
+  for (let k = 0; k < 8; k++) {
+    if (slot === 'services' && TITLES_ONLY.has(cur) && site.services?.items?.some(s => s.text?.trim())) { cur = 'cards'; continue; }
+    if (slot === 'hero' && WIDE_HEROES.has(cur) && sharpestLandscape(site) < WIDE_HERO_MIN) { cur = 'split'; continue; }
+    if (fits(site, slot, cur)) break;
+    const fb = CAT.recipe[slot][cur]?.fallback;
+    if (!fb) break;
+    cur = fb;
+  }
   return cur;
 }
 /** Whether the slot appears on the site at all (a site without reviews has no reviews layout). */
@@ -98,7 +112,8 @@ export function isShown(site, slot, recipe) {
 }
 /** A site's layouts per slot ({ variant, params } or null when the slot is not shown), from its spec and content. */
 export function layoutOf(spec, site) {
-  const recipe = spec.recipe || {};
+  // Preset-only specs (legacy spec.home) record the variant the kit actually shows, not null.
+  const recipe = { ...(PRESETS[spec.home] || {}), ...(spec.recipe || {}) };
   const out = {};
   for (const slot of SLOTS) {
     const v = recipe[slot] && CAT.recipe[slot][recipe[slot]] ? recipe[slot] : null;

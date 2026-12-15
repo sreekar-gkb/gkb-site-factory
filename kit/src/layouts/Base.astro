@@ -11,8 +11,8 @@ import { ConceptStrip, Watermark, FooterCredit, Chatbot } from '../gkb';
 import '../styles/global.css';
 import '../gkb/gkb.css';
 
-interface Props { title: string; description?: string; overlayNav?: boolean; preloadHero?: boolean }
-const { title, description = site.business.description, overlayNav = false, preloadHero = overlayNav } = Astro.props;
+interface Props { title: string; description?: string; overlayNav?: boolean; preloadHero?: boolean; preloadImage?: string }
+const { title, description = site.business.description, overlayNav = false, preloadHero = overlayNav, preloadImage } = Astro.props;
 const b = site.business;
 const p = spec.palette;
 // Two colour sets (global.css "tones"): dark --d-* and light --l-*, plus the brand accent. Every text colour was
@@ -29,7 +29,7 @@ const ld = {
   '@context': 'https://schema.org', '@type': 'HomeAndConstructionBusiness',
   name: b.name, description: b.description || undefined, url: b.website,
   telephone: b.phones[0] || undefined, email: b.emails[0] || undefined,
-  address: b.address ? { '@type': 'PostalAddress', streetAddress: b.address, addressLocality: b.city, addressCountry: 'IN' } : undefined,
+  address: b.address ? { '@type': 'PostalAddress', streetAddress: b.address, addressLocality: b.city || undefined, addressCountry: 'IN' } : undefined,
   sameAs: Object.values(b.socials),
   makesOffer: site.services.items.map(s => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: s.title } })),
 };
@@ -37,8 +37,11 @@ const ld = {
 const fontCss = !spec.fonts.css.startsWith('http') && fs.existsSync(`public${spec.fonts.css}`) ? fs.readFileSync(`public${spec.fonts.css}`, 'utf8') : '';
 const fullTitle = title === 'Home' ? `${b.name} | Concept website` : `${title} | ${b.name}`;
 // The hero photo is the largest thing on the home page's first screen: request it before anything else.
+// Inner pages preload their banner photo instead (preloadImage, full-width like PageHeroPhoto's sizes="100vw").
 const hero = img(site.hero.image);
-const heroSet = [480, 960].filter(w => hero.w > w * 1.15).map(w => `${hero.src.replace(/\.webp$/, `-${w}.webp`)} ${w}w`).concat(`${hero.src} ${hero.w}w`).join(', ');
+const setFor = (im: typeof hero) => [480, 960].filter(w => im.w > w * 1.15).map(w => `${im.src.replace(/\.webp$/, `-${w}.webp`)} ${w}w`).concat(`${im.src} ${im.w}w`).join(', ');
+const preload = preloadImage ? img(preloadImage) : hero;
+const preloadSet = setFor(preload);
 ---
 <!doctype html>
 <html lang="en" data-motion={spec.motion} data-reveal-style={spec.params.motion?.reveal ?? 'rise'} data-pace={spec.params.motion?.pace ?? 'even'} data-radius={spec.radius} data-mode={spec.mode} data-shape={spec.shape} data-cards={spec.cards}
@@ -52,7 +55,7 @@ const heroSet = [480, 960].filter(w => hero.w > w * 1.15).map(w => `${hero.src.r
   <meta name="theme-color" content={spec.mode === 'light' ? p.paper : p.bg} />
   <link rel="icon" href={site.logo ?? '/gkb/gkb-labs-logo.png'} />
   <link rel="alternate" type="text/plain" href="/llms.txt" title="Plain-text summary for AI assistants" />
-  {preloadHero && <link rel="preload" as="image" href={hero.src} imagesrcset={heroSet} imagesizes={overlayNav ? '100vw' : '(max-width: 900px) 100vw, 50vw'} fetchpriority="high" />}
+  {(preloadHero || preloadImage) && <link rel="preload" as="image" href={preload.src} imagesrcset={preloadSet} imagesizes={preloadImage ? '100vw' : overlayNav ? '100vw' : '(max-width: 900px) 100vw, 50vw'} fetchpriority="high" />}
   {spec.fonts.css.startsWith('http') && <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />}
   {spec.fonts.preload.map(f => <link rel="preload" as="font" type="font/woff2" href={f} crossorigin />)}
   {fontCss ? <style is:inline set:html={fontCss} /> : <link rel="stylesheet" href={spec.fonts.css} />}

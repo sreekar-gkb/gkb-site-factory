@@ -23,7 +23,7 @@ import { site, tel, phone } from '../lib/site';
   .df label span { font: 500 .74rem/1 var(--font-body); letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
   .df input, .df textarea { font: inherit; font-size: 16px; padding: 14px 16px; border-radius: var(--r); color: var(--ink);
     border: 1px solid color-mix(in srgb, var(--ink) 18%, transparent); background: color-mix(in srgb, var(--bg) 70%, transparent); transition: border-color .3s; }
-  .df input:focus, .df textarea:focus { outline: none; border-color: var(--accent); }
+  .df input:focus, .df textarea:focus { outline: 2px solid var(--accent-text); outline-offset: 2px; border-color: var(--accent); }
   .df button { justify-self: start; }
   .df__note { padding: 14px; border: 1px solid var(--accent); border-radius: var(--r); }
   @media (max-width: 560px) { .df__row { grid-template-columns: 1fr; } }

@@ -9,7 +9,7 @@
 // people who ask their device to reduce motion. Re-runs after every page transition.
 // Speed: GSAP (about 70 KB) is only downloaded on pages that use parallax, counters or drawn lines; smooth
 // scrolling (Lenis) runs on requestAnimationFrame. Content already on screen at load is shown at once (no fade).
-import Lenis from 'lenis';
+import type Lenis from 'lenis'; // type only: the class is dynamic-imported in start(), after the reduced-motion check
 type GSAP = typeof import('gsap').gsap;
 
 const PRESETS = {
@@ -25,6 +25,13 @@ const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 let lenis: Lenis | null = null;
 let ctx: { revert(): void } | null = null;
 let raf = 0;
+let rafOn = false;
+const loop = (t: number) => { if (rafOn) { lenis?.raf(t); raf = requestAnimationFrame(loop); } };
+// Pause the smooth-scroll loop while the tab is hidden (it would otherwise run forever in the background).
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) { rafOn = false; cancelAnimationFrame(raf); }
+  else if (lenis && !rafOn) { rafOn = true; raf = requestAnimationFrame(loop); }
+});
 let run = 0; // bumps on every page change, so a late GSAP download never animates a page that is gone
 let ST: { update(): void; getAll(): { kill(): void }[] } | null = null;
 
@@ -43,10 +50,14 @@ function start() {
   document.querySelectorAll<HTMLElement>('[data-reveal]').forEach(el => { if (el.getBoundingClientRect().top < fold) el.classList.add('is-in', 'rv-done'); });
   root.classList.add('js-motion');
 
-  lenis = new Lenis({ lerp: 0.14, smoothWheel: true }); // follows the wheel closely: content arrives when the user expects it
-  lenis.on('scroll', () => ST?.update());
-  const loop = (t: number) => { lenis?.raf(t); raf = requestAnimationFrame(loop); };
-  raf = requestAnimationFrame(loop);
+  // Lenis downloads only now (after the reduced-motion return above): reduced-motion visitors never pay for it.
+  import('lenis').then(({ default: Lenis }) => {
+    if (me !== run) return;
+    lenis = new Lenis({ lerp: 0.14, smoothWheel: true }); // follows the wheel closely: content arrives when the user expects it
+    lenis.on('scroll', () => ST?.update());
+    rafOn = true;
+    raf = requestAnimationFrame(loop);
+  }).catch(() => {});
 
   // Reveals: one IntersectionObserver + CSS transitions (global.css), not one GSAP ScrollTrigger per element:
   // a long page has 50+ of them and each trigger measures layout, which blocked phones at load.
@@ -117,6 +128,7 @@ function stop() {
   run++;
   io?.disconnect(); io = null;
   ctx?.revert(); ctx = null;
+  rafOn = false;
   cancelAnimationFrame(raf);
   lenis?.destroy(); lenis = null;
   ST?.getAll().forEach(t => t.kill());

@@ -55,9 +55,10 @@ const { tone = 't-base' } = Astro.props as { tone?: string };
   @media (hover: hover) {
     .sx__tile:hover .sx__flip, .sx__tile:focus-within .sx__flip { transform: rotateY(180deg); }
   }
-  /* Touch: no turning; the back becomes a text block under the photo. */
+  /* Touch: no turning; the back becomes a text block under the photo, with the full text (no 6-line clamp). */
   @media (hover: none) {
     .sx__back { position: static; transform: none; margin-top: -8px; border-radius: 0 0 var(--r-lg) var(--r-lg); }
+    .sx__back p { display: block; -webkit-line-clamp: unset; overflow: visible; }
     .sx__tile { overflow: hidden; }
   }
 </style>

@@ -14,7 +14,7 @@ const mobileLinks = navLinks.flatMap(l => l.children ? [...(l.children.some(c =>
     <nav aria-label="Main">
       <ul>{navLinks.map(l => l.children ? (
         <li class="nav__dd">
-          <a href={l.href} aria-current={l.children.some(c => c.href === path) ? 'page' : undefined} aria-haspopup="true">{l.label} <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 4l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></a>
+          <a href={l.href} aria-current={l.children.some(c => c.href === path) ? 'page' : undefined}>{l.label} <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 4l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></a>
           <ul class="nav__sub">{l.children.map(c => <li><a href={c.href} aria-current={c.href === path ? 'page' : undefined}>{c.label}</a></li>)}</ul>
         </li>
       ) : <li><a href={l.href} aria-current={l.href === path ? 'page' : undefined}>{l.label}</a></li>)}</ul>

@@ -34,18 +34,28 @@ function setup() {
   const on = (t: EventTarget, e: string, f: EventListener, o: AddEventListenerOptions = {}) => t.addEventListener(e, f, { ...o, signal: ac.signal });
   const fine = matchMedia('(pointer: fine)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // Mobile menu
-  document.querySelectorAll<HTMLButtonElement>('[data-menu-toggle]').forEach(btn => on(btn, 'click', () => {
-    const open = btn.getAttribute('aria-expanded') !== 'true';
-    btn.setAttribute('aria-expanded', String(open));
+  // Mobile menu: focus moves in on open and back to the button on close, Escape closes, and crossing to
+  // desktop width closes it (the toggle is hidden there, so an open menu could never be dismissed).
+  document.querySelectorAll<HTMLButtonElement>('[data-menu-toggle]').forEach(btn => {
     const menu = document.querySelector<HTMLElement>('[data-menu]');
-    // The menu starts below the bar (and the GKB strip above it), whatever their height on this device.
-    const barBottom = document.querySelector('[data-nav-bar]')?.getBoundingClientRect().bottom ?? 120;
-    menu?.style.setProperty('--mmenu-top', `${Math.round(Math.max(barBottom, 0) + 28)}px`);
-    if (menu) menu.scrollTop = 0;
-    menu?.toggleAttribute('data-open', open);
-    document.body.style.overflow = open ? 'hidden' : '';
-  }));
+    const isOpen = () => btn.getAttribute('aria-expanded') === 'true';
+    const setOpen = (open: boolean, focus = true) => {
+      btn.setAttribute('aria-expanded', String(open));
+      // The menu starts below the bar (and the GKB strip above it), whatever their height on this device.
+      const barBottom = document.querySelector('[data-nav-bar]')?.getBoundingClientRect().bottom ?? 120;
+      menu?.style.setProperty('--mmenu-top', `${Math.round(Math.max(barBottom, 0) + 28)}px`);
+      if (menu) menu.scrollTop = 0;
+      menu?.toggleAttribute('data-open', open);
+      document.body.style.overflow = open ? 'hidden' : '';
+      if (open) menu?.querySelector<HTMLElement>('a[href], button')?.focus();
+      else if (focus) btn.focus();
+    };
+    on(btn, 'click', () => setOpen(!isOpen()));
+    on(document, 'keydown', e => { if ((e as KeyboardEvent).key === 'Escape' && isOpen()) setOpen(false); });
+    let wasNarrow = innerWidth <= 1080;
+    on(window, 'resize', () => { const narrow = innerWidth <= 1080; if (wasNarrow && !narrow && isOpen()) setOpen(false, false); wasNarrow = narrow; }, { passive: true });
+    menu?.addEventListener('click', e => { if ((e.target as HTMLElement).closest('a')) setOpen(false, false); }, { signal: ac.signal });
+  });
 
   // Nav state
   const bar = document.querySelector<HTMLElement>('[data-nav-bar]');
@@ -257,7 +267,16 @@ function setup() {
   // and its frame cropped it hard (services, projects, about, highlights: 27 daily runs ended on "cropped too hard",
   // 7-14 Dec 2026). Showing it whole changes only how it fills its frame, never the frame's size: no loop.
   const wholePhotos = () => document.querySelectorAll<HTMLImageElement>('main img').forEach(judge);
-  const sized = new ResizeObserver(es => es.forEach(e => judge(e.target as HTMLImageElement)));
+  // Coalesce resize callbacks into one rAF pass (deduplicated): a gallery resizing mid-scroll otherwise
+  // re-judges every photo (rect + computed style each) on every callback.
+  const queued = new Set<HTMLImageElement>();
+  let rafPending = false;
+  const sized = new ResizeObserver(es => {
+    es.forEach(e => queued.add(e.target as HTMLImageElement));
+    if (rafPending) return;
+    rafPending = true;
+    requestAnimationFrame(() => { rafPending = false; const batch = [...queued]; queued.clear(); batch.forEach(judge); });
+  });
   document.querySelectorAll<HTMLImageElement>('main img').forEach(i => sized.observe(i));
   ac.signal.addEventListener('abort', () => sized.disconnect());
   wholePhotos(); on(window, 'resize', wholePhotos, { passive: true }); addEventListener('load', wholePhotos, { once: true });

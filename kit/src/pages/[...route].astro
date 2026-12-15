@@ -44,7 +44,7 @@ const desc: Record<string, string | undefined> = {
 };
 const parent = k === 'service' ? label('services', 'Services') : undefined;
 ---
-<Base title={page.label} description={(desc[k] || site.business.description || page.label).slice(0, 160)}>
+<Base title={page.label} description={(desc[k] || site.business.description || page.label).slice(0, 160)} preloadImage={banner}>
   <PageHero title={k === 'service' ? svc?.title ?? page.label : page.label} image={banner} crumb={parent ? `${parent} / ${page.label}` : page.label} />
   {k === 'about' && <About />}
   {k === 'services' && <Services />}

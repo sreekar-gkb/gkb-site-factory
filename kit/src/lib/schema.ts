@@ -13,7 +13,7 @@ const icon = z.string().regex(/^[a-z0-9-]+$/);
 
 export const SiteSchema = z.object({
   business: z.object({
-    name: t, description: z.string().default(''), website: z.string().url(), city: z.string().default('Hyderabad'),
+    name: t, description: z.string().default(''), website: z.string().url(), city: z.string().default(''),
     phones: z.array(z.string()).default([]), emails: z.array(z.string()).default([]), whatsapp: z.string().default(''),
     address: z.string().default(''), hours: z.string().default(''),
     // Their own Google Maps embed URL (harvested); else the map searches their name and address.
@@ -109,13 +109,18 @@ export const SpecSchema = z.object({
   // A logo on its own opaque background (corners one colour): shown as a badge on that colour (pipeline/build.mjs).
   logoPlate: z.string().regex(/^#[0-9a-f]{6}$/i).optional(),
   // Which variant of each section the site uses (src/sections/<Type><Variant>.astro); options per slot in catalog.json.
-  recipe: z.object(Object.fromEntries(SLOTS.map(s => [s, z.enum(Object.keys(R[s]) as [string, ...string[]]).optional()]))).default({}),
+  recipe: z.object(Object.fromEntries(SLOTS.map(s => [s, z.enum(Object.keys(R[s]) as [string, ...string[]]).optional()]))).superRefine((r, ctx) => {
+    for (const k of Object.keys(r)) if (!SLOTS.includes(k)) ctx.addIssue({ code: 'custom', path: [k], message: `unknown recipe slot "${k}" (slots: ${SLOTS.join(', ')})` });
+  }).default({}),
   // Parameters per slot ({ hero: { flip: 'yes', ratio: 'tall' } }) and for motion ({ motion: { reveal: 'fade' } }).
-  // A parameter the chosen variant does not list in catalog.json is ignored.
+  // A parameter the chosen variant does not list in catalog.json is ignored; an unknown slot errors at build.
   params: z.record(z.string(), z.record(z.string(), z.string())).default({}).superRefine((p, ctx) => {
-    for (const [slot, vals] of Object.entries(p)) for (const [k, v] of Object.entries(vals)) {
-      const opts = slot === 'motion' ? (CAT.motion.params as Record<string, Record<string, string>>)[k] : (CAT.params as Record<string, Record<string, string>>)[k];
-      if (!opts || !(v in opts)) ctx.addIssue({ code: 'custom', path: [slot, k], message: `unknown parameter value ${k}=${v}` });
+    for (const [slot, vals] of Object.entries(p)) {
+      if (slot !== 'motion' && !SLOTS.includes(slot)) { ctx.addIssue({ code: 'custom', path: [slot], message: `unknown params slot "${slot}" (slots: ${SLOTS.join(', ')}, motion)` }); continue; }
+      for (const [k, v] of Object.entries(vals)) {
+        const opts = slot === 'motion' ? (CAT.motion.params as Record<string, Record<string, string>>)[k] : (CAT.params as Record<string, Record<string, string>>)[k];
+        if (!opts || !(v in opts)) ctx.addIssue({ code: 'custom', path: [slot, k], message: `unknown parameter value ${k}=${v}` });
+      }
     }
   }),
 });

@@ -14,7 +14,7 @@ const photo = borrowed('reviews')[0] ?? site.hero.image;
   <div class="wrap rv p-flip">
     <div class="rv__photo photo shape p-ratio" data-reveal="clip"><Img id={photo} sizes="(max-width: 900px) 100vw, 40vw" alt="" /></div>
     <div class="rv__body">
-      <span class="eyebrow">{t.heading}</span>
+      <h2 class="sec-heading">{t.heading}</h2>
       {t.intro && <p class="muted">{t.intro}</p>}
       <ul class="rv__list" data-reveal="stagger">
         {t.items.map(r => (
