@@ -4,7 +4,7 @@
 import Orn from '../components/Orn.astro';
 import { P } from '../lib/recipe';
 import { site, tel, phone, email, wa, links } from '../lib/site';
-const heading = site.hero.ctas[1] ?? site.hero.ctas[0] ?? 'Get in touch';
+const heading = site.hero.ctas[1] ?? site.hero.ctas[0] ?? '';
 const text = site.contact?.intro ?? '';
 ---
 <section class="cb t-dark" {...P('cta')}>
@@ -12,7 +12,7 @@ const text = site.contact?.intro ?? '';
   <div class="wrap cb__in" data-reveal>
     <div class="p-text">
       <span class="eyebrow">{site.business.name}</span>
-      <h2>{heading}</h2>
+      {heading && <h2>{heading}</h2>}
       {text && <p class="muted">{text}</p>}
     </div>
     <div class="btns cb__btns">

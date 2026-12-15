@@ -5,7 +5,7 @@ import Icon from '../components/Icon.astro';
 import Orn from '../components/Orn.astro';
 import { site, label, tel, phone, email, wa, links } from '../lib/site';
 import { P } from '../lib/recipe';
-const heading = site.hero.ctas[1] ?? site.hero.ctas[0] ?? 'Get in touch';
+const heading = site.hero.ctas[1] ?? site.hero.ctas[0] ?? '';
 const b = site.business;
 const map = b.address ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(b.address)}` : '';
 ---
@@ -14,7 +14,7 @@ const map = b.address ? `https://www.google.com/maps/search/?api=1&query=${encod
   <div class="wrap">
     <div class="head p-text">
       <span class="eyebrow">{b.name}</span>
-      <h2 data-reveal="words">{heading}</h2>
+      {heading && <h2 data-reveal="words">{heading}</h2>}
       {site.contact?.intro && <p class="muted">{site.contact.intro}</p>}
     </div>
     <div class="co__grid" data-reveal="stagger">

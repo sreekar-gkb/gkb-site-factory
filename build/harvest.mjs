@@ -106,7 +106,7 @@ function extract() {
       if (POPUP.test(idc) && !/gallery|popup-img|lightbox/i.test(idc)) return;
       if (!hiddenOk && !vis(el) && el.tagName !== 'IMG') {
         // Hidden slides, tabs and accordion panels are real content: keep their text and images.
-        if (HIDDEN_CONTENT.test(idc) || el.closest('[class*="slide"], [class*="carousel"], [class*="swiper"], [class*="accordion"], [class*="tab"]')) {
+        if (HIDDEN_CONTENT.test(idc) || el.closest('[class*="slide"], [class*="carousel"], [class*="swiper"], [class*="accordion"], [class*="tab"], [role="tabpanel"]')) {
           [...el.children].forEach(c => visit(c, true)); return;
         }
         // Anything else hidden (mobile duplicates, closed menus): images only.
@@ -276,7 +276,25 @@ for (let i = 0; i < queue.length && pages.length < MAX_PAGES; i++) {
     } catch (e) { report.errors.push(`${url}: ${e.message.split('\n')[0]}`); continue; }
   }
   await scroll(); await page.waitForTimeout(1200);
-  const d = await page.evaluate(extract);
+  // Tabs/accordions whose content is rendered by JavaScript on click (NA Interior's portfolio rebuilds its
+  // photo grid per tab): click each trigger outside header/nav/forms, extract after each, and merge
+  // (deduplicated by block). Persistent ARIA panels are also caught by extract's hidden-content handling.
+  const TAB_SEL = '[role="tab"], [data-tab], [data-accordion], summary, button[class*="tab" i], button[class*="accordion" i], button[aria-expanded="false"]';
+  let d = await page.evaluate(extract);
+  const tabCount = await page.evaluate((sel) => [...document.querySelectorAll(sel)].filter(el => !el.disabled && !el.closest('header, nav, form') && el.getBoundingClientRect().width > 0 && !(el.tagName === 'A' && el.getAttribute('href') && !el.getAttribute('href').startsWith('#'))).length, TAB_SEL).catch(() => 0);
+  for (let t = 0; t < Math.min(tabCount, 12); t++) {
+    const clicked = await page.evaluate((sel, idx) => {
+      const els = [...document.querySelectorAll(sel)].filter(el => !el.disabled && !el.closest('header, nav, form') && el.getBoundingClientRect().width > 0 && !(el.tagName === 'A' && el.getAttribute('href') && !el.getAttribute('href').startsWith('#')));
+      const el = els[idx]; if (!el) return false;
+      el.click(); return true;
+    }, TAB_SEL, t).catch(() => false);
+    if (!clicked) break;
+    await page.waitForTimeout(500);
+    const d2 = await page.evaluate(extract).catch(() => null);
+    if (!d2) break;
+    const seen = new Set(d.body.map(b => JSON.stringify(b)));
+    for (const b of d2.body) { const k = JSON.stringify(b); if (!seen.has(k)) { d.body.push(b); seen.add(k); } }
+  }
   const sig = JSON.stringify(d.body.filter(b => b.t !== 'imgurl')).slice(0, 20000) + '|' + d.body.filter(b => b.t === 'imgurl').length;
   if (i > 0 && contentSeen.has(sig)) { report.skipped_pages.push(`${url}: same content as an earlier page`); continue; }
   contentSeen.add(sig);
@@ -443,6 +461,7 @@ const problems = [];
 if (gate.photos && images.length < Math.min(gate.photos, 4)) problems.push(`only ${images.length} images harvested; the content gate saw ${gate.photos}`);
 if (gate.photos >= 8 && images.length < gate.photos * 0.5) problems.push(`only ${images.length} images harvested vs ${gate.photos} seen by the content gate`);
 if (gate.words && report.summary.words < gate.words * 0.4) problems.push(`only ~${report.summary.words} words harvested vs ${gate.words} seen by the content gate`);
+if (gate.pages >= 4 && report.summary.pages < gate.pages * 0.5) problems.push(`only ${report.summary.pages} pages harvested vs ${gate.pages} seen by the content gate`);
 report.sanity = problems.length ? { ok: false, problems } : { ok: true, gate };
 fs.writeFileSync('out/build/harvest-report.json', JSON.stringify(report, null, 1));
 if (problems.length) { console.log('HARVEST INCOMPLETE: ' + problems.join('; ')); await browser.close(); process.exit(2); }

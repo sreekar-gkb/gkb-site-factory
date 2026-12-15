@@ -44,11 +44,8 @@ env:
   # schedule dropped most runs. Such a run is real (deploys, records, Issue), unlike an as_schedule dry run.
   AS_SCHEDULE: ${{ github.event_name == 'schedule' && (github.event.schedule == '30 0 * * *' && 'daily' || 'retry') || (inputs.trigger != '' && inputs.trigger != 'off' && inputs.trigger) || (inputs.as_schedule != '' && inputs.as_schedule != 'off' && inputs.as_schedule || '') }}
   DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.as_schedule != 'off' && '1' || '' }}
-permissions:
-  contents: write
-  issues: write
-  models: read   # GitHub Models (free, no key): build/llm.mjs calls it with the workflow token
-  actions: write
+# Permissions are per job below: the wait job only reads (checkout + run list), the site job writes records,
+# issues and dispatches follow-ups. Workflow-level grants would give the polling wait job write access it never uses.
 # One run at a time with the Restyle workflow (both write the registry), first come first served: the "wait" job
 # (pipeline/wait-turn.mjs) waits for earlier runs of either workflow. Not GitHub's concurrency queue: that keeps
 # only one waiting run and cancels it when another arrives.
@@ -56,6 +53,9 @@ jobs:
   wait:
     runs-on: ubuntu-latest
     timeout-minutes: 340
+    permissions:
+      contents: read
+      actions: read
     outputs:
       skip: ${{ steps.live.outputs.skip }}
     steps:
@@ -82,6 +82,11 @@ jobs:
     needs: wait
     if: needs.wait.outputs.skip != 'true'
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write
+      models: read   # GitHub Models (free, no key): build/llm.mjs calls it with the job token
+      actions: write
     # 190: daily.mjs winds down by 165 min (pipeline/daily.mjs DEADLINE_MIN), the step stops at 175, and the records,
     # Issue and artifacts below still need a few minutes.
     timeout-minutes: 190
@@ -135,6 +140,12 @@ jobs:
           else echo "Building the next business"; fi
       - run: npm ci
         if: steps.guard.outputs.skip != 'true'
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-chromium-${{ runner.os }}-${{ hashFiles('package-lock.json', 'kit/package-lock.json') }}
+          restore-keys: |
+            playwright-chromium-${{ runner.os }}-
       - run: npx playwright install --with-deps chromium
         if: steps.guard.outputs.skip != 'true'
       - name: Download the earlier run's files (resume)

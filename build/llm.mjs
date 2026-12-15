@@ -20,8 +20,17 @@ const CF_URL = CF_ACCT && `https://api.cloudflare.com/client/v4/accounts/${CF_AC
 // Free-plan models with long context (2026-12): paid-only and withdrawn ones are left out (they answer 403/410).
 const CF_MODELS = [{ id: '@cf/meta/llama-4-scout-17b-16e-instruct', vision: true }, { id: '@cf/google/gemma-4-26b-a4b-it', vision: true }, { id: '@cf/openai/gpt-oss-120b', vision: false }];
 const GM_URL = 'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions';
-const tooBig = new Set(); // task|model pairs that answered 413 (request too large)
-const exhausted = new Set(); // daily cap used up: OpenRouter/Groq per provider, Gemini per model
+// Exhaustion is persisted to out/build/llm-state.json: every pipeline step is a fresh process, so without
+// this a model found exhausted (413 too-big, 404 withdrawn, daily cap) was re-tried — and re-paid — by every
+// later step and every resumed run. The artifact glob (out/build/*.json) carries it into resumed runs.
+// Daily caps reset at 00:00 UTC, so yesterday's exhausted set is discarded on load; tooBig (task size) carries over.
+const STATE = 'out/build/llm-state.json';
+const todayUTC = () => new Date().toISOString().slice(0, 10);
+const savedState = (() => { try { return JSON.parse(fs.readFileSync(STATE, 'utf8')); } catch { return {}; } })();
+const exhausted = new Set(savedState.day === todayUTC() ? (savedState.exhausted || []) : []); // daily cap used up: OpenRouter/Groq per provider, Gemini per model
+const tooBig = new Set(savedState.tooBig || []); // task|model pairs that answered 413 (request too large)
+const saveState = () => { try { fs.mkdirSync('out/build', { recursive: true }); fs.writeFileSync(STATE, JSON.stringify({ day: todayUTC(), exhausted: [...exhausted], tooBig: [...tooBig] }, null, 1)); } catch { /* state is a cache, never a blocker */ } };
+const markExhausted = v => { if (!exhausted.has(v)) { exhausted.add(v); saveState(); } };
 const OR_PREFER = ['nvidia/nemotron-3-ultra-550b-a55b:free', 'google/gemma-4-31b-it:free', 'baidu/ernie-5.5-flash-preview:free', 'inclusionai/ling-3.2-flash:free'];
 const GROQ = ['openai/gpt-oss-120b', 'qwen/qwen3.8-27b'];
 const USAGE = 'out/build/llm-usage.json';
@@ -116,7 +125,7 @@ export async function ask({ system, user, maxTokens = 8000, json = false, label 
         const hint = Number((msg.match(/retry in ([\d.]+)s/i) || [])[1]);
         const wait = Math.min(Number(r.headers.get('retry-after')) || (hint ? Math.ceil(hint) + 2 : 40), 90);
         const daily = /per[- _]?day|daily|free-models-per-day|PerDay|neurons?|free allocation/i.test(msg);
-        if (daily) exhausted.add(p.provider === 'gemini' ? p.model : p.provider);
+        if (daily) markExhausted(p.provider === 'gemini' ? p.model : p.provider);
         console.log(`  [${label}] ${p.model} rate-limited${daily ? ' (daily cap)' : ''}, ${daily ? 'skipping' : `waiting ${wait}s`}`);
         if (daily) break;
         // Per-minute limit: one short wait if the model asks for under 10 s, otherwise straight to the next model
@@ -127,15 +136,15 @@ export async function ask({ system, user, maxTokens = 8000, json = false, label 
       usage.requests++; usage.by_model[p.model] = (usage.by_model[p.model] || 0) + 1; save();
       // 404: the model was withdrawn (gemini-2.5-pro, 2026-12); 413: this task is too big for it. Either way it is
       // not asked again for this task (404: for the rest of this step).
-      if (r.status === 404) exhausted.add(p.provider === 'gemini' ? p.model : `${p.provider}:${p.model}`);
+      if (r.status === 404) markExhausted(p.provider === 'gemini' ? p.model : `${p.provider}:${p.model}`);
       if (p.provider === 'cloudflare' && !r.ok) {
         const msg = JSON.stringify(j).slice(0, 400);
         // Daily Neuron allowance used up (whatever the status): no Cloudflare model is asked again in this step.
-        if (/neuron|free allocation|4006/i.test(msg)) exhausted.add('cloudflare');
+        if (/neuron|free allocation|4006/i.test(msg)) markExhausted('cloudflare');
         // 403 (5035: needs the paid plan) or 410 (5028: withdrawn): this model only.
-        if (r.status === 403 || r.status === 410) exhausted.add(`cloudflare:${p.model}`);
+        if (r.status === 403 || r.status === 410) markExhausted(`cloudflare:${p.model}`);
       }
-      if (r.status === 413) tooBig.add(`${label.replace(/\s*\d+$/, '')}|${p.model}`);
+      if (r.status === 413) { tooBig.add(`${label.replace(/\s*\d+$/, '')}|${p.model}`); saveState(); }
       if (!r.ok) { errs.push(`${p.model}: ${r.status} ${(j.error?.message || (Array.isArray(j) ? j[0]?.error?.message : '') || '').slice(0, 160)}`); console.log(`  [${label}] ${p.model}: HTTP ${r.status}, next model`); break; }
       const text = j.choices?.[0]?.message?.content || '';
       if (!text.trim()) { errs.push(`${p.model}: empty reply`); break; }

@@ -6,6 +6,10 @@
 import fs from 'node:fs';
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
+// Same usage accounting as build/llm.mjs, so gate quota burn is visible (out/llm-usage.json, not committed).
+const USAGE = 'out/llm-usage.json';
+const usage = (() => { try { return JSON.parse(fs.readFileSync(USAGE, 'utf8')); } catch { return { requests: 0, by_model: {}, failures: 0, rate_limited: 0 }; } })();
+const saveUsage = () => { fs.mkdirSync('out', { recursive: true }); fs.writeFileSync(USAGE, JSON.stringify(usage, null, 1)); };
 const CHAIN = [
   { name: 'groq', url: 'https://api.groq.com/openai/v1/chat/completions', key: process.env.GROQ_API_KEY, model: 'openai/gpt-oss-120b', extra: { reasoning_effort: 'low' } },
   { name: 'groq', url: 'https://api.groq.com/openai/v1/chat/completions', key: process.env.GROQ_API_KEY, model: 'qwen/qwen3.8-27b', extra: {} },
@@ -28,8 +32,9 @@ async function ask(p, user) {
   if (p.name === 'groq') body.response_format = { type: 'json_object' };
   const r = await fetch(p.url, { method: 'POST', headers: { Authorization: `Bearer ${p.key}`, 'Content-Type': 'application/json' }, body: JSON.stringify(body), signal: AbortSignal.timeout(90000) });
   const j = await r.json().catch(() => ({}));
-  if (r.status === 429) { const wait = Number(r.headers.get('retry-after')) || 30; return { retryAfter: Math.min(wait, 120) }; }
-  if (!r.ok) throw new Error(`${r.status} ${j.error?.message || ''}`.slice(0, 200));
+  if (r.status === 429) { usage.rate_limited++; saveUsage(); const wait = Number(r.headers.get('retry-after')) || 30; return { retryAfter: Math.min(wait, 120) }; }
+  if (!r.ok) { usage.failures++; saveUsage(); throw new Error(`${r.status} ${j.error?.message || ''}`.slice(0, 200)); }
+  usage.requests++; usage.by_model[p.model] = (usage.by_model[p.model] || 0) + 1; saveUsage();
   const txt = j.choices?.[0]?.message?.content || '';
   const m = txt.match(/\{[\s\S]*\}/); if (!m) throw new Error('no JSON in reply');
   return { verdict: JSON.parse(m[0]) };

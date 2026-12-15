@@ -7,6 +7,10 @@ import sharp from 'sharp';
 
 const KEY = process.env.OPENROUTER_API_KEY;
 const sleep = ms => new Promise(r => setTimeout(r, ms));
+// Same usage accounting as build/llm.mjs, so audit quota burn is visible (out/llm-usage.json, not committed).
+const USAGE = 'out/llm-usage.json';
+const usage = (() => { try { return JSON.parse(fs.readFileSync(USAGE, 'utf8')); } catch { return { requests: 0, by_model: {}, failures: 0, rate_limited: 0 }; } })();
+const saveUsage = () => { fs.mkdirSync('out', { recursive: true }); fs.writeFileSync(USAGE, JSON.stringify(usage, null, 1)); };
 const PREFER = ['nvidia/nemotron-3.5-super-vl:free', 'google/gemma-4-31b-it:free', 'google/gemma-4-26b-a4b-it:free'];
 const RANGES = { ui: 15, ux: 5, mob: 1.5, cta: 2, content: 2.5 };
 
@@ -56,8 +60,9 @@ Answer ONLY with JSON (list weaknesses first): {"weaknesses": ["..."], "ui": n, 
         signal: AbortSignal.timeout(180000),
       }).catch(e => ({ ok: false, status: 0, json: async () => ({ error: { message: e.message } }) }));
       const j = await r.json().catch(() => ({}));
-      if (r.status === 429) { const w = Math.min(Number(r.headers?.get?.('retry-after')) || 45, 120); console.log(`  ${model} rate-limited, waiting ${w}s`); await sleep(w * 1000); continue; }
-      if (!r.ok) { errs.push(`${model}: ${r.status} ${(j.error?.message || '').slice(0, 120)}`); break; }
+      if (r.status === 429) { usage.rate_limited++; saveUsage(); const w = Math.min(Number(r.headers?.get?.('retry-after')) || 45, 120); console.log(`  ${model} rate-limited, waiting ${w}s`); await sleep(w * 1000); continue; }
+      if (!r.ok) { usage.failures++; saveUsage(); errs.push(`${model}: ${r.status} ${(j.error?.message || '').slice(0, 120)}`); break; }
+      usage.requests++; usage.by_model[model] = (usage.by_model[model] || 0) + 1; saveUsage();
       const m = (j.choices?.[0]?.message?.content || '').match(/\{[\s\S]*\}/);
       try {
         const v = JSON.parse(m[0]);
