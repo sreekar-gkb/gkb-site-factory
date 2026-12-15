@@ -15,7 +15,7 @@
   "hours": "",
   "socials": {},
   "map": "",
-  "city": "Hyderabad",
+  "city": "",
   "geo": {
    "lat": 17.46436,
    "lng": 78.36802
@@ -24,7 +24,7 @@
  "logo": "/media/logo.webp",
  "hero": {
   "heading": "Transforming Spaces",
-  "sub": "Welcome to HYGGE INTERIORS, where we specialize in designing and decorating residential and commercial spaces. We are dedicated to creating functional and aesthetically pleasing environments that reflect your unique style and personality.",
+  "sub": "Welcome to HYGGE INTERIORS, where we specialize in designing and decorating residential and commercial spaces.",
   "image": "m001",
   "ctas": [
    "Call Now",
@@ -35,6 +35,7 @@
   "eyebrow": "About",
   "heading": "About Us",
   "paragraphs": [
+   "We are dedicated to creating functional and aesthetically pleasing environments that reflect your unique style and personality.",
    "With over 4+ years of experience in interior design, Completing 100+ sites, We are passionate about creating beautiful and functional living spaces that reflect our clients' unique style and personality. We focus on combining innovative designs with high-quality materials to bring our clients' visions to life. From initial concept to final execution, we work closely with our clients to ensure that every aspect of their project is executed with precision and efficiency. Our goal is to exceed our client's expectations and create spaces that they can truly call their own.",
    "HYGGE INTERIORS is a creative hub for designing and decorating interiors of residential and commercial spaces. We provide expert consultation and guidance in choosing the best color schemes, furniture, decorative elements, and lighting for each individual space."
   ],

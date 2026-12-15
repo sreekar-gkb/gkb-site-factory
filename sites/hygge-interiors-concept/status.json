@@ -1,5 +1,5 @@
 {
- "started": "2026-12-14T09:16:46.794Z",
+ "started": "2026-12-15T06:42:27.988Z",
  "project": "hygge-interiors-concept",
  "change": "rebuild",
  "steps": [
@@ -11,17 +11,17 @@
   {
    "name": "Build",
    "ok": true,
-   "seconds": 23
+   "seconds": 20
   },
   {
    "name": "Verify",
    "ok": true,
-   "seconds": 245
+   "seconds": 229
   },
   {
    "name": "Deploy to Cloudflare Pages (checked there, repaired if needed)",
    "ok": true,
-   "seconds": 79
+   "seconds": 38
   },
   {
    "name": "Save its look for future comparisons",

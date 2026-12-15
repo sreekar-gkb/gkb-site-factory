@@ -1,14 +1,14 @@
 {
  "passed": true,
- "at": "2026-12-14T09:21:14.377Z",
+ "at": "2026-12-15T06:46:36.877Z",
  "lighthouse": {
-  "perf": 98,
+  "perf": 100,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 2.2,
+  "lcp_s": 1.4,
   "cls": 0,
-  "tbt_ms": 57,
-  "weight_kb": 234,
+  "tbt_ms": 0,
+  "weight_kb": 200,
   "url": "https://hygge-interiors-concept.pages.dev"
  },
  "results": [
@@ -28,7 +28,7 @@
    "details": "missing 0 ; broken 0 "
   },
   {
-   "check": "all 29 text blocks and contact facts present",
+   "check": "all 30 text blocks and contact facts present",
    "pass": true,
    "details": ""
   },
@@ -80,7 +80,7 @@
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 0.86 s, 365 KB loaded before scrolling (158 KB JS)"
+   "details": "LCP 0.42 s, 336 KB loaded before scrolling (159 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
@@ -125,7 +125,7 @@
   {
    "check": "every page on a phone: no layout shift, right-sized photos, light first load",
    "pass": true,
-   "details": "heaviest: /portfolio 898 KB"
+   "details": "heaviest: /portfolio 868 KB"
   },
   {
    "check": "no console or network errors",
@@ -140,21 +140,21 @@
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":96,\"a11y\":100,\"bp\":100,\"lcp_s\":2.5,\"cls\":0,\"tbt_ms\":0,\"weight_kb\":412,\"runs\":[96,96,96]}"
+   "details": "{\"perf\":97,\"a11y\":100,\"bp\":100,\"lcp_s\":2.4,\"cls\":0,\"tbt_ms\":0,\"weight_kb\":383,\"runs\":[97,97,98]}"
   }
  ],
  "lighthouse_local": {
-  "perf": 96,
+  "perf": 97,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 2.5,
+  "lcp_s": 2.4,
   "cls": 0,
   "tbt_ms": 0,
-  "weight_kb": 412,
+  "weight_kb": 383,
   "runs": [
-   96,
-   96,
-   96
+   97,
+   97,
+   98
   ]
  }
 }
