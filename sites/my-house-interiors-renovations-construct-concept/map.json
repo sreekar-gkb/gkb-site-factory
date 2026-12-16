@@ -1,0 +1,419 @@
+{
+ "decorative": [
+  "m007",
+  "m008",
+  "m019",
+  "m026",
+  "m028",
+  "m030"
+ ],
+ "business": {
+  "phones": [
+   "+919396494414"
+  ],
+  "emails": [
+   "info@myhousehyd.com",
+   "careers@myhousehyd.com"
+  ]
+ },
+ "description": [
+  "/why-my-house-hyd",
+  2
+ ],
+ "hero": {
+  "heading": [
+   "/",
+   4
+  ],
+  "sub": [
+   "/",
+   5
+  ],
+  "image": "m001",
+  "ctas": [
+   "Ask for a Quote",
+   "Get in Touch"
+  ]
+ },
+ "intro": {
+  "eyebrow": "Why My House",
+  "heading": [
+   "/why-my-house-hyd",
+   0
+  ],
+  "paragraphs": [
+   [
+    "/why-my-house-hyd",
+    2
+   ],
+   [
+    "/why-my-house-hyd",
+    3
+   ]
+  ],
+  "image": "m020",
+  "link": "Find out more"
+ },
+ "services": {
+  "heading": [
+   "/get-quote",
+   3
+  ],
+  "items": [
+   {
+    "title": [
+     "/interiors",
+     0
+    ],
+    "text": [
+     "/interiors",
+     3
+    ],
+    "image": "m009"
+   },
+   {
+    "title": [
+     "/renovation",
+     0
+    ],
+    "text": [
+     "/renovation",
+     3
+    ],
+    "image": "m006"
+   },
+   {
+    "title": [
+     "/construction",
+     0
+    ],
+    "text": [
+     "/construction",
+     3
+    ],
+    "image": "m005"
+   },
+   {
+    "title": [
+     "/paintings",
+     0
+    ],
+    "text": [
+     "/paintings",
+     3
+    ]
+   }
+  ]
+ },
+ "servicePages": [
+  {
+   "title": [
+    "/interiors",
+    0
+   ],
+   "paragraphs": [
+    [
+     "/interiors",
+     2
+    ],
+    [
+     "/interiors",
+     3
+    ]
+   ],
+   "images": [
+    "m009"
+   ]
+  },
+  {
+   "title": [
+    "/renovation",
+    0
+   ],
+   "paragraphs": [
+    [
+     "/renovation",
+     2
+    ],
+    [
+     "/renovation",
+     3
+    ]
+   ],
+   "images": [
+    "m006"
+   ]
+  },
+  {
+   "title": [
+    "/construction",
+    0
+   ],
+   "paragraphs": [
+    [
+     "/construction",
+     2
+    ],
+    [
+     "/construction",
+     3
+    ],
+    [
+     "/construction",
+     4
+    ]
+   ],
+   "images": [
+    "m005"
+   ]
+  },
+  {
+   "title": [
+    "/paintings",
+    0
+   ],
+   "paragraphs": [
+    [
+     "/paintings",
+     2
+    ],
+    [
+     "/paintings",
+     3
+    ],
+    [
+     "/paintings",
+     4
+    ]
+   ],
+   "images": [
+    "m009"
+   ]
+  }
+ ],
+ "highlights": {
+  "heading": [
+   "/",
+   2
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     4
+    ],
+    "text": [
+     "/",
+     5
+    ]
+   },
+   {
+    "title": [
+     "/construction",
+     2
+    ],
+    "text": [
+     "/construction",
+     4
+    ]
+   }
+  ]
+ },
+ "featured": {
+  "heading": [
+   "/",
+   12
+  ],
+  "images": [
+   "m006",
+   "m009",
+   "m012",
+   "m013",
+   "m015",
+   "m016",
+   "m018",
+   "m031"
+  ]
+ },
+ "testimonials": {
+  "heading": [
+   "/testimonials",
+   0
+  ],
+  "intro": [
+   "/testimonials",
+   2
+  ],
+  "items": [
+   [
+    [
+     "/testimonials",
+     3
+    ],
+    [
+     "/testimonials",
+     4
+    ],
+    null
+   ],
+   [
+    [
+     "/testimonials",
+     5
+    ],
+    [
+     "/testimonials",
+     6
+    ],
+    null
+   ],
+   [
+    [
+     "/testimonials",
+     7
+    ],
+    [
+     "/testimonials",
+     8
+    ],
+    null
+   ],
+   [
+    [
+     "/testimonials",
+     9
+    ],
+    [
+     "/testimonials",
+     10
+    ],
+    null
+   ],
+   [
+    [
+     "/testimonials",
+     11
+    ],
+    [
+     "/testimonials",
+     12
+    ],
+    null
+   ],
+   [
+    [
+     "/testimonials",
+     13
+    ],
+    [
+     "/testimonials",
+     14
+    ],
+    null
+   ]
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": [
+     "/gallery",
+     1
+    ],
+    "images": [
+     [
+      "/gallery",
+      5
+     ]
+    ]
+   }
+  ]
+ },
+ "aboutPage": {
+  "heading": [
+   "/why-my-house-hyd",
+   0
+  ],
+  "intro": [
+   [
+    "/why-my-house-hyd",
+    2
+   ],
+   [
+    "/why-my-house-hyd",
+    3
+   ]
+  ],
+  "sections": [
+   {
+    "heading": [
+     "/",
+     2
+    ],
+    "paragraphs": [
+     [
+      "/",
+      3
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/",
+     4
+    ],
+    "paragraphs": [
+     [
+      "/",
+      5
+     ]
+    ]
+   }
+  ],
+  "images": [
+   "m004",
+   "m002"
+  ]
+ },
+ "contact": {
+  "heading": [
+   "/get-in-touch",
+   1
+  ],
+  "intro": [
+   "/get-in-touch",
+   3
+  ]
+ },
+ "labels": {
+  "about": "Why My House",
+  "services": "Our Services",
+  "testimonials": "Testimonials",
+  "gallery": "Gallery",
+  "contact": "Get in Touch"
+ },
+ "footer": {
+  "about": [
+   "/",
+   3
+  ],
+  "services": [
+   [
+    "/interiors",
+    0
+   ],
+   [
+    "/renovation",
+    0
+   ],
+   [
+    "/construction",
+    0
+   ],
+   [
+    "/paintings",
+    0
+   ]
+  ]
+ }
+}

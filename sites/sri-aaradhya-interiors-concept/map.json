@@ -1,5 +1,4 @@
 {
- "decorative": [],
  "business": {
   "phones": [
    "9533111163"
@@ -13,8 +12,8 @@
   ]
  },
  "description": [
-  "/",
-  10
+  "/services",
+  2
  ],
  "hero": {
   "heading": [
@@ -23,12 +22,12 @@
   ],
   "sub": [
    "/",
-   2
+   10
   ],
   "image": "m007",
   "ctas": [
    "Call Now",
-   "Read More"
+   "Let's Talk"
   ]
  },
  "stats": {
@@ -36,39 +35,75 @@
    [
     "100+",
     [
-     "/",
-     3,
-     0
+     "/about",
+     5
     ]
    ],
    [
     "100+",
     [
-     "/",
-     3,
-     1
+     "/about",
+     7
     ]
    ]
   ]
  },
  "intro": {
-  "eyebrow": "About",
+  "eyebrow": "About Us",
   "heading": [
    "/about",
-   1
+   8
   ],
   "paragraphs": [
    [
-    "/about",
-    12
+    "/",
+    2
    ],
    [
     "/about",
-    4
+    12
    ]
   ],
   "image": "m002",
   "link": "Read more"
+ },
+ "highlights": {
+  "heading": [
+   "/",
+   12
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     17
+    ],
+    "text": [
+     "/",
+     18
+    ]
+   },
+   {
+    "title": [
+     "/",
+     21
+    ],
+    "text": [
+     "/",
+     22
+    ]
+   },
+   {
+    "title": [
+     "/",
+     25
+    ],
+    "text": [
+     "/",
+     26
+    ]
+   }
+  ]
  },
  "services": {
   "heading": [
@@ -130,17 +165,6 @@
      26
     ],
     "image": "m013"
-   },
-   {
-    "title": [
-     "/services",
-     29
-    ],
-    "text": [
-     "/services",
-     30
-    ],
-    "image": "m014"
    }
   ]
  },
@@ -167,7 +191,7 @@
   ],
   "intro": [
    "/testimonials",
-   2
+   4
   ],
   "items": [
    [
@@ -205,55 +229,6 @@
    ]
   ]
  },
- "contact": {
-  "heading": [
-   "/contact",
-   0
-  ],
-  "intro": [
-   "/contact",
-   1
-  ]
- },
- "labels": {
-  "about": "About",
-  "services": "Services",
-  "gallery": "Portfolio",
-  "testimonials": "Testimonials",
-  "contact": "Contact"
- },
- "footer": {
-  "about": [
-   "/",
-   10
-  ],
-  "services": [
-   [
-    "/services",
-    9
-   ],
-   [
-    "/services",
-    13
-   ],
-   [
-    "/services",
-    17
-   ],
-   [
-    "/services",
-    21
-   ],
-   [
-    "/services",
-    25
-   ],
-   [
-    "/services",
-    29
-   ]
-  ]
- },
  "aboutPage": {
   "heading": [
    "/about",
@@ -261,8 +236,8 @@
   ],
   "intro": [
    [
-    "/about",
-    12
+    "/",
+    2
    ],
    [
     "/about",
@@ -273,21 +248,7 @@
    {
     "heading": [
      "/about",
-     8
-    ],
-    "paragraphs": []
-   },
-   {
-    "heading": [
-     "/about",
      9
-    ],
-    "paragraphs": []
-   },
-   {
-    "heading": [
-     "/about",
-     11
     ],
     "paragraphs": [
      [
@@ -295,17 +256,40 @@
       12
      ]
     ]
+   },
+   {
+    "heading": [
+     "/services",
+     3
+    ],
+    "paragraphs": [
+     [
+      "/services",
+      4
+     ]
+    ]
    }
   ],
   "images": [
    "m007",
    "m008",
-   "m004",
    "m009"
   ]
  },
  "gallery": {
   "groups": [
+   {
+    "title": [
+     "/projects",
+     1
+    ],
+    "images": [
+     [
+      "/gallery",
+      0
+     ]
+    ]
+   },
    {
     "title": [
      "/projects",
@@ -368,15 +352,49 @@
    }
   ]
  },
- "pages": {
-  "/about": "about",
-  "/services": "services",
-  "/gallery": "gallery",
-  "/projects": "gallery",
-  "/testimonials": "testimonials",
-  "/contact": "contact",
-  "/privacy-policy": "page",
-  "/hello-world": "page",
-  "/sample-page": "page"
- }
+ "contact": {
+  "heading": [
+   "/contact",
+   0
+  ],
+  "intro": [
+   "/contact",
+   6
+  ]
+ },
+ "labels": {
+  "about": "About",
+  "services": "Services",
+  "gallery": "Gallery",
+  "contact": "Contact"
+ },
+ "footer": {
+  "about": [
+   "/",
+   10
+  ],
+  "services": [
+   [
+    "/services",
+    9
+   ],
+   [
+    "/services",
+    13
+   ],
+   [
+    "/services",
+    17
+   ],
+   [
+    "/services",
+    21
+   ],
+   [
+    "/services",
+    25
+   ]
+  ]
+ },
+ "decorative": []
 }

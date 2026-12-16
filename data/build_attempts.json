@@ -14,8 +14,10 @@
  "091-my-house-interiors--renova": {
   "failed": 2,
   "passed": 0,
-  "last": "2026-12-01",
-  "lastOutcome": "Harvest their website (slow, polite) failed (exit 2)"
+  "last": "2026-12-16",
+  "lastOutcome": "verification failed",
+  "total": 3,
+  "code": "98d0a9e80e0b88a3"
  },
  "049-idesign-interiors-and-deco": {
   "failed": 1,
@@ -51,10 +53,12 @@
  },
  "165-sri-aaradhya-interiors": {
   "failed": 2,
-  "passed": 0,
-  "last": "2026-12-09",
-  "lastOutcome": "verification failed",
-  "note": "reset 2026-12-08: failures were pipeline bugs (content map, menu, photos, gallery refs), fixed"
+  "passed": 1,
+  "last": "2026-12-16",
+  "lastOutcome": "live",
+  "note": "reset 2026-12-08: failures were pipeline bugs (content map, menu, photos, gallery refs), fixed",
+  "total": 2,
+  "code": "98d0a9e80e0b88a3"
  },
  "075-ishera-groups": {
   "failed": 4,

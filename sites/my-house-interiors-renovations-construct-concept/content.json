@@ -1,0 +1,800 @@
+{
+ "business": {
+  "name": "My House Interiors, Renovations & Constructions",
+  "tagline": "My House Hyd provides best Interiors and Construction services in Hyderabad. We give quality Renovation and Painting works in Hyderabad.",
+  "description": "We are a dedicated team offering quality solutions for all your interior and renovation needs. From design to completion, we handle your projects with a commitment to confidence and quality",
+  "website": "https://myhousehyd.com/",
+  "phones": [
+   "+91 93964 94414"
+  ],
+  "emails": [
+   "info@myhousehyd.com",
+   "careers@myhousehyd.com"
+  ],
+  "whatsapp": "",
+  "address": "",
+  "hours": "",
+  "socials": {
+   "instagram": "https://instagram.com/myhousehyd",
+   "linkedin": "https://www.linkedin.com/company/my-house-hyd"
+  },
+  "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30443.906585025095!2d78.37310647514057!3d17.484187733309934!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb91b5be1f29c3%3A0xf5af71d23e422328!2sKukatpally%20Housing%20Board%20Colony%2C%20Kukatpally%2C%20Hyderabad%2C%20Telangana!5e0!3m2!1sen!2sin!4v1608044102964!5m2!1sen!2sin",
+  "city": ""
+ },
+ "logo": "/media/logo.webp",
+ "hero": {
+  "heading": "BUILDING YOUR FUTURE WITH OUR HERITAGE",
+  "sub": "We undertake projects of all sizes, treating each with the core values that define our company: honesty, integrity, professional advice, and quality craftsmanship.",
+  "image": "m001",
+  "ctas": [
+   "Ask for a Quote",
+   "Get in Touch"
+  ]
+ },
+ "intro": {
+  "eyebrow": "Why My House",
+  "heading": "Why My House Hyd",
+  "paragraphs": [
+   "We are a dedicated team offering quality solutions for all your interior and renovation needs. From design to completion, we handle your projects with a commitment to confidence and quality",
+   "We are committed to delivering aesthetically pleasing and practical solutions through clear communication and seamless collaboration between our designers and implementation team."
+  ],
+  "image": "m020",
+  "link": "Find out more"
+ },
+ "services": {
+  "heading": "Our Services",
+  "items": [
+   {
+    "title": "Interiors",
+    "text": "Our professional designers help you to decorate the room of your choice according to your style, your needs and your budget",
+    "image": "m009"
+   },
+   {
+    "title": "Renovation",
+    "text": "Redesign the room of your choice according to your tastes, your schedule and your budget You will be impressed by our professionalism, the accuracy of the provided information, our prices and our reasonable timeframes.",
+    "image": "m006"
+   },
+   {
+    "title": "Construction",
+    "text": "We undertake a host of diverse projects, spanning a range of scopes and scales. Each and everything is treated with the same core values that characterise our company – honesty, integrity, professional advice and quality craftsmanship. In fact, honesty and trust are the very cornerstones of our business.",
+    "image": "m005"
+   },
+   {
+    "title": "Paintings",
+    "text": "One that will perform the work in a professional manner, using the best materials available and all this at the same time as an attractive price and exceptional service. You have come to the right place."
+   }
+  ]
+ },
+ "highlights": {
+  "heading": "Our Unique Approach",
+  "items": [
+   {
+    "title": "Building Your Future with Our Heritage",
+    "text": "We undertake projects of all sizes, treating each with the core values that define our company: honesty, integrity, professional advice, and quality craftsmanship."
+   },
+   {
+    "title": "We always strive to build homes that match our clients’ expectations, but we don’t shy away from offering realistic advice when it’s needed",
+    "text": "We are just as honest about our costings – we guarantee that any quote we provide will be completely comprehensive. There are no hidden costs here, which means you have an accurate understanding of how your budget will work for you."
+   }
+  ]
+ },
+ "featured": {
+  "heading": "Our Work",
+  "images": [
+   "m012",
+   "m013",
+   "m015",
+   "m016",
+   "m018",
+   "m031"
+  ]
+ },
+ "testimonials": {
+  "heading": "Testimonials",
+  "intro": "Our clients expect the absolute best",
+  "items": [
+   {
+    "quote": "I love my new bathroom. From the warm stone floors to the spacious and classy shower, we have have been extremely pleased with the results of our bathroom remodel. …Lazaru was always willing to listen to what I had to say, (from the small details to the big things) and try to make sure everything was completed to my satisfaction. In spite of a few glitches, the whole thing came together very nicely. Thanks so much to the My House team, Mohan, Lazaru and everyone else! I hope to work with you all again in the future.",
+    "name": "-KOLASANI VENKATA RAMANABABU",
+    "role": ""
+   },
+   {
+    "quote": "Myhouse Renovations and his team were great. From the moment I discussed with Lazaru garu the project, it was smooth sailing. I am grateful for the speedy and efficient work especially our pooja gadhi was awesome, kind and very skilled",
+    "name": "-DATLA VARMA",
+    "role": ""
+   },
+   {
+    "quote": "Thanks so much for the great job on renovation. I can’t tell you how nice it is to have it back to normal again. Your workers were all very nice and did a good job. You were great to work with as well, Lazaru garu. I’m so happy to have the hooks on the access door too. That was a great idea! Lazaru garu",
+    "name": "-AKELLA VIMALA PRIYANKA",
+    "role": ""
+   },
+   {
+    "quote": "What I really liked about the people over at My House Interiors is that they make sure everything is done the right way. These guys showed up on time and did what they said they would do which was great. The owner made sure that we were completely taken care of and that everything was perfect. I would definitely recommend these guys to anyone who wants their remodeling done and want it done right",
+    "name": "-ABHAY CHAND SINGH",
+    "role": ""
+   },
+   {
+    "quote": "My house Renovations remodel our three bathrooms. The manager was very easy to understand with us. He kept us updated and informed about every aspect of the remodel. We are very happy with the results.",
+    "name": "-NAVANEETH VARMA PENMETSA",
+    "role": ""
+   },
+   {
+    "quote": "For us and installed new tile for the bathroom in our master bedroom. They were very friendly to work with, punctual, thank you so much Lazaru garu & your team",
+    "name": "-SPANDANA MANDAVA",
+    "role": ""
+   }
+  ]
+ },
+ "aboutPage": {
+  "heading": "Why My House Hyd",
+  "intro": [
+   "We are a dedicated team offering quality solutions for all your interior and renovation needs. From design to completion, we handle your projects with a commitment to confidence and quality",
+   "We are committed to delivering aesthetically pleasing and practical solutions through clear communication and seamless collaboration between our designers and implementation team."
+  ],
+  "sections": [
+   {
+    "heading": "Our Unique Approach",
+    "paragraphs": [
+     "We aim to build long-term relationships with our clients. Maintaining your home is essential to preserving its value, and we collaborate with you to turn your dreams into reality."
+    ]
+   },
+   {
+    "heading": "Building Your Future with Our Heritage",
+    "paragraphs": [
+     "We undertake projects of all sizes, treating each with the core values that define our company: honesty, integrity, professional advice, and quality craftsmanship."
+    ]
+   }
+  ],
+  "images": [
+   "m004",
+   "m002"
+  ]
+ },
+ "servicePages": [
+  {
+   "slug": "interiors",
+   "title": "Interiors",
+   "paragraphs": [
+    "The accessible and simple way of interior design. My House is an interactive platform that puts you in touch with professional and friendly interior designers",
+    "Our professional designers help you to decorate the room of your choice according to your style, your needs and your budget"
+   ],
+   "list": [],
+   "images": [
+    "m009"
+   ]
+  },
+  {
+   "slug": "renovation",
+   "title": "Renovation",
+   "paragraphs": [
+    "My House Renovation is a platform of Home Remodeling & Renovation Ideas sharing quality content, focused on redesign.",
+    "Redesign the room of your choice according to your tastes, your schedule and your budget You will be impressed by our professionalism, the accuracy of the provided information, our prices and our reasonable timeframes."
+   ],
+   "list": [],
+   "images": [
+    "m006"
+   ]
+  },
+  {
+   "slug": "construction",
+   "title": "Construction",
+   "paragraphs": [
+    "We always strive to build homes that match our clients’ expectations, but we don’t shy away from offering realistic advice when it’s needed",
+    "We undertake a host of diverse projects, spanning a range of scopes and scales. Each and everything is treated with the same core values that characterise our company – honesty, integrity, professional advice and quality craftsmanship. In fact, honesty and trust are the very cornerstones of our business.",
+    "We are just as honest about our costings – we guarantee that any quote we provide will be completely comprehensive. There are no hidden costs here, which means you have an accurate understanding of how your budget will work for you."
+   ],
+   "list": [],
+   "images": [
+    "m005"
+   ]
+  },
+  {
+   "slug": "paintings",
+   "title": "Paintings",
+   "paragraphs": [
+    "When it comes to doing paint jobs you need the best colours.",
+    "One that will perform the work in a professional manner, using the best materials available and all this at the same time as an attractive price and exceptional service. You have come to the right place.",
+    "We give full responsibility for the work we perform. we will always be attentive and do everything to make you happy"
+   ],
+   "list": [],
+   "images": [
+    "m009"
+   ]
+  }
+ ],
+ "gallery": {
+  "groups": [
+   {
+    "title": "Gallery",
+    "images": [
+     "m011",
+     "m012",
+     "m013",
+     "m014",
+     "m015",
+     "m016",
+     "m017",
+     "m018",
+     "m020",
+     "m021",
+     "m022",
+     "m023",
+     "m024",
+     "m025",
+     "m027"
+    ]
+   }
+  ]
+ },
+ "contact": {
+  "heading": "Get in Touch",
+  "intro": "We’d love to hear from you. Please contact us via phone, email or the form below to discuss new projects or queries."
+ },
+ "labels": {
+  "about": "Why My House",
+  "services": "Our Services",
+  "testimonials": "Testimonials",
+  "gallery": "Gallery",
+  "contact": "Get in Touch"
+ },
+ "footer": {
+  "about": "We aim to build long-term relationships with our clients. Maintaining your home is essential to preserving its value, and we collaborate with you to turn your dreams into reality.",
+  "services": [
+   "Interiors",
+   "Renovation",
+   "Construction",
+   "Paintings"
+  ]
+ },
+ "images": [
+  {
+   "id": "m001",
+   "src": "/media/m001.webp",
+   "w": 1920,
+   "h": 1079,
+   "alt": "Interior by My House Interiors, Renovations & Constructions, photo 1"
+  },
+  {
+   "id": "m002",
+   "src": "/media/m002.webp",
+   "w": 1499,
+   "h": 2000,
+   "alt": "Interior by My House Interiors, Renovations & Constructions, photo 2"
+  },
+  {
+   "id": "m004",
+   "src": "/media/m004.webp",
+   "w": 1920,
+   "h": 1280,
+   "alt": "Interior by My House Interiors, Renovations & Constructions, photo 3"
+  },
+  {
+   "id": "m005",
+   "src": "/media/m005.webp",
+   "w": 1920,
+   "h": 768,
+   "alt": "Construction by My House Interiors, Renovations & Constructions, photo 1"
+  },
+  {
+   "id": "m006",
+   "src": "/media/m006.webp",
+   "w": 1920,
+   "h": 768,
+   "alt": "Renovation by My House Interiors, Renovations & Constructions, photo 1"
+  },
+  {
+   "id": "m009",
+   "src": "/media/m009.webp",
+   "w": 1920,
+   "h": 768,
+   "alt": "Interiors by My House Interiors, Renovations & Constructions, photo 1"
+  },
+  {
+   "id": "m010",
+   "src": "/media/m010.webp",
+   "w": 1920,
+   "h": 1536,
+   "alt": "My House Hyd is retained by hundreds of clients across a variety of projects. by My House Interiors, Renovations & Constructions, photo 1"
+  },
+  {
+   "id": "m011",
+   "src": "/media/m011.webp",
+   "w": 1400,
+   "h": 788,
+   "alt": "Gallery by My House Interiors, Renovations & Constructions, photo 1"
+  },
+  {
+   "id": "m012",
+   "src": "/media/m012.webp",
+   "w": 1400,
+   "h": 840,
+   "alt": "Gallery by My House Interiors, Renovations & Constructions, photo 2"
+  },
+  {
+   "id": "m013",
+   "src": "/media/m013.webp",
+   "w": 1400,
+   "h": 933,
+   "alt": "Gallery by My House Interiors, Renovations & Constructions, photo 3"
+  },
+  {
+   "id": "m014",
+   "src": "/media/m014.webp",
+   "w": 1200,
+   "h": 1500,
+   "alt": "Gallery by My House Interiors, Renovations & Constructions, photo 4"
+  },
+  {
+   "id": "m015",
+   "src": "/media/m015.webp",
+   "w": 1400,
+   "h": 1006,
+   "alt": "Gallery by My House Interiors, Renovations & Constructions, photo 5"
+  },
+  {
+   "id": "m016",
+   "src": "/media/m016.webp",
+   "w": 1400,
+   "h": 788,
+   "alt": "Gallery by My House Interiors, Renovations & Constructions, photo 6"
+  },
+  {
+   "id": "m017",
+   "src": "/media/m017.webp",
+   "w": 1400,
+   "h": 1646,
+   "alt": "Gallery by My House Interiors, Renovations & Constructions, photo 7"
+  },
+  {
+   "id": "m018",
+   "src": "/media/m018.webp",
+   "w": 1400,
+   "h": 1247,
+   "alt": "Gallery by My House Interiors, Renovations & Constructions, photo 8"
+  },
+  {
+   "id": "m020",
+   "src": "/media/m020.webp",
+   "w": 1400,
+   "h": 1050,
+   "alt": "Gallery by My House Interiors, Renovations & Constructions, photo 9"
+  },
+  {
+   "id": "m021",
+   "src": "/media/m021.webp",
+   "w": 1342,
+   "h": 755,
+   "alt": "Gallery by My House Interiors, Renovations & Constructions, photo 10"
+  },
+  {
+   "id": "m022",
+   "src": "/media/m022.webp",
+   "w": 1024,
+   "h": 768,
+   "alt": "Gallery by My House Interiors, Renovations & Constructions, photo 11"
+  },
+  {
+   "id": "m023",
+   "src": "/media/m023.webp",
+   "w": 1200,
+   "h": 675,
+   "alt": "Gallery by My House Interiors, Renovations & Constructions, photo 12"
+  },
+  {
+   "id": "m024",
+   "src": "/media/m024.webp",
+   "w": 750,
+   "h": 500,
+   "alt": "Gallery by My House Interiors, Renovations & Constructions, photo 13"
+  },
+  {
+   "id": "m025",
+   "src": "/media/m025.webp",
+   "w": 1170,
+   "h": 663,
+   "alt": "Gallery by My House Interiors, Renovations & Constructions, photo 14"
+  },
+  {
+   "id": "m027",
+   "src": "/media/m027.webp",
+   "w": 1098,
+   "h": 695,
+   "alt": "Gallery by My House Interiors, Renovations & Constructions, photo 15"
+  },
+  {
+   "id": "m029",
+   "src": "/media/m029.webp",
+   "w": 1920,
+   "h": 768,
+   "alt": "My House Hyd is retained by hundreds of clients across a variety of projects. by My House Interiors, Renovations & Constructions, photo 2"
+  },
+  {
+   "id": "m031",
+   "src": "/media/m031.webp",
+   "w": 1920,
+   "h": 768,
+   "alt": "Interior by My House Interiors, Renovations & Constructions, photo 24"
+  },
+  {
+   "id": "m032",
+   "src": "/media/m032.webp",
+   "w": 1920,
+   "h": 768,
+   "alt": "We are always looking for hardworking and enthusiastic professionals, willing to challenge their creative boundaries. If you think you have what it takes, drop us a line at careers@myhousehyd.com. Currently, we have our hands full. Please do check back again later. by My House Interiors, Renovations & Constructions, photo 1"
+  },
+  {
+   "id": "m033",
+   "src": "/media/m033.webp",
+   "w": 1920,
+   "h": 960,
+   "alt": "Our Services by My House Interiors, Renovations & Constructions, photo 1"
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "from": "/",
+   "label": "Home",
+   "kind": "home"
+  },
+  {
+   "path": "/why-my-house-hyd",
+   "from": "/why-my-house-hyd",
+   "label": "Why My House Hyd?",
+   "kind": "about",
+   "more": "why-my-house-hyd-more"
+  },
+  {
+   "path": "/our-news",
+   "from": "/our-news",
+   "label": "Our news",
+   "kind": "page",
+   "ref": "our-news"
+  },
+  {
+   "path": "/construction",
+   "from": "/construction",
+   "label": "Constructions",
+   "kind": "service",
+   "ref": "construction"
+  },
+  {
+   "path": "/interiors",
+   "from": "/interiors",
+   "label": "Interiors",
+   "kind": "service",
+   "ref": "interiors"
+  },
+  {
+   "path": "/renovation",
+   "from": "/renovation",
+   "label": "Renovations",
+   "kind": "service",
+   "ref": "renovation"
+  },
+  {
+   "path": "/gallery",
+   "from": "/gallery",
+   "label": "Gallery",
+   "kind": "gallery",
+   "more": "gallery-more"
+  },
+  {
+   "path": "/testimonials",
+   "from": "/testimonials",
+   "label": "Testimonials",
+   "kind": "page",
+   "ref": "testimonials"
+  },
+  {
+   "path": "/get-in-touch",
+   "from": "/get-in-touch",
+   "label": "Get in touch",
+   "kind": "contact"
+  },
+  {
+   "path": "/careers",
+   "from": "/careers",
+   "label": "Careers",
+   "kind": "page",
+   "ref": "careers"
+  },
+  {
+   "path": "/privacy-policy",
+   "from": "/privacy-policy",
+   "label": "Privacy Policy",
+   "kind": "page",
+   "ref": "privacy-policy"
+  },
+  {
+   "path": "/cookie-policy",
+   "from": "/cookie-policy",
+   "label": "Cookie Policy",
+   "kind": "page",
+   "ref": "cookie-policy"
+  },
+  {
+   "path": "/paintings",
+   "from": "/paintings",
+   "label": "Paintings",
+   "kind": "service",
+   "ref": "paintings"
+  },
+  {
+   "path": "/get-quote",
+   "from": "/get-quote",
+   "label": "Our Services",
+   "kind": "services",
+   "more": "get-quote-more"
+  }
+ ],
+ "menu": [
+  {
+   "label": "Home",
+   "path": "/",
+   "children": []
+  },
+  {
+   "label": "About",
+   "path": null,
+   "children": [
+    {
+     "label": "Why My House Hyd?",
+     "path": "/why-my-house-hyd"
+    },
+    {
+     "label": "Our news",
+     "path": "/our-news"
+    }
+   ]
+  },
+  {
+   "label": "Services",
+   "path": null,
+   "children": [
+    {
+     "label": "Constructions",
+     "path": "/construction"
+    },
+    {
+     "label": "Interiors",
+     "path": "/interiors"
+    },
+    {
+     "label": "Renovations",
+     "path": "/renovation"
+    }
+   ]
+  },
+  {
+   "label": "Our work",
+   "path": null,
+   "children": [
+    {
+     "label": "Gallery",
+     "path": "/gallery"
+    },
+    {
+     "label": "Testimonials",
+     "path": "/testimonials"
+    }
+   ]
+  },
+  {
+   "label": "Contact",
+   "path": null,
+   "children": [
+    {
+     "label": "Get in touch",
+     "path": "/get-in-touch"
+    },
+    {
+     "label": "Careers",
+     "path": "/careers"
+    }
+   ]
+  },
+  {
+   "label": "Privacy Policy",
+   "path": "/privacy-policy",
+   "children": []
+  },
+  {
+   "label": "Cookie Policy",
+   "path": "/cookie-policy",
+   "children": []
+  },
+  {
+   "label": "Our Services",
+   "path": "/get-quote",
+   "children": []
+  }
+ ],
+ "extraPages": [
+  {
+   "id": "why-my-house-hyd-more",
+   "title": "Why My House Hyd?",
+   "intro": [
+    "Our process is straightforward. After an initial meeting with you, either in person or through our website, we schedule an appointment. During this complimentary home visit, we gather technical details and photographs essential for designing your project. We also provide a preliminary budget estimate based on your specifications and technical requirements."
+   ],
+   "sections": [],
+   "faq": []
+  },
+  {
+   "id": "our-news",
+   "title": "Our news",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [
+      "Homepage"
+     ],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "gallery-more",
+   "title": "Gallery",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "My House Hyd is retained by hundreds of clients across a variety of projects.",
+     "paragraphs": [
+      "This includes constructions, interiors, renovations, kitchen, paintings and washrooms,etc."
+     ],
+     "list": [],
+     "images": [
+      "m010",
+      "m029"
+     ]
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "testimonials",
+   "title": "Testimonials",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Our clients expect the absolute best",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m029"
+     ]
+    },
+    {
+     "heading": "I love my new bathroom. From the warm stone floors to the spacious and classy shower, we have have been extremely pleased with the results of our bathroom remodel. …Lazaru was always willing to listen to what I had to say, (from the small details to the big things) and try to make sure everything was completed to my satisfaction. In spite of a few glitches, the whole thing came together very nicely. Thanks so much to the My House team, Mohan, Lazaru and everyone else! I hope to work with you all again in the future.",
+     "paragraphs": [
+      "-KOLASANI VENKATA RAMANABABU"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Myhouse Renovations and his team were great. From the moment I discussed with Lazaru garu the project, it was smooth sailing. I am grateful for the speedy and efficient work especially our pooja gadhi was awesome, kind and very skilled",
+     "paragraphs": [
+      "-DATLA VARMA"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Thanks so much for the great job on renovation. I can’t tell you how nice it is to have it back to normal again. Your workers were all very nice and did a good job. You were great to work with as well, Lazaru garu. I’m so happy to have the hooks on the access door too. That was a great idea! Lazaru garu",
+     "paragraphs": [
+      "-AKELLA VIMALA PRIYANKA"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "What I really liked about the people over at My House Interiors is that they make sure everything is done the right way. These guys showed up on time and did what they said they would do which was great. The owner made sure that we were completely taken care of and that everything was perfect. I would definitely recommend these guys to anyone who wants their remodeling done and want it done right",
+     "paragraphs": [
+      "-ABHAY CHAND SINGH"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "My house Renovations remodel our three bathrooms. The manager was very easy to understand with us. He kept us updated and informed about every aspect of the remodel. We are very happy with the results.",
+     "paragraphs": [
+      "-NAVANEETH VARMA PENMETSA"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "For us and installed new tile for the bathroom in our master bedroom. They were very friendly to work with, punctual, thank you so much Lazaru garu & your team",
+     "paragraphs": [
+      "-SPANDANA MANDAVA"
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "careers",
+   "title": "Careers",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "We are always looking for hardworking and enthusiastic professionals, willing to challenge their creative boundaries. If you think you have what it takes, drop us a line at careers@myhousehyd.com. Currently, we have our hands full. Please do check back again later.",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m032"
+     ]
+    },
+    {
+     "heading": "Email careers@myhousehyd.com",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "privacy-policy",
+   "title": "Privacy Policy",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [
+      "Homepage",
+      "Privacy Policy"
+     ],
+     "images": []
+    },
+    {
+     "heading": "My House Hyd website does not store or capture personal information, but does utilise various cookies to help measure traffic and make improvements to the website.",
+     "paragraphs": [
+      "The website will only record your personal information such as your name, address, or email address if volunteered to us by you. Such information shall be treated as private and confidential."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "cookie-policy",
+   "title": "Cookie Policy",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Cookie Policy",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "get-quote-more",
+   "title": "Our Services",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m033"
+     ]
+    }
+   ],
+   "faq": []
+  }
+ ]
+}

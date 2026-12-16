@@ -20,31 +20,31 @@
  "rounds": [
   {
    "round": 1,
-   "model": "openai/gpt-oss-120b",
+   "model": "gemini-3.8-flash",
    "problems": [
-    "intro: text pointer must be [page, block] or a string, got [[\"/about\",4]]",
-    "testimonials: text pointer must be [page, block] or a string, got [[\"/testimonials\",6]]"
+    "the about text has only 24 words while their site has paragraphs of 87 words: point intro.paragraphs / aboutPage.intro to their full about paragraphs",
+    "section hero.sub shortened from 374 to 146 characters; the rest opens the intro: point to the right blocks, or leave the section out"
    ],
-   "unused": null,
-   "bigUnused": 0,
-   "dropped": []
+   "unused": 5,
+   "bigUnused": 3,
+   "dropped": [
+    "hero.sub shortened from 374 to 146 characters; the rest opens the intro"
+   ]
   },
   {
    "round": 2,
-   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "problems": [
-    "the about text has only 24 words while their site has paragraphs of 87 words: point intro.paragraphs / aboutPage.intro to their full about paragraphs"
-   ],
+   "model": "gemini-3.7-flash",
+   "problems": [],
    "unused": 5,
    "bigUnused": 3,
    "dropped": []
   },
   {
    "round": 3,
-   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "model": "gemini-3.7-flash",
    "problems": [],
-   "unused": 5,
-   "bigUnused": 3,
+   "unused": 2,
+   "bigUnused": 0,
    "dropped": []
   }
  ],
@@ -55,6 +55,7 @@
    "hero",
    "intro",
    "services",
+   "highlights",
    "featured",
    "stats",
    "testimonials",
@@ -62,12 +63,12 @@
    "gallery",
    "contact"
   ],
-  "unused": 5,
+  "unused": 2,
   "pages": [
    "/ (home)",
    "/about (about)",
    "/services (services + more)",
-   "/gallery (gallery + more)",
+   "/gallery (page)",
    "/testimonials (page)",
    "/contact (contact)",
    "/privacy-policy (page)",
@@ -76,7 +77,7 @@
    "/projects (gallery + more)"
   ],
   "pageNotes": [
-   "pages: \"testimonials\" does not fit /testimonials (ignored)"
+   "menu: /projects (\"Gallery\") repeats a menu entry: left out of the menu"
   ]
  }
 }

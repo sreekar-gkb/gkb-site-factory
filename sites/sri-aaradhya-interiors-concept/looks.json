@@ -1,0 +1,47 @@
+{
+ "passed": true,
+ "limit": {
+  "structure": 0.93,
+  "colour": 0.96
+ },
+ "compared": 13,
+ "closest": [
+  {
+   "site": "green-oak-interio-concept",
+   "desktop": {
+    "structure": 0.913,
+    "colour": 0.91
+   },
+   "phone": {
+    "structure": 0.877,
+    "colour": 0.86
+   },
+   "tooAlike": false
+  },
+  {
+   "site": "roiretni-interior-concept",
+   "desktop": {
+    "structure": 0.926,
+    "colour": 0.883
+   },
+   "phone": {
+    "structure": 0.633,
+    "colour": 0.741
+   },
+   "tooAlike": false
+  },
+  {
+   "site": "tanmaya-interiors-concept",
+   "desktop": {
+    "structure": 0.779,
+    "colour": 0.675
+   },
+   "phone": {
+    "structure": 0,
+    "colour": 0.306
+   },
+   "tooAlike": false
+  }
+ ],
+ "alike": []
+}

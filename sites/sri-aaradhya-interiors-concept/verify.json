@@ -1,19 +1,15 @@
 {
- "passed": false,
- "at": "2026-12-09T01:18:39.762Z",
+ "passed": true,
+ "at": "2026-12-16T01:08:34.221Z",
  "lighthouse": {
-  "perf": 93,
+  "perf": 98,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 2.9,
+  "lcp_s": 2.2,
   "cls": 0,
-  "tbt_ms": 4,
-  "weight_kb": 442,
-  "runs": [
-   93,
-   93,
-   93
-  ]
+  "tbt_ms": 0,
+  "weight_kb": 241,
+  "url": "https://sri-aaradhya-interiors-concept.pages.dev"
  },
  "results": [
   {
@@ -32,7 +28,7 @@
    "details": "missing 0 ; broken 0 "
   },
   {
-   "check": "all 114 text blocks and contact facts present",
+   "check": "all 119 text blocks and contact facts present",
    "pass": true,
    "details": ""
   },
@@ -68,8 +64,8 @@
   },
   {
    "check": "demo chat assistant opens and answers from site facts",
-   "pass": false,
-   "details": "phone: \"You can call +91 95331 11163, email aaradhyainteriors99@gmail.com.\n\nContact →\" | service: \"Interior Design: Interior design is the art of transforming spaces to reflect st\" | price: \"SRI AARADHYA INTERIORS does not publish prices on its website; every project is \""
+   "pass": true,
+   "details": "ok"
   },
   {
    "check": "page transition (nav click) works",
@@ -84,12 +80,12 @@
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 0.87 s, 376 KB loaded before scrolling (157 KB JS)"
+   "details": "LCP 1.51 s, 393 KB loaded before scrolling (159 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
    "pass": true,
-   "details": "1888 chars"
+   "details": "1914 chars"
   },
   {
    "check": "every photo, frame and section has its content (phone and desktop, every page)",
@@ -98,8 +94,8 @@
   },
   {
    "check": "photos shown well: not stretched, not cropped away, not repeated, no overlapping sections",
-   "pass": false,
-   "details": "phone /: cropped too hard: projects: m045.webp (186x248 in a 186x116 frame) | desktop /: cropped too hard: projects: m045.webp (353x470 in a 353x220 frame)"
+   "pass": true,
+   "details": ""
   },
   {
    "check": "contact map pins the business (phone and desktop)",
@@ -112,7 +108,7 @@
    "details": ""
   },
   {
-   "check": "components work (dropdowns, lightbox, filters, cards and links, forms)",
+   "check": "components work (dropdowns, lightbox, cards and links, forms, filters)",
    "pass": true,
    "details": ""
   },
@@ -129,7 +125,7 @@
   {
    "check": "every page on a phone: no layout shift, right-sized photos, light first load",
    "pass": true,
-   "details": "heaviest: /contact 845 KB"
+   "details": "heaviest: /contact 756 KB"
   },
   {
    "check": "no console or network errors",
@@ -139,12 +135,26 @@
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "317 frames, 95th percentile 16.7 ms, 0 over 50 ms"
+   "details": "337 frames, 95th percentile 16.8 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":93,\"a11y\":100,\"bp\":100,\"lcp_s\":2.9,\"cls\":0,\"tbt_ms\":4,\"weight_kb\":442,\"runs\":[93,93,93]}"
+   "details": "{\"perf\":94,\"a11y\":100,\"bp\":100,\"lcp_s\":2.6,\"cls\":0,\"tbt_ms\":46,\"weight_kb\":442,\"runs\":[94,94,95]}"
   }
- ]
+ ],
+ "lighthouse_local": {
+  "perf": 94,
+  "a11y": 100,
+  "bp": 100,
+  "lcp_s": 2.6,
+  "cls": 0,
+  "tbt_ms": 46,
+  "weight_kb": 442,
+  "runs": [
+   94,
+   94,
+   95
+  ]
+ }
 }

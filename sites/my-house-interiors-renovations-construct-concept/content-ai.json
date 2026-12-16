@@ -1,0 +1,90 @@
+{
+ "photos": {
+  "source": "gemini-3.8-flash",
+  "hero": "m001",
+  "intro": "m020",
+  "featured": [
+   "m006",
+   "m009",
+   "m012",
+   "m013",
+   "m015",
+   "m016",
+   "m018",
+   "m031"
+  ],
+  "logos": [],
+  "people": [
+   "m003",
+   "m004"
+  ],
+  "decorative": [
+   "m007",
+   "m008",
+   "m019",
+   "m026",
+   "m028",
+   "m030"
+  ],
+  "notes": "High-quality modern interior renders and photos mixed with stock renovation imagery and unrelated event photos."
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "model": "gemini-3.7-flash",
+   "problems": [
+    "section careers: no sections with text: point to the right blocks, or leave the section out"
+   ],
+   "unused": 3,
+   "bigUnused": 0,
+   "dropped": [
+    "careers: no sections with text"
+   ]
+  },
+  {
+   "round": 2,
+   "model": "gemini-3.7-flash",
+   "problems": [],
+   "unused": 3,
+   "bigUnused": 0,
+   "dropped": []
+  }
+ ],
+ "result": {
+  "dropped": [],
+  "photos": "26/33",
+  "sections": [
+   "hero",
+   "intro",
+   "services",
+   "highlights",
+   "featured",
+   "testimonials",
+   "aboutPage",
+   "servicePages",
+   "gallery",
+   "contact"
+  ],
+  "unused": 3,
+  "pages": [
+   "/ (home)",
+   "/why-my-house-hyd (about + more)",
+   "/our-news (page)",
+   "/construction (service)",
+   "/interiors (service)",
+   "/renovation (service)",
+   "/gallery (gallery + more)",
+   "/testimonials (page)",
+   "/get-in-touch (contact)",
+   "/careers (page)",
+   "/privacy-policy (page)",
+   "/cookie-policy (page)",
+   "/paintings (service)",
+   "/get-quote (services + more)"
+  ],
+  "pageNotes": [
+   "pages: /cookie-policy has headings only on their site",
+   "menu: / (\"Home\") repeats a menu entry: left out of the menu"
+  ]
+ }
+}

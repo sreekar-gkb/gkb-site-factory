@@ -1,0 +1,207 @@
+{
+ "palette": {
+  "bg": "#0f1713",
+  "surface": "#16221c",
+  "raised": "#1f2e26",
+  "ink": "#e9f2ed",
+  "muted": "#a1afa8",
+  "accent": "#6b8a1e",
+  "accentInk": "#0f1713",
+  "accentText": "#7b9f23",
+  "paper": "#f5f8f0",
+  "paperInk": "#141f1a",
+  "paperMuted": "#5c6760",
+  "paperAccent": "#546c17"
+ },
+ "fonts": {
+  "display": "Bodoni Moda",
+  "body": "Figtree",
+  "css": "https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@600&family=Figtree:wght@400;600&display=swap",
+  "weight": 600
+ },
+ "motion": "drift",
+ "radius": "sharp",
+ "home": "showcase",
+ "pageImages": {
+  "about": "m006",
+  "products": "m009",
+  "services": "m012",
+  "process": "m013",
+  "careers": "m015",
+  "gallery": "m016",
+  "clients": "m018",
+  "team": "m031",
+  "news": "m004",
+  "blog": "m005",
+  "contact": "m010"
+ },
+ "fontPair": "bodoni-figtree",
+ "ground": "green",
+ "brandAccent": "#6b8a1e",
+ "mode": "light",
+ "rhythm": "ground-first",
+ "shape": "angled",
+ "cards": "glass",
+ "buttons": "pill",
+ "heads": "caps",
+ "eyebrow": "line",
+ "texture": "grain",
+ "recipe": {
+  "hero": "fullbleed",
+  "about": "statement",
+  "services": "cards",
+  "highlights": "photo",
+  "projects": "mosaic",
+  "stats": "inline",
+  "process": "cards",
+  "reviews": "split",
+  "logos": "cards",
+  "cta": "minimal",
+  "pageHero": "centered",
+  "footer": "centered"
+ },
+ "params": {
+  "hero": {
+   "align": "center"
+  },
+  "about": {
+   "orn": "line",
+   "plane": "layered"
+  },
+  "services": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "highlights": {
+   "flip": "no",
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "projects": {
+   "orn": "none",
+   "align": "center",
+   "plane": "layered"
+  },
+  "stats": {
+   "orn": "line",
+   "align": "start"
+  },
+  "process": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "reviews": {
+   "flip": "yes",
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "logos": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "cta": {
+   "orn": "line",
+   "align": "center"
+  },
+  "pageHero": {
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "layered"
+  },
+  "footer": {
+   "orn": "grid",
+   "plane": "flat"
+  },
+  "motion": {
+   "reveal": "scale",
+   "pace": "even"
+  }
+ },
+ "layout": {
+  "hero": {
+   "variant": "fullbleed",
+   "params": {
+    "align": "center"
+   }
+  },
+  "about": {
+   "variant": "statement",
+   "params": {
+    "orn": "line",
+    "plane": "layered"
+   }
+  },
+  "services": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "highlights": {
+   "variant": "photo",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "projects": {
+   "variant": "mosaic",
+   "params": {
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   }
+  },
+  "stats": null,
+  "process": null,
+  "reviews": {
+   "variant": "split",
+   "params": {
+    "flip": "yes",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "logos": null,
+  "cta": {
+   "variant": "minimal",
+   "params": {
+    "orn": "line",
+    "align": "center"
+   }
+  },
+  "pageHero": {
+   "variant": "centered",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   }
+  },
+  "footer": {
+   "variant": "centered",
+   "params": {
+    "orn": "grid",
+    "plane": "flat"
+   }
+  },
+  "motion": {
+   "variant": "drift",
+   "params": {
+    "reveal": "scale",
+    "pace": "even"
+   }
+  }
+ },
+ "note": "The premium, green‑accented design uses a high‑fashion font pair and elegant angled layout to convey confidence and quality for My House Interiors. (chosen by openai/gpt-oss-120b; brand colours #a8c030, #90a830, #c0d878)"
+}

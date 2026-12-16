@@ -1,5 +1,5 @@
 {
- "started": "2026-12-09T00:31:55.554Z",
+ "started": "2026-12-16T00:31:44.445Z",
  "steps": [
   {
    "name": "Pick the next business",
@@ -10,115 +10,88 @@
   {
    "name": "Harvest their website (slow, polite)",
    "ok": true,
-   "seconds": 125,
+   "seconds": 138,
    "exit": 0
   },
   {
    "name": "Screenshot their current site",
    "ok": true,
-   "seconds": 206,
+   "seconds": 202,
    "exit": 0
   },
   {
    "name": "AI content map",
    "ok": true,
-   "seconds": 231,
+   "seconds": 300,
    "exit": 0
   },
   {
    "name": "AI design spec",
    "ok": true,
-   "seconds": 10,
+   "seconds": 9,
    "exit": 0
   },
   {
    "name": "Build the site",
    "ok": true,
-   "seconds": 22,
+   "seconds": 27,
    "exit": 0
   },
   {
    "name": "Verify (16 checks)",
-   "ok": false,
-   "seconds": 254,
-   "exit": 1
+   "ok": true,
+   "seconds": 348,
+   "exit": 0
   },
   {
-   "name": "Automatic fix 1 (16 checks)",
+   "name": "Looks different from earlier sites",
    "ok": true,
    "seconds": 0,
    "exit": 0
-  },
-  {
-   "name": "Build the site (fix 1 (16 checks))",
-   "ok": true,
-   "seconds": 15,
-   "exit": 0
-  },
-  {
-   "name": "Verify after fix 1 (16 checks)",
-   "ok": false,
-   "seconds": 261,
-   "exit": 1
-  },
-  {
-   "name": "Automatic fix 2 (16 checks)",
-   "ok": true,
-   "seconds": 0,
-   "exit": 0
-  },
-  {
-   "name": "Build the site (fix 2 (16 checks))",
-   "ok": true,
-   "seconds": 14,
-   "exit": 0
-  },
-  {
-   "name": "Verify after fix 2 (16 checks)",
-   "ok": false,
-   "seconds": 252,
-   "exit": 1
-  },
-  {
-   "name": "Automatic fix 3 (16 checks)",
-   "ok": true,
-   "seconds": 0,
-   "exit": 0
-  },
-  {
-   "name": "Build the site (fix 3 (16 checks))",
-   "ok": true,
-   "seconds": 14,
-   "exit": 0
-  },
-  {
-   "name": "Verify after fix 3 (16 checks)",
-   "ok": false,
-   "seconds": 255,
-   "exit": 1
   },
   {
    "name": "Side-by-side comparison",
    "ok": true,
-   "seconds": 54,
+   "seconds": 65,
+   "exit": 0
+  },
+  {
+   "name": "AI design review",
+   "ok": true,
+   "seconds": 224,
+   "exit": 0
+  },
+  {
+   "name": "Deploy to Cloudflare Pages (checked there, repaired if needed)",
+   "ok": true,
+   "seconds": 170,
+   "exit": 0
+  },
+  {
+   "name": "Save its look for future comparisons",
+   "ok": true,
+   "seconds": 0,
    "exit": 0
   }
  ],
- "resumedFrom": "spec",
  "attempts": [
   {
-   "name": "Pristine Interno",
-   "website": "https://pristineinterno.com/",
+   "name": "My House Interiors, Renovations & Constructions",
+   "website": "https://myhousehyd.com/",
    "outcome": "failed",
-   "why": "still looks like bnb-associates-concept",
-   "minutes": 19
+   "why": "verification failed",
+   "failedChecks": [
+    "home: LCP under 2.5 s on a throttled phone",
+    "components work (dropdowns, lightbox, cards and links, forms)"
+   ],
+   "minutes": 20
   },
   {
    "name": "SRI AARADHYA INTERIORS",
    "website": "https://aaradhyainteriors.com/",
-   "outcome": "failed",
-   "why": "verification failed",
-   "minutes": 48
+   "outcome": "live",
+   "why": "",
+   "minutes": 44
   }
  ],
  "target": {
@@ -135,7 +108,8 @@
    "photos": 47
   }
  },
- "outcome": "failed",
- "why": "verification failed",
- "finished": "2026-12-09T01:19:33.895Z"
+ "outcome": "live",
+ "why": "",
+ "finished": "2026-12-16T01:16:13.565Z",
+ "live": "https://sri-aaradhya-interiors-concept.pages.dev"
 }

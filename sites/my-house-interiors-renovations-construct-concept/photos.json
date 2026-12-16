@@ -1,0 +1,29 @@
+{
+ "source": "gemini-3.8-flash",
+ "hero": "m001",
+ "intro": "m020",
+ "featured": [
+  "m006",
+  "m009",
+  "m012",
+  "m013",
+  "m015",
+  "m016",
+  "m018",
+  "m031"
+ ],
+ "logos": [],
+ "people": [
+  "m003",
+  "m004"
+ ],
+ "decorative": [
+  "m007",
+  "m008",
+  "m019",
+  "m026",
+  "m028",
+  "m030"
+ ],
+ "notes": "High-quality modern interior renders and photos mixed with stock renovation imagery and unrelated event photos."
+}

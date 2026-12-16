@@ -1,0 +1,572 @@
+{
+ "brandTheme": {
+  "fonts": "not found: a catalog pair is used",
+  "mode": "light",
+  "ground": "(model)",
+  "measured": {
+   "mode": "light",
+   "light": 1,
+   "main": "#a4a6a8",
+   "dark": ""
+  }
+ },
+ "brandColours": [
+  "#a8c030",
+  "#90a830",
+  "#c0d878"
+ ],
+ "round1": {
+  "choice": {
+   "accent": "#6b8a1e",
+   "ground": "green",
+   "fontPair": "bodoni-figtree",
+   "motion": "drift",
+   "radius": "sharp",
+   "mode": "light",
+   "rhythm": "ground-first",
+   "shape": "angled",
+   "cards": "glass",
+   "buttons": "pill",
+   "heads": "caps",
+   "eyebrow": "line",
+   "texture": "grain",
+   "recipe": {
+    "hero": "stack",
+    "about": "statement",
+    "services": "cards",
+    "highlights": "photo",
+    "projects": "mosaic",
+    "stats": "inline",
+    "process": "cards",
+    "reviews": "split",
+    "logos": "cards",
+    "cta": "minimal",
+    "pageHero": "centered",
+    "footer": "centered"
+   },
+   "params": {
+    "hero": {
+     "ratio": "auto",
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    },
+    "about": {
+     "orn": "line",
+     "plane": "layered"
+    },
+    "services": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    },
+    "highlights": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    },
+    "projects": {
+     "orn": "none",
+     "align": "center",
+     "plane": "layered"
+    },
+    "stats": {
+     "flip": "yes",
+     "orn": "line"
+    },
+    "process": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    },
+    "reviews": {
+     "flip": "yes",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    },
+    "logos": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    },
+    "cta": {
+     "orn": "line",
+     "align": "center"
+    },
+    "pageHero": {
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "layered"
+    },
+    "footer": {
+     "orn": "grid",
+     "plane": "flat"
+    },
+    "motion": {
+     "reveal": "scale",
+     "pace": "even"
+    }
+   },
+   "why": "The premium, green‑accented design uses a high‑fashion font pair and elegant angled layout to convey confidence and quality for My House Interiors.",
+   "model": "openai/gpt-oss-120b"
+  },
+  "problems": []
+ },
+ "layouts": {
+  "hero": {
+   "variant": "stack",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "why": "editorial is used by sn-space-studio-concept (no unused variant suits their content)"
+  },
+  "about": {
+   "variant": "statement",
+   "params": {
+    "orn": "line",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "services": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "highlights": {
+   "variant": "photo",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "projects": {
+   "variant": "mosaic",
+   "params": {
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "stats": {
+   "variant": "inline",
+   "shown": false
+  },
+  "process": {
+   "variant": "cards",
+   "shown": false
+  },
+  "reviews": {
+   "variant": "split",
+   "params": {
+    "flip": "yes",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "marquee is used by rainbow-home-renovation-concept"
+  },
+  "logos": {
+   "variant": "cards",
+   "shown": false
+  },
+  "cta": {
+   "variant": "minimal",
+   "params": {
+    "orn": "line",
+    "align": "center"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "pageHero": {
+   "variant": "centered",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "footer": {
+   "variant": "centered",
+   "params": {
+    "orn": "grid",
+    "plane": "flat"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "motion": {
+   "variant": "drift",
+   "params": {
+    "reveal": "scale",
+    "pace": "even"
+   },
+   "why": "model variant, parameters changed"
+  }
+ },
+ "capacity": {
+  "hero": {
+   "variants": 9,
+   "unusedVariants": 0,
+   "layouts": 324,
+   "usedLayouts": 14,
+   "unusedLayouts": 310
+  },
+  "about": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 312,
+   "usedLayouts": 12,
+   "unusedLayouts": 300
+  },
+  "services": {
+   "variants": 8,
+   "unusedVariants": 0,
+   "layouts": 352,
+   "usedLayouts": 14,
+   "unusedLayouts": 338
+  },
+  "highlights": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 156,
+   "usedLayouts": 8,
+   "unusedLayouts": 148
+  },
+  "projects": {
+   "variants": 8,
+   "unusedVariants": 1,
+   "layouts": 352,
+   "usedLayouts": 8,
+   "unusedLayouts": 344
+  },
+  "stats": {
+   "variants": 6,
+   "unusedVariants": 1,
+   "layouts": 114,
+   "usedLayouts": 9,
+   "unusedLayouts": 105
+  },
+  "process": {
+   "variants": 6,
+   "unusedVariants": 2,
+   "layouts": 88,
+   "usedLayouts": 4,
+   "unusedLayouts": 84
+  },
+  "reviews": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 128,
+   "usedLayouts": 6,
+   "unusedLayouts": 122
+  },
+  "logos": {
+   "variants": 6,
+   "unusedVariants": 4,
+   "layouts": 64,
+   "usedLayouts": 2,
+   "unusedLayouts": 62
+  },
+  "cta": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 88,
+   "usedLayouts": 14,
+   "unusedLayouts": 74
+  },
+  "pageHero": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 154,
+   "usedLayouts": 13,
+   "unusedLayouts": 141
+  },
+  "footer": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 56,
+   "usedLayouts": 13,
+   "unusedLayouts": 43
+  },
+  "motion": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 48,
+   "usedLayouts": 14,
+   "unusedLayouts": 34
+  }
+ },
+ "spec": {
+  "palette": {
+   "bg": "#0f1713",
+   "surface": "#16221c",
+   "raised": "#1f2e26",
+   "ink": "#e9f2ed",
+   "muted": "#a1afa8",
+   "accent": "#6b8a1e",
+   "accentInk": "#0f1713",
+   "accentText": "#7b9f23",
+   "paper": "#f5f8f0",
+   "paperInk": "#141f1a",
+   "paperMuted": "#5c6760",
+   "paperAccent": "#546c17"
+  },
+  "fonts": {
+   "display": "Bodoni Moda",
+   "body": "Figtree",
+   "css": "https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@600&family=Figtree:wght@400;600&display=swap",
+   "weight": 600
+  },
+  "motion": "drift",
+  "radius": "sharp",
+  "home": "showcase",
+  "pageImages": {
+   "about": "m006",
+   "products": "m009",
+   "services": "m012",
+   "process": "m013",
+   "careers": "m015",
+   "gallery": "m016",
+   "clients": "m018",
+   "team": "m031",
+   "news": "m004",
+   "blog": "m005",
+   "contact": "m010"
+  },
+  "fontPair": "bodoni-figtree",
+  "ground": "green",
+  "brandAccent": "#6b8a1e",
+  "mode": "light",
+  "rhythm": "ground-first",
+  "shape": "angled",
+  "cards": "glass",
+  "buttons": "pill",
+  "heads": "caps",
+  "eyebrow": "line",
+  "texture": "grain",
+  "recipe": {
+   "hero": "stack",
+   "about": "statement",
+   "services": "cards",
+   "highlights": "photo",
+   "projects": "mosaic",
+   "stats": "inline",
+   "process": "cards",
+   "reviews": "split",
+   "logos": "cards",
+   "cta": "minimal",
+   "pageHero": "centered",
+   "footer": "centered"
+  },
+  "params": {
+   "hero": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "about": {
+    "orn": "line",
+    "plane": "layered"
+   },
+   "services": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "highlights": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "projects": {
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   },
+   "stats": {
+    "orn": "line",
+    "align": "start"
+   },
+   "process": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "reviews": {
+    "flip": "yes",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "logos": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "cta": {
+    "orn": "line",
+    "align": "center"
+   },
+   "pageHero": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "footer": {
+    "orn": "grid",
+    "plane": "flat"
+   },
+   "motion": {
+    "reveal": "scale",
+    "pace": "even"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "stack",
+    "params": {
+     "ratio": "auto",
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    }
+   },
+   "about": {
+    "variant": "statement",
+    "params": {
+     "orn": "line",
+     "plane": "layered"
+    }
+   },
+   "services": {
+    "variant": "cards",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "highlights": {
+    "variant": "photo",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "projects": {
+    "variant": "mosaic",
+    "params": {
+     "orn": "none",
+     "align": "center",
+     "plane": "layered"
+    }
+   },
+   "stats": null,
+   "process": null,
+   "reviews": {
+    "variant": "split",
+    "params": {
+     "flip": "yes",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "logos": null,
+   "cta": {
+    "variant": "minimal",
+    "params": {
+     "orn": "line",
+     "align": "center"
+    }
+   },
+   "pageHero": {
+    "variant": "centered",
+    "params": {
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "layered"
+    }
+   },
+   "footer": {
+    "variant": "centered",
+    "params": {
+     "orn": "grid",
+     "plane": "flat"
+    }
+   },
+   "motion": {
+    "variant": "drift",
+    "params": {
+     "reveal": "scale",
+     "pace": "even"
+    }
+   }
+  },
+  "note": "The premium, green‑accented design uses a high‑fashion font pair and elegant angled layout to convey confidence and quality for My House Interiors. (chosen by openai/gpt-oss-120b; brand colours #a8c030, #90a830, #c0d878)"
+ },
+ "contrast": [
+  {
+   "pair": "ink on bg",
+   "ratio": 15.96
+  },
+  {
+   "pair": "muted on bg",
+   "ratio": 8
+  },
+  {
+   "pair": "muted on surface",
+   "ratio": 7.2
+  },
+  {
+   "pair": "accentText on bg",
+   "ratio": 5.92
+  },
+  {
+   "pair": "accentText on surface",
+   "ratio": 5.33
+  },
+  {
+   "pair": "accentInk on accent",
+   "ratio": 4.58
+  },
+  {
+   "pair": "paperInk on paper",
+   "ratio": 15.77
+  },
+  {
+   "pair": "paperMuted on paper",
+   "ratio": 5.49
+  },
+  {
+   "pair": "paperAccent on paper",
+   "ratio": 5.54
+  },
+  {
+   "pair": "paperMuted on paperSurface",
+   "ratio": 4.79
+  },
+  {
+   "pair": "paperAccent on paperSurface",
+   "ratio": 4.83
+  }
+ ]
+}

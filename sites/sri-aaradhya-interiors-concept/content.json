@@ -2,7 +2,7 @@
  "business": {
   "name": "SRI AARADHYA INTERIORS",
   "tagline": "",
-  "description": "Venu, founder of Sri Aaradhya Interiors, is a seasoned designer with 100+ projects, known for creating elegant and personalized spaces.",
+  "description": "We offer end-to-end interior design and custom furniture solutions tailored to your style and needs. From space planning to execution, we transform your vision into beautifully functional spaces.",
   "website": "https://aaradhyainteriors.com/",
   "phones": [
    "+91 95331 11163"
@@ -17,7 +17,7 @@
    "instagram": "https://www.instagram.com/sriaaradhya_interiors/"
   },
   "map": "",
-  "city": "Hyderabad",
+  "city": "",
   "geo": {
    "lat": 17.535487,
    "lng": 78.509698
@@ -26,20 +26,20 @@
  "logo": "/media/logo.webp",
  "hero": {
   "heading": "Venu – Founder Of Sri Aaradhya Interiors.",
-  "sub": "Venu, the visionary founder of Sri Aaradhya Interiors, is a seasoned interior designer with vast experience and a passion for transforming spaces. With over 100 successful projects to his credit, he brings creativity, functionality, and precision to every design. His commitment to excellence has earned Sri Aaradhya Interiors a trusted name in the interior design industry.",
+  "sub": "Venu, founder of Sri Aaradhya Interiors, is a seasoned designer with 100+ projects, known for creating elegant and personalized spaces.",
   "image": "m007",
   "ctas": [
    "Call Now",
-   "Read More"
+   "Let's Talk"
   ]
  },
  "intro": {
-  "eyebrow": "About",
-  "heading": "Venu, Founder Of Sri Aaradhya Interiors, Is A Seasoned Designer With 100+ Projects, Known For Creating Elegant And Personalized Spaces.",
+  "eyebrow": "About Us",
+  "heading": "Great Attention To Detail",
   "paragraphs": [
+   "Venu, the visionary founder of Sri Aaradhya Interiors, is a seasoned interior designer with vast experience and a passion for transforming spaces. With over 100 successful projects to his credit, he brings creativity, functionality, and precision to every design. His commitment to excellence has earned Sri Aaradhya Interiors a trusted name in the interior design industry.",
    "I specialize in the comprehensive management of interior design and furniture projects, bringing together aesthetics, functionality, and flawless execution. From the initial concept to the final installation, I ensure every element is thoughtfully planned and perfectly aligned with the client’s vision. With a deep understanding of space planning, materials, and customized furnishings, I create interiors that are not only beautiful but also practical and enduring.",
-   "My goal is to deliver a seamless experience, where creativity meets precision and every project reflects timeless design with a personal touch.",
-   "Get in touch with Venu, founder of Sri Aaradhya Interiors, and turn your dream space into reality with expert design and 100+ project experience."
+   "My goal is to deliver a seamless experience, where creativity meets precision and every project reflects timeless design with a personal touch."
   ],
   "image": "m002",
   "link": "Read more"
@@ -71,11 +71,23 @@
     "title": "Construction Management",
     "text": "We provide expert construction management to ensure every project runs smoothly, on time, and within budget. From planning to execution, we oversee every detail with precision and professionalism.",
     "image": "m013"
+   }
+  ]
+ },
+ "highlights": {
+  "heading": "What I Do",
+  "items": [
+   {
+    "title": "Interior Design",
+    "text": "Interior design is the art of transforming spaces to reflect style, comfort, and functionality. It blends creativity and planning to create environments that truly feel like home."
    },
    {
-    "title": "Need A Custom Work?",
-    "text": "Let's Talk",
-    "image": "m014"
+    "title": "Design & Build",
+    "text": "Our Design & Build service offers a seamless journey from concept to completion. We handle everything—planning, designing, and execution—to bring your dream space to life effortlessly."
+   },
+   {
+    "title": "Procurement",
+    "text": "We handle procurement with precision, sourcing high-quality materials, furniture, and décor to match your design vision. Our strong vendor network ensures timely delivery and cost-effective solutions without compromising on quality."
    }
   ]
  },
@@ -85,7 +97,7 @@
    "m010",
    "m003",
    "m048",
-   "m049",
+   "m011",
    "m045",
    "m046",
    "m047",
@@ -96,17 +108,17 @@
   "items": [
    {
     "value": "100+",
-    "label": "100+ Projects Done"
+    "label": "Projects Done"
    },
    {
     "value": "100+",
-    "label": "100+ Happy Clients"
+    "label": "Happy Clients"
    }
   ]
  },
  "testimonials": {
   "heading": "Testimonials",
-  "intro": "Our clients’ words speak for our work—genuine experiences, lasting impressions, and beautifully designed spaces. Explore our testimonials to see how we’ve transformed dreams into reality, one home at a time.",
+  "intro": "Our testimonials reflect the trust and satisfaction of our clients who have experienced our commitment to quality and creativity. Each review is a testament to the personalized service, attention to detail, and seamless execution we bring to every project. These words of appreciation inspire us to continue delivering exceptional interior design solutions that turn houses into dream homes.",
   "items": [
    {
     "quote": "I had a fantastic experience working with Sri Aaradhya Interiors. They really listened to my ideas and transformed my space beautifully. The design is both stylish and functional, and the entire process was smooth and stress-free. I highly recommend their services and Thank you so much",
@@ -128,28 +140,73 @@
  "aboutPage": {
   "heading": "Venu, Founder Of Sri Aaradhya Interiors, Is A Seasoned Designer With 100+ Projects, Known For Creating Elegant And Personalized Spaces.",
   "intro": [
-   "I specialize in the comprehensive management of interior design and furniture projects, bringing together aesthetics, functionality, and flawless execution. From the initial concept to the final installation, I ensure every element is thoughtfully planned and perfectly aligned with the client’s vision. With a deep understanding of space planning, materials, and customized furnishings, I create interiors that are not only beautiful but also practical and enduring.",
-   "My goal is to deliver a seamless experience, where creativity meets precision and every project reflects timeless design with a personal touch.",
+   "Venu, the visionary founder of Sri Aaradhya Interiors, is a seasoned interior designer with vast experience and a passion for transforming spaces. With over 100 successful projects to his credit, he brings creativity, functionality, and precision to every design. His commitment to excellence has earned Sri Aaradhya Interiors a trusted name in the interior design industry.",
    "Get in touch with Venu, founder of Sri Aaradhya Interiors, and turn your dream space into reality with expert design and 100+ project experience."
   ],
   "sections": [
    {
-    "heading": "I'm Specialized In The Management Of Interior Design & Furniture Projects",
+    "heading": "I Innovate And Bring New Possibilities In The Interior Design Of Each House",
     "paragraphs": [
      "I specialize in the comprehensive management of interior design and furniture projects, bringing together aesthetics, functionality, and flawless execution. From the initial concept to the final installation, I ensure every element is thoughtfully planned and perfectly aligned with the client’s vision. With a deep understanding of space planning, materials, and customized furnishings, I create interiors that are not only beautiful but also practical and enduring.",
      "My goal is to deliver a seamless experience, where creativity meets precision and every project reflects timeless design with a personal touch."
+    ]
+   },
+   {
+    "heading": "An Exemplary End Result",
+    "paragraphs": [
+     "At Sri Aaradhya Interiors, we offer a complete range of interior design services tailored to both residential and commercial spaces. Our expertise includes space planning, 3D design, modular kitchens, custom furniture, false ceilings, lighting, and turnkey project execution. We combine creativity with functionality to deliver personalized, elegant, and practical interiors. Whether it’s a single room makeover or a full home transformation, we ensure a smooth, professional, and satisfying design experience from start to finish."
     ]
    }
   ],
   "images": [
    "m007",
    "m008",
-   "m004",
    "m009"
   ]
  },
  "gallery": {
   "groups": [
+   {
+    "title": "Projects",
+    "images": [
+     "m015",
+     "m016",
+     "m017",
+     "m018",
+     "m019",
+     "m020",
+     "m021",
+     "m004",
+     "m008",
+     "m022",
+     "m023",
+     "m010",
+     "m024",
+     "m025",
+     "m026",
+     "m027",
+     "m002",
+     "m028",
+     "m029",
+     "m003",
+     "m030",
+     "m031",
+     "m032",
+     "m033",
+     "m034",
+     "m035",
+     "m009",
+     "m036",
+     "m037",
+     "m038",
+     "m039",
+     "m040",
+     "m041",
+     "m042",
+     "m043",
+     "m044"
+    ]
+   },
    {
     "title": "Living Room",
     "images": [
@@ -163,8 +220,7 @@
     "images": [
      "m049",
      "m050",
-     "m051",
-     "m011"
+     "m051"
     ]
    },
    {
@@ -195,13 +251,12 @@
  },
  "contact": {
   "heading": "Contact Detail",
-  "intro": ""
+  "intro": "Shop No 10, DSR Estates, Road, near Aparna Palm Meadows Villas, Laxmi Nagar Colony, Kompally, Gundlapochampally, Hyderabad, Telangana 500100"
  },
  "labels": {
   "about": "About",
   "services": "Services",
-  "gallery": "Portfolio",
-  "testimonials": "Testimonials",
+  "gallery": "Gallery",
   "contact": "Contact"
  },
  "footer": {
@@ -211,8 +266,7 @@
    "Design & Build",
    "Procurement",
    "Architecture",
-   "Construction Management",
-   "Need A Custom Work?"
+   "Construction Management"
   ]
  },
  "images": [
@@ -221,21 +275,21 @@
    "src": "/media/m002.webp",
    "w": 1280,
    "h": 1280,
-   "alt": "Interior by SRI AARADHYA INTERIORS, photo 1"
+   "alt": "Projects by SRI AARADHYA INTERIORS, photo 17"
   },
   {
    "id": "m003",
    "src": "/media/m003.webp",
    "w": 1224,
    "h": 1224,
-   "alt": "Interior by SRI AARADHYA INTERIORS, photo 2"
+   "alt": "Projects by SRI AARADHYA INTERIORS, photo 20"
   },
   {
    "id": "m004",
    "src": "/media/m004.webp",
    "w": 400,
    "h": 400,
-   "alt": "Interior by SRI AARADHYA INTERIORS, photo 3"
+   "alt": "Projects by SRI AARADHYA INTERIORS, photo 8"
   },
   {
    "id": "m005",
@@ -263,21 +317,21 @@
    "src": "/media/m008.webp",
    "w": 400,
    "h": 400,
-   "alt": "Interior by SRI AARADHYA INTERIORS, photo 7"
+   "alt": "Projects by SRI AARADHYA INTERIORS, photo 9"
   },
   {
    "id": "m009",
    "src": "/media/m009.webp",
    "w": 400,
    "h": 400,
-   "alt": "Interior by SRI AARADHYA INTERIORS, photo 8"
+   "alt": "Projects by SRI AARADHYA INTERIORS, photo 27"
   },
   {
    "id": "m010",
    "src": "/media/m010.webp",
    "w": 1280,
    "h": 1280,
-   "alt": "Interior by SRI AARADHYA INTERIORS, photo 9"
+   "alt": "Projects by SRI AARADHYA INTERIORS, photo 12"
   },
   {
    "id": "m011",
@@ -305,217 +359,217 @@
    "src": "/media/m014.webp",
    "w": 400,
    "h": 400,
-   "alt": "Interior by SRI AARADHYA INTERIORS, photo 13"
+   "alt": "Need A Custom Work? by SRI AARADHYA INTERIORS, photo 1"
   },
   {
    "id": "m015",
    "src": "/media/m015.webp",
    "w": 400,
    "h": 400,
-   "alt": "Gallery by SRI AARADHYA INTERIORS, photo 1"
+   "alt": "Projects by SRI AARADHYA INTERIORS, photo 1"
   },
   {
    "id": "m016",
    "src": "/media/m016.webp",
    "w": 400,
    "h": 400,
-   "alt": "Gallery by SRI AARADHYA INTERIORS, photo 2"
+   "alt": "Projects by SRI AARADHYA INTERIORS, photo 2"
   },
   {
    "id": "m017",
    "src": "/media/m017.webp",
    "w": 400,
    "h": 400,
-   "alt": "Gallery by SRI AARADHYA INTERIORS, photo 3"
+   "alt": "Projects by SRI AARADHYA INTERIORS, photo 3"
   },
   {
    "id": "m018",
    "src": "/media/m018.webp",
    "w": 400,
    "h": 400,
-   "alt": "Gallery by SRI AARADHYA INTERIORS, photo 4"
+   "alt": "Projects by SRI AARADHYA INTERIORS, photo 4"
   },
   {
    "id": "m019",
    "src": "/media/m019.webp",
    "w": 400,
    "h": 400,
-   "alt": "Gallery by SRI AARADHYA INTERIORS, photo 5"
+   "alt": "Projects by SRI AARADHYA INTERIORS, photo 5"
   },
   {
    "id": "m020",
    "src": "/media/m020.webp",
    "w": 400,
    "h": 400,
-   "alt": "Gallery by SRI AARADHYA INTERIORS, photo 6"
+   "alt": "Projects by SRI AARADHYA INTERIORS, photo 6"
   },
   {
    "id": "m021",
    "src": "/media/m021.webp",
    "w": 400,
    "h": 400,
-   "alt": "Gallery by SRI AARADHYA INTERIORS, photo 7"
+   "alt": "Projects by SRI AARADHYA INTERIORS, photo 7"
   },
   {
    "id": "m022",
    "src": "/media/m022.webp",
    "w": 400,
    "h": 400,
-   "alt": "Gallery by SRI AARADHYA INTERIORS, photo 8"
+   "alt": "Projects by SRI AARADHYA INTERIORS, photo 10"
   },
   {
    "id": "m023",
    "src": "/media/m023.webp",
    "w": 400,
    "h": 400,
-   "alt": "Gallery by SRI AARADHYA INTERIORS, photo 9"
+   "alt": "Projects by SRI AARADHYA INTERIORS, photo 11"
   },
   {
    "id": "m024",
    "src": "/media/m024.webp",
    "w": 400,
    "h": 400,
-   "alt": "Gallery by SRI AARADHYA INTERIORS, photo 10"
+   "alt": "Projects by SRI AARADHYA INTERIORS, photo 13"
   },
   {
    "id": "m025",
    "src": "/media/m025.webp",
    "w": 400,
    "h": 400,
-   "alt": "Gallery by SRI AARADHYA INTERIORS, photo 11"
+   "alt": "Projects by SRI AARADHYA INTERIORS, photo 14"
   },
   {
    "id": "m026",
    "src": "/media/m026.webp",
    "w": 400,
    "h": 400,
-   "alt": "Gallery by SRI AARADHYA INTERIORS, photo 12"
+   "alt": "Projects by SRI AARADHYA INTERIORS, photo 15"
   },
   {
    "id": "m027",
    "src": "/media/m027.webp",
    "w": 400,
    "h": 400,
-   "alt": "Gallery by SRI AARADHYA INTERIORS, photo 13"
+   "alt": "Projects by SRI AARADHYA INTERIORS, photo 16"
   },
   {
    "id": "m028",
    "src": "/media/m028.webp",
    "w": 400,
    "h": 400,
-   "alt": "Gallery by SRI AARADHYA INTERIORS, photo 14"
+   "alt": "Projects by SRI AARADHYA INTERIORS, photo 18"
   },
   {
    "id": "m029",
    "src": "/media/m029.webp",
    "w": 400,
    "h": 400,
-   "alt": "Gallery by SRI AARADHYA INTERIORS, photo 15"
+   "alt": "Projects by SRI AARADHYA INTERIORS, photo 19"
   },
   {
    "id": "m030",
    "src": "/media/m030.webp",
    "w": 400,
    "h": 400,
-   "alt": "Gallery by SRI AARADHYA INTERIORS, photo 16"
+   "alt": "Projects by SRI AARADHYA INTERIORS, photo 21"
   },
   {
    "id": "m031",
    "src": "/media/m031.webp",
    "w": 400,
    "h": 400,
-   "alt": "Gallery by SRI AARADHYA INTERIORS, photo 17"
+   "alt": "Projects by SRI AARADHYA INTERIORS, photo 22"
   },
   {
    "id": "m032",
    "src": "/media/m032.webp",
    "w": 400,
    "h": 400,
-   "alt": "Gallery by SRI AARADHYA INTERIORS, photo 18"
+   "alt": "Projects by SRI AARADHYA INTERIORS, photo 23"
   },
   {
    "id": "m033",
    "src": "/media/m033.webp",
    "w": 400,
    "h": 400,
-   "alt": "Gallery by SRI AARADHYA INTERIORS, photo 19"
+   "alt": "Projects by SRI AARADHYA INTERIORS, photo 24"
   },
   {
    "id": "m034",
    "src": "/media/m034.webp",
    "w": 400,
    "h": 400,
-   "alt": "Gallery by SRI AARADHYA INTERIORS, photo 20"
+   "alt": "Projects by SRI AARADHYA INTERIORS, photo 25"
   },
   {
    "id": "m035",
    "src": "/media/m035.webp",
    "w": 400,
    "h": 400,
-   "alt": "Gallery by SRI AARADHYA INTERIORS, photo 21"
+   "alt": "Projects by SRI AARADHYA INTERIORS, photo 26"
   },
   {
    "id": "m036",
    "src": "/media/m036.webp",
    "w": 400,
    "h": 400,
-   "alt": "Gallery by SRI AARADHYA INTERIORS, photo 22"
+   "alt": "Projects by SRI AARADHYA INTERIORS, photo 28"
   },
   {
    "id": "m037",
    "src": "/media/m037.webp",
    "w": 400,
    "h": 400,
-   "alt": "Gallery by SRI AARADHYA INTERIORS, photo 23"
+   "alt": "Projects by SRI AARADHYA INTERIORS, photo 29"
   },
   {
    "id": "m038",
    "src": "/media/m038.webp",
    "w": 400,
    "h": 400,
-   "alt": "Gallery by SRI AARADHYA INTERIORS, photo 24"
+   "alt": "Projects by SRI AARADHYA INTERIORS, photo 30"
   },
   {
    "id": "m039",
    "src": "/media/m039.webp",
    "w": 400,
    "h": 400,
-   "alt": "Gallery by SRI AARADHYA INTERIORS, photo 25"
+   "alt": "Projects by SRI AARADHYA INTERIORS, photo 31"
   },
   {
    "id": "m040",
    "src": "/media/m040.webp",
    "w": 400,
    "h": 400,
-   "alt": "Gallery by SRI AARADHYA INTERIORS, photo 26"
+   "alt": "Projects by SRI AARADHYA INTERIORS, photo 32"
   },
   {
    "id": "m041",
    "src": "/media/m041.webp",
    "w": 400,
    "h": 400,
-   "alt": "Gallery by SRI AARADHYA INTERIORS, photo 27"
+   "alt": "Projects by SRI AARADHYA INTERIORS, photo 33"
   },
   {
    "id": "m042",
    "src": "/media/m042.webp",
    "w": 400,
    "h": 400,
-   "alt": "Gallery by SRI AARADHYA INTERIORS, photo 28"
+   "alt": "Projects by SRI AARADHYA INTERIORS, photo 34"
   },
   {
    "id": "m043",
    "src": "/media/m043.webp",
    "w": 400,
    "h": 400,
-   "alt": "Gallery by SRI AARADHYA INTERIORS, photo 29"
+   "alt": "Projects by SRI AARADHYA INTERIORS, photo 35"
   },
   {
    "id": "m044",
    "src": "/media/m044.webp",
    "w": 400,
    "h": 400,
-   "alt": "Gallery by SRI AARADHYA INTERIORS, photo 30"
+   "alt": "Projects by SRI AARADHYA INTERIORS, photo 36"
   },
   {
    "id": "m045",
@@ -654,8 +708,8 @@
    "path": "/gallery",
    "from": "/gallery",
    "label": "Gallery",
-   "kind": "gallery",
-   "more": "gallery-more"
+   "kind": "page",
+   "ref": "gallery"
   },
   {
    "path": "/testimonials",
@@ -694,7 +748,7 @@
   {
    "path": "/projects",
    "from": "/projects",
-   "label": "Portfolio",
+   "label": "Gallery",
    "kind": "gallery",
    "more": "projects-more"
   }
@@ -746,10 +800,6 @@
     {
      "label": "Sample Page",
      "path": "/sample-page"
-    },
-    {
-     "label": "Portfolio",
-     "path": "/projects"
     }
    ]
   }
@@ -758,23 +808,21 @@
   {
    "id": "services-more",
    "title": "Services",
-   "intro": [
-    "We offer end-to-end interior design and custom furniture solutions tailored to your style and needs. From space planning to execution, we transform your vision into beautifully functional spaces."
-   ],
+   "intro": [],
    "sections": [
     {
-     "heading": "An Exemplary End Result",
-     "paragraphs": [
-      "At Sri Aaradhya Interiors, we offer a complete range of interior design services tailored to both residential and commercial spaces. Our expertise includes space planning, 3D design, modular kitchens, custom furniture, false ceilings, lighting, and turnkey project execution. We combine creativity with functionality to deliver personalized, elegant, and practical interiors. Whether it’s a single room makeover or a full home transformation, we ensure a smooth, professional, and satisfying design experience from start to finish."
-     ],
+     "heading": "Need A Custom Work?",
+     "paragraphs": [],
      "list": [],
-     "images": []
+     "images": [
+      "m014"
+     ]
     }
    ],
    "faq": []
   },
   {
-   "id": "gallery-more",
+   "id": "gallery",
    "title": "Gallery",
    "intro": [],
    "sections": [
@@ -790,20 +838,26 @@
       "m019",
       "m020",
       "m021",
+      "m004",
+      "m008",
       "m022",
       "m023",
+      "m010",
       "m024",
       "m025",
       "m026",
       "m027",
+      "m002",
       "m028",
       "m029",
+      "m003",
       "m030",
       "m031",
       "m032",
       "m033",
       "m034",
       "m035",
+      "m009",
       "m036",
       "m037",
       "m038",
@@ -989,7 +1043,7 @@
   },
   {
    "id": "projects-more",
-   "title": "Portfolio",
+   "title": "Gallery",
    "intro": [],
    "sections": [
     {

@@ -1,5 +1,5 @@
 {
- "started": "2026-12-01T04:28:17.470Z",
+ "started": "2026-12-16T00:31:44.445Z",
  "steps": [
   {
    "name": "Pick the next business",
@@ -9,24 +9,88 @@
   },
   {
    "name": "Harvest their website (slow, polite)",
+   "ok": true,
+   "seconds": 152,
+   "exit": 0
+  },
+  {
+   "name": "Screenshot their current site",
+   "ok": true,
+   "seconds": 288,
+   "exit": 0
+  },
+  {
+   "name": "AI content map",
+   "ok": true,
+   "seconds": 72,
+   "exit": 0
+  },
+  {
+   "name": "AI design spec",
+   "ok": true,
+   "seconds": 5,
+   "exit": 0
+  },
+  {
+   "name": "Build the site",
+   "ok": true,
+   "seconds": 19,
+   "exit": 0
+  },
+  {
+   "name": "Verify (16 checks)",
    "ok": false,
-   "seconds": 6,
-   "exit": 2
+   "seconds": 277,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 1 (16 checks)",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 1 (16 checks))",
+   "ok": true,
+   "seconds": 20,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 1 (16 checks)",
+   "ok": false,
+   "seconds": 305,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 2 (16 checks)",
+   "ok": false,
+   "seconds": 0,
+   "exit": 3
+  },
+  {
+   "name": "Side-by-side comparison",
+   "ok": true,
+   "seconds": 41,
+   "exit": 0
   }
  ],
  "attempts": [
   {
    "name": "My House Interiors, Renovations & Constructions",
-   "website": "http://myhousehyd.com/",
+   "website": "https://myhousehyd.com/",
    "outcome": "failed",
-   "why": "Harvest their website (slow, polite) failed (exit 2)",
-   "minutes": 0
+   "why": "verification failed",
+   "failedChecks": [
+    "home: LCP under 2.5 s on a throttled phone",
+    "components work (dropdowns, lightbox, cards and links, forms)"
+   ],
+   "minutes": 20
   }
  ],
  "target": {
   "slug": "091-my-house-interiors--renova",
   "name": "My House Interiors, Renovations & Constructions",
-  "website": "http://myhousehyd.com/",
+  "website": "https://myhousehyd.com/",
   "score": 49.7,
   "reach": 67.9,
   "rank": 35,
@@ -37,7 +101,21 @@
    "photos": 31
   }
  },
+ "degraded": [
+  {
+   "name": "Verify (16 checks)",
+   "exit": 1
+  },
+  {
+   "name": "Verify after fix 1 (16 checks)",
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 2 (16 checks)",
+   "exit": 3
+  }
+ ],
  "outcome": "failed",
- "why": "Harvest their website (slow, polite) failed (exit 2)",
- "finished": "2026-12-01T04:28:25.324Z"
+ "why": "verification failed",
+ "finished": "2026-12-16T00:51:26.523Z"
 }
