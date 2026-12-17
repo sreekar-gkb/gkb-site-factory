@@ -1,48 +1,114 @@
 {
  "photos": {
-  "source": "size rules (no vision model)",
+  "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
   "hero": "m001",
-  "intro": "m005",
+  "intro": "m052",
   "featured": [
+   "m005",
+   "m016",
    "m017",
+   "m024",
+   "m030",
+   "m041",
+   "m048",
+   "m078"
+  ],
+  "logos": [
+   "m074",
+   "m075",
+   "m076",
+   "m077",
+   "m081",
+   "m082",
+   "m083"
+  ],
+  "people": [],
+  "decorative": [
+   "m002",
+   "m003",
+   "m004",
+   "m006",
+   "m007",
+   "m008",
+   "m009",
+   "m010",
+   "m011",
+   "m012",
+   "m013",
+   "m014",
+   "m015",
    "m018",
    "m019",
    "m020",
    "m021",
    "m022",
    "m023",
-   "m024"
+   "m025",
+   "m026",
+   "m027",
+   "m028",
+   "m029",
+   "m031",
+   "m032",
+   "m033",
+   "m034",
+   "m035",
+   "m036",
+   "m037",
+   "m038",
+   "m039",
+   "m040",
+   "m042",
+   "m043",
+   "m044",
+   "m045",
+   "m046",
+   "m047",
+   "m049",
+   "m050",
+   "m051",
+   "m053",
+   "m054",
+   "m055",
+   "m056",
+   "m057",
+   "m058",
+   "m059",
+   "m060",
+   "m061",
+   "m062",
+   "m063",
+   "m064",
+   "m065",
+   "m066",
+   "m067",
+   "m068",
+   "m069",
+   "m070",
+   "m071",
+   "m072",
+   "m073",
+   "m079",
+   "m080"
   ],
-  "logos": [
-   "m012"
-  ],
-  "people": [],
-  "decorative": []
+  "notes": "Most photos are clear and well-lit, but some have a Lucky Interiors watermark."
  },
  "rounds": [
   {
    "round": 1,
-   "model": "openai/gpt-oss-120b",
-   "problems": [],
-   "unused": 6,
-   "bigUnused": 3,
-   "dropped": []
-  },
-  {
-   "round": 2,
-   "model": "qwen/qwen3.8-27b",
+   "model": "gemini-3.8-flash",
    "problems": [
-    "section highlights: no items: point to the right blocks, or leave the section out"
+    "section hero.sub shortened from 549 to 91 characters; the rest opens the intro: point to the right blocks, or leave the section out"
    ],
    "unused": 3,
    "bigUnused": 0,
    "dropped": [
-    "highlights: no items"
+    "hero.sub shortened from 549 to 91 characters; the rest opens the intro"
    ]
   },
   {
-   "round": 3,
-   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "round": 2,
+   "model": "gemini-3.8-flash",
    "problems": [],
    "unused": 3,
    "bigUnused": 0,
@@ -51,7 +117,7 @@
  ],
  "result": {
   "dropped": [],
-  "photos": "65/73",
+  "photos": "20/83",
   "sections": [
    "hero",
    "intro",
@@ -59,7 +125,10 @@
    "featured",
    "stats",
    "testimonials",
+   "aboutPage",
+   "clients",
    "gallery",
+   "blog",
    "contact"
   ],
   "unused": 3,
@@ -68,15 +137,17 @@
    "/portfolio (gallery + more)",
    "/gallery (gallery)",
    "/livingroominteriors (gallery)",
-   "/kitcheninteriors (gallery)",
-   "/bedroominteriors (gallery)",
-   "/brands (page)",
+   "/kitcheninteriors (page)",
+   "/bedroominteriors (page)",
+   "/brands (clients)",
    "/blog (page)",
-   "/post/amazing-ways-to-design-your-tv-unit-for-living-room (page)",
+   "/post/amazing-ways-to-design-your-tv-unit-for-living-room (blog)",
    "/tribondply (page)"
   ],
   "pageNotes": [
-   "pages: /brands has headings only on their site",
+   "pages: /kitcheninteriors has headings only on their site",
+   "pages: /bedroominteriors has headings only on their site",
+   "aboutPage: their site has no page for it, so it is shown on the home page",
    "contact: their site has no page for it, so it is shown on the home page",
    "menu: /post/amazing-ways-to-design-your-tv-unit-for-living-room is a post: reached from their blog, not the menu"
   ]

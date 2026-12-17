@@ -17,85 +17,74 @@
  ],
  "round1": {
   "choice": {
-   "accent": "#045f5f",
-   "ground": "teal",
+   "accent": "#836b55",
+   "ground": "warm",
    "fontPair": "own-saira-condensed-roboto",
    "motion": "drift",
    "radius": "soft",
    "mode": "light",
    "rhythm": "ground-first",
-   "shape": "arch",
+   "shape": "soft",
    "cards": "glass",
    "buttons": "pill",
-   "heads": "italic",
-   "eyebrow": "none",
-   "texture": "none",
+   "heads": "caps",
+   "eyebrow": "line",
+   "texture": "grain",
    "recipe": {
     "hero": "arch",
-    "about": "stack",
+    "about": "layers",
     "services": "cards",
-    "highlights": "tiles",
-    "projects": "grid",
-    "stats": "band",
-    "process": "zigzag",
-    "reviews": "spotlight",
+    "highlights": "ribbon",
+    "projects": "mosaic",
+    "stats": "ticker",
+    "process": "accordion",
+    "reviews": "carousel",
     "logos": "cards",
-    "cta": "accent",
-    "pageHero": "mosaic",
+    "cta": "card",
+    "pageHero": "centered",
     "footer": "panel"
    },
    "params": {
     "hero": {
      "flip": "no",
-     "orn": "none",
-     "plane": "flat"
+     "orn": "line",
+     "plane": "layered"
     },
     "about": {
      "flip": "no",
+     "ratio": "auto",
      "orn": "none",
-     "plane": "flat"
+     "plane": "layered"
     },
     "services": {
-     "orn": "none",
+     "orn": "line",
      "align": "start",
-     "plane": "flat"
+     "plane": "layered"
     },
     "highlights": {
      "orn": "none",
-     "align": "start",
+     "align": "center",
      "plane": "flat"
     },
     "projects": {
-     "ratio": "auto",
      "orn": "none",
+     "align": "start",
      "plane": "flat"
     },
     "stats": {
-     "align": "start"
-    },
-    "process": {
      "flip": "no",
-     "orn": "none",
-     "plane": "flat"
-    },
-    "reviews": {
-     "orn": "none",
-     "align": "start",
-     "plane": "flat"
-    },
-    "logos": {
-     "orn": "none",
-     "align": "start",
-     "plane": "flat"
+     "orn": "none"
     },
     "cta": {
-     "orn": "none",
-     "align": "center"
-    },
-    "pageHero": {
      "flip": "no",
      "orn": "none",
+     "align": "center",
      "plane": "flat"
+    },
+    "pageHero": {
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "layered"
     },
     "footer": {
      "orn": "none",
@@ -103,11 +92,10 @@
      "plane": "layered"
     },
     "motion": {
-     "reveal": "slide",
+     "reveal": "scale",
      "pace": "even"
     }
    },
-   "why": "A dark, premium palette with teal ground and deep‑teal accent highlights Vemanachary’s lasting, high‑end interiors while the modern glass cards, pill buttons and italic headings convey sophistication and trust.",
    "model": "openai/gpt-oss-120b"
   },
   "problems": []
@@ -117,55 +105,62 @@
    "variant": "arch",
    "params": {
     "flip": "no",
-    "orn": "none",
-    "plane": "flat"
+    "orn": "line",
+    "plane": "layered"
    },
    "why": "model"
   },
   "about": {
-   "variant": "stack",
+   "variant": "layers",
    "params": {
     "flip": "no",
+    "ratio": "auto",
     "orn": "none",
-    "plane": "flat"
+    "plane": "layered"
    },
    "why": "model"
   },
   "services": {
    "variant": "cards",
    "params": {
-    "orn": "none",
+    "orn": "line",
     "align": "start",
-    "plane": "flat"
+    "plane": "layered"
    },
    "why": "model"
   },
   "highlights": {
-   "variant": "tiles",
+   "variant": "ribbon",
    "params": {
     "orn": "none",
-    "align": "start",
+    "align": "center",
     "plane": "flat"
    },
    "why": "model"
   },
   "projects": {
-   "variant": "grid",
-   "shown": false
+   "variant": "mosaic",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "why": "model"
   },
   "stats": {
-   "variant": "band",
+   "variant": "ticker",
    "params": {
-    "align": "start"
+    "flip": "no",
+    "orn": "none"
    },
    "why": "model"
   },
   "process": {
-   "variant": "zigzag",
+   "variant": "accordion",
    "shown": false
   },
   "reviews": {
-   "variant": "spotlight",
+   "variant": "carousel",
    "shown": false
   },
   "logos": {
@@ -173,21 +168,23 @@
    "shown": false
   },
   "cta": {
-   "variant": "accent",
+   "variant": "card",
    "params": {
+    "flip": "no",
     "orn": "none",
-    "align": "center"
+    "align": "center",
+    "plane": "flat"
    },
    "why": "model variant, parameters changed"
   },
   "pageHero": {
-   "variant": "mosaic",
+   "variant": "centered",
    "params": {
-    "flip": "no",
+    "ratio": "auto",
     "orn": "none",
-    "plane": "flat"
+    "plane": "layered"
    },
-   "why": "model"
+   "why": "model variant, parameters changed"
   },
   "footer": {
    "variant": "panel",
@@ -201,10 +198,10 @@
   "motion": {
    "variant": "drift",
    "params": {
-    "reveal": "slide",
+    "reveal": "scale",
     "pace": "even"
    },
-   "why": "model"
+   "why": "model variant, parameters changed"
   }
  },
  "capacity": {
@@ -212,57 +209,57 @@
    "variants": 9,
    "unusedVariants": 0,
    "layouts": 324,
-   "usedLayouts": 11,
-   "unusedLayouts": 313
+   "usedLayouts": 15,
+   "unusedLayouts": 309
   },
   "about": {
    "variants": 7,
    "unusedVariants": 0,
    "layouts": 312,
-   "usedLayouts": 9,
-   "unusedLayouts": 303
+   "usedLayouts": 13,
+   "unusedLayouts": 299
   },
   "services": {
    "variants": 8,
-   "unusedVariants": 2,
+   "unusedVariants": 0,
    "layouts": 352,
-   "usedLayouts": 11,
-   "unusedLayouts": 341
+   "usedLayouts": 15,
+   "unusedLayouts": 337
   },
   "highlights": {
    "variants": 7,
-   "unusedVariants": 1,
+   "unusedVariants": 0,
    "layouts": 156,
-   "usedLayouts": 7,
-   "unusedLayouts": 149
+   "usedLayouts": 9,
+   "unusedLayouts": 147
   },
   "projects": {
    "variants": 8,
-   "unusedVariants": 3,
+   "unusedVariants": 0,
    "layouts": 352,
-   "usedLayouts": 6,
-   "unusedLayouts": 346
+   "usedLayouts": 9,
+   "unusedLayouts": 343
   },
   "stats": {
    "variants": 6,
-   "unusedVariants": 2,
+   "unusedVariants": 0,
    "layouts": 114,
-   "usedLayouts": 7,
-   "unusedLayouts": 107
+   "usedLayouts": 10,
+   "unusedLayouts": 104
   },
   "process": {
    "variants": 6,
-   "unusedVariants": 3,
+   "unusedVariants": 2,
    "layouts": 88,
-   "usedLayouts": 3,
-   "unusedLayouts": 85
+   "usedLayouts": 4,
+   "unusedLayouts": 84
   },
   "reviews": {
    "variants": 6,
-   "unusedVariants": 2,
+   "unusedVariants": 0,
    "layouts": 128,
-   "usedLayouts": 4,
-   "unusedLayouts": 124
+   "usedLayouts": 6,
+   "unusedLayouts": 122
   },
   "logos": {
    "variants": 6,
@@ -275,45 +272,45 @@
    "variants": 7,
    "unusedVariants": 0,
    "layouts": 88,
-   "usedLayouts": 11,
-   "unusedLayouts": 77
+   "usedLayouts": 15,
+   "unusedLayouts": 73
   },
   "pageHero": {
    "variants": 7,
    "unusedVariants": 0,
    "layouts": 154,
-   "usedLayouts": 10,
-   "unusedLayouts": 144
+   "usedLayouts": 14,
+   "unusedLayouts": 140
   },
   "footer": {
    "variants": 6,
    "unusedVariants": 0,
    "layouts": 56,
-   "usedLayouts": 10,
-   "unusedLayouts": 46
+   "usedLayouts": 14,
+   "unusedLayouts": 42
   },
   "motion": {
    "variants": 6,
    "unusedVariants": 0,
    "layouts": 48,
-   "usedLayouts": 11,
-   "unusedLayouts": 37
+   "usedLayouts": 15,
+   "unusedLayouts": 33
   }
  },
  "spec": {
   "palette": {
-   "bg": "#0d1819",
-   "surface": "#142324",
-   "raised": "#1b3032",
-   "ink": "#e9f1f2",
-   "muted": "#a1aeaf",
-   "accent": "#045f5f",
+   "bg": "#161310",
+   "surface": "#211c18",
+   "raised": "#2c2620",
+   "ink": "#f2ede9",
+   "muted": "#afa8a1",
+   "accent": "#836b55",
    "accentInk": "#ffffff",
-   "accentText": "#07a8a8",
-   "paper": "#f0f8f8",
-   "paperInk": "#122021",
-   "paperMuted": "#5e686a",
-   "paperAccent": "#045f5f"
+   "accentText": "#a58c75",
+   "paper": "#f6f3f1",
+   "paperInk": "#1e1915",
+   "paperMuted": "#6a635e",
+   "paperAccent": "#77604d"
   },
   "fonts": {
    "display": "Saira Condensed",
@@ -325,80 +322,82 @@
   "radius": "soft",
   "home": "practice",
   "pageImages": {
-   "about": "m007",
-   "products": "m008",
-   "services": "m010",
-   "process": "m011",
-   "careers": "m001",
-   "gallery": "m009",
-   "clients": "m007",
-   "team": "m008",
-   "news": "m010",
-   "blog": "m011",
-   "contact": "m001"
+   "about": "m003",
+   "products": "m005",
+   "services": "m007",
+   "process": "m008",
+   "careers": "m009",
+   "gallery": "m010",
+   "clients": "m011",
+   "team": "m001",
+   "news": "m004",
+   "blog": "m003",
+   "contact": "m005"
   },
   "fontPair": "own-saira-condensed-roboto",
-  "ground": "teal",
-  "brandAccent": "#045f5f",
+  "ground": "warm",
+  "brandAccent": "#836b55",
   "mode": "light",
   "rhythm": "ground-first",
-  "shape": "arch",
+  "shape": "soft",
   "cards": "glass",
   "buttons": "pill",
-  "heads": "italic",
-  "eyebrow": "none",
-  "texture": "none",
+  "heads": "caps",
+  "eyebrow": "line",
+  "texture": "grain",
   "recipe": {
    "hero": "arch",
-   "about": "stack",
+   "about": "layers",
    "services": "cards",
-   "highlights": "tiles",
-   "projects": "grid",
-   "stats": "band",
-   "process": "zigzag",
-   "reviews": "spotlight",
+   "highlights": "ribbon",
+   "projects": "mosaic",
+   "stats": "ticker",
+   "process": "accordion",
+   "reviews": "carousel",
    "logos": "cards",
-   "cta": "accent",
-   "pageHero": "mosaic",
+   "cta": "card",
+   "pageHero": "centered",
    "footer": "panel"
   },
   "params": {
    "hero": {
     "flip": "no",
-    "orn": "none",
-    "plane": "flat"
+    "orn": "line",
+    "plane": "layered"
    },
    "about": {
     "flip": "no",
+    "ratio": "auto",
     "orn": "none",
-    "plane": "flat"
+    "plane": "layered"
    },
    "services": {
-    "orn": "none",
+    "orn": "line",
     "align": "start",
-    "plane": "flat"
+    "plane": "layered"
    },
    "highlights": {
     "orn": "none",
-    "align": "start",
+    "align": "center",
     "plane": "flat"
    },
    "projects": {
-    "ratio": "auto",
     "orn": "none",
+    "align": "start",
     "plane": "flat"
    },
    "stats": {
-    "align": "start"
+    "flip": "no",
+    "orn": "none"
    },
    "process": {
     "flip": "no",
     "orn": "none",
-    "plane": "flat"
+    "align": "start"
    },
    "reviews": {
     "orn": "none",
-    "align": "start"
+    "plane": "flat"
    },
    "logos": {
     "orn": "none",
@@ -406,13 +405,15 @@
     "plane": "flat"
    },
    "cta": {
-    "orn": "none",
-    "align": "center"
-   },
-   "pageHero": {
     "flip": "no",
     "orn": "none",
+    "align": "center",
     "plane": "flat"
+   },
+   "pageHero": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
    },
    "footer": {
     "orn": "none",
@@ -420,7 +421,7 @@
     "plane": "layered"
    },
    "motion": {
-    "reveal": "slide",
+    "reveal": "scale",
     "pace": "even"
    }
   },
@@ -429,57 +430,68 @@
     "variant": "arch",
     "params": {
      "flip": "no",
-     "orn": "none",
-     "plane": "flat"
+     "orn": "line",
+     "plane": "layered"
     }
    },
    "about": {
-    "variant": "stack",
+    "variant": "layers",
     "params": {
      "flip": "no",
+     "ratio": "auto",
      "orn": "none",
-     "plane": "flat"
+     "plane": "layered"
     }
    },
    "services": {
     "variant": "cards",
     "params": {
-     "orn": "none",
+     "orn": "line",
      "align": "start",
-     "plane": "flat"
+     "plane": "layered"
     }
    },
    "highlights": {
-    "variant": "tiles",
+    "variant": "ribbon",
+    "params": {
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    }
+   },
+   "projects": {
+    "variant": "mosaic",
     "params": {
      "orn": "none",
      "align": "start",
      "plane": "flat"
     }
    },
-   "projects": null,
    "stats": {
-    "variant": "band",
+    "variant": "ticker",
     "params": {
-     "align": "start"
+     "flip": "no",
+     "orn": "none"
     }
    },
    "process": null,
    "reviews": null,
    "logos": null,
    "cta": {
-    "variant": "accent",
-    "params": {
-     "orn": "none",
-     "align": "center"
-    }
-   },
-   "pageHero": {
-    "variant": "mosaic",
+    "variant": "card",
     "params": {
      "flip": "no",
      "orn": "none",
+     "align": "center",
      "plane": "flat"
+    }
+   },
+   "pageHero": {
+    "variant": "centered",
+    "params": {
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "layered"
     }
    },
    "footer": {
@@ -493,57 +505,57 @@
    "motion": {
     "variant": "drift",
     "params": {
-     "reveal": "slide",
+     "reveal": "scale",
      "pace": "even"
     }
    }
   },
-  "note": "A dark, premium palette with teal ground and deep‑teal accent highlights Vemanachary’s lasting, high‑end interiors while the modern glass cards, pill buttons and italic headings convey sophistication and trust. (chosen by openai/gpt-oss-120b; brand colours #08f0f0, #836b55, #dfd4c9)"
+  "note": " (chosen by openai/gpt-oss-120b; brand colours #08f0f0, #836b55, #dfd4c9)"
  },
  "contrast": [
   {
    "pair": "ink on bg",
-   "ratio": 15.78
+   "ratio": 15.92
   },
   {
    "pair": "muted on bg",
-   "ratio": 7.91
+   "ratio": 7.88
   },
   {
    "pair": "muted on surface",
-   "ratio": 7.09
+   "ratio": 7.19
   },
   {
    "pair": "accentText on bg",
-   "ratio": 6.18
+   "ratio": 5.82
   },
   {
    "pair": "accentText on surface",
-   "ratio": 5.54
+   "ratio": 5.31
   },
   {
    "pair": "accentInk on accent",
-   "ratio": 7.48
+   "ratio": 5
   },
   {
    "pair": "paperInk on paper",
-   "ratio": 15.54
+   "ratio": 15.77
   },
   {
    "pair": "paperMuted on paper",
-   "ratio": 5.32
+   "ratio": 5.34
   },
   {
    "pair": "paperAccent on paper",
-   "ratio": 6.94
+   "ratio": 5.33
   },
   {
    "pair": "paperMuted on paperSurface",
-   "ratio": 4.64
+   "ratio": 4.66
   },
   {
    "pair": "paperAccent on paperSurface",
-   "ratio": 6.06
+   "ratio": 4.65
   }
  ]
 }

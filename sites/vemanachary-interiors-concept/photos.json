@@ -1,23 +1,24 @@
 {
- "source": "meta/muse-ember-1.1:free",
- "hero": "m004",
+ "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
+ "hero": "m002",
  "intro": "m001",
  "featured": [
-  "m002",
   "m003",
   "m005",
   "m007",
   "m008",
+  "m009",
   "m010",
   "m011"
  ],
  "logos": [
-  "m014"
+  "m014",
+  "m015"
  ],
  "people": [],
  "decorative": [
   "m012",
-  "m015"
+  "m013"
  ],
- "notes": "Most interiors are sharp, bright and wide at 1920px, with a few smaller 1024px project shots and two low-resolution logo graphics."
+ "notes": "Photos are generally sharp and of good quality, but some have text overlays or are logos."
 }

@@ -5,13 +5,13 @@
   "raised": "#31231c",
   "ink": "#f2ece9",
   "muted": "#afa6a1",
-  "accent": "#116dff",
+  "accent": "#d53b3b",
   "accentInk": "#ffffff",
-  "accentText": "#448cff",
-  "paper": "#f0f3f8",
+  "accentText": "#df6a6a",
+  "paper": "#f8f0f0",
   "paperInk": "#211812",
   "paperMuted": "#6a625e",
-  "paperAccent": "#0059e7"
+  "paperAccent": "#bb2727"
  },
  "fonts": {
   "display": "Arimo",
@@ -19,98 +19,96 @@
   "css": "https://fonts.googleapis.com/css2?family=Arimo:wght@400;600&display=swap",
   "weight": 600
  },
- "motion": "editorial",
- "radius": "sharp",
- "home": "showcase",
+ "motion": "lively",
+ "radius": "soft",
+ "home": "practice",
  "pageImages": {
-  "about": "m001",
-  "products": "m001",
-  "services": "m001",
-  "process": "m001",
-  "careers": "m001",
-  "gallery": "m001",
-  "clients": "m001",
-  "team": "m001",
-  "news": "m001",
-  "blog": "m001",
-  "contact": "m001"
+  "about": "m005",
+  "products": "m052",
+  "services": "m052",
+  "process": "m052",
+  "careers": "m052",
+  "gallery": "m052",
+  "clients": "m052",
+  "team": "m078",
+  "news": "m052",
+  "blog": "m005",
+  "contact": "m052"
  },
  "fontPair": "own-arimo",
  "ground": "espresso",
- "brandAccent": "#116dff",
+ "brandAccent": "#d84848",
  "mode": "light",
  "rhythm": "ground-first",
- "shape": "rect",
- "cards": "solid",
- "buttons": "square",
- "heads": "italic",
- "eyebrow": "none",
+ "shape": "arch",
+ "cards": "glass",
+ "buttons": "pill",
+ "heads": "caps",
+ "eyebrow": "line",
  "texture": "grain",
  "recipe": {
-  "hero": "panorama",
+  "hero": "arch",
   "about": "badge",
   "services": "cards",
   "highlights": "statement",
-  "projects": "rail",
-  "stats": "band",
-  "process": "steps",
-  "reviews": "split",
-  "logos": "band",
-  "cta": "minimal",
-  "pageHero": "mosaic",
-  "footer": "columns"
+  "projects": "mosaic",
+  "stats": "inline",
+  "process": "accordion",
+  "reviews": "spotlight",
+  "logos": "grid",
+  "cta": "accent",
+  "pageHero": "centered",
+  "footer": "wordmark"
  },
  "params": {
   "hero": {
    "flip": "no",
-   "ratio": "wide",
-   "orn": "line",
-   "align": "start"
+   "orn": "none",
+   "plane": "flat"
   },
   "about": {
    "flip": "no",
-   "ratio": "wide",
-   "orn": "ring"
+   "ratio": "tall",
+   "orn": "none"
   },
   "services": {
    "orn": "none",
-   "align": "start",
-   "plane": "layered"
+   "align": "center",
+   "plane": "flat"
   },
   "highlights": {
    "orn": "none",
    "align": "start"
   },
   "projects": {
-   "ratio": "auto",
    "orn": "none",
+   "align": "start",
    "plane": "flat"
   },
   "stats": {
+   "orn": "ring",
    "align": "start"
   },
   "process": {
    "flip": "no",
-   "orn": "line",
-   "plane": "flat"
+   "orn": "none",
+   "align": "start"
   },
   "reviews": {
-   "flip": "no",
-   "ratio": "wide",
    "orn": "none",
-   "plane": "flat"
+   "align": "center"
   },
   "logos": {
-   "flip": "no",
    "orn": "none",
-   "align": "start"
+   "align": "start",
+   "plane": "flat"
   },
   "cta": {
-   "orn": "grid",
-   "align": "start"
+   "orn": "none",
+   "align": "center"
   },
   "pageHero": {
-   "flip": "no",
+   "ratio": "tall",
    "orn": "none",
    "plane": "flat"
   },
@@ -119,91 +117,96 @@
    "align": "center"
   },
   "motion": {
-   "reveal": "slide",
-   "pace": "even"
+   "reveal": "rise",
+   "pace": "brisk"
   }
  },
  "layout": {
   "hero": {
-   "variant": "panorama",
+   "variant": "arch",
    "params": {
     "flip": "no",
-    "ratio": "wide",
-    "orn": "line",
-    "align": "start"
+    "orn": "none",
+    "plane": "flat"
    }
   },
   "about": {
    "variant": "badge",
    "params": {
     "flip": "no",
-    "ratio": "wide",
-    "orn": "ring"
+    "ratio": "tall",
+    "orn": "none"
    }
   },
   "services": {
    "variant": "cards",
    "params": {
     "orn": "none",
-    "align": "start",
-    "plane": "layered"
+    "align": "center",
+    "plane": "flat"
    }
   },
   "highlights": null,
   "projects": {
-   "variant": "rail",
+   "variant": "mosaic",
    "params": {
-    "ratio": "auto",
     "orn": "none",
+    "align": "start",
     "plane": "flat"
    }
   },
   "stats": {
-   "variant": "band",
+   "variant": "inline",
    "params": {
+    "orn": "ring",
     "align": "start"
    }
   },
   "process": null,
   "reviews": {
-   "variant": "split",
+   "variant": "spotlight",
    "params": {
-    "flip": "no",
-    "ratio": "wide",
     "orn": "none",
+    "align": "center"
+   }
+  },
+  "logos": {
+   "variant": "grid",
+   "params": {
+    "orn": "none",
+    "align": "start",
     "plane": "flat"
    }
   },
-  "logos": null,
   "cta": {
-   "variant": "minimal",
+   "variant": "accent",
    "params": {
-    "orn": "grid",
-    "align": "start"
+    "orn": "none",
+    "align": "center"
    }
   },
   "pageHero": {
-   "variant": "mosaic",
+   "variant": "centered",
    "params": {
-    "flip": "no",
+    "ratio": "tall",
     "orn": "none",
     "plane": "flat"
    }
   },
   "footer": {
-   "variant": "columns",
+   "variant": "wordmark",
    "params": {
     "orn": "none",
     "align": "center"
    }
   },
   "motion": {
-   "variant": "editorial",
+   "variant": "lively",
    "params": {
-    "reveal": "slide",
-    "pace": "even"
+    "reveal": "rise",
+    "pace": "brisk"
    }
   }
  },
- "note": "The design uses a light, airy ground with sharp architectural rectangles and a deep blue accent to reflect the firm's established, professional, and dialogue-driven approach to interior design. (chosen by qwen/qwen3.8-27b; brand colours #0000ee, #116dff)"
+ "note": "A premium, arch‑shaped layout in rich red accent and espresso ground highlights Lucky Interiors’ upscale, custom home designs. (chosen by openai/gpt-oss-120b; brand colours #08f008, #f0c0c0, #d84848)"
 }

@@ -1,5 +1,72 @@
 {
- "decorative": [],
+ "decorative": [
+  "m002",
+  "m003",
+  "m004",
+  "m006",
+  "m007",
+  "m008",
+  "m009",
+  "m010",
+  "m011",
+  "m012",
+  "m013",
+  "m014",
+  "m015",
+  "m018",
+  "m019",
+  "m020",
+  "m021",
+  "m022",
+  "m023",
+  "m025",
+  "m026",
+  "m027",
+  "m028",
+  "m029",
+  "m031",
+  "m032",
+  "m033",
+  "m034",
+  "m035",
+  "m036",
+  "m037",
+  "m038",
+  "m039",
+  "m040",
+  "m042",
+  "m043",
+  "m044",
+  "m045",
+  "m046",
+  "m047",
+  "m049",
+  "m050",
+  "m051",
+  "m053",
+  "m054",
+  "m055",
+  "m056",
+  "m057",
+  "m058",
+  "m059",
+  "m060",
+  "m061",
+  "m062",
+  "m063",
+  "m064",
+  "m065",
+  "m066",
+  "m067",
+  "m068",
+  "m069",
+  "m070",
+  "m071",
+  "m072",
+  "m073",
+  "m079",
+  "m080"
+ ],
  "business": {
   "phones": [
    "9989010288",
@@ -14,34 +81,30 @@
   ]
  },
  "description": [
-  "/",
-  20
+  "/portfolio",
+  2
  ],
  "hero": {
   "heading": [
-   "/",
-   1
-  ],
-  "sub": [
    "/",
    2
   ],
   "image": "m001",
   "ctas": [
-   "Call Now",
-   "Contact Us"
+   "Contact Us",
+   "Our Projects"
   ]
  },
  "stats": {
   "items": [
    [
     "2013",
-    "Founded"
+    "Established"
    ]
   ]
  },
  "intro": {
-  "eyebrow": "About",
+  "eyebrow": "Our Story",
   "heading": [
    "/",
    16
@@ -52,8 +115,7 @@
     20
    ]
   ],
-  "image": "m007",
-  "link": "Read more"
+  "image": "m052"
  },
  "services": {
   "heading": [
@@ -69,8 +131,7 @@
     "text": [
      "/",
      27
-    ],
-    "image": "m011"
+    ]
    },
    {
     "title": [
@@ -80,8 +141,7 @@
     "text": [
      "/",
      30
-    ],
-    "image": "m012"
+    ]
    },
    {
     "title": [
@@ -91,35 +151,63 @@
     "text": [
      "/",
      33
+    ]
+   },
+   {
+    "title": [
+     "/",
+     7
     ],
-    "image": "m013"
+    "text": [
+     "/",
+     8
+    ],
+    "image": "m002"
+   },
+   {
+    "title": [
+     "/",
+     10
+    ],
+    "text": [
+     "/",
+     11
+    ],
+    "image": "m003"
+   },
+   {
+    "title": [
+     "/",
+     13
+    ],
+    "text": [
+     "/",
+     14
+    ],
+    "image": "m004"
    }
   ]
  },
  "featured": {
   "heading": [
    "/",
-   3
+   4
   ],
   "images": [
+   "m005",
+   "m016",
    "m017",
-   "m018",
-   "m019",
-   "m020",
-   "m021",
-   "m022",
-   "m023",
-   "m024"
+   "m024",
+   "m030",
+   "m041",
+   "m048",
+   "m078"
   ]
  },
  "testimonials": {
   "heading": [
    "/",
    43
-  ],
-  "intro": [
-   "/",
-   44
   ],
   "items": [
    [
@@ -135,8 +223,68 @@
    ]
   ]
  },
+ "clients": {
+  "heading": [
+   "/brands",
+   0
+  ],
+  "logos": [
+   "m074",
+   "m075",
+   "m076",
+   "m081",
+   "m082",
+   "m083"
+  ]
+ },
+ "aboutPage": {
+  "heading": [
+   "/",
+   16
+  ],
+  "intro": [
+   [
+    "/",
+    20
+   ]
+  ],
+  "sections": [
+   {
+    "heading": [
+     "/",
+     17
+    ],
+    "paragraphs": [
+     [
+      "/",
+      18
+     ],
+     [
+      "/",
+      19
+     ]
+    ]
+   }
+  ],
+  "images": [
+   "m005",
+   "m006"
+  ]
+ },
  "gallery": {
   "groups": [
+   {
+    "title": [
+     "/",
+     13
+    ],
+    "images": [
+     [
+      "/livingroominteriors",
+      0
+     ]
+    ]
+   },
    {
     "title": [
      "/",
@@ -157,18 +305,6 @@
     "images": [
      [
       "/bedroominteriors",
-      0
-     ]
-    ]
-   },
-   {
-    "title": [
-     "/",
-     13
-    ],
-    "images": [
-     [
-      "/livingroominteriors",
       0
      ]
     ]
@@ -199,6 +335,22 @@
    }
   ]
  },
+ "blog": {
+  "posts": [
+   [
+    "m078",
+    [
+     "/post/amazing-ways-to-design-your-tv-unit-for-living-room",
+     1,
+     0
+    ],
+    [
+     "/post/amazing-ways-to-design-your-tv-unit-for-living-room",
+     0
+    ]
+   ]
+  ]
+ },
  "contact": {
   "heading": [
    "/",
@@ -206,19 +358,14 @@
   ],
   "intro": [
    "/",
-   36
+   38
   ]
  },
  "labels": {
-  "about": "About",
+  "about": "Our Story",
   "services": "Services",
-  "contact": "Contact",
   "gallery": "Portfolio",
-  "team": "Team",
-  "news": "News",
-  "process": "Process",
-  "clients": "Clients",
-  "galleryMore": "View more"
+  "contact": "Contact Us"
  },
  "footer": {
   "about": [
@@ -237,6 +384,18 @@
    [
     "/",
     31
+   ],
+   [
+    "/",
+    7
+   ],
+   [
+    "/",
+    10
+   ],
+   [
+    "/",
+    13
    ]
   ]
  }

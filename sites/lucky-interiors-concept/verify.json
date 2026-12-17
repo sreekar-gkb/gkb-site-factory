@@ -1,18 +1,18 @@
 {
- "passed": true,
- "at": "2026-12-09T05:33:50.997Z",
+ "passed": false,
+ "at": "2026-12-17T01:08:11.224Z",
  "lighthouse": {
-  "perf": 89,
+  "perf": 95,
   "a11y": 100,
-  "bp": 100,
-  "lcp_s": 3.5,
+  "bp": 96,
+  "lcp_s": 2.6,
   "cls": 0,
-  "tbt_ms": 0,
-  "weight_kb": 459,
+  "tbt_ms": 2,
+  "weight_kb": 403,
   "runs": [
-   88,
-   89,
-   94
+   95,
+   95,
+   97
   ]
  },
  "results": [
@@ -27,7 +27,7 @@
    "details": ""
   },
   {
-   "check": "all 65 photos appear and load",
+   "check": "all 20 photos appear and load",
    "pass": true,
    "details": "missing 0 ; broken 0 "
   },
@@ -48,8 +48,8 @@
   },
   {
    "check": "no sideways scrolling at 360-1920 px",
-   "pass": true,
-   "details": ""
+   "pass": false,
+   "details": "360px /: ; 390px /: ; 390px /bedroominteriors: ; 390px /blog: ; 390px /brands: "
   },
   {
    "check": "3D moment loads and responds",
@@ -84,12 +84,12 @@
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 0.80 s, 378 KB loaded before scrolling (175 KB JS)"
+   "details": "LCP 0.54 s, 361 KB loaded before scrolling (159 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
    "pass": true,
-   "details": "2152 chars"
+   "details": "2212 chars"
   },
   {
    "check": "every photo, frame and section has its content (phone and desktop, every page)",
@@ -112,7 +112,7 @@
    "details": ""
   },
   {
-   "check": "components work (dropdowns, lightbox, rails, cards and links, filters, forms)",
+   "check": "components work (dropdowns, lightbox, carousels, cards and links, filters, forms)",
    "pass": true,
    "details": ""
   },
@@ -129,7 +129,7 @@
   {
    "check": "every page on a phone: no layout shift, right-sized photos, light first load",
    "pass": true,
-   "details": "heaviest: /gallery 745 KB"
+   "details": "heaviest: / 410 KB"
   },
   {
    "check": "no console or network errors",
@@ -139,12 +139,12 @@
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "337 frames, 95th percentile 16.8 ms, 0 over 50 ms"
+   "details": "395 frames, 95th percentile 16.7 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":89,\"a11y\":100,\"bp\":100,\"lcp_s\":3.5,\"cls\":0,\"tbt_ms\":0,\"weight_kb\":459,\"runs\":[88,89,94]}"
+   "details": "{\"perf\":95,\"a11y\":100,\"bp\":96,\"lcp_s\":2.6,\"cls\":0,\"tbt_ms\":2,\"weight_kb\":403,\"runs\":[95,95,97]}"
   }
  ]
 }

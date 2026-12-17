@@ -1,46 +1,46 @@
 {
- "started": "2026-12-09T04:31:19.848Z",
+ "started": "2026-12-17T00:31:42.912Z",
  "steps": [
   {
    "name": "Pick the next business",
    "ok": true,
    "seconds": 0,
-   "reused": true
+   "exit": 0
   },
   {
    "name": "Harvest their website (slow, polite)",
    "ok": true,
-   "seconds": 0,
-   "reused": true
+   "seconds": 123,
+   "exit": 0
   },
   {
    "name": "Screenshot their current site",
    "ok": true,
-   "seconds": 0,
-   "reused": true
+   "seconds": 152,
+   "exit": 0
   },
   {
-   "name": "Content from the earlier map",
+   "name": "AI content map",
    "ok": true,
-   "seconds": 0,
+   "seconds": 268,
    "exit": 0
   },
   {
    "name": "AI design spec",
    "ok": true,
-   "seconds": 5,
+   "seconds": 7,
    "exit": 0
   },
   {
    "name": "Build the site",
    "ok": true,
-   "seconds": 11,
+   "seconds": 20,
    "exit": 0
   },
   {
    "name": "Verify (16 checks)",
    "ok": false,
-   "seconds": 95,
+   "seconds": 134,
    "exit": 1
   },
   {
@@ -52,60 +52,49 @@
   {
    "name": "Build the site (fix 1 (16 checks))",
    "ok": true,
-   "seconds": 11,
+   "seconds": 18,
    "exit": 0
   },
   {
    "name": "Verify after fix 1 (16 checks)",
    "ok": false,
-   "seconds": 93,
+   "seconds": 132,
    "exit": 1
   },
   {
    "name": "Automatic fix 2 (16 checks)",
-   "ok": true,
+   "ok": false,
    "seconds": 0,
-   "exit": 0
-  },
-  {
-   "name": "Build the site (fix 2 (16 checks))",
-   "ok": true,
-   "seconds": 11,
-   "exit": 0
-  },
-  {
-   "name": "Verify after fix 2 (16 checks)",
-   "ok": true,
-   "seconds": 94,
-   "exit": 0
-  },
-  {
-   "name": "Looks different from earlier sites",
-   "ok": true,
-   "seconds": 0,
-   "exit": 0
+   "exit": 3
   },
   {
    "name": "Side-by-side comparison",
    "ok": true,
-   "seconds": 11,
-   "exit": 0
-  },
-  {
-   "name": "AI design review",
-   "ok": true,
-   "seconds": 145,
+   "seconds": 16,
    "exit": 0
   }
  ],
- "resumedFrom": "spec",
  "attempts": [
+  {
+   "name": "Lucky interiors",
+   "website": "https://www.luckyinteriorshyd.com/",
+   "outcome": "failed",
+   "why": "verification failed",
+   "failedChecks": [
+    "no sideways scrolling at 360-1920 px"
+   ],
+   "minutes": 37
+  },
   {
    "name": "Vemanachary Interiors",
    "website": "https://vemanacharyinteriors.in/",
    "outcome": "failed",
-   "why": "design review says hold: Worse than their site: home-desktop (second model: home-desktop). Both reviewers flagged: home-desktop.",
-   "minutes": 8
+   "why": "verification failed",
+   "failedChecks": [
+    "accessibility: no serious/critical axe issues",
+    "components work (lightbox, cards and links)"
+   ],
+   "minutes": 52
   }
  ],
  "target": {
@@ -123,6 +112,20 @@
   }
  },
  "outcome": "failed",
- "why": "design review says hold: Worse than their site: home-desktop (second model: home-desktop). Both reviewers flagged: home-desktop.",
- "finished": "2026-12-09T04:39:15.055Z"
+ "why": "verification failed",
+ "finished": "2026-12-17T01:23:23.292Z",
+ "degraded": [
+  {
+   "name": "Verify (16 checks)",
+   "exit": 1
+  },
+  {
+   "name": "Verify after fix 1 (16 checks)",
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 2 (16 checks)",
+   "exit": 3
+  }
+ ]
 }

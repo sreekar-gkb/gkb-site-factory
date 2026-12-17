@@ -1,14 +1,19 @@
 {
  "decorative": [
   "m012",
-  "m015"
+  "m013",
+  "m014"
  ],
  "business": {
   "phones": [
-   "9177903035"
+   "+919177903035"
   ],
   "emails": [
    "info@vemanacharyinteriors.in"
+  ],
+  "address": [
+   "/locations-kml",
+   4
   ]
  },
  "description": [
@@ -24,32 +29,26 @@
    "/",
    2
   ],
-  "image": "m004",
+  "image": "m002",
   "ctas": [
    "Call Now",
-   "REQUEST YOUR SERVICE"
+   "Request Service"
   ]
  },
  "stats": {
   "items": [
    [
     "10+",
-    [
-     "/",
-     13
-    ]
+    "Years of hands-on experience"
    ],
    [
     "2010",
-    [
-     "/",
-     14
-    ]
+    "Serving Hyderabad since"
    ]
   ]
  },
  "intro": {
-  "eyebrow": "About",
+  "eyebrow": "About Us",
   "heading": [
    "/",
    13
@@ -60,8 +59,56 @@
     14
    ]
   ],
-  "image": "m001",
-  "link": "Read more"
+  "image": "m001"
+ },
+ "highlights": {
+  "heading": [
+   "/",
+   12,
+   0
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     4
+    ],
+    "text": [
+     "/",
+     5
+    ]
+   },
+   {
+    "title": [
+     "/",
+     6
+    ],
+    "text": [
+     "/",
+     7
+    ]
+   },
+   {
+    "title": [
+     "/",
+     8
+    ],
+    "text": [
+     "/",
+     9
+    ]
+   },
+   {
+    "title": [
+     "/",
+     10
+    ],
+    "text": [
+     "/",
+     11
+    ]
+   }
+  ]
  },
  "services": {
   "heading": [
@@ -137,70 +184,92 @@
    }
   ]
  },
- "highlights": {
+ "featured": {
   "heading": [
    "/",
-   12,
-   0
+   56
   ],
-  "items": [
-   {
-    "title": [
-     "/",
-     15,
-     0
-    ],
-    "text": [
-     "/",
-     15,
-     0
-    ]
-   },
-   {
-    "title": [
-     "/",
-     15,
-     1
-    ],
-    "text": [
-     "/",
-     15,
-     1
-    ]
-   },
-   {
-    "title": [
-     "/",
-     15,
-     2
-    ],
-    "text": [
-     "/",
-     15,
-     2
-    ]
-   }
+  "images": [
+   "m003",
+   "m005",
+   "m007",
+   "m008",
+   "m009",
+   "m010",
+   "m011"
   ]
  },
- "testimonials": {
+ "aboutPage": {
   "heading": [
    "/",
-   60
+   13
   ],
   "intro": [
-   "/",
-   61
+   [
+    "/",
+    14
+   ],
+   [
+    "/",
+    15,
+    0
+   ],
+   [
+    "/",
+    15,
+    1
+   ],
+   [
+    "/",
+    15,
+    2
+   ]
   ],
-  "items": []
- },
- "contact": {
-  "heading": [
-   "/",
-   41
+  "sections": [
+   {
+    "heading": [
+     "/",
+     41
+    ],
+    "paragraphs": [
+     [
+      "/",
+      42
+     ],
+     [
+      "/",
+      48
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/",
+     45
+    ],
+    "paragraphs": [
+     [
+      "/",
+      46
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/",
+     56
+    ],
+    "paragraphs": [
+     [
+      "/",
+      57
+     ]
+    ]
+   }
   ],
-  "intro": [
-   "/",
-   42
+  "images": [
+   "m004",
+   "m005"
   ]
  },
  "labels": {
@@ -211,7 +280,7 @@
  "footer": {
   "about": [
    "/",
-   14
+   42
   ],
   "services": [
    [
