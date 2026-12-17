@@ -2,15 +2,13 @@
  "business": {
   "name": "Elaan Interiors",
   "tagline": "",
-  "description": "ELAAN is your go-to for luxury interior design in Hyderabad. With a 25-year legacy spanning from the UK to India and Malaysia, we’re renowned for our precision, innovation, and uncompromising elegance. Our top-tier interior design services redefine the ordinary, reflecting the latest trends.",
+  "description": "ELAAN is a 25-year-old UK based interdisciplinary practice, with offices in India and Malaysia, involved in rigorous design.",
   "website": "https://elaan-interior.com/",
   "phones": [
    "+91 77802 80463"
   ],
   "emails": [
-   "marketing@elaan-interior.com",
-   "dor@mikado.com",
-   "info@elan-interior.com"
+   "marketing@elaan-interior.com"
   ],
   "whatsapp": "917702726677",
   "address": "Suite no 102, First floor, SBR Arcade, Jubilee Hills road no36, Hyderabad, Telangana 500033",
@@ -23,7 +21,7 @@
    "youtube": "https://youtube.com/@elaan-interiors"
   },
   "map": "",
-  "city": "Hyderabad",
+  "city": "",
   "geo": {
    "lat": 17.442543,
    "lng": 78.387154
@@ -32,25 +30,23 @@
  "logo": "/media/logo.webp",
  "hero": {
   "heading": "LUXURY INTERIOR DESIGNERS IN HYDERABAD",
-  "sub": "ELAAN is your go-to for luxury interior design in Hyderabad. With a 25-year legacy spanning from the UK to India and Malaysia, we’re renowned for our precision, innovation, and uncompromising elegance. Our top-tier interior design services redefine the ordinary, reflecting the latest trends.",
-  "image": "m001",
+  "sub": "",
+  "image": "m008",
   "ctas": [
    "Call Now",
-   "Request a Call Back"
+   "Get a Free Consultation"
   ]
  },
  "intro": {
-  "eyebrow": "About",
-  "heading": "About Us",
+  "eyebrow": "About Us",
+  "heading": "Design Personified",
   "paragraphs": [
-   "ELAAN is a 25-year-old UK based interdisciplinary practice, with offices in India and Malaysia, involved in rigorous design, research, planning and execution, that yields innovative, iconic buildings and urban environments. We are all about personalizing design.",
-   "We believe designs are an extension of one’s image and personality, hence you are at the core of our designs. We believe that you are most comfortable with yourself and hence our designs mirror you as a personality. This belief helps us design for you while keeping you and your family at the core. This belief has helped us accumulate many asatisfied client.",
-   "We are one of the most design oriented interior design and home renovation platforms that connects interior designers, homeowners, and vendors. The firm’s work ranges in scale from 600+ residential projects, 100+ commercial projects, and more than 50 hospitality projects over the 25 years of its presence. Elaan has carried out projects internationally.",
-   "We at Elaan strive to design unique spaces that communicate a story, enliven the neighborhood, bring communities together.",
-   "We are the only design firm with a dedicated Decor division. Our clear focus and differentiation of Design and Décor give our projects an edge, that sets us apart. We provide homeowners with the most personalized and efficient home interior designs. Our interior designs provide end-to-end services across the various kinds of home interior needs.",
+   "ELAAN is your go-to for luxury interior design in Hyderabad. With a 25-year legacy spanning from the UK to India and Malaysia, we’re renowned for our precision, innovation, and uncompromising elegance. Our top-tier interior design services redefine the ordinary, reflecting the latest trends.",
+   "Explore the vibrant world of bongs in our online store, where you can discover the perfect pieces to enhance your smoking experience. Dive into “Die Welt des Pfeifentabaks: Vielfalt und Genuss” and elevate your enjoyment with our carefully curated selection. Don’t miss out on the chance to pfeifentabak kaufen and enjoy the rich flavors that await you!",
+   "From iconic structures to urban landscapes, we excel in creating spaces that capture the essence of design, setting the benchmark for luxury interior designers in Hyderabad. Our timeless design principles and enduring style ensure your spaces stand the test of time.",
    "ELAAN celebrates both fleeting trends and lasting design, making your space a testament to sophistication. Let us turn your aspirations into a timeless design legacy. Contact us today for the ultimate in luxury interior design services."
   ],
-  "image": "m083",
+  "image": "m008",
   "link": "Read more"
  },
  "services": {
@@ -58,23 +54,15 @@
   "items": [
    {
     "title": "Commercial Interior Design",
-    "text": "",
-    "image": "m082"
+    "text": "Interior designing as a field is not just limited to designing your cozy home or living space; instead, it has spread its wings to other areas as well. Commercial luxury interior designs, being one of them, is an imperative component of the interior designing field."
    },
    {
     "title": "Residential Interior Design",
-    "text": "",
-    "image": "m062"
+    "text": "The art of creating functional and aesthetic living spaces is referred to as residential interior designs. The architects design the structure and the designers are generally in charge of the interior design. Residential interior design refers to the designing of people’s homes as opposed to the designing of commercial property. The primary objective of these interior designers is to create interiors that will be functional and also reflect the personal taste of the client. A home is a personal space and an excellent residential design personalizes the designs of the homes."
    },
    {
     "title": "Hospitality Interior Design",
-    "text": "",
-    "image": "m034"
-   },
-   {
-    "title": "Luxury Interior Designers in Hyderabad",
-    "text": "From iconic structures to urban landscapes, we excel in creating spaces that capture the essence of design, setting the benchmark for luxury interior designers in Hyderabad. Our timeless design principles and enduring style ensure your spaces stand the test of time.",
-    "image": "m007"
+    "text": "Barkery Golconda Hotel Hampshire Plaza Hotel Hitex Exehibitions Conference Halls Norfest Paradise Biggest Restaurant IN South India 415 cover"
    }
   ]
  },
@@ -100,26 +88,31 @@
   ]
  },
  "featured": {
-  "heading": "Residential Interior Designers in Hyderabad",
+  "heading": "Design Philosophy",
   "images": [
-   "m035",
-   "m064",
-   "m065",
-   "m066",
-   "m067",
-   "m069",
-   "m096"
+   "m007",
+   "m009",
+   "m010",
+   "m011",
+   "m012",
+   "m013",
+   "m014",
+   "m015"
   ]
  },
  "stats": {
   "items": [
    {
     "value": "25",
-    "label": "Years of Designing Residential Projects"
+    "label": "Years of Legacy"
    },
    {
     "value": "600+",
-    "label": "Projects Designed and Executed World-wide"
+    "label": "Residential Projects"
+   },
+   {
+    "value": "100+",
+    "label": "Commercial Projects"
    }
   ]
  },
@@ -131,7 +124,7 @@
   ],
   "sections": [
    {
-    "heading": "Design Personified",
+    "heading": "About our company",
     "paragraphs": [
      "We are one of the most design oriented interior design and home renovation platforms that connects interior designers, homeowners, and vendors. The firm’s work ranges in scale from 600+ residential projects, 100+ commercial projects, and more than 50 hospitality projects over the 25 years of its presence. Elaan has carried out projects internationally.",
      "We at Elaan strive to design unique spaces that communicate a story, enliven the neighborhood, bring communities together.",
@@ -140,128 +133,142 @@
    }
   ],
   "images": [
-   "m083",
-   "m053",
-   "m054",
-   "m056",
-   "m057",
-   "m058",
-   "m059",
-   "m060"
+   "m055"
   ]
  },
- "servicePages": [
-  {
-   "slug": "residential-interior-designers-in-hyderabad",
-   "title": "Residential Interior Designers in Hyderabad",
-   "paragraphs": [
-    "Project – VILLA 83 Project – VILLA 98 Project – VILLA 99 Project BHK 126 Project BHK 127 Project BHK 128 4BHK 1 4BHK 2 4BHK 3 4-BHK-VILLA 4-BHK-independent-house kadapa-villa Apartment 2600 SFT Apartment Hyderabad Apartment Hyderabad 2 Architectural View Independent House Apartment, DSR Prime Individual Independent House Narsingi Villa Vila – Asoka La Mansion, Kompally Hyderabad"
-   ],
-   "list": [],
-   "images": [
-    "m062",
-    "m063",
-    "m064",
-    "m065",
-    "m066",
-    "m067",
-    "m068",
-    "m069",
-    "m070",
-    "m071",
-    "m072",
-    "m073",
-    "m074",
-    "m075",
-    "m076",
-    "m077",
-    "m078",
-    "m079",
-    "m080",
-    "m081"
-   ]
-  },
-  {
-   "slug": "commercial-interior-designers-in-hyderabad",
-   "title": "commercial interior designers in Hyderabad",
-   "paragraphs": [
-    "OFFICE OFFICE Bosch Office Digital Ready Training Institute Health Signz Tec Pvt Ltd Laminate Manufactory Factory Office"
-   ],
-   "list": [],
-   "images": [
-    "m082",
-    "m083",
-    "m084",
-    "m085",
-    "m086",
-    "m087",
-    "m055"
-   ]
-  },
-  {
-   "slug": "hospitality-interior-designers-in-hyderabad",
-   "title": "hospitality interior designers in Hyderabad",
-   "paragraphs": [
-    "Barkery Golconda Hotel Hampshire Plaza Hotel Hitex Exehibitions Conference Halls Norfest Paradise Biggest Restaurant IN South India 415 cover"
-   ],
-   "list": [],
-   "images": [
-    "m088",
-    "m089",
-    "m090",
-    "m091",
-    "m092",
-    "m093"
-   ]
-  }
- ],
- "gallery": {
-  "groups": [
+ "careers": {
+  "sections": [
    {
-    "title": "Residential",
-    "images": [
-     "m062",
-     "m063",
-     "m064",
-     "m065",
-     "m066",
-     "m067",
-     "m068",
-     "m069",
-     "m070",
-     "m071",
-     "m072",
-     "m073",
-     "m074",
-     "m075",
-     "m076",
-     "m077",
-     "m078",
-     "m079",
-     "m080",
-     "m081"
-    ]
+    "heading": "Jobs",
+    "paragraphs": [
+     "Filter by"
+    ],
+    "list": []
    },
    {
-    "title": "Commercial",
-    "images": [
-     "m082",
-     "m083",
-     "m084",
-     "m085",
-     "m086",
-     "m087"
-    ]
+    "heading": "Sr Interior Designer",
+    "paragraphs": [
+     "Sr Interior Designer",
+     "Full Time",
+     "10+ years",
+     "More Details"
+    ],
+    "list": []
    },
    {
-    "title": "Hospitality",
-    "images": [
-     "m088",
-     "m089",
-     "m090",
-     "m091",
-     "m092",
-     "m093"
+    "heading": "Assistant Interior Designer",
+    "paragraphs": [
+     "Assistant interior designer",
+     "3 years+"
+    ],
+    "list": []
+   },
+   {
+    "heading": "Business Development Manager",
+    "paragraphs": [
+     "Business Development Manager",
+     "1-2 years"
+    ],
+    "list": []
+   },
+   {
+    "heading": "Project Manager",
+    "paragraphs": [
+     "Project Manager",
+     "5-6 years"
+    ],
+    "list": []
+   },
+   {
+    "heading": "3D Visualizer",
+    "paragraphs": [],
+    "list": [
+     "3 BHK",
+     "3 BHK 2",
+     "3 BHK 3",
+     "4 BHK",
+     "4 BHK 2",
+     "4 BHK 3",
+     "4 BHK INDEPENDENT HOUSE",
+     "4 BHK-VILLA",
+     "4-BHK-independent-house",
+     "4-BHK-VILLA",
+     "4BHK 1",
+     "4BHK 2",
+     "4BHK 3",
+     "About Us",
+     "Apartment 2600 SFT",
+     "Apartment 2600 SFT",
+     "Apartment Hyderabad",
+     "Apartment Hyderabad",
+     "Apartment Hyderabad 2",
+     "Apartment Hyderabad 2",
+     "Apartment, DSR Prime",
+     "Apartment, DSR Prime",
+     "Appartment 4000sft",
+     "Architectural View Independent House",
+     "Architectural View Independent House",
+     "Bakers",
+     "BAKERY",
+     "Barkery",
+     "Blogs",
+     "Bosch Office",
+     "Bosch Office",
+     "Contact Us",
+     "Design Philosophy",
+     "Digital Ready Training Institute",
+     "Digital Ready Training Institute",
+     "Faq",
+     "Free Interior Design Consultation",
+     "Get Free Consultation",
+     "Golconda Hotel",
+     "Golconda Hotel",
+     "Hampshire Plaza Hotel",
+     "Hampshire Plaza Hotel",
+     "Health Signz Tec Pvt Ltd",
+     "Health Signz Tec Pvt Ltd",
+     "Hitex Exehibitions Conference Halls",
+     "Hitex Exehibitions Conference Halls",
+     "home",
+     "Home demo",
+     "Individual Independent House",
+     "Individual Independent House",
+     "Jobs",
+     "KADAPA VILLA",
+     "kadapa-villa",
+     "Laminate Manufactory Factory Office",
+     "Laminate Manufactory Factory Office",
+     "Narsingha Villa",
+     "Narsingi Villa",
+     "Norfest",
+     "Norfest",
+     "OFFICE",
+     "Office 2",
+     "Office 2",
+     "Office-1",
+     "OFFICE2",
+     "Paradise Biggest Restaurant IN South India 415 cover",
+     "Paradise Biggest Restaurant IN South India 415 cover",
+     "Portfolio",
+     "Premium Office",
+     "premium-luxury-commerical-residential-interior-designers-in-hyderabad",
+     "Project – VILLA 83",
+     "Project – VILLA 98",
+     "Project – VILLA 99",
+     "Project BHK 126",
+     "Project BHK 127",
+     "Project BHK 128",
+     "Resedentail1",
+     "test",
+     "test",
+     "test",
+     "Thank You",
+     "Vila – Asoka La Mansion, Kompally Hyderabad",
+     "Vila – Asoka La Mansion, Kompally Hyderabad",
+     "vila2",
+     "Villa 2",
+     "Villa 3",
+     "Villa1"
     ]
    }
   ]
@@ -271,160 +278,46 @@
   "posts": [
    {
     "image": "m027",
-    "title": "Designing Success: 5 Key Elements to Know About Commercial Interior Design",
+    "title": "DESIGNING SUCCESS: 5 KEY ELEMENTS TO KNOW ABOUT COMMERCIAL INTERIOR DESIGN",
     "text": "Introduction Are you ready to transform your commercial space into a thriving hub of productivity and aesthetics? In the competitive business landscape, …"
    },
    {
     "image": "m028",
-    "title": "Everything You Need to Know About Living Room Interior Designing Trends in 2024",
+    "title": "EVERYTHING YOU NEED TO KNOW ABOUT LIVING ROOM INTERIOR DESIGNING TRENDS IN 2024",
     "text": "Introduction: Embracing the Essence of Interior Design Interior designing is an art form that transcends mere aesthetics, delving deep into the realms …"
    },
    {
     "image": "m029",
-    "title": "How Interior Design Encourages Family Wellness",
+    "title": "HOW INTERIOR DESIGN ENCOURAGES FAMILY WELLNESS",
     "text": "Introduction Our homes are more than just buildings; they are the spaces where we live, love, and grow. Interior design plays a …"
    },
    {
     "image": "m030",
-    "title": "Reasons Why Interior Design Is Important for Your Home?",
+    "title": "REASONS WHY INTERIOR DESIGN IS IMPORTANT FOR YOUR HOME?",
     "text": "Introduction The importance of interior design in our homes often goes unnoticed, but it plays a crucial role in shaping our daily …"
-   },
-   {
-    "image": "m031",
-    "title": "ELAAN Interiors – Luxury Interior Designers in Hyderabad",
-    "text": "ELAAN, Luxury Interior Designers in Hyderabad stands solid with its 25 years of legacy and pride. Premised in the UK, we have …"
-   },
-   {
-    "image": "m032",
-    "title": "Premium Interior Designing Company in Hyderabad",
-    "text": "At ELAAN, a Premium Interior Designing Company in Hyderabad, we aim to maintain a balance between our client’s taste and the designer’s …"
-   },
-   {
-    "image": "m033",
-    "title": "How Interior Designers Can Customize Your Home’s Interior to Make a Big Impact",
-    "text": "The premium interior designers in Hyderabad have the knowledge, expertise, and creativity to take your home’s interior to the next level. By …"
-   },
-   {
-    "image": "m034",
-    "title": "Creating Interiors for Hyderabad Villas",
-    "text": "Hyderabad, the land of the Nizams, is known for its rich history and cultural heritage. The city is also emerging as a …"
-   },
-   {
-    "image": "m035",
-    "title": "Ideas for Minimalist Interior Design: The Traditional Method of Decorating a Small Space",
-    "text": "Minimalist interior design has become a popular trend in recent years, particularly for those living in smaller spaces or living areas. The …"
-   },
-   {
-    "image": "m036",
-    "title": "Top Modern & Luxury Villa Design Ideas That Will Transform Your Interiors",
-    "text": "Designing interiors isn’t an easy task to perform, especially when you’re doing this for a luxurious villa. As you know that villas …"
-   },
-   {
-    "image": "m037",
-    "title": "The ultimate guide to luxury interior lighting",
-    "text": "Lighting is one of the most critical aspects of the interiors. This is because it illuminates the room and, simultaneously, transforms the …"
-   },
-   {
-    "image": "m038",
-    "title": "Here are the six best wall paper trends",
-    "text": "The year 2022 has brought with it some exciting and refreshing new interior design trends. So this is always a good idea …"
-   },
-   {
-    "image": "m039",
-    "title": "Here are the details of the interior designing trends over the decades",
-    "text": "Have the interior designing trends changed in the last few decades? Yes it has but all these trends have also influenced each …"
-   },
-   {
-    "image": "m040",
-    "title": "Guide to use textures in interior designing",
-    "text": "If you want your space to look beautiful and visually appealing, and mesmerizing, the texture will surely come into the picture. This …"
-   },
-   {
-    "image": "m041",
-    "title": "Commercial Interior designers in Hyderabad",
-    "text": "Importance of the commercial interior designers Commercial interior designing is crucial for the success of any business. You need to conceptualize the …"
-   },
-   {
-    "image": "m042",
-    "title": "Residential interior Designers in Hyderabad",
-    "text": "The art of creating functional and aesthetic living spaces is referred to as residential interior designs. The architects design the structure and …"
-   },
-   {
-    "image": "m043",
-    "title": "Office interior Designers in Hyderabad",
-    "text": "The design of your office, the layout, and the space usage influences the productivity and the comfort level of the employees to …"
-   },
-   {
-    "image": "m044",
-    "title": "High-End Decorating for a Luxury Home",
-    "text": "If you want to buy a new house, that’s a good idea. But the weight of decorating it might become overwhelming for …"
-   },
-   {
-    "image": "m045",
-    "title": "How to Use Hollow Elements in Home Architecture ?",
-    "text": "The hollow house is based on a very simple idea. This is a rectilinear volume with a hole that is cut through …"
-   },
-   {
-    "image": "m046",
-    "title": "How to Make Your Living Space Better?",
-    "text": "Everyone wishes for good interiors as it is a valuable commodity. We are giving some ordinary room refreshers that will change and …"
-   },
-   {
-    "image": "m047",
-    "title": "Reasons why Interior Design is important for your Home",
-    "text": "These days more people are realizing the importance of professionals managing your personal or professional space. These interior designing companies can create …"
-   },
-   {
-    "image": "m048",
-    "title": "Summer Decor Trends to Make Your House Look Cool",
-    "text": "We can light up your mood in summer with the help of Elaan Interior home decoration. It contains colors, textures, and patterns …"
-   },
-   {
-    "image": "m049",
-    "title": "Extend Your Personality to Your Interiors",
-    "text": "Interior design is an extension of a one’s personality into his surroundings. It is the first glimpse a visitor has into who …"
-   },
-   {
-    "image": "m050",
-    "title": "How Luxurious Home Decor is Defining New-Age Homes In 2022?",
-    "text": "Congratulations on your new home! Now that you’ve finally bought your dream house, the most critical and challenging work begins- home decor. …"
-   },
-   {
-    "image": "m051",
-    "title": "Maintaining furniture to ensure long life!",
-    "text": "It is a common observation that the over-all look and feel of furniture deteriorates over time. Natural elements like dust, humidity, sunlight …"
    }
   ]
  },
  "contact": {
   "heading": "Reach Us",
-  "intro": ""
+  "intro": "Suite no 102, First floor, SBR Arcade, Jubilee Hills road no36, Hyderabad, Telangana 500033"
  },
  "labels": {
   "about": "About Us",
-  "services": "Our Services",
-  "gallery": "Portfolio",
+  "services": "Services",
+  "careers": "Jobs",
   "blog": "Blogs",
-  "contact": "Contact Us",
-  "careers": "Jobs"
+  "contact": "Contact Us"
  },
  "footer": {
-  "about": "ELAAN is your go-to for luxury interior design in Hyderabad. With a 25-year legacy spanning from the UK to India and Malaysia, we’re renowned for our precision, innovation, and uncompromising elegance. Our top-tier interior design services redefine the ordinary, reflecting the latest trends.",
+  "about": "ELAAN is a 25-year-old UK based interdisciplinary practice, with offices in India and Malaysia, involved in rigorous design.",
   "services": [
    "Commercial Interior Design",
    "Residential Interior Design",
-   "Hospitality Interior Design",
-   "Luxury Interior Designers in Hyderabad"
+   "Hospitality Interior Design"
   ]
  },
  "images": [
-  {
-   "id": "m001",
-   "src": "/media/m001.webp",
-   "w": 1920,
-   "h": 878,
-   "alt": "Interior by Elaan Interiors, photo 1"
-  },
   {
    "id": "m007",
    "src": "/media/m007.webp",
@@ -549,217 +442,168 @@
    "src": "/media/m029.webp",
    "w": 623,
    "h": 300,
-   "alt": "Interior by Elaan Interiors, photo 19"
+   "alt": "Interior by Elaan Interiors, photo 18"
   },
   {
    "id": "m030",
    "src": "/media/m030.webp",
    "w": 623,
    "h": 300,
-   "alt": "Interior by Elaan Interiors, photo 20"
+   "alt": "Interior by Elaan Interiors, photo 19"
   },
   {
    "id": "m031",
    "src": "/media/m031.webp",
    "w": 623,
    "h": 300,
-   "alt": "Interior by Elaan Interiors, photo 21"
+   "alt": "Blogs by Elaan Interiors, photo 1"
   },
   {
    "id": "m032",
    "src": "/media/m032.webp",
    "w": 623,
    "h": 300,
-   "alt": "Interior by Elaan Interiors, photo 22"
+   "alt": "Blogs by Elaan Interiors, photo 3"
   },
   {
    "id": "m033",
    "src": "/media/m033.webp",
    "w": 800,
    "h": 500,
-   "alt": "Interior by Elaan Interiors, photo 23"
+   "alt": "Blogs by Elaan Interiors, photo 4"
   },
   {
    "id": "m034",
    "src": "/media/m034.webp",
    "w": 500,
    "h": 500,
-   "alt": "Interior by Elaan Interiors, photo 24"
+   "alt": "Blogs by Elaan Interiors, photo 5"
   },
   {
    "id": "m035",
    "src": "/media/m035.webp",
    "w": 1018,
    "h": 744,
-   "alt": "Interior by Elaan Interiors, photo 25"
+   "alt": "Blogs by Elaan Interiors, photo 6"
   },
   {
    "id": "m036",
    "src": "/media/m036.webp",
    "w": 800,
    "h": 400,
-   "alt": "Interior by Elaan Interiors, photo 26"
+   "alt": "Blogs by Elaan Interiors, photo 7"
   },
   {
    "id": "m037",
    "src": "/media/m037.webp",
    "w": 800,
    "h": 400,
-   "alt": "Interior by Elaan Interiors, photo 27"
+   "alt": "Blogs by Elaan Interiors, photo 8"
   },
   {
    "id": "m038",
    "src": "/media/m038.webp",
    "w": 800,
    "h": 400,
-   "alt": "Interior by Elaan Interiors, photo 28"
+   "alt": "Blogs by Elaan Interiors, photo 9"
   },
   {
    "id": "m039",
    "src": "/media/m039.webp",
    "w": 800,
    "h": 400,
-   "alt": "Interior by Elaan Interiors, photo 29"
+   "alt": "Blogs by Elaan Interiors, photo 10"
   },
   {
    "id": "m040",
    "src": "/media/m040.webp",
    "w": 800,
    "h": 400,
-   "alt": "Interior by Elaan Interiors, photo 30"
+   "alt": "Blogs by Elaan Interiors, photo 11"
   },
   {
    "id": "m041",
    "src": "/media/m041.webp",
    "w": 800,
    "h": 400,
-   "alt": "Interior by Elaan Interiors, photo 31"
+   "alt": "Blogs by Elaan Interiors, photo 12"
   },
   {
    "id": "m042",
    "src": "/media/m042.webp",
    "w": 800,
    "h": 400,
-   "alt": "Interior by Elaan Interiors, photo 32"
+   "alt": "Blogs by Elaan Interiors, photo 13"
   },
   {
    "id": "m043",
    "src": "/media/m043.webp",
    "w": 800,
    "h": 400,
-   "alt": "Interior by Elaan Interiors, photo 33"
+   "alt": "Blogs by Elaan Interiors, photo 14"
   },
   {
    "id": "m044",
    "src": "/media/m044.webp",
    "w": 800,
    "h": 400,
-   "alt": "Interior by Elaan Interiors, photo 34"
+   "alt": "Blogs by Elaan Interiors, photo 15"
   },
   {
    "id": "m045",
    "src": "/media/m045.webp",
    "w": 800,
    "h": 400,
-   "alt": "Interior by Elaan Interiors, photo 35"
+   "alt": "Blogs by Elaan Interiors, photo 16"
   },
   {
    "id": "m046",
    "src": "/media/m046.webp",
    "w": 899,
    "h": 454,
-   "alt": "Interior by Elaan Interiors, photo 36"
+   "alt": "Blogs by Elaan Interiors, photo 17"
   },
   {
    "id": "m047",
    "src": "/media/m047.webp",
    "w": 1615,
    "h": 911,
-   "alt": "Interior by Elaan Interiors, photo 37"
+   "alt": "Blogs by Elaan Interiors, photo 18"
   },
   {
    "id": "m048",
    "src": "/media/m048.webp",
    "w": 800,
    "h": 400,
-   "alt": "Interior by Elaan Interiors, photo 38"
+   "alt": "Blogs by Elaan Interiors, photo 19"
   },
   {
    "id": "m049",
    "src": "/media/m049.webp",
    "w": 800,
    "h": 400,
-   "alt": "Interior by Elaan Interiors, photo 39"
+   "alt": "The Allure of Hublot Sang Bleu Replica Watches by Elaan Interiors, photo 1"
   },
   {
    "id": "m050",
    "src": "/media/m050.webp",
    "w": 800,
    "h": 400,
-   "alt": "Interior by Elaan Interiors, photo 40"
+   "alt": "Extend Your Personality to Your Interiors by Elaan Interiors, photo 1"
   },
   {
    "id": "m051",
    "src": "/media/m051.webp",
    "w": 800,
    "h": 400,
-   "alt": "Interior by Elaan Interiors, photo 41"
-  },
-  {
-   "id": "m053",
-   "src": "/media/m053.webp",
-   "w": 216,
-   "h": 216,
-   "alt": "Interior by Elaan Interiors, photo 42"
-  },
-  {
-   "id": "m054",
-   "src": "/media/m054.webp",
-   "w": 216,
-   "h": 216,
-   "alt": "Interior by Elaan Interiors, photo 43"
+   "alt": "How Luxurious Home Decor Is Defining New-Age Homes in 2022? by Elaan Interiors, photo 1"
   },
   {
    "id": "m055",
    "src": "/media/m055.webp",
    "w": 1920,
    "h": 800,
-   "alt": "Interior by Elaan Interiors, photo 44"
-  },
-  {
-   "id": "m056",
-   "src": "/media/m056.webp",
-   "w": 260,
-   "h": 136,
-   "alt": "Interior by Elaan Interiors, photo 45"
-  },
-  {
-   "id": "m057",
-   "src": "/media/m057.webp",
-   "w": 260,
-   "h": 136,
-   "alt": "Interior by Elaan Interiors, photo 46"
-  },
-  {
-   "id": "m058",
-   "src": "/media/m058.webp",
-   "w": 260,
-   "h": 138,
-   "alt": "Interior by Elaan Interiors, photo 47"
-  },
-  {
-   "id": "m059",
-   "src": "/media/m059.webp",
-   "w": 260,
-   "h": 136,
-   "alt": "Interior by Elaan Interiors, photo 48"
-  },
-  {
-   "id": "m060",
-   "src": "/media/m060.webp",
-   "w": 260,
-   "h": 136,
-   "alt": "Interior by Elaan Interiors, photo 49"
+   "alt": "Interior by Elaan Interiors, photo 41"
   },
   {
    "id": "m061",
@@ -773,238 +617,238 @@
    "src": "/media/m062.webp",
    "w": 300,
    "h": 200,
-   "alt": "Residential Interior Designers in Hyderabad by Elaan Interiors, photo 1"
+   "alt": "25 Years of Designing Residential Projects 600+ Projects Designed and Executed World-Wide by Elaan Interiors, photo 1"
   },
   {
    "id": "m063",
    "src": "/media/m063.webp",
    "w": 282,
    "h": 300,
-   "alt": "Residential Interior Designers in Hyderabad by Elaan Interiors, photo 2"
+   "alt": "25 Years of Designing Residential Projects 600+ Projects Designed and Executed World-Wide by Elaan Interiors, photo 2"
   },
   {
    "id": "m064",
    "src": "/media/m064.webp",
    "w": 300,
    "h": 300,
-   "alt": "Residential Interior Designers in Hyderabad by Elaan Interiors, photo 3"
+   "alt": "25 Years of Designing Residential Projects 600+ Projects Designed and Executed World-Wide by Elaan Interiors, photo 3"
   },
   {
    "id": "m065",
    "src": "/media/m065.webp",
    "w": 294,
    "h": 300,
-   "alt": "Residential Interior Designers in Hyderabad by Elaan Interiors, photo 4"
+   "alt": "25 Years of Designing Residential Projects 600+ Projects Designed and Executed World-Wide by Elaan Interiors, photo 4"
   },
   {
    "id": "m066",
    "src": "/media/m066.webp",
    "w": 300,
    "h": 250,
-   "alt": "Residential Interior Designers in Hyderabad by Elaan Interiors, photo 5"
+   "alt": "25 Years of Designing Residential Projects 600+ Projects Designed and Executed World-Wide by Elaan Interiors, photo 5"
   },
   {
    "id": "m067",
    "src": "/media/m067.webp",
    "w": 300,
    "h": 200,
-   "alt": "Residential Interior Designers in Hyderabad by Elaan Interiors, photo 6"
+   "alt": "25 Years of Designing Residential Projects 600+ Projects Designed and Executed World-Wide by Elaan Interiors, photo 6"
   },
   {
    "id": "m068",
    "src": "/media/m068.webp",
    "w": 300,
    "h": 225,
-   "alt": "Residential Interior Designers in Hyderabad by Elaan Interiors, photo 7"
+   "alt": "25 Years of Designing Residential Projects 600+ Projects Designed and Executed World-Wide by Elaan Interiors, photo 7"
   },
   {
    "id": "m069",
    "src": "/media/m069.webp",
    "w": 300,
    "h": 212,
-   "alt": "Residential Interior Designers in Hyderabad by Elaan Interiors, photo 8"
+   "alt": "25 Years of Designing Residential Projects 600+ Projects Designed and Executed World-Wide by Elaan Interiors, photo 8"
   },
   {
    "id": "m070",
    "src": "/media/m070.webp",
    "w": 300,
    "h": 225,
-   "alt": "Residential Interior Designers in Hyderabad by Elaan Interiors, photo 9"
+   "alt": "25 Years of Designing Residential Projects 600+ Projects Designed and Executed World-Wide by Elaan Interiors, photo 9"
   },
   {
    "id": "m071",
    "src": "/media/m071.webp",
    "w": 300,
    "h": 245,
-   "alt": "Residential Interior Designers in Hyderabad by Elaan Interiors, photo 10"
+   "alt": "25 Years of Designing Residential Projects 600+ Projects Designed and Executed World-Wide by Elaan Interiors, photo 10"
   },
   {
    "id": "m072",
    "src": "/media/m072.webp",
    "w": 300,
    "h": 169,
-   "alt": "Residential Interior Designers in Hyderabad by Elaan Interiors, photo 11"
+   "alt": "25 Years of Designing Residential Projects 600+ Projects Designed and Executed World-Wide by Elaan Interiors, photo 11"
   },
   {
    "id": "m073",
    "src": "/media/m073.webp",
    "w": 300,
    "h": 228,
-   "alt": "Residential Interior Designers in Hyderabad by Elaan Interiors, photo 12"
+   "alt": "25 Years of Designing Residential Projects 600+ Projects Designed and Executed World-Wide by Elaan Interiors, photo 12"
   },
   {
    "id": "m074",
    "src": "/media/m074.webp",
    "w": 300,
    "h": 228,
-   "alt": "Residential Interior Designers in Hyderabad by Elaan Interiors, photo 13"
+   "alt": "25 Years of Designing Residential Projects 600+ Projects Designed and Executed World-Wide by Elaan Interiors, photo 13"
   },
   {
    "id": "m075",
    "src": "/media/m075.webp",
    "w": 300,
    "h": 228,
-   "alt": "Residential Interior Designers in Hyderabad by Elaan Interiors, photo 14"
+   "alt": "25 Years of Designing Residential Projects 600+ Projects Designed and Executed World-Wide by Elaan Interiors, photo 14"
   },
   {
    "id": "m076",
    "src": "/media/m076.webp",
    "w": 300,
    "h": 228,
-   "alt": "Residential Interior Designers in Hyderabad by Elaan Interiors, photo 15"
+   "alt": "25 Years of Designing Residential Projects 600+ Projects Designed and Executed World-Wide by Elaan Interiors, photo 15"
   },
   {
    "id": "m077",
    "src": "/media/m077.webp",
    "w": 300,
    "h": 228,
-   "alt": "Residential Interior Designers in Hyderabad by Elaan Interiors, photo 16"
+   "alt": "25 Years of Designing Residential Projects 600+ Projects Designed and Executed World-Wide by Elaan Interiors, photo 16"
   },
   {
    "id": "m078",
    "src": "/media/m078.webp",
    "w": 300,
    "h": 228,
-   "alt": "Residential Interior Designers in Hyderabad by Elaan Interiors, photo 17"
+   "alt": "25 Years of Designing Residential Projects 600+ Projects Designed and Executed World-Wide by Elaan Interiors, photo 17"
   },
   {
    "id": "m079",
    "src": "/media/m079.webp",
    "w": 300,
    "h": 228,
-   "alt": "Residential Interior Designers in Hyderabad by Elaan Interiors, photo 18"
+   "alt": "25 Years of Designing Residential Projects 600+ Projects Designed and Executed World-Wide by Elaan Interiors, photo 18"
   },
   {
    "id": "m080",
    "src": "/media/m080.webp",
    "w": 300,
    "h": 228,
-   "alt": "Residential Interior Designers in Hyderabad by Elaan Interiors, photo 19"
+   "alt": "25 Years of Designing Residential Projects 600+ Projects Designed and Executed World-Wide by Elaan Interiors, photo 19"
   },
   {
    "id": "m081",
    "src": "/media/m081.webp",
    "w": 300,
    "h": 228,
-   "alt": "Residential Interior Designers in Hyderabad by Elaan Interiors, photo 20"
+   "alt": "25 Years of Designing Residential Projects 600+ Projects Designed and Executed World-Wide by Elaan Interiors, photo 20"
   },
   {
    "id": "m082",
    "src": "/media/m082.webp",
    "w": 300,
    "h": 243,
-   "alt": "commercial interior designers in Hyderabad by Elaan Interiors, photo 1"
+   "alt": "Commercial Interiors Designers in Hyderabad by Elaan Interiors, photo 1"
   },
   {
    "id": "m083",
    "src": "/media/m083.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "commercial interior designers in Hyderabad by Elaan Interiors, photo 2"
+   "alt": "Commercial Interiors Designers in Hyderabad by Elaan Interiors, photo 2"
   },
   {
    "id": "m084",
    "src": "/media/m084.webp",
    "w": 300,
    "h": 228,
-   "alt": "commercial interior designers in Hyderabad by Elaan Interiors, photo 3"
+   "alt": "Commercial Interiors Designers in Hyderabad by Elaan Interiors, photo 3"
   },
   {
    "id": "m085",
    "src": "/media/m085.webp",
    "w": 300,
    "h": 228,
-   "alt": "commercial interior designers in Hyderabad by Elaan Interiors, photo 4"
+   "alt": "Commercial Interiors Designers in Hyderabad by Elaan Interiors, photo 4"
   },
   {
    "id": "m086",
    "src": "/media/m086.webp",
    "w": 300,
    "h": 228,
-   "alt": "commercial interior designers in Hyderabad by Elaan Interiors, photo 5"
+   "alt": "Commercial Interiors Designers in Hyderabad by Elaan Interiors, photo 5"
   },
   {
    "id": "m087",
    "src": "/media/m087.webp",
    "w": 300,
    "h": 228,
-   "alt": "commercial interior designers in Hyderabad by Elaan Interiors, photo 6"
+   "alt": "Commercial Interiors Designers in Hyderabad by Elaan Interiors, photo 6"
   },
   {
    "id": "m088",
    "src": "/media/m088.webp",
    "w": 300,
    "h": 169,
-   "alt": "hospitality interior designers in Hyderabad by Elaan Interiors, photo 1"
+   "alt": "Hospitality Interior Designers in Hyderabad by Elaan Interiors, photo 1"
   },
   {
    "id": "m089",
    "src": "/media/m089.webp",
    "w": 300,
    "h": 228,
-   "alt": "hospitality interior designers in Hyderabad by Elaan Interiors, photo 2"
+   "alt": "Hospitality Interior Designers in Hyderabad by Elaan Interiors, photo 2"
   },
   {
    "id": "m090",
    "src": "/media/m090.webp",
    "w": 300,
    "h": 228,
-   "alt": "hospitality interior designers in Hyderabad by Elaan Interiors, photo 3"
+   "alt": "Hospitality Interior Designers in Hyderabad by Elaan Interiors, photo 3"
   },
   {
    "id": "m091",
    "src": "/media/m091.webp",
    "w": 300,
    "h": 228,
-   "alt": "hospitality interior designers in Hyderabad by Elaan Interiors, photo 4"
+   "alt": "Hospitality Interior Designers in Hyderabad by Elaan Interiors, photo 4"
   },
   {
    "id": "m092",
    "src": "/media/m092.webp",
    "w": 300,
    "h": 228,
-   "alt": "hospitality interior designers in Hyderabad by Elaan Interiors, photo 5"
+   "alt": "Hospitality Interior Designers in Hyderabad by Elaan Interiors, photo 5"
   },
   {
    "id": "m093",
    "src": "/media/m093.webp",
    "w": 300,
    "h": 228,
-   "alt": "hospitality interior designers in Hyderabad by Elaan Interiors, photo 6"
+   "alt": "Hospitality Interior Designers in Hyderabad by Elaan Interiors, photo 6"
   },
   {
    "id": "m094",
    "src": "/media/m094.webp",
    "w": 1920,
    "h": 800,
-   "alt": "Career by Elaan Interiors"
+   "alt": "Career by Elaan Interiors, photo 1"
   },
   {
    "id": "m095",
    "src": "/media/m095.webp",
    "w": 1920,
    "h": 800,
-   "alt": "The Allure of Hublot Sang Bleu Replica Watches by Elaan Interiors, photo 1"
+   "alt": "Blogs by Elaan Interiors, photo 2"
   },
   {
    "id": "m096",
@@ -1130,15 +974,15 @@
    "path": "/luxury-interior-designers-in-hyderabad",
    "from": "/luxury-interior-designers-in-hyderabad",
    "label": "Portfolio",
-   "kind": "service",
-   "ref": "residential-interior-designers-in-hyderabad"
+   "kind": "page",
+   "ref": "luxury-interior-designers-in-hyderabad"
   },
   {
    "path": "/job-openings",
    "from": "/job-openings",
    "label": "Career",
-   "kind": "page",
-   "ref": "job-openings"
+   "kind": "careers",
+   "more": "job-openings-more"
   },
   {
    "path": "/blogs",
@@ -1296,9 +1140,9 @@
   {
    "path": "/2023/11/14/luxury-interior-designing-company-in-hyderabad",
    "from": "/2023/11/14/luxury-interior-designing-company-in-hyderabad",
-   "label": "Luxury Interior Designing Company In",
-   "kind": "page",
-   "ref": "2023-11-14-luxury-interior-designing-company-in-hyderabad"
+   "label": "Services",
+   "kind": "services",
+   "more": "2023-11-14-luxury-interior-designing-company-in-hyderabad-more"
   },
   {
    "path": "/2023/11/23/reasons-why-interior-design-is-important-for-you-home",
@@ -1514,153 +1358,100 @@
    "image": "m061"
   },
   {
-   "id": "job-openings",
-   "title": "Career",
-   "intro": [
-    "Filter by"
-   ],
+   "id": "luxury-interior-designers-in-hyderabad",
+   "title": "Portfolio",
+   "intro": [],
    "sections": [
     {
-     "heading": "Sr Interior Designer",
+     "heading": "",
      "paragraphs": [
-      "Full Time",
-      "10+ years",
-      "More Details"
+      "Residential interior designers in Hyderabad",
+      "Project – VILLA 83 Project – VILLA 98 Project – VILLA 99 Project BHK 126 Project BHK 127 Project BHK 128 4BHK 1 4BHK 2 4BHK 3 4-BHK-VILLA 4-BHK-independent-house kadapa-villa Apartment 2600 SFT Apartment Hyderabad Apartment Hyderabad 2 Architectural View Independent House Apartment, DSR Prime Individual Independent House Narsingi Villa Vila – Asoka La Mansion, Kompally Hyderabad"
      ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "Assistant Interior Designer",
-     "paragraphs": [
-      "3 years+"
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "Accountant",
-     "paragraphs": [],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "Interior Designer",
-     "paragraphs": [],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "Business Development Manager",
-     "paragraphs": [
-      "1-2 years"
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "Project Manager",
-     "paragraphs": [
-      "5-6 years"
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "3D Visualizer",
-     "paragraphs": [],
      "list": [
-      "3 BHK",
-      "3 BHK 2",
-      "3 BHK 3",
-      "4 BHK",
-      "4 BHK 2",
-      "4 BHK 3",
-      "4 BHK INDEPENDENT HOUSE",
-      "4 BHK-VILLA",
-      "4-BHK-independent-house",
-      "4-BHK-VILLA",
-      "4BHK 1",
-      "4BHK 2",
-      "4BHK 3",
-      "About Us",
-      "Apartment 2600 SFT",
-      "Apartment 2600 SFT",
-      "Apartment Hyderabad",
-      "Apartment Hyderabad",
-      "Apartment Hyderabad 2",
-      "Apartment Hyderabad 2",
-      "Apartment, DSR Prime",
-      "Apartment, DSR Prime",
-      "Appartment 4000sft",
-      "Architectural View Independent House",
-      "Architectural View Independent House",
-      "Bakers",
-      "BAKERY",
-      "Barkery",
-      "Blogs",
-      "Bosch Office",
-      "Bosch Office",
-      "Contact Us",
-      "Design Philosophy",
-      "Digital Ready Training Institute",
-      "Digital Ready Training Institute",
-      "Faq",
-      "Free Interior Design Consultation",
-      "Get Free Consultation",
-      "Golconda Hotel",
-      "Golconda Hotel",
-      "Hampshire Plaza Hotel",
-      "Hampshire Plaza Hotel",
-      "Health Signz Tec Pvt Ltd",
-      "Health Signz Tec Pvt Ltd",
-      "Hitex Exehibitions Conference Halls",
-      "Hitex Exehibitions Conference Halls",
-      "home",
-      "Home demo",
-      "Individual Independent House",
-      "Individual Independent House",
-      "KADAPA VILLA",
-      "kadapa-villa",
-      "Laminate Manufactory Factory Office",
-      "Laminate Manufactory Factory Office",
-      "Narsingha Villa",
-      "Narsingi Villa",
-      "Norfest",
-      "Norfest",
-      "OFFICE",
-      "Office 2",
-      "Office 2",
-      "Office-1",
-      "OFFICE2",
-      "Paradise Biggest Restaurant IN South India 415 cover",
-      "Paradise Biggest Restaurant IN South India 415 cover",
-      "Portfolio",
-      "Premium Office",
-      "premium-luxury-commerical-residential-interior-designers-in-hyderabad",
-      "Project – VILLA 83",
-      "Project – VILLA 98",
-      "Project – VILLA 99",
-      "Project BHK 126",
-      "Project BHK 127",
-      "Project BHK 128",
-      "Resedentail1",
-      "test",
-      "test",
-      "test",
-      "Thank You",
-      "Vila – Asoka La Mansion, Kompally Hyderabad",
-      "Vila – Asoka La Mansion, Kompally Hyderabad",
-      "vila2",
-      "Villa 2",
-      "Villa 3",
-      "Villa1"
+      "RESIDENTIAL",
+      "COMMERCIAL",
+      "HOSPITALITY"
      ],
      "images": []
+    },
+    {
+     "heading": "25 Years of Designing Residential Projects 600+ Projects Designed and Executed World-Wide",
+     "paragraphs": [
+      "commercial interior designers in Hyderabad"
+     ],
+     "list": [],
+     "images": [
+      "m062",
+      "m063",
+      "m064",
+      "m065",
+      "m066",
+      "m067",
+      "m068",
+      "m069",
+      "m070",
+      "m071",
+      "m072",
+      "m073",
+      "m074",
+      "m075",
+      "m076",
+      "m077",
+      "m078",
+      "m079",
+      "m080",
+      "m081"
+     ]
+    },
+    {
+     "heading": "Commercial Interiors Designers in Hyderabad",
+     "paragraphs": [
+      "OFFICE OFFICE Bosch Office Digital Ready Training Institute Health Signz Tec Pvt Ltd Laminate Manufactory Factory Office"
+     ],
+     "list": [],
+     "images": [
+      "m082",
+      "m083",
+      "m084",
+      "m085",
+      "m086",
+      "m087"
+     ]
+    },
+    {
+     "heading": "Hospitality Interior Designers in Hyderabad",
+     "paragraphs": [
+      "Barkery Golconda Hotel Hampshire Plaza Hotel Hitex Exehibitions Conference Halls Norfest Paradise Biggest Restaurant IN South India 415 cover"
+     ],
+     "list": [],
+     "images": [
+      "m088",
+      "m089",
+      "m090",
+      "m091",
+      "m092",
+      "m093"
+     ]
     }
    ],
-   "faq": [],
-   "image": "m094"
+   "faq": []
+  },
+  {
+   "id": "job-openings-more",
+   "title": "Career",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m094"
+     ]
+    }
+   ],
+   "faq": []
   },
   {
    "id": "blogs-more",
@@ -1668,14 +1459,100 @@
    "intro": [],
    "sections": [
     {
+     "heading": "",
+     "paragraphs": [
+      "ELAAN Interiors – Luxury Interior Designers in Hyderabad",
+      "ELAAN, Luxury Interior Designers in Hyderabad stands solid with its 25 years of legacy and pride. Premised in the UK, we have …",
+      "Premium Interior Designing Company in Hyderabad",
+      "At ELAAN, a Premium Interior Designing Company in Hyderabad, we aim to maintain a balance between our client’s taste and the designer’s …",
+      "How Interior Designers Can Customize Your Home’s Interior to Make a Big Impact",
+      "The premium interior designers in Hyderabad have the knowledge, expertise, and creativity to take your home’s interior to the next level. By …",
+      "Hyderabad, the land of the Nizams, is known for its rich history and cultural heritage. The city is also emerging as a …",
+      "Ideas for Minimalist Interior Design: The Traditional Method of Decorating a Small Space",
+      "Minimalist interior design has become a popular trend in recent years, particularly for those living in smaller spaces or living areas. The …",
+      "Top Modern & Luxury Villa Design Ideas That Will Transform Your Interiors",
+      "Designing interiors isn’t an easy task to perform, especially when you’re doing this for a luxurious villa. As you know that villas …",
+      "The ultimate guide to luxury interior lighting",
+      "Lighting is one of the most critical aspects of the interiors. This is because it illuminates the room and, simultaneously, transforms the …",
+      "Here are the six best wall paper trends",
+      "The year 2022 has brought with it some exciting and refreshing new interior design trends. So this is always a good idea …",
+      "Here are the details of the interior designing trends over the decades",
+      "Have the interior designing trends changed in the last few decades? Yes it has but all these trends have also influenced each …",
+      "Guide to use textures in interior designing",
+      "If you want your space to look beautiful and visually appealing, and mesmerizing, the texture will surely come into the picture. This …",
+      "Importance of the commercial interior designers Commercial interior designing is crucial for the success of any business. You need to conceptualize the …",
+      "The art of creating functional and aesthetic living spaces is referred to as residential interior designs. The architects design the structure and …",
+      "The design of your office, the layout, and the space usage influences the productivity and the comfort level of the employees to …",
+      "High-End Decorating for a Luxury Home",
+      "If you want to buy a new house, that’s a good idea. But the weight of decorating it might become overwhelming for …",
+      "How to Use Hollow Elements in Home Architecture ?",
+      "The hollow house is based on a very simple idea. This is a rectilinear volume with a hole that is cut through …",
+      "How to Make Your Living Space Better?",
+      "Everyone wishes for good interiors as it is a valuable commodity. We are giving some ordinary room refreshers that will change and …",
+      "These days more people are realizing the importance of professionals managing your personal or professional space. These interior designing companies can create …",
+      "Summer Decor Trends to Make Your House Look Cool",
+      "We can light up your mood in summer with the help of Elaan Interior home decoration. It contains colors, textures, and patterns …"
+     ],
+     "list": [],
+     "images": [
+      "m031",
+      "m095",
+      "m032",
+      "m033",
+      "m034",
+      "m035",
+      "m036",
+      "m037",
+      "m038",
+      "m039",
+      "m040",
+      "m041",
+      "m042",
+      "m043",
+      "m044",
+      "m045",
+      "m046",
+      "m047",
+      "m048"
+     ]
+    },
+    {
      "heading": "The Allure of Hublot Sang Bleu Replica Watches",
      "paragraphs": [
       "The Allure of hublot sang bleu replica Watches Introduction to hublot and Its Unique Design Philosophy Hublot, a name synonymous with luxury …"
      ],
      "list": [],
      "images": [
-      "m095"
+      "m049"
      ]
+    },
+    {
+     "heading": "Extend Your Personality to Your Interiors",
+     "paragraphs": [
+      "Interior design is an extension of a one’s personality into his surroundings. It is the first glimpse a visitor has into who …"
+     ],
+     "list": [],
+     "images": [
+      "m050"
+     ]
+    },
+    {
+     "heading": "How Luxurious Home Decor Is Defining New-Age Homes in 2022?",
+     "paragraphs": [
+      "Congratulations on your new home! Now that you’ve finally bought your dream house, the most critical and challenging work begins- home decor. …"
+     ],
+     "list": [],
+     "images": [
+      "m051"
+     ]
+    },
+    {
+     "heading": "Maintaining Furniture to Ensure Long Life!",
+     "paragraphs": [
+      "It is a common observation that the over-all look and feel of furniture deteriorates over time. Natural elements like dust, humidity, sunlight …"
+     ],
+     "list": [],
+     "images": []
     },
     {
      "heading": "Elevate Your Home Decor with Premium Interior Design in Hyderabad",
@@ -2478,8 +2355,8 @@
    "faq": []
   },
   {
-   "id": "2023-11-14-luxury-interior-designing-company-in-hyderabad",
-   "title": "Luxury Interior Designing Company In",
+   "id": "2023-11-14-luxury-interior-designing-company-in-hyderabad-more",
+   "title": "Services",
    "intro": [],
    "sections": [
     {
@@ -2498,8 +2375,6 @@
     {
      "heading": "Elaan Interiors and Architecture – Weaving Stories Through Spaces",
      "paragraphs": [
-      "Commercial/Hospitality Interior designers",
-      "Interior designing as a field is not just limited to designing your cozy home or living space; instead, it has spread its wings to other areas as well. Commercial luxury interior designs, being one of them, is an imperative component of the interior designing field.",
       "Designing the interiors of corporate and commercial space can be translated as a complex job that requires carefully taking into consideration some of the prominent factors and pointers.",
       "Several techniques and methodologies of designing the interiors of commercial spaces do not center on the idea of changing the looks and designs of the spaces but rather it has to do more with nonchalant functioning that would make a significant difference in your employee’s everyday working and other commercial activities. From hotels to offices to retail showrooms; all these places today require a commercial interior designer to create a space that not only looks visually pleasing but also provides comfort and convenience of utility."
      ],
@@ -2954,8 +2829,7 @@
      "images": []
     }
    ],
-   "faq": [],
-   "image": "m001"
+   "faq": []
   },
   {
    "id": "2023-12-27-5-key-elements-to-know-about-commercial-interior-desgin",
@@ -3035,8 +2909,7 @@
      "images": []
     }
    ],
-   "faq": [],
-   "image": "m001"
+   "faq": []
   },
   {
    "id": "2022-04-20-the-allure-of-hublot-sang-bleu-replica-watches",

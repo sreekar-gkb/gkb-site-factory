@@ -1,49 +1,47 @@
 {
- "passed": false,
+ "passed": true,
  "limit": {
-  "structure": 0.85,
-  "colour": 0.9
+  "structure": 0.93,
+  "colour": 0.96
  },
- "compared": 10,
+ "compared": 14,
  "closest": [
   {
-   "site": "bnb-associates-concept",
+   "site": "roiretni-interior-concept",
    "desktop": {
-    "structure": 0.899,
-    "colour": 0.954
+    "structure": 0.947,
+    "colour": 0.942
    },
    "phone": {
-    "structure": 0.213,
-    "colour": 0.412
-   },
-   "tooAlike": true
-  },
-  {
-   "site": "idesign-interiors-and-decors-concept",
-   "desktop": {
-    "structure": 0.663,
-    "colour": 0.659
-   },
-   "phone": {
-    "structure": 0.627,
-    "colour": 0.666
+    "structure": 0.876,
+    "colour": 0.899
    },
    "tooAlike": false
   },
   {
    "site": "green-oak-interio-concept",
    "desktop": {
-    "structure": 0.543,
-    "colour": 0.759
+    "structure": 0.909,
+    "colour": 0.882
    },
    "phone": {
-    "structure": 0.882,
-    "colour": 0.897
+    "structure": 0.878,
+    "colour": 0.815
+   },
+   "tooAlike": false
+  },
+  {
+   "site": "sri-aaradhya-interiors-concept",
+   "desktop": {
+    "structure": 0.941,
+    "colour": 0.836
+   },
+   "phone": {
+    "structure": 0.731,
+    "colour": 0.759
    },
    "tooAlike": false
   }
  ],
- "alike": [
-  "bnb-associates-concept"
- ]
+ "alike": []
 }

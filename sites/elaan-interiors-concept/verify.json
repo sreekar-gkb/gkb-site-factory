@@ -1,18 +1,18 @@
 {
- "passed": false,
- "at": "2026-12-09T08:40:04.789Z",
+ "passed": true,
+ "at": "2026-12-17T03:05:28.428Z",
  "lighthouse": {
-  "perf": 93,
+  "perf": 97,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 2.8,
-  "cls": 0.005,
-  "tbt_ms": 48,
-  "weight_kb": 464,
+  "lcp_s": 2.3,
+  "cls": 0,
+  "tbt_ms": 37,
+  "weight_kb": 278,
   "runs": [
-   92,
-   93,
-   93
+   97,
+   97,
+   97
   ]
  },
  "results": [
@@ -27,12 +27,12 @@
    "details": ""
   },
   {
-   "check": "all 98 photos appear and load",
+   "check": "all 90 photos appear and load",
    "pass": true,
    "details": "missing 0 ; broken 0 "
   },
   {
-   "check": "all 988 text blocks and contact facts present",
+   "check": "all 986 text blocks and contact facts present",
    "pass": true,
    "details": ""
   },
@@ -63,8 +63,8 @@
   },
   {
    "check": "accessibility: no serious/critical axe issues",
-   "pass": false,
-   "details": "/ scrollable-region-focusable (1): .sx__tile.p-plane[data-astro-cid-6zw4dihk=\"\"]:nth-child(4) > .sx__flip[href$=\"contact-us\"][data-astro-cid-6zw4dihk=\"\"] > .sx__back.t-accent.p-text"
+   "pass": true,
+   "details": ""
   },
   {
    "check": "demo chat assistant opens and answers from site facts",
@@ -83,13 +83,13 @@
   },
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
-   "pass": false,
-   "details": "LCP 3.54 s, 417 KB loaded before scrolling (157 KB JS)"
+   "pass": true,
+   "details": "LCP 2.17 s, 236 KB loaded before scrolling (48 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
    "pass": true,
-   "details": "1365 chars"
+   "details": "1825 chars"
   },
   {
    "check": "every photo, frame and section has its content (phone and desktop, every page)",
@@ -98,8 +98,8 @@
   },
   {
    "check": "photos shown well: not stretched, not cropped away, not repeated, no overlapping sections",
-   "pass": false,
-   "details": "phone /: the same photo twice: m083.webp x3 (about, page), m082.webp x3 (services, page), m062.webp x2 (services, page) | desktop /: stretched or blurry: projects: m069.webp 300px shown 602px wide | desktop /: cropped too hard: projects: m069.webp (300x212 in a 602x230 frame) | desktop /: the same photo twice: m083.webp x3 (about, page), m082.webp x3 (services, page), m062.webp x2 (services, page)"
+   "pass": true,
+   "details": ""
   },
   {
    "check": "contact map pins the business (phone and desktop)",
@@ -112,7 +112,7 @@
    "details": ""
   },
   {
-   "check": "components work (filters, cards and links, lightbox, forms)",
+   "check": "components work (lightbox, cards and links, forms)",
    "pass": true,
    "details": ""
   },
@@ -129,7 +129,7 @@
   {
    "check": "every page on a phone: no layout shift, right-sized photos, light first load",
    "pass": true,
-   "details": "heaviest: /contact-us 697 KB"
+   "details": "heaviest: /contact-us 715 KB"
   },
   {
    "check": "no console or network errors",
@@ -139,12 +139,12 @@
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "315 frames, 95th percentile 16.7 ms, 0 over 50 ms"
+   "details": "326 frames, 95th percentile 16.8 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":93,\"a11y\":100,\"bp\":100,\"lcp_s\":2.8,\"cls\":0.005,\"tbt_ms\":48,\"weight_kb\":464,\"runs\":[92,93,93]}"
+   "details": "{\"perf\":97,\"a11y\":100,\"bp\":100,\"lcp_s\":2.3,\"cls\":0,\"tbt_ms\":37,\"weight_kb\":278,\"runs\":[97,97,97]}"
   }
  ]
 }

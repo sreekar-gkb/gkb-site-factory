@@ -1,33 +1,42 @@
 {
  "photos": {
-  "source": "size rules (no vision model)",
-  "hero": "m017",
-  "intro": "m019",
+  "source": "gemini-3.7-flash",
+  "hero": "m001",
+  "intro": "m017",
   "featured": [
-   "m021",
-   "m026",
-   "m002",
-   "m017",
    "m018",
-   "m001",
-   "m010",
-   "m015"
+   "m015",
+   "m025",
+   "m014",
+   "m027",
+   "m016",
+   "m024",
+   "m010"
   ],
   "logos": [
    "m006",
+   "m007",
+   "m008",
    "m009"
   ],
-  "people": [],
+  "people": [
+   "m004",
+   "m005",
+   "m028"
+  ],
   "decorative": [
-   "m006"
-  ]
+   "m002",
+   "m011",
+   "m012",
+   "m013"
+  ],
+  "notes": "Good mix of high-resolution completed residential modular kitchens and bedroom interiors alongside brand partner logos."
  },
  "rounds": [
   {
    "round": 1,
-   "model": "openai/gpt-oss-120b",
+   "model": "@cf/openai/gpt-oss-120b",
    "problems": [
-    "hero: [\"/\",0] is a photo group, not text",
     "testimonials: no block /#57 (that page has 46 blocks)"
    ],
    "unused": null,
@@ -36,34 +45,28 @@
   },
   {
    "round": 2,
-   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "model": "gemini-3.7-flash",
    "problems": [],
-   "unused": 4,
-   "bigUnused": 1,
-   "dropped": []
-  },
-  {
-   "round": 3,
-   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "problems": [],
-   "unused": 3,
+   "unused": 1,
    "bigUnused": 0,
    "dropped": []
   }
  ],
  "result": {
   "dropped": [],
-  "photos": "27/28",
+  "photos": "24/28",
   "sections": [
    "hero",
    "intro",
    "services",
+   "highlights",
    "featured",
    "testimonials",
    "team",
+   "gallery",
    "contact"
   ],
-  "unused": 3,
+  "unused": 1,
   "pages": [
    "/ (home)",
    "/index (page)"

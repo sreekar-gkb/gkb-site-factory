@@ -1,4 +1,10 @@
 {
+ "decorative": [
+  "m002",
+  "m011",
+  "m012",
+  "m013"
+ ],
  "business": {
   "phones": [
    "+91 98480 32330"
@@ -14,13 +20,13 @@
  "hero": {
   "heading": [
    "/",
-   2
+   1
   ],
   "sub": [
    "/",
-   19
+   2
   ],
-  "image": "m017",
+  "image": "m001",
   "ctas": [
    "Call Now",
    "Contact Us Now"
@@ -46,7 +52,7 @@
     7
    ]
   ],
-  "image": "m019",
+  "image": "m003",
   "link": "Read more"
  },
  "services": {
@@ -107,20 +113,58 @@
    }
   ]
  },
+ "highlights": {
+  "heading": [
+   "/",
+   18
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     18
+    ],
+    "text": [
+     "/",
+     19
+    ]
+   },
+   {
+    "title": [
+     "/",
+     21
+    ],
+    "text": [
+     "/",
+     22
+    ]
+   },
+   {
+    "title": [
+     "/",
+     24
+    ],
+    "text": [
+     "/",
+     25
+    ]
+   }
+  ]
+ },
  "featured": {
   "heading": [
    "/",
    42
   ],
   "images": [
-   "m021",
-   "m026",
-   "m002",
-   "m017",
    "m018",
-   "m001",
-   "m010",
-   "m015"
+   "m015",
+   "m025",
+   "m014",
+   "m027",
+   "m016",
+   "m024",
+   "m010"
   ]
  },
  "testimonials": {
@@ -206,7 +250,7 @@
       12
      ]
     ],
-    "image": "m005"
+    "image": "m004"
    },
    {
     "name": [
@@ -222,6 +266,32 @@
       "/",
       16
      ]
+    ],
+    "image": "m005"
+   }
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": [
+     "/",
+     42
+    ],
+    "images": [
+     "m015",
+     "m016",
+     "m017",
+     "m018",
+     "m019",
+     "m020",
+     "m021",
+     "m022",
+     "m023",
+     "m024",
+     "m025",
+     "m026",
+     "m027"
     ]
    }
   ]
@@ -235,13 +305,6 @@
    "/",
    40
   ]
- },
- "labels": {
-  "about": "About",
-  "services": "Services",
-  "gallery": "Portfolio",
-  "team": "Team",
-  "contact": "Contact"
  },
  "footer": {
   "about": [
@@ -270,8 +333,5 @@
     36
    ]
   ]
- },
- "decorative": [
-  "m006"
- ]
+ }
 }

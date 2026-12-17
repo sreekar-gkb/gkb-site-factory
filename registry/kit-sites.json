@@ -2488,5 +2488,193 @@
    }
   },
   "built": "2026-12-16"
+ },
+ {
+  "project": "pristine-interno-concept",
+  "slug": "11-pristine-interno",
+  "name": "Pristine Interno",
+  "url": "https://pristine-interno-concept.pages.dev",
+  "fontPair": "own-poppins",
+  "ground": "green",
+  "accent": "#0a870a",
+  "mode": "light",
+  "shape": "soft",
+  "cards": "glass",
+  "buttons": "soft",
+  "heads": "italic",
+  "eyebrow": "dot",
+  "texture": "grain",
+  "rhythm": "ground-first",
+  "recipe": {
+   "hero": "panorama",
+   "about": "quote",
+   "services": "accordion",
+   "highlights": "ribbon",
+   "projects": "mosaic",
+   "stats": "inline",
+   "process": "zigzag",
+   "reviews": "marquee",
+   "logos": "wall",
+   "cta": "card",
+   "pageHero": "framed",
+   "footer": "panel"
+  },
+  "motion": "drift",
+  "params": {
+   "hero": {
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "line",
+    "align": "center"
+   },
+   "about": {
+    "flip": "yes",
+    "ratio": "tall",
+    "orn": "ring",
+    "align": "start"
+   },
+   "services": {
+    "flip": "no",
+    "ratio": "square",
+    "orn": "grid",
+    "align": "start"
+   },
+   "highlights": {
+    "orn": "line",
+    "align": "center",
+    "plane": "flat"
+   },
+   "projects": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "stats": {
+    "orn": "none",
+    "align": "start"
+   },
+   "process": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "flat"
+   },
+   "reviews": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "logos": {
+    "orn": "grid"
+   },
+   "cta": {
+    "flip": "no",
+    "orn": "ring",
+    "align": "center",
+    "plane": "layered"
+   },
+   "pageHero": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "footer": {
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   },
+   "motion": {
+    "reveal": "scale",
+    "pace": "even"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "panorama",
+    "params": {
+     "flip": "no",
+     "ratio": "wide",
+     "orn": "line",
+     "align": "center"
+    }
+   },
+   "about": {
+    "variant": "quote",
+    "params": {
+     "flip": "yes",
+     "ratio": "tall",
+     "orn": "ring",
+     "align": "start"
+    }
+   },
+   "services": {
+    "variant": "accordion",
+    "params": {
+     "flip": "no",
+     "ratio": "square",
+     "orn": "grid",
+     "align": "start"
+    }
+   },
+   "highlights": {
+    "variant": "ribbon",
+    "params": {
+     "orn": "line",
+     "align": "center",
+     "plane": "flat"
+    }
+   },
+   "projects": {
+    "variant": "mosaic",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    }
+   },
+   "stats": null,
+   "process": null,
+   "reviews": {
+    "variant": "marquee",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "layered"
+    }
+   },
+   "logos": null,
+   "cta": {
+    "variant": "card",
+    "params": {
+     "flip": "no",
+     "orn": "ring",
+     "align": "center",
+     "plane": "layered"
+    }
+   },
+   "pageHero": {
+    "variant": "framed",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "footer": {
+    "variant": "panel",
+    "params": {
+     "orn": "none",
+     "align": "center",
+     "plane": "layered"
+    }
+   },
+   "motion": {
+    "variant": "drift",
+    "params": {
+     "reveal": "scale",
+     "pace": "even"
+    }
+   }
+  },
+  "built": "2026-12-17"
  }
 ]

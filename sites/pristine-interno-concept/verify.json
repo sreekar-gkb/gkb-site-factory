@@ -1,19 +1,15 @@
 {
  "passed": true,
- "at": "2026-12-09T00:50:55.490Z",
+ "at": "2026-12-17T03:21:05.188Z",
  "lighthouse": {
-  "perf": 94,
+  "perf": 96,
   "a11y": 100,
   "bp": 100,
   "lcp_s": 2.6,
   "cls": 0,
-  "tbt_ms": 0,
-  "weight_kb": 444,
-  "runs": [
-   94,
-   94,
-   94
-  ]
+  "tbt_ms": 12,
+  "weight_kb": 231,
+  "url": "https://pristine-interno-concept.pages.dev"
  },
  "results": [
   {
@@ -27,12 +23,12 @@
    "details": ""
   },
   {
-   "check": "all 27 photos appear and load",
+   "check": "all 24 photos appear and load",
    "pass": true,
    "details": "missing 0 ; broken 0 "
   },
   {
-   "check": "all 108 text blocks and contact facts present",
+   "check": "all 116 text blocks and contact facts present",
    "pass": true,
    "details": ""
   },
@@ -84,7 +80,7 @@
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 1.01 s, 387 KB loaded before scrolling (157 KB JS)"
+   "details": "LCP 1.13 s, 280 KB loaded before scrolling (48 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
@@ -112,7 +108,7 @@
    "details": ""
   },
   {
-   "check": "components work (lightbox, cards and links, forms)",
+   "check": "components work (lightbox, accordions, cards and links, forms)",
    "pass": true,
    "details": ""
   },
@@ -129,7 +125,7 @@
   {
    "check": "every page on a phone: no layout shift, right-sized photos, light first load",
    "pass": true,
-   "details": "heaviest: /index 597 KB"
+   "details": "heaviest: /index 476 KB"
   },
   {
    "check": "no console or network errors",
@@ -139,12 +135,26 @@
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "394 frames, 95th percentile 16.8 ms, 0 over 50 ms"
+   "details": "355 frames, 95th percentile 33.3 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":94,\"a11y\":100,\"bp\":100,\"lcp_s\":2.6,\"cls\":0,\"tbt_ms\":0,\"weight_kb\":444,\"runs\":[94,94,94]}"
+   "details": "{\"perf\":94,\"a11y\":100,\"bp\":100,\"lcp_s\":2.9,\"cls\":0,\"tbt_ms\":52,\"weight_kb\":387,\"runs\":[94,94,94]}"
   }
- ]
+ ],
+ "lighthouse_local": {
+  "perf": 94,
+  "a11y": 100,
+  "bp": 100,
+  "lcp_s": 2.9,
+  "cls": 0,
+  "tbt_ms": 52,
+  "weight_kb": 387,
+  "runs": [
+   94,
+   94,
+   94
+  ]
+ }
 }

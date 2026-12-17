@@ -22,34 +22,28 @@
  "rounds": [
   {
    "round": 1,
-   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "model": "gemini-3.8-flash",
    "problems": [
-    "services.items[3].title points to a sentence (\"ELAAN is your go-to for luxury interior design in ...\"): point to the service's heading and put the sentence in text"
+    "section hero.sub shortened from 292 to 60 characters; the rest opens the intro: point to the right blocks, or leave the section out"
    ],
-   "unused": 33,
+   "unused": 30,
    "bigUnused": 3,
-   "dropped": []
+   "dropped": [
+    "hero.sub shortened from 292 to 60 characters; the rest opens the intro"
+   ]
   },
   {
    "round": 2,
-   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "model": "gemini-3.8-flash",
    "problems": [],
-   "unused": 31,
-   "bigUnused": 1,
-   "dropped": []
-  },
-  {
-   "round": 3,
-   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-   "problems": [],
-   "unused": 31,
-   "bigUnused": 1,
+   "unused": 27,
+   "bigUnused": 0,
    "dropped": []
   }
  ],
  "result": {
   "dropped": [],
-  "photos": "98/109",
+  "photos": "90/109",
   "sections": [
    "hero",
    "intro",
@@ -58,18 +52,17 @@
    "featured",
    "stats",
    "aboutPage",
-   "servicePages",
-   "gallery",
+   "careers",
    "blog",
    "contact"
   ],
-  "unused": 31,
+  "unused": 27,
   "pages": [
    "/ (home)",
    "/about-us (about + more)",
    "/best-premium-interior-designers-in-hyderabad (page)",
-   "/luxury-interior-designers-in-hyderabad (service)",
-   "/job-openings (page)",
+   "/luxury-interior-designers-in-hyderabad (page)",
+   "/job-openings (careers + more)",
    "/blogs (blog + more)",
    "/contact-us (contact)",
    "/2019/03/04/maintaining-furniture-ensure-long-life (page)",
@@ -92,7 +85,7 @@
    "/2023/05/03/creating-interiors-for-hyderabad-villas (page)",
    "/2023/05/03/how-interior-designers-can-customize-your-homes-interior-to-make-a-big-impact (page)",
    "/2023/11/14/premium-interior-designing-company-in-hyderabad (page)",
-   "/2023/11/14/luxury-interior-designing-company-in-hyderabad (page)",
+   "/2023/11/14/luxury-interior-designing-company-in-hyderabad (services + more)",
    "/2023/11/23/reasons-why-interior-design-is-important-for-you-home (page)",
    "/2023/11/23/how-interior-design-encourages-family-wellness (page)",
    "/2023/12/27/everything-you-need-to-know-living-room-interior-designing-trends-in-2024 (page)",
@@ -107,7 +100,6 @@
    "/2016/07/15/transform-your-space-the-elegance-of-premium-interior-design-in-hyderabad-with-elaan-interiors (page)"
   ],
   "pageNotes": [
-   "pages: \"careers\" does not fit /job-openings (ignored)",
    "menu: /2019/03/04/maintaining-furniture-ensure-long-life is a post: reached from their blog, not the menu",
    "menu: /2022/03/28/extend-your-personality-your-interiors is a post: reached from their blog, not the menu",
    "menu: /2019/03/11/how-luxurious-home-decor-defining-new-age-homes-2022 is a post: reached from their blog, not the menu",

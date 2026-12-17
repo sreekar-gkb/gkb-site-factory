@@ -1,6 +1,6 @@
 {
  "brandTheme": {
-  "fonts": "Poppins + Roboto (theirs: {\"heading\":\"Poppins, sans-serif\",\"body\":\"Roboto, sans-serif\"})",
+  "fonts": "Poppins (theirs: {\"heading\":\"Poppins, sans-serif\",\"body\":\"Roboto, sans-serif\"})",
   "mode": "light",
   "ground": "(model)",
   "measured": {
@@ -13,203 +13,201 @@
  "brandColours": [
   "#08f008"
  ],
- "reusedChoice": {
-  "from": "spec-ai.json",
+ "round1": {
+  "choice": {
+   "accent": "#0a8c0a",
+   "ground": "green",
+   "fontPair": "own-poppins",
+   "motion": "drift",
+   "radius": "soft",
+   "mode": "light",
+   "rhythm": "ground-first",
+   "shape": "soft",
+   "cards": "glass",
+   "buttons": "soft",
+   "heads": "italic",
+   "eyebrow": "dot",
+   "texture": "grain",
+   "recipe": {
+    "hero": "panorama",
+    "about": "quote",
+    "services": "accordion",
+    "highlights": "ribbon",
+    "projects": "mosaic",
+    "stats": "inline",
+    "process": "zigzag",
+    "reviews": "marquee",
+    "logos": "wall",
+    "cta": "card",
+    "pageHero": "framed",
+    "footer": "panel"
+   },
+   "params": {
+    "hero": {
+     "flip": "no",
+     "ratio": "wide",
+     "orn": "line",
+     "align": "center"
+    },
+    "about": {
+     "flip": "yes",
+     "ratio": "tall",
+     "orn": "ring",
+     "align": "start"
+    },
+    "services": {
+     "flip": "no",
+     "ratio": "square",
+     "orn": "grid",
+     "align": "start"
+    },
+    "highlights": {
+     "orn": "line",
+     "align": "center",
+     "plane": "flat"
+    },
+    "projects": {
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    },
+    "stats": {
+     "flip": "no",
+     "orn": "none"
+    },
+    "process": {
+     "flip": "no",
+     "orn": "line",
+     "plane": "flat"
+    },
+    "reviews": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "layered"
+    },
+    "logos": {
+     "orn": "grid"
+    },
+    "cta": {
+     "flip": "no",
+     "orn": "ring",
+     "align": "center",
+     "plane": "layered"
+    },
+    "pageHero": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "flat"
+    },
+    "footer": {
+     "orn": "none",
+     "align": "center",
+     "plane": "layered"
+    },
+    "motion": {
+     "reveal": "scale",
+     "pace": "even"
+    }
+   },
+   "why": "A deep green ground and refined glass cards create a premium, organic atmosphere that elevates the brand's fresh green identity into a sophisticated, high-end interior design experience.",
+   "model": "qwen/qwen3.8-27b"
+  },
   "problems": []
  },
- "choice": {
-  "accent": "#006600",
-  "ground": "green",
-  "fontPair": "own-poppins-roboto",
-  "motion": "drift",
-  "radius": "soft",
-  "mode": "light",
-  "rhythm": "ground-first",
-  "shape": "pill",
-  "cards": "glass",
-  "buttons": "pill",
-  "heads": "caps",
-  "eyebrow": "dot",
-  "texture": "grain",
-  "recipe": {
-   "hero": "arch",
-   "about": "stack",
-   "services": "tiles",
-   "highlights": "cards",
-   "projects": "wall",
-   "stats": "inline",
-   "process": "cards",
-   "reviews": "grid",
-   "logos": "cards",
-   "cta": "card",
-   "pageHero": "mosaic",
-   "footer": "panel"
-  },
-  "params": {
-   "hero": {
-    "flip": "no",
-    "orn": "line",
-    "plane": "layered"
-   },
-   "about": {
-    "flip": "no",
-    "orn": "none",
-    "plane": "flat"
-   },
-   "services": {
-    "ratio": "square",
-    "orn": "none",
-    "align": "start",
-    "plane": "flat"
-   },
-   "highlights": {
-    "flip": "no",
-    "ratio": "auto",
-    "orn": "none",
-    "plane": "layered"
-   },
-   "projects": {
-    "ratio": "auto",
-    "orn": "none",
-    "align": "start",
-    "plane": "flat"
-   },
-   "stats": {
-    "flip": "no",
-    "orn": "none"
-   },
-   "process": {
-    "orn": "line",
-    "align": "start",
-    "plane": "flat"
-   },
-   "reviews": {
-    "orn": "none",
-    "align": "start",
-    "plane": "flat"
-   },
-   "logos": {
-    "orn": "none",
-    "align": "start",
-    "plane": "flat"
-   },
-   "cta": {
-    "flip": "no",
-    "orn": "none",
-    "align": "start",
-    "plane": "layered"
-   },
-   "pageHero": {
-    "flip": "no",
-    "orn": "none",
-    "plane": "flat"
-   },
-   "footer": {
-    "orn": "none",
-    "align": "start",
-    "plane": "layered"
-   },
-   "motion": {
-    "reveal": "rise",
-    "pace": "even"
-   }
-  },
-  "why": "A premium, soft‑rounded design anchored in a deep green accent and layered glass elements showcases Pristine Interno’s modern, high‑end interior expertise while staying distinct from existing portfolios.",
-  "model": "openai/gpt-oss-120b"
- },
- "uniqueness": [
-  "looked too much like Nestova Interiors: now light mode, green ground, arch hero, 21 of 23 choices differ",
-  "looked too much like B & B Associates: now light mode, green ground, arch hero, 22 of 23 choices differ",
-  "the built design looked alike: hero fullbleed -> arch, rhythm band-first -> ground-first"
- ],
  "layouts": {
   "hero": {
-   "variant": "arch",
+   "variant": "panorama",
    "params": {
     "flip": "no",
+    "ratio": "wide",
     "orn": "line",
-    "plane": "layered"
+    "align": "center"
    },
    "why": "model"
   },
   "about": {
-   "variant": "stack",
+   "variant": "quote",
    "params": {
-    "flip": "no",
-    "orn": "none",
-    "plane": "flat"
+    "flip": "yes",
+    "ratio": "tall",
+    "orn": "ring",
+    "align": "start"
    },
    "why": "model"
   },
   "services": {
-   "variant": "tiles",
+   "variant": "accordion",
    "params": {
+    "flip": "no",
     "ratio": "square",
-    "orn": "none",
-    "align": "start",
-    "plane": "flat"
+    "orn": "grid",
+    "align": "start"
    },
    "why": "model"
   },
   "highlights": {
-   "variant": "cards",
-   "shown": false
-  },
-  "projects": {
-   "variant": "wall",
+   "variant": "ribbon",
    "params": {
-    "ratio": "auto",
-    "orn": "none",
-    "align": "start",
+    "orn": "line",
+    "align": "center",
     "plane": "flat"
    },
    "why": "model"
+  },
+  "projects": {
+   "variant": "mosaic",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "why": "feature is used by sn-space-studio-concept"
   },
   "stats": {
    "variant": "inline",
    "shown": false
   },
   "process": {
-   "variant": "cards",
+   "variant": "zigzag",
    "shown": false
   },
   "reviews": {
-   "variant": "grid",
+   "variant": "marquee",
    "params": {
+    "flip": "no",
     "orn": "none",
-    "align": "start",
-    "plane": "flat"
+    "plane": "layered"
    },
-   "why": "model"
+   "why": "model variant, parameters changed"
   },
   "logos": {
-   "variant": "cards",
+   "variant": "wall",
    "shown": false
   },
   "cta": {
    "variant": "card",
    "params": {
     "flip": "no",
-    "orn": "none",
-    "align": "start",
+    "orn": "ring",
+    "align": "center",
     "plane": "layered"
    },
    "why": "model"
   },
   "pageHero": {
-   "variant": "mosaic",
+   "variant": "framed",
    "params": {
     "flip": "no",
     "orn": "none",
     "plane": "flat"
    },
-   "why": "model"
+   "why": "model variant, parameters changed"
   },
   "footer": {
    "variant": "panel",
    "params": {
     "orn": "none",
-    "align": "start",
+    "align": "center",
     "plane": "layered"
    },
    "why": "model"
@@ -217,10 +215,10 @@
   "motion": {
    "variant": "drift",
    "params": {
-    "reveal": "rise",
+    "reveal": "scale",
     "pace": "even"
    },
-   "why": "model"
+   "why": "model variant, parameters changed"
   }
  },
  "capacity": {
@@ -228,57 +226,57 @@
    "variants": 9,
    "unusedVariants": 0,
    "layouts": 324,
-   "usedLayouts": 11,
-   "unusedLayouts": 313
+   "usedLayouts": 15,
+   "unusedLayouts": 309
   },
   "about": {
    "variants": 7,
    "unusedVariants": 0,
    "layouts": 312,
-   "usedLayouts": 9,
-   "unusedLayouts": 303
+   "usedLayouts": 13,
+   "unusedLayouts": 299
   },
   "services": {
    "variants": 8,
-   "unusedVariants": 2,
+   "unusedVariants": 0,
    "layouts": 352,
-   "usedLayouts": 11,
-   "unusedLayouts": 341
+   "usedLayouts": 15,
+   "unusedLayouts": 337
   },
   "highlights": {
    "variants": 7,
-   "unusedVariants": 2,
+   "unusedVariants": 0,
    "layouts": 156,
-   "usedLayouts": 6,
-   "unusedLayouts": 150
+   "usedLayouts": 9,
+   "unusedLayouts": 147
   },
   "projects": {
    "variants": 8,
-   "unusedVariants": 2,
+   "unusedVariants": 0,
    "layouts": 352,
-   "usedLayouts": 7,
-   "unusedLayouts": 345
+   "usedLayouts": 9,
+   "unusedLayouts": 343
   },
   "stats": {
    "variants": 6,
-   "unusedVariants": 3,
+   "unusedVariants": 1,
    "layouts": 114,
-   "usedLayouts": 6,
-   "unusedLayouts": 108
+   "usedLayouts": 9,
+   "unusedLayouts": 105
   },
   "process": {
    "variants": 6,
-   "unusedVariants": 3,
+   "unusedVariants": 2,
    "layouts": 88,
-   "usedLayouts": 3,
-   "unusedLayouts": 85
+   "usedLayouts": 4,
+   "unusedLayouts": 84
   },
   "reviews": {
    "variants": 6,
-   "unusedVariants": 1,
+   "unusedVariants": 0,
    "layouts": 128,
-   "usedLayouts": 5,
-   "unusedLayouts": 123
+   "usedLayouts": 7,
+   "unusedLayouts": 121
   },
   "logos": {
    "variants": 6,
@@ -291,29 +289,29 @@
    "variants": 7,
    "unusedVariants": 0,
    "layouts": 88,
-   "usedLayouts": 11,
-   "unusedLayouts": 77
+   "usedLayouts": 15,
+   "unusedLayouts": 73
   },
   "pageHero": {
    "variants": 7,
    "unusedVariants": 0,
    "layouts": 154,
-   "usedLayouts": 10,
-   "unusedLayouts": 144
+   "usedLayouts": 14,
+   "unusedLayouts": 140
   },
   "footer": {
    "variants": 6,
    "unusedVariants": 0,
    "layouts": 56,
-   "usedLayouts": 10,
-   "unusedLayouts": 46
+   "usedLayouts": 14,
+   "unusedLayouts": 42
   },
   "motion": {
    "variants": 6,
    "unusedVariants": 0,
    "layouts": 48,
-   "usedLayouts": 11,
-   "unusedLayouts": 37
+   "usedLayouts": 15,
+   "unusedLayouts": 33
   }
  },
  "spec": {
@@ -323,112 +321,111 @@
    "raised": "#1f2e26",
    "ink": "#e9f2ed",
    "muted": "#a1afa8",
-   "accent": "#006600",
+   "accent": "#0a870a",
    "accentInk": "#ffffff",
-   "accentText": "#00ad00",
+   "accentText": "#0cad0c",
    "paper": "#f0f8f0",
    "paperInk": "#141f1a",
    "paperMuted": "#5c6760",
-   "paperAccent": "#006600"
+   "paperAccent": "#087408"
   },
   "fonts": {
    "display": "Poppins",
-   "body": "Roboto",
-   "css": "https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Roboto:wght@400;600&display=swap",
+   "body": "Poppins",
+   "css": "https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap",
    "weight": 600
   },
   "motion": "drift",
   "radius": "soft",
   "home": "practice",
   "pageImages": {
-   "about": "m021",
-   "products": "m026",
-   "services": "m002",
-   "process": "m017",
-   "careers": "m018",
-   "gallery": "m001",
-   "clients": "m010",
-   "team": "m015",
-   "news": "m025",
-   "blog": "m014",
-   "contact": "m003"
+   "about": "m018",
+   "products": "m015",
+   "services": "m025",
+   "process": "m014",
+   "careers": "m027",
+   "gallery": "m016",
+   "clients": "m024",
+   "team": "m010",
+   "news": "m017",
+   "blog": "m003",
+   "contact": "m018"
   },
-  "fontPair": "own-poppins-roboto",
+  "fontPair": "own-poppins",
   "ground": "green",
-  "brandAccent": "#006600",
+  "brandAccent": "#0a8c0a",
   "mode": "light",
   "rhythm": "ground-first",
-  "shape": "pill",
+  "shape": "soft",
   "cards": "glass",
-  "buttons": "pill",
-  "heads": "caps",
+  "buttons": "soft",
+  "heads": "italic",
   "eyebrow": "dot",
   "texture": "grain",
   "recipe": {
-   "hero": "arch",
-   "about": "stack",
-   "services": "tiles",
-   "highlights": "cards",
-   "projects": "wall",
+   "hero": "panorama",
+   "about": "quote",
+   "services": "accordion",
+   "highlights": "ribbon",
+   "projects": "mosaic",
    "stats": "inline",
-   "process": "cards",
-   "reviews": "grid",
-   "logos": "cards",
+   "process": "zigzag",
+   "reviews": "marquee",
+   "logos": "wall",
    "cta": "card",
-   "pageHero": "mosaic",
+   "pageHero": "framed",
    "footer": "panel"
   },
   "params": {
    "hero": {
     "flip": "no",
+    "ratio": "wide",
     "orn": "line",
-    "plane": "layered"
+    "align": "center"
    },
    "about": {
-    "flip": "no",
-    "orn": "none",
-    "plane": "flat"
+    "flip": "yes",
+    "ratio": "tall",
+    "orn": "ring",
+    "align": "start"
    },
    "services": {
+    "flip": "no",
     "ratio": "square",
-    "orn": "none",
-    "align": "start",
-    "plane": "flat"
+    "orn": "grid",
+    "align": "start"
    },
    "highlights": {
+    "orn": "line",
+    "align": "center",
+    "plane": "flat"
+   },
+   "projects": {
     "orn": "none",
     "align": "start",
     "plane": "layered"
-   },
-   "projects": {
-    "ratio": "auto",
-    "orn": "none",
-    "align": "start",
-    "plane": "flat"
    },
    "stats": {
     "orn": "none",
     "align": "start"
    },
    "process": {
+    "flip": "no",
     "orn": "line",
-    "align": "start",
     "plane": "flat"
    },
    "reviews": {
+    "flip": "no",
     "orn": "none",
-    "align": "start",
-    "plane": "flat"
+    "plane": "layered"
    },
    "logos": {
-    "orn": "none",
-    "align": "start",
-    "plane": "flat"
+    "orn": "grid"
    },
    "cta": {
     "flip": "no",
-    "orn": "none",
-    "align": "start",
+    "orn": "ring",
+    "align": "center",
     "plane": "layered"
    },
    "pageHero": {
@@ -438,58 +435,66 @@
    },
    "footer": {
     "orn": "none",
-    "align": "start",
+    "align": "center",
     "plane": "layered"
    },
    "motion": {
-    "reveal": "rise",
+    "reveal": "scale",
     "pace": "even"
    }
   },
   "layout": {
    "hero": {
-    "variant": "arch",
+    "variant": "panorama",
     "params": {
      "flip": "no",
+     "ratio": "wide",
      "orn": "line",
-     "plane": "layered"
+     "align": "center"
     }
    },
    "about": {
-    "variant": "stack",
+    "variant": "quote",
     "params": {
-     "flip": "no",
-     "orn": "none",
-     "plane": "flat"
+     "flip": "yes",
+     "ratio": "tall",
+     "orn": "ring",
+     "align": "start"
     }
    },
    "services": {
-    "variant": "tiles",
+    "variant": "accordion",
     "params": {
+     "flip": "no",
      "ratio": "square",
-     "orn": "none",
-     "align": "start",
+     "orn": "grid",
+     "align": "start"
+    }
+   },
+   "highlights": {
+    "variant": "ribbon",
+    "params": {
+     "orn": "line",
+     "align": "center",
      "plane": "flat"
     }
    },
-   "highlights": null,
    "projects": {
-    "variant": "wall",
+    "variant": "mosaic",
     "params": {
-     "ratio": "auto",
      "orn": "none",
      "align": "start",
-     "plane": "flat"
+     "plane": "layered"
     }
    },
    "stats": null,
    "process": null,
    "reviews": {
-    "variant": "grid",
+    "variant": "marquee",
     "params": {
+     "flip": "no",
      "orn": "none",
-     "align": "start",
-     "plane": "flat"
+     "plane": "layered"
     }
    },
    "logos": null,
@@ -497,13 +502,13 @@
     "variant": "card",
     "params": {
      "flip": "no",
-     "orn": "none",
-     "align": "start",
+     "orn": "ring",
+     "align": "center",
      "plane": "layered"
     }
    },
    "pageHero": {
-    "variant": "mosaic",
+    "variant": "framed",
     "params": {
      "flip": "no",
      "orn": "none",
@@ -514,19 +519,19 @@
     "variant": "panel",
     "params": {
      "orn": "none",
-     "align": "start",
+     "align": "center",
      "plane": "layered"
     }
    },
    "motion": {
     "variant": "drift",
     "params": {
-     "reveal": "rise",
+     "reveal": "scale",
      "pace": "even"
     }
    }
   },
-  "note": "A premium, soft‑rounded design anchored in a deep green accent and layered glass elements showcases Pristine Interno’s modern, high‑end interior expertise while staying distinct from existing portfolios. (chosen by openai/gpt-oss-120b; brand colours #08f008)"
+  "note": "A deep green ground and refined glass cards create a premium, organic atmosphere that elevates the brand's fresh green identity into a sophisticated, high-end interior design experience. (chosen by qwen/qwen3.8-27b; brand colours #08f008)"
  },
  "contrast": [
   {
@@ -543,15 +548,15 @@
   },
   {
    "pair": "accentText on bg",
-   "ratio": 6.06
+   "ratio": 6.07
   },
   {
    "pair": "accentText on surface",
-   "ratio": 5.45
+   "ratio": 5.47
   },
   {
    "pair": "accentInk on accent",
-   "ratio": 7.24
+   "ratio": 4.68
   },
   {
    "pair": "paperInk on paper",
@@ -563,7 +568,7 @@
   },
   {
    "pair": "paperAccent on paper",
-   "ratio": 6.69
+   "ratio": 5.52
   },
   {
    "pair": "paperMuted on paperSurface",
@@ -571,7 +576,7 @@
   },
   {
    "pair": "paperAccent on paperSurface",
-   "ratio": 5.84
+   "ratio": 4.82
   }
  ]
 }

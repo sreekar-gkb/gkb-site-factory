@@ -19,7 +19,7 @@
    "linkedin": "https://www.linkedin.com/in/soumyarmohapatro/"
   },
   "map": "",
-  "city": "Hyderabad",
+  "city": "",
   "geo": {
    "lat": 17.399647,
    "lng": 78.351242
@@ -27,9 +27,9 @@
  },
  "logo": "/media/logo.webp",
  "hero": {
-  "heading": "Enhance Your Home Style",
-  "sub": "Our goal is to create inspiring and functional spaces that exceed our clients' expectations while reflecting their unique style and personality.",
-  "image": "m017",
+  "heading": "Pristine Interno.",
+  "sub": "Enhance Your Home Style",
+  "image": "m001",
   "ctas": [
    "Call Now",
    "Contact Us Now"
@@ -43,7 +43,7 @@
    "Our team of experienced designers and decorators have the expertise to transform any space into a beautiful and functional area that suits your lifestyle. From concept to completion, we work closely with our clients to ensure that every detail is tailored to their individual preferences.",
    "Our commitment to exceptional customer service sets us apart from other interior design companies. We pride ourselves on delivering projects on time and within budget, and our goal is to exceed your expectations at every stage of the design process."
   ],
-  "image": "m019",
+  "image": "m003",
   "link": "Read more"
  },
  "services": {
@@ -71,17 +71,34 @@
    }
   ]
  },
+ "highlights": {
+  "heading": "Creating Inspiring and Functional Spaces",
+  "items": [
+   {
+    "title": "Creating Inspiring and Functional Spaces",
+    "text": "Our goal is to create inspiring and functional spaces that exceed our clients' expectations while reflecting their unique style and personality."
+   },
+   {
+    "title": "Exceptional Customer Service",
+    "text": "Our goal is to provide exceptional customer service by working closely with our clients and delivering projects on time and within budget."
+   },
+   {
+    "title": "Affordable Design Solutions",
+    "text": "Our goal is to provide affordable design solutions without compromising on quality, making good design accessible to everyone."
+   }
+  ]
+ },
  "featured": {
   "heading": "Portfolio",
   "images": [
-   "m021",
-   "m026",
-   "m002",
-   "m017",
    "m018",
-   "m001",
-   "m010",
-   "m015"
+   "m015",
+   "m025",
+   "m014",
+   "m027",
+   "m016",
+   "m024",
+   "m010"
   ]
  },
  "testimonials": {
@@ -119,13 +136,36 @@
     "paragraphs": [
      "As a Creative Designer, I transform spaces into stunning experiences, blending civil engineering with innovative interior design. I understand clients' dreams and use the latest tools to bring them to life, managing every detail with care. My eco-friendly, stylish designs create lasting, life-improving spaces. Driven by excellence, I exceed expectations, staying ahead of trends to craft unique, inspiring solutions."
     ],
-    "image": "m005"
+    "image": "m004"
    },
    {
     "name": "Smita",
     "role": "Visionary",
     "paragraphs": [
      "Growing up, I embraced independence and a belief in destiny, which guided me to the teaching field. But, my passion for design led me to start Pristine Interno, where I specialize in creating personalized interiors that blend beauty with functionality. Through my studio, I aim to make sophisticated, artfully designed homes accessible, transforming everyday living spaces into unique environments. My vision is to blend innovation with tradition, weaving textures, colors, and concepts with soulful elegance to craft inspiring living spaces."
+    ],
+    "image": "m005"
+   }
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": "Portfolio",
+    "images": [
+     "m015",
+     "m016",
+     "m017",
+     "m018",
+     "m019",
+     "m020",
+     "m021",
+     "m022",
+     "m023",
+     "m024",
+     "m025",
+     "m026",
+     "m027"
     ]
    }
   ]
@@ -134,13 +174,7 @@
   "heading": "Need to chat?",
   "intro": "Looking to transform your space into a beautiful and functional environment? Let us bring your vision to life. Contact us today to discuss your interior design needs with our experts and schedule a consultation."
  },
- "labels": {
-  "about": "About",
-  "services": "Services",
-  "gallery": "Portfolio",
-  "team": "Team",
-  "contact": "Contact"
- },
+ "labels": {},
  "footer": {
   "about": "Welcome to Pristine Interno, a leading interior design company that is dedicated to creating beautiful, functional and unique spaces that reflect your style and personality. We specialize in providing personalized design solutions that cater to your specific needs and budget.",
   "services": [
@@ -158,13 +192,6 @@
    "alt": "Enhance Your Home Style by Pristine Interno, photo 1"
   },
   {
-   "id": "m002",
-   "src": "/media/m002.webp",
-   "w": 1920,
-   "h": 2234,
-   "alt": "Enhance Your Home Style by Pristine Interno, photo 2"
-  },
-  {
    "id": "m003",
    "src": "/media/m003.webp",
    "w": 1024,
@@ -176,63 +203,49 @@
    "src": "/media/m004.webp",
    "w": 754,
    "h": 723,
-   "alt": "Our Company by Pristine Interno, photo 1"
+   "alt": "Mounika, Creative Outlet"
   },
   {
    "id": "m005",
    "src": "/media/m005.webp",
    "w": 484,
    "h": 484,
-   "alt": "Mounika, Creative Outlet"
+   "alt": "Smita, Visionary"
+  },
+  {
+   "id": "m006",
+   "src": "/media/m006.webp",
+   "w": 420,
+   "h": 105,
+   "alt": "Creating Inspiring and Functional Spaces by Pristine Interno, photo 1"
   },
   {
    "id": "m007",
    "src": "/media/m007.webp",
    "w": 863,
    "h": 162,
-   "alt": "Creating Inspiring and Functional Spaces by Pristine Interno, photo 1"
+   "alt": "Creating Inspiring and Functional Spaces by Pristine Interno, photo 2"
   },
   {
    "id": "m008",
    "src": "/media/m008.webp",
    "w": 836,
    "h": 254,
-   "alt": "Creating Inspiring and Functional Spaces by Pristine Interno, photo 2"
+   "alt": "Creating Inspiring and Functional Spaces by Pristine Interno, photo 3"
   },
   {
    "id": "m009",
    "src": "/media/m009.webp",
    "w": 509,
    "h": 164,
-   "alt": "Creating Inspiring and Functional Spaces by Pristine Interno, photo 3"
+   "alt": "Creating Inspiring and Functional Spaces by Pristine Interno, photo 4"
   },
   {
    "id": "m010",
    "src": "/media/m010.webp",
    "w": 1000,
    "h": 1500,
-   "alt": "Creating Inspiring and Functional Spaces by Pristine Interno, photo 4"
-  },
-  {
-   "id": "m011",
-   "src": "/media/m011.webp",
-   "w": 1024,
-   "h": 1024,
    "alt": "Creating Inspiring and Functional Spaces by Pristine Interno, photo 5"
-  },
-  {
-   "id": "m012",
-   "src": "/media/m012.webp",
-   "w": 512,
-   "h": 512,
-   "alt": "Exceptional Customer Service by Pristine Interno, photo 1"
-  },
-  {
-   "id": "m013",
-   "src": "/media/m013.webp",
-   "w": 512,
-   "h": 512,
-   "alt": "Affordable Design Solutions by Pristine Interno, photo 1"
   },
   {
    "id": "m014",
@@ -246,91 +259,91 @@
    "src": "/media/m015.webp",
    "w": 1280,
    "h": 960,
-   "alt": "Our Numbers Speak for Themselves by Pristine Interno, photo 1"
+   "alt": "Portfolio by Pristine Interno, photo 1"
   },
   {
    "id": "m016",
    "src": "/media/m016.webp",
    "w": 1920,
    "h": 2560,
-   "alt": "Our Numbers Speak for Themselves by Pristine Interno, photo 2"
+   "alt": "Portfolio by Pristine Interno, photo 2"
   },
   {
    "id": "m017",
    "src": "/media/m017.webp",
    "w": 1920,
    "h": 1440,
-   "alt": "Our Numbers Speak for Themselves by Pristine Interno, photo 3"
+   "alt": "Portfolio by Pristine Interno, photo 3"
   },
   {
    "id": "m018",
    "src": "/media/m018.webp",
    "w": 1920,
    "h": 1440,
-   "alt": "Our Numbers Speak for Themselves by Pristine Interno, photo 4"
+   "alt": "Portfolio by Pristine Interno, photo 4"
   },
   {
    "id": "m019",
    "src": "/media/m019.webp",
    "w": 1920,
    "h": 2560,
-   "alt": "Our Numbers Speak for Themselves by Pristine Interno, photo 5"
+   "alt": "Portfolio by Pristine Interno, photo 5"
   },
   {
    "id": "m020",
    "src": "/media/m020.webp",
    "w": 960,
    "h": 1280,
-   "alt": "Our Numbers Speak for Themselves by Pristine Interno, photo 6"
+   "alt": "Portfolio by Pristine Interno, photo 6"
   },
   {
    "id": "m021",
    "src": "/media/m021.webp",
    "w": 1920,
    "h": 2560,
-   "alt": "Our Numbers Speak for Themselves by Pristine Interno, photo 7"
+   "alt": "Portfolio by Pristine Interno, photo 7"
   },
   {
    "id": "m022",
    "src": "/media/m022.webp",
    "w": 960,
    "h": 1280,
-   "alt": "Our Numbers Speak for Themselves by Pristine Interno, photo 8"
+   "alt": "Portfolio by Pristine Interno, photo 8"
   },
   {
    "id": "m023",
    "src": "/media/m023.webp",
    "w": 960,
    "h": 1280,
-   "alt": "Our Numbers Speak for Themselves by Pristine Interno, photo 9"
+   "alt": "Portfolio by Pristine Interno, photo 9"
   },
   {
    "id": "m024",
    "src": "/media/m024.webp",
    "w": 960,
    "h": 1280,
-   "alt": "Our Numbers Speak for Themselves by Pristine Interno, photo 10"
+   "alt": "Portfolio by Pristine Interno, photo 10"
   },
   {
    "id": "m025",
    "src": "/media/m025.webp",
    "w": 1280,
    "h": 960,
-   "alt": "Our Numbers Speak for Themselves by Pristine Interno, photo 11"
+   "alt": "Portfolio by Pristine Interno, photo 11"
   },
   {
    "id": "m026",
    "src": "/media/m026.webp",
    "w": 1920,
    "h": 2560,
-   "alt": "Our Numbers Speak for Themselves by Pristine Interno, photo 12"
+   "alt": "Portfolio by Pristine Interno, photo 12"
   },
   {
    "id": "m027",
    "src": "/media/m027.webp",
    "w": 975,
    "h": 550,
-   "alt": "Testimonials by Pristine Interno, photo 1"
+   "alt": "Portfolio by Pristine Interno, photo 13"
   },
   {
    "id": "m028",
@@ -378,8 +391,7 @@
      "paragraphs": [],
      "list": [],
      "images": [
-      "m001",
-      "m002"
+      "m001"
      ]
     },
     {
@@ -417,11 +429,11 @@
      ],
      "list": [],
      "images": [
+      "m006",
       "m007",
       "m008",
       "m009",
-      "m010",
-      "m011"
+      "m010"
      ]
     },
     {
@@ -430,9 +442,7 @@
       "Our goal is to provide exceptional customer service by working closely with our clients and delivering projects on time and within budget."
      ],
      "list": [],
-     "images": [
-      "m012"
-     ]
+     "images": []
     },
     {
      "heading": "Affordable Design Solutions",
@@ -440,9 +450,7 @@
       "Our goal is to provide affordable design solutions without compromising on quality, making good design accessible to everyone."
      ],
      "list": [],
-     "images": [
-      "m013"
-     ]
+     "images": []
     },
     {
      "heading": "Services",
