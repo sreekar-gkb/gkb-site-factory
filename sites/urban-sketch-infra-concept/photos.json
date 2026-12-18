@@ -1,23 +1,28 @@
 {
- "source": "size rules (no vision model)",
- "hero": "m052",
- "intro": "m047",
+ "source": "gemini-3.8-flash",
+ "hero": "m260",
+ "intro": "m001",
  "featured": [
-  "m052",
-  "m001",
-  "m006",
-  "m010",
-  "m051",
-  "m257",
-  "m103",
-  "m105"
+  "m080",
+  "m102",
+  "m180",
+  "m200",
+  "m209",
+  "m223",
+  "m246",
+  "m253"
  ],
  "logos": [
   "m025",
+  "m026",
   "m027",
   "m028",
   "m029",
+  "m030",
+  "m031",
+  "m032",
   "m033",
+  "m034",
   "m035",
   "m036",
   "m037",
@@ -27,17 +32,30 @@
   "m041",
   "m042",
   "m055",
+  "m056",
   "m057",
+  "m058",
   "m059",
+  "m060",
   "m061",
+  "m062",
   "m063",
   "m064",
+  "m065",
   "m066",
   "m067",
   "m068",
   "m069",
-  "m070"
+  "m070",
+  "m071"
  ],
  "people": [],
- "decorative": []
+ "decorative": [
+  "m006",
+  "m010",
+  "m044",
+  "m051",
+  "m052"
+ ],
+ "notes": "Features clean, high-resolution renders and wide residential installation photos along with numerous client development logos."
 }

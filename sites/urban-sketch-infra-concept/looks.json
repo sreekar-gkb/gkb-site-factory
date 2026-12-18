@@ -1,0 +1,47 @@
+{
+ "passed": true,
+ "limit": {
+  "structure": 0.93,
+  "colour": 0.96
+ },
+ "compared": 15,
+ "closest": [
+  {
+   "site": "tanmaya-interiors-concept",
+   "desktop": {
+    "structure": 0.934,
+    "colour": 0.856
+   },
+   "phone": {
+    "structure": 0.898,
+    "colour": 0.783
+   },
+   "tooAlike": false
+  },
+  {
+   "site": "sri-aaradhya-interiors-concept",
+   "desktop": {
+    "structure": 0.925,
+    "colour": 0.76
+   },
+   "phone": {
+    "structure": 0.261,
+    "colour": 0.415
+   },
+   "tooAlike": false
+  },
+  {
+   "site": "nestova-interiors-concept",
+   "desktop": {
+    "structure": 0.709,
+    "colour": 0.922
+   },
+   "phone": {
+    "structure": 0.89,
+    "colour": 0.893
+   },
+   "tooAlike": false
+  }
+ ],
+ "alike": []
+}

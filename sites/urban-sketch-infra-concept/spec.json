@@ -5,13 +5,13 @@
   "raised": "#292624",
   "ink": "#f2ede9",
   "muted": "#afa8a1",
-  "accent": "#2e5a3e",
+  "accent": "#2a5a3e",
   "accentInk": "#ffffff",
-  "accentText": "#519e6d",
-  "paper": "#f0f7f3",
+  "accentText": "#4aa06e",
+  "paper": "#f0f8f3",
   "paperInk": "#1c1917",
   "paperMuted": "#6a635e",
-  "paperAccent": "#2e5a3e"
+  "paperAccent": "#2a5a3e"
  },
  "fonts": {
   "display": "Montserrat",
@@ -19,105 +19,105 @@
   "css": "https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Arimo:wght@400;600&display=swap",
   "weight": 600
  },
- "motion": "drift",
+ "motion": "cinematic",
  "radius": "round",
  "home": "practice",
  "pageImages": {
-  "about": "m072",
+  "about": "m001",
   "products": "m001",
   "services": "m001",
   "process": "m001",
   "careers": "m001",
   "gallery": "m001",
   "clients": "m001",
-  "team": "m257",
-  "news": "m006",
-  "blog": "m051",
+  "team": "m001",
+  "news": "m260",
+  "blog": "m001",
   "contact": "m001"
  },
  "fontPair": "own-montserrat-arimo",
  "ground": "neutral",
- "brandAccent": "#2e5a3e",
+ "brandAccent": "#2a5a3e",
  "mode": "light",
  "rhythm": "ground-first",
  "shape": "pill",
- "cards": "outline",
+ "cards": "glass",
  "buttons": "pill",
  "heads": "italic",
  "eyebrow": "dot",
  "texture": "grain",
  "recipe": {
-  "hero": "editorial",
-  "about": "stack",
-  "services": "stack",
-  "highlights": "photo",
-  "projects": "grid",
-  "stats": "cards",
-  "process": "cards",
+  "hero": "stack",
+  "about": "badge",
+  "services": "tiles",
+  "highlights": "ribbon",
+  "projects": "collage",
+  "stats": "ticker",
+  "process": "accordion",
   "reviews": "spotlight",
-  "logos": "cards",
-  "cta": "minimal",
+  "logos": "rows",
+  "cta": "accent",
   "pageHero": "centered",
-  "footer": "panel"
+  "footer": "wordmark"
  },
  "params": {
   "hero": {
-   "align": "center"
+   "ratio": "auto",
+   "orn": "none",
+   "align": "start",
+   "plane": "layered"
   },
   "about": {
    "flip": "no",
-   "orn": "none",
-   "plane": "flat"
+   "ratio": "auto",
+   "orn": "line"
   },
   "services": {
-   "flip": "no",
    "ratio": "auto",
    "orn": "none",
-   "plane": "flat"
+   "align": "center",
+   "plane": "layered"
   },
   "highlights": {
-   "flip": "no",
-   "ratio": "auto",
    "orn": "none",
+   "align": "center",
    "plane": "flat"
   },
   "projects": {
    "ratio": "auto",
    "orn": "none",
-   "plane": "flat"
+   "align": "center",
+   "plane": "layered"
   },
   "stats": {
-   "orn": "none",
-   "align": "center",
-   "plane": "flat"
+   "flip": "no",
+   "orn": "none"
   },
   "process": {
+   "flip": "no",
    "orn": "none",
-   "align": "start",
-   "plane": "flat"
+   "align": "center"
   },
   "reviews": {
    "orn": "none",
    "align": "center"
   },
   "logos": {
-   "orn": "none",
-   "align": "center",
-   "plane": "flat"
+   "flip": "no",
+   "orn": "none"
   },
   "cta": {
-   "orn": "line",
+   "orn": "none",
    "align": "center"
   },
   "pageHero": {
    "ratio": "auto",
    "orn": "none",
-   "plane": "flat"
+   "plane": "layered"
   },
   "footer": {
    "orn": "none",
-   "align": "center",
-   "plane": "flat"
+   "align": "center"
   },
   "motion": {
    "reveal": "fade",
@@ -126,74 +126,75 @@
  },
  "layout": {
   "hero": {
-   "variant": "editorial",
+   "variant": "stack",
    "params": {
-    "align": "center"
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
    }
   },
   "about": {
-   "variant": "stack",
+   "variant": "badge",
    "params": {
     "flip": "no",
-    "orn": "none",
-    "plane": "flat"
+    "ratio": "auto",
+    "orn": "line"
    }
   },
   "services": {
-   "variant": "stack",
+   "variant": "tiles",
    "params": {
-    "flip": "no",
     "ratio": "auto",
     "orn": "none",
-    "plane": "flat"
+    "align": "center",
+    "plane": "layered"
    }
   },
   "highlights": {
-   "variant": "photo",
+   "variant": "ribbon",
    "params": {
-    "flip": "no",
-    "ratio": "auto",
     "orn": "none",
+    "align": "center",
     "plane": "flat"
    }
   },
   "projects": {
-   "variant": "grid",
+   "variant": "collage",
    "params": {
     "ratio": "auto",
     "orn": "none",
-    "plane": "flat"
+    "align": "center",
+    "plane": "layered"
    }
   },
   "stats": {
-   "variant": "cards",
+   "variant": "ticker",
    "params": {
-    "orn": "none",
-    "align": "center",
-    "plane": "flat"
+    "flip": "no",
+    "orn": "none"
    }
   },
   "process": {
-   "variant": "cards",
+   "variant": "accordion",
    "params": {
+    "flip": "no",
     "orn": "none",
-    "align": "start",
-    "plane": "flat"
+    "align": "center"
    }
   },
   "reviews": null,
   "logos": {
-   "variant": "cards",
+   "variant": "rows",
    "params": {
-    "orn": "none",
-    "align": "center",
-    "plane": "flat"
+    "flip": "no",
+    "orn": "none"
    }
   },
   "cta": {
-   "variant": "minimal",
+   "variant": "accent",
    "params": {
-    "orn": "line",
+    "orn": "none",
     "align": "center"
    }
   },
@@ -202,24 +203,23 @@
    "params": {
     "ratio": "auto",
     "orn": "none",
-    "plane": "flat"
+    "plane": "layered"
    }
   },
   "footer": {
-   "variant": "panel",
+   "variant": "wordmark",
    "params": {
     "orn": "none",
-    "align": "center",
-    "plane": "flat"
+    "align": "center"
    }
   },
   "motion": {
-   "variant": "drift",
+   "variant": "cinematic",
    "params": {
     "reveal": "fade",
     "pace": "brisk"
    }
   }
  },
- "note": "A premium, green‑accented design with rounded pill shapes, elegant editorial hero and layered cards highlights Urban Sketch Infra’s high‑end, architectural expertise while staying fresh and airy for a light‑mode site. (chosen by openai/gpt-oss-120b; brand colours #407c51)"
+ "note": "A premium, green‑toned design with rounded pill shapes, glass cards and cinematic motion highlights Urban Sketch Infra’s upscale interior expertise while staying distinct from peer studios. (chosen by openai/gpt-oss-120b; brand colours #407c51)"
 }

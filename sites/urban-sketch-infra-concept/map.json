@@ -1,16 +1,23 @@
 {
- "decorative": [],
+ "decorative": [
+  "m006",
+  "m010",
+  "m044",
+  "m051",
+  "m052"
+ ],
  "business": {
   "phones": [
    "9396580111",
    "9966668448"
   ],
   "emails": [
-   "urbansketchinfra@gmail.com"
+   "urbansketchinfra@gmail.com",
+   "urbansketchinfra@gmail.com."
   ],
   "address": [
    "/contact-us",
-   2
+   3
   ]
  },
  "description": [
@@ -24,9 +31,9 @@
   ],
   "sub": [
    "/",
-   10
+   21
   ],
-  "image": "m052",
+  "image": "m001",
   "ctas": [
    "Call Now",
    "Free Consultation"
@@ -36,15 +43,24 @@
   "items": [
    [
     "1500",
-    "Factory size (sq ft)"
+    [
+     "/",
+     31
+    ]
    ],
    [
     "20",
-    "Years of carpentry expertise"
+    [
+     "/",
+     33
+    ]
    ],
    [
     "10,00,000",
-    "Sq ft constructed"
+    [
+     "/",
+     22
+    ]
    ]
   ]
  },
@@ -52,7 +68,7 @@
   "eyebrow": "About",
   "heading": [
    "/",
-   25
+   12
   ],
   "paragraphs": [
    [
@@ -69,28 +85,16 @@
    ],
    [
     "/",
-    23
-   ],
-   [
-    "/",
-    43
-   ],
-   [
-    "/",
-    45
-   ],
-   [
-    "/",
     46
    ]
   ],
-  "image": "m047",
+  "image": "m006",
   "link": "Read more"
  },
  "services": {
   "heading": [
-   "/",
-   12
+   "/services",
+   1
   ],
   "items": [
    {
@@ -98,20 +102,12 @@
      "/services",
      1
     ],
-    "text": [
-     "/services",
-     4
-    ],
-    "image": "m048"
+    "image": "m047"
    },
    {
     "title": [
      "/services",
      9
-    ],
-    "text": [
-     "/services",
-     7
     ],
     "image": "m049"
    },
@@ -120,20 +116,12 @@
      "/services",
      11
     ],
-    "text": [
-     "/services",
-     13
-    ],
     "image": "m050"
    },
    {
     "title": [
-     "/services",
-     18
-    ],
-    "text": [
-     "/services",
-     19
+     "/",
+     42
     ],
     "image": "m011"
    }
@@ -141,6 +129,7 @@
  },
  "servicePages": [
   {
+   "slug": "residential-interiors",
    "title": [
     "/services",
     1
@@ -153,9 +142,37 @@
     [
      "/services",
      5
+    ],
+    [
+     "/",
+     13
+    ],
+    [
+     "/",
+     14
+    ],
+    [
+     "/",
+     15
+    ],
+    [
+     "/",
+     16
+    ],
+    [
+     "/",
+     18
+    ],
+    [
+     "/",
+     19
     ]
    ],
    "images": [
+    [
+     "/services",
+     0
+    ],
     [
      "/services",
      2
@@ -163,6 +180,7 @@
    ]
   },
   {
+   "slug": "commercial-interiors",
    "title": [
     "/services",
     9
@@ -185,6 +203,7 @@
    ]
   },
   {
+   "slug": "modular-interiors",
    "title": [
     "/services",
     11
@@ -215,88 +234,26 @@
    ]
   },
   {
+   "slug": "architectural-pmc",
    "title": [
-    "/services",
-    18
+    "/",
+    42
    ],
    "paragraphs": [
     [
-     "/services",
-     19
+     "/",
+     43
     ],
     [
-     "/services",
-     20
-    ],
-    [
-     "/services",
-     21
-    ],
-    [
-     "/services",
-     22
-    ],
-    [
-     "/services",
-     23
-    ],
-    [
-     "/services",
-     24
+     "/",
+     46
     ]
    ],
    "images": [
-    [
-     "/",
-     47
-    ]
+    "m011"
    ]
   }
  ],
- "highlights": {
-  "heading": [
-   "/clients",
-   1
-  ],
-  "items": [
-   {
-    "title": [
-     "/clients",
-     2
-    ],
-    "text": [
-     "/clients",
-     2
-    ]
-   },
-   {
-    "title": [
-     "/clients",
-     3
-    ],
-    "text": [
-     "/clients",
-     3
-    ]
-   }
-  ]
- },
- "featured": {
-  "heading": [
-   "/",
-   48
-  ],
-  "images": [
-   "m052",
-   "m001",
-   "m006",
-   "m010",
-   "m051",
-   "m257",
-   "m103",
-   "m105"
-  ]
- },
  "process": {
   "heading": [
    "/",
@@ -335,10 +292,94 @@
    ]
   ]
  },
+ "highlights": {
+  "heading": [
+   "/",
+   35
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     35
+    ],
+    "text": [
+     "/",
+     35
+    ]
+   },
+   {
+    "title": [
+     "/",
+     36
+    ],
+    "text": [
+     "/",
+     36
+    ]
+   },
+   {
+    "title": [
+     "/",
+     37
+    ],
+    "text": [
+     "/",
+     37
+    ]
+   },
+   {
+    "title": [
+     "/",
+     38
+    ],
+    "text": [
+     "/",
+     38
+    ]
+   },
+   {
+    "title": [
+     "/",
+     39
+    ],
+    "text": [
+     "/",
+     39
+    ]
+   },
+   {
+    "title": [
+     "/",
+     40
+    ],
+    "text": [
+     "/",
+     40
+    ]
+   }
+  ]
+ },
+ "featured": {
+  "heading": [
+   "/",
+   48
+  ],
+  "images": [
+   "m012",
+   "m013",
+   "m014",
+   "m015",
+   "m016",
+   "m017",
+   "m018",
+   "m019"
+  ]
+ },
  "clients": {
   "heading": [
-   "/clients",
-   1
+   "/",
+   50
   ],
   "names": [
    [
@@ -355,94 +396,24 @@
    ]
   ],
   "logos": [
-   "m025",
-   "m027",
-   "m028",
-   "m029",
-   "m033",
-   "m035",
-   "m036",
-   "m037",
-   "m038",
-   "m039",
-   "m040",
-   "m041",
-   "m042",
    "m055",
+   "m056",
    "m057",
+   "m058",
    "m059",
+   "m060",
    "m061",
+   "m035",
+   "m062",
    "m063",
    "m064",
+   "m065",
    "m066",
    "m067",
    "m068",
    "m069",
-   "m070"
-  ]
- },
- "aboutPage": {
-  "heading": [
-   "/",
-   25
-  ],
-  "intro": [
-   [
-    "/",
-    10
-   ]
-  ],
-  "sections": [
-   {
-    "heading": [
-     "/",
-     27
-    ],
-    "paragraphs": [
-     [
-      "/",
-      29
-     ],
-     [
-      "/",
-      31
-     ],
-     [
-      "/",
-      33
-     ]
-    ]
-   },
-   {
-    "heading": [
-     "/",
-     45
-    ],
-    "paragraphs": [
-     [
-      "/",
-      46
-     ]
-    ]
-   },
-   {
-    "heading": [
-     "/",
-     42
-    ],
-    "paragraphs": [
-     [
-      "/",
-      43
-     ]
-    ]
-   }
-  ],
-  "images": [
-   "m006",
-   "m010",
-   "m011",
-   "m047"
+   "m070",
+   "m071"
   ]
  },
  "gallery": {
@@ -450,76 +421,19 @@
    {
     "title": [
      "/testing",
-     4
+     0
     ],
     "images": [
      [
       "/testing",
       3
-     ]
-    ]
-   },
-   {
-    "title": [
-     "/testing",
-     7
-    ],
-    "images": [
+     ],
      [
       "/testing",
       6
      ]
     ]
-   },
-   {
-    "title": [
-     "/",
-     48
-    ],
-    "images": [
-     [
-      "/",
-      49
-     ]
-    ]
    }
-  ]
- },
- "blog": {
-  "posts": [
-   [
-    "m076",
-    [
-     "/post/modern-interior-design-at",
-     0
-    ],
-    [
-     "/post/modern-interior-design-at",
-     0
-    ]
-   ],
-   [
-    "m087",
-    [
-     "/post/discover-urban-sketch-infra-s-modular-wardrobes",
-     0
-    ],
-    [
-     "/post/discover-urban-sketch-infra-s-modular-wardrobes",
-     0
-    ]
-   ],
-   [
-    "m098",
-    [
-     "/post/vision-urjith-tellapur-osman-nagar-hyderabad",
-     0
-    ],
-    [
-     "/post/vision-urjith-tellapur-osman-nagar-hyderabad",
-     0
-    ]
-   ]
   ]
  },
  "contact": {
@@ -529,32 +443,16 @@
   ],
   "intro": [
    "/contact-us",
-   2
+   3
   ]
  },
  "labels": {
-  "about": "About Us",
+  "about": "About",
   "services": "Services",
   "process": "Our Process",
   "gallery": "Portfolio",
   "clients": "Clients",
-  "news": "Blog",
   "contact": "Contact Us"
- },
- "pages": {
-  "/": "page",
-  "/services": "services",
-  "/clients": "clients",
-  "/blog": "blog",
-  "/contact-us": "contact",
-  "/testing": "gallery",
-  "/commercial-interiors": "gallery",
-  "/false-ceiling": "gallery",
-  "/wardrobe": "gallery",
-  "/wall-decor": "gallery",
-  "/crockery-unit": "gallery",
-  "/partition-unit": "gallery",
-  "/t-v-unit": "gallery"
  },
  "footer": {
   "about": [
@@ -575,8 +473,8 @@
     11
    ],
    [
-    "/services",
-    18
+    "/",
+    42
    ]
   ]
  }

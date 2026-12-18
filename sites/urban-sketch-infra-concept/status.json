@@ -1,105 +1,93 @@
 {
- "started": "2026-12-10T02:30:51.957Z",
+ "started": "2026-12-18T00:31:48.020Z",
  "steps": [
   {
    "name": "Pick the next business",
    "ok": true,
    "seconds": 0,
-   "reused": true
+   "exit": 0
   },
   {
    "name": "Harvest their website (slow, polite)",
    "ok": true,
-   "seconds": 0,
-   "reused": true
+   "seconds": 652,
+   "exit": 0
   },
   {
    "name": "Screenshot their current site",
    "ok": true,
-   "seconds": 0,
-   "reused": true
+   "seconds": 1749,
+   "exit": 0
   },
   {
-   "name": "Content from the earlier map",
+   "name": "AI content map",
    "ok": true,
-   "seconds": 0,
+   "seconds": 197,
    "exit": 0
   },
   {
    "name": "AI design spec",
    "ok": true,
-   "seconds": 0,
-   "reused": true
+   "seconds": 8,
+   "exit": 0
   },
   {
    "name": "Build the site",
    "ok": true,
-   "seconds": 16,
+   "seconds": 21,
    "exit": 0
   },
   {
    "name": "Verify (16 checks)",
-   "ok": false,
-   "seconds": 410,
-   "exit": 1
-  },
-  {
-   "name": "Automatic fix 1 (16 checks)",
    "ok": true,
-   "seconds": 403,
+   "seconds": 460,
    "exit": 0
   },
   {
-   "name": "Build the site (fix 1 (16 checks))",
-   "ok": true,
-   "seconds": 19,
-   "exit": 0
-  },
-  {
-   "name": "Verify after fix 1 (16 checks)",
-   "ok": false,
-   "seconds": 559,
-   "exit": 1
-  },
-  {
-   "name": "Automatic fix 2 (16 checks)",
+   "name": "Looks different from earlier sites",
    "ok": true,
    "seconds": 0,
    "exit": 0
-  },
-  {
-   "name": "Build the site (fix 2 (16 checks))",
-   "ok": true,
-   "seconds": 17,
-   "exit": 0
-  },
-  {
-   "name": "Verify after fix 2 (16 checks)",
-   "ok": false,
-   "seconds": 557,
-   "exit": 1
-  },
-  {
-   "name": "Automatic fix 3 (16 checks)",
-   "ok": false,
-   "seconds": 0,
-   "exit": 3
   },
   {
    "name": "Side-by-side comparison",
    "ok": true,
-   "seconds": 44,
+   "seconds": 38,
+   "exit": 0
+  },
+  {
+   "name": "AI design review",
+   "ok": true,
+   "seconds": 105,
+   "exit": 0
+  },
+  {
+   "name": "Deploy to Cloudflare Pages (checked there, repaired if needed)",
+   "ok": true,
+   "seconds": 206,
+   "exit": 0
+  },
+  {
+   "name": "Save its look for future comparisons",
+   "ok": true,
+   "seconds": 0,
    "exit": 0
   }
  ],
- "resumedFrom": "build",
  "attempts": [
+  {
+   "name": "sakae studio pvt ltd",
+   "website": "https://sakae.in/",
+   "outcome": "failed",
+   "why": "design review says hold: Worse than their site: home-desktop, services-desktop (second model: home-desktop, services-desktop). Both reviewers found broken pages: home-desktop, services-desktop.",
+   "minutes": 18
+  },
   {
    "name": "Urban Sketch Infra",
    "website": "https://www.urbansketch.in/",
-   "outcome": "failed",
-   "why": "verification failed",
-   "minutes": 34
+   "outcome": "live",
+   "why": "",
+   "minutes": 75
   }
  ],
  "target": {
@@ -116,7 +104,8 @@
    "photos": 9
   }
  },
- "outcome": "failed",
- "why": "verification failed",
- "finished": "2026-12-10T03:04:36.934Z"
+ "outcome": "live",
+ "why": "",
+ "finished": "2026-12-18T01:46:39.516Z",
+ "live": "https://urban-sketch-infra-concept.pages.dev"
 }

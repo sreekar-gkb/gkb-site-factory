@@ -1,5 +1,5 @@
 {
- "started": "2026-12-09T12:36:09.355Z",
+ "started": "2026-12-18T00:31:48.020Z",
  "steps": [
   {
    "name": "Pick the next business",
@@ -10,55 +10,91 @@
   {
    "name": "Harvest their website (slow, polite)",
    "ok": true,
-   "seconds": 97,
+   "seconds": 73,
    "exit": 0
   },
   {
    "name": "Screenshot their current site",
    "ok": true,
-   "seconds": 120,
+   "seconds": 98,
    "exit": 0
   },
   {
    "name": "AI content map",
    "ok": true,
-   "seconds": 378,
+   "seconds": 157,
    "exit": 0
   },
   {
    "name": "AI design spec",
    "ok": true,
-   "seconds": 9,
+   "seconds": 6,
    "exit": 0
   },
   {
    "name": "Build the site",
    "ok": true,
-   "seconds": 26,
+   "seconds": 24,
    "exit": 0
   },
   {
    "name": "Verify (16 checks)",
    "ok": false,
-   "seconds": 237,
-   "exit": 1
-  },
-  {
-   "name": "Verify (16 checks) (second try)",
-   "ok": false,
-   "seconds": 233,
+   "seconds": 193,
    "exit": 1
   },
   {
    "name": "Automatic fix 1 (16 checks)",
-   "ok": false,
+   "ok": true,
    "seconds": 0,
-   "exit": 3
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 1 (16 checks))",
+   "ok": true,
+   "seconds": 18,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 1 (16 checks)",
+   "ok": false,
+   "seconds": 188,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 2 (16 checks)",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 2 (16 checks))",
+   "ok": true,
+   "seconds": 18,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 2 (16 checks)",
+   "ok": true,
+   "seconds": 200,
+   "exit": 0
+  },
+  {
+   "name": "Looks different from earlier sites",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
   },
   {
    "name": "Side-by-side comparison",
    "ok": true,
    "seconds": 45,
+   "exit": 0
+  },
+  {
+   "name": "AI design review",
+   "ok": true,
+   "seconds": 35,
    "exit": 0
   }
  ],
@@ -67,8 +103,8 @@
    "name": "sakae studio pvt ltd",
    "website": "https://sakae.in/",
    "outcome": "failed",
-   "why": "verification failed",
-   "minutes": 19
+   "why": "design review says hold: Worse than their site: home-desktop, services-desktop (second model: home-desktop, services-desktop). Both reviewers found broken pages: home-desktop, services-desktop.",
+   "minutes": 18
   }
  ],
  "target": {
@@ -85,7 +121,17 @@
    "photos": 42
   }
  },
+ "degraded": [
+  {
+   "name": "Verify (16 checks)",
+   "exit": 1
+  },
+  {
+   "name": "Verify after fix 1 (16 checks)",
+   "exit": 1
+  }
+ ],
  "outcome": "failed",
- "why": "verification failed",
- "finished": "2026-12-09T12:55:16.321Z"
+ "why": "design review says hold: Worse than their site: home-desktop, services-desktop (second model: home-desktop, services-desktop). Both reviewers found broken pages: home-desktop, services-desktop.",
+ "finished": "2026-12-18T00:49:23.043Z"
 }

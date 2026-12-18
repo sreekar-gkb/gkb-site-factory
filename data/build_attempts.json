@@ -135,9 +135,11 @@
  "113-sakae-studio-pvt-ltd": {
   "failed": 2,
   "passed": 0,
-  "last": "2026-12-09",
-  "lastOutcome": "verification failed",
-  "note": "reset 2026-12-09 again: failures were pipeline bugs (lightbox styles, photo crops with mixed photo shapes), fixed"
+  "last": "2026-12-18",
+  "lastOutcome": "design review says hold: Worse than their site: home-desktop, services-desktop (second model: home-desktop, services-desktop). Both reviewers found broken pages",
+  "note": "reset 2026-12-09 again: failures were pipeline bugs (lightbox styles, photo crops with mixed photo shapes), fixed",
+  "total": 3,
+  "code": "98d0a9e80e0b88a3"
  },
  "170-hygge-interiors": {
   "failed": 1,
@@ -148,9 +150,11 @@
  },
  "217-urban-sketch-infra": {
   "failed": 2,
-  "passed": 0,
-  "last": "2026-12-10",
-  "lastOutcome": "verification failed"
+  "passed": 1,
+  "last": "2026-12-18",
+  "lastOutcome": "live",
+  "total": 2,
+  "code": "98d0a9e80e0b88a3"
  },
  "063-viviktha-interiors": {
   "failed": 2,

@@ -1,23 +1,34 @@
 {
- "source": "size rules (no vision model)",
- "hero": "m008",
- "intro": "m015",
+ "source": "gemini-3.8-flash",
+ "hero": "m001",
+ "intro": "m021",
  "featured": [
-  "m016",
-  "m008",
-  "m005",
-  "m006",
-  "m009",
-  "m021",
-  "m023",
-  "m002"
- ],
- "logos": [],
- "people": [],
- "decorative": [
-  "m010",
+  "m003",
+  "m004",
   "m011",
-  "m012",
-  "m013"
- ]
+  "m022",
+  "m023",
+  "m025",
+  "m026",
+  "m027"
+ ],
+ "logos": [
+  "m015"
+ ],
+ "people": [
+  "m016",
+  "m029",
+  "m030"
+ ],
+ "decorative": [
+  "m002",
+  "m013",
+  "m014",
+  "m017",
+  "m018",
+  "m019",
+  "m020",
+  "m028"
+ ],
+ "notes": "Features high-quality, professional 3D architectural renders and interior concepts alongside technical plan sheets."
 }

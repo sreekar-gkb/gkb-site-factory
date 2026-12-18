@@ -5,13 +5,13 @@
   "raised": "#1f2e26",
   "ink": "#e9f2ed",
   "muted": "#a1afa8",
-  "accent": "#d4af37",
+  "accent": "#b89c30",
   "accentInk": "#0f1713",
-  "accentText": "#d4af37",
+  "accentText": "#b89c30",
   "paper": "#f8f6f0",
   "paperInk": "#141f1a",
   "paperMuted": "#5c6760",
-  "paperAccent": "#776119"
+  "paperAccent": "#77651f"
  },
  "fonts": {
   "display": "Cormorant Garamond",
@@ -19,138 +19,141 @@
   "css": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Inter:wght@400;600&display=swap",
   "weight": 600
  },
- "motion": "cinematic",
+ "motion": "drift",
  "radius": "sharp",
  "home": "practice",
  "pageImages": {
-  "about": "m016",
-  "products": "m008",
-  "services": "m005",
-  "process": "m006",
-  "careers": "m009",
-  "gallery": "m021",
-  "clients": "m023",
-  "team": "m002",
-  "news": "m018",
-  "blog": "m019",
-  "contact": "m022"
+  "about": "m003",
+  "products": "m004",
+  "services": "m011",
+  "process": "m022",
+  "careers": "m023",
+  "gallery": "m025",
+  "clients": "m026",
+  "team": "m027",
+  "news": "m007",
+  "blog": "m008",
+  "contact": "m009"
  },
  "fontPair": "own-cormorant-garamond-inter",
  "ground": "green",
- "brandAccent": "#d4af37",
+ "brandAccent": "#b89c30",
  "mode": "dark",
  "rhythm": "ground-first",
- "shape": "rect",
- "cards": "outline",
- "buttons": "square",
+ "shape": "angled",
+ "cards": "glass",
+ "buttons": "pill",
  "heads": "caps",
- "eyebrow": "none",
+ "eyebrow": "index",
  "texture": "grain",
  "recipe": {
-  "hero": "editorial",
+  "hero": "arch",
   "about": "stack",
-  "services": "stack",
-  "highlights": "photo",
-  "projects": "rail",
-  "stats": "cards",
+  "services": "cards",
+  "highlights": "icons",
+  "projects": "feature",
+  "stats": "inline",
   "process": "zigzag",
   "reviews": "spotlight",
-  "logos": "band",
-  "cta": "card",
-  "pageHero": "framed",
-  "footer": "stacked"
+  "logos": "cards",
+  "cta": "minimal",
+  "pageHero": "centered",
+  "footer": "centered"
  },
  "params": {
   "hero": {
-   "align": "center"
+   "flip": "no",
+   "orn": "line",
+   "plane": "layered"
   },
   "about": {
    "flip": "no",
-   "orn": "line",
+   "orn": "grid",
    "plane": "layered"
   },
   "services": {
-   "flip": "no",
-   "ratio": "auto",
    "orn": "none",
+   "align": "center",
    "plane": "flat"
   },
   "highlights": {
+   "orn": "line"
+  },
+  "projects": {
    "flip": "no",
    "ratio": "auto",
    "orn": "line",
    "plane": "flat"
   },
-  "projects": {
-   "ratio": "auto",
-   "orn": "none",
-   "plane": "layered"
-  },
   "stats": {
-   "orn": "none",
-   "align": "start",
-   "plane": "flat"
+   "orn": "ring",
+   "align": "start"
   },
   "process": {
    "flip": "no",
    "orn": "line",
-   "plane": "flat"
+   "plane": "layered"
   },
   "reviews": {
    "orn": "none",
-   "align": "start"
+   "align": "center"
   },
   "logos": {
-   "flip": "no",
    "orn": "none",
-   "align": "start"
-  },
-  "cta": {
-   "flip": "no",
-   "orn": "none",
-   "align": "start",
+   "align": "center",
    "plane": "layered"
   },
+  "cta": {
+   "orn": "line",
+   "align": "center"
+  },
   "pageHero": {
-   "flip": "no",
+   "ratio": "auto",
    "orn": "none",
-   "plane": "flat"
+   "plane": "layered"
   },
   "footer": {
-   "orn": "none",
-   "align": "start"
+   "orn": "grid",
+   "plane": "flat"
   },
   "motion": {
-   "reveal": "rise",
-   "pace": "brisk"
+   "reveal": "slide",
+   "pace": "even"
   }
  },
  "layout": {
   "hero": {
-   "variant": "editorial",
+   "variant": "arch",
    "params": {
-    "align": "center"
+    "flip": "no",
+    "orn": "line",
+    "plane": "layered"
    }
   },
   "about": {
    "variant": "stack",
    "params": {
     "flip": "no",
-    "orn": "line",
+    "orn": "grid",
     "plane": "layered"
    }
   },
   "services": {
-   "variant": "stack",
+   "variant": "cards",
    "params": {
-    "flip": "no",
-    "ratio": "auto",
     "orn": "none",
+    "align": "center",
     "plane": "flat"
    }
   },
   "highlights": {
-   "variant": "photo",
+   "variant": "icons",
+   "params": {
+    "orn": "line"
+   }
+  },
+  "projects": {
+   "variant": "feature",
    "params": {
     "flip": "no",
     "ratio": "auto",
@@ -158,56 +161,51 @@
     "plane": "flat"
    }
   },
-  "projects": {
-   "variant": "rail",
+  "stats": {
+   "variant": "inline",
+   "params": {
+    "orn": "ring",
+    "align": "start"
+   }
+  },
+  "process": null,
+  "reviews": {
+   "variant": "spotlight",
+   "params": {
+    "orn": "none",
+    "align": "center"
+   }
+  },
+  "logos": null,
+  "cta": {
+   "variant": "minimal",
+   "params": {
+    "orn": "line",
+    "align": "center"
+   }
+  },
+  "pageHero": {
+   "variant": "centered",
    "params": {
     "ratio": "auto",
     "orn": "none",
     "plane": "layered"
    }
   },
-  "stats": {
-   "variant": "cards",
-   "params": {
-    "orn": "none",
-    "align": "start",
-    "plane": "flat"
-   }
-  },
-  "process": null,
-  "reviews": null,
-  "logos": null,
-  "cta": {
-   "variant": "card",
-   "params": {
-    "flip": "no",
-    "orn": "none",
-    "align": "start",
-    "plane": "layered"
-   }
-  },
-  "pageHero": {
-   "variant": "framed",
-   "params": {
-    "flip": "no",
-    "orn": "none",
-    "plane": "flat"
-   }
-  },
   "footer": {
-   "variant": "stacked",
+   "variant": "centered",
    "params": {
-    "orn": "none",
-    "align": "start"
+    "orn": "grid",
+    "plane": "flat"
    }
   },
   "motion": {
-   "variant": "cinematic",
+   "variant": "drift",
    "params": {
-    "reveal": "rise",
-    "pace": "brisk"
+    "reveal": "slide",
+    "pace": "even"
    }
   }
  },
- "note": "The design leverages the brand's deep green and gold palette with a cinematic, architectural aesthetic to position Sakae Studio as a premier, high-end consultancy. (chosen by qwen/qwen3.8-27b; brand colours #604830, #786048, #786030, #fbbf24, #d4af37, #e8c96a)"
+ "note": "A dark, luxurious layout with premium gold accent, elegant angled geometry and glass cards highlights Sakae Studio’s high‑end architectural expertise. (chosen by openai/gpt-oss-120b; brand colours #604830, #786048, #786030, #fbbf24, #d4af37, #e8c96a)"
 }
