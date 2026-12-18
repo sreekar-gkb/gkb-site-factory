@@ -20,20 +20,20 @@
  "hero": {
   "heading": [
    "/",
-   1
+   2
   ],
   "sub": [
    "/",
-   2
+   4
   ],
-  "image": "m001",
+  "image": "m017",
   "ctas": [
    "Call Now",
    "Contact Us Now"
   ]
  },
  "intro": {
-  "eyebrow": "About",
+  "eyebrow": "About Us",
   "heading": [
    "/",
    4
@@ -52,8 +52,161 @@
     7
    ]
   ],
-  "image": "m003",
-  "link": "Read more"
+  "image": "m018"
+ },
+ "aboutPage": {
+  "heading": [
+   "/index",
+   4
+  ],
+  "intro": [
+   [
+    "/index",
+    5
+   ]
+  ],
+  "sections": [
+   {
+    "heading": [
+     "/index",
+     8
+    ],
+    "paragraphs": [
+     [
+      "/index",
+      6
+     ],
+     [
+      "/index",
+      7
+     ],
+     [
+      "/index",
+      47
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/index",
+     10
+    ],
+    "paragraphs": [
+     [
+      "/index",
+      12
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/index",
+     14
+    ],
+    "paragraphs": [
+     [
+      "/index",
+      16
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/index",
+     39
+    ],
+    "paragraphs": [
+     [
+      "/index",
+      40
+     ]
+    ]
+   }
+  ],
+  "images": [
+   "m003",
+   "m018"
+  ]
+ },
+ "team": {
+  "heading": [
+   "/",
+   8
+  ],
+  "members": [
+   {
+    "name": [
+     "/",
+     11
+    ],
+    "role": [
+     "/",
+     10
+    ],
+    "paragraphs": [
+     [
+      "/",
+      12
+     ]
+    ],
+    "image": "m004"
+   },
+   {
+    "name": [
+     "/",
+     15
+    ],
+    "role": [
+     "/",
+     14
+    ],
+    "paragraphs": [
+     [
+      "/",
+      16
+     ]
+    ],
+    "image": "m005"
+   }
+  ]
+ },
+ "highlights": {
+  "heading": [
+   "/",
+   18
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     18
+    ],
+    "text": [
+     "/",
+     19
+    ]
+   },
+   {
+    "title": [
+     "/",
+     21
+    ],
+    "text": [
+     "/",
+     22
+    ]
+   },
+   {
+    "title": [
+     "/",
+     24
+    ],
+    "text": [
+     "/",
+     25
+    ]
+   }
+  ]
  },
  "services": {
   "heading": [
@@ -113,58 +266,32 @@
    }
   ]
  },
- "highlights": {
-  "heading": [
-   "/",
-   18
-  ],
-  "items": [
-   {
-    "title": [
-     "/",
-     18
-    ],
-    "text": [
-     "/",
-     19
-    ]
-   },
-   {
-    "title": [
-     "/",
-     21
-    ],
-    "text": [
-     "/",
-     22
-    ]
-   },
-   {
-    "title": [
-     "/",
-     24
-    ],
-    "text": [
-     "/",
-     25
-    ]
-   }
-  ]
- },
  "featured": {
   "heading": [
    "/",
    42
   ],
   "images": [
-   "m018",
-   "m015",
-   "m025",
+   "m001",
+   "m010",
    "m014",
-   "m027",
-   "m016",
+   "m015",
+   "m021",
    "m024",
-   "m010"
+   "m025",
+   "m027"
+  ]
+ },
+ "clients": {
+  "heading": [
+   "/index",
+   48
+  ],
+  "logos": [
+   "m006",
+   "m007",
+   "m008",
+   "m009"
   ]
  },
  "testimonials": {
@@ -229,73 +356,6 @@
    ]
   ]
  },
- "team": {
-  "heading": [
-   "/",
-   8
-  ],
-  "members": [
-   {
-    "name": [
-     "/",
-     11
-    ],
-    "role": [
-     "/",
-     10
-    ],
-    "paragraphs": [
-     [
-      "/",
-      12
-     ]
-    ],
-    "image": "m004"
-   },
-   {
-    "name": [
-     "/",
-     15
-    ],
-    "role": [
-     "/",
-     14
-    ],
-    "paragraphs": [
-     [
-      "/",
-      16
-     ]
-    ],
-    "image": "m005"
-   }
-  ]
- },
- "gallery": {
-  "groups": [
-   {
-    "title": [
-     "/",
-     42
-    ],
-    "images": [
-     "m015",
-     "m016",
-     "m017",
-     "m018",
-     "m019",
-     "m020",
-     "m021",
-     "m022",
-     "m023",
-     "m024",
-     "m025",
-     "m026",
-     "m027"
-    ]
-   }
-  ]
- },
  "contact": {
   "heading": [
    "/",
@@ -305,6 +365,13 @@
    "/",
    40
   ]
+ },
+ "labels": {
+  "about": "About Us",
+  "services": "Services",
+  "gallery": "Portfolio",
+  "team": "Our Company",
+  "contact": "Contact Us"
  },
  "footer": {
   "about": [

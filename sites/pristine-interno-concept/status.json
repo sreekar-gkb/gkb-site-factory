@@ -1,123 +1,40 @@
 {
- "started": "2026-12-17T02:30:59.337Z",
+ "started": "2026-12-18T03:40:04.236Z",
+ "project": "pristine-interno-concept",
+ "change": "rebuild",
  "steps": [
   {
-   "name": "Pick the next business",
+   "name": "Content from their map",
    "ok": true,
-   "seconds": 0,
-   "exit": 0
+   "seconds": 0
   },
   {
-   "name": "Harvest their website (slow, polite)",
-   "ok": false,
-   "seconds": 30,
-   "exit": 2
+   "name": "Repair what failed on the live site",
+   "ok": true,
+   "seconds": 378
   },
   {
-   "name": "Harvest their website (second try)",
+   "name": "Build",
    "ok": true,
-   "seconds": 31,
-   "exit": 0
+   "seconds": 27
   },
   {
-   "name": "Screenshot their current site",
+   "name": "Verify",
    "ok": true,
-   "seconds": 43,
-   "exit": 0
-  },
-  {
-   "name": "AI content map",
-   "ok": true,
-   "seconds": 374,
-   "exit": 0
-  },
-  {
-   "name": "AI design spec",
-   "ok": true,
-   "seconds": 9,
-   "exit": 0
-  },
-  {
-   "name": "Build the site",
-   "ok": true,
-   "seconds": 25,
-   "exit": 0
-  },
-  {
-   "name": "Verify (16 checks)",
-   "ok": true,
-   "seconds": 211,
-   "exit": 0
-  },
-  {
-   "name": "Looks different from earlier sites",
-   "ok": true,
-   "seconds": 0,
-   "exit": 0
-  },
-  {
-   "name": "Side-by-side comparison",
-   "ok": true,
-   "seconds": 28,
-   "exit": 0
-  },
-  {
-   "name": "AI design review",
-   "ok": true,
-   "seconds": 124,
-   "exit": 0
+   "seconds": 166
   },
   {
    "name": "Deploy to Cloudflare Pages (checked there, repaired if needed)",
    "ok": true,
-   "seconds": 160,
-   "exit": 0
+   "seconds": 37
   },
   {
    "name": "Save its look for future comparisons",
    "ok": true,
-   "seconds": 0,
-   "exit": 0
+   "seconds": 0
   }
  ],
- "attempts": [
-  {
-   "name": "Elaan Interiors",
-   "website": "https://elaan-interior.com/",
-   "outcome": "failed",
-   "why": "design review says hold: Worse than their site: home-desktop, home-phone (second model: home-desktop, home-phone). Both reviewers found broken pages: home-desktop, home-phone.",
-   "minutes": 36
-  },
-  {
-   "name": "Pristine Interno",
-   "website": "https://pristineinterno.com/",
-   "outcome": "live",
-   "why": "",
-   "minutes": 55
-  }
- ],
- "target": {
-  "slug": "11-pristine-interno",
-  "name": "Pristine Interno",
-  "website": "https://pristineinterno.com/",
-  "score": 61,
-  "reach": 55.9,
-  "rank": 20,
-  "project": "pristine-interno-concept",
-  "gate": {
-   "pages": 2,
-   "words": 1344,
-   "photos": 21
-  }
- },
  "outcome": "live",
- "why": "",
- "finished": "2026-12-17T03:26:17.207Z",
- "degraded": [
-  {
-   "name": "Harvest their website (slow, polite)",
-   "exit": 2
-  }
- ],
+ "sharedLayouts": [],
  "live": "https://pristine-interno-concept.pages.dev"
 }

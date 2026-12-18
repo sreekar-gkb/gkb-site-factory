@@ -2641,7 +2641,12 @@
      "plane": "layered"
     }
    },
-   "logos": null,
+   "logos": {
+    "variant": "wall",
+    "params": {
+     "orn": "grid"
+    }
+   },
    "cta": {
     "variant": "card",
     "params": {
@@ -2675,7 +2680,8 @@
     }
    }
   },
-  "built": "2026-12-17"
+  "built": "2026-12-17",
+  "restyled": "2026-12-18"
  },
  {
   "project": "urban-sketch-infra-concept",

@@ -20,7 +20,7 @@ The daily run's Issue warns when a slot has fewer than 10 unused layouts left.
 | stats | 6 (0) | 114 | 10 | 104 |
 | process | 6 (1) | 88 | 5 | 83 |
 | reviews | 6 (0) | 128 | 7 | 121 |
-| logos | 6 (3) | 64 | 3 | 61 |
+| logos | 6 (2) | 64 | 4 | 60 |
 | cta | 7 (0) | 88 | 16 | 72 |
 | pageHero | 7 (0) | 154 | 15 | 139 |
 | footer | 6 (0) | 56 | 15 | 41 |
@@ -141,7 +141,7 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 
 | Variant | What it looks like | Parameters | Needs | Layouts | Used by |
 |---|---|---|---|---|---|
-| wall | calm grid of client/brand logos | orn | logo images | 4 | - |
+| wall | calm grid of client/brand logos | orn | logo images | 4 | pristine-interno (orn=grid) |
 | marquee | endless strip of client names or logos under the hero | orn | 4+ names or logos | 4 | bnb-associates |
 | grid | logos in ruled cells like a directory (corporate) | orn, align, plane | logo images | 16 | - |
 | rows | two strips of names or logos gliding in opposite directions under the hero (busy, well-connected) | flip, orn | 4+ names or logos, else marquee | 8 | urban-sketch-infra |

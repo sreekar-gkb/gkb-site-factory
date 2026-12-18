@@ -181,7 +181,12 @@
     "plane": "layered"
    }
   },
-  "logos": null,
+  "logos": {
+   "variant": "wall",
+   "params": {
+    "orn": "grid"
+   }
+  },
   "cta": {
    "variant": "card",
    "params": {
