@@ -175,14 +175,18 @@
  "129-space-design-studio": {
   "failed": 2,
   "passed": 0,
-  "last": "2026-12-11",
-  "lastOutcome": "design review says hold: Worse than their site: about-desktop. "
+  "last": "2026-12-19",
+  "lastOutcome": "design review says hold: Worse than their site: home-desktop, home-phone, about-desktop, contact-phone (second model: home-desktop). Both reviewers found broken",
+  "total": 3,
+  "code": "98d0a9e80e0b88a3"
  },
  "27-soudha-group--architecture-l": {
   "failed": 2,
   "passed": 0,
-  "last": "2026-12-12",
-  "lastOutcome": "verification failed"
+  "last": "2026-12-19",
+  "lastOutcome": "out of time before \"Build the site (fix 1 (16 checks))\" (165-minute limit): resume this run from here",
+  "total": 2,
+  "code": "98d0a9e80e0b88a3"
  },
  "155-one-space-design-studio": {
   "failed": 2,

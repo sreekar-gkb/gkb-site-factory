@@ -7,8 +7,7 @@
   "phones": [
    "+91 87127 07222",
    "+91 94416 26222",
-   "+91 94414 26222",
-   "040 - 45524579"
+   "+91 94414 26222"
   ],
   "emails": [
    "info@soudhagroup.com"
@@ -23,52 +22,50 @@
    "youtube": "https://www.youtube.com/@soudhagroup"
   },
   "map": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d7612.757206581437!2d78.398978!3d17.441584!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb91f43ffea51f%3A0x6ea0aad4f2cbd91!2sSOUDHA%20GROUP.%20Architecture%20l%20Interiors%20l%20Construction!5e0!3m2!1sen!2sus!4v1782527358074!5m2!1sen!2sus",
-  "city": "Hyderabad"
+  "city": ""
  },
  "logo": null,
  "hero": {
   "heading": "SOUDHA GROUP",
-  "sub": "Your home should feel unmistakably yours today and years from now.",
-  "image": "m049",
+  "sub": "Soudha Group is an architecture, construction, and interior design practice founded in Hyderabad in 2009.",
+  "image": "m001",
   "ctas": [
-   "Book Consultation",
-   "Contact Us"
+   "Call Now",
+   "Enter site"
   ]
  },
  "intro": {
-  "eyebrow": "About Soudha",
-  "heading": "About Soudha Interiors",
+  "eyebrow": "About",
+  "heading": "Soudha Group",
   "paragraphs": [
    "Soudha Group is an architecture, construction, and interior design practice founded in Hyderabad in 2009. Our deep involvement in every project and the standards we hold for a building's structure and spaces define our work.",
-   "We work across two disciplines under one practice. Soudha Design Build handles architecture, structural engineering, and construction, while Soudha Interiors designs and delivers interiors. Both disciplines share the same leadership, the same quality standards, and the same commitment to a project from start to finish. For our clients, that results in a cohesive, thoughtfully constructed project that is consistent in design intelligence from start to finish.",
-   "At Soudha, we believe design is more than decoration; it is intention. Great interiors do not just look beautiful. They quietly improve how you live, every single day.",
-   "Our interior design studio specializes in creating luxury interiors that reflect emotional clarity, functional intelligence, and timeless appeal."
+   "We work across two disciplines under one practice. Soudha Design Build handles architecture, structural engineering, and construction, while Soudha Interiors designs and delivers interiors. Both disciplines share the same leadership, the same quality standards, and the same commitment to a project from start to finish. For our clients, that results in a cohesive, thoughtfully constructed project that is consistent in design intelligence from start to finish."
   ],
-  "image": "m123",
+  "image": "m002",
   "link": "Read more"
  },
  "services": {
   "heading": "Core Capabilities",
   "items": [
    {
-    "title": "Architecture",
-    "text": "",
-    "image": "m004"
-   },
-   {
     "title": "Construction",
-    "text": "",
-    "image": "m001"
-   },
-   {
-    "title": "Interior Design",
     "text": "",
     "image": "m002"
    },
    {
-    "title": "Interior Turnkey Execution",
+    "title": "Interior Design",
     "text": "",
     "image": "m003"
+   },
+   {
+    "title": "Interior Turnkey Execution",
+    "text": "",
+    "image": "m004"
+   },
+   {
+    "title": "Architecture",
+    "text": "",
+    "image": "m001"
    }
   ]
  },
@@ -80,175 +77,51 @@
     "text": "At Soudha, the same principals lead architecture, construction, and interior design as a unified practice, holding each discipline to the same exacting standard. Clients work with one team from a building's structure to its interiors, and that continuity shows in the quality of the outcome."
    },
    {
-    "title": "15 Years of Active Practice",
-    "text": "Since 2009, we have designed and built over 900,000 square feet of residential and commercial spaces across Telangana & AP. That breadth of work has shaped the way we approach every new project, bringing the confidence that comes not only from designing, but also from delivering."
-   },
-   {
     "title": "Interdisciplinary Intelligence",
     "text": "Our interior designers bring architectural thinking to every space they create. Our architects are trained in construction management, and our principal engineer holds a professional licence in the USA. This depth of expertise across disciplines means clients receive decisions that are better informed, better coordinated, and better executed at every stage of their project."
    },
    {
     "title": "A Proprietary Design Framework",
     "text": "Design Mystics is Soudha's proprietary framework for interior design. It gives every project a clear emotional and visual direction before a single material is selected, producing interiors that feel coherent, considered, and unmistakably personal. Clients leave the design process with clarity, not compromise."
-   },
-   {
-    "title": "Reliable Delivery",
-    "text": "Our in-house manufacturing facility and dedicated execution teams give us direct control over production and timelines. We do not depend on external vendors to keep our commitments. For clients, this assurance means a handover date that holds and the peace of mind that comes with it."
-   },
-   {
-    "title": "Transparent from First Conversation",
-    "text": "Itemised pricing, open billing, and clear communication are standard at Soudha across both disciplines and at every stage. Clients always know what is being built, what it costs, and where the project stands. That transparency removes the anxiety that too often accompanies a large investment and replaces it with confidence."
    }
-  ]
- },
- "featured": {
-  "heading": "Our Projects",
-  "images": [
-   "m121",
-   "m094",
-   "m133",
-   "m022",
-   "m026",
-   "m072",
-   "m076",
-   "m124"
   ]
  },
  "stats": {
   "items": [
    {
-    "value": "2009",
-    "label": "Since 2009"
-   },
-   {
     "value": "15+",
-    "label": "15+ years of interior design expertise"
+    "label": "15 Years of Active Practice"
    },
    {
     "value": "900,000+",
-    "label": "900,000+ sq.ft. designed"
+    "label": "Since 2009, we have designed and built over 900,000 square feet of residential and commercial spaces across Telangana & AP. That breadth of work has shaped the way we approach every new project, bringing the confidence that comes not only from designing, but also from delivering."
    },
    {
     "value": "1000+",
-    "label": "1000+ interior design projects completed with precision across Hyderabad."
+    "label": "Chairman & Managing Director, Soudha Group"
    }
   ]
  },
- "aboutPage": {
-  "heading": "The Soudha Interior Design Philosophy",
-  "intro": [
-   "For over 15 years, Soudha has been creating luxury interiors for homeowners who believe their spaces should support the way they live, quietly, intuitively, and over time.",
-   "Soudha Group is founded in 2009. We were built on a fundamental interior design principle that homes should reflect how people actually live."
-  ],
-  "sections": [
-   {
-    "heading": "Our Core Beliefs",
-    "paragraphs": [
-     "We begin with understanding your daily life, rituals, and aspirations.",
-     "We believe that beautiful design that doesn't support daily life serves no purpose.",
-     "We create modern interior design that remains relevant at least 10 years from now, not just today.",
-     "Our Design Mystics framework ensures your home has a clear design direction.",
-     "No hidden costs. No defending mistakes. Just honest communication and ethical execution throughout our process."
-    ]
-   },
-   {
-    "heading": "Craft & Precision",
-    "paragraphs": [
-     "Where design meets manufacturing discipline",
-     "Our interior design services integrate design thinking with factory-led execution.",
-     "In-house manufacturing advantage:",
-     "We manufacture modular cabinets in our own factory.",
-     "Every material is chosen for long-term performance, durability, and timeless appeal."
-    ]
-   },
-   {
-    "heading": "The Legacy of Soudha Interiors",
-    "paragraphs": [
-     "Construction intelligence backing every design decision",
-     "Soudha has 15+ years of design build experience and a built footprint of nearly 900,000 square feet.",
-     "Founded in 2009 by Karthika P. Avula and Pavan K. Toleti, Soudha Group began with a vision to bring systems-driven construction discipline and design integrity to residential interiors",
-     "Structural understanding: When we design, we understand load-bearing logic, spatial feasibility, and building systems integration.",
-     "Execution expertise: With experience across villas, apartments, and residential developments, we know what works in practice.",
-     "Factory infrastructure: Our manufacturing facility is integral to how we deliver interior projects.",
-     "Process discipline: Our founders' international construction experience brought principles of accountability, scheduling, and systematic execution.",
-     "Long-term thinking: We're a legacy business committed to quality, reputation, and enduring client relationships.",
-     "This foundation enables interior design expertise built on both creative vision and technical depth."
-    ]
-   },
-   {
-    "heading": "Studio & Leadership Led by intention. Executed with discipline.",
-    "paragraphs": [
-     "An architect with a master's degree in construction management from the USA, Karthika is the design vision behind Soudha’s interior design approach.",
-     "Her approach to luxury interior design is rooted in restraint, proportion, and timelessness, guided by the belief that true luxury is about clarity, balance, and spaces that feel right long after trends fade.",
-     "As principal designer and client interface, she shapes every interior design concept from initial consultation to final execution.",
-     "A professionally certified civil engineer with international construction experience, Pavan brings systems-driven discipline to Soudha’s interior design operations.",
-     "With nearly a decade of US construction experience and a master's in construction management from the USA, he focuses on process control, factory-led manufacturing, and execution quality.",
-     "He guarantees that every interior design project receives structural intelligence, production precision, and operational accountability.",
-     "Beyond our founders, Soudha operates with:",
-     "Senior interior designers trained in Design Mystics methodology.",
-     "Project managers overseeing site execution.",
-     "Factory production supervisors ensuring quality control.",
-     "Client relationship managers for transparent communication.",
-     "Technical design team for detailed drawings and specifications.",
-     "Every interior design project receives the thoughtfulness it deserves."
-    ]
-   },
-   {
-    "heading": "Production Facility",
-    "paragraphs": [
-     "Precision does not happen by accident. It is built into the process.",
-     "Soudha's in-house manufacturing facility produces modular kitchens, wardrobes, and fitted cabinetry for every interior project we deliver. Every component is designed, cut, finished, and quality-checked under our own roof using German-imported CNC machinery before it reaches a client's home.",
-     "CNC manufacturing means that each component is produced to exact digital specifications. There is no margin for interpretation on the floor and no variation between what was drawn and what was cut. A kitchen designed for a specific wall fits that wall precisely. A wardrobe specified in a particular finish arrives in that exact finish.",
-     "The precision is mechanical and human in equal measure. Our craftsmen bring years of experience to every component they produce, understanding material behaviour, finish quality, and the details that a machine can measure but only a trained eye can truly judge. The CNC machinery ensures that every cut is exact and every specification is met. The people operating the facility ensure that everything leaving it meets the standards expected of a well-crafted home.",
-     "What this process means for clients is straightforward. The interior they approved during the design stage is the same interior they receive at handover. Materials are traceable. Timelines are tied to our production schedule. Quality is checked before installation, not after.",
-     "The facility also produces fitted furniture and custom cabinetry for commercial interior projects, applying the same manufacturing standards regardless of project scale.",
-     "For clients investing in a home designed to last, this is where that investment is protected."
-    ]
-   }
-  ],
-  "images": [
-   "m121",
-   "m124"
-  ]
- },
- "process": {
-  "heading": "Design to Execution Our Process at A Glance",
-  "intro": "",
-  "steps": [
-   {
-    "title": "First Interaction: Understanding Before Designing",
-    "text": "The journey begins at our office or experience centre. We understand how you live, what you value, and how you want your home to feel. Through discussions on lifestyle, planning, materials, and Design Mystics, we align on direction before formal commitments."
-   },
-   {
-    "title": "Tentative Estimate: Early Clarity on Investment",
-    "text": "Based on these discussions, we share a tentative estimate that reflects your preferences and spatial needs. This provides a realistic sense of investment before moving forward."
-   },
-   {
-    "title": "Site Documentation and Design Development",
-    "text": "We document site conditions and dimensions in detail. The design is then developed through immersive 3D visualisations, allowing you to experience your home before it is built. Refinements continue until the design feels right."
-   },
-   {
-    "title": "Project Budget and Design Closure",
-    "text": "A detailed project budget is presented based on finalised design and site data. This stage provides complete financial clarity with minimal variance from the initial estimate. Design closure is formalised after approval."
-   },
-   {
-    "title": "Execution: From Design to Reality",
-    "text": "Execution progresses through parallel planning. Manufacturing happens off-site while site preparation continues. Every element is produced and installed with care, maintaining design intent."
-   },
-   {
-    "title": "Client Involvement and Communication",
-    "text": "You remain connected throughout the project at your preferred level. Our CRM-enabled portal allows you to track progress, review updates, and approve key decisions."
-   },
-   {
-    "title": "Quality Checks and Finalisation",
-    "text": "Quality is reviewed at multiple stages. A final walkthrough ensures every detail meets expectations before completion."
-   },
-   {
-    "title": "Handover and Documentation",
-    "text": "Your home is delivered in its finished state along with all warranties and documentation. This marks a seamless transition into your new space."
-   }
-  ]
- },
+ "servicePages": [
+  {
+   "slug": "about-soudha-interiors",
+   "title": "About Soudha Interiors",
+   "paragraphs": [
+    "Your home should feel unmistakably yours today and years from now.",
+    "For over 15 years, we've been creating interiors by beginning with a simple question: How do you actually live?",
+    "How you begin your mornings. How your family gathers. How you unwind at the end of long days. The rituals and routines that shape your daily life.",
+    "At Soudha, we believe design is more than decoration; it is intention. Great interiors do not just look beautiful. They quietly improve how you live, every single day.",
+    "Our interior design studio specializes in creating luxury interiors that reflect emotional clarity, functional intelligence, and timeless appeal."
+   ],
+   "list": [
+    "1. What types of interior design services does Soudha offer? We provide comprehensive interior design services, including new home interiors, renovation interiors, and sustainable interior design. Our services include complete space planning, 3D visualization, factory-manufactured modular kitchens and wardrobes, and end-to-end project execution.",
+    "3. How much do Soudha’s interior design services cost?",
+    "5. How long does a typical interior design project take?",
+    "7. Do you manufacture kitchens and wardrobes in-house?"
+   ],
+   "images": []
+  }
+ ],
  "team": {
   "heading": "Visionaries Behind Soudha",
   "members": [
@@ -260,8 +133,7 @@
      "Her approach to luxury interior design is rooted in restraint, proportion, and timelessness, guided by the belief that true luxury is about clarity, balance, and spaces that feel right long after trends fade.",
      "As principal designer and client interface, she shapes every interior design concept from initial consultation to final execution.",
      "\"True luxury is not about excess. It is about clarity, balance, and spaces that continue to feel right, long after trends fade.\""
-    ],
-    "image": "m001"
+    ]
    },
    {
     "name": "Pavan K. Toleti",
@@ -271,200 +143,26 @@
      "With nearly a decade of US construction experience and a master's in construction management from the USA, he focuses on process control, factory-led manufacturing, and execution quality.",
      "He guarantees that every interior design project receives structural intelligence, production precision, and operational accountability.",
      "\"Design endures when execution is structured, controlled, and accountable.\""
-    ],
-    "image": "m128"
-   }
-  ]
- },
- "gallery": {
-  "groups": [
-   {
-    "title": "Our Projects",
-    "images": [
-     "m005",
-     "m006",
-     "m007",
-     "m008",
-     "m009",
-     "m010",
-     "m011",
-     "m012",
-     "m013",
-     "m014",
-     "m015",
-     "m016",
-     "m017",
-     "m018",
-     "m019",
-     "m020",
-     "m021",
-     "m022",
-     "m023",
-     "m024",
-     "m025",
-     "m026",
-     "m027",
-     "m028",
-     "m029",
-     "m030",
-     "m031",
-     "m032",
-     "m033",
-     "m034",
-     "m035",
-     "m036",
-     "m037",
-     "m038",
-     "m039",
-     "m040",
-     "m041",
-     "m042",
-     "m043",
-     "m044",
-     "m045",
-     "m046",
-     "m047",
-     "m048",
-     "m049",
-     "m050",
-     "m051",
-     "m052",
-     "m053",
-     "m054",
-     "m055",
-     "m056",
-     "m057",
-     "m058",
-     "m059",
-     "m060",
-     "m061",
-     "m062",
-     "m063",
-     "m064",
-     "m065",
-     "m066",
-     "m067",
-     "m068",
-     "m069",
-     "m070",
-     "m071",
-     "m072",
-     "m073",
-     "m074",
-     "m075",
-     "m076",
-     "m077",
-     "m078",
-     "m079",
-     "m080",
-     "m081",
-     "m082",
-     "m083",
-     "m084",
-     "m085",
-     "m086",
-     "m087",
-     "m088",
-     "m089",
-     "m090",
-     "m091",
-     "m092",
-     "m093",
-     "m094",
-     "m095",
-     "m096",
-     "m097",
-     "m098",
-     "m099",
-     "m100",
-     "m101",
-     "m102",
-     "m103",
-     "m104",
-     "m105",
-     "m106",
-     "m107",
-     "m108",
-     "m109",
-     "m110",
-     "m111",
-     "m112",
-     "m113",
-     "m114",
-     "m115",
-     "m116",
-     "m117",
-     "m118",
-     "m119"
     ]
    }
   ]
  },
- "blog": {
-  "intro": [],
-  "posts": [
-   {
-    "image": "m125",
-    "title": "INTERIOR DESIGNER VS TURNKEY INTERIOR COMPANY: WHICH SHOULD YOU HIRE?",
-    "text": "BLOGS"
-   },
-   {
-    "image": "m126",
-    "title": "WHAT DOES ₹30 LAKHS GET YOU IN FULL HOME INTERIORS?",
-    "text": "BLOGS"
-   },
-   {
-    "image": "m127",
-    "title": "HOW SOUDHA’S 5 MYSTICS GIVE A HOME A CLEAR DESIGN IDENTITY",
-    "text": "BLOGS"
-   },
-   {
-    "image": "m128",
-    "title": "RECEIVING POSSESSION OF YOUR GATED COMMUNITY FLAT? READ THIS INTERIOR PLANNING CHECKLIST FIRST",
-    "text": "BLOGS"
-   },
-   {
-    "image": "m129",
-    "title": "WHY INTERIOR DESIGN BUDGETS GO OVER ESTIMATE (AND HOW TO STOP IT BEFORE YOU SIGN)",
-    "text": "BLOGS"
-   },
-   {
-    "image": "m130",
-    "title": "5 QUESTIONS TO ASK ANY INTERIOR FIRM BEFORE SIGNING",
-    "text": "BLOGS"
-   },
-   {
-    "image": "m131",
-    "title": "BEYOND PINTEREST BOARDS: WHY THE BEST INTERIORS START WITH HOW YOU LIVE, NOT WHAT YOU LIKE",
-    "text": "BLOGS"
-   },
-   {
-    "image": "m132",
-    "title": "WHY TURNKEY INTERIOR EXECUTION IS THE SMARTEST CHOICE FOR HYDERABAD HOMEOWNERS",
-    "text": "BLOGS"
-   }
-  ]
- },
- "contact": {
-  "heading": "Contact Us",
-  "intro": "Drop us a line below, we'd love to talk."
- },
  "labels": {
   "about": "About",
-  "services": "Capabilities",
-  "process": "The Method",
+  "services": "Services",
+  "process": "Process",
   "gallery": "Portfolio",
-  "team": "Leadership",
-  "blog": "Blog",
-  "contact": "Contact Us"
+  "team": "Team",
+  "news": "News",
+  "contact": "Contact"
  },
  "footer": {
   "about": "Soudha Group is an architecture, construction, and interior design practice founded in Hyderabad in 2009. Our deep involvement in every project and the standards we hold for a building's structure and spaces define our work.",
   "services": [
-   "Architecture",
    "Construction",
    "Interior Design",
-   "Interior Turnkey Execution"
+   "Interior Turnkey Execution",
+   "Architecture"
   ]
  },
  "images": [
@@ -473,7 +171,7 @@
    "src": "/media/m001.webp",
    "w": 900,
    "h": 1351,
-   "alt": "Karthika P. Avula, Founder & Principal Architect"
+   "alt": "Interior by SOUDHA GROUP. Architecture l Interiors l Construction, photo 1"
   },
   {
    "id": "m002",
@@ -497,900 +195,165 @@
    "alt": "Interior by SOUDHA GROUP. Architecture l Interiors l Construction, photo 4"
   },
   {
-   "id": "m005",
-   "src": "/media/m005.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 1"
-  },
-  {
-   "id": "m006",
-   "src": "/media/m006.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 2"
-  },
-  {
-   "id": "m007",
-   "src": "/media/m007.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 3"
-  },
-  {
-   "id": "m008",
-   "src": "/media/m008.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 4"
-  },
-  {
-   "id": "m009",
-   "src": "/media/m009.webp",
-   "w": 589,
-   "h": 392,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 5"
-  },
-  {
-   "id": "m010",
-   "src": "/media/m010.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 6"
-  },
-  {
-   "id": "m011",
-   "src": "/media/m011.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 7"
-  },
-  {
-   "id": "m012",
-   "src": "/media/m012.webp",
-   "w": 585,
-   "h": 390,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 8"
-  },
-  {
-   "id": "m013",
-   "src": "/media/m013.webp",
-   "w": 400,
-   "h": 600,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 9"
-  },
-  {
-   "id": "m014",
-   "src": "/media/m014.webp",
-   "w": 400,
-   "h": 600,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 10"
-  },
-  {
-   "id": "m015",
-   "src": "/media/m015.webp",
-   "w": 400,
-   "h": 600,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 11"
-  },
-  {
-   "id": "m016",
-   "src": "/media/m016.webp",
-   "w": 400,
-   "h": 600,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 12"
-  },
-  {
-   "id": "m017",
-   "src": "/media/m017.webp",
-   "w": 400,
-   "h": 600,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 13"
-  },
-  {
-   "id": "m018",
-   "src": "/media/m018.webp",
-   "w": 400,
-   "h": 600,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 14"
-  },
-  {
-   "id": "m019",
-   "src": "/media/m019.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 15"
-  },
-  {
-   "id": "m020",
-   "src": "/media/m020.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 16"
-  },
-  {
-   "id": "m021",
-   "src": "/media/m021.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 17"
-  },
-  {
    "id": "m022",
    "src": "/media/m022.webp",
    "w": 600,
    "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 18"
-  },
-  {
-   "id": "m023",
-   "src": "/media/m023.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 19"
+   "alt": "Serene Elegance-A Modern Luxury by SOUDHA GROUP. Architecture l Interiors l Construction, photo 1"
   },
   {
    "id": "m024",
    "src": "/media/m024.webp",
    "w": 600,
    "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 20"
-  },
-  {
-   "id": "m025",
-   "src": "/media/m025.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 21"
-  },
-  {
-   "id": "m026",
-   "src": "/media/m026.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 22"
-  },
-  {
-   "id": "m027",
-   "src": "/media/m027.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 23"
-  },
-  {
-   "id": "m028",
-   "src": "/media/m028.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 24"
-  },
-  {
-   "id": "m029",
-   "src": "/media/m029.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 25"
-  },
-  {
-   "id": "m030",
-   "src": "/media/m030.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 26"
-  },
-  {
-   "id": "m031",
-   "src": "/media/m031.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 27"
-  },
-  {
-   "id": "m032",
-   "src": "/media/m032.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 28"
-  },
-  {
-   "id": "m033",
-   "src": "/media/m033.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 29"
-  },
-  {
-   "id": "m034",
-   "src": "/media/m034.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 30"
-  },
-  {
-   "id": "m035",
-   "src": "/media/m035.webp",
-   "w": 363,
-   "h": 545,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 31"
-  },
-  {
-   "id": "m036",
-   "src": "/media/m036.webp",
-   "w": 363,
-   "h": 545,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 32"
-  },
-  {
-   "id": "m037",
-   "src": "/media/m037.webp",
-   "w": 363,
-   "h": 545,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 33"
-  },
-  {
-   "id": "m038",
-   "src": "/media/m038.webp",
-   "w": 363,
-   "h": 545,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 34"
-  },
-  {
-   "id": "m039",
-   "src": "/media/m039.webp",
-   "w": 363,
-   "h": 545,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 35"
-  },
-  {
-   "id": "m040",
-   "src": "/media/m040.webp",
-   "w": 363,
-   "h": 545,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 36"
-  },
-  {
-   "id": "m041",
-   "src": "/media/m041.webp",
-   "w": 363,
-   "h": 545,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 37"
-  },
-  {
-   "id": "m042",
-   "src": "/media/m042.webp",
-   "w": 391,
-   "h": 600,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 38"
-  },
-  {
-   "id": "m043",
-   "src": "/media/m043.webp",
-   "w": 391,
-   "h": 600,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 39"
-  },
-  {
-   "id": "m044",
-   "src": "/media/m044.webp",
-   "w": 363,
-   "h": 545,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 40"
-  },
-  {
-   "id": "m045",
-   "src": "/media/m045.webp",
-   "w": 363,
-   "h": 545,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 41"
-  },
-  {
-   "id": "m046",
-   "src": "/media/m046.webp",
-   "w": 363,
-   "h": 545,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 42"
-  },
-  {
-   "id": "m047",
-   "src": "/media/m047.webp",
-   "w": 555,
-   "h": 333,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 43"
-  },
-  {
-   "id": "m048",
-   "src": "/media/m048.webp",
-   "w": 555,
-   "h": 333,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 44"
-  },
-  {
-   "id": "m049",
-   "src": "/media/m049.webp",
-   "w": 1920,
-   "h": 1120,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 45"
-  },
-  {
-   "id": "m050",
-   "src": "/media/m050.webp",
-   "w": 391,
-   "h": 600,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 46"
+   "alt": "Serene Elegance-A Modern Luxury by SOUDHA GROUP. Architecture l Interiors l Construction, photo 2"
   },
   {
    "id": "m051",
    "src": "/media/m051.webp",
-   "w": 391,
-   "h": 600,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 47"
+   "w": 1920,
+   "h": 1120,
+   "alt": "Serene Elegance-A Modern Luxury by SOUDHA GROUP. Architecture l Interiors l Construction, photo 3"
   },
   {
    "id": "m052",
    "src": "/media/m052.webp",
    "w": 391,
    "h": 600,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 48"
-  },
-  {
-   "id": "m053",
-   "src": "/media/m053.webp",
-   "w": 391,
-   "h": 600,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 49"
+   "alt": "Serene Elegance-A Modern Luxury by SOUDHA GROUP. Architecture l Interiors l Construction, photo 4"
   },
   {
    "id": "m054",
    "src": "/media/m054.webp",
    "w": 391,
    "h": 600,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 50"
-  },
-  {
-   "id": "m055",
-   "src": "/media/m055.webp",
-   "w": 391,
-   "h": 600,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 51"
-  },
-  {
-   "id": "m056",
-   "src": "/media/m056.webp",
-   "w": 391,
-   "h": 600,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 52"
+   "alt": "Serene Elegance-A Modern Luxury by SOUDHA GROUP. Architecture l Interiors l Construction, photo 5"
   },
   {
    "id": "m057",
    "src": "/media/m057.webp",
    "w": 391,
    "h": 600,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 53"
+   "alt": "Serene Elegance-A Modern Luxury by SOUDHA GROUP. Architecture l Interiors l Construction, photo 6"
   },
   {
    "id": "m058",
    "src": "/media/m058.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 54"
-  },
-  {
-   "id": "m059",
-   "src": "/media/m059.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 55"
+   "w": 391,
+   "h": 600,
+   "alt": "Serene Elegance-A Modern Luxury by SOUDHA GROUP. Architecture l Interiors l Construction, photo 7"
   },
   {
    "id": "m060",
    "src": "/media/m060.webp",
    "w": 600,
    "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 56"
-  },
-  {
-   "id": "m061",
-   "src": "/media/m061.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 57"
-  },
-  {
-   "id": "m062",
-   "src": "/media/m062.webp",
-   "w": 555,
-   "h": 333,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 58"
-  },
-  {
-   "id": "m063",
-   "src": "/media/m063.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 59"
-  },
-  {
-   "id": "m064",
-   "src": "/media/m064.webp",
-   "w": 363,
-   "h": 545,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 60"
-  },
-  {
-   "id": "m065",
-   "src": "/media/m065.webp",
-   "w": 391,
-   "h": 600,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 61"
-  },
-  {
-   "id": "m066",
-   "src": "/media/m066.webp",
-   "w": 363,
-   "h": 545,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 62"
-  },
-  {
-   "id": "m067",
-   "src": "/media/m067.webp",
-   "w": 363,
-   "h": 545,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 63"
-  },
-  {
-   "id": "m068",
-   "src": "/media/m068.webp",
-   "w": 363,
-   "h": 545,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 64"
-  },
-  {
-   "id": "m069",
-   "src": "/media/m069.webp",
-   "w": 363,
-   "h": 545,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 65"
-  },
-  {
-   "id": "m070",
-   "src": "/media/m070.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 66"
-  },
-  {
-   "id": "m071",
-   "src": "/media/m071.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 67"
+   "alt": "Serene Elegance-A Modern Luxury by SOUDHA GROUP. Architecture l Interiors l Construction, photo 8"
   },
   {
    "id": "m072",
    "src": "/media/m072.webp",
    "w": 600,
    "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 68"
+   "alt": "Serene Elegance-A Modern Luxury by SOUDHA GROUP. Architecture l Interiors l Construction, photo 9"
   },
   {
    "id": "m073",
    "src": "/media/m073.webp",
-   "w": 363,
-   "h": 545,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 69"
+   "w": 600,
+   "h": 400,
+   "alt": "Serene Elegance-A Modern Luxury by SOUDHA GROUP. Architecture l Interiors l Construction, photo 10"
   },
   {
    "id": "m074",
    "src": "/media/m074.webp",
-   "w": 363,
-   "h": 545,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 70"
-  },
-  {
-   "id": "m075",
-   "src": "/media/m075.webp",
-   "w": 363,
-   "h": 545,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 71"
-  },
-  {
-   "id": "m076",
-   "src": "/media/m076.webp",
    "w": 600,
    "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 72"
-  },
-  {
-   "id": "m077",
-   "src": "/media/m077.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 73"
-  },
-  {
-   "id": "m078",
-   "src": "/media/m078.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 74"
-  },
-  {
-   "id": "m079",
-   "src": "/media/m079.webp",
-   "w": 363,
-   "h": 545,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 75"
-  },
-  {
-   "id": "m080",
-   "src": "/media/m080.webp",
-   "w": 363,
-   "h": 545,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 76"
-  },
-  {
-   "id": "m081",
-   "src": "/media/m081.webp",
-   "w": 363,
-   "h": 545,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 77"
-  },
-  {
-   "id": "m082",
-   "src": "/media/m082.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 78"
-  },
-  {
-   "id": "m083",
-   "src": "/media/m083.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 79"
+   "alt": "Serene Elegance-A Modern Luxury by SOUDHA GROUP. Architecture l Interiors l Construction, photo 11"
   },
   {
    "id": "m084",
    "src": "/media/m084.webp",
    "w": 600,
    "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 80"
-  },
-  {
-   "id": "m085",
-   "src": "/media/m085.webp",
-   "w": 363,
-   "h": 545,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 81"
-  },
-  {
-   "id": "m086",
-   "src": "/media/m086.webp",
-   "w": 363,
-   "h": 545,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 82"
-  },
-  {
-   "id": "m087",
-   "src": "/media/m087.webp",
-   "w": 363,
-   "h": 545,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 83"
-  },
-  {
-   "id": "m088",
-   "src": "/media/m088.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 84"
-  },
-  {
-   "id": "m089",
-   "src": "/media/m089.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 85"
-  },
-  {
-   "id": "m090",
-   "src": "/media/m090.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 86"
-  },
-  {
-   "id": "m091",
-   "src": "/media/m091.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 87"
-  },
-  {
-   "id": "m092",
-   "src": "/media/m092.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 88"
-  },
-  {
-   "id": "m093",
-   "src": "/media/m093.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 89"
-  },
-  {
-   "id": "m094",
-   "src": "/media/m094.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 90"
-  },
-  {
-   "id": "m095",
-   "src": "/media/m095.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 91"
-  },
-  {
-   "id": "m096",
-   "src": "/media/m096.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 92"
-  },
-  {
-   "id": "m097",
-   "src": "/media/m097.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 93"
-  },
-  {
-   "id": "m098",
-   "src": "/media/m098.webp",
-   "w": 363,
-   "h": 545,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 94"
-  },
-  {
-   "id": "m099",
-   "src": "/media/m099.webp",
-   "w": 363,
-   "h": 545,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 95"
-  },
-  {
-   "id": "m100",
-   "src": "/media/m100.webp",
-   "w": 363,
-   "h": 545,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 96"
-  },
-  {
-   "id": "m101",
-   "src": "/media/m101.webp",
-   "w": 555,
-   "h": 333,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 97"
-  },
-  {
-   "id": "m102",
-   "src": "/media/m102.webp",
-   "w": 555,
-   "h": 333,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 98"
-  },
-  {
-   "id": "m103",
-   "src": "/media/m103.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 99"
-  },
-  {
-   "id": "m104",
-   "src": "/media/m104.webp",
-   "w": 363,
-   "h": 545,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 100"
-  },
-  {
-   "id": "m105",
-   "src": "/media/m105.webp",
-   "w": 363,
-   "h": 545,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 101"
-  },
-  {
-   "id": "m106",
-   "src": "/media/m106.webp",
-   "w": 363,
-   "h": 545,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 102"
-  },
-  {
-   "id": "m107",
-   "src": "/media/m107.webp",
-   "w": 363,
-   "h": 545,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 103"
-  },
-  {
-   "id": "m108",
-   "src": "/media/m108.webp",
-   "w": 363,
-   "h": 545,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 104"
-  },
-  {
-   "id": "m109",
-   "src": "/media/m109.webp",
-   "w": 363,
-   "h": 545,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 105"
-  },
-  {
-   "id": "m110",
-   "src": "/media/m110.webp",
-   "w": 363,
-   "h": 545,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 106"
-  },
-  {
-   "id": "m111",
-   "src": "/media/m111.webp",
-   "w": 363,
-   "h": 545,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 107"
-  },
-  {
-   "id": "m112",
-   "src": "/media/m112.webp",
-   "w": 391,
-   "h": 600,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 108"
-  },
-  {
-   "id": "m113",
-   "src": "/media/m113.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 109"
-  },
-  {
-   "id": "m114",
-   "src": "/media/m114.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 110"
-  },
-  {
-   "id": "m115",
-   "src": "/media/m115.webp",
-   "w": 600,
-   "h": 400,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 111"
-  },
-  {
-   "id": "m116",
-   "src": "/media/m116.webp",
-   "w": 391,
-   "h": 600,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 112"
-  },
-  {
-   "id": "m117",
-   "src": "/media/m117.webp",
-   "w": 391,
-   "h": 600,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 113"
-  },
-  {
-   "id": "m118",
-   "src": "/media/m118.webp",
-   "w": 391,
-   "h": 600,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 114"
-  },
-  {
-   "id": "m119",
-   "src": "/media/m119.webp",
-   "w": 391,
-   "h": 600,
-   "alt": "Our Projects by SOUDHA GROUP. Architecture l Interiors l Construction, photo 115"
-  },
-  {
-   "id": "m121",
-   "src": "/media/m121.webp",
-   "w": 1920,
-   "h": 1280,
-   "alt": "Interior by SOUDHA GROUP. Architecture l Interiors l Construction, photo 120"
+   "alt": "Serene Elegance-A Modern Luxury by SOUDHA GROUP. Architecture l Interiors l Construction, photo 12"
   },
   {
    "id": "m122",
    "src": "/media/m122.webp",
    "w": 1920,
-   "h": 1280,
-   "alt": "01 by SOUDHA GROUP. Architecture l Interiors l Construction, photo 1"
+   "h": 1920,
+   "alt": "Design thinking precedes material selection by SOUDHA GROUP. Architecture l Interiors l Construction, photo 1"
   },
   {
    "id": "m123",
    "src": "/media/m123.webp",
    "w": 1920,
    "h": 1280,
-   "alt": "Interior by SOUDHA GROUP. Architecture l Interiors l Construction, photo 122"
+   "alt": "Our Studio by SOUDHA GROUP. Architecture l Interiors l Construction, photo 1"
   },
   {
    "id": "m124",
    "src": "/media/m124.webp",
    "w": 1920,
    "h": 1280,
-   "alt": "Interior by SOUDHA GROUP. Architecture l Interiors l Construction, photo 123"
+   "alt": "Design to Execution Our Process at A Glance by SOUDHA GROUP. Architecture l Interiors l Construction, photo 1"
   },
   {
    "id": "m125",
    "src": "/media/m125.webp",
    "w": 1920,
-   "h": 1128,
-   "alt": "Interior by SOUDHA GROUP. Architecture l Interiors l Construction, photo 124"
+   "h": 1280,
+   "alt": "Why This Process Works by SOUDHA GROUP. Architecture l Interiors l Construction, photo 1"
   },
   {
    "id": "m126",
    "src": "/media/m126.webp",
    "w": 1920,
-   "h": 1128,
-   "alt": "Interior by SOUDHA GROUP. Architecture l Interiors l Construction, photo 125"
+   "h": 1280,
+   "alt": "Why This Process Works by SOUDHA GROUP. Architecture l Interiors l Construction, photo 2"
   },
   {
    "id": "m127",
    "src": "/media/m127.webp",
    "w": 1920,
    "h": 1128,
-   "alt": "Interior by SOUDHA GROUP. Architecture l Interiors l Construction, photo 126"
+   "alt": "21 by SOUDHA GROUP. Architecture l Interiors l Construction, photo 1"
   },
   {
    "id": "m128",
    "src": "/media/m128.webp",
    "w": 1920,
    "h": 1128,
-   "alt": "Pavan K. Toleti, Chairman & Managing Director, Soudha Group"
+   "alt": "What Does ₹30 Lakhs Get You in Full Home Interiors? by SOUDHA GROUP. Architecture l Interiors l Construction, photo 1"
   },
   {
    "id": "m129",
    "src": "/media/m129.webp",
    "w": 1920,
    "h": 1128,
-   "alt": "Interior by SOUDHA GROUP. Architecture l Interiors l Construction, photo 128"
-  },
-  {
-   "id": "m130",
-   "src": "/media/m130.webp",
-   "w": 1920,
-   "h": 1128,
-   "alt": "Interior by SOUDHA GROUP. Architecture l Interiors l Construction, photo 129"
-  },
-  {
-   "id": "m131",
-   "src": "/media/m131.webp",
-   "w": 1920,
-   "h": 1128,
-   "alt": "Interior by SOUDHA GROUP. Architecture l Interiors l Construction, photo 130"
+   "alt": "3 by SOUDHA GROUP. Architecture l Interiors l Construction, photo 1"
   },
   {
    "id": "m132",
    "src": "/media/m132.webp",
-   "w": 1280,
-   "h": 851,
-   "alt": "Interior by SOUDHA GROUP. Architecture l Interiors l Construction, photo 131"
+   "w": 1920,
+   "h": 1128,
+   "alt": "5 Questions to Ask Any Interior Firm Before Signing by SOUDHA GROUP. Architecture l Interiors l Construction, photo 1"
   },
   {
    "id": "m133",
    "src": "/media/m133.webp",
    "w": 1920,
    "h": 1128,
-   "alt": "Interior by SOUDHA GROUP. Architecture l Interiors l Construction, photo 132"
+   "alt": "16 by SOUDHA GROUP. Architecture l Interiors l Construction, photo 1"
+  },
+  {
+   "id": "m134",
+   "src": "/media/m134.webp",
+   "w": 1280,
+   "h": 851,
+   "alt": "Why Turnkey Interior Execution Is the Smartest Choice for Hyderabad Homeowners by SOUDHA GROUP. Architecture l Interiors l Construction, photo 1"
   }
  ],
  "pages": [
@@ -1403,43 +366,38 @@
   {
    "path": "/interior-studio",
    "from": "/interior-studio",
-   "label": "Interior Design Company in Hyderabad",
-   "kind": "page",
-   "ref": "interior-studio"
+   "label": "About Soudha Interiors",
+   "kind": "service",
+   "ref": "about-soudha-interiors",
+   "more": "interior-studio-more"
   },
   {
    "path": "/interior-studio/portfolio",
    "from": "/interior-studio/portfolio",
    "label": "Portfolio",
-   "kind": "gallery",
-   "more": "interior-studio-portfolio-more"
+   "kind": "page",
+   "ref": "interior-studio-portfolio"
   },
   {
    "path": "/interior-studio/about-soudha",
    "from": "/interior-studio/about-soudha",
    "label": "About Interiors",
-   "kind": "about",
-   "more": "interior-studio-about-soudha-more"
+   "kind": "page",
+   "ref": "interior-studio-about-soudha"
   },
   {
    "path": "/interior-studio/the-soudha-method",
    "from": "/interior-studio/the-soudha-method",
    "label": "The Soudha Method",
-   "kind": "process",
-   "more": "interior-studio-the-soudha-method-more"
+   "kind": "page",
+   "ref": "interior-studio-the-soudha-method"
   },
   {
    "path": "/interior-studio/blog",
    "from": "/interior-studio/blog",
-   "label": "Blog",
-   "kind": "blog"
-  },
-  {
-   "path": "/interior-studio/contact",
-   "from": "/interior-studio/contact",
-   "label": "Contact Us",
-   "kind": "contact",
-   "more": "interior-studio-contact-more"
+   "label": "Home Interior Design Blogs & Tips Hyderabad",
+   "kind": "page",
+   "ref": "interior-studio-blog"
   }
  ],
  "menu": [
@@ -1464,44 +422,22 @@
    "children": []
   },
   {
-   "label": "Blog",
-   "path": "/interior-studio/blog",
-   "children": []
-  },
-  {
-   "label": "Contact Us",
-   "path": "/interior-studio/contact",
-   "children": []
-  },
-  {
    "label": "More",
    "path": null,
    "children": [
     {
-     "label": "Interior Design Company in Hyderabad",
-     "path": "/interior-studio"
+     "label": "Home Interior Design Blogs & Tips Hyderabad",
+     "path": "/interior-studio/blog"
     }
    ]
   }
  ],
  "extraPages": [
   {
-   "id": "interior-studio",
-   "title": "Interior Design Company in Hyderabad",
+   "id": "interior-studio-more",
+   "title": "About Soudha Interiors",
    "intro": [],
    "sections": [
-    {
-     "heading": "About Soudha Interiors",
-     "paragraphs": [
-      "Your home should feel unmistakably yours today and years from now.",
-      "For over 15 years, we've been creating interiors by beginning with a simple question: How do you actually live?",
-      "How you begin your mornings. How your family gathers. How you unwind at the end of long days. The rituals and routines that shape your daily life.",
-      "At Soudha, we believe design is more than decoration; it is intention. Great interiors do not just look beautiful. They quietly improve how you live, every single day.",
-      "Our interior design studio specializes in creating luxury interiors that reflect emotional clarity, functional intelligence, and timeless appeal."
-     ],
-     "list": [],
-     "images": []
-    },
     {
      "heading": "What Soudha’s Interior Design Stands for",
      "paragraphs": [
@@ -1512,8 +448,7 @@
       "✓ Timeless design over fleeting trends: Creating luxury interior design that endures for decades",
       "✓ Transparent process over hidden surprises: Clear communication from consultation to handover",
       "✓ Manufacturing-led precision: In-house manufacturing ensuring quality and accountability",
-      "We are interior designers who think like architects and execute with manufacturing precision. With these principles, Soudha creates homes with identity, not confusion.",
-      "Soudha Office"
+      "We are interior designers who think like architects and execute with manufacturing precision. With these principles, Soudha creates homes with identity, not confusion."
      ],
      "list": [],
      "images": []
@@ -1531,7 +466,6 @@
     {
      "heading": "Muse",
      "paragraphs": [
-      "Quiet Modern Luxury",
       "Calm, proportioned, refined. For those who value clarity over excess."
      ],
      "list": [],
@@ -1540,7 +474,6 @@
     {
      "heading": "Marvel",
      "paragraphs": [
-      "Statement Luxury",
       "Bold compositions with controlled glamour. Designed to be admired."
      ],
      "list": [],
@@ -1549,7 +482,6 @@
     {
      "heading": "Motif",
      "paragraphs": [
-      "Heritage-Inspired Elegance",
       "Classical language reinterpreted for modern living with restraint."
      ],
      "list": [],
@@ -1558,7 +490,6 @@
     {
      "heading": "Metro",
      "paragraphs": [
-      "Urban Contemporary",
       "Creative, functional, expressive. Inspired by city life."
      ],
      "list": [],
@@ -1567,15 +498,8 @@
     {
      "heading": "Meadow",
      "paragraphs": [
-      "Nature-Led Living",
       "Warm, grounded, comforting. Designed for balance, not display."
      ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "Why Soudha’s Interior Design Craft. Legacy. Process.",
-     "paragraphs": [],
      "list": [],
      "images": []
     },
@@ -1628,12 +552,6 @@
      "images": []
     },
     {
-     "heading": "This Legacy Allows Us to Design with Confidence and Deliver with Accountability.",
-     "paragraphs": [],
-     "list": [],
-     "images": []
-    },
-    {
      "heading": "Production Facility",
      "paragraphs": [
       "Precision does not happen by accident. It is built into the process.",
@@ -1642,23 +560,15 @@
       "The precision is mechanical and human in equal measure. Our craftsmen bring years of experience to every component they produce, understanding material behaviour, finish quality, and the details that a machine can measure but only a trained eye can truly judge. The CNC machinery ensures that every cut is exact and every specification is met. The people operating the facility ensure that everything leaving it meets the standards expected of a well-crafted home.",
       "What this process means for clients is straightforward. The interior they approved during the design stage is the same interior they receive at handover. Materials are traceable. Timelines are tied to our production schedule. Quality is checked before installation, not after.",
       "The facility also produces fitted furniture and custom cabinetry for commercial interior projects, applying the same manufacturing standards regardless of project scale.",
-      "For clients investing in a home designed to last, this is where that investment is protected.",
-      "Jubilee Hills"
+      "For clients investing in a home designed to last, this is where that investment is protected."
      ],
      "list": [],
      "images": []
     },
     {
      "heading": "Faqs",
-     "paragraphs": [
-      "Back to Landing Page",
-      "Contact us"
-     ],
+     "paragraphs": [],
      "list": [
-      "1. What types of interior design services does Soudha offer? We provide comprehensive interior design services, including new home interiors, renovation interiors, and sustainable interior design. Our services include complete space planning, 3D visualization, factory-manufactured modular kitchens and wardrobes, and end-to-end project execution.",
-      "3. How much do Soudha’s interior design services cost?",
-      "5. How long does a typical interior design project take?",
-      "7. Do you manufacture kitchens and wardrobes in-house?",
       "2. What is Design Mystics, and how does it work? Design Mystics is our proprietary framework for modern interior design. We focus on emotional intent. That means we focus on how you want your home to feel. Each of our five Mystics, Muse, Marvel, Motif, Metro, and Meadow, represents a distinct approach to interior design concepts, ensuring coherence and timelessness.",
       "4. What areas does Soudha’s interior design serve?",
       "6. What sets Soudha’s interior design apart in the Hyderabad market?",
@@ -1670,32 +580,207 @@
    "faq": []
   },
   {
-   "id": "interior-studio-portfolio-more",
+   "id": "interior-studio-portfolio",
    "title": "Portfolio",
    "intro": [],
    "sections": [
     {
-     "heading": "",
-     "paragraphs": [],
+     "heading": "Our Projects",
+     "paragraphs": [
+      "Bed Room",
+      "Dinning Area",
+      "Front Door"
+     ],
      "list": [
       "All Projects",
       "Design Mystics",
       "Signature Spaces"
      ],
      "images": []
+    },
+    {
+     "heading": "Project",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "The Art of Grand Living — A Luxury Villa by Soudha Group",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "A Refined Workspace Where Productivity, Comfort, and Timeless Elegance Come Together.",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Art of Fine Living",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Light Color & Gold Luxury of An Elegant Home",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Opulence Redefined: Ultra Luxury Interiors",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "The Pinnacle Residence: Crafting Eternal Luxury in Light & Stone",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Flat at Aurobindo Kohinoor",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "A Story of Style & Elegance- Aurobindo Kohinoor Flat Interiors",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "A Refined Harmony- Contemporary Residence",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Refined Modernity for A 3Bedroom Home",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Grandeur Interiors for an Exquisite Residence",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Epitome of Luxury Living",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Rustic Luxe: Fusion Interiors",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Serene Elegance-A Modern Luxury",
+     "paragraphs": [
+      "LOAD MORE"
+     ],
+     "list": [],
+     "images": [
+      "m022",
+      "m024",
+      "m051",
+      "m052",
+      "m054",
+      "m057",
+      "m058",
+      "m060",
+      "m072",
+      "m073",
+      "m074",
+      "m084"
+     ]
     }
    ],
    "faq": []
   },
   {
-   "id": "interior-studio-about-soudha-more",
+   "id": "interior-studio-about-soudha",
    "title": "About Interiors",
    "intro": [],
    "sections": [
     {
+     "heading": "The Soudha Interior Design Philosophy",
+     "paragraphs": [
+      "For over 15 years, Soudha has been creating luxury interiors for homeowners who believe their spaces should support the way they live, quietly, intuitively, and over time.",
+      "Soudha Group is founded in 2009. We were built on a fundamental interior design principle that homes should reflect how people actually live."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Our Core Beliefs",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Design thinking precedes material selection",
+     "paragraphs": [
+      "We begin with understanding your daily life, rituals, and aspirations."
+     ],
+     "list": [],
+     "images": [
+      "m122"
+     ]
+    },
+    {
+     "heading": "Function is the foundation of form",
+     "paragraphs": [
+      "We believe that beautiful design that doesn't support daily life serves no purpose."
+     ],
+     "list": [],
+     "images": [
+      "m122"
+     ]
+    },
+    {
+     "heading": "Timelessness over trends",
+     "paragraphs": [
+      "We create modern interior design that remains relevant at least 10 years from now, not just today."
+     ],
+     "list": [],
+     "images": [
+      "m122"
+     ]
+    },
+    {
+     "heading": "Emotional clarity creates visual coherence",
+     "paragraphs": [
+      "Our Design Mystics framework ensures your home has a clear design direction."
+     ],
+     "list": [],
+     "images": [
+      "m122"
+     ]
+    },
+    {
+     "heading": "Transparency builds trust",
+     "paragraphs": [
+      "No hidden costs. No defending mistakes. Just honest communication and ethical execution throughout our process."
+     ],
+     "list": [],
+     "images": [
+      "m122"
+     ]
+    },
+    {
      "heading": "Design Ethos Context Before Concept. Intention Before Aesthetics.",
      "paragraphs": [
-      "As experienced residential interior designers, we've developed an approach that prioritizes understanding before creating."
+      "As experienced residential interior designers, we've developed an approach that prioritizes understanding before creating.",
+      "What Guides Our Design:"
      ],
      "list": [],
      "images": []
@@ -1704,6 +789,41 @@
      "heading": "We interpret",
      "paragraphs": [
       "Your home is a space for your life. Transforming your lifestyle into spatial solutions is our job."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "We design systems",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "We value restraint",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "We honor craft",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "We build to last",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Craft & Precision",
+     "paragraphs": [
+      "Where design meets manufacturing discipline",
+      "Our interior design services integrate design thinking with factory-led execution.",
+      "In-house manufacturing advantage:",
+      "We manufacture modular cabinets in our own factory."
      ],
      "list": [],
      "images": []
@@ -1736,7 +856,8 @@
     {
      "heading": "Materials & sourcing:",
      "paragraphs": [
-      "We curate premium materials from established sources:"
+      "We curate premium materials from established sources:",
+      "Every material is chosen for long-term performance, durability, and timeless appeal."
      ],
      "list": [
       "Plywood from trusted manufacturers",
@@ -1746,12 +867,75 @@
       "Lighting and fixtures from curated collections"
      ],
      "images": []
+    },
+    {
+     "heading": "The Legacy of Soudha Interiors",
+     "paragraphs": [
+      "Construction intelligence backing every design decision",
+      "Soudha has 15+ years of design build experience and a built footprint of nearly 900,000 square feet.",
+      "Founded in 2009 by Karthika P. Avula and Pavan K. Toleti, Soudha Group began with a vision to bring systems-driven construction discipline and design integrity to residential interiors",
+      "What the Soudha foundation provides:",
+      "Structural understanding: When we design, we understand load-bearing logic, spatial feasibility, and building systems integration.",
+      "Execution expertise: With experience across villas, apartments, and residential developments, we know what works in practice.",
+      "Factory infrastructure: Our manufacturing facility is integral to how we deliver interior projects.",
+      "Process discipline: Our founders' international construction experience brought principles of accountability, scheduling, and systematic execution.",
+      "Long-term thinking: We're a legacy business committed to quality, reputation, and enduring client relationships.",
+      "This foundation enables interior design expertise built on both creative vision and technical depth."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Studio & Leadership Led by intention. Executed with discipline.",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Karthika P. Avula",
+     "paragraphs": [
+      "Founder & Managing Director",
+      "An architect with a master's degree in construction management from the USA, Karthika is the design vision behind Soudha’s interior design approach.",
+      "Her approach to luxury interior design is rooted in restraint, proportion, and timelessness, guided by the belief that true luxury is about clarity, balance, and spaces that feel right long after trends fade.",
+      "As principal designer and client interface, she shapes every interior design concept from initial consultation to final execution.",
+      "\"True luxury is not about excess. It is about clarity, balance, and spaces that continue to feel right, long after trends fade.\""
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Pavan K. Toleti",
+     "paragraphs": [
+      "Chairman & Managing Director, Soudha Group",
+      "A professionally certified civil engineer with international construction experience, Pavan brings systems-driven discipline to Soudha’s interior design operations.",
+      "With nearly a decade of US construction experience and a master's in construction management from the USA, he focuses on process control, factory-led manufacturing, and execution quality.",
+      "He guarantees that every interior design project receives structural intelligence, production precision, and operational accountability.",
+      "\"Design endures when execution is structured, controlled, and accountable.\""
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Our Studio",
+     "paragraphs": [
+      "Beyond our founders, Soudha operates with:",
+      "Senior interior designers trained in Design Mystics methodology.",
+      "Project managers overseeing site execution.",
+      "Factory production supervisors ensuring quality control.",
+      "Client relationship managers for transparent communication.",
+      "Technical design team for detailed drawings and specifications.",
+      "Every interior design project receives the thoughtfulness it deserves."
+     ],
+     "list": [],
+     "images": [
+      "m123"
+     ]
     }
    ],
    "faq": []
   },
   {
-   "id": "interior-studio-the-soudha-method-more",
+   "id": "interior-studio-the-soudha-method",
    "title": "The Soudha Method",
    "intro": [],
    "sections": [
@@ -1761,6 +945,7 @@
       "A Disciplined Interior Design Process Built for Clarity",
       "Great interior design is not an accident. It emerges from thoughtful planning, systematic execution, and transparent communication at every stage.",
       "The Soudha Method is our structured approach to the interior design process, refined over 15 years and 1000+ projects. It ensures quality, accountability, and confidence from consultation to handover.",
+      "A Thoughtfully Designed Journey",
       "At Soudha, our process is designed to feel as refined as the homes we create. It begins with listening, unfolds through clarity and collaboration, and concludes with a home delivered exactly as envisioned.",
       "Every stage is carefully structured to offer:",
       "This allows you to experience the journey with confidence and ease."
@@ -1773,18 +958,131 @@
      "images": []
     },
     {
-     "heading": "01",
+     "heading": "Design to Execution Our Process at A Glance",
      "paragraphs": [],
      "list": [],
      "images": [
-      "m122"
+      "m124"
      ]
+    },
+    {
+     "heading": "First Interaction: Understanding Before Designing",
+     "paragraphs": [
+      "The journey begins at our office or experience centre. We understand how you live, what you value, and how you want your home to feel. Through discussions on lifestyle, planning, materials, and Design Mystics, we align on direction before formal commitments."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "01",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Tentative Estimate: Early Clarity on Investment",
+     "paragraphs": [
+      "Based on these discussions, we share a tentative estimate that reflects your preferences and spatial needs. This provides a realistic sense of investment before moving forward."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "02",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Site Documentation and Design Development",
+     "paragraphs": [
+      "We document site conditions and dimensions in detail. The design is then developed through immersive 3D visualisations, allowing you to experience your home before it is built. Refinements continue until the design feels right."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "03",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Project Budget and Design Closure",
+     "paragraphs": [
+      "A detailed project budget is presented based on finalised design and site data. This stage provides complete financial clarity with minimal variance from the initial estimate. Design closure is formalised after approval."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "04",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Execution: From Design to Reality",
+     "paragraphs": [
+      "Execution progresses through parallel planning. Manufacturing happens off-site while site preparation continues. Every element is produced and installed with care, maintaining design intent."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "05",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Client Involvement and Communication",
+     "paragraphs": [
+      "You remain connected throughout the project at your preferred level. Our CRM-enabled portal allows you to track progress, review updates, and approve key decisions."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "06",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Quality Checks and Finalisation",
+     "paragraphs": [
+      "Quality is reviewed at multiple stages. A final walkthrough ensures every detail meets expectations before completion."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "07",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Handover and Documentation",
+     "paragraphs": [
+      "Your home is delivered in its finished state along with all warranties and documentation. This marks a seamless transition into your new space."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "08",
+     "paragraphs": [],
+     "list": [],
+     "images": []
     },
     {
      "heading": "Quality As A Constant Not A Checkpoint",
      "paragraphs": [
       "Quality at Soudha is built into every stage of the process.",
       "With in-house manufacturing as a core part of our system, we maintain close control over how each element is crafted, finished, and installed.",
+      "Every component is reviewed for:",
       "By overseeing both production and execution, we ensure consistency, reduce variability, and deliver interiors that feel considered, enduring, and precise."
      ],
      "list": [
@@ -1818,7 +1116,10 @@
       "Design integrity maintained from concept to execution",
       "Transparency at every stage with no hidden costs"
      ],
-     "images": []
+     "images": [
+      "m125",
+      "m126"
+     ]
     },
     {
      "heading": "Faqs",
@@ -1846,24 +1147,67 @@
    "faq": []
   },
   {
-   "id": "interior-studio-contact-more",
-   "title": "Contact Us",
+   "id": "interior-studio-blog",
+   "title": "Home Interior Design Blogs & Tips Hyderabad",
    "intro": [],
    "sections": [
     {
-     "heading": "Book A Design Consultation",
-     "paragraphs": [
-      "Plot No. 372, 357/B & C, Athvelly, Medchal, Secunderabad, Telangana – 501401",
-      "Plot No. 52, Third Floor, Kavuri Hills, Madhapur, Hyderabad, Telangana – 500033",
-      "040 - 45524579 / 9441626222 / 9441426222",
-      "Unit 412, Fourth Floor, Kokapet One, Gandipet Main Road, Narsingi, Hyderabad, Telangana – 500075",
-      "SOUDHA GROUP, 6th Floor, P R Heights, NH 16 Service Rd, opp. Manipal Hospital Road, Tadepalle, Vijayawada, Andhra Pradesh 522501"
-     ],
+     "heading": "21",
+     "paragraphs": [],
      "list": [],
-     "images": []
+     "images": [
+      "m127"
+     ]
+    },
+    {
+     "heading": "What Does ₹30 Lakhs Get You in Full Home Interiors?",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m128"
+     ]
+    },
+    {
+     "heading": "3",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m129"
+     ]
+    },
+    {
+     "heading": "5 Questions to Ask Any Interior Firm Before Signing",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m132"
+     ]
+    },
+    {
+     "heading": "16",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m133"
+     ]
+    },
+    {
+     "heading": "Why Turnkey Interior Execution Is the Smartest Choice for Hyderabad Homeowners",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m134"
+     ]
     }
    ],
-   "faq": []
+   "faq": [
+    {
+     "q": "INTERIOR DESIGNER VS TURNKEY INTERIOR COMPANY: WHICH SHOULD YOU HIRE?",
+     "a": [
+      "READ MORE"
+     ]
+    }
+   ]
   }
  ]
 }

@@ -1,44 +1,44 @@
 {
  "passed": true,
  "limit": {
-  "structure": 0.85,
-  "colour": 0.9
+  "structure": 0.93,
+  "colour": 0.96
  },
- "compared": 12,
+ "compared": 16,
  "closest": [
   {
-   "site": "roiretni-interior-concept",
+   "site": "sn-space-studio-concept",
    "desktop": {
-    "structure": 0.84,
-    "colour": 0.858
+    "structure": 0.924,
+    "colour": 0.841
    },
    "phone": {
-    "structure": 0.876,
-    "colour": 0.877
+    "structure": 0.893,
+    "colour": 0.912
    },
    "tooAlike": false
   },
   {
-   "site": "bnb-associates-concept",
+   "site": "vicky-infra-design-studio-concept",
    "desktop": {
-    "structure": 0.77,
-    "colour": 0.735
+    "structure": 0.907,
+    "colour": 0.836
    },
    "phone": {
-    "structure": 0.618,
-    "colour": 0.561
+    "structure": 0.908,
+    "colour": 0.888
    },
    "tooAlike": false
   },
   {
-   "site": "hygge-interiors-concept",
+   "site": "urban-sketch-infra-concept",
    "desktop": {
-    "structure": 0.591,
-    "colour": 0.626
+    "structure": 0.55,
+    "colour": 0.912
    },
    "phone": {
-    "structure": 0.671,
-    "colour": 0.577
+    "structure": 0.42,
+    "colour": 0.839
    },
    "tooAlike": false
   }

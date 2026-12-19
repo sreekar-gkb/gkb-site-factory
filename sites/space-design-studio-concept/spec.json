@@ -5,13 +5,13 @@
   "raised": "#292624",
   "ink": "#f2ede9",
   "muted": "#afa8a1",
-  "accent": "#d5ac63",
-  "accentInk": "#141312",
-  "accentText": "#d5ac63",
-  "paper": "#f8f5f0",
+  "accent": "#0808f0",
+  "accentInk": "#ffffff",
+  "accentText": "#8282fb",
+  "paper": "#f0f0f8",
   "paperInk": "#1c1917",
-  "paperMuted": "#6a635e",
-  "paperAccent": "#815f23"
+  "paperMuted": "#67605c",
+  "paperAccent": "#0808f0"
  },
  "fonts": {
   "display": "Roboto",
@@ -19,107 +19,104 @@
   "css": "https://fonts.googleapis.com/css2?family=Roboto:wght@600&family=Open+Sans:wght@400;600&display=swap",
   "weight": 600
  },
- "motion": "editorial",
- "radius": "sharp",
- "home": "showcase",
+ "motion": "drift",
+ "radius": "soft",
+ "home": "practice",
  "pageImages": {
-  "about": "m001",
-  "products": "m001",
-  "services": "m001",
-  "process": "m001",
-  "careers": "m001",
-  "gallery": "m001",
-  "clients": "m001",
+  "about": "m003",
+  "products": "m003",
+  "services": "m003",
+  "process": "m003",
+  "careers": "m003",
+  "gallery": "m003",
+  "clients": "m003",
   "team": "m015",
-  "news": "m020",
-  "blog": "m021",
-  "contact": "m001"
+  "news": "m021",
+  "blog": "m001",
+  "contact": "m003"
  },
  "fontPair": "own-roboto-open-sans",
  "ground": "neutral",
- "brandAccent": "#d5ac63",
+ "brandAccent": "#0808f0",
  "mode": "light",
  "rhythm": "ground-first",
- "shape": "rect",
- "cards": "solid",
- "buttons": "square",
+ "shape": "angled",
+ "cards": "glass",
+ "buttons": "pill",
  "heads": "caps",
- "eyebrow": "index",
- "texture": "none",
+ "eyebrow": "dot",
+ "texture": "grain",
  "recipe": {
-  "hero": "panorama",
+  "hero": "fullbleed",
   "about": "statement",
-  "services": "stack",
-  "highlights": "tiles",
-  "projects": "wall",
-  "stats": "inline",
-  "process": "accordion",
-  "reviews": "split",
-  "logos": "band",
-  "cta": "band",
-  "pageHero": "minimal",
-  "footer": "columns"
+  "services": "bento",
+  "highlights": "cards",
+  "projects": "mosaic",
+  "stats": "cards",
+  "process": "cards",
+  "reviews": "spotlight",
+  "logos": "cards",
+  "cta": "card",
+  "pageHero": "centered",
+  "footer": "panel"
  },
  "params": {
   "hero": {
-   "flip": "no",
-   "ratio": "wide",
-   "orn": "line",
-   "align": "start"
+   "align": "center"
   },
   "about": {
-   "orn": "none",
-   "plane": "flat"
+   "orn": "line",
+   "plane": "layered"
   },
   "services": {
-   "flip": "no",
-   "ratio": "auto",
    "orn": "none",
-   "plane": "flat"
+   "align": "center",
+   "plane": "layered"
   },
   "highlights": {
    "orn": "none",
-   "align": "start",
-   "plane": "flat"
+   "align": "center",
+   "plane": "layered"
   },
   "projects": {
-   "ratio": "auto",
    "orn": "none",
-   "align": "start",
-   "plane": "flat"
+   "align": "center",
+   "plane": "layered"
   },
   "stats": {
-   "orn": "ring",
-   "align": "start"
+   "orn": "none",
+   "align": "center",
+   "plane": "layered"
   },
   "process": {
-   "flip": "no",
-   "orn": "line",
-   "align": "start"
+   "orn": "none",
+   "align": "center",
+   "plane": "layered"
   },
   "reviews": {
-   "flip": "no",
-   "ratio": "auto",
-   "orn": "none",
-   "plane": "flat"
-  },
-  "logos": {
-   "flip": "no",
-   "orn": "none",
-   "align": "start"
-  },
-  "cta": {
    "orn": "none",
    "align": "center"
   },
-  "pageHero": {
+  "logos": {
+   "orn": "none",
+   "align": "center",
+   "plane": "layered"
+  },
+  "cta": {
    "flip": "no",
    "orn": "none",
-   "align": "start"
+   "align": "center",
+   "plane": "flat"
+  },
+  "pageHero": {
+   "ratio": "auto",
+   "orn": "line",
+   "plane": "layered"
   },
   "footer": {
    "orn": "none",
-   "align": "center"
+   "align": "start",
+   "plane": "layered"
   },
   "motion": {
    "reveal": "slide",
@@ -128,101 +125,84 @@
  },
  "layout": {
   "hero": {
-   "variant": "panorama",
+   "variant": "fullbleed",
    "params": {
-    "flip": "no",
-    "ratio": "wide",
-    "orn": "line",
-    "align": "start"
+    "align": "center"
    }
   },
   "about": {
    "variant": "statement",
    "params": {
-    "orn": "none",
-    "plane": "flat"
+    "orn": "line",
+    "plane": "layered"
    }
   },
   "services": {
-   "variant": "stack",
+   "variant": "bento",
    "params": {
-    "flip": "no",
-    "ratio": "auto",
     "orn": "none",
-    "plane": "flat"
+    "align": "center",
+    "plane": "layered"
    }
   },
   "highlights": {
-   "variant": "tiles",
+   "variant": "cards",
    "params": {
     "orn": "none",
-    "align": "start",
-    "plane": "flat"
+    "align": "center",
+    "plane": "layered"
    }
   },
   "projects": {
-   "variant": "wall",
+   "variant": "mosaic",
    "params": {
-    "ratio": "auto",
     "orn": "none",
-    "align": "start",
-    "plane": "flat"
+    "align": "center",
+    "plane": "layered"
    }
   },
-  "stats": {
-   "variant": "inline",
-   "params": {
-    "orn": "ring",
-    "align": "start"
-   }
-  },
-  "process": {
-   "variant": "accordion",
-   "params": {
-    "flip": "no",
-    "orn": "line",
-    "align": "start"
-   }
-  },
+  "stats": null,
+  "process": null,
   "reviews": {
-   "variant": "split",
+   "variant": "spotlight",
    "params": {
-    "flip": "no",
-    "ratio": "auto",
     "orn": "none",
-    "plane": "flat"
+    "align": "center"
    }
   },
   "logos": null,
   "cta": {
-   "variant": "band",
-   "params": {
-    "orn": "none",
-    "align": "center"
-   }
-  },
-  "pageHero": {
-   "variant": "minimal",
+   "variant": "card",
    "params": {
     "flip": "no",
     "orn": "none",
-    "align": "start"
+    "align": "center",
+    "plane": "flat"
+   }
+  },
+  "pageHero": {
+   "variant": "centered",
+   "params": {
+    "ratio": "auto",
+    "orn": "line",
+    "plane": "layered"
    }
   },
   "footer": {
-   "variant": "columns",
+   "variant": "panel",
    "params": {
     "orn": "none",
-    "align": "center"
+    "align": "start",
+    "plane": "layered"
    }
   },
   "motion": {
-   "variant": "editorial",
+   "variant": "drift",
    "params": {
     "reveal": "slide",
     "pace": "even"
    }
   }
  },
- "note": "The clean, architectural 'rect' shape and 'editorial' motion reflect the professional, high-end nature of a top-tier Hyderabad interior design firm, while the gold accent adds a touch of luxury. (chosen by qwen/qwen3.8-27b; brand colours #0808f0, #08f0f0, #08f008, #337ab7, #d5ac63, #00ffff)"
+ "note": "A premium, soft‑cornered design in deep plum ground with glass cards and pill buttons highlights the studio’s upscale interior expertise while staying light and brand‑aligned. (chosen by openai/gpt-oss-120b; brand colours #0808f0, #08f0f0, #08f008, #337ab7, #d5ac63, #00ffff)"
 }

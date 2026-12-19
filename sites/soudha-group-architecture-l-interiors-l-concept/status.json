@@ -1,5 +1,5 @@
 {
- "started": "2026-12-12T00:31:37.210Z",
+ "started": "2026-12-19T02:30:49.950Z",
  "steps": [
   {
    "name": "Pick the next business",
@@ -10,77 +10,64 @@
   {
    "name": "Harvest their website (slow, polite)",
    "ok": true,
-   "seconds": 7331,
-   "exit": 0
+   "seconds": 7333,
+   "exit": 0,
+   "timedOut": true
   },
   {
    "name": "Screenshot their current site",
    "ok": true,
-   "seconds": 134,
+   "seconds": 133,
    "exit": 0
   },
   {
    "name": "AI content map",
    "ok": true,
-   "seconds": 190,
+   "seconds": 202,
    "exit": 0
   },
   {
    "name": "AI design spec",
    "ok": true,
-   "seconds": 7,
+   "seconds": 5,
    "exit": 0
   },
   {
    "name": "Build the site",
    "ok": true,
-   "seconds": 11,
+   "seconds": 12,
    "exit": 0
   },
   {
    "name": "Verify (16 checks)",
    "ok": false,
-   "seconds": 330,
+   "seconds": 173,
    "exit": 1
   },
   {
    "name": "Automatic fix 1 (16 checks)",
    "ok": true,
-   "seconds": 0,
-   "exit": 0
-  },
-  {
-   "name": "Build the site (fix 1 (16 checks))",
-   "ok": true,
-   "seconds": 15,
-   "exit": 0
-  },
-  {
-   "name": "Verify after fix 1 (16 checks)",
-   "ok": false,
-   "seconds": 342,
-   "exit": 1
-  },
-  {
-   "name": "Automatic fix 2 (16 checks)",
-   "ok": false,
-   "seconds": 0,
-   "exit": 3
-  },
-  {
-   "name": "Side-by-side comparison",
-   "ok": true,
-   "seconds": 16,
+   "seconds": 233,
    "exit": 0
   }
  ],
  "attempts": [
   {
+   "name": "Space Design Studio",
+   "website": "https://spacedesignstudio.co.in/",
+   "outcome": "failed",
+   "why": "design review says hold: Worse than their site: home-desktop, home-phone, about-desktop, contact-phone (second model: home-desktop). Both reviewers found broken pages: home-desktop, home-phone, about-desktop, contact-phone.",
+   "minutes": 27
+  },
+  {
    "name": "SOUDHA GROUP. Architecture l Interiors l Construction",
    "website": "https://soudhagroup.com/",
    "outcome": "failed",
-   "why": "verification failed",
-   "minutes": 140
+   "why": "out of time before \"Build the site (fix 1 (16 checks))\" (165-minute limit): resume this run from here",
+   "failedChecks": [
+    "all 266 text blocks and contact facts present"
+   ],
+   "minutes": 162
   }
  ],
  "target": {
@@ -98,6 +85,13 @@
   }
  },
  "outcome": "failed",
- "why": "verification failed",
- "finished": "2026-12-12T02:51:13.985Z"
+ "why": "out of time before \"Build the site (fix 1 (16 checks))\" (165-minute limit): resume this run from here",
+ "finished": "2026-12-19T05:12:42.711Z",
+ "outOfTime": true,
+ "degraded": [
+  {
+   "name": "Verify (16 checks)",
+   "exit": 1
+  }
+ ]
 }

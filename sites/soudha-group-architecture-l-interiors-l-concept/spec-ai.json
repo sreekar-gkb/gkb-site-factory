@@ -16,134 +16,129 @@
  ],
  "round1": {
   "choice": {
-   "accent": "#8c735f",
+   "accent": "#0a5bb5",
    "ground": "warm",
    "fontPair": "own-oswald-didact-gothic",
-   "motion": "drift",
+   "motion": "lively",
    "radius": "sharp",
    "mode": "light",
    "rhythm": "ground-first",
    "shape": "angled",
    "cards": "glass",
    "buttons": "pill",
-   "heads": "italic",
-   "eyebrow": "dot",
-   "texture": "none",
+   "heads": "caps",
+   "eyebrow": "none",
+   "texture": "grain",
    "recipe": {
-    "hero": "columns",
-    "about": "layers",
-    "services": "stack",
+    "hero": "arch",
+    "about": "badge",
+    "services": "bento",
     "highlights": "photo",
-    "projects": "wall",
+    "projects": "grid",
     "stats": "ticker",
-    "process": "cards",
+    "process": "zigzag",
     "reviews": "spotlight",
     "logos": "cards",
-    "cta": "minimal",
-    "pageHero": "framed",
-    "footer": "centered"
+    "cta": "accent",
+    "pageHero": "centered",
+    "footer": "panel"
    },
    "params": {
     "hero": {
      "flip": "no",
-     "ratio": "wide",
      "orn": "none",
      "plane": "flat"
     },
     "about": {
      "flip": "no",
      "ratio": "auto",
-     "orn": "line",
-     "plane": "layered"
+     "orn": "grid"
     },
     "services": {
-     "flip": "no",
-     "ratio": "auto",
-     "orn": "none",
-     "plane": "flat"
+     "orn": "line",
+     "align": "center",
+     "plane": "layered"
     },
     "highlights": {
      "flip": "no",
      "ratio": "auto",
      "orn": "none",
-     "plane": "flat"
+     "plane": "layered"
     },
     "projects": {
+     "flip": "no",
      "ratio": "auto",
      "orn": "none",
-     "align": "center",
-     "plane": "flat"
+     "plane": "layered"
     },
     "stats": {
      "flip": "no",
-     "orn": "none"
+     "orn": "line"
     },
     "process": {
+     "flip": "no",
      "orn": "none",
-     "align": "start",
-     "plane": "flat"
+     "plane": "layered"
     },
     "reviews": {
      "orn": "none",
-     "align": "start",
-     "plane": "flat"
+     "align": "center",
+     "plane": "layered"
     },
     "logos": {
      "orn": "none",
      "align": "center",
-     "plane": "flat"
+     "plane": "layered"
     },
     "cta": {
      "orn": "line",
      "align": "center"
     },
     "pageHero": {
-     "flip": "no",
-     "orn": "none",
-     "plane": "flat"
+     "ratio": "auto",
+     "orn": "line",
+     "plane": "layered"
     },
     "footer": {
-     "orn": "grid",
-     "plane": "flat"
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
     },
     "motion": {
      "reveal": "rise",
-     "pace": "even"
+     "pace": "brisk"
     }
    },
-   "why": "A dark, premium palette with angled geometry and glass‑styled cards highlights Soudha Group’s architectural precision while the layered hero and process visuals convey depth and craftsmanship.",
+   "why": "The premium, architectural design uses a warm ground tone, deep blue accent and glass cards to showcase Soudha Group’s expertise in architecture and interiors.",
    "model": "openai/gpt-oss-120b"
   },
   "problems": []
  },
  "layouts": {
   "hero": {
-   "variant": "columns",
+   "variant": "arch",
    "params": {
     "flip": "no",
-    "ratio": "wide",
     "orn": "none",
     "plane": "flat"
    },
-   "why": "model"
+   "why": "model variant, parameters changed"
   },
   "about": {
-   "variant": "layers",
+   "variant": "badge",
    "params": {
     "flip": "no",
     "ratio": "auto",
-    "orn": "line",
-    "plane": "layered"
+    "orn": "grid"
    },
-   "why": "model"
+   "why": "model variant, parameters changed"
   },
   "services": {
-   "variant": "stack",
+   "variant": "bento",
    "params": {
-    "flip": "no",
-    "ratio": "auto",
-    "orn": "none",
-    "plane": "flat"
+    "orn": "line",
+    "align": "center",
+    "plane": "layered"
    },
    "why": "model"
   },
@@ -153,34 +148,28 @@
     "flip": "no",
     "ratio": "auto",
     "orn": "none",
-    "plane": "flat"
+    "plane": "layered"
    },
    "why": "model"
   },
   "projects": {
-   "variant": "wall",
-   "params": {
-    "ratio": "auto",
-    "orn": "none",
-    "align": "center",
-    "plane": "flat"
-   },
-   "why": "model"
+   "variant": "grid",
+   "shown": false
   },
   "stats": {
    "variant": "ticker",
    "params": {
     "flip": "no",
-    "orn": "none"
+    "orn": "line"
    },
-   "why": "model"
+   "why": "model variant, parameters changed"
   },
   "process": {
-   "variant": "cards",
+   "variant": "zigzag",
    "params": {
+    "flip": "no",
     "orn": "none",
-    "align": "start",
-    "plane": "flat"
+    "plane": "layered"
    },
    "why": "model"
   },
@@ -193,7 +182,7 @@
    "shown": false
   },
   "cta": {
-   "variant": "minimal",
+   "variant": "accent",
    "params": {
     "orn": "line",
     "align": "center"
@@ -201,29 +190,30 @@
    "why": "model variant, parameters changed"
   },
   "pageHero": {
-   "variant": "framed",
-   "params": {
-    "flip": "no",
-    "orn": "none",
-    "plane": "flat"
-   },
-   "why": "model"
-  },
-  "footer": {
    "variant": "centered",
    "params": {
-    "orn": "grid",
-    "plane": "flat"
+    "ratio": "auto",
+    "orn": "line",
+    "plane": "layered"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "footer": {
+   "variant": "panel",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
    },
    "why": "model variant, parameters changed"
   },
   "motion": {
-   "variant": "drift",
+   "variant": "lively",
    "params": {
     "reveal": "rise",
-    "pace": "even"
+    "pace": "brisk"
    },
-   "why": "model"
+   "why": "model variant, parameters changed"
   }
  },
  "capacity": {
@@ -231,92 +221,92 @@
    "variants": 9,
    "unusedVariants": 0,
    "layouts": 324,
-   "usedLayouts": 13,
-   "unusedLayouts": 311
+   "usedLayouts": 17,
+   "unusedLayouts": 307
   },
   "about": {
    "variants": 7,
    "unusedVariants": 0,
    "layouts": 312,
-   "usedLayouts": 11,
-   "unusedLayouts": 301
+   "usedLayouts": 15,
+   "unusedLayouts": 297
   },
   "services": {
    "variants": 8,
    "unusedVariants": 0,
    "layouts": 352,
-   "usedLayouts": 13,
-   "unusedLayouts": 339
+   "usedLayouts": 17,
+   "unusedLayouts": 335
   },
   "highlights": {
    "variants": 7,
-   "unusedVariants": 1,
+   "unusedVariants": 0,
    "layouts": 156,
-   "usedLayouts": 7,
-   "unusedLayouts": 149
+   "usedLayouts": 11,
+   "unusedLayouts": 145
   },
   "projects": {
    "variants": 8,
-   "unusedVariants": 2,
+   "unusedVariants": 0,
    "layouts": 352,
-   "usedLayouts": 7,
-   "unusedLayouts": 345
+   "usedLayouts": 10,
+   "unusedLayouts": 342
   },
   "stats": {
    "variants": 6,
-   "unusedVariants": 1,
+   "unusedVariants": 0,
    "layouts": 114,
-   "usedLayouts": 9,
-   "unusedLayouts": 105
+   "usedLayouts": 11,
+   "unusedLayouts": 103
   },
   "process": {
    "variants": 6,
-   "unusedVariants": 2,
+   "unusedVariants": 0,
    "layouts": 88,
-   "usedLayouts": 4,
-   "unusedLayouts": 84
+   "usedLayouts": 6,
+   "unusedLayouts": 82
   },
   "reviews": {
    "variants": 6,
-   "unusedVariants": 2,
+   "unusedVariants": 0,
    "layouts": 128,
-   "usedLayouts": 4,
-   "unusedLayouts": 124
+   "usedLayouts": 7,
+   "unusedLayouts": 121
   },
   "logos": {
    "variants": 6,
-   "unusedVariants": 4,
+   "unusedVariants": 2,
    "layouts": 64,
-   "usedLayouts": 2,
-   "unusedLayouts": 62
+   "usedLayouts": 4,
+   "unusedLayouts": 60
   },
   "cta": {
    "variants": 7,
    "unusedVariants": 0,
    "layouts": 88,
-   "usedLayouts": 13,
-   "unusedLayouts": 75
+   "usedLayouts": 17,
+   "unusedLayouts": 71
   },
   "pageHero": {
    "variants": 7,
    "unusedVariants": 0,
    "layouts": 154,
-   "usedLayouts": 12,
-   "unusedLayouts": 142
+   "usedLayouts": 16,
+   "unusedLayouts": 138
   },
   "footer": {
    "variants": 6,
    "unusedVariants": 0,
    "layouts": 56,
-   "usedLayouts": 12,
-   "unusedLayouts": 44
+   "usedLayouts": 16,
+   "unusedLayouts": 40
   },
   "motion": {
    "variants": 6,
    "unusedVariants": 0,
    "layouts": 48,
-   "usedLayouts": 13,
-   "unusedLayouts": 35
+   "usedLayouts": 17,
+   "unusedLayouts": 31
   }
  },
  "spec": {
@@ -326,13 +316,13 @@
    "raised": "#2c2620",
    "ink": "#f2ede9",
    "muted": "#afa8a1",
-   "accent": "#866e5b",
+   "accent": "#0a5bb5",
    "accentInk": "#ffffff",
-   "accentText": "#a48d7a",
-   "paper": "#f6f3f1",
+   "accentText": "#3b93f4",
+   "paper": "#f0f3f8",
    "paperInk": "#1e1915",
    "paperMuted": "#6a635e",
-   "paperAccent": "#745f4f"
+   "paperAccent": "#0a5bb5"
   },
   "fonts": {
    "display": "Oswald",
@@ -340,140 +330,134 @@
    "css": "https://fonts.googleapis.com/css2?family=Oswald:wght@600&family=Didact+Gothic&display=swap",
    "weight": 600
   },
-  "motion": "drift",
+  "motion": "lively",
   "radius": "sharp",
   "home": "practice",
   "pageImages": {
-   "about": "m121",
-   "products": "m124",
-   "services": "m133",
-   "process": "m022",
-   "careers": "m026",
-   "gallery": "m072",
-   "clients": "m076",
-   "team": "m094",
-   "news": "m122",
+   "about": "m052",
+   "products": "m054",
+   "services": "m058",
+   "process": "m060",
+   "careers": "m072",
+   "gallery": "m074",
+   "clients": "m084",
+   "team": "m090",
+   "news": "m051",
    "blog": "m123",
-   "contact": "m125"
+   "contact": "m124"
   },
   "fontPair": "own-oswald-didact-gothic",
   "ground": "warm",
-  "brandAccent": "#8c735f",
+  "brandAccent": "#0a5bb5",
   "mode": "light",
   "rhythm": "ground-first",
   "shape": "angled",
   "cards": "glass",
   "buttons": "pill",
-  "heads": "italic",
-  "eyebrow": "dot",
-  "texture": "none",
+  "heads": "caps",
+  "eyebrow": "none",
+  "texture": "grain",
   "recipe": {
-   "hero": "columns",
-   "about": "layers",
-   "services": "stack",
+   "hero": "arch",
+   "about": "badge",
+   "services": "bento",
    "highlights": "photo",
-   "projects": "wall",
+   "projects": "grid",
    "stats": "ticker",
-   "process": "cards",
+   "process": "zigzag",
    "reviews": "spotlight",
    "logos": "cards",
-   "cta": "minimal",
-   "pageHero": "framed",
-   "footer": "centered"
+   "cta": "accent",
+   "pageHero": "centered",
+   "footer": "panel"
   },
   "params": {
    "hero": {
     "flip": "no",
-    "ratio": "wide",
     "orn": "none",
     "plane": "flat"
    },
    "about": {
     "flip": "no",
     "ratio": "auto",
-    "orn": "line",
-    "plane": "layered"
+    "orn": "grid"
    },
    "services": {
-    "flip": "no",
-    "ratio": "auto",
-    "orn": "none",
-    "plane": "flat"
+    "orn": "line",
+    "align": "center",
+    "plane": "layered"
    },
    "highlights": {
     "flip": "no",
     "ratio": "auto",
     "orn": "none",
-    "plane": "flat"
+    "plane": "layered"
    },
    "projects": {
     "ratio": "auto",
     "orn": "none",
-    "align": "center",
-    "plane": "flat"
+    "plane": "layered"
    },
    "stats": {
     "flip": "no",
-    "orn": "none"
+    "orn": "line"
    },
    "process": {
+    "flip": "no",
     "orn": "none",
-    "align": "start",
-    "plane": "flat"
+    "plane": "layered"
    },
    "reviews": {
     "orn": "none",
-    "align": "start"
+    "align": "center"
    },
    "logos": {
     "orn": "none",
     "align": "center",
-    "plane": "flat"
+    "plane": "layered"
    },
    "cta": {
     "orn": "line",
     "align": "center"
    },
    "pageHero": {
-    "flip": "no",
-    "orn": "none",
-    "plane": "flat"
+    "ratio": "auto",
+    "orn": "line",
+    "plane": "layered"
    },
    "footer": {
-    "orn": "grid",
-    "plane": "flat"
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
    },
    "motion": {
     "reveal": "rise",
-    "pace": "even"
+    "pace": "brisk"
    }
   },
   "layout": {
    "hero": {
-    "variant": "columns",
+    "variant": "arch",
     "params": {
      "flip": "no",
-     "ratio": "wide",
      "orn": "none",
      "plane": "flat"
     }
    },
    "about": {
-    "variant": "layers",
+    "variant": "badge",
     "params": {
      "flip": "no",
      "ratio": "auto",
-     "orn": "line",
-     "plane": "layered"
+     "orn": "grid"
     }
    },
    "services": {
-    "variant": "stack",
+    "variant": "bento",
     "params": {
-     "flip": "no",
-     "ratio": "auto",
-     "orn": "none",
-     "plane": "flat"
+     "orn": "line",
+     "align": "center",
+     "plane": "layered"
     }
    },
    "highlights": {
@@ -482,66 +466,59 @@
      "flip": "no",
      "ratio": "auto",
      "orn": "none",
-     "plane": "flat"
+     "plane": "layered"
     }
    },
-   "projects": {
-    "variant": "wall",
-    "params": {
-     "ratio": "auto",
-     "orn": "none",
-     "align": "center",
-     "plane": "flat"
-    }
-   },
+   "projects": null,
    "stats": {
     "variant": "ticker",
     "params": {
      "flip": "no",
-     "orn": "none"
+     "orn": "line"
     }
    },
    "process": {
-    "variant": "cards",
+    "variant": "zigzag",
     "params": {
+     "flip": "no",
      "orn": "none",
-     "align": "start",
-     "plane": "flat"
+     "plane": "layered"
     }
    },
    "reviews": null,
    "logos": null,
    "cta": {
-    "variant": "minimal",
+    "variant": "accent",
     "params": {
      "orn": "line",
      "align": "center"
     }
    },
    "pageHero": {
-    "variant": "framed",
+    "variant": "centered",
     "params": {
-     "flip": "no",
-     "orn": "none",
-     "plane": "flat"
+     "ratio": "auto",
+     "orn": "line",
+     "plane": "layered"
     }
    },
    "footer": {
-    "variant": "centered",
+    "variant": "panel",
     "params": {
-     "orn": "grid",
-     "plane": "flat"
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
     }
    },
    "motion": {
-    "variant": "drift",
+    "variant": "lively",
     "params": {
      "reveal": "rise",
-     "pace": "even"
+     "pace": "brisk"
     }
    }
   },
-  "note": "A dark, premium palette with angled geometry and glass‑styled cards highlights Soudha Group’s architectural precision while the layered hero and process visuals convey depth and craftsmanship. (chosen by openai/gpt-oss-120b; brand colours #b19777, #0d6efd)"
+  "note": "The premium, architectural design uses a warm ground tone, deep blue accent and glass cards to showcase Soudha Group’s expertise in architecture and interiors. (chosen by openai/gpt-oss-120b; brand colours #b19777, #0d6efd)"
  },
  "contrast": [
   {
@@ -558,7 +535,7 @@
   },
   {
    "pair": "accentText on bg",
-   "ratio": 5.88
+   "ratio": 5.87
   },
   {
    "pair": "accentText on surface",
@@ -566,27 +543,27 @@
   },
   {
    "pair": "accentInk on accent",
-   "ratio": 4.78
+   "ratio": 6.61
   },
   {
    "pair": "paperInk on paper",
-   "ratio": 15.77
+   "ratio": 15.67
   },
   {
    "pair": "paperMuted on paper",
-   "ratio": 5.34
+   "ratio": 5.3
   },
   {
    "pair": "paperAccent on paper",
-   "ratio": 5.44
+   "ratio": 5.94
   },
   {
    "pair": "paperMuted on paperSurface",
-   "ratio": 4.66
+   "ratio": 4.63
   },
   {
    "pair": "paperAccent on paperSurface",
-   "ratio": 4.75
+   "ratio": 5.18
   }
  ]
 }

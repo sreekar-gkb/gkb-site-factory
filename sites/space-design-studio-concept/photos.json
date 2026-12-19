@@ -3,13 +3,13 @@
  "hero": "m002",
  "intro": "m001",
  "featured": [
-  "m022",
   "m005",
   "m010",
   "m011",
-  "m012",
   "m004",
-  "m023"
+  "m022",
+  "m023",
+  "m003"
  ],
  "logos": [
   "m019",
@@ -20,11 +20,12 @@
   "m017",
   "m018",
   "m019",
+  "m020",
   "m024",
   "m025",
   "m026",
   "m027",
   "m028"
  ],
- "notes": "Good selection of high-resolution architectural 3D visualizations and interior photography alongside several award certificates and app icons."
+ "notes": "Includes several high-resolution wide living area renders along with award certificate scans and site icons."
 }
