@@ -23,17 +23,17 @@
  "radius": "sharp",
  "home": "showcase",
  "pageImages": {
-  "about": "m003",
-  "products": "m008",
-  "services": "m009",
-  "process": "m011",
-  "careers": "m012",
-  "gallery": "m015",
-  "clients": "m016",
+  "about": "m011",
+  "products": "m012",
+  "services": "m013",
+  "process": "m014",
+  "careers": "m015",
+  "gallery": "m016",
+  "clients": "m017",
   "team": "m001",
-  "news": "m013",
-  "blog": "m014",
-  "contact": "m017"
+  "news": "m011",
+  "blog": "m012",
+  "contact": "m013"
  },
  "fontPair": "own-gentium-basic-tinos",
  "ground": "charcoal",
@@ -41,23 +41,23 @@
  "mode": "light",
  "rhythm": "ground-first",
  "shape": "rect",
- "cards": "solid",
+ "cards": "outline",
  "buttons": "square",
  "heads": "normal",
  "eyebrow": "none",
  "texture": "none",
  "recipe": {
   "hero": "panorama",
-  "about": "quote",
+  "about": "statement",
   "services": "cards",
-  "highlights": "photo",
-  "projects": "wall",
-  "stats": "band",
+  "highlights": "split",
+  "projects": "grid",
+  "stats": "cards",
   "process": "zigzag",
-  "reviews": "split",
-  "logos": "rows",
+  "reviews": "spotlight",
+  "logos": "grid",
   "cta": "minimal",
-  "pageHero": "minimal",
+  "pageHero": "type",
   "footer": "stacked"
  },
  "params": {
@@ -68,30 +68,29 @@
    "align": "start"
   },
   "about": {
-   "flip": "no",
-   "ratio": "tall",
    "orn": "none",
-   "align": "start"
+   "plane": "flat"
   },
   "services": {
    "orn": "none",
    "align": "start",
-   "plane": "flat"
+   "plane": "layered"
   },
   "highlights": {
    "flip": "no",
-   "ratio": "auto",
-   "orn": "none",
-   "plane": "flat"
-  },
-  "projects": {
-   "ratio": "auto",
    "orn": "none",
    "align": "start",
    "plane": "flat"
   },
+  "projects": {
+   "ratio": "wide",
+   "orn": "none",
+   "plane": "flat"
+  },
   "stats": {
-   "align": "start"
+   "orn": "none",
+   "align": "start",
+   "plane": "layered"
   },
   "process": {
    "flip": "no",
@@ -99,30 +98,28 @@
    "plane": "flat"
   },
   "reviews": {
-   "flip": "no",
-   "ratio": "auto",
    "orn": "none",
-   "plane": "flat"
+   "align": "start"
   },
   "logos": {
-   "flip": "no",
-   "orn": "none"
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
   },
   "cta": {
    "orn": "grid",
    "align": "start"
   },
   "pageHero": {
-   "flip": "no",
    "orn": "none",
    "align": "start"
   },
   "footer": {
-   "orn": "none",
-   "align": "center"
+   "orn": "grid",
+   "align": "start"
   },
   "motion": {
-   "reveal": "fade",
+   "reveal": "scale",
    "pace": "even"
   }
  },
@@ -137,12 +134,10 @@
    }
   },
   "about": {
-   "variant": "quote",
+   "variant": "statement",
    "params": {
-    "flip": "no",
-    "ratio": "tall",
     "orn": "none",
-    "align": "start"
+    "plane": "flat"
    }
   },
   "services": {
@@ -150,40 +145,35 @@
    "params": {
     "orn": "none",
     "align": "start",
-    "plane": "flat"
+    "plane": "layered"
    }
   },
   "highlights": {
-   "variant": "photo",
+   "variant": "split",
    "params": {
     "flip": "no",
-    "ratio": "auto",
-    "orn": "none",
-    "plane": "flat"
-   }
-  },
-  "projects": {
-   "variant": "wall",
-   "params": {
-    "ratio": "auto",
     "orn": "none",
     "align": "start",
     "plane": "flat"
    }
   },
+  "projects": null,
   "stats": {
-   "variant": "band",
+   "variant": "cards",
    "params": {
-    "align": "start"
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
    }
   },
   "process": null,
   "reviews": null,
   "logos": {
-   "variant": "rows",
+   "variant": "grid",
    "params": {
-    "flip": "no",
-    "orn": "none"
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
    }
   },
   "cta": {
@@ -194,9 +184,8 @@
    }
   },
   "pageHero": {
-   "variant": "minimal",
+   "variant": "type",
    "params": {
-    "flip": "no",
     "orn": "none",
     "align": "start"
    }
@@ -204,17 +193,17 @@
   "footer": {
    "variant": "stacked",
    "params": {
-    "orn": "none",
-    "align": "center"
+    "orn": "grid",
+    "align": "start"
    }
   },
   "motion": {
    "variant": "calm",
    "params": {
-    "reveal": "fade",
+    "reveal": "scale",
     "pace": "even"
    }
   }
  },
- "note": "A refined, light-mode design with sharp architectural lines and a calm, editorial rhythm that elevates their serif typography and blue-grey palette to a premium residential standard. (chosen by qwen/qwen3.8-27b; brand colours #486078, #306090, #306078)"
+ "note": "The clean, light layout with sharp rectangular forms and fine hairlines reflects the professional, structured approach of an expert design team, while the deep blue accent maintains a premium, trustworthy feel. (chosen by qwen/qwen3.8-27b; brand colours #486078, #306090, #306078)"
 }

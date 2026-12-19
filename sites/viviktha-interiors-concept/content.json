@@ -17,7 +17,7 @@
    "youtube": "https://www.youtube.com/@VivikthaInteriors"
   },
   "map": "",
-  "city": "Hyderabad",
+  "city": "",
   "geo": {
    "lat": 17.398159,
    "lng": 78.55695
@@ -27,34 +27,29 @@
  "hero": {
   "heading": "Elegant Interior Design Solutions",
   "sub": "At Viviktha Interiors, we believe that every space tells a story. Our approach focuses on creating functional yet aesthetically pleasing interiors that reflect your unique style.",
-  "image": "m023",
+  "image": "m001",
   "ctas": [
    "Call Now",
-   "Contact Us"
+   "Connect With Us"
   ]
  },
  "intro": {
   "eyebrow": "About Us",
   "heading": "Our Design Ethos",
   "paragraphs": [
-   "At Viviktha Interiors, we don’t just design spaces — we build relationships. Where Clients Become Family.",
-   "Viviktha Interiors brings ideas to life through thoughtfully designed spaces. With 3+ years of experience, our portfolio reflects a journey of creativity, quality execution, and client satisfaction across residential and commercial projects. Every space we design is a blend of elegance, functionality, and personalised living."
+   "Viviktha Interiors brings ideas to life through thoughtfully designed spaces. With 3+ years of experience, our portfolio reflects a journey of creativity, quality execution, and client satisfaction across residential and commercial projects. Every space we design is a blend of elegance, functionality, and personalised living.",
+   "At Viviktha Interiors, we don’t just design spaces — we build relationships. Where Clients Become Family."
   ],
-  "image": "m008",
+  "image": "m003",
   "link": ""
  },
  "services": {
   "heading": "Our Expertise",
   "items": [
    {
-    "title": "Our Expertise",
+    "title": "Elegant Interior Design Solutions",
     "text": "At Viviktha Interiors, we have a team of expert interior designers who are passionate about creating beautiful, functional spaces that reflect your unique style and personality.",
     "image": "m006"
-   },
-   {
-    "title": "Our Design Philosophy",
-    "text": "At Viviktha Interiors, we believe that every space tells a story. Our approach focuses on creating functional yet aesthetically pleasing interiors that reflect your unique style.",
-    "image": "m005"
    },
    {
     "title": "Our Process",
@@ -63,16 +58,17 @@
    }
   ]
  },
- "featured": {
-  "heading": "Transforming spaces: Our design journey",
-  "images": [
-   "m001",
-   "m003",
-   "m009",
-   "m010",
-   "m011",
-   "m015",
-   "m016"
+ "highlights": {
+  "heading": "Our Design Philosophy",
+  "items": [
+   {
+    "title": "Our Design Philosophy",
+    "text": "At Viviktha Interiors, we believe that every space tells a story. Our approach focuses on creating functional yet aesthetically pleasing interiors that reflect your unique style."
+   },
+   {
+    "title": "“Where Clients Become Family.”",
+    "text": "At Viviktha Interiors, we don’t just design spaces — we build relationships. Where Clients Become Family."
+   }
   ]
  },
  "stats": {
@@ -88,8 +84,6 @@
   "intro": "",
   "names": [],
   "logos": [
-   "m024",
-   "m025",
    "m026",
    "m027",
    "m028",
@@ -113,22 +107,6 @@
     "image": "m018"
    },
    {
-    "name": "Rishitha Kulkarni Junior Architect",
-    "role": "",
-    "paragraphs": [
-     "Rishitha Kulkarni is a passionate Junior Architect dedicated to creating thoughtful, sustainable, and user-centric designs. With a keen eye for detail and a strong foundation in architectural principles, she transforms ideas into functional, aesthetically refined spaces that enhance everyday living. Committed to continuous learning and in"
-    ],
-    "image": "m019"
-   },
-   {
-    "name": "Keshav Kulkarni Senior Architect & Project Consultant",
-    "role": "",
-    "paragraphs": [
-     "Keshav Kulkarni is an experienced architect with extensive expertise in project planning, execution, and management. With a strong commitment to quality, innovation, and precision, he ensures every project is delivered to the highest standards of functionality, sustainability, and craftsmanship. His collaborative approach and attention to"
-    ],
-    "image": "m020"
-   },
-   {
     "name": "Sai Shashank Teegala Founder & Managing Director",
     "role": "",
     "paragraphs": [
@@ -144,16 +122,30 @@
      "With a practical"
     ],
     "image": "m022"
+   },
+   {
+    "name": "Keshav Kulkarni Senior Architect & Project Consultant",
+    "role": "",
+    "paragraphs": [
+     "Keshav Kulkarni is an experienced architect with extensive expertise in project planning, execution, and management. With a strong commitment to quality, innovation, and precision, he ensures every project is delivered to the highest standards of functionality, sustainability, and craftsmanship. His collaborative approach and attention to"
+    ],
+    "image": "m020"
+   },
+   {
+    "name": "Rishitha Kulkarni Junior Architect",
+    "role": "",
+    "paragraphs": [
+     "Rishitha Kulkarni is a passionate Junior Architect dedicated to creating thoughtful, sustainable, and user-centric designs. With a keen eye for detail and a strong foundation in architectural principles, she transforms ideas into functional, aesthetically refined spaces that enhance everyday living. Committed to continuous learning and in"
+    ],
+    "image": "m019"
    }
   ]
  },
  "gallery": {
   "groups": [
    {
-    "title": "Our Portfolio",
+    "title": "Transforming spaces: Our design journey",
     "images": [
-     "m008",
-     "m009",
      "m010",
      "m011",
      "m012",
@@ -172,10 +164,9 @@
  },
  "labels": {},
  "footer": {
-  "about": "At Viviktha Interiors, we don’t just design spaces — we build relationships. Where Clients Become Family.",
+  "about": "At Viviktha Interiors, we believe that every space tells a story. Our approach focuses on creating functional yet aesthetically pleasing interiors that reflect your unique style.",
   "services": [
-   "Our Expertise",
-   "Our Design Philosophy",
+   "Elegant Interior Design Solutions",
    "Our Process"
   ]
  },
@@ -202,88 +193,67 @@
    "alt": "Interior by Viviktha Interiors, photo 3"
   },
   {
-   "id": "m005",
-   "src": "/media/m005.webp",
-   "w": 600,
-   "h": 300,
-   "alt": "Interior by Viviktha Interiors, photo 4"
-  },
-  {
    "id": "m006",
    "src": "/media/m006.webp",
    "w": 600,
    "h": 300,
-   "alt": "Interior by Viviktha Interiors, photo 5"
-  },
-  {
-   "id": "m008",
-   "src": "/media/m008.webp",
-   "w": 1160,
-   "h": 773,
-   "alt": "Our Portfolio by Viviktha Interiors, photo 1"
-  },
-  {
-   "id": "m009",
-   "src": "/media/m009.webp",
-   "w": 1160,
-   "h": 773,
-   "alt": "Our Portfolio by Viviktha Interiors, photo 2"
+   "alt": "Interior by Viviktha Interiors, photo 4"
   },
   {
    "id": "m010",
    "src": "/media/m010.webp",
    "w": 1160,
    "h": 1565,
-   "alt": "Our Portfolio by Viviktha Interiors, photo 3"
+   "alt": "Transforming spaces: Our design journey by Viviktha Interiors, photo 1"
   },
   {
    "id": "m011",
    "src": "/media/m011.webp",
    "w": 1160,
    "h": 653,
-   "alt": "Our Portfolio by Viviktha Interiors, photo 4"
+   "alt": "Transforming spaces: Our design journey by Viviktha Interiors, photo 2"
   },
   {
    "id": "m012",
    "src": "/media/m012.webp",
    "w": 1160,
    "h": 653,
-   "alt": "Our Portfolio by Viviktha Interiors, photo 5"
+   "alt": "Transforming spaces: Our design journey by Viviktha Interiors, photo 3"
   },
   {
    "id": "m013",
    "src": "/media/m013.webp",
    "w": 1160,
    "h": 653,
-   "alt": "Our Portfolio by Viviktha Interiors, photo 6"
+   "alt": "Transforming spaces: Our design journey by Viviktha Interiors, photo 4"
   },
   {
    "id": "m014",
    "src": "/media/m014.webp",
    "w": 1160,
    "h": 653,
-   "alt": "Our Portfolio by Viviktha Interiors, photo 7"
+   "alt": "Transforming spaces: Our design journey by Viviktha Interiors, photo 5"
   },
   {
    "id": "m015",
    "src": "/media/m015.webp",
    "w": 1160,
    "h": 775,
-   "alt": "Our Portfolio by Viviktha Interiors, photo 8"
+   "alt": "Transforming spaces: Our design journey by Viviktha Interiors, photo 6"
   },
   {
    "id": "m016",
    "src": "/media/m016.webp",
    "w": 1160,
    "h": 773,
-   "alt": "Our Portfolio by Viviktha Interiors, photo 9"
+   "alt": "Transforming spaces: Our design journey by Viviktha Interiors, photo 7"
   },
   {
    "id": "m017",
    "src": "/media/m017.webp",
    "w": 1160,
    "h": 773,
-   "alt": "Our Portfolio by Viviktha Interiors, photo 10"
+   "alt": "Transforming spaces: Our design journey by Viviktha Interiors, photo 8"
   },
   {
    "id": "m018",
@@ -321,88 +291,67 @@
    "alt": "Prabhakar Reddy Teegala, Director & Project Consultant"
   },
   {
-   "id": "m023",
-   "src": "/media/m023.webp",
-   "w": 1920,
-   "h": 1280,
-   "alt": "Interior by Viviktha Interiors, photo 21"
-  },
-  {
-   "id": "m024",
-   "src": "/media/m024.webp",
-   "w": 200,
-   "h": 200,
-   "alt": "Client logo 1"
-  },
-  {
-   "id": "m025",
-   "src": "/media/m025.webp",
-   "w": 160,
-   "h": 148,
-   "alt": "Client logo 2"
-  },
-  {
    "id": "m026",
    "src": "/media/m026.webp",
    "w": 270,
    "h": 148,
-   "alt": "Client logo 3"
+   "alt": "Client logo 1"
   },
   {
    "id": "m027",
    "src": "/media/m027.webp",
    "w": 225,
    "h": 225,
-   "alt": "Client logo 4"
+   "alt": "Client logo 2"
   },
   {
    "id": "m028",
    "src": "/media/m028.webp",
    "w": 225,
    "h": 128,
-   "alt": "Client logo 5"
+   "alt": "Client logo 3"
   },
   {
    "id": "m029",
    "src": "/media/m029.webp",
    "w": 225,
    "h": 225,
-   "alt": "Client logo 6"
+   "alt": "Client logo 4"
   },
   {
    "id": "m030",
    "src": "/media/m030.webp",
    "w": 225,
    "h": 225,
-   "alt": "Client logo 7"
+   "alt": "Client logo 5"
   },
   {
    "id": "m031",
    "src": "/media/m031.webp",
    "w": 318,
    "h": 159,
-   "alt": "Client logo 8"
+   "alt": "Client logo 6"
   },
   {
    "id": "m032",
    "src": "/media/m032.webp",
    "w": 225,
    "h": 225,
-   "alt": "Client logo 9"
+   "alt": "Client logo 7"
   },
   {
    "id": "m033",
    "src": "/media/m033.webp",
    "w": 535,
    "h": 300,
-   "alt": "Client logo 10"
+   "alt": "Client logo 8"
   },
   {
    "id": "m034",
    "src": "/media/m034.webp",
    "w": 300,
    "h": 300,
-   "alt": "Client logo 11"
+   "alt": "Client logo 9"
   }
  ],
  "pages": [

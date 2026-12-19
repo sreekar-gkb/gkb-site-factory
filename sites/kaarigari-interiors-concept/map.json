@@ -8,7 +8,7 @@
  ],
  "business": {
   "phones": [
-   "+91- 8639198159"
+   "8639198159"
   ],
   "emails": [
    "kaarigariinteriors@gmail.com"
@@ -34,7 +34,7 @@
   "image": "m007",
   "ctas": [
    "Call Now",
-   "View Our Works"
+   "Talk With Us"
   ]
  },
  "stats": {
@@ -46,7 +46,7 @@
   ]
  },
  "intro": {
-  "eyebrow": "About Kaarigari Interiors",
+  "eyebrow": "What We Do",
   "heading": [
    "/",
    1
@@ -61,7 +61,7 @@
     3
    ]
   ],
-  "image": "m019",
+  "image": "m020",
   "link": "Read more"
  },
  "services": {
@@ -101,7 +101,7 @@
      "/",
      11
     ],
-    "image": "m001"
+    "image": "m004"
    }
   ]
  },
@@ -160,14 +160,14 @@
     ]
    ],
    "images": [
-    "m001"
+    "m004"
    ]
   }
  ],
  "highlights": {
   "heading": [
    "/about",
-   1
+   4
   ],
   "items": [
    {
@@ -218,14 +218,14 @@
    1
   ],
   "images": [
-   "m017",
-   "m010",
-   "m004",
-   "m003",
-   "m015",
-   "m020",
    "m001",
-   "m021"
+   "m003",
+   "m004",
+   "m007",
+   "m010",
+   "m015",
+   "m017",
+   "m019"
   ]
  },
  "testimonials": {
@@ -240,8 +240,8 @@
      22
     ],
     [
-     "/blogs/testimonial",
-     4
+     "/blogs/testimonial/pooja-gande",
+     2
     ],
     null
    ],
@@ -251,8 +251,8 @@
      23
     ],
     [
-     "/blogs/testimonial",
-     6
+     "/blogs/testimonial/shravanti",
+     2
     ],
     null
    ],
@@ -262,8 +262,8 @@
      24
     ],
     [
-     "/blogs/testimonial",
-     8
+     "/blogs/testimonial/payal-gupta",
+     2
     ],
     null
    ],
@@ -273,8 +273,8 @@
      25
     ],
     [
-     "/blogs/testimonial",
-     10
+     "/blogs/testimonial/yogesh-agrawal",
+     2
     ],
     null
    ],
@@ -284,8 +284,8 @@
      26
     ],
     [
-     "/blogs/testimonial",
-     12
+     "/blogs/testimonial/radhika",
+     2
     ],
     null
    ],
@@ -295,8 +295,8 @@
      27
     ],
     [
-     "/blogs/testimonial",
-     14
+     "/blogs/testimonial/mahesh",
+     2
     ],
     null
    ],
@@ -306,8 +306,8 @@
      28
     ],
     [
-     "/blogs/testimonial",
-     16
+     "/blogs/testimonial/james",
+     2
     ],
     null
    ],
@@ -317,8 +317,8 @@
      29
     ],
     [
-     "/blogs/testimonial",
-     18
+     "/blogs/testimonial/patrick",
+     2
     ],
     null
    ],
@@ -328,8 +328,8 @@
      30
     ],
     [
-     "/blogs/testimonial",
-     20
+     "/blogs/testimonial/michael",
+     2
     ],
     null
    ],
@@ -443,25 +443,33 @@
    [
     "/about",
     6
-   ],
-   [
-    "/about",
-    8
-   ],
-   [
-    "/about",
-    9
-   ],
-   [
-    "/about",
-    10
-   ],
-   [
-    "/about",
-    11
    ]
   ],
   "sections": [
+   {
+    "heading": [
+     "/about",
+     7
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      8
+     ],
+     [
+      "/about",
+      9
+     ],
+     [
+      "/about",
+      10
+     ],
+     [
+      "/about",
+      11
+     ]
+    ]
+   },
    {
     "heading": [
      "/about",
@@ -581,7 +589,7 @@
     ]
    ],
    [
-    "m009",
+    "m003",
     [
      "/blogs/5-things-that-take-a-room-from-good-to-great",
      2
@@ -603,7 +611,7 @@
     ]
    ],
    [
-    "m009",
+    "m010",
     [
      "/blogs/how-to-make-a-huge-impact-with-multiples",
      3
@@ -650,7 +658,7 @@
     ]
    ],
    [
-    "m009",
+    "m010",
     [
      "/blogs",
      4,

@@ -5,13 +5,13 @@
   "raised": "#2c2620",
   "ink": "#f2ede9",
   "muted": "#afa8a1",
-  "accent": "#25d366",
+  "accent": "#c1a357",
   "accentInk": "#161310",
-  "accentText": "#25d366",
-  "paper": "#f0f8f3",
+  "accentText": "#c1a357",
+  "paper": "#f8f5f0",
   "paperInk": "#1e1915",
   "paperMuted": "#6a635e",
-  "paperAccent": "#147338"
+  "paperAccent": "#77622c"
  },
  "fonts": {
   "display": "Montserrat",
@@ -19,199 +19,203 @@
   "css": "https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=PT+Sans:wght@400;700&display=swap",
   "weight": 600
  },
- "motion": "drift",
- "radius": "soft",
+ "motion": "cinematic",
+ "radius": "sharp",
  "home": "showcase",
  "pageImages": {
-  "about": "m017",
-  "products": "m010",
+  "about": "m001",
+  "products": "m003",
   "services": "m004",
-  "process": "m003",
+  "process": "m010",
   "careers": "m015",
-  "gallery": "m020",
-  "clients": "m001",
-  "team": "m001",
-  "news": "m009",
-  "blog": "m019",
+  "gallery": "m017",
+  "clients": "m019",
+  "team": "m009",
+  "news": "m020",
+  "blog": "m001",
   "contact": "m001"
  },
  "fontPair": "own-montserrat-pt-sans",
  "ground": "warm",
- "brandAccent": "#25d366",
+ "brandAccent": "#c1a357",
  "mode": "light",
  "rhythm": "ground-first",
- "shape": "soft",
+ "shape": "rect",
  "cards": "outline",
- "buttons": "pill",
+ "buttons": "square",
  "heads": "caps",
- "eyebrow": "none",
- "texture": "none",
+ "eyebrow": "index",
+ "texture": "grain",
  "recipe": {
-  "hero": "panorama",
-  "about": "layers",
-  "services": "stack",
+  "hero": "mosaic",
+  "about": "quote",
+  "services": "cards",
   "highlights": "tiles",
-  "projects": "mosaic",
-  "stats": "band",
-  "process": "cards",
-  "reviews": "grid",
-  "logos": "cards",
-  "cta": "minimal",
-  "pageHero": "type",
-  "footer": "centered"
+  "projects": "feature",
+  "stats": "split",
+  "process": "zigzag",
+  "reviews": "split",
+  "logos": "grid",
+  "cta": "split",
+  "pageHero": "photo",
+  "footer": "split"
  },
  "params": {
   "hero": {
    "flip": "no",
-   "ratio": "auto",
-   "orn": "none",
-   "align": "start"
+   "orn": "line",
+   "plane": "layered"
   },
   "about": {
    "flip": "no",
-   "ratio": "tall",
-   "orn": "none",
-   "plane": "layered"
-  },
-  "services": {
-   "flip": "no",
-   "ratio": "auto",
-   "orn": "none",
-   "plane": "flat"
-  },
-  "highlights": {
-   "orn": "line",
-   "align": "center",
-   "plane": "layered"
-  },
-  "projects": {
-   "orn": "none",
-   "align": "start",
-   "plane": "flat"
-  },
-  "stats": {
-   "align": "center"
-  },
-  "process": {
-   "orn": "none",
-   "align": "start",
-   "plane": "flat"
-  },
-  "reviews": {
-   "orn": "none",
-   "align": "start",
-   "plane": "flat"
-  },
-  "logos": {
-   "orn": "none",
-   "align": "center",
-   "plane": "layered"
-  },
-  "cta": {
-   "orn": "line",
-   "align": "center"
-  },
-  "pageHero": {
+   "ratio": "square",
    "orn": "none",
    "align": "start"
   },
-  "footer": {
+  "services": {
+   "orn": "line",
+   "align": "start",
+   "plane": "flat"
+  },
+  "highlights": {
+   "orn": "none",
+   "align": "start",
+   "plane": "layered"
+  },
+  "projects": {
+   "flip": "yes",
+   "ratio": "wide",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "stats": {
+   "flip": "no",
+   "ratio": "tall",
+   "orn": "line",
+   "plane": "layered"
+  },
+  "process": {
+   "flip": "no",
    "orn": "grid",
    "plane": "flat"
   },
+  "reviews": {
+   "flip": "yes",
+   "ratio": "tall",
+   "orn": "line",
+   "plane": "layered"
+  },
+  "logos": {
+   "orn": "line",
+   "align": "start",
+   "plane": "flat"
+  },
+  "cta": {
+   "flip": "no",
+   "orn": "line"
+  },
+  "pageHero": {
+   "align": "start"
+  },
+  "footer": {
+   "flip": "no",
+   "orn": "grid"
+  },
   "motion": {
    "reveal": "rise",
-   "pace": "even"
+   "pace": "brisk"
   }
  },
  "layout": {
   "hero": {
-   "variant": "panorama",
+   "variant": "mosaic",
    "params": {
     "flip": "no",
-    "ratio": "auto",
+    "orn": "line",
+    "plane": "layered"
+   }
+  },
+  "about": {
+   "variant": "quote",
+   "params": {
+    "flip": "no",
+    "ratio": "square",
     "orn": "none",
     "align": "start"
    }
   },
-  "about": {
-   "variant": "layers",
-   "params": {
-    "flip": "no",
-    "ratio": "tall",
-    "orn": "none",
-    "plane": "layered"
-   }
-  },
   "services": {
-   "variant": "stack",
+   "variant": "cards",
    "params": {
-    "flip": "no",
-    "ratio": "auto",
-    "orn": "none",
+    "orn": "line",
+    "align": "start",
     "plane": "flat"
    }
   },
   "highlights": {
    "variant": "tiles",
    "params": {
-    "orn": "line",
-    "align": "center",
+    "orn": "none",
+    "align": "start",
     "plane": "layered"
    }
   },
   "projects": {
-   "variant": "mosaic",
+   "variant": "feature",
    "params": {
+    "flip": "yes",
+    "ratio": "wide",
     "orn": "none",
-    "align": "start",
     "plane": "flat"
    }
   },
   "stats": {
-   "variant": "band",
+   "variant": "split",
    "params": {
-    "align": "center"
+    "flip": "no",
+    "ratio": "tall",
+    "orn": "line",
+    "plane": "layered"
    }
   },
   "process": null,
   "reviews": {
-   "variant": "grid",
+   "variant": "split",
    "params": {
-    "orn": "none",
-    "align": "start",
-    "plane": "flat"
+    "flip": "yes",
+    "ratio": "tall",
+    "orn": "line",
+    "plane": "layered"
    }
   },
   "logos": null,
   "cta": {
-   "variant": "minimal",
+   "variant": "split",
    "params": {
-    "orn": "line",
-    "align": "center"
+    "flip": "no",
+    "orn": "line"
    }
   },
   "pageHero": {
-   "variant": "type",
+   "variant": "photo",
    "params": {
-    "orn": "none",
     "align": "start"
    }
   },
   "footer": {
-   "variant": "centered",
+   "variant": "split",
    "params": {
-    "orn": "grid",
-    "plane": "flat"
+    "flip": "no",
+    "orn": "grid"
    }
   },
   "motion": {
-   "variant": "drift",
+   "variant": "cinematic",
    "params": {
     "reveal": "rise",
-    "pace": "even"
+    "pace": "brisk"
    }
   }
  },
- "note": "The premium soft‑rounded design, warm ground and fresh green accent highlight Kaarigari's skilled, handcrafted interior style while staying distinct from competitor layouts. (chosen by openai/gpt-oss-120b; brand colours #c0a860, #f0d860, #606030, #c1a357, #ceb253, #25d366)"
+ "note": "A warm gallery-inspired architectural direction that marries Kaarigari's ethnic and contemporary craft with crisp gold hairlines and structured mosaic layouts. (chosen by gemini-3.8-flash; brand colours #c0a860, #f0d860, #606030, #c1a357, #ceb253, #25d366)"
 }

@@ -2,16 +2,15 @@
  "photos": {
   "source": "gemini-3.8-flash",
   "hero": "m007",
-  "intro": "m019",
+  "intro": "m020",
   "featured": [
-   "m017",
-   "m010",
-   "m004",
-   "m003",
-   "m015",
-   "m020",
    "m001",
-   "m021"
+   "m003",
+   "m004",
+   "m010",
+   "m015",
+   "m017",
+   "m019"
   ],
   "logos": [],
   "people": [],
@@ -22,15 +21,15 @@
    "m013",
    "m014"
   ],
-  "notes": "High-resolution, well-lit project photography showcasing diverse interior styles across residential spaces."
+  "notes": "High-resolution project photos showcasing luxury living spaces, feature walls, and custom interior finishes."
  },
  "rounds": [
   {
    "round": 1,
    "model": "gemini-3.8-flash",
    "problems": [],
-   "unused": 23,
-   "bigUnused": 18,
+   "unused": 25,
+   "bigUnused": 20,
    "dropped": []
   },
   {
@@ -47,7 +46,7 @@
   },
   {
    "round": 3,
-   "model": "gemini-3.8-flash",
+   "model": "gemini-3.7-flash",
    "problems": [],
    "unused": 4,
    "bigUnused": 0,

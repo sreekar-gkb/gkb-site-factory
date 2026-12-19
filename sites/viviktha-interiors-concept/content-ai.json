@@ -1,20 +1,19 @@
 {
  "photos": {
-  "source": "gemini-3.8-flash",
-  "hero": "m023",
-  "intro": "m008",
+  "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
+  "hero": "m010",
+  "intro": "m001",
   "featured": [
-   "m001",
-   "m003",
-   "m009",
-   "m010",
    "m011",
+   "m012",
+   "m013",
+   "m014",
    "m015",
-   "m016"
+   "m016",
+   "m017",
+   "m018"
   ],
   "logos": [
-   "m024",
-   "m025",
    "m026",
    "m027",
    "m028",
@@ -26,43 +25,51 @@
    "m034"
   ],
   "people": [
-   "m007",
-   "m018",
-   "m019",
-   "m020",
    "m021",
-   "m022"
+   "m022",
+   "m019",
+   "m020"
   ],
   "decorative": [
-   "m002"
+   "m002",
+   "m003",
+   "m004",
+   "m005",
+   "m006",
+   "m007",
+   "m008",
+   "m009",
+   "m023",
+   "m024",
+   "m025"
   ],
-  "notes": "High-quality, professional interior renders and photography with good resolution."
+  "notes": "Photos are mostly sharp and clear, but some have text overlays or watermarks."
  },
  "rounds": [
   {
    "round": 1,
-   "model": "gemini-3.8-flash",
+   "model": "gemini-3.7-flash",
    "problems": [],
-   "unused": 1,
+   "unused": 0,
    "bigUnused": 0,
    "dropped": []
   }
  ],
  "result": {
   "dropped": [],
-  "photos": "32/34",
+  "photos": "26/34",
   "sections": [
    "hero",
    "intro",
    "services",
-   "featured",
+   "highlights",
    "stats",
    "clients",
    "team",
    "gallery",
    "contact"
   ],
-  "unused": 1,
+  "unused": 0,
   "pages": [
    "/ (home)"
   ],

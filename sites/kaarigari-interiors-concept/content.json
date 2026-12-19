@@ -19,7 +19,7 @@
    "instagram": "https://www.instagram.com/Kaarigariinteriors/"
   },
   "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.5392066065497!2d78.3293736759979!3d17.43388770146231!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb933a2d788ff3%3A0x1ca7de83c2dc794a!2sKaarigari%20interiors!5e0!3m2!1sen!2sin!4v1688022086971!5m2!1sen!2sin",
-  "city": "Hyderabad"
+  "city": ""
  },
  "logo": "/media/logo.webp",
  "hero": {
@@ -28,17 +28,17 @@
   "image": "m007",
   "ctas": [
    "Call Now",
-   "View Our Works"
+   "Talk With Us"
   ]
  },
  "intro": {
-  "eyebrow": "About Kaarigari Interiors",
+  "eyebrow": "What We Do",
   "heading": "What we do",
   "paragraphs": [
    "We create designs in a collaborative environment enabling us to deliver the client’s ultimate vision. Our designs are current, yet still possess a timeless style generating broad market appeal. Our reputation for outstanding service and our innovative design style creates an extremely successful partnership with our clients.",
    "It is our passion to constantly pursue fresh inspiration. Our designers continually search for the most compelling design styles and highest quality of materials available. Hours of extensive market research allow us to create each design specific to your target market. We take pride in our work ethic, our eye for innovative designs, and our commitment to our clients."
   ],
-  "image": "m019",
+  "image": "m020",
   "link": "Read more"
  },
  "services": {
@@ -57,12 +57,12 @@
    {
     "title": "Contemporary Design",
     "text": "Contemporary design is all about pushing boundaries and exploring new possibilities. At Kaarigari Interiors, we love to experiment with different materials, textures, and shapes to create spaces that are truly unique.",
-    "image": "m001"
+    "image": "m004"
    }
   ]
  },
  "highlights": {
-  "heading": "About",
+  "heading": "About Kaarigari Interiors",
   "items": [
    {
     "title": "Love What You Do",
@@ -85,11 +85,12 @@
  "featured": {
   "heading": "Projects",
   "images": [
-   "m017",
+   "m001",
+   "m007",
    "m010",
-   "m004",
    "m015",
-   "m020"
+   "m017",
+   "m019"
   ]
  },
  "stats": {
@@ -199,13 +200,18 @@
  "aboutPage": {
   "heading": "About Kaarigari Interiors",
   "intro": [
-   "We have successfully completed numerous turnkey interior projects in Hyderabad, with a special focus on Gates Society. Some of the notable projects we have worked on include “My Home Vihanga”, “Aparna Serene Park,” “My Home Avatar”, “Prestige High field”, “Rajapushpa Atria”, “My Home Krish”, and “My Home Mangala”.",
-   "KAARIGARI INTERIORS is a team of skilled and experienced professionals who specialize in interior design.",
-   "They have been creating stunning homes since 2017, earning praise from their satisfied clients.",
-   "Their passion for creativity and design is evident in their work. They prioritize client satisfaction and provide assistance throughout the entire execution process, from vendor and material selection to contractor management.",
-   "KAARIGARI INTERIORS is dedicated to ensuring customer satisfaction and making their dream home space meaningful."
+   "We have successfully completed numerous turnkey interior projects in Hyderabad, with a special focus on Gates Society. Some of the notable projects we have worked on include “My Home Vihanga”, “Aparna Serene Park,” “My Home Avatar”, “Prestige High field”, “Rajapushpa Atria”, “My Home Krish”, and “My Home Mangala”."
   ],
   "sections": [
+   {
+    "heading": "Our Story",
+    "paragraphs": [
+     "KAARIGARI INTERIORS is a team of skilled and experienced professionals who specialize in interior design.",
+     "They have been creating stunning homes since 2017, earning praise from their satisfied clients.",
+     "Their passion for creativity and design is evident in their work. They prioritize client satisfaction and provide assistance throughout the entire execution process, from vendor and material selection to contractor management.",
+     "KAARIGARI INTERIORS is dedicated to ensuring customer satisfaction and making their dream home space meaningful."
+    ]
+   },
    {
     "heading": "Love What You Do",
     "paragraphs": [
@@ -282,7 +288,7 @@
    ],
    "list": [],
    "images": [
-    "m001"
+    "m004"
    ]
   }
  ],
@@ -291,7 +297,7 @@
    {
     "title": "Projects",
     "images": [
-     "m005",
+     "m002",
      "m003",
      "m004",
      "m005",
@@ -300,8 +306,7 @@
      "m015",
      "m016",
      "m017",
-     "m018",
-     "m002"
+     "m018"
     ]
    }
   ]
@@ -320,7 +325,7 @@
     "text": "False ceiling in bedroom is used to provide false suspended plane just below the ceiling to hide the services and for temperature control(insulation) and better bedroom design aesthetics. False"
    },
    {
-    "image": "m009",
+    "image": "m003",
     "title": "Vastu shastra tips for home decor",
     "text": "With modernization taking over, people are focusing on fresh plans, brand new concepts, and new ideas. These days everyone likes adding a unique taste and luxury to things. Interior design is"
    },
@@ -330,7 +335,7 @@
     "text": "The lighting significantly influences the ambience and general mood of a space. A room might appear larger with the proper lighting arrangement. Making an old room look fresh or"
    },
    {
-    "image": "m009",
+    "image": "m010",
     "title": "Pinterest Ideas for Interior Designing",
     "text": "Over the last few months, I have had several conversations with customers about Pinterest. The most interesting one was with a lady who was looking for complete redesign and"
    },
@@ -350,7 +355,7 @@
     "text": "The lighting significantly influences the ambience and general mood of a space. A room might appear larger with the proper lighting arrangement. Making an old room look fresh or"
    },
    {
-    "image": "m009",
+    "image": "m010",
     "title": "Pinterest Ideas for Interior Designing",
     "text": "Over the last few months, I have had several conversations with customers about Pinterest. The most interesting one was with a lady who was looking for complete redesign and"
    }
@@ -381,7 +386,7 @@
    "src": "/media/m001.webp",
    "w": 1920,
    "h": 1280,
-   "alt": "Contemporary Design by Kaarigari interiors, photo 1"
+   "alt": "Interior by Kaarigari interiors, photo 1"
   },
   {
    "id": "m002",
@@ -402,7 +407,7 @@
    "src": "/media/m004.webp",
    "w": 1920,
    "h": 1280,
-   "alt": "Projects by Kaarigari interiors, photo 3"
+   "alt": "Contemporary Design by Kaarigari interiors, photo 1"
   },
   {
    "id": "m005",
@@ -430,7 +435,7 @@
    "src": "/media/m009.webp",
    "w": 1920,
    "h": 767,
-   "alt": "Vastu shastra tips for home decor by Kaarigari interiors"
+   "alt": "About Us by Kaarigari interiors, photo 1"
   },
   {
    "id": "m010",
@@ -775,7 +780,9 @@
      "list": [
       "HOME"
      ],
-     "images": []
+     "images": [
+      "m009"
+     ]
     }
    ],
    "faq": []

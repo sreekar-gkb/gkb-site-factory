@@ -159,14 +159,18 @@
  "063-viviktha-interiors": {
   "failed": 2,
   "passed": 0,
-  "last": "2026-12-11",
-  "lastOutcome": "verification failed"
+  "last": "2026-12-19",
+  "lastOutcome": "design review says hold: Worse than their site: home-desktop. Both reviewers found broken pages: home-desktop, home-phone.",
+  "total": 3,
+  "code": "98d0a9e80e0b88a3"
  },
  "073-kaarigari-interiors": {
   "failed": 2,
   "passed": 0,
-  "last": "2026-12-11",
-  "lastOutcome": "verification failed"
+  "last": "2026-12-19",
+  "lastOutcome": "design review says hold: Worse than their site: home-desktop, about-desktop. Both reviewers found broken pages: home-desktop, about-desktop.",
+  "total": 3,
+  "code": "98d0a9e80e0b88a3"
  },
  "129-space-design-studio": {
   "failed": 2,

@@ -1,87 +1,81 @@
 {
- "started": "2026-12-11T02:31:04.527Z",
+ "started": "2026-12-19T00:31:42.576Z",
  "steps": [
   {
    "name": "Pick the next business",
    "ok": true,
    "seconds": 0,
-   "reused": true
+   "exit": 0
   },
   {
    "name": "Harvest their website (slow, polite)",
    "ok": true,
-   "seconds": 0,
-   "reused": true
+   "seconds": 368,
+   "exit": 0
   },
   {
    "name": "Screenshot their current site",
    "ok": true,
-   "seconds": 0,
-   "reused": true
+   "seconds": 1227,
+   "exit": 0
   },
   {
-   "name": "Content from the earlier map",
+   "name": "AI content map",
    "ok": true,
-   "seconds": 0,
+   "seconds": 215,
    "exit": 0
   },
   {
    "name": "AI design spec",
    "ok": true,
-   "seconds": 0,
-   "reused": true
+   "seconds": 92,
+   "exit": 0
   },
   {
    "name": "Build the site",
    "ok": true,
-   "seconds": 17,
+   "seconds": 11,
    "exit": 0
   },
   {
    "name": "Verify (16 checks)",
-   "ok": false,
-   "seconds": 345,
-   "exit": 1
-  },
-  {
-   "name": "Automatic fix 1 (16 checks)",
    "ok": true,
-   "seconds": 0,
+   "seconds": 306,
    "exit": 0
   },
   {
-   "name": "Build the site (fix 1 (16 checks))",
+   "name": "Looks different from earlier sites",
    "ok": true,
-   "seconds": 20,
-   "exit": 0
-  },
-  {
-   "name": "Verify after fix 1 (16 checks)",
-   "ok": false,
-   "seconds": 348,
-   "exit": 1
-  },
-  {
-   "name": "Automatic fix 2 (16 checks)",
-   "ok": false,
    "seconds": 0,
-   "exit": 3
+   "exit": 0
   },
   {
    "name": "Side-by-side comparison",
    "ok": true,
-   "seconds": 43,
+   "seconds": 42,
+   "exit": 0
+  },
+  {
+   "name": "AI design review",
+   "ok": true,
+   "seconds": 87,
    "exit": 0
   }
  ],
- "resumedFrom": "build",
  "attempts": [
+  {
+   "name": "Viviktha Interiors",
+   "website": "https://vivikthainteriors.com/",
+   "outcome": "failed",
+   "why": "design review says hold: Worse than their site: home-desktop. Both reviewers found broken pages: home-desktop, home-phone.",
+   "minutes": 8
+  },
   {
    "name": "Kaarigari interiors",
    "website": "https://kaarigariinteriors.in/",
    "outcome": "failed",
-   "why": "verification failed",
-   "minutes": 13
+   "why": "design review says hold: Worse than their site: home-desktop, about-desktop. Both reviewers found broken pages: home-desktop, about-desktop.",
+   "minutes": 47
   }
  ],
  "target": {
@@ -99,6 +93,6 @@
   }
  },
  "outcome": "failed",
- "why": "verification failed",
- "finished": "2026-12-11T02:43:56.613Z"
+ "why": "design review says hold: Worse than their site: home-desktop, about-desktop. Both reviewers found broken pages: home-desktop, about-desktop.",
+ "finished": "2026-12-19T01:19:07.649Z"
 }
