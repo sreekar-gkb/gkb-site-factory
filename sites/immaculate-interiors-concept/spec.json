@@ -5,13 +5,13 @@
   "raised": "#292624",
   "ink": "#f2ede9",
   "muted": "#afa8a1",
-  "accent": "#c0a878",
-  "accentInk": "#141312",
-  "accentText": "#c0a878",
-  "paper": "#f8f5f0",
+  "accent": "#6b3513",
+  "accentInk": "#ffffff",
+  "accentText": "#db7332",
+  "paper": "#f8f3f0",
   "paperInk": "#1c1917",
   "paperMuted": "#6a635e",
-  "paperAccent": "#776137"
+  "paperAccent": "#6b3513"
  },
  "fonts": {
   "display": "Lora",
@@ -19,199 +19,203 @@
   "css": "https://fonts.googleapis.com/css2?family=Lora:wght@400;600&display=swap",
   "weight": 600
  },
- "motion": "cinematic",
+ "motion": "drift",
  "radius": "sharp",
  "home": "practice",
  "pageImages": {
   "about": "m002",
-  "products": "m015",
+  "products": "m008",
   "services": "m018",
   "process": "m026",
   "careers": "m027",
   "gallery": "m028",
   "clients": "m031",
   "team": "m034",
-  "news": "m008",
-  "blog": "m014",
-  "contact": "m023"
+  "news": "m014",
+  "blog": "m023",
+  "contact": "m010"
  },
  "fontPair": "own-lora",
  "ground": "neutral",
- "brandAccent": "#c0a878",
+ "brandAccent": "#6b3513",
  "mode": "dark",
  "rhythm": "ground-first",
- "shape": "rect",
- "cards": "outline",
- "buttons": "square",
- "heads": "italic",
+ "shape": "arch",
+ "cards": "glass",
+ "buttons": "soft",
+ "heads": "caps",
  "eyebrow": "line",
  "texture": "grain",
  "recipe": {
-  "hero": "editorial",
-  "about": "panel",
-  "services": "stack",
-  "highlights": "photo",
-  "projects": "wall",
-  "stats": "ticker",
-  "process": "zigzag",
-  "reviews": "grid",
-  "logos": "marquee",
-  "cta": "band",
+  "hero": "arch",
+  "about": "statement",
+  "services": "cards",
+  "highlights": "ribbon",
+  "projects": "collage",
+  "stats": "cards",
+  "process": "cards",
+  "reviews": "spotlight",
+  "logos": "cards",
+  "cta": "card",
   "pageHero": "framed",
-  "footer": "wordmark"
+  "footer": "panel"
  },
  "params": {
   "hero": {
-   "align": "center"
-  },
-  "about": {
    "flip": "no",
-   "ratio": "auto",
    "orn": "line",
    "plane": "layered"
   },
+  "about": {
+   "orn": "grid",
+   "plane": "flat"
+  },
   "services": {
-   "flip": "no",
-   "ratio": "auto",
-   "orn": "line",
+   "orn": "none",
+   "align": "center",
    "plane": "layered"
   },
   "highlights": {
-   "flip": "yes",
-   "ratio": "auto",
-   "orn": "none",
-   "plane": "layered"
-  },
-  "projects": {
-   "ratio": "tall",
    "orn": "line",
    "align": "start",
    "plane": "flat"
   },
+  "projects": {
+   "ratio": "tall",
+   "orn": "grid",
+   "align": "center",
+   "plane": "layered"
+  },
   "stats": {
-   "flip": "no",
-   "orn": "line"
+   "orn": "none",
+   "align": "center",
+   "plane": "flat"
   },
   "process": {
-   "flip": "no",
-   "orn": "line",
+   "orn": "none",
+   "align": "start",
    "plane": "flat"
   },
   "reviews": {
    "orn": "line",
-   "align": "start",
-   "plane": "layered"
+   "align": "center"
   },
   "logos": {
-   "orn": "none"
+   "orn": "none",
+   "align": "center",
+   "plane": "layered"
   },
   "cta": {
+   "flip": "no",
    "orn": "none",
-   "align": "center"
+   "align": "center",
+   "plane": "flat"
   },
   "pageHero": {
    "flip": "no",
-   "orn": "line",
+   "orn": "none",
    "plane": "layered"
   },
   "footer": {
-   "orn": "line",
-   "align": "start"
+   "orn": "grid",
+   "align": "center",
+   "plane": "layered"
   },
   "motion": {
-   "reveal": "rise",
+   "reveal": "fade",
    "pace": "brisk"
   }
  },
  "layout": {
   "hero": {
-   "variant": "editorial",
-   "params": {
-    "align": "center"
-   }
-  },
-  "about": {
-   "variant": "panel",
+   "variant": "arch",
    "params": {
     "flip": "no",
-    "ratio": "auto",
     "orn": "line",
     "plane": "layered"
    }
   },
-  "services": {
-   "variant": "stack",
+  "about": {
+   "variant": "statement",
    "params": {
-    "flip": "no",
-    "ratio": "auto",
-    "orn": "line",
+    "orn": "grid",
+    "plane": "flat"
+   }
+  },
+  "services": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "center",
     "plane": "layered"
    }
   },
   "highlights": {
-   "variant": "photo",
+   "variant": "ribbon",
    "params": {
-    "flip": "yes",
-    "ratio": "auto",
-    "orn": "none",
-    "plane": "layered"
-   }
-  },
-  "projects": {
-   "variant": "wall",
-   "params": {
-    "ratio": "tall",
     "orn": "line",
     "align": "start",
     "plane": "flat"
    }
   },
-  "stats": {
-   "variant": "ticker",
+  "projects": {
+   "variant": "collage",
    "params": {
-    "flip": "no",
-    "orn": "line"
+    "ratio": "tall",
+    "orn": "grid",
+    "align": "center",
+    "plane": "layered"
+   }
+  },
+  "stats": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
    }
   },
   "process": null,
   "reviews": {
-   "variant": "grid",
+   "variant": "spotlight",
    "params": {
     "orn": "line",
-    "align": "start",
-    "plane": "layered"
+    "align": "center"
    }
   },
   "logos": null,
   "cta": {
-   "variant": "band",
+   "variant": "card",
    "params": {
+    "flip": "no",
     "orn": "none",
-    "align": "center"
+    "align": "center",
+    "plane": "flat"
    }
   },
   "pageHero": {
    "variant": "framed",
    "params": {
     "flip": "no",
-    "orn": "line",
+    "orn": "none",
     "plane": "layered"
    }
   },
   "footer": {
-   "variant": "wordmark",
+   "variant": "panel",
    "params": {
-    "orn": "line",
-    "align": "start"
+    "orn": "grid",
+    "align": "center",
+    "plane": "layered"
    }
   },
   "motion": {
-   "variant": "cinematic",
+   "variant": "drift",
    "params": {
-    "reveal": "rise",
+    "reveal": "fade",
     "pace": "brisk"
    }
   }
  },
- "note": "A moody, gallery-inspired dark neutral aesthetic paired with Lora's elegant italic serifs and warm champagne gold accents captures Immaculate Interiors' high-end residential refinement. (chosen by gemini-3.7-flash; brand colours #c0a890, #c0a878, #d8c0a8, #8b4513, #b98e75, #1e2235)"
+ "note": "A dark, premium palette with elegant arch motifs and glassy cards highlights Immaculate Interiors' upscale, innovative design ethos. (chosen by openai/gpt-oss-120b; brand colours #c0a890, #c0a878, #d8c0a8, #8b4513, #b98e75, #1e2235)"
 }

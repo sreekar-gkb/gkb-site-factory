@@ -17,7 +17,7 @@
    "instagram": "https://www.instagram.com/yasimshaiek/"
   },
   "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.4109912347526!2d78.5670144747493!3d17.43859010212383!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb99158f4081c3%3A0x6ff7e2256f1197d3!2sNagole%2C%20Hyderabad%2C%20Telangana%20500068!5e0!3m2!1sen!2sin!4v1715078123456",
-  "city": "Hyderabad"
+  "city": ""
  },
  "logo": "/media/logo.webp",
  "hero": {
@@ -26,11 +26,11 @@
   "image": "m009",
   "ctas": [
    "Call Now",
-   "Explore Our Services"
+   "Book Appointment"
   ]
  },
  "intro": {
-  "eyebrow": "About Us",
+  "eyebrow": "Who We Are",
   "heading": "Transforming Spaces with Immaculate Interior Expertise",
   "paragraphs": [
    "Immaculate Interiors Designs delivers premium interior design, custom furniture, and modular kitchen solutions. Our experienced team focuses on innovation, elegance, and functionality to elevate residential and commercial spaces.",
@@ -40,7 +40,7 @@
   "link": "Read more"
  },
  "services": {
-  "heading": "Introduce Our Professional Services Area",
+  "heading": "All Services",
   "items": [
    {
     "title": "Interior Design",
@@ -60,7 +60,7 @@
   ]
  },
  "highlights": {
-  "heading": "Our Benefits",
+  "heading": "Why Choose Immaculate Interiors?",
   "items": [
    {
     "title": "Custom Interior Design",
@@ -80,7 +80,7 @@
   "heading": "Our Featured Works",
   "images": [
    "m002",
-   "m015",
+   "m008",
    "m018",
    "m026",
    "m027",
@@ -93,17 +93,21 @@
   "items": [
    {
     "value": "10+",
-    "label": "Years of Experience"
+    "label": "10+ Years of Experience in Interior Design"
    },
    {
     "value": "100%",
-    "label": "Client Satisfaction"
+    "label": "100% Client Satisfaction"
+   },
+   {
+    "value": "5+",
+    "label": "5+ Years Experience"
    }
   ]
  },
  "testimonials": {
-  "heading": "What Our Clients Say",
-  "intro": "",
+  "heading": "TESTIMONIALS",
+  "intro": "What Our Clients Say",
   "items": [
    {
     "quote": "Immaculate Interiors completely transformed our living space. The team understood our vision and delivered beyond expectations. The pooja room design was especially thoughtful and calming. Highly recommended!",
@@ -128,10 +132,10 @@
   ]
  },
  "aboutPage": {
-  "heading": "About Immaculate Interiors Designs",
+  "heading": "About Us HOME / ABOUT US",
   "intro": [
-   "Immaculate Interiors Designs offers exceptional furniture making and interior design services, crafting spaces that reflect beauty, functionality, and comfort in every detail.",
-   "Immaculate Interiors specializes in crafting unique interior designs and custom-made furniture that brings both elegance and functionality to your space."
+   "Providing the best furniture making & interior design services in Hyderabad",
+   "Immaculate Interiors Designs offers exceptional furniture making and interior design services, crafting spaces that reflect beauty, functionality, and comfort in every detail."
   ],
   "sections": [
    {
@@ -144,6 +148,12 @@
     "heading": "Professional Interior Designers",
     "paragraphs": [
      "Our skilled team offers tailored interior design solutions, ensuring that every detail fits your lifestyle."
+    ]
+   },
+   {
+    "heading": "Immaculate Interiors Makes Your Space Feel More Elegant",
+    "paragraphs": [
+     "Immaculate Interiors specializes in crafting unique interior designs and custom-made furniture that brings both elegance and functionality to your space."
     ]
    },
    {
@@ -199,7 +209,7 @@
  "labels": {
   "about": "About Us",
   "services": "Our Services",
-  "gallery": "Our Projects",
+  "gallery": "Portfolio",
   "contact": "Contact Us"
  },
  "footer": {
@@ -289,18 +299,11 @@
    "alt": "Study by Immaculate Interiors, photo 1"
   },
   {
-   "id": "m015",
-   "src": "/media/m015.webp",
-   "w": 1920,
-   "h": 1080,
-   "alt": "Interior by Immaculate Interiors, photo 12"
-  },
-  {
    "id": "m017",
    "src": "/media/m017.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Interior by Immaculate Interiors, photo 13"
+   "alt": "Interior by Immaculate Interiors, photo 12"
   },
   {
    "id": "m018",
@@ -511,7 +514,7 @@
    "intro": [],
    "sections": [
     {
-     "heading": "Providing the best furniture making & interior design services in Hyderabad",
+     "heading": "About Immaculate Interiors Designs",
      "paragraphs": [
       "We have more than years of experience"
      ],

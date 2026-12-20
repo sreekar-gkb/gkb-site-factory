@@ -5,7 +5,7 @@
   "intro": "m017",
   "featured": [
    "m002",
-   "m015",
+   "m008",
    "m018",
    "m026",
    "m027",
@@ -22,29 +22,47 @@
    "m016",
    "m019"
   ],
-  "notes": "Features a strong selection of sharp, high-resolution modern interior renders and photos across living areas, bedrooms, and kitchens."
+  "notes": "High resolution, well-lit modern residential interior renders and project photos covering a variety of living spaces."
  },
  "rounds": [
   {
    "round": 1,
-   "model": "gemini-3.8-flash",
+   "model": "gemini-3.7-flash",
    "problems": [],
-   "unused": 9,
+   "unused": 8,
    "bigUnused": 2,
    "dropped": []
   },
   {
    "round": 2,
-   "model": "gemini-3.8-flash",
+   "model": "@cf/openai/gpt-oss-120b",
    "problems": [],
-   "unused": 7,
+   "unused": 11,
+   "bigUnused": 1,
+   "dropped": []
+  },
+  {
+   "round": 3,
+   "model": "@cf/openai/gpt-oss-120b",
+   "problems": [
+    "gallery: no harvested page \"undefined\" (pages: /, /about, /project, /detail, /portfolio, /appointment, /contact)"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 4,
+   "model": "gemini-3.7-flash",
+   "problems": [],
+   "unused": 6,
    "bigUnused": 0,
    "dropped": []
   }
  ],
  "result": {
   "dropped": [],
-  "photos": "29/34",
+  "photos": "28/34",
   "sections": [
    "hero",
    "intro",
@@ -57,7 +75,7 @@
    "gallery",
    "contact"
   ],
-  "unused": 7,
+  "unused": 6,
   "pages": [
    "/ (home)",
    "/about (about + more)",

@@ -32,23 +32,38 @@
   "image": "m009",
   "ctas": [
    "Call Now",
-   "Explore Our Services"
+   "Book Appointment"
   ]
  },
  "stats": {
   "items": [
    [
     "10+",
-    "Years of Experience"
+    [
+     "/",
+     23,
+     0
+    ]
    ],
    [
     "100%",
-    "Client Satisfaction"
+    [
+     "/",
+     23,
+     4
+    ]
+   ],
+   [
+    "5+",
+    [
+     "/detail",
+     11
+    ]
    ]
   ]
  },
  "intro": {
-  "eyebrow": "About Us",
+  "eyebrow": "Who We Are",
   "heading": [
    "/",
    17
@@ -69,7 +84,7 @@
  "services": {
   "heading": [
    "/",
-   40
+   7
   ],
   "items": [
    {
@@ -110,7 +125,7 @@
  "highlights": {
   "heading": [
    "/",
-   30
+   22
   ],
   "items": [
    {
@@ -152,7 +167,7 @@
   ],
   "images": [
    "m002",
-   "m015",
+   "m008",
    "m018",
    "m026",
    "m027",
@@ -163,6 +178,10 @@
  },
  "testimonials": {
   "heading": [
+   "/",
+   48
+  ],
+  "intro": [
    "/",
    49
   ],
@@ -228,16 +247,16 @@
  "aboutPage": {
   "heading": [
    "/about",
-   2
+   0
   ],
   "intro": [
    [
     "/about",
-    4
+    3
    ],
    [
     "/about",
-    15
+    4
    ]
   ],
   "sections": [
@@ -262,6 +281,18 @@
      [
       "/about",
       10
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about",
+     14
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      15
      ]
     ]
    },
@@ -324,7 +355,7 @@
  "labels": {
   "about": "About Us",
   "services": "Our Services",
-  "gallery": "Our Projects",
+  "gallery": "Portfolio",
   "contact": "Contact Us"
  },
  "footer": {

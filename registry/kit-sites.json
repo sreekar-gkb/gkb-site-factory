@@ -2876,5 +2876,195 @@
    }
   },
   "built": "2026-12-18"
+ },
+ {
+  "project": "immaculate-interiors-concept",
+  "slug": "133-immaculate-interiors",
+  "name": "Immaculate Interiors",
+  "url": "https://immaculate-interiors-concept.pages.dev",
+  "fontPair": "own-lora",
+  "ground": "neutral",
+  "accent": "#6b3513",
+  "mode": "dark",
+  "shape": "arch",
+  "cards": "glass",
+  "buttons": "soft",
+  "heads": "caps",
+  "eyebrow": "line",
+  "texture": "grain",
+  "rhythm": "ground-first",
+  "recipe": {
+   "hero": "arch",
+   "about": "statement",
+   "services": "cards",
+   "highlights": "ribbon",
+   "projects": "collage",
+   "stats": "cards",
+   "process": "cards",
+   "reviews": "spotlight",
+   "logos": "cards",
+   "cta": "card",
+   "pageHero": "framed",
+   "footer": "panel"
+  },
+  "motion": "drift",
+  "params": {
+   "hero": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "layered"
+   },
+   "about": {
+    "orn": "grid",
+    "plane": "flat"
+   },
+   "services": {
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   },
+   "highlights": {
+    "orn": "line",
+    "align": "start",
+    "plane": "flat"
+   },
+   "projects": {
+    "ratio": "tall",
+    "orn": "grid",
+    "align": "center",
+    "plane": "layered"
+   },
+   "stats": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "process": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "reviews": {
+    "orn": "line",
+    "align": "center"
+   },
+   "logos": {
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   },
+   "cta": {
+    "flip": "no",
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "pageHero": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "footer": {
+    "orn": "grid",
+    "align": "center",
+    "plane": "layered"
+   },
+   "motion": {
+    "reveal": "fade",
+    "pace": "brisk"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "arch",
+    "params": {
+     "flip": "no",
+     "orn": "line",
+     "plane": "layered"
+    }
+   },
+   "about": {
+    "variant": "statement",
+    "params": {
+     "orn": "grid",
+     "plane": "flat"
+    }
+   },
+   "services": {
+    "variant": "cards",
+    "params": {
+     "orn": "none",
+     "align": "center",
+     "plane": "layered"
+    }
+   },
+   "highlights": {
+    "variant": "ribbon",
+    "params": {
+     "orn": "line",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "projects": {
+    "variant": "collage",
+    "params": {
+     "ratio": "tall",
+     "orn": "grid",
+     "align": "center",
+     "plane": "layered"
+    }
+   },
+   "stats": {
+    "variant": "cards",
+    "params": {
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    }
+   },
+   "process": null,
+   "reviews": {
+    "variant": "spotlight",
+    "params": {
+     "orn": "line",
+     "align": "center"
+    }
+   },
+   "logos": null,
+   "cta": {
+    "variant": "card",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    }
+   },
+   "pageHero": {
+    "variant": "framed",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "layered"
+    }
+   },
+   "footer": {
+    "variant": "panel",
+    "params": {
+     "orn": "grid",
+     "align": "center",
+     "plane": "layered"
+    }
+   },
+   "motion": {
+    "variant": "drift",
+    "params": {
+     "reveal": "fade",
+     "pace": "brisk"
+    }
+   }
+  },
+  "built": "2026-12-20"
  }
 ]
