@@ -1,87 +1,81 @@
 {
- "started": "2026-12-12T08:31:00.820Z",
+ "started": "2026-12-21T00:32:03.265Z",
  "steps": [
   {
    "name": "Pick the next business",
    "ok": true,
    "seconds": 0,
-   "reused": true
+   "exit": 0
   },
   {
    "name": "Harvest their website (slow, polite)",
    "ok": true,
-   "seconds": 0,
-   "reused": true
+   "seconds": 448,
+   "exit": 0
   },
   {
    "name": "Screenshot their current site",
    "ok": true,
-   "seconds": 0,
-   "reused": true
+   "seconds": 728,
+   "exit": 0
   },
   {
-   "name": "Content from the earlier map",
+   "name": "AI content map",
    "ok": true,
-   "seconds": 0,
+   "seconds": 228,
    "exit": 0
   },
   {
    "name": "AI design spec",
    "ok": true,
-   "seconds": 0,
-   "reused": true
+   "seconds": 7,
+   "exit": 0
   },
   {
    "name": "Build the site",
    "ok": true,
-   "seconds": 32,
+   "seconds": 26,
    "exit": 0
   },
   {
    "name": "Verify (16 checks)",
-   "ok": false,
-   "seconds": 738,
-   "exit": 1
-  },
-  {
-   "name": "Automatic fix 1 (16 checks)",
    "ok": true,
-   "seconds": 0,
+   "seconds": 652,
    "exit": 0
   },
   {
-   "name": "Build the site (fix 1 (16 checks))",
+   "name": "Looks different from earlier sites",
    "ok": true,
-   "seconds": 33,
-   "exit": 0
-  },
-  {
-   "name": "Verify after fix 1 (16 checks)",
-   "ok": false,
-   "seconds": 739,
-   "exit": 1
-  },
-  {
-   "name": "Automatic fix 2 (16 checks)",
-   "ok": false,
    "seconds": 0,
-   "exit": 3
+   "exit": 0
   },
   {
    "name": "Side-by-side comparison",
    "ok": true,
-   "seconds": 40,
+   "seconds": 39,
+   "exit": 0
+  },
+  {
+   "name": "AI design review",
+   "ok": true,
+   "seconds": 91,
    "exit": 0
   }
  ],
- "resumedFrom": "build",
  "attempts": [
+  {
+   "name": "Discounted interior",
+   "website": "https://discountedinterior.in/",
+   "outcome": "failed",
+   "why": "design review says hold: Worse than their site: home-desktop (second model: home-desktop). Both reviewers found broken pages: home-desktop.",
+   "minutes": 14
+  },
   {
    "name": "AADYA Interiors and Infrastructure",
    "website": "https://www.aadyainteriors.com/",
    "outcome": "failed",
-   "why": "verification failed",
-   "minutes": 26
+   "why": "design review says hold: Both reviewers found broken pages: home-desktop.",
+   "minutes": 51
   }
  ],
  "target": {
@@ -99,6 +93,6 @@
   }
  },
  "outcome": "failed",
- "why": "verification failed",
- "finished": "2026-12-12T08:57:24.735Z"
+ "why": "design review says hold: Both reviewers found broken pages: home-desktop.",
+ "finished": "2026-12-21T01:23:24.930Z"
 }

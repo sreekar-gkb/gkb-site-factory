@@ -5,13 +5,13 @@
   "raised": "#292624",
   "ink": "#f2ede9",
   "muted": "#afa8a1",
-  "accent": "#5a0e3f",
+  "accent": "#841255",
   "accentInk": "#ffffff",
-  "accentText": "#e65db5",
-  "paper": "#f8f0f5",
+  "accentText": "#e95bae",
+  "paper": "#f8f0f4",
   "paperInk": "#1c1917",
   "paperMuted": "#67605c",
-  "paperAccent": "#5a0e3f"
+  "paperAccent": "#841255"
  },
  "fonts": {
   "display": "Poppins",
@@ -19,8 +19,8 @@
   "css": "https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap",
   "weight": 600
  },
- "motion": "cinematic",
- "radius": "soft",
+ "motion": "calm",
+ "radius": "sharp",
  "home": "practice",
  "pageImages": {
   "about": "m024",
@@ -37,33 +37,34 @@
  },
  "fontPair": "own-poppins",
  "ground": "neutral",
- "brandAccent": "#5a0e3f",
+ "brandAccent": "#841255",
  "mode": "light",
  "rhythm": "ground-first",
- "shape": "angled",
+ "shape": "rect",
  "cards": "solid",
- "buttons": "pill",
- "heads": "italic",
+ "buttons": "square",
+ "heads": "caps",
  "eyebrow": "none",
  "texture": "grain",
  "recipe": {
-  "hero": "arch",
-  "about": "layers",
-  "services": "stack",
-  "highlights": "tiles",
-  "projects": "rail",
-  "stats": "band",
-  "process": "cards",
-  "reviews": "grid",
-  "logos": "cards",
-  "cta": "card",
-  "pageHero": "centered",
-  "footer": "split"
+  "hero": "split",
+  "about": "panel",
+  "services": "cards",
+  "highlights": "statement",
+  "projects": "mosaic",
+  "stats": "cards",
+  "process": "zigzag",
+  "reviews": "featured",
+  "logos": "wall",
+  "cta": "band",
+  "pageHero": "photo",
+  "footer": "columns"
  },
  "params": {
   "hero": {
    "flip": "no",
-   "orn": "none",
+   "ratio": "auto",
+   "orn": "line",
    "plane": "flat"
   },
   "about": {
@@ -73,70 +74,65 @@
    "plane": "flat"
   },
   "services": {
-   "flip": "no",
-   "ratio": "auto",
    "orn": "none",
-   "plane": "flat"
+   "align": "start",
+   "plane": "layered"
   },
   "highlights": {
    "orn": "none",
-   "align": "center",
-   "plane": "flat"
+   "align": "center"
   },
   "projects": {
-   "ratio": "auto",
    "orn": "none",
+   "align": "start",
    "plane": "flat"
   },
   "stats": {
-   "align": "center"
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
   },
   "process": {
+   "flip": "no",
    "orn": "none",
-   "align": "center",
    "plane": "flat"
   },
   "reviews": {
    "orn": "none",
-   "align": "center",
-   "plane": "flat"
-  },
-  "logos": {
-   "orn": "none",
-   "align": "center",
-   "plane": "flat"
-  },
-  "cta": {
-   "flip": "no",
-   "orn": "none",
-   "align": "center",
-   "plane": "flat"
-  },
-  "pageHero": {
-   "ratio": "auto",
-   "orn": "none",
+   "align": "start",
    "plane": "layered"
   },
+  "logos": {
+   "orn": "none"
+  },
+  "cta": {
+   "orn": "none",
+   "align": "center"
+  },
+  "pageHero": {
+   "align": "start"
+  },
   "footer": {
-   "flip": "no",
-   "orn": "grid"
+   "orn": "none",
+   "align": "center"
   },
   "motion": {
-   "reveal": "rise",
-   "pace": "brisk"
+   "reveal": "scale",
+   "pace": "even"
   }
  },
  "layout": {
   "hero": {
-   "variant": "arch",
+   "variant": "split",
    "params": {
     "flip": "no",
-    "orn": "none",
+    "ratio": "auto",
+    "orn": "line",
     "plane": "flat"
    }
   },
   "about": {
-   "variant": "layers",
+   "variant": "panel",
    "params": {
     "flip": "no",
     "ratio": "auto",
@@ -145,84 +141,73 @@
    }
   },
   "services": {
-   "variant": "stack",
-   "params": {
-    "flip": "no",
-    "ratio": "auto",
-    "orn": "none",
-    "plane": "flat"
-   }
-  },
-  "highlights": {
-   "variant": "tiles",
-   "params": {
-    "orn": "none",
-    "align": "center",
-    "plane": "flat"
-   }
-  },
-  "projects": {
-   "variant": "rail",
-   "params": {
-    "ratio": "auto",
-    "orn": "none",
-    "plane": "flat"
-   }
-  },
-  "stats": {
-   "variant": "band",
-   "params": {
-    "align": "center"
-   }
-  },
-  "process": {
    "variant": "cards",
    "params": {
     "orn": "none",
-    "align": "center",
+    "align": "start",
+    "plane": "layered"
+   }
+  },
+  "highlights": {
+   "variant": "statement",
+   "params": {
+    "orn": "none",
+    "align": "center"
+   }
+  },
+  "projects": {
+   "variant": "mosaic",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "stats": null,
+  "process": {
+   "variant": "zigzag",
+   "params": {
+    "flip": "no",
+    "orn": "none",
     "plane": "flat"
    }
   },
   "reviews": {
-   "variant": "grid",
+   "variant": "featured",
    "params": {
     "orn": "none",
-    "align": "center",
-    "plane": "flat"
+    "align": "start",
+    "plane": "layered"
    }
   },
   "logos": null,
   "cta": {
-   "variant": "card",
+   "variant": "band",
    "params": {
-    "flip": "no",
     "orn": "none",
-    "align": "center",
-    "plane": "flat"
+    "align": "center"
    }
   },
   "pageHero": {
-   "variant": "centered",
+   "variant": "photo",
    "params": {
-    "ratio": "auto",
-    "orn": "none",
-    "plane": "layered"
+    "align": "start"
    }
   },
   "footer": {
-   "variant": "split",
+   "variant": "columns",
    "params": {
-    "flip": "no",
-    "orn": "grid"
+    "orn": "none",
+    "align": "center"
    }
   },
   "motion": {
-   "variant": "cinematic",
+   "variant": "calm",
    "params": {
-    "reveal": "rise",
-    "pace": "brisk"
+    "reveal": "scale",
+    "pace": "even"
    }
   }
  },
- "note": "The warm ground tone, angled layout and premium solid cards create a luxurious yet approachable feel that showcases Aadya Interiors’ high‑end residential and office projects. (chosen by openai/gpt-oss-120b; brand colours #f0d8c0, #f0d8a8, #d8c0a8, #e6d6b4, #841255, #971b5a)"
+ "note": "The warm beige palette and sharp, architectural structure reflect AADYA's focus on meaningful, functional spaces, while the deep plum accent adds a premium, distinctive touch. (chosen by qwen/qwen3.8-27b; brand colours #f0d8c0, #f0d8a8, #d8c0a8, #e6d6b4, #841255, #971b5a)"
 }

@@ -1,11 +1,11 @@
 {
  "brandTheme": {
-  "fonts": "Roboto (theirs: {\"heading\":\"Roboto, sans-serif\",\"body\":\"-apple-system, BlinkMacSystemFont, \\\"Segoe UI\\\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \\\"Helvetica Neue\\\", sans-serif\"})",
+  "fonts": "Roboto + Open Sans (for their Segoe UI) (theirs: {\"heading\":\"Roboto, sans-serif\",\"body\":\"-apple-system, BlinkMacSystemFont, \\\"Segoe UI\\\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \\\"Helvetica Neue\\\", sans-serif\"})",
   "mode": "light",
   "ground": "espresso",
   "measured": {
    "mode": "light",
-   "light": 0.6,
+   "light": 0.62,
    "main": "#ffffff",
    "dark": "#e71c24"
   }
@@ -22,29 +22,29 @@
   "choice": {
    "accent": "#046bd2",
    "ground": "espresso",
-   "fontPair": "own-roboto",
+   "fontPair": "own-roboto-open-sans",
    "motion": "crisp",
    "radius": "sharp",
    "mode": "light",
    "rhythm": "ground-first",
    "shape": "rect",
-   "cards": "lifted",
+   "cards": "outline",
    "buttons": "square",
    "heads": "caps",
-   "eyebrow": "index",
+   "eyebrow": "none",
    "texture": "none",
    "recipe": {
     "hero": "panorama",
     "about": "panel",
-    "services": "stack",
+    "services": "accordion",
     "highlights": "statement",
-    "projects": "grid",
-    "stats": "ticker",
+    "projects": "feature",
+    "stats": "inline",
     "process": "zigzag",
     "reviews": "grid",
     "logos": "marquee",
-    "cta": "columns",
-    "pageHero": "minimal",
+    "cta": "band",
+    "pageHero": "type",
     "footer": "stacked"
    },
    "params": {
@@ -57,14 +57,14 @@
     "about": {
      "flip": "no",
      "ratio": "auto",
-     "orn": "line",
-     "plane": "layered"
+     "orn": "none",
+     "plane": "flat"
     },
     "services": {
      "flip": "no",
      "ratio": "auto",
      "orn": "none",
-     "plane": "flat"
+     "align": "start"
     },
     "highlights": {
      "orn": "none",
@@ -72,49 +72,46 @@
      "plane": "flat"
     },
     "projects": {
+     "flip": "no",
      "ratio": "auto",
      "orn": "none",
-     "align": "start",
      "plane": "flat"
     },
     "stats": {
-     "flip": "no",
-     "orn": "none"
+     "orn": "ring",
+     "align": "start"
     },
     "process": {
      "flip": "no",
-     "orn": "line",
+     "orn": "none",
      "plane": "flat"
     },
     "reviews": {
      "orn": "none",
      "align": "start",
-     "plane": "flat"
+     "plane": "layered"
     },
     "logos": {
-     "flip": "no",
      "orn": "none"
     },
     "cta": {
      "orn": "none",
-     "align": "start",
-     "plane": "layered"
+     "align": "center"
     },
     "pageHero": {
-     "flip": "no",
      "orn": "none",
      "align": "start"
     },
     "footer": {
-     "orn": "none",
-     "align": "center"
+     "orn": "grid",
+     "align": "start"
     },
     "motion": {
      "reveal": "rise",
      "pace": "brisk"
     }
    },
-   "why": "A crisp, architectural light theme with sharp rectangles and a deep blue accent leverages the brand's existing blue to convey professional precision and reliability for turnkey interior solutions.",
+   "why": "The crisp, architectural rectilinear design with a deep blue accent and clean light mode reflects the precision and technical nature of modular and turnkey interior solutions.",
    "model": "qwen/qwen3.8-27b"
   },
   "problems": []
@@ -135,36 +132,42 @@
    "params": {
     "flip": "no",
     "ratio": "auto",
-    "orn": "line",
-    "plane": "layered"
+    "orn": "none",
+    "plane": "flat"
    },
-   "why": "model variant, parameters changed"
+   "why": "model"
   },
   "services": {
-   "variant": "stack",
+   "variant": "accordion",
    "params": {
     "flip": "no",
     "ratio": "auto",
     "orn": "none",
-    "plane": "flat"
+    "align": "start"
    },
-   "why": "accordion is used by rainbow-home-renovation-concept"
+   "why": "model"
   },
   "highlights": {
    "variant": "statement",
    "shown": false
   },
   "projects": {
-   "variant": "grid",
-   "shown": false
-  },
-  "stats": {
-   "variant": "ticker",
+   "variant": "feature",
    "params": {
     "flip": "no",
-    "orn": "none"
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
    },
    "why": "model"
+  },
+  "stats": {
+   "variant": "inline",
+   "params": {
+    "orn": "ring",
+    "align": "start"
+   },
+   "why": "model variant, parameters changed"
   },
   "process": {
    "variant": "zigzag",
@@ -175,37 +178,35 @@
    "params": {
     "orn": "none",
     "align": "start",
-    "plane": "flat"
+    "plane": "layered"
    },
-   "why": "carousel is used by ishera-groups-concept"
+   "why": "model variant, parameters changed"
   },
   "logos": {
    "variant": "marquee",
    "shown": false
   },
   "cta": {
-   "variant": "columns",
+   "variant": "band",
    "params": {
     "orn": "none",
-    "align": "start",
-    "plane": "layered"
+    "align": "center"
    },
-   "why": "model variant, parameters changed"
+   "why": "model"
   },
   "pageHero": {
-   "variant": "minimal",
+   "variant": "type",
    "params": {
-    "flip": "no",
     "orn": "none",
     "align": "start"
    },
-   "why": "model variant, parameters changed"
+   "why": "model"
   },
   "footer": {
    "variant": "stacked",
    "params": {
-    "orn": "none",
-    "align": "center"
+    "orn": "grid",
+    "align": "start"
    },
    "why": "model variant, parameters changed"
   },
@@ -215,7 +216,7 @@
     "reveal": "rise",
     "pace": "brisk"
    },
-   "why": "model variant, parameters changed"
+   "why": "model"
   }
  },
  "capacity": {
@@ -223,92 +224,92 @@
    "variants": 9,
    "unusedVariants": 0,
    "layouts": 324,
-   "usedLayouts": 13,
-   "unusedLayouts": 311
+   "usedLayouts": 18,
+   "unusedLayouts": 306
   },
   "about": {
    "variants": 7,
    "unusedVariants": 0,
    "layouts": 312,
-   "usedLayouts": 11,
-   "unusedLayouts": 301
+   "usedLayouts": 16,
+   "unusedLayouts": 296
   },
   "services": {
    "variants": 8,
    "unusedVariants": 0,
    "layouts": 352,
-   "usedLayouts": 13,
-   "unusedLayouts": 339
+   "usedLayouts": 18,
+   "unusedLayouts": 334
   },
   "highlights": {
    "variants": 7,
-   "unusedVariants": 2,
+   "unusedVariants": 0,
    "layouts": 156,
-   "usedLayouts": 6,
-   "unusedLayouts": 150
+   "usedLayouts": 11,
+   "unusedLayouts": 145
   },
   "projects": {
    "variants": 8,
-   "unusedVariants": 3,
+   "unusedVariants": 0,
    "layouts": 352,
-   "usedLayouts": 6,
-   "unusedLayouts": 346
+   "usedLayouts": 12,
+   "unusedLayouts": 340
   },
   "stats": {
    "variants": 6,
-   "unusedVariants": 1,
+   "unusedVariants": 0,
    "layouts": 114,
-   "usedLayouts": 9,
-   "unusedLayouts": 105
+   "usedLayouts": 12,
+   "unusedLayouts": 102
   },
   "process": {
    "variants": 6,
-   "unusedVariants": 3,
+   "unusedVariants": 1,
    "layouts": 88,
-   "usedLayouts": 3,
-   "unusedLayouts": 85
+   "usedLayouts": 5,
+   "unusedLayouts": 83
   },
   "reviews": {
    "variants": 6,
-   "unusedVariants": 1,
+   "unusedVariants": 0,
    "layouts": 128,
-   "usedLayouts": 5,
-   "unusedLayouts": 123
+   "usedLayouts": 9,
+   "unusedLayouts": 119
   },
   "logos": {
    "variants": 6,
-   "unusedVariants": 4,
+   "unusedVariants": 2,
    "layouts": 64,
-   "usedLayouts": 2,
-   "unusedLayouts": 62
+   "usedLayouts": 4,
+   "unusedLayouts": 60
   },
   "cta": {
    "variants": 7,
    "unusedVariants": 0,
    "layouts": 88,
-   "usedLayouts": 13,
-   "unusedLayouts": 75
+   "usedLayouts": 18,
+   "unusedLayouts": 70
   },
   "pageHero": {
    "variants": 7,
    "unusedVariants": 0,
    "layouts": 154,
-   "usedLayouts": 12,
-   "unusedLayouts": 142
+   "usedLayouts": 17,
+   "unusedLayouts": 137
   },
   "footer": {
    "variants": 6,
    "unusedVariants": 0,
    "layouts": 56,
-   "usedLayouts": 12,
-   "unusedLayouts": 44
+   "usedLayouts": 17,
+   "unusedLayouts": 39
   },
   "motion": {
    "variants": 6,
    "unusedVariants": 0,
    "layouts": 48,
-   "usedLayouts": 13,
-   "unusedLayouts": 35
+   "usedLayouts": 18,
+   "unusedLayouts": 30
   }
  },
  "spec": {
@@ -328,8 +329,8 @@
   },
   "fonts": {
    "display": "Roboto",
-   "body": "Roboto",
-   "css": "https://fonts.googleapis.com/css2?family=Roboto:wght@400;600&display=swap",
+   "body": "Open Sans",
+   "css": "https://fonts.googleapis.com/css2?family=Roboto:wght@600&family=Open+Sans:wght@400;600&display=swap",
    "weight": 600
   },
   "motion": "crisp",
@@ -348,29 +349,29 @@
    "blog": "m022",
    "contact": "m023"
   },
-  "fontPair": "own-roboto",
+  "fontPair": "own-roboto-open-sans",
   "ground": "espresso",
   "brandAccent": "#046bd2",
   "mode": "light",
   "rhythm": "ground-first",
   "shape": "rect",
-  "cards": "lifted",
+  "cards": "outline",
   "buttons": "square",
   "heads": "caps",
-  "eyebrow": "index",
+  "eyebrow": "none",
   "texture": "none",
   "recipe": {
    "hero": "panorama",
    "about": "panel",
-   "services": "stack",
+   "services": "accordion",
    "highlights": "statement",
-   "projects": "grid",
-   "stats": "ticker",
+   "projects": "feature",
+   "stats": "inline",
    "process": "zigzag",
    "reviews": "grid",
    "logos": "marquee",
-   "cta": "columns",
-   "pageHero": "minimal",
+   "cta": "band",
+   "pageHero": "type",
    "footer": "stacked"
   },
   "params": {
@@ -383,54 +384,53 @@
    "about": {
     "flip": "no",
     "ratio": "auto",
-    "orn": "line",
-    "plane": "layered"
+    "orn": "none",
+    "plane": "flat"
    },
    "services": {
     "flip": "no",
     "ratio": "auto",
     "orn": "none",
-    "plane": "flat"
+    "align": "start"
    },
    "highlights": {
     "orn": "none",
     "align": "start"
    },
    "projects": {
+    "flip": "no",
     "ratio": "auto",
     "orn": "none",
     "plane": "flat"
    },
    "stats": {
-    "flip": "no",
-    "orn": "none"
+    "orn": "ring",
+    "align": "start"
    },
    "process": {
     "flip": "no",
-    "orn": "line",
+    "orn": "none",
     "plane": "flat"
    },
    "reviews": {
     "orn": "none",
     "align": "start",
-    "plane": "flat"
+    "plane": "layered"
    },
    "logos": {
     "orn": "none"
    },
    "cta": {
     "orn": "none",
-    "align": "start",
-    "plane": "layered"
+    "align": "center"
    },
    "pageHero": {
-    "flip": "no",
     "orn": "none",
     "align": "start"
    },
    "footer": {
-    "orn": "none",
-    "align": "center"
+    "orn": "grid",
+    "align": "start"
    },
    "motion": {
     "reveal": "rise",
@@ -452,12 +452,22 @@
     "params": {
      "flip": "no",
      "ratio": "auto",
-     "orn": "line",
-     "plane": "layered"
+     "orn": "none",
+     "plane": "flat"
     }
    },
    "services": {
-    "variant": "stack",
+    "variant": "accordion",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "align": "start"
+    }
+   },
+   "highlights": null,
+   "projects": {
+    "variant": "feature",
     "params": {
      "flip": "no",
      "ratio": "auto",
@@ -465,13 +475,11 @@
      "plane": "flat"
     }
    },
-   "highlights": null,
-   "projects": null,
    "stats": {
-    "variant": "ticker",
+    "variant": "inline",
     "params": {
-     "flip": "no",
-     "orn": "none"
+     "orn": "ring",
+     "align": "start"
     }
    },
    "process": null,
@@ -480,22 +488,20 @@
     "params": {
      "orn": "none",
      "align": "start",
-     "plane": "flat"
+     "plane": "layered"
     }
    },
    "logos": null,
    "cta": {
-    "variant": "columns",
+    "variant": "band",
     "params": {
      "orn": "none",
-     "align": "start",
-     "plane": "layered"
+     "align": "center"
     }
    },
    "pageHero": {
-    "variant": "minimal",
+    "variant": "type",
     "params": {
-     "flip": "no",
      "orn": "none",
      "align": "start"
     }
@@ -503,8 +509,8 @@
    "footer": {
     "variant": "stacked",
     "params": {
-     "orn": "none",
-     "align": "center"
+     "orn": "grid",
+     "align": "start"
     }
    },
    "motion": {
@@ -515,7 +521,7 @@
     }
    }
   },
-  "note": "A crisp, architectural light theme with sharp rectangles and a deep blue accent leverages the brand's existing blue to convey professional precision and reliability for turnkey interior solutions. (chosen by qwen/qwen3.8-27b; brand colours #90f030, #60d848, #48d848, #046bd2, #334155, #e71c24)"
+  "note": "The crisp, architectural rectilinear design with a deep blue accent and clean light mode reflects the precision and technical nature of modular and turnkey interior solutions. (chosen by qwen/qwen3.8-27b; brand colours #90f030, #60d848, #48d848, #046bd2, #334155, #e71c24)"
  },
  "contrast": [
   {

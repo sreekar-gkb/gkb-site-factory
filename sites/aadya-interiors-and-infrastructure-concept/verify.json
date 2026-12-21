@@ -1,18 +1,18 @@
 {
- "passed": false,
- "at": "2026-12-12T08:56:44.194Z",
+ "passed": true,
+ "at": "2026-12-21T01:21:15.279Z",
  "lighthouse": {
-  "perf": 92,
+  "perf": 95,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 3.1,
+  "lcp_s": 2.7,
   "cls": 0,
-  "tbt_ms": 22,
-  "weight_kb": 1135,
+  "tbt_ms": 52,
+  "weight_kb": 457,
   "runs": [
-   92,
-   92,
-   92
+   95,
+   95,
+   95
   ]
  },
  "results": [
@@ -32,7 +32,7 @@
    "details": "missing 0 ; broken 0 "
   },
   {
-   "check": "all 2721 text blocks and contact facts present",
+   "check": "all 2714 text blocks and contact facts present",
    "pass": true,
    "details": ""
   },
@@ -78,18 +78,18 @@
   },
   {
    "check": "navigation reads well (one row, no overlaps, no repeats, real labels)",
-   "pass": false,
-   "details": "9 top-level menu entries (at most 8)"
+   "pass": true,
+   "details": ""
   },
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 0.95 s, 1039 KB loaded before scrolling (176 KB JS)"
+   "details": "LCP 0.56 s, 385 KB loaded before scrolling (159 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
    "pass": true,
-   "details": "2179 chars"
+   "details": "2192 chars"
   },
   {
    "check": "every photo, frame and section has its content (phone and desktop, every page)",
@@ -112,7 +112,7 @@
    "details": ""
   },
   {
-   "check": "components work (dropdowns, lightbox, rails, cards and links, accordions, forms)",
+   "check": "components work (dropdowns, lightbox, cards and links, accordions, forms)",
    "pass": true,
    "details": ""
   },
@@ -129,7 +129,7 @@
   {
    "check": "every page on a phone: no layout shift, right-sized photos, light first load",
    "pass": true,
-   "details": "heaviest: / 1170 KB"
+   "details": "heaviest: /contact-us 882 KB"
   },
   {
    "check": "no console or network errors",
@@ -139,12 +139,12 @@
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "348 frames, 95th percentile 16.7 ms, 0 over 50 ms"
+   "details": "333 frames, 95th percentile 16.7 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":92,\"a11y\":100,\"bp\":100,\"lcp_s\":3.1,\"cls\":0,\"tbt_ms\":22,\"weight_kb\":1135,\"runs\":[92,92,92]}"
+   "details": "{\"perf\":95,\"a11y\":100,\"bp\":100,\"lcp_s\":2.7,\"cls\":0,\"tbt_ms\":52,\"weight_kb\":457,\"runs\":[95,95,95]}"
   }
  ]
 }

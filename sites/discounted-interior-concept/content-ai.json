@@ -32,21 +32,11 @@
    "m018",
    "m019"
   ],
-  "notes": "The collection contains very few actual project photos among numerous vector icons, but the available interior photos are clean and high resolution."
+  "notes": "Only six real interior photos are available among numerous flat design icons, but the project photos are sharp and high resolution."
  },
  "rounds": [
   {
    "round": 1,
-   "model": "gemini-3.8-flash",
-   "problems": [
-    "testimonials: no block /#null (that page has 109 blocks)"
-   ],
-   "unused": null,
-   "bigUnused": 0,
-   "dropped": []
-  },
-  {
-   "round": 2,
    "model": "gemini-3.8-flash",
    "problems": [
     "the about text has only 22 words while their site has paragraphs of 75 words: point intro.paragraphs / aboutPage.intro to their full about paragraphs"
@@ -56,10 +46,25 @@
    "dropped": []
   },
   {
+   "round": 2,
+   "model": "gemini-3.8-flash",
+   "problems": [
+    "testimonials: no block /#null (that page has 109 blocks)"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
    "round": 3,
    "model": "gemini-3.8-flash",
+   "error": "Expected ',' or ']' after array element in JSON at position 1079 (line 65 column 19)"
+  },
+  {
+   "round": 4,
+   "model": "gemini-3.7-flash",
    "problems": [],
-   "unused": 20,
+   "unused": 15,
    "bigUnused": 0,
    "dropped": []
   }
@@ -71,13 +76,13 @@
    "hero",
    "intro",
    "services",
+   "featured",
    "stats",
    "testimonials",
    "aboutPage",
-   "gallery",
    "contact"
   ],
-  "unused": 20,
+  "unused": 15,
   "pages": [
    "/ (home)"
   ],

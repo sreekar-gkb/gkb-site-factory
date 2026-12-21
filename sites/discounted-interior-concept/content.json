@@ -19,7 +19,7 @@
    "youtube": "https://www.youtube.com/@discountedinterior"
   },
   "map": "",
-  "city": "Hyderabad",
+  "city": "",
   "geo": {
    "lat": 17.462095,
    "lng": 78.40781
@@ -36,15 +36,18 @@
   ]
  },
  "intro": {
-  "eyebrow": "Why Choose Us",
+  "eyebrow": "About Us",
   "heading": "Why Discounted Inteirors ?",
   "paragraphs": [
-   "We hired Discounted Interior for our new 3BHK flat, and the experience was beyond expectations! Yasir and his team patiently listened to our ideas and turned them into reality. From modular kitchen to false ceilings, everything was done with perfection. The best part? They delivered on time and within budget. Every guest who visits our home is in awe of the elegant interiors. Highly recommended for anyone looking for quality work at the best price!",
-   "I always thought good interior design was expensive until I found Discounted Interior. I needed my 2BHK designed beautifully without overspending. Yasir’s team provided a budget-friendly yet luxurious transformation! They suggested smart storage ideas, elegant lighting, and premium finishes—all at a great price. My home now looks like a high-end designer space, and I didn’t have to spend a fortune. Thank you so much!",
-   "I was worried about handling interior work for my new apartment, but Discounted Interior made it completely hassle-free. Yasir was involved in every step, ensuring quality and smooth execution. Their gypsum false ceiling, wall designs, and modular kitchen were top-notch. Even after the project was completed, they followed up to check if everything was perfect. A truly professional and dedicated team!"
+   "We provide modular kitchens, false ceilings, wardrobes, space planning, furniture customization, living room décor, and turnkey interior solutions for homes and offices.",
+   "Yes, we offer fully customized interior solutions tailored to your style, space, and budget.",
+   "Yes, we provide 3D designs so you can visualize your space before execution.",
+   "Yes, we specialize in both residential and commercial interiors.",
+   "We use high-quality materials, including plywood, MDF, laminates, veneers, gypsum, and premium paints, based on your budget and preferences.",
+   "Yes, we offer warranties on our interior work, depending on the materials and services chosen."
   ],
   "image": "m021",
-  "link": "Get Free Estimate"
+  "link": ""
  },
  "services": {
   "heading": "Our Services",
@@ -91,15 +94,19 @@
    }
   ]
  },
+ "featured": {
+  "heading": "Gallery",
+  "images": [
+   "m020",
+   "m022",
+   "m023"
+  ]
+ },
  "stats": {
   "items": [
    {
     "value": "280+",
     "label": "Homes Delivered"
-   },
-   {
-    "value": "10 Years",
-    "label": "Flat 10 Years warranty"
    }
   ]
  },
@@ -113,6 +120,21 @@
     "role": ""
    },
    {
+    "quote": "We hired Discounted Interior for our new 3BHK flat, and the experience was beyond expectations! Yasir and his team patiently listened to our ideas and turned them into reality. From modular kitchen to false ceilings, everything was done with perfection. The best part? They delivered on time and within budget. Every guest who visits our home is in awe of the elegant interiors. Highly recommended for anyone looking for quality work at the best price!",
+    "name": "Kimora Davila",
+    "role": ""
+   },
+   {
+    "quote": "I always thought good interior design was expensive until I found Discounted Interior. I needed my 2BHK designed beautifully without overspending. Yasir’s team provided a budget-friendly yet luxurious transformation! They suggested smart storage ideas, elegant lighting, and premium finishes—all at a great price. My home now looks like a high-end designer space, and I didn’t have to spend a fortune. Thank you so much!",
+    "name": "Kimora Davila",
+    "role": ""
+   },
+   {
+    "quote": "I was worried about handling interior work for my new apartment, but Discounted Interior made it completely hassle-free. Yasir was involved in every step, ensuring quality and smooth execution. Their gypsum false ceiling, wall designs, and modular kitchen were top-notch. Even after the project was completed, they followed up to check if everything was perfect. A truly professional and dedicated team!",
+    "name": "Kimora Davila",
+    "role": ""
+   },
+   {
     "quote": "HomeLane helped Bhanu and Disha create aplace that’s laid back and relaxed. They wereable to seamlessly collaborate with thedesigners and the rest of the HomeLane teamto build a home that reflects their lifestyle inthe budget they wanted. Book your freeconsultation session today!",
     "name": "Bhanu and Disha",
     "role": "Golden Leaves Villas, Hyderabad"
@@ -122,38 +144,18 @@
  "aboutPage": {
   "heading": "Why Discounted Inteirors ?",
   "intro": [
-   "We hired Discounted Interior for our new 3BHK flat, and the experience was beyond expectations! Yasir and his team patiently listened to our ideas and turned them into reality. From modular kitchen to false ceilings, everything was done with perfection. The best part? They delivered on time and within budget. Every guest who visits our home is in awe of the elegant interiors. Highly recommended for anyone looking for quality work at the best price!",
-   "I always thought good interior design was expensive until I found Discounted Interior. I needed my 2BHK designed beautifully without overspending. Yasir’s team provided a budget-friendly yet luxurious transformation! They suggested smart storage ideas, elegant lighting, and premium finishes—all at a great price. My home now looks like a high-end designer space, and I didn’t have to spend a fortune. Thank you so much!",
-   "I was worried about handling interior work for my new apartment, but Discounted Interior made it completely hassle-free. Yasir was involved in every step, ensuring quality and smooth execution. Their gypsum false ceiling, wall designs, and modular kitchen were top-notch. Even after the project was completed, they followed up to check if everything was perfect. A truly professional and dedicated team!"
+   "We provide modular kitchens, false ceilings, wardrobes, space planning, furniture customization, living room décor, and turnkey interior solutions for homes and offices.",
+   "Yes, we offer fully customized interior solutions tailored to your style, space, and budget.",
+   "Yes, we provide 3D designs so you can visualize your space before execution.",
+   "Yes, we specialize in both residential and commercial interiors.",
+   "We use high-quality materials, including plywood, MDF, laminates, veneers, gypsum, and premium paints, based on your budget and preferences.",
+   "Yes, we offer warranties on our interior work, depending on the materials and services chosen."
   ],
-  "sections": [
-   {
-    "heading": "Why to Choose",
-    "paragraphs": [
-     "We provide modular kitchens, false ceilings, wardrobes, space planning, furniture customization, living room décor, and turnkey interior solutions for homes and offices."
-    ]
-   }
-  ],
-  "images": [
-   "m020",
-   "m022"
-  ]
- },
- "gallery": {
-  "groups": [
-   {
-    "title": "Gallery",
-    "images": [
-     "m020",
-     "m021",
-     "m022",
-     "m023"
-    ]
-   }
-  ]
+  "sections": [],
+  "images": []
  },
  "contact": {
-  "heading": "Get In Touch!",
+  "heading": "Visit Our Showrooms in Hyderabad",
   "intro": "SY NO 74, 74/2, PLOT NO 20, Safdar Nagar, Moosapet, Hyderabad, Telangana 500018"
  },
  "labels": {},
@@ -165,7 +167,7 @@
    "Wardrobe designs",
    "False ceiling design",
    "Kids bedroom",
-   "Wall paint"
+   "Lightings"
   ]
  },
  "images": [
@@ -181,28 +183,28 @@
    "src": "/media/m020.webp",
    "w": 1920,
    "h": 1280,
-   "alt": "Gallery by Discounted interior, photo 1"
+   "alt": "Interior by Discounted interior, photo 2"
   },
   {
    "id": "m021",
    "src": "/media/m021.webp",
    "w": 1599,
    "h": 899,
-   "alt": "Gallery by Discounted interior, photo 2"
+   "alt": "Interior by Discounted interior, photo 3"
   },
   {
    "id": "m022",
    "src": "/media/m022.webp",
    "w": 1920,
    "h": 1280,
-   "alt": "Gallery by Discounted interior, photo 3"
+   "alt": "Interior by Discounted interior, photo 4"
   },
   {
    "id": "m023",
    "src": "/media/m023.webp",
    "w": 1280,
    "h": 720,
-   "alt": "Gallery by Discounted interior, photo 4"
+   "alt": "Interior by Discounted interior, photo 5"
   }
  ],
  "pages": [

@@ -20,7 +20,7 @@
    "youtube": "https://www.youtube.com/channel/UCMkIo6kuGe-aLN8eQiIWVWw"
   },
   "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3807.0540183143326!2d78.44813607421005!3d17.4091951021784!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb9738e0b649d7%3A0xf5bedef33f63b999!2sAADYA%20Interiors%20and%20Infrastructure!5e0!3m2!1sen!2sin!4v1771066394181!5m2!1sen!2sin",
-  "city": "Hyderabad"
+  "city": ""
  },
  "logo": "/media/logo.webp",
  "hero": {
@@ -36,9 +36,9 @@
   "eyebrow": "About Us",
   "heading": "Designing Spaces That Reflect Your Vision",
   "paragraphs": [
-   "Aadya Interiors & Infrastructure is a leading interior design company in Hyderabad, dedicated to creating beautiful, functional, and meaningful spaces. We believe that every home and workspace should reflect the personality, lifestyle, and aspirations of the people who use it. With a strong presence in across Hyderabad, we deliver thoughtfully designed interiors that combine creativity with precision.",
-   "We are a team of passionate and professional interior designers in Hyderabad who bring together design expertise, technical knowledge, and hands-on execution. From concept planning to final handover, we manage every stage of the interior journey with clarity and commitment.",
-   "Aadya Interiors & Infrastructure offers customized designs, quality materials, ethical practices, and complete interior solutions, making us a trusted choice in Hyderabad, Kondapur & Madhapur."
+   "Aadya Interiors & Infrastructure is one of the best interior designers in Hyderabad, Kondapur & Madhapur known for delivering elegant, functional, and long-lasting interior solutions. Led by Nizam, CEO & Founder, our team brings creativity, technical expertise, and professionalism to every project we handle. We believe interiors are not just about looks—they are about comfort, performance, and lifestyle.",
+   "From luxury homes to modern office spaces, we design interiors that reflect your personality while ensuring maximum usability. Our clients trust us for our ethical approach, transparent processes, and consistent quality, which is why they return to us project after project.",
+   "We are a team of passionate and professional interior designers in Hyderabad who bring together design expertise, technical knowledge, and hands-on execution. From concept planning to final handover, we manage every stage of the interior journey with clarity and commitment."
   ],
   "image": "m022",
   "link": "Read more"
@@ -57,9 +57,19 @@
     "image": "m033"
    },
    {
+    "title": "Wardrobe Design",
+    "text": "We design wardrobes that combine functionality, organization, and aesthetics.",
+    "image": "m041"
+   },
+   {
     "title": "Wall Painting",
     "text": "We offer wall painting solutions that add color, texture, and character to spaces.",
     "image": "m049"
+   },
+   {
+    "title": "Interior Renovation",
+    "text": "Aadya Interiors & Infrastructure offers reliable and professional interior renovation services in Hyderabad, Kondapur & Madhapur helping homeowners transform outdated spaces into modern, functional, and beautiful interiors.",
+    "image": "m057"
    },
    {
     "title": "Complete Woodwork",
@@ -67,24 +77,14 @@
     "image": "m066"
    },
    {
-    "title": "Wardrobe Design",
-    "text": "We design wardrobes that combine functionality, organization, and aesthetics.",
-    "image": "m041"
-   },
-   {
-    "title": "Interior Renovation",
-    "text": "The essence of interior renovation blends smart upgrades with elegant design, creating a modern, comfortable, and well-balanced living space.",
-    "image": "m057"
-   },
-   {
     "title": "Office Spaces",
-    "text": "The essence of office space design lies in strategic layout and refined aesthetics, creating productive, elegant, and inspiring work environments.",
+    "text": "Office space planning involves designing efficient layouts that support productivity and comfort.",
     "image": "m074"
    },
    {
     "title": "Infrastructure",
     "text": "The essence of strong infrastructure combines strategic planning with robust execution, creating reliable, efficient, and well-organized foundations for long-term performance.",
-    "image": "m081"
+    "image": "m082"
    }
   ]
  },
@@ -92,29 +92,29 @@
   "heading": "Why Choose Aadya Interiors & Infrastructure?",
   "items": [
    {
-    "title": "Trusted home interior designers in Hyderabad, Kondapur & Madhapur",
+    "title": "Creative yet practical design approach",
+    "text": "At the same time, we ensure that design remains practical and budget-conscious. Beauty without usability has no value. That balance defines our work."
+   },
+   {
+    "title": "High-quality materials and finishes",
+    "text": "At Aadya Interiors & Infrastructure, design is not just about decoration — it is about purpose. We believe a well-designed space improves daily living and enhances overall well-being."
+   },
+   {
+    "title": "On-time project delivery",
+    "text": "As a professional interior design company in Hyderabad, we understand that commercial interiors require structured planning, budget control, and strict timelines. We follow a systematic approach to ensure smooth coordination and successful project delivery."
+   },
+   {
+    "title": "Transparent pricing",
+    "text": "We follow a clear and transparent design process to make your journey stress-free."
+   },
+   {
+    "title": "End-to-end interior and infrastructure services",
     "text": "We are a team of passionate and professional interior designers in Hyderabad who bring together design expertise, technical knowledge, and hands-on execution. From concept planning to final handover, we manage every stage of the interior journey with clarity and commitment."
-   },
-   {
-    "title": "Expertise in luxury and modern interior designs",
-    "text": "We are also known as reliable luxury interior designers for clients who seek premium finishes, designer materials, and sophisticated themes. Our designs balance luxury with functionality, ensuring your home remains beautiful for years to come."
-   },
-   {
-    "title": "Ethical business practices",
-    "text": "We focus on delivering value not just to our clients, but also to our team and the communities we serve."
-   },
-   {
-    "title": "Skilled professionals with hands-on experience",
-    "text": "As experienced interior designers in Hyderabad, Kondapur & Madhapur. we take pride in transforming spaces with inspired designs and practical planning. Our skilled professionals work closely with clients to understand their needs, preferences, and budget before creating customized interior solutions."
-   },
-   {
-    "title": "Complete interior + infrastructure services under one roof",
-    "text": "We do not believe in one-size-fits-all solutions. Our strength lies in delivering customized interior solutions in Hyderabad and surrounding areas that truly match client expectations."
    }
   ]
  },
  "featured": {
-  "heading": "Award-Winning Interior Designs | Aadya Interiors Awards",
+  "heading": "We present the idea with impressive details.",
   "images": [
    "m024",
    "m012",
@@ -148,7 +148,7 @@
  },
  "testimonials": {
   "heading": "Testimonial",
-  "intro": "At Aadya Interiors & Infrastructure, we are committed to building long-term relationships with our clients. We measure our success not just by completed projects, but by satisfied customers who recommend us confidently.",
+  "intro": "",
   "items": [
    {
     "quote": "“Aadya Interiors is hands down the top choice for commercial interior design in Kondapur, Madhapur. They handled our office renovation, including ergonomic workstations, glass partitions, and LED lighting. They are reliable turnkey interior contractors who delivered the project on time without any hidden costs.”",
@@ -182,24 +182,13 @@
   "intro": [
    "The essence of interior design will always be about people and how they live. It is about the realities of what makes for an attractive, civilized.",
    "Aadya Interiors & Infrastructure is a leading interior design company in Hyderabad, dedicated to creating beautiful, functional, and meaningful spaces. We believe that every home and workspace should reflect the personality, lifestyle, and aspirations of the people who use it. With a strong presence in across Hyderabad, we deliver thoughtfully designed interiors that combine creativity with precision.",
-   "Our mission is simple — to turn your ideas into well-crafted spaces that inspire comfort, productivity, and elegance."
+   "Our mission is simple — to turn your ideas into well-crafted spaces that inspire comfort, productivity, and elegance.",
+   "Aadya Interiors & Infrastructure offers customized designs, quality materials, ethical practices, and complete interior solutions, making us a trusted choice in Hyderabad, Kondapur & Madhapur.",
+   "We are a team of passionate and professional interior designers in Hyderabad who bring together design expertise, technical knowledge, and hands-on execution. From concept planning to final handover, we manage every stage of the interior journey with clarity and commitment.",
+   "Over the years, we have worked on a wide range of residential and commercial projects. Our experience allows us to understand client expectations deeply and transform them into practical yet stunning designs.",
+   "As trusted residential interior designers in Hyderabad, we focus on creating homes that feel warm, stylish, and personal. At the same time, we provide structured and brand-focused commercial interior design services in Hyderabad for offices, retail stores, and professional spaces."
   ],
   "sections": [
-   {
-    "heading": "Who We Are",
-    "paragraphs": [
-     "We are a team of passionate and professional interior designers in Hyderabad who bring together design expertise, technical knowledge, and hands-on execution. From concept planning to final handover, we manage every stage of the interior journey with clarity and commitment.",
-     "Over the years, we have worked on a wide range of residential and commercial projects. Our experience allows us to understand client expectations deeply and transform them into practical yet stunning designs.",
-     "As trusted residential interior designers in Hyderabad, we focus on creating homes that feel warm, stylish, and personal. At the same time, we provide structured and brand-focused commercial interior design services in Hyderabad for offices, retail stores, and professional spaces."
-    ]
-   },
-   {
-    "heading": "Our Design Philosophy",
-    "paragraphs": [
-     "At Aadya Interiors & Infrastructure, design is not just about decoration — it is about purpose. We believe a well-designed space improves daily living and enhances overall well-being.",
-     "We take pride in offering customized interior solutions in Hyderabad that are tailored to each client’s needs. No two projects are the same because no two clients are the same."
-    ]
-   },
    {
     "heading": "We present the idea with impressive details.",
     "paragraphs": [
@@ -211,6 +200,13 @@
     "paragraphs": [
      "As experienced interior designers in Hyderabad, Kondapur & Madhapur. we take pride in transforming spaces with inspired designs and practical planning. Our skilled professionals work closely with clients to understand their needs, preferences, and budget before creating customized interior solutions.",
      "Whether it is a new home or a renovation project, we ensure every detail is executed with precision and care."
+    ]
+   },
+   {
+    "heading": "Our Design Philosophy",
+    "paragraphs": [
+     "At Aadya Interiors & Infrastructure, design is not just about decoration — it is about purpose. We believe a well-designed space improves daily living and enhances overall well-being.",
+     "We take pride in offering customized interior solutions in Hyderabad that are tailored to each client’s needs. No two projects are the same because no two clients are the same."
     ]
    },
    {
@@ -250,12 +246,6 @@
     ]
    },
    {
-    "heading": "Why Choose Aadya Interiors & Infrastructure?",
-    "paragraphs": [
-     "We focus on delivering value not just to our clients, but also to our team and the communities we serve."
-    ]
-   },
-   {
     "heading": "Conclusion – Transform Your Space with Experts",
     "paragraphs": [
      "If you are looking for the best interior designers in Hyderabad, Kondapur & Madhapur - Aadya Interiors & Infrastructure is your perfect partner. With creative designs, reliable execution, and complete interior solutions, we turn your dream space into reality.",
@@ -268,6 +258,7 @@
    "m019",
    "m020",
    "m021",
+   "m022",
    "m023",
    "m024"
   ]
@@ -277,8 +268,8 @@
    "slug": "modular-kitchen",
    "title": "Modular Kitchen",
    "paragraphs": [
-    "Aadya Interiors & Infrastructure is a trusted name for modular kitchen in Hyderabad, Kondapur & Madhapur, delivering stylish, functional, and long-lasting kitchen interiors.",
     "Aadya Interiors & Infrastructure is a trusted name among modular kitchen and wardrobe designers in Hyderabad, Kondapur & Madhapur and . We create modern, space-efficient, and easy-to-maintain designs.",
+    "Aadya Interiors & Infrastructure is a trusted name for modular kitchen in Hyderabad, Kondapur & Madhapur, delivering stylish, functional, and long-lasting kitchen interiors.",
     "Today’s kitchens are more than cooking spaces—they are the heart of the home. We design kitchens that balance aesthetics, comfort, and daily usability.",
     "Our modern kitchen designs are crafted to suit contemporary homes and urban living with smart layouts and ergonomic planning.",
     "No two homes are the same—and neither should kitchens be. We offer customized modular kitchen solutions designed entirely around your needs and space.",
@@ -434,8 +425,8 @@
    "slug": "office-spaces",
    "title": "Office Spaces",
    "paragraphs": [
-    "A well-designed office is more than just a workplace—it reflects your brand, enhances productivity, and creates a positive environment for employees and clients. As experienced office interior designers in Hyderabad, Kondapur & Madhapur we design modern, functional, and brand-focused workspaces.",
     "Aadya Interiors & Infrastructure is among the most trusted office interior designers in Hyderabad, Kondapur & Madhapur and . We create productive, professional, and inspiring workspaces.",
+    "A well-designed office is more than just a workplace—it reflects your brand, enhances productivity, and creates a positive environment for employees and clients. As experienced office interior designers in Hyderabad, Kondapur & Madhapur we design modern, functional, and brand-focused workspaces.",
     "From startups and corporate offices to IT firms and commercial establishments, our office interior solutions combine aesthetics, efficiency, and comfort to support business growth.",
     "We offer complete turnkey office interior solutions, managing everything from design and planning to execution and final handover for a seamless experience."
    ],
@@ -461,9 +452,22 @@
    "slug": "infrastructure",
    "title": "Infrastructure",
    "paragraphs": [
-    "The essence of strong infrastructure combines strategic planning with robust execution, creating reliable, efficient, and well-organized foundations for long-term performance."
+    "The essence of strong infrastructure combines strategic planning with robust execution, creating reliable, efficient, and well-organized foundations for long-term performance.",
+    "We deliver high-quality plumbing solutions with precise execution and long-lasting performance for residential and commercial projects.",
+    "From complete wiring to modern lighting installations, our electrical solutions ensure safety, efficiency, and durability.",
+    "Strong and stylish grills designed with premium materials to enhance safety while adding aesthetic value.",
+    "Durable and modern UPVC windows offering excellent insulation, long life, and clean aesthetics.",
+    "Waterproof and termite-resistant WPC doors designed for durability, style, and low maintenance.",
+    "Elegant curtains and functional blinds that enhance interiors with premium fabrics and fittings.",
+    "Complete civil material supply and contracting services with quality-focused execution."
    ],
-   "list": [],
+   "list": [
+    "Trusted home interior designers in Hyderabad, Kondapur & Madhapur",
+    "Expertise in luxury and modern interior designs",
+    "Ethical business practices",
+    "Skilled professionals with hands-on experience",
+    "Complete interior + infrastructure services under one roof"
+   ],
    "images": [
     "m081",
     "m082",
@@ -516,6 +520,7 @@
      "m121",
      "m122",
      "m123",
+     "m124",
      "m125",
      "m126",
      "m127"
@@ -555,6 +560,26 @@
     "image": "m104",
     "title": "Transform Your Bedroom with Modern Walk-In Wardrobe Designs",
     "text": "A well-organized bedroom creates a comfortable and relaxing environment."
+   },
+   {
+    "image": "m105",
+    "title": "Gypsum vs POP vs PVC False Ceiling: Features and Uses",
+    "text": "A false ceiling can transform the appearance of a home by improving its visual appeal."
+   },
+   {
+    "image": "m106",
+    "title": "How to Choose the Best Home Interior Designers in Kondapur for Your Dream Home",
+    "text": "Designing a dream home is about more than selecting beautiful furniture and colours."
+   },
+   {
+    "image": "m107",
+    "title": "Smart Budget Planning for Stylish Home Interiors",
+    "text": "Designing a beautiful home does not always require a huge budget."
+   },
+   {
+    "image": "m108",
+    "title": "Modern Modular Kitchen Ideas for Stylish Indian Homes",
+    "text": "The kitchen has become one of the most important spaces in modern Indian homes."
    }
   ]
  },
@@ -563,22 +588,22 @@
   "intro": "The essence of interior design will always be about people and how they live. It is about the realities of what makes for an attractive, civilized."
  },
  "labels": {
-  "about": "About Us",
+  "about": "About",
   "services": "Services",
   "process": "Our Process",
   "gallery": "Awards",
   "blog": "Blog",
-  "contact": "Contact Us"
+  "contact": "Contact us"
  },
  "footer": {
   "about": "Aadya Interiors & Infrastructure is one of the best interior designers in Hyderabad, Kondapur & Madhapur known for delivering elegant, functional, and long-lasting interior solutions. Led by Nizam, CEO & Founder, our team brings creativity, technical expertise, and professionalism to every project we handle. We believe interiors are not just about looks—they are about comfort, performance, and lifestyle. From luxury homes to modern office spaces, we design interiors that reflect your personality while ensuring maximum usability. Our clients trust us for our ethical approach, transparent processes, and consistent quality, which is why they return to us project after project.",
   "services": [
    "Modular Kitchen",
    "False Ceiling",
-   "Wall Painting",
-   "Complete Woodwork",
    "Wardrobe Design",
-   "Infrastructure"
+   "Wall Painting",
+   "Interior Renovation",
+   "Complete Woodwork"
   ]
  },
  "images": [
@@ -1287,7 +1312,7 @@
    "src": "/media/m105.webp",
    "w": 1920,
    "h": 1280,
-   "alt": "Gypsum vs POP vs PVC False Ceiling: Features and Uses by AADYA Interiors and Infrastructure, photo 1"
+   "alt": "Gypsum vs POP vs PVC False Ceiling: Features by AADYA Interiors and Infrastructure, photo 1"
   },
   {
    "id": "m106",
@@ -1301,14 +1326,14 @@
    "src": "/media/m107.webp",
    "w": 1000,
    "h": 750,
-   "alt": "Smart Budget Planning for Stylish Home Interiors by AADYA Interiors and Infrastructure, photo 1"
+   "alt": "Smart Budget Planning for Stylish Home by AADYA Interiors and Infrastructure, photo 1"
   },
   {
    "id": "m108",
    "src": "/media/m108.webp",
    "w": 1000,
    "h": 577,
-   "alt": "Modern Modular Kitchen Ideas for Stylish Indian Homes by AADYA Interiors and Infrastructure, photo 1"
+   "alt": "Modern Modular Kitchen Ideas for Stylish by AADYA Interiors and Infrastructure, photo 1"
   },
   {
    "id": "m109",
@@ -1420,28 +1445,28 @@
    "src": "/media/m124.webp",
    "w": 595,
    "h": 595,
-   "alt": "Awards by AADYA Interiors and Infrastructure, photo 2"
+   "alt": "Award-Winning Interior Designs | Aadya Interiors Awards by AADYA Interiors and Infrastructure, photo 5"
   },
   {
    "id": "m125",
    "src": "/media/m125.webp",
    "w": 1280,
    "h": 1025,
-   "alt": "Award-Winning Interior Designs | Aadya Interiors Awards by AADYA Interiors and Infrastructure, photo 5"
+   "alt": "Award-Winning Interior Designs | Aadya Interiors Awards by AADYA Interiors and Infrastructure, photo 6"
   },
   {
    "id": "m126",
    "src": "/media/m126.webp",
    "w": 1600,
    "h": 1312,
-   "alt": "Award-Winning Interior Designs | Aadya Interiors Awards by AADYA Interiors and Infrastructure, photo 6"
+   "alt": "Award-Winning Interior Designs | Aadya Interiors Awards by AADYA Interiors and Infrastructure, photo 7"
   },
   {
    "id": "m127",
    "src": "/media/m127.webp",
    "w": 1634,
    "h": 1971,
-   "alt": "Award-Winning Interior Designs | Aadya Interiors Awards by AADYA Interiors and Infrastructure, photo 7"
+   "alt": "Award-Winning Interior Designs | Aadya Interiors Awards by AADYA Interiors and Infrastructure, photo 8"
   },
   {
    "id": "m128",
@@ -1922,11 +1947,6 @@
    "children": []
   },
   {
-   "label": "Awards",
-   "path": "/awards",
-   "children": []
-  },
-  {
    "label": "Contact us",
    "path": "/contact-us",
    "children": []
@@ -1935,6 +1955,10 @@
    "label": "More",
    "path": null,
    "children": [
+    {
+     "label": "Awards",
+     "path": "/awards"
+    },
     {
      "label": "Premium & Luxury Interior Designers in",
      "path": "/page-1"
@@ -2253,7 +2277,7 @@
      "images": []
     },
     {
-     "heading": "102+",
+     "heading": "103+",
      "paragraphs": [],
      "list": [],
      "images": []
@@ -2265,7 +2289,7 @@
      "images": []
     },
     {
-     "heading": "40%",
+     "heading": "41%",
      "paragraphs": [],
      "list": [],
      "images": []
@@ -2362,8 +2386,7 @@
      ]
     }
    ],
-   "faq": [],
-   "image": "m008"
+   "faq": []
   },
   {
    "id": "about-us-more",
@@ -2374,14 +2397,15 @@
      "heading": "",
      "paragraphs": [],
      "list": [
-      "Home",
-      "About"
+      "Home"
      ],
      "images": []
     },
     {
      "heading": "Why Clients Choose Us",
-     "paragraphs": [],
+     "paragraphs": [
+      "We do not believe in one-size-fits-all solutions. Our strength lies in delivering customized interior solutions in Hyderabad and surrounding areas that truly match client expectations."
+     ],
      "list": [
       "Experienced design and execution team",
       "Transparent communication",
@@ -2402,7 +2426,6 @@
     {
      "heading": "10+ Years Experience",
      "paragraphs": [
-      "We follow a clear and transparent design process to make your journey stress-free.",
       "This structured approach makes us one of the most dependable professional interior designers in Hyderabad."
      ],
      "list": [
@@ -2554,7 +2577,6 @@
      "heading": "Affordable False Ceiling Installation Services",
      "paragraphs": [],
      "list": [
-      "Transparent pricing",
       "Smart material recommendations",
       "Efficient execution",
       "No hidden costs"
@@ -2777,7 +2799,9 @@
    "sections": [
     {
      "heading": "",
-     "paragraphs": [],
+     "paragraphs": [
+      "The essence of interior renovation blends smart upgrades with elegant design, creating a modern, comfortable, and well-balanced living space."
+     ],
      "list": [
       "Home"
      ],
@@ -2810,7 +2834,6 @@
      "heading": "Budget-Friendly Interior Renovation Contractors",
      "paragraphs": [],
      "list": [
-      "Transparent pricing",
       "Practical material recommendations",
       "Smart design planning",
       "No hidden charges"
@@ -2979,7 +3002,9 @@
    "sections": [
     {
      "heading": "",
-     "paragraphs": [],
+     "paragraphs": [
+      "The essence of office space design lies in strategic layout and refined aesthetics, creating productive, elegant, and inspiring work environments."
+     ],
      "list": [
       "Home"
      ],
@@ -3024,7 +3049,6 @@
      "list": [
       "Experienced commercial interior designers",
       "Customized office interiors",
-      "High-quality materials and finishes",
       "Efficient timelines and cost control",
       "Strong focus on ergonomics and functionality"
      ],
@@ -3065,62 +3089,6 @@
      "list": [
       "Home"
      ],
-     "images": []
-    },
-    {
-     "heading": "Plumbing Works",
-     "paragraphs": [
-      "We deliver high-quality plumbing solutions with precise execution and long-lasting performance for residential and commercial projects."
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "Electrical Works",
-     "paragraphs": [
-      "From complete wiring to modern lighting installations, our electrical solutions ensure safety, efficiency, and durability."
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "Grills Making",
-     "paragraphs": [
-      "Strong and stylish grills designed with premium materials to enhance safety while adding aesthetic value."
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "UPVC Windows",
-     "paragraphs": [
-      "Durable and modern UPVC windows offering excellent insulation, long life, and clean aesthetics."
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "WPC Doors",
-     "paragraphs": [
-      "Waterproof and termite-resistant WPC doors designed for durability, style, and low maintenance."
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "Curtains & Window Blinds",
-     "paragraphs": [
-      "Elegant curtains and functional blinds that enhance interiors with premium fabrics and fittings."
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "Civil Work Material & Contractors",
-     "paragraphs": [
-      "Complete civil material supply and contracting services with quality-focused execution."
-     ],
-     "list": [],
      "images": []
     },
     {
@@ -3372,46 +3340,6 @@
      "images": []
     },
     {
-     "heading": "Gypsum vs POP vs PVC False Ceiling: Features and Uses",
-     "paragraphs": [
-      "A false ceiling can transform the appearance of a home by improving its visual appeal."
-     ],
-     "list": [],
-     "images": [
-      "m105"
-     ]
-    },
-    {
-     "heading": "How to Choose the Best Home Interior Designers in Kondapur for Your Dream Home",
-     "paragraphs": [
-      "Designing a dream home is about more than selecting beautiful furniture and colours."
-     ],
-     "list": [],
-     "images": [
-      "m106"
-     ]
-    },
-    {
-     "heading": "Smart Budget Planning for Stylish Home Interiors",
-     "paragraphs": [
-      "Designing a beautiful home does not always require a huge budget."
-     ],
-     "list": [],
-     "images": [
-      "m107"
-     ]
-    },
-    {
-     "heading": "Modern Modular Kitchen Ideas for Stylish Indian Homes",
-     "paragraphs": [
-      "The kitchen has become one of the most important spaces in modern Indian homes."
-     ],
-     "list": [],
-     "images": [
-      "m108"
-     ]
-    },
-    {
      "heading": "Modern False Ceiling Design Ideas for Homes in Kondapur & Hyderabad",
      "paragraphs": [
       "A well-designed ceiling can completely change the look and feel of a home."
@@ -3526,8 +3454,7 @@
       "Home"
      ],
      "images": [
-      "m119",
-      "m124"
+      "m119"
      ]
     }
    ],

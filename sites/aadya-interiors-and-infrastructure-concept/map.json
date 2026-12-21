@@ -74,16 +74,12 @@
   ],
   "paragraphs": [
    [
-    "/about-us",
-    6
+    "/",
+    8
    ],
    [
     "/about-us",
     10
-   ],
-   [
-    "/",
-    93
    ]
   ],
   "image": "m022",
@@ -120,6 +116,17 @@
    {
     "title": [
      "/",
+     36
+    ],
+    "text": [
+     "/",
+     37
+    ],
+    "image": "m041"
+   },
+   {
+    "title": [
+     "/",
      28
     ],
     "text": [
@@ -127,6 +134,17 @@
      29
     ],
     "image": "m049"
+   },
+   {
+    "title": [
+     "/home-renovation-services-hyderabad",
+     1
+    ],
+    "text": [
+     "/home-renovation-services-hyderabad",
+     6
+    ],
+    "image": "m057"
    },
    {
     "title": [
@@ -141,34 +159,12 @@
    },
    {
     "title": [
-     "/",
-     36
-    ],
-    "text": [
-     "/",
-     37
-    ],
-    "image": "m041"
-   },
-   {
-    "title": [
-     "/home-renovation-services-hyderabad",
-     1
-    ],
-    "text": [
-     "/home-renovation-services-hyderabad",
-     2
-    ],
-    "image": "m057"
-   },
-   {
-    "title": [
      "/office-interior-designers-in-hyderabad",
      1
     ],
     "text": [
-     "/office-interior-designers-in-hyderabad",
-     2
+     "/",
+     31
     ],
     "image": "m074"
    },
@@ -181,7 +177,7 @@
      "/infrastructure-services-in-hyderabad",
      2
     ],
-    "image": "m081"
+    "image": "m082"
    }
   ]
  },
@@ -193,12 +189,12 @@
    ],
    "paragraphs": [
     [
-     "/modular-kitchen-designers-in-hyderabad",
-     6
-    ],
-    [
      "/",
      45
+    ],
+    [
+     "/modular-kitchen-designers-in-hyderabad",
+     6
     ],
     [
      "/modular-kitchen-designers-in-hyderabad",
@@ -409,12 +405,12 @@
    ],
    "paragraphs": [
     [
-     "/office-interior-designers-in-hyderabad",
-     5
-    ],
-    [
      "/",
      57
+    ],
+    [
+     "/office-interior-designers-in-hyderabad",
+     5
     ],
     [
      "/office-interior-designers-in-hyderabad",
@@ -449,7 +445,39 @@
     [
      "/infrastructure-services-in-hyderabad",
      2
+    ],
+    [
+     "/infrastructure-services-in-hyderabad",
+     6
+    ],
+    [
+     "/infrastructure-services-in-hyderabad",
+     9
+    ],
+    [
+     "/infrastructure-services-in-hyderabad",
+     12
+    ],
+    [
+     "/infrastructure-services-in-hyderabad",
+     15
+    ],
+    [
+     "/infrastructure-services-in-hyderabad",
+     18
+    ],
+    [
+     "/infrastructure-services-in-hyderabad",
+     21
+    ],
+    [
+     "/infrastructure-services-in-hyderabad",
+     24
     ]
+   ],
+   "list": [
+    "/",
+    62
    ],
    "images": [
     "m081",
@@ -477,64 +505,64 @@
    {
     "title": [
      "/",
-     62,
+     42,
      0
     ],
     "text": [
      "/about-us",
-     10
+     49
     ]
    },
    {
     "title": [
      "/",
-     62,
+     42,
      1
     ],
     "text": [
      "/about-us",
-     26
+     18
     ]
    },
    {
     "title": [
      "/",
-     62,
+     42,
      2
     ],
     "text": [
-     "/",
-     63
+     "/about-us",
+     31
     ]
    },
    {
     "title": [
      "/",
-     62,
+     42,
      3
     ],
     "text": [
-     "/",
-     40
+     "/about-us",
+     34
     ]
    },
    {
     "title": [
      "/",
-     62,
+     42,
      4
     ],
     "text": [
      "/about-us",
-     16
+     10
     ]
    }
   ]
  },
  "featured": {
   "heading": [
-   "/awards",
-   1
+   "/",
+   18
   ],
   "images": [
    "m024",
@@ -551,10 +579,6 @@
   "heading": [
    "/",
    73
-  ],
-  "intro": [
-   "/about-us",
-   56
   ],
   "items": [
    [
@@ -695,45 +719,25 @@
    [
     "/about-us",
     7
+   ],
+   [
+    "/",
+    93
+   ],
+   [
+    "/about-us",
+    10
+   ],
+   [
+    "/about-us",
+    11
+   ],
+   [
+    "/about-us",
+    12
    ]
   ],
   "sections": [
-   {
-    "heading": [
-     "/about-us",
-     9
-    ],
-    "paragraphs": [
-     [
-      "/about-us",
-      10
-     ],
-     [
-      "/about-us",
-      11
-     ],
-     [
-      "/about-us",
-      12
-     ]
-    ]
-   },
-   {
-    "heading": [
-     "/about-us",
-     17
-    ],
-    "paragraphs": [
-     [
-      "/about-us",
-      18
-     ],
-     [
-      "/about-us",
-      20
-     ]
-    ]
-   },
    {
     "heading": [
      "/",
@@ -759,6 +763,22 @@
      [
       "/",
       43
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about-us",
+     17
+    ],
+    "paragraphs": [
+     [
+      "/about-us",
+      18
+     ],
+     [
+      "/about-us",
+      20
      ]
     ]
    },
@@ -849,18 +869,6 @@
    {
     "heading": [
      "/",
-     60
-    ],
-    "paragraphs": [
-     [
-      "/",
-      63
-     ]
-    ]
-   },
-   {
-    "heading": [
-     "/",
      100
     ],
     "paragraphs": [
@@ -880,6 +888,7 @@
    "m019",
    "m020",
    "m021",
+   "m022",
    "m023",
    "m024"
   ]
@@ -892,13 +901,10 @@
      1
     ],
     "images": [
-     "m120",
-     "m121",
-     "m122",
-     "m123",
-     "m125",
-     "m126",
-     "m127"
+     [
+      "/awards",
+      3
+     ]
     ]
    }
   ]
@@ -970,6 +976,50 @@
      "/blog",
      27
     ]
+   ],
+   [
+    "m105",
+    [
+     "/blog",
+     29
+    ],
+    [
+     "/blog",
+     30
+    ]
+   ],
+   [
+    "m106",
+    [
+     "/blog",
+     32
+    ],
+    [
+     "/blog",
+     33
+    ]
+   ],
+   [
+    "m107",
+    [
+     "/blog",
+     36
+    ],
+    [
+     "/blog",
+     37
+    ]
+   ],
+   [
+    "m108",
+    [
+     "/blog",
+     40
+    ],
+    [
+     "/blog",
+     41
+    ]
    ]
   ]
  },
@@ -984,12 +1034,12 @@
   ]
  },
  "labels": {
-  "about": "About Us",
+  "about": "About",
   "services": "Services",
   "process": "Our Process",
   "gallery": "Awards",
   "blog": "Blog",
-  "contact": "Contact Us"
+  "contact": "Contact us"
  },
  "footer": {
   "about": [
@@ -1007,19 +1057,19 @@
    ],
    [
     "/",
+    36
+   ],
+   [
+    "/",
     28
+   ],
+   [
+    "/home-renovation-services-hyderabad",
+    1
    ],
    [
     "/",
     33
-   ],
-   [
-    "/",
-    36
-   ],
-   [
-    "/infrastructure-services-in-hyderabad",
-    1
    ]
   ]
  }

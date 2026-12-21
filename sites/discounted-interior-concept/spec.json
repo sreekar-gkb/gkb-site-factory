@@ -15,8 +15,8 @@
  },
  "fonts": {
   "display": "Roboto",
-  "body": "Roboto",
-  "css": "https://fonts.googleapis.com/css2?family=Roboto:wght@400;600&display=swap",
+  "body": "Open Sans",
+  "css": "https://fonts.googleapis.com/css2?family=Roboto:wght@600&family=Open+Sans:wght@400;600&display=swap",
   "weight": 600
  },
  "motion": "crisp",
@@ -35,29 +35,29 @@
   "blog": "m022",
   "contact": "m023"
  },
- "fontPair": "own-roboto",
+ "fontPair": "own-roboto-open-sans",
  "ground": "espresso",
  "brandAccent": "#046bd2",
  "mode": "light",
  "rhythm": "ground-first",
  "shape": "rect",
- "cards": "lifted",
+ "cards": "outline",
  "buttons": "square",
  "heads": "caps",
- "eyebrow": "index",
+ "eyebrow": "none",
  "texture": "none",
  "recipe": {
   "hero": "panorama",
   "about": "panel",
-  "services": "stack",
+  "services": "accordion",
   "highlights": "statement",
-  "projects": "grid",
-  "stats": "ticker",
+  "projects": "feature",
+  "stats": "inline",
   "process": "zigzag",
   "reviews": "grid",
   "logos": "marquee",
-  "cta": "columns",
-  "pageHero": "minimal",
+  "cta": "band",
+  "pageHero": "type",
   "footer": "stacked"
  },
  "params": {
@@ -70,54 +70,53 @@
   "about": {
    "flip": "no",
    "ratio": "auto",
-   "orn": "line",
-   "plane": "layered"
+   "orn": "none",
+   "plane": "flat"
   },
   "services": {
    "flip": "no",
    "ratio": "auto",
    "orn": "none",
-   "plane": "flat"
+   "align": "start"
   },
   "highlights": {
    "orn": "none",
    "align": "start"
   },
   "projects": {
+   "flip": "no",
    "ratio": "auto",
    "orn": "none",
    "plane": "flat"
   },
   "stats": {
-   "flip": "no",
-   "orn": "none"
+   "orn": "ring",
+   "align": "start"
   },
   "process": {
    "flip": "no",
-   "orn": "line",
+   "orn": "none",
    "plane": "flat"
   },
   "reviews": {
    "orn": "none",
    "align": "start",
-   "plane": "flat"
+   "plane": "layered"
   },
   "logos": {
    "orn": "none"
   },
   "cta": {
    "orn": "none",
-   "align": "start",
-   "plane": "layered"
+   "align": "center"
   },
   "pageHero": {
-   "flip": "no",
    "orn": "none",
    "align": "start"
   },
   "footer": {
-   "orn": "none",
-   "align": "center"
+   "orn": "grid",
+   "align": "start"
   },
   "motion": {
    "reveal": "rise",
@@ -139,12 +138,22 @@
    "params": {
     "flip": "no",
     "ratio": "auto",
-    "orn": "line",
-    "plane": "layered"
+    "orn": "none",
+    "plane": "flat"
    }
   },
   "services": {
-   "variant": "stack",
+   "variant": "accordion",
+   "params": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start"
+   }
+  },
+  "highlights": null,
+  "projects": {
+   "variant": "feature",
    "params": {
     "flip": "no",
     "ratio": "auto",
@@ -152,13 +161,11 @@
     "plane": "flat"
    }
   },
-  "highlights": null,
-  "projects": null,
   "stats": {
-   "variant": "ticker",
+   "variant": "inline",
    "params": {
-    "flip": "no",
-    "orn": "none"
+    "orn": "ring",
+    "align": "start"
    }
   },
   "process": null,
@@ -167,22 +174,20 @@
    "params": {
     "orn": "none",
     "align": "start",
-    "plane": "flat"
+    "plane": "layered"
    }
   },
   "logos": null,
   "cta": {
-   "variant": "columns",
+   "variant": "band",
    "params": {
     "orn": "none",
-    "align": "start",
-    "plane": "layered"
+    "align": "center"
    }
   },
   "pageHero": {
-   "variant": "minimal",
+   "variant": "type",
    "params": {
-    "flip": "no",
     "orn": "none",
     "align": "start"
    }
@@ -190,8 +195,8 @@
   "footer": {
    "variant": "stacked",
    "params": {
-    "orn": "none",
-    "align": "center"
+    "orn": "grid",
+    "align": "start"
    }
   },
   "motion": {
@@ -202,5 +207,5 @@
    }
   }
  },
- "note": "A crisp, architectural light theme with sharp rectangles and a deep blue accent leverages the brand's existing blue to convey professional precision and reliability for turnkey interior solutions. (chosen by qwen/qwen3.8-27b; brand colours #90f030, #60d848, #48d848, #046bd2, #334155, #e71c24)"
+ "note": "The crisp, architectural rectilinear design with a deep blue accent and clean light mode reflects the precision and technical nature of modular and turnkey interior solutions. (chosen by qwen/qwen3.8-27b; brand colours #90f030, #60d848, #48d848, #046bd2, #334155, #e71c24)"
 }

@@ -1,0 +1,47 @@
+{
+ "passed": true,
+ "limit": {
+  "structure": 0.93,
+  "colour": 0.96
+ },
+ "compared": 17,
+ "closest": [
+  {
+   "site": "sri-aaradhya-interiors-concept",
+   "desktop": {
+    "structure": 0.949,
+    "colour": 0.918
+   },
+   "phone": {
+    "structure": 0.923,
+    "colour": 0.898
+   },
+   "tooAlike": false
+  },
+  {
+   "site": "roiretni-interior-concept",
+   "desktop": {
+    "structure": 0.924,
+    "colour": 0.936
+   },
+   "phone": {
+    "structure": 0.665,
+    "colour": 0.774
+   },
+   "tooAlike": false
+  },
+  {
+   "site": "green-oak-interio-concept",
+   "desktop": {
+    "structure": 0.909,
+    "colour": 0.95
+   },
+   "phone": {
+    "structure": 0.855,
+    "colour": 0.873
+   },
+   "tooAlike": false
+  }
+ ],
+ "alike": []
+}
