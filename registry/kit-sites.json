@@ -3066,5 +3066,192 @@
    }
   },
   "built": "2026-12-20"
+ },
+ {
+  "project": "decore-designz-interior-designer-studio-concept",
+  "slug": "244-decore-designz-interior-de",
+  "name": "Decore Designz Interior Designer Studio",
+  "url": "https://decore-designz-interior-designer-studio-concept.pages.dev",
+  "fontPair": "own-fraunces-manrope",
+  "ground": "neutral",
+  "accent": "#d09a40",
+  "mode": "dark",
+  "shape": "arch",
+  "cards": "glass",
+  "buttons": "soft",
+  "heads": "italic",
+  "eyebrow": "line",
+  "texture": "grain",
+  "rhythm": "ground-first",
+  "recipe": {
+   "hero": "arch",
+   "about": "panel",
+   "services": "cards",
+   "highlights": "photo",
+   "projects": "wall",
+   "stats": "ticker",
+   "process": "zigzag",
+   "reviews": "spotlight",
+   "logos": "wall",
+   "cta": "minimal",
+   "pageHero": "minimal",
+   "footer": "stacked"
+  },
+  "motion": "editorial",
+  "params": {
+   "hero": {
+    "flip": "no",
+    "orn": "grid",
+    "plane": "layered"
+   },
+   "about": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "line",
+    "plane": "layered"
+   },
+   "services": {
+    "orn": "grid",
+    "align": "start",
+    "plane": "flat"
+   },
+   "highlights": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "projects": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "stats": {
+    "flip": "no",
+    "orn": "line"
+   },
+   "process": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "flat"
+   },
+   "reviews": {
+    "orn": "none",
+    "align": "center"
+   },
+   "logos": {
+    "orn": "none"
+   },
+   "cta": {
+    "orn": "line",
+    "align": "center"
+   },
+   "pageHero": {
+    "flip": "no",
+    "orn": "none",
+    "align": "start"
+   },
+   "footer": {
+    "orn": "line",
+    "align": "center"
+   },
+   "motion": {
+    "reveal": "slide",
+    "pace": "even"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "arch",
+    "params": {
+     "flip": "no",
+     "orn": "grid",
+     "plane": "layered"
+    }
+   },
+   "about": {
+    "variant": "panel",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "line",
+     "plane": "layered"
+    }
+   },
+   "services": {
+    "variant": "cards",
+    "params": {
+     "orn": "grid",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "highlights": {
+    "variant": "photo",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "layered"
+    }
+   },
+   "projects": {
+    "variant": "wall",
+    "params": {
+     "ratio": "auto",
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    }
+   },
+   "stats": {
+    "variant": "ticker",
+    "params": {
+     "flip": "no",
+     "orn": "line"
+    }
+   },
+   "process": {
+    "variant": "zigzag",
+    "params": {
+     "flip": "no",
+     "orn": "line",
+     "plane": "flat"
+    }
+   },
+   "reviews": null,
+   "logos": null,
+   "cta": {
+    "variant": "minimal",
+    "params": {
+     "orn": "line",
+     "align": "center"
+    }
+   },
+   "pageHero": {
+    "variant": "minimal",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "align": "start"
+    }
+   },
+   "footer": {
+    "variant": "stacked",
+    "params": {
+     "orn": "line",
+     "align": "center"
+    }
+   },
+   "motion": {
+    "variant": "editorial",
+    "params": {
+     "reveal": "slide",
+     "pace": "even"
+    }
+   }
+  },
+  "built": "2026-12-21"
  }
 ]

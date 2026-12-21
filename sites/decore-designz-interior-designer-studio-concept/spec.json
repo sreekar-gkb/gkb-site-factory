@@ -5,13 +5,13 @@
   "raised": "#292624",
   "ink": "#f2ede9",
   "muted": "#afa8a1",
-  "accent": "#9d592a",
-  "accentInk": "#ffffff",
-  "accentText": "#cc7b42",
-  "paper": "#f8f3f0",
+  "accent": "#d09a40",
+  "accentInk": "#141312",
+  "accentText": "#d09a40",
+  "paper": "#f8f5f0",
   "paperInk": "#1c1917",
   "paperMuted": "#6a635e",
-  "paperAccent": "#955428"
+  "paperAccent": "#855f21"
  },
  "fonts": {
   "display": "Fraunces",
@@ -19,71 +19,69 @@
   "css": "https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Manrope:wght@400;600&display=swap",
   "weight": 600
  },
- "motion": "drift",
+ "motion": "editorial",
  "radius": "soft",
  "home": "practice",
  "pageImages": {
-  "about": "m073",
-  "products": "m088",
-  "services": "m109",
-  "process": "m193",
-  "careers": "m214",
-  "gallery": "m003",
-  "clients": "m222",
-  "team": "m196",
-  "news": "m142",
-  "blog": "m161",
+  "about": "m044",
+  "products": "m045",
+  "services": "m047",
+  "process": "m064",
+  "careers": "m065",
+  "gallery": "m066",
+  "clients": "m136",
+  "team": "m084",
+  "news": "m143",
+  "blog": "m194",
   "contact": "m199"
  },
  "fontPair": "own-fraunces-manrope",
  "ground": "neutral",
- "brandAccent": "#9d592a",
+ "brandAccent": "#d09a40",
  "mode": "dark",
  "rhythm": "ground-first",
  "shape": "arch",
- "cards": "solid",
+ "cards": "glass",
  "buttons": "soft",
  "heads": "italic",
- "eyebrow": "none",
+ "eyebrow": "line",
  "texture": "grain",
  "recipe": {
-  "hero": "frame",
-  "about": "quote",
-  "services": "stack",
+  "hero": "arch",
+  "about": "panel",
+  "services": "cards",
   "highlights": "photo",
   "projects": "wall",
-  "stats": "band",
-  "process": "accordion",
-  "reviews": "split",
+  "stats": "ticker",
+  "process": "zigzag",
+  "reviews": "spotlight",
   "logos": "wall",
-  "cta": "card",
-  "pageHero": "framed",
-  "footer": "panel"
+  "cta": "minimal",
+  "pageHero": "minimal",
+  "footer": "stacked"
  },
  "params": {
   "hero": {
    "flip": "no",
-   "orn": "none",
-   "align": "center",
-   "plane": "flat"
+   "orn": "grid",
+   "plane": "layered"
   },
   "about": {
-   "flip": "yes",
-   "ratio": "tall",
+   "flip": "no",
+   "ratio": "auto",
    "orn": "line",
-   "align": "start"
+   "plane": "layered"
   },
   "services": {
-   "flip": "no",
-   "ratio": "tall",
-   "orn": "none",
-   "plane": "layered"
+   "orn": "grid",
+   "align": "start",
+   "plane": "flat"
   },
   "highlights": {
    "flip": "no",
-   "ratio": "wide",
+   "ratio": "auto",
    "orn": "none",
-   "plane": "flat"
+   "plane": "layered"
   },
   "projects": {
    "ratio": "auto",
@@ -92,78 +90,72 @@
    "plane": "flat"
   },
   "stats": {
-   "align": "center"
+   "flip": "no",
+   "orn": "line"
   },
   "process": {
    "flip": "no",
    "orn": "line",
-   "align": "start"
+   "plane": "flat"
   },
   "reviews": {
-   "flip": "no",
-   "ratio": "tall",
    "orn": "none",
-   "plane": "flat"
+   "align": "center"
   },
   "logos": {
    "orn": "none"
   },
   "cta": {
-   "flip": "yes",
-   "orn": "none",
-   "align": "center",
-   "plane": "layered"
+   "orn": "line",
+   "align": "center"
   },
   "pageHero": {
    "flip": "no",
    "orn": "none",
-   "plane": "flat"
+   "align": "start"
   },
   "footer": {
-   "orn": "none",
-   "align": "center",
-   "plane": "layered"
+   "orn": "line",
+   "align": "center"
   },
   "motion": {
-   "reveal": "rise",
+   "reveal": "slide",
    "pace": "even"
   }
  },
  "layout": {
   "hero": {
-   "variant": "frame",
+   "variant": "arch",
    "params": {
     "flip": "no",
-    "orn": "none",
-    "align": "center",
-    "plane": "flat"
+    "orn": "grid",
+    "plane": "layered"
    }
   },
   "about": {
-   "variant": "quote",
+   "variant": "panel",
    "params": {
-    "flip": "yes",
-    "ratio": "tall",
+    "flip": "no",
+    "ratio": "auto",
     "orn": "line",
-    "align": "start"
+    "plane": "layered"
    }
   },
   "services": {
-   "variant": "stack",
+   "variant": "cards",
    "params": {
-    "flip": "no",
-    "ratio": "tall",
-    "orn": "none",
-    "plane": "layered"
+    "orn": "grid",
+    "align": "start",
+    "plane": "flat"
    }
   },
   "highlights": {
    "variant": "photo",
    "params": {
     "flip": "no",
-    "ratio": "wide",
+    "ratio": "auto",
     "orn": "none",
-    "plane": "flat"
+    "plane": "layered"
    }
   },
   "projects": {
@@ -176,61 +168,51 @@
    }
   },
   "stats": {
-   "variant": "band",
+   "variant": "ticker",
    "params": {
-    "align": "center"
+    "flip": "no",
+    "orn": "line"
    }
   },
   "process": {
-   "variant": "accordion",
+   "variant": "zigzag",
    "params": {
     "flip": "no",
     "orn": "line",
-    "align": "start"
-   }
-  },
-  "reviews": {
-   "variant": "split",
-   "params": {
-    "flip": "no",
-    "ratio": "tall",
-    "orn": "none",
     "plane": "flat"
    }
   },
+  "reviews": null,
   "logos": null,
   "cta": {
-   "variant": "card",
+   "variant": "minimal",
    "params": {
-    "flip": "yes",
-    "orn": "none",
-    "align": "center",
-    "plane": "layered"
+    "orn": "line",
+    "align": "center"
    }
   },
   "pageHero": {
-   "variant": "framed",
+   "variant": "minimal",
    "params": {
     "flip": "no",
     "orn": "none",
-    "plane": "flat"
+    "align": "start"
    }
   },
   "footer": {
-   "variant": "panel",
+   "variant": "stacked",
    "params": {
-    "orn": "none",
-    "align": "center",
-    "plane": "layered"
+    "orn": "line",
+    "align": "center"
    }
   },
   "motion": {
-   "variant": "drift",
+   "variant": "editorial",
    "params": {
-    "reveal": "rise",
+    "reveal": "slide",
     "pace": "even"
    }
   }
  },
- "note": "The design uses a deep espresso ground and warm terracotta accents to evoke the premium, practical, and lived-in quality of Decore Designz's residential interiors, with arched shapes and grain texture adding a crafted, residential elegance. (chosen by qwen/qwen3.8-27b; brand colours #c09060, #c09078, #c0a878, #9d592a, #d09a40, #dca54a)"
+ "note": "The design leverages the brand's warm copper tones and serif typography to create a premium, residential atmosphere that feels crafted and personal, aligning with their promise of staying connected to the project. (chosen by qwen/qwen3.8-27b; brand colours #c09060, #c09078, #c0a878, #9d592a, #d09a40, #dca54a)"
 }

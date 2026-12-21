@@ -224,9 +224,11 @@
  },
  "244-decore-designz-interior-de": {
   "failed": 2,
-  "passed": 0,
-  "last": "2026-12-13",
-  "lastOutcome": "verification failed"
+  "passed": 1,
+  "last": "2026-12-21",
+  "lastOutcome": "live",
+  "total": 2,
+  "code": "98d0a9e80e0b88a3"
  },
  "184-luxus-india-pvt--ltd": {
   "failed": 2,

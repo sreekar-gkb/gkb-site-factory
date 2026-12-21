@@ -1,0 +1,47 @@
+{
+ "passed": true,
+ "limit": {
+  "structure": 0.93,
+  "colour": 0.96
+ },
+ "compared": 17,
+ "closest": [
+  {
+   "site": "rainbow-home-renovation-concept",
+   "desktop": {
+    "structure": 0.916,
+    "colour": 0.942
+   },
+   "phone": {
+    "structure": 0.704,
+    "colour": 0.797
+   },
+   "tooAlike": false
+  },
+  {
+   "site": "immaculate-interiors-concept",
+   "desktop": {
+    "structure": 0.916,
+    "colour": 0.89
+   },
+   "phone": {
+    "structure": 0.908,
+    "colour": 0.927
+   },
+   "tooAlike": false
+  },
+  {
+   "site": "vamshi-interiors-concept",
+   "desktop": {
+    "structure": 0.883,
+    "colour": 0.832
+   },
+   "phone": {
+    "structure": 0.712,
+    "colour": 0.732
+   },
+   "tooAlike": false
+  }
+ ],
+ "alike": []
+}

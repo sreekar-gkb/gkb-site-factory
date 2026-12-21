@@ -1,33 +1,20 @@
 {
- "source": "gemini-3.7-flash",
- "hero": "m001",
- "intro": "m042",
+ "source": "size rules (no vision model)",
+ "hero": "m162",
+ "intro": "m046",
  "featured": [
-  "m073",
-  "m088",
-  "m109",
-  "m193",
-  "m214",
-  "m003",
-  "m222",
-  "m196"
+  "m044",
+  "m045",
+  "m047",
+  "m064",
+  "m065",
+  "m066",
+  "m136",
+  "m084"
  ],
  "logos": [],
- "people": [
-  "m016",
-  "m052",
-  "m240",
-  "m241"
- ],
+ "people": [],
  "decorative": [
-  "m013",
-  "m014",
-  "m076",
-  "m131",
-  "m190",
-  "m212",
-  "m215",
-  "m235"
- ],
- "notes": "The collection features high-quality interior renders and site photos alongside promotional graphics and watermarked variants."
+  "m014"
+ ]
 }

@@ -1,70 +1,79 @@
 {
  "photos": {
-  "source": "gemini-3.7-flash",
-  "hero": "m001",
-  "intro": "m042",
+  "source": "size rules (no vision model)",
+  "hero": "m162",
+  "intro": "m046",
   "featured": [
-   "m073",
-   "m088",
-   "m109",
-   "m193",
-   "m214",
-   "m003",
-   "m222",
-   "m196"
+   "m044",
+   "m045",
+   "m047",
+   "m064",
+   "m065",
+   "m066",
+   "m136",
+   "m084"
   ],
   "logos": [],
-  "people": [
-   "m016",
-   "m052",
-   "m240",
-   "m241"
-  ],
+  "people": [],
   "decorative": [
-   "m013",
-   "m014",
-   "m076",
-   "m131",
-   "m190",
-   "m212",
-   "m215",
-   "m235"
-  ],
-  "notes": "The collection features high-quality interior renders and site photos alongside promotional graphics and watermarked variants."
+   "m014"
+  ]
  },
  "rounds": [
   {
    "round": 1,
    "model": "gemini-3.8-flash",
-   "problems": [],
-   "unused": 65,
-   "bigUnused": 22,
-   "dropped": []
+   "problems": [
+    "section hero.sub shortened from 240 to 109 characters; the rest opens the intro: point to the right blocks, or leave the section out"
+   ],
+   "unused": 63,
+   "bigUnused": 23,
+   "dropped": [
+    "hero.sub shortened from 240 to 109 characters; the rest opens the intro"
+   ]
   },
   {
    "round": 2,
-   "model": "gemini-3.8-flash",
-   "error": "Expected ',' or '}' after property value in JSON at position 13562 (line 787 column 4)"
+   "model": "@cf/openai/gpt-oss-120b",
+   "problems": [
+    "highlights: [\"/\",79] is a list: add an item index",
+    "testimonials: no harvested page \"/best-interior-designers-in-secunderabad-hyderabad\" (pages: /, /about-decore-designz-interior-designers-hyderabad, /interior-design-services-in-hyderabad, /designing-service, /contemporary-interior-designers-in-hyderabad, /minimalist-interior-designers-in-hyderabad, /modern-interior-designers-in-hyderabad, /interior-designing-service-in-hyderabad, /bedroom-interior-designer-in-hyderebad, /modular-kitchen-interior-designer-in-hyderabad, /living-room-interior-designer-in-hyderabad, /space-saving-interior-designer-hyderabad, /dining-room-interior-designer-in-hyderabad, /interior-design-blog-hyderabad, /interior-design-projects-in-hyderabad, /contact-interior-designer-hyderabad, /interior-design-videos-hyderabad, /home-interior-design-ideas-decore-designz, /interior-design-company-in-hyderabad, /villa-interior-design-photos, /premium-apartment-interior-design, /luxury-home-decor-ideas, /best-for-kitchen-interior, /residential-interior-designer-in-hyderabad, /2024-bathroom-design-trends-elevate-your-space-with-the-latest-styles, /importance-of-customized-furniture, /best-interior-designers-in-secunderabad-hyderabad-decore-designz, /bedroom-design-ideas-10x10-10x12, /home-interior-designers-hyderabad-checklist, /interior-designer-hyderabad-brief-to-handover, /goodbye-traditional-layouts-exploring-innovative-living-room-design-ideas, /material-choices-for-2bhk-and-3bhk-apartments, /vitrified-porcelain-and-ceramic-tiles, /best-interior-designers-in-hyderabad, /top-interior-designer-in-hyderabad, /living-room-decoration-items-and-showpieces, /opulence-redefined-luxury-interior-designers-in-hyderabad, /top-living-room-interior-designing-trends-in-2027, /best-countertop-material-for-indian-kitchens, /bedroom-with-the-bed-facing-a-window)",
+    "aboutPage: no harvested page \"/best-interior-designers-in-secunderabad-hyderabad\" (pages: /, /about-decore-designz-interior-designers-hyderabad, /interior-design-services-in-hyderabad, /designing-service, /contemporary-interior-designers-in-hyderabad, /minimalist-interior-designers-in-hyderabad, /modern-interior-designers-in-hyderabad, /interior-designing-service-in-hyderabad, /bedroom-interior-designer-in-hyderebad, /modular-kitchen-interior-designer-in-hyderabad, /living-room-interior-designer-in-hyderabad, /space-saving-interior-designer-hyderabad, /dining-room-interior-designer-in-hyderabad, /interior-design-blog-hyderabad, /interior-design-projects-in-hyderabad, /contact-interior-designer-hyderabad, /interior-design-videos-hyderabad, /home-interior-design-ideas-decore-designz, /interior-design-company-in-hyderabad, /villa-interior-design-photos, /premium-apartment-interior-design, /luxury-home-decor-ideas, /best-for-kitchen-interior, /residential-interior-designer-in-hyderabad, /2024-bathroom-design-trends-elevate-your-space-with-the-latest-styles, /importance-of-customized-furniture, /best-interior-designers-in-secunderabad-hyderabad-decore-designz, /bedroom-design-ideas-10x10-10x12, /home-interior-designers-hyderabad-checklist, /interior-designer-hyderabad-brief-to-handover, /goodbye-traditional-layouts-exploring-innovative-living-room-design-ideas, /material-choices-for-2bhk-and-3bhk-apartments, /vitrified-porcelain-and-ceramic-tiles, /best-interior-designers-in-hyderabad, /top-interior-designer-in-hyderabad, /living-room-decoration-items-and-showpieces, /opulence-redefined-luxury-interior-designers-in-hyderabad, /top-living-room-interior-designing-trends-in-2027, /best-countertop-material-for-indian-kitchens, /bedroom-with-the-bed-facing-a-window)"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
   },
   {
    "round": 3,
-   "model": "gemini-3.8-flash",
-   "error": "Expected ',' or ']' after array element in JSON at position 6317 (line 182 column 8)"
+   "model": "@cf/openai/gpt-oss-120b",
+   "problems": [
+    "no harvested page \"/interior-designing-service\" (pages: /, /about-decore-designz-interior-designers-hyderabad, /interior-design-services-in-hyderabad, /designing-service, /contemporary-interior-designers-in-hyderabad, /minimalist-interior-designers-in-hyderabad, /modern-interior-designers-in-hyderabad, /interior-designing-service-in-hyderabad, /bedroom-interior-designer-in-hyderebad, /modular-kitchen-interior-designer-in-hyderabad, /living-room-interior-designer-in-hyderabad, /space-saving-interior-designer-hyderabad, /dining-room-interior-designer-in-hyderabad, /interior-design-blog-hyderabad, /interior-design-projects-in-hyderabad, /contact-interior-designer-hyderabad, /interior-design-videos-hyderabad, /home-interior-design-ideas-decore-designz, /interior-design-company-in-hyderabad, /villa-interior-design-photos, /premium-apartment-interior-design, /luxury-home-decor-ideas, /best-for-kitchen-interior, /residential-interior-designer-in-hyderabad, /2024-bathroom-design-trends-elevate-your-space-with-the-latest-styles, /importance-of-customized-furniture, /best-interior-designers-in-secunderabad-hyderabad-decore-designz, /bedroom-design-ideas-10x10-10x12, /home-interior-designers-hyderabad-checklist, /interior-designer-hyderabad-brief-to-handover, /goodbye-traditional-layouts-exploring-innovative-living-room-design-ideas, /material-choices-for-2bhk-and-3bhk-apartments, /vitrified-porcelain-and-ceramic-tiles, /best-interior-designers-in-hyderabad, /top-interior-designer-in-hyderabad, /living-room-decoration-items-and-showpieces, /opulence-redefined-luxury-interior-designers-in-hyderabad, /top-living-room-interior-designing-trends-in-2027, /best-countertop-material-for-indian-kitchens, /bedroom-with-the-bed-facing-a-window)"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
   },
   {
    "round": 4,
    "model": "gemini-3.8-flash",
    "problems": [
-    "aboutPage: [\"/\",79] is a list: add an item index"
+    "testimonials: no block /#null (that page has 136 blocks)"
    ],
    "unused": null,
    "bigUnused": 0,
    "dropped": []
   }
  ],
+ "salvaged": {
+  "left": [
+   "testimonials"
+  ],
+  "note": "no clean map after 4 rounds: the newest map was used without these optional sections"
+ },
  "result": {
   "dropped": [],
-  "photos": "290/303",
+  "photos": "291/302",
   "sections": [
    "hero",
    "intro",
@@ -72,40 +81,40 @@
    "highlights",
    "featured",
    "stats",
-   "testimonials",
    "aboutPage",
+   "servicePages",
    "process",
    "team",
    "gallery",
    "blog",
    "contact"
   ],
-  "unused": 65,
+  "unused": 63,
   "pages": [
    "/ (home)",
    "/about-decore-designz-interior-designers-hyderabad (about + more)",
-   "/interior-design-services-in-hyderabad (page)",
+   "/interior-design-services-in-hyderabad (services + more)",
    "/designing-service (page)",
-   "/contemporary-interior-designers-in-hyderabad (faq)",
-   "/minimalist-interior-designers-in-hyderabad (faq)",
-   "/modern-interior-designers-in-hyderabad (faq)",
-   "/interior-designing-service-in-hyderabad (services + more)",
-   "/bedroom-interior-designer-in-hyderebad (faq)",
-   "/modular-kitchen-interior-designer-in-hyderabad (faq)",
-   "/living-room-interior-designer-in-hyderabad (page)",
-   "/space-saving-interior-designer-hyderabad (faq)",
-   "/dining-room-interior-designer-in-hyderabad (page)",
-   "/interior-design-blog-hyderabad (blog + more)",
+   "/contemporary-interior-designers-in-hyderabad (service + more)",
+   "/minimalist-interior-designers-in-hyderabad (service + more)",
+   "/modern-interior-designers-in-hyderabad (service + more)",
+   "/interior-designing-service-in-hyderabad (faq)",
+   "/bedroom-interior-designer-in-hyderebad (service + more)",
+   "/modular-kitchen-interior-designer-in-hyderabad (service + more)",
+   "/living-room-interior-designer-in-hyderabad (service + more)",
+   "/space-saving-interior-designer-hyderabad (service + more)",
+   "/dining-room-interior-designer-in-hyderabad (service + more)",
+   "/interior-design-blog-hyderabad (page)",
    "/interior-design-projects-in-hyderabad (gallery + more)",
    "/contact-interior-designer-hyderabad (contact + more)",
    "/interior-design-videos-hyderabad (page)",
    "/home-interior-design-ideas-decore-designz (page)",
-   "/interior-design-company-in-hyderabad (process + more)",
+   "/interior-design-company-in-hyderabad (faq)",
+   "/villa-interior-design-photos (faq)",
    "/premium-apartment-interior-design (faq)",
    "/luxury-home-decor-ideas (page)",
    "/best-for-kitchen-interior (page)",
-   "/villa-interior-design-photos (faq)",
-   "/residential-interior-designer-in-hyderabad (faq)",
+   "/residential-interior-designer-in-hyderabad (blog + more)",
    "/2024-bathroom-design-trends-elevate-your-space-with-the-latest-styles (faq)",
    "/importance-of-customized-furniture (faq)",
    "/best-interior-designers-in-secunderabad-hyderabad-decore-designz (faq)",
@@ -123,6 +132,8 @@
    "/best-countertop-material-for-indian-kitchens (faq)",
    "/bedroom-with-the-bed-facing-a-window (faq)"
   ],
-  "pageNotes": []
+  "pageNotes": [
+   "process: their site has no page for it, so it is shown on the home page"
+  ]
  }
 }
