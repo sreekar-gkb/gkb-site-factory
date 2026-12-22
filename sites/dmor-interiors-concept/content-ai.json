@@ -10,8 +10,7 @@
    "m019",
    "m020",
    "m021",
-   "m023",
-   "m024"
+   "m023"
   ],
   "logos": [],
   "people": [
@@ -30,58 +29,51 @@
    "m029",
    "m030"
   ],
-  "notes": "Features several high-quality modern residential renders and photos alongside some dark corrupted banners and client testimonial portraits."
+  "notes": "Good selection of clean, contemporary interior visualizations and photographs alongside client testimonial portraits."
  },
  "rounds": [
   {
    "round": 1,
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "problems": [
+    "testimonials: [\"/\",85] is a photo group, not text"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 2,
    "model": "gemini-3.8-flash",
    "problems": [
     "section team: no members: point to the right blocks, or leave the section out"
    ],
-   "unused": 9,
-   "bigUnused": 3,
+   "unused": 5,
+   "bigUnused": 0,
    "dropped": [
     "team: no members"
    ]
   },
   {
-   "round": 2,
-   "model": "gemini-3.8-flash",
-   "problems": [],
-   "unused": 9,
-   "bigUnused": 3,
-   "dropped": []
-  },
-  {
    "round": 3,
-   "model": "@cf/openai/gpt-oss-120b",
-   "problems": [
-    "testimonials: [\"/\",20] is a photo group, not text"
-   ],
-   "unused": null,
+   "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "problems": [],
+   "unused": 5,
    "bigUnused": 0,
-   "dropped": []
-  },
-  {
-   "round": 4,
-   "model": "@cf/openai/gpt-oss-120b",
-   "problems": [
-    "servicePages: [\"/landscape-design\",12] is a list: add an item index"
-   ],
-   "unused": null,
-   "bigUnused": 0,
-   "dropped": []
+   "dropped": [
+    "team: no members"
+   ]
   }
  ],
  "result": {
-  "dropped": [],
+  "dropped": [
+   "team: no members"
+  ],
   "photos": "21/30",
   "sections": [
    "hero",
    "intro",
    "services",
-   "highlights",
    "featured",
    "stats",
    "testimonials",
@@ -91,11 +83,11 @@
    "gallery",
    "contact"
   ],
-  "unused": 9,
+  "unused": 5,
   "pages": [
    "/ (home)",
-   "/about (about + more)",
-   "/services (service)",
+   "/about (about)",
+   "/services (services + more)",
    "/projects (gallery + more)",
    "/team (page)",
    "/pricing (page)",
@@ -104,14 +96,17 @@
    "/estimator/index (page)",
    "/interior-design (service + more)",
    "/landscape-design (service + more)",
-   "/retail-commercial (service)",
+   "/retail-commercial (service + more)",
    "/decor-styling (service)",
    "/2d-3d-layout (service + more)"
   ],
   "pageNotes": [
+   "pages: / is not one of their pages (ignored)",
+   "pages: \"team\" does not fit /team (ignored)",
    "pages: /estimator/index has headings only on their site",
    "process: their site has no page for it, so it is shown on the home page",
-   "menu: / (\"Home\") repeats a menu entry: left out of the menu"
+   "menu: / (\"Home\") repeats a menu entry: left out of the menu",
+   "menu: their menu has more entries than one row holds: Faq under \"More\""
   ]
  }
 }

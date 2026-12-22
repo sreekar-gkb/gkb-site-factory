@@ -1,69 +1,38 @@
 {
- "started": "2026-12-13T06:30:51.807Z",
+ "started": "2026-12-22T02:30:52.914Z",
  "steps": [
   {
    "name": "Pick the next business",
    "ok": true,
    "seconds": 0,
-   "reused": true
+   "exit": 0
   },
   {
    "name": "Harvest their website (slow, polite)",
    "ok": true,
-   "seconds": 0,
-   "reused": true
+   "seconds": 427,
+   "exit": 0
   },
   {
    "name": "Screenshot their current site",
    "ok": true,
-   "seconds": 0,
-   "reused": true
-  },
-  {
-   "name": "Content from the earlier map",
-   "ok": true,
-   "seconds": 0,
+   "seconds": 824,
    "exit": 0
   },
   {
-   "name": "AI design spec",
-   "ok": true,
-   "seconds": 0,
-   "reused": true
-  },
-  {
-   "name": "Build the site",
-   "ok": true,
-   "seconds": 15,
-   "exit": 0
-  },
-  {
-   "name": "Verify (16 checks)",
+   "name": "AI content map",
    "ok": false,
-   "seconds": 769,
+   "seconds": 490,
    "exit": 1
-  },
-  {
-   "name": "Automatic fix 1 (16 checks)",
-   "ok": false,
-   "seconds": 0,
-   "exit": 3
-  },
-  {
-   "name": "Side-by-side comparison",
-   "ok": true,
-   "seconds": 48,
-   "exit": 0
   }
  ],
- "resumedFrom": "build",
  "attempts": [
   {
    "name": "Dev Interiors",
    "website": "https://www.devinteriors.in/",
    "outcome": "failed",
-   "why": "verification failed",
-   "minutes": 14
+   "why": "AI content map failed (exit 1)",
+   "minutes": 29
   }
  ],
  "target": {
@@ -81,6 +50,6 @@
   }
  },
  "outcome": "failed",
- "why": "verification failed",
- "finished": "2026-12-13T06:44:44.500Z"
+ "why": "AI content map failed (exit 1)",
+ "finished": "2026-12-22T02:59:54.575Z"
 }

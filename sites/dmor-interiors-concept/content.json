@@ -16,78 +16,56 @@
   "hours": "",
   "socials": {},
   "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d951.1756967054406!2d78.37441186952633!3d17.521695677843717!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb8d3a633fb22d%3A0xe89f2f5b01fd55e6!2sDmor%20Interiors!5e0!3m2!1sen!2sin!4v1744485772759!5m2!1sen!2sin",
-  "city": "Hyderabad"
+  "city": ""
  },
  "logo": "/media/logo.webp",
  "hero": {
-  "heading": "Design Your Dream Home With Us",
-  "sub": "Creative concepts, stunning designs, and flawless on-site execution guaranteed",
+  "heading": "Where Imagination Meets Precision",
+  "sub": "Crafting interiors that reflect who you are — flawlessly",
   "image": "m001",
   "ctas": [
-   "Get Free Consultation",
-   "Discover Now"
+   "Call Now",
+   "Get Free Consultation"
   ]
  },
  "intro": {
-  "eyebrow": "About Us",
+  "eyebrow": "About",
   "heading": "We Design Experiences That Last",
   "paragraphs": [
    "At D'mor, we’ve been transforming spaces and enriching lives for over 10 years. Specializing in residential, commercial, hospital interiors, and landscaping projects, our expert team has successfully completed 200+ projects, creating beautiful and functional environments for a wide range of happy clients.",
    "Our signature design process blends creativity, functionality, and personalized attention. Whether you're looking to refresh a space, remodel your home, or develop a new commercial layout, D’mor ensures a smooth and enjoyable journey from concept to completion.",
-   "Every project begins with a deep understanding of your needs, followed by thoughtful planning and flawless execution. Our designs reflect your lifestyle, elevate comfort, and add timeless value to your spaces."
+   "Every project begins with a deep understanding of your needs, followed by thoughtful planning and flawless execution. Our designs reflect your lifestyle, elevate comfort, and add timeless value to your spaces.",
+   "At D’mor, we don’t just design spaces — we design experiences."
   ],
-  "image": "m002",
-  "link": "Learn More"
+  "image": "m018",
+  "link": "Read more"
  },
  "services": {
-  "heading": "Our Services",
+  "heading": "What We’re Providing",
   "items": [
    {
     "title": "Interior Design",
-    "text": "Customized interior solutions tailored to reflect your taste, comfort, and lifestyle.",
-    "image": "m021"
+    "text": "Customized interior solutions tailored to reflect your taste, comfort, and lifestyle."
    },
    {
     "title": "House Re-Design",
-    "text": "We transform existing spaces into stylish, functional, and modern dream homes",
-    "image": "m018"
+    "text": "We transform existing spaces into stylish, functional, and modern dream homes"
    },
    {
     "title": "Landscape Designs",
-    "text": "Beautiful outdoor spaces with thoughtful plant, stone, and layout combinations.",
-    "image": "m022"
+    "text": "Beautiful outdoor spaces with thoughtful plant, stone, and layout combinations."
    },
    {
     "title": "Retail & Commercial Spaces",
-    "text": "Creative, engaging store and office designs that attract and retain customers.",
-    "image": "m023"
+    "text": "Creative, engaging store and office designs that attract and retain customers."
    },
    {
     "title": "Decor & Styling",
-    "text": "Artistic decor with perfect color balance, textures, and spatial harmony.",
-    "image": "m025"
+    "text": "Artistic decor with perfect color balance, textures, and spatial harmony."
    },
    {
     "title": "2D/3D Layouts",
-    "text": "Visualize your space better with detailed 2D drafts and 3D models.",
-    "image": "m020"
-   }
-  ]
- },
- "highlights": {
-  "heading": "Why Choose Dmor Interiors?",
-  "items": [
-   {
-    "title": "We Design For",
-    "text": "Homes (apartments, villas, duplexes)"
-   },
-   {
-    "title": "Why Choose Dmor Interiors?",
-    "text": "10+ years of experience in interior transformation"
-   },
-   {
-    "title": "Creating Impactful Experiences for Brands and Businesses",
-    "text": "Brand-centric solutions that go beyond aesthetics and drive customer engagement, loyalty, and business growth."
+    "text": "Visualize your space better with detailed 2D drafts and 3D models."
    }
   ]
  },
@@ -95,24 +73,23 @@
   "heading": "Explore Our Ongoing and Completed Projects",
   "images": [
    "m012",
-   "m005",
-   "m006",
    "m007",
-   "m008",
-   "m004",
+   "m005",
    "m019",
-   "m024"
+   "m020",
+   "m021",
+   "m023"
   ]
  },
  "stats": {
   "items": [
    {
     "value": "10+",
-    "label": "10+ years of experience in interior transformation"
+    "label": "Years of Experience"
    },
    {
     "value": "200+",
-    "label": "Plus Projects Completed"
+    "label": "Projects Completed"
    }
   ]
  },
@@ -147,22 +124,64 @@
   ],
   "sections": [
    {
-    "heading": "Why Choose Dmor Interiors?",
+    "heading": "We Design Experiences That Last",
     "paragraphs": [
-     "10+ years of experience in interior transformation",
-     "Personalized approach for every project",
-     "Skilled team of Creative & interior designers",
-     "On-time project delivery",
-     "Transparent pricing"
+     "At D'mor, we’ve been transforming spaces and enriching lives for over 10 years. Specializing in residential, commercial, hospital interiors, and landscaping projects, our expert team has successfully completed 200+ projects, creating beautiful and functional environments for a wide range of happy clients.",
+     "Our signature design process blends creativity, functionality, and personalized attention. Whether you're looking to refresh a space, remodel your home, or develop a new commercial layout, D’mor ensures a smooth and enjoyable journey from concept to completion.",
+     "Every project begins with a deep understanding of your needs, followed by thoughtful planning and flawless execution. Our designs reflect your lifestyle, elevate comfort, and add timeless value to your spaces.",
+     "At D’mor, we don’t just design spaces — we design experiences."
+    ]
+   },
+   {
+    "heading": "Take A Tour Of Luxuri",
+    "paragraphs": [
+     "Plus Projects Completed",
+     "% Our Happy Clients",
+     "Cup Of Coffee",
+     "Builders Associations"
+    ]
+   },
+   {
+    "heading": "Our Testimonial",
+    "paragraphs": [
+     "I recently had the pleasure of working with D'Mor Interior Studio to design and decorate my home. Their team was so professional, creative, and attentive to my needs. They listened to my ideas and brought my vision to life. The final result is a beautiful, functional, and comfortable home that I love. I highly recommend them for their expertise, passion, and commitment to customer satisfaction. Thank you, D'Mor Interior Studio, for helping me to create my dream home!",
+     "No words to elaborate the happiness that we had of giving the interiors work to DMOR interiors owners swapna and nagamani madam. They are simply exceptional and down to earth. Very important to note is timely completion of work and the workers are very hard working and cooperative. This Dmor has excellent team to go with them without any second thought The quality of work they did is exceptional and we are very happy to share our experience. Perfection of work with no compromise is the key of their success.",
+     "I had the pleasure of getting my Interiors done with the same team 7 years ago, under the name of Sai Akhil Interiors and was more than satisfied with their professionalism and artistry. Very glad to know that they have reinvented themselves as D'Mor Interiors and are launching themselves in a big way. I wish them a great success and would wish to work with them again for my requirements in the near future. All the best Team D'Mor."
+    ]
+   },
+   {
+    "heading": "Our Process",
+    "paragraphs": [
+     "1. Idea Understand client needs, brainstorm concepts, explore creative space planning ideas.",
+     "2. Design Develop detailed drawings, select materials, create realistic 3D visualizations",
+     "3. Excecution Coordinate with site teams, monitor progress, ensure perfect design implementation."
     ]
    }
   ],
   "images": [
-   "m002",
-   "m012"
+   "m002"
   ]
  },
  "servicePages": [
+  {
+   "slug": "house-re-design",
+   "title": "House Re-Design",
+   "paragraphs": [
+    "Transforming Homes with Style, Function & Soul",
+    "We focus on understanding your lifestyle and personal tastes to create a home that reflects you. From cozy apartments to luxurious villas, we redefine spaces to breathe new life into your home."
+   ],
+   "list": [
+    "Complete home transformation & spatial planning",
+    "Color schemes, furniture revamp, and lighting overhaul",
+    "Structural modifications to optimize space",
+    "Styling with modern, minimalistic, or traditional themes",
+    "Budget-friendly redesigns with premium results"
+   ],
+   "images": [
+    "m018",
+    "m019"
+   ]
+  },
   {
    "slug": "interior-design",
    "title": "Interior Design",
@@ -181,25 +200,6 @@
    ],
    "images": [
     "m021",
-    "m019"
-   ]
-  },
-  {
-   "slug": "house-re-design",
-   "title": "House Re-Design",
-   "paragraphs": [
-    "At Dmor Interiors, we specialize in House Re-Design services across Hyderabad, including areas like Gachibowli, Kondapur, Bachupally, Kukatpally, and Banjara Hills. Whether you're looking to refresh your existing home or reimagine it completely, our expert design team brings a perfect blend of aesthetics, functionality, and comfort.",
-    "We focus on understanding your lifestyle and personal tastes to create a home that reflects you. From cozy apartments to luxurious villas, we redefine spaces to breathe new life into your home.",
-    "Let us turn your space into something extraordinary with thoughtful redesign and styling."
-   ],
-   "list": [
-    "Complete home transformation & spatial planning",
-    "Color schemes, furniture revamp, and lighting overhaul",
-    "Structural modifications to optimize space",
-    "Styling with modern, minimalistic, or traditional themes",
-    "Budget-friendly redesigns with premium results"
-   ],
-   "images": [
     "m018",
     "m019"
    ]
@@ -211,6 +211,8 @@
     "Landscape design is more than just beautifying outdoor spaces—it's about creating functional, balanced, and immersive environments that enhance lifestyle, comfort, and value. At D’Mor, we bring together creativity, technical precision, and sustainability to design landscapes that reflect your vision while respecting nature.",
     "Whether it's a villa garden, farmhouse, resort, apartment community, or commercial property, our landscape design services are tailored to fit the space, style, and purpose of your outdoor area.",
     "What sets D’Mor apart is our holistic and hands-on approach to landscape planning. Our expert team of landscape architects, civil planners, horticulturists, and designers work in harmony to bring your dream space to life.",
+    "Before we sketch your garden or outdoor area, we deeply analyze your space, lifestyle needs, and budget. Our process includes:",
+    "This requirement-based zoning ensures functionality, aesthetics, and optimized use of space.",
     "At D’Mor, we don’t just design landscapes—we create outdoor experiences. Whether you're envisioning a luxury poolside garden or a cozy backyard retreat, we transform your ideas into lush, vibrant, and sustainable realities."
    ],
    "list": [
@@ -226,7 +228,8 @@
    ],
    "images": [
     "m022",
-    "m018"
+    "m018",
+    "m019"
    ]
   },
   {
@@ -279,9 +282,7 @@
     "🎨 3D Views and Perspectives – Realistic walkthroughs, renders, and bird’s-eye views for better visualization.",
     "🔧 Technical Drawings for Execution – Detailed construction documents for seamless site work."
    ],
-   "images": [
-    "m020"
-   ]
+   "images": []
   }
  ],
  "process": {
@@ -290,15 +291,15 @@
   "steps": [
    {
     "title": "1. Idea Understand client needs, brainstorm concepts, explore creative space planning ideas.",
-    "text": "1. Consultation & Concept – We understand your requirements and inspiration."
+    "text": "1. Idea Understand client needs, brainstorm concepts, explore creative space planning ideas."
    },
    {
     "title": "2. Design Develop detailed drawings, select materials, create realistic 3D visualizations",
-    "text": "3. Material & Mood Board – Helping you visualize your dream space."
+    "text": "2. Design Develop detailed drawings, select materials, create realistic 3D visualizations"
    },
    {
     "title": "3. Excecution Coordinate with site teams, monitor progress, ensure perfect design implementation.",
-    "text": "4. Execution – From carpentry to false ceiling, we handle it all."
+    "text": "3. Excecution Coordinate with site teams, monitor progress, ensure perfect design implementation."
    }
   ]
  },
@@ -308,6 +309,7 @@
     "title": "Completed Projects",
     "images": [
      "m004",
+     "m005",
      "m005"
     ]
    },
@@ -327,12 +329,14 @@
  },
  "labels": {
   "about": "About Us",
-  "services": "Our Services",
+  "services": "Services",
+  "process": "Our Process",
   "gallery": "Projects",
+  "team": "Team",
   "contact": "Contact Us"
  },
  "footer": {
-  "about": "At D'mor, we’ve been transforming spaces and enriching lives for over 10 years. Specializing in residential, commercial, hospital interiors, and landscaping projects, our expert team has successfully completed 200+ projects, creating beautiful and functional environments for a wide range of happy clients.",
+  "about": "At D’mor, we don’t just design spaces — we design experiences.",
   "services": [
    "Interior Design",
    "House Re-Design",
@@ -432,14 +436,14 @@
    "src": "/media/m019.webp",
    "w": 590,
    "h": 476,
-   "alt": "Interior Design by Dmor Interiors, photo 2"
+   "alt": "House Re-Design by Dmor Interiors, photo 2"
   },
   {
    "id": "m020",
    "src": "/media/m020.webp",
    "w": 518,
    "h": 501,
-   "alt": "2D & 3D Layouts by Dmor Interiors, photo 1"
+   "alt": "Faq by Dmor Interiors, photo 1"
   },
   {
    "id": "m021",
@@ -502,15 +506,14 @@
    "path": "/about",
    "from": "/about",
    "label": "About Us",
-   "kind": "about",
-   "more": "about-more"
+   "kind": "about"
   },
   {
    "path": "/services",
    "from": "/services",
    "label": "Services",
-   "kind": "service",
-   "ref": "house-re-design"
+   "kind": "services",
+   "more": "services-more"
   },
   {
    "path": "/projects",
@@ -574,7 +577,8 @@
    "from": "/retail-commercial",
    "label": "Retail & Commercial Spaces",
    "kind": "service",
-   "ref": "retail-and-commercial-spaces"
+   "ref": "retail-and-commercial-spaces",
+   "more": "retail-commercial-more"
   },
   {
    "path": "/decor-styling",
@@ -624,11 +628,6 @@
    "children": []
   },
   {
-   "label": "Faq",
-   "path": "/faq",
-   "children": []
-  },
-  {
    "label": "Contact",
    "path": "/contact",
    "children": []
@@ -638,6 +637,10 @@
    "path": null,
    "children": [
     {
+     "label": "Faq",
+     "path": "/faq"
+    },
+    {
      "label": "Quick Estimation",
      "path": "/estimator/index"
     }
@@ -646,19 +649,31 @@
  ],
  "extraPages": [
   {
-   "id": "about-more",
-   "title": "About Us",
+   "id": "services-more",
+   "title": "Services",
    "intro": [],
    "sections": [
     {
-     "heading": "Meet Our Leadership Team",
-     "paragraphs": [],
+     "heading": "House Re-Design – Dmor Interiors, Hyderabad",
+     "paragraphs": [
+      "At Dmor Interiors, we specialize in House Re-Design services across Hyderabad, including areas like Gachibowli, Kondapur, Bachupally, Kukatpally, and Banjara Hills. Whether you're looking to refresh your existing home or reimagine it completely, our expert design team brings a perfect blend of aesthetics, functionality, and comfort."
+     ],
      "list": [],
-     "images": [
-      "m009",
-      "m010",
-      "m011"
-     ]
+     "images": []
+    },
+    {
+     "heading": "Why Choose Dmor Interiors?",
+     "paragraphs": [
+      "Let us turn your space into something extraordinary with thoughtful redesign and styling."
+     ],
+     "list": [
+      "10+ years of experience in interior transformation",
+      "Personalized approach for every project",
+      "Skilled team of Creative & interior designers",
+      "On-time project delivery",
+      "Transparent pricing"
+     ],
+     "images": []
     }
    ],
    "faq": []
@@ -857,11 +872,29 @@
    "intro": [],
    "sections": [
     {
+     "heading": "We Design For",
+     "paragraphs": [],
+     "list": [
+      "Homes (apartments, villas, duplexes)",
+      "Offices & Coworking Spaces",
+      "Clinics & Healthcare Interiors",
+      "Retail Stores & Commercial Spaces",
+      "club house and banquet halls"
+     ],
+     "images": []
+    },
+    {
      "heading": "Our Interior Design Process",
      "paragraphs": [
       "Let Dmor Interiors bring your dream interior to life in Hyderabad!"
      ],
-     "list": [],
+     "list": [
+      "1. Consultation & Concept – We understand your requirements and inspiration.",
+      "2. Space Planning – Optimizing layout with functionality in mind.",
+      "3. Material & Mood Board – Helping you visualize your dream space.",
+      "4. Execution – From carpentry to false ceiling, we handle it all.",
+      "5. Finishing Touches – Décor styling, lighting, curtains & accessories."
+     ],
      "images": []
     }
    ],
@@ -885,9 +918,7 @@
     },
     {
      "heading": "How We Analyze Your Space and Requirements",
-     "paragraphs": [
-      "Before we sketch your garden or outdoor area, we deeply analyze your space, lifestyle needs, and budget. Our process includes:"
-     ],
+     "paragraphs": [],
      "list": [
       "Site Survey – Measurement, slope analysis, sun direction, and soil type evaluation.",
       "Client Consultation – Understanding your preferences, functional needs, and creative vision.",
@@ -896,19 +927,30 @@
      "images": []
     },
     {
-     "heading": "Bring Your Outdoors to Life with D’Mor",
-     "paragraphs": [
-      "This requirement-based zoning ensures functionality, aesthetics, and optimized use of space."
-     ],
-     "list": [],
-     "images": []
-    },
-    {
      "heading": "Ready to transform your space?",
      "paragraphs": [
       "Contact us today for a personalized landscape consultation!"
      ],
      "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "retail-commercial-more",
+   "title": "Retail & Commercial Spaces",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Creating Impactful Experiences for Brands and Businesses",
+     "paragraphs": [],
+     "list": [
+      "Decade-long experience in designing diverse commercial environments including retail stores, cafes, salons, and office spaces.",
+      "Brand-centric solutions that go beyond aesthetics and drive customer engagement, loyalty, and business growth.",
+      "Turnkey Execution – We manage every stage including approvals, 3D renders, sourcing, civil work, furniture, branding, and handover.",
+      "Timely delivery and strict cost management through effective project planning and professional site supervision."
+     ],
      "images": []
     }
    ],
