@@ -1,20 +1,7 @@
 {
  "decorative": [
-  "m011",
-  "m012",
-  "m013",
-  "m014",
-  "m031",
-  "m032",
-  "m033",
-  "m034",
-  "m035",
-  "m036",
-  "m037",
-  "m038",
-  "m039",
-  "m044",
-  "m081"
+  "m043",
+  "m044"
  ],
  "business": {
   "phones": [
@@ -26,7 +13,7 @@
   ],
   "address": [
    "/",
-   61
+   87
   ]
  },
  "description": [
@@ -36,16 +23,24 @@
  "hero": {
   "heading": [
    "/",
-   3
+   2
   ],
   "sub": [
    "/",
-   2
+   25
   ],
   "image": "m001",
   "ctas": [
-   "Call Now",
+   "Talk to Designer",
    "Get Free Quote"
+  ]
+ },
+ "stats": {
+  "items": [
+   [
+    "10-Year",
+    "Warranty on Woodwork"
+   ]
   ]
  },
  "intro": {
@@ -56,90 +51,131 @@
   ],
   "paragraphs": [
    [
-    "/about",
-    4
+    "/",
+    25
+   ],
+   [
+    "/",
+    26
    ]
   ],
-  "image": "m077",
+  "image": "m048",
   "link": "Read more"
  },
  "services": {
   "heading": [
    "/",
-   47
+   68
   ],
   "items": [
    {
     "title": [
      "/",
-     49
-    ]
-   },
-   {
-    "title": [
-     "/",
-     50
-    ]
-   },
-   {
-    "title": [
-     "/",
-     51
-    ]
-   },
-   {
-    "title": [
-     "/",
-     52
-    ]
-   },
-   {
-    "title": [
-     "/",
-     53
-    ]
-   },
-   {
-    "title": [
-     "/",
-     54
-    ]
-   }
-  ]
- },
- "aboutPage": {
-  "heading": [
-   "/about",
-   0
-  ],
-  "intro": [
-   [
-    "/about",
-    4
-   ],
-   [
-    "/about",
-    18
-   ]
-  ],
-  "sections": [
-   {
-    "heading": [
-     "/about",
-     17
+     70
     ],
-    "paragraphs": [
-     [
-      "/about",
-      18
-     ]
-    ]
+    "image": "m037"
+   },
+   {
+    "title": [
+     "/",
+     71
+    ],
+    "image": "m038"
+   },
+   {
+    "title": [
+     "/",
+     72
+    ],
+    "image": "m039"
+   },
+   {
+    "title": [
+     "/",
+     73
+    ],
+    "image": "m040"
+   },
+   {
+    "title": [
+     "/",
+     74
+    ],
+    "image": "m041"
+   },
+   {
+    "title": [
+     "/",
+     75
+    ],
+    "image": "m042"
    }
-  ],
-  "images": [
-   "m043"
   ]
  },
+ "servicePages": [
+  {
+   "title": [
+    "/kitchens",
+    0
+   ],
+   "paragraphs": [
+    [
+     "/kitchens",
+     1
+    ],
+    [
+     "/",
+     84
+    ],
+    [
+     "/",
+     85
+    ]
+   ],
+   "images": [
+    [
+     "/kitchens",
+     2
+    ]
+   ]
+  },
+  {
+   "title": [
+    "/bathrooms",
+    0
+   ],
+   "images": [
+    [
+     "/bathrooms",
+     1
+    ]
+   ]
+  },
+  {
+   "title": [
+    "/interiors",
+    0
+   ],
+   "images": [
+    [
+     "/interiors",
+     1
+    ]
+   ]
+  },
+  {
+   "title": [
+    "/exteriors",
+    0
+   ],
+   "images": [
+    [
+     "/exteriors",
+     1
+    ]
+   ]
+  }
+ ],
  "process": {
   "heading": [
    "/about",
@@ -185,31 +221,80 @@
      "/about",
      15
     ]
-   ],
-   [
-    [
-     "/about",
-     17
-    ],
-    [
-     "/about",
-     18
-    ]
    ]
   ]
  },
  "featured": {
   "heading": [
    "/",
-   27
+   4
   ],
   "images": [
+   "m002",
    "m003",
+   "m004",
    "m005",
-   "m009",
-   "m018",
-   "m025",
-   "m026"
+   "m006",
+   "m007",
+   "m008",
+   "m009"
+  ]
+ },
+ "aboutPage": {
+  "heading": [
+   "/about",
+   0
+  ],
+  "intro": [
+   [
+    "/about",
+    1
+   ],
+   [
+    "/about",
+    4
+   ]
+  ],
+  "sections": [
+   {
+    "heading": [
+     "/about",
+     17
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      18
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/",
+     79
+    ],
+    "paragraphs": [
+     [
+      "/",
+      81
+     ],
+     [
+      "/",
+      82
+     ],
+     [
+      "/",
+      83
+     ]
+    ]
+   }
+  ],
+  "images": [
+   "m048",
+   "m049",
+   "m050",
+   "m051",
+   "m052"
   ]
  },
  "gallery": {
@@ -240,18 +325,6 @@
    },
    {
     "title": [
-     "/interiors",
-     0
-    ],
-    "images": [
-     [
-      "/interiors",
-      1
-     ]
-    ]
-   },
-   {
-    "title": [
      "/exteriors",
      0
     ],
@@ -267,16 +340,16 @@
  "contact": {
   "heading": [
    "/",
-   60
+   86
   ],
   "intro": [
    "/",
-   61
+   87
   ]
  },
  "labels": {
   "about": "About",
-  "services": "Our Services",
+  "services": "Services",
   "process": "Our Process",
   "gallery": "Portfolio",
   "contact": "Contact Us"
@@ -289,27 +362,27 @@
   "services": [
    [
     "/",
-    49
+    70
    ],
    [
     "/",
-    50
+    71
    ],
    [
     "/",
-    51
+    72
    ],
    [
     "/",
-    52
+    73
    ],
    [
     "/",
-    53
+    74
    ],
    [
     "/",
-    54
+    75
    ]
   ]
  }

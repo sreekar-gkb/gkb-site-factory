@@ -1,87 +1,104 @@
 {
- "started": "2026-12-13T10:31:22.169Z",
+ "started": "2026-12-22T04:30:56.274Z",
  "steps": [
   {
    "name": "Pick the next business",
    "ok": true,
    "seconds": 0,
-   "reused": true
+   "exit": 0
   },
   {
    "name": "Harvest their website (slow, polite)",
    "ok": true,
-   "seconds": 0,
-   "reused": true
+   "seconds": 244,
+   "exit": 0
   },
   {
    "name": "Screenshot their current site",
    "ok": true,
-   "seconds": 0,
-   "reused": true
+   "seconds": 406,
+   "exit": 0
   },
   {
-   "name": "Content from the earlier map",
+   "name": "AI content map",
    "ok": true,
-   "seconds": 0,
+   "seconds": 424,
    "exit": 0
   },
   {
    "name": "AI design spec",
    "ok": true,
-   "seconds": 0,
-   "reused": true
+   "seconds": 8,
+   "exit": 0
   },
   {
    "name": "Build the site",
    "ok": true,
-   "seconds": 22,
+   "seconds": 29,
    "exit": 0
   },
   {
    "name": "Verify (16 checks)",
    "ok": false,
-   "seconds": 270,
+   "seconds": 315,
    "exit": 1
   },
   {
    "name": "Automatic fix 1 (16 checks)",
    "ok": true,
-   "seconds": 216,
+   "seconds": 0,
    "exit": 0
   },
   {
    "name": "Build the site (fix 1 (16 checks))",
    "ok": true,
-   "seconds": 19,
+   "seconds": 20,
    "exit": 0
   },
   {
    "name": "Verify after fix 1 (16 checks)",
-   "ok": false,
-   "seconds": 252,
-   "exit": 1
+   "ok": true,
+   "seconds": 350,
+   "exit": 0
   },
   {
-   "name": "Automatic fix 2 (16 checks)",
-   "ok": false,
+   "name": "Looks different from earlier sites",
+   "ok": true,
    "seconds": 0,
-   "exit": 3
+   "exit": 0
   },
   {
    "name": "Side-by-side comparison",
    "ok": true,
-   "seconds": 40,
+   "seconds": 59,
+   "exit": 0
+  },
+  {
+   "name": "AI design review",
+   "ok": true,
+   "seconds": 225,
+   "exit": 0
+  },
+  {
+   "name": "Deploy to Cloudflare Pages (checked there, repaired if needed)",
+   "ok": true,
+   "seconds": 175,
+   "exit": 0
+  },
+  {
+   "name": "Save its look for future comparisons",
+   "ok": true,
+   "seconds": 0,
    "exit": 0
   }
  ],
- "resumedFrom": "build",
  "attempts": [
   {
    "name": "HomeStyles Interiors",
    "website": "https://www.homestyles.in/",
-   "outcome": "failed",
-   "why": "verification failed",
-   "minutes": 14
+   "outcome": "live",
+   "why": "",
+   "minutes": 38
   }
  ],
  "target": {
@@ -98,7 +115,14 @@
    "photos": 11
   }
  },
- "outcome": "failed",
- "why": "verification failed",
- "finished": "2026-12-13T10:45:01.831Z"
+ "degraded": [
+  {
+   "name": "Verify (16 checks)",
+   "exit": 1
+  }
+ ],
+ "live": "https://homestyles-interiors-concept.pages.dev",
+ "outcome": "live",
+ "why": "",
+ "finished": "2026-12-22T05:08:32.895Z"
 }

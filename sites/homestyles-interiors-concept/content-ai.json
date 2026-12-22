@@ -1,68 +1,55 @@
 {
  "photos": {
-  "source": "gemini-3.8-flash",
-  "hero": "m001",
-  "intro": "m077",
+  "source": "size rules (no vision model)",
+  "hero": "m048",
+  "intro": "m001",
   "featured": [
-   "m003",
-   "m005",
-   "m009",
-   "m018",
-   "m025",
-   "m026",
-   "m043",
-   "m058"
-  ],
-  "logos": [
-   "m038",
-   "m061"
-  ],
-  "people": [
-   "m045",
-   "m046"
-  ],
-  "decorative": [
+   "m075",
+   "m062",
+   "m010",
    "m011",
    "m012",
    "m013",
    "m014",
-   "m031",
-   "m032",
-   "m033",
-   "m034",
-   "m035",
-   "m036",
-   "m037",
-   "m038",
-   "m039",
-   "m044",
-   "m081"
+   "m003"
   ],
-  "notes": "Includes several high-resolution wide interior shots alongside YouTube video thumbnails, service icons, and floor plan schematics."
+  "logos": [
+   "m044",
+   "m065"
+  ],
+  "people": [],
+  "decorative": [
+   "m043",
+   "m044"
+  ]
  },
  "rounds": [
   {
    "round": 1,
+   "model": "gemini-3.8-flash",
+   "problems": [],
+   "unused": 11,
+   "bigUnused": 5,
+   "dropped": []
+  },
+  {
+   "round": 2,
+   "model": "@cf/openai/gpt-oss-120b",
+   "error": "Unexpected token '/', ...\"raphs\": [[/about\", 7\"... is not valid JSON"
+  },
+  {
+   "round": 3,
    "model": "@cf/openai/gpt-oss-120b",
    "problems": [
-    "process: [\"/about\",13] is a photo group, not text"
+    "aboutPage: [\"/about\",5] is a photo group, not text",
+    "servicePages: [\"/kitchens\",2] is a photo group, not text"
    ],
    "unused": null,
    "bigUnused": 0,
    "dropped": []
   },
   {
-   "round": 2,
-   "model": "gemini-3.8-flash",
-   "problems": [
-    "the about text has only 13 words while their site has paragraphs of 127 words: point intro.paragraphs / aboutPage.intro to their full about paragraphs"
-   ],
-   "unused": 4,
-   "bigUnused": 0,
-   "dropped": []
-  },
-  {
-   "round": 3,
+   "round": 4,
    "model": "gemini-3.8-flash",
    "problems": [],
    "unused": 6,
@@ -72,13 +59,15 @@
  ],
  "result": {
   "dropped": [],
-  "photos": "68/83",
+  "photos": "73/75",
   "sections": [
    "hero",
    "intro",
    "services",
    "featured",
+   "stats",
    "aboutPage",
+   "servicePages",
    "process",
    "gallery",
    "contact"
@@ -87,22 +76,24 @@
   "pages": [
    "/ (home)",
    "/services (services + more)",
-   "/about (about + more)",
-   "/kitchens (gallery + more)",
-   "/bathrooms (gallery)",
-   "/interiors (gallery)",
-   "/exteriors (gallery)",
+   "/about (about)",
+   "/kitchens (service)",
+   "/bathrooms (service)",
+   "/interiors (page)",
+   "/exteriors (service)",
    "/members-area/info/profile (page)",
-   "/blog (page)",
    "/policies (page)",
-   "/cookies-policy (page)",
+   "/blog (page)",
    "/privacy-policy (faq)",
+   "/cookies-policy (page)",
    "/page-12 (page)"
   ],
   "pageNotes": [
+   "pages: /interiors has headings only on their site",
    "process: their site has no page for it, so it is shown on the home page",
    "contact: their site has no page for it, so it is shown on the home page",
-   "menu: / (\"Home\") repeats a menu entry: left out of the menu"
+   "menu: / (\"Home\") repeats a menu entry: left out of the menu",
+   "menu: their menu has more entries than one row holds: Exteriors, Interiors under \"More\""
   ]
  }
 }

@@ -1,41 +1,24 @@
 {
- "source": "gemini-3.8-flash",
- "hero": "m001",
- "intro": "m077",
+ "source": "size rules (no vision model)",
+ "hero": "m048",
+ "intro": "m001",
  "featured": [
-  "m003",
-  "m005",
-  "m009",
-  "m018",
-  "m025",
-  "m026",
-  "m043",
-  "m058"
- ],
- "logos": [
-  "m038",
-  "m061"
- ],
- "people": [
-  "m045",
-  "m046"
- ],
- "decorative": [
+  "m075",
+  "m062",
+  "m010",
   "m011",
   "m012",
   "m013",
   "m014",
-  "m031",
-  "m032",
-  "m033",
-  "m034",
-  "m035",
-  "m036",
-  "m037",
-  "m038",
-  "m039",
-  "m044",
-  "m081"
+  "m003"
  ],
- "notes": "Includes several high-resolution wide interior shots alongside YouTube video thumbnails, service icons, and floor plan schematics."
+ "logos": [
+  "m044",
+  "m065"
+ ],
+ "people": [],
+ "decorative": [
+  "m043",
+  "m044"
+ ]
 }

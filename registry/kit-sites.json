@@ -3254,5 +3254,173 @@
   },
   "built": "2026-12-21",
   "restyled": "2026-12-22"
+ },
+ {
+  "project": "homestyles-interiors-concept",
+  "slug": "187-homestyles-interiors",
+  "name": "HomeStyles Interiors",
+  "url": "https://homestyles-interiors-concept.pages.dev",
+  "fontPair": "own-arimo",
+  "ground": "neutral",
+  "accent": "#a89030",
+  "mode": "dark",
+  "shape": "rect",
+  "cards": "outline",
+  "buttons": "square",
+  "heads": "caps",
+  "eyebrow": "index",
+  "texture": "grain",
+  "rhythm": "ground-first",
+  "recipe": {
+   "hero": "fullbleed",
+   "about": "statement",
+   "services": "bento",
+   "highlights": "icons",
+   "projects": "feature",
+   "stats": "band",
+   "process": "ladder",
+   "reviews": "spotlight",
+   "logos": "grid",
+   "cta": "band",
+   "pageHero": "minimal",
+   "footer": "stacked"
+  },
+  "motion": "calm",
+  "params": {
+   "hero": {
+    "align": "center"
+   },
+   "about": {
+    "orn": "none",
+    "plane": "flat"
+   },
+   "services": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "highlights": {
+    "orn": "line"
+   },
+   "projects": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "stats": {
+    "align": "center"
+   },
+   "process": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "reviews": {
+    "orn": "none",
+    "align": "center"
+   },
+   "logos": {
+    "orn": "line",
+    "align": "start",
+    "plane": "flat"
+   },
+   "cta": {
+    "orn": "none",
+    "align": "center"
+   },
+   "pageHero": {
+    "flip": "no",
+    "orn": "line",
+    "align": "center"
+   },
+   "footer": {
+    "orn": "grid",
+    "align": "start"
+   },
+   "motion": {
+    "reveal": "scale",
+    "pace": "even"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "fullbleed",
+    "params": {
+     "align": "center"
+    }
+   },
+   "about": {
+    "variant": "statement",
+    "params": {
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "services": {
+    "variant": "bento",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    }
+   },
+   "highlights": null,
+   "projects": {
+    "variant": "feature",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "stats": {
+    "variant": "band",
+    "params": {
+     "align": "center"
+    }
+   },
+   "process": {
+    "variant": "ladder",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "reviews": null,
+   "logos": null,
+   "cta": {
+    "variant": "band",
+    "params": {
+     "orn": "none",
+     "align": "center"
+    }
+   },
+   "pageHero": {
+    "variant": "minimal",
+    "params": {
+     "flip": "no",
+     "orn": "line",
+     "align": "center"
+    }
+   },
+   "footer": {
+    "variant": "stacked",
+    "params": {
+     "orn": "grid",
+     "align": "start"
+    }
+   },
+   "motion": {
+    "variant": "calm",
+    "params": {
+     "reveal": "scale",
+     "pace": "even"
+    }
+   }
+  },
+  "built": "2026-12-22"
  }
 ]
