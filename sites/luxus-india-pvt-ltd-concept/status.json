@@ -1,5 +1,5 @@
 {
- "started": "2026-12-13T04:31:01.821Z",
+ "started": "2026-12-22T00:32:01.627Z",
  "steps": [
   {
    "name": "Pick the next business",
@@ -10,8 +10,9 @@
   {
    "name": "Harvest their website (slow, polite)",
    "ok": false,
-   "seconds": 2597,
-   "exit": 2
+   "seconds": 3600,
+   "exit": 1,
+   "timedOut": true
   }
  ],
  "attempts": [
@@ -19,8 +20,8 @@
    "name": "Luxus India Pvt. Ltd.",
    "website": "https://luxus-india.com/",
    "outcome": "failed",
-   "why": "Harvest their website (slow, polite) failed (exit 2)",
-   "minutes": 43
+   "why": "Harvest their website (slow, polite) failed (exit 1) (stopped by the run deadline; resumable, not counted against this business)",
+   "minutes": 60
   }
  ],
  "target": {
@@ -37,7 +38,15 @@
    "photos": 86
   }
  },
+ "outOfTime": true,
+ "degraded": [
+  {
+   "name": "Harvest their website (slow, polite)",
+   "exit": 1,
+   "timedOut": true
+  }
+ ],
  "outcome": "failed",
- "why": "Harvest their website (slow, polite) failed (exit 2)",
- "finished": "2026-12-13T05:14:24.475Z"
+ "why": "Harvest their website (slow, polite) failed (exit 1) (stopped by the run deadline; resumable, not counted against this business)",
+ "finished": "2026-12-22T01:32:07.521Z"
 }
