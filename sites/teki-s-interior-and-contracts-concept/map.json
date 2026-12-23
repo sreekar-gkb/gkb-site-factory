@@ -1,8 +1,9 @@
 {
+ "decorative": [],
  "business": {
   "phones": [
-   "+916301780982",
-   "+919505045084"
+   "6301780982",
+   "9505045084"
   ],
   "emails": [
    "tekisinteriorscontracts@gmail.com"
@@ -10,7 +11,7 @@
  },
  "description": [
   "/",
-  70
+  16
  ],
  "hero": {
   "heading": [
@@ -19,7 +20,7 @@
   ],
   "sub": [
    "/",
-   70
+   2
   ],
   "image": "m001",
   "ctas": [
@@ -27,11 +28,36 @@
    "Get Started"
   ]
  },
+ "stats": {
+  "items": [
+   [
+    "2.34 Lakhs",
+    [
+     "/",
+     6
+    ]
+   ],
+   [
+    "3.59 Lakhs",
+    [
+     "/",
+     10
+    ]
+   ],
+   [
+    "4.59 Lakhs",
+    [
+     "/",
+     14
+    ]
+   ]
+  ]
+ },
  "intro": {
-  "eyebrow": "What Sets Us Apart",
+  "eyebrow": "About",
   "heading": [
    "/",
-   25
+   17
   ],
   "paragraphs": [
    [
@@ -51,61 +77,8 @@
     29
    ]
   ],
-  "image": "m003",
-  "link": "Explore Designs"
- },
- "products": {
-  "heading": [
-   "/",
-   1
-  ],
-  "groups": [
-   {
-    "title": [
-     "/",
-     5
-    ],
-    "paragraphs": [
-     [
-      "/",
-      6
-     ]
-    ],
-    "images": [
-     "m002"
-    ]
-   },
-   {
-    "title": [
-     "/",
-     9
-    ],
-    "paragraphs": [
-     [
-      "/",
-      10
-     ]
-    ],
-    "images": [
-     "m003"
-    ]
-   },
-   {
-    "title": [
-     "/",
-     13
-    ],
-    "paragraphs": [
-     [
-      "/",
-      14
-     ]
-    ],
-    "images": [
-     "m004"
-    ]
-   }
-  ]
+  "image": "m002",
+  "link": "Read more"
  },
  "services": {
   "heading": [
@@ -118,68 +91,34 @@
      "/",
      18
     ],
-    "image": "m001"
+    "text": [
+     "/",
+     19,
+     0
+    ],
+    "image": "m003"
    },
    {
     "title": [
      "/",
      20
     ],
-    "image": "m002"
+    "text": [
+     "/",
+     21,
+     0
+    ],
+    "image": "m004"
    },
    {
     "title": [
      "/",
      22
     ],
-    "image": "m004"
-   }
-  ]
- },
- "highlights": {
-  "heading": [
-   "/",
-   31
-  ],
-  "items": [
-   {
-    "title": [
-     "/",
-     33
-    ],
     "text": [
      "/",
-     34
-    ]
-   },
-   {
-    "title": [
-     "/",
-     36
-    ],
-    "text": [
-     "/",
-     37
-    ]
-   },
-   {
-    "title": [
-     "/",
-     39
-    ],
-    "text": [
-     "/",
-     40
-    ]
-   },
-   {
-    "title": [
-     "/",
-     42
-    ],
-    "text": [
-     "/",
-     43
+     23,
+     0
     ]
    }
   ]
@@ -187,7 +126,7 @@
  "process": {
   "heading": [
    "/",
-   46
+   45
   ],
   "steps": [
    [
@@ -220,18 +159,6 @@
      52
     ]
    ]
-  ]
- },
- "featured": {
-  "heading": [
-   "/",
-   25
-  ],
-  "images": [
-   "m001",
-   "m002",
-   "m003",
-   "m004"
   ]
  },
  "testimonials": {
@@ -333,10 +260,15 @@
    70
   ]
  },
+ "labels": {
+  "services": "Our Services",
+  "process": "Our Process",
+  "contact": "Contact Us"
+ },
  "footer": {
   "about": [
    "/",
-   32
+   16
   ],
   "services": [
    [
@@ -352,6 +284,5 @@
     22
    ]
   ]
- },
- "decorative": []
+ }
 }

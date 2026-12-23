@@ -1,18 +1,18 @@
 {
- "passed": false,
- "at": "2026-12-13T12:58:53.442Z",
+ "passed": true,
+ "at": "2026-12-23T01:02:58.492Z",
  "lighthouse": {
-  "perf": 95,
+  "perf": 97,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 2.6,
+  "lcp_s": 2.3,
   "cls": 0,
-  "tbt_ms": 29,
-  "weight_kb": 609,
+  "tbt_ms": 9,
+  "weight_kb": 421,
   "runs": [
-   95,
-   95,
-   96
+   97,
+   97,
+   97
   ]
  },
  "results": [
@@ -27,12 +27,12 @@
    "details": ""
   },
   {
-   "check": "all 74 photos appear and load",
+   "check": "all 86 photos appear and load",
    "pass": true,
    "details": "missing 0 ; broken 0 "
   },
   {
-   "check": "all 219 text blocks and contact facts present",
+   "check": "all 218 text blocks and contact facts present",
    "pass": true,
    "details": ""
   },
@@ -84,12 +84,12 @@
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 1.75 s, 565 KB loaded before scrolling (158 KB JS)"
+   "details": "LCP 0.49 s, 392 KB loaded before scrolling (159 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
    "pass": true,
-   "details": "1469 chars"
+   "details": "1582 chars"
   },
   {
    "check": "every photo, frame and section has its content (phone and desktop, every page)",
@@ -103,8 +103,8 @@
   },
   {
    "check": "contact map pins the business (phone and desktop)",
-   "pass": false,
-   "details": "phone: the map is a text search with no place or coordinates, so it may show no pin (https://maps.google.com/maps?q=FBM%20Interiors%2C%20Address%3A%20Hyderabad%2C%20Telangana%2C%20India&z=16&outp) | desktop: the map is a text search with no place or coordinates, so it may show no pin (https://maps.google.com/maps?q=FBM%20Interiors%2C%20Address%3A%20Hyderabad%2C%20Telangana%2C%20India&z=16&outp)"
+   "pass": true,
+   "details": "no contact page or address: no map expected"
   },
   {
    "check": "phone: call bar, watermark and chat never cover each other or the footer",
@@ -112,7 +112,7 @@
    "details": ""
   },
   {
-   "check": "components work (dropdowns, lightbox, cards and links, filters, forms)",
+   "check": "components work (dropdowns, lightbox, cards and links, forms, filters)",
    "pass": true,
    "details": ""
   },
@@ -129,7 +129,7 @@
   {
    "check": "every page on a phone: no layout shift, right-sized photos, light first load",
    "pass": true,
-   "details": "heaviest: /gallery 923 KB"
+   "details": "heaviest: /gallery 759 KB"
   },
   {
    "check": "no console or network errors",
@@ -139,12 +139,12 @@
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "294 frames, 95th percentile 16.8 ms, 0 over 50 ms"
+   "details": "394 frames, 95th percentile 16.7 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":95,\"a11y\":100,\"bp\":100,\"lcp_s\":2.6,\"cls\":0,\"tbt_ms\":29,\"weight_kb\":609,\"runs\":[95,95,96]}"
+   "details": "{\"perf\":97,\"a11y\":100,\"bp\":100,\"lcp_s\":2.3,\"cls\":0,\"tbt_ms\":9,\"weight_kb\":421,\"runs\":[97,97,97]}"
   }
  ]
 }

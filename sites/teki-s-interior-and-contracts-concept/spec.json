@@ -1,17 +1,17 @@
 {
  "palette": {
-  "bg": "#161310",
-  "surface": "#211c18",
-  "raised": "#2c2620",
-  "ink": "#f2ede9",
-  "muted": "#afa8a1",
-  "accent": "#b18543",
-  "accentInk": "#161310",
-  "accentText": "#b58844",
-  "paper": "#f8f4f0",
-  "paperInk": "#1e1915",
-  "paperMuted": "#6a635e",
-  "paperAccent": "#7d5e30"
+  "bg": "#161016",
+  "surface": "#211821",
+  "raised": "#2c202c",
+  "ink": "#f2e9f2",
+  "muted": "#afa1af",
+  "accent": "#facc15",
+  "accentInk": "#161016",
+  "accentText": "#facc15",
+  "paper": "#f8f6f0",
+  "paperInk": "#1e151e",
+  "paperMuted": "#6d606d",
+  "paperAccent": "#796103"
  },
  "fonts": {
   "display": "Playfair Display",
@@ -19,7 +19,7 @@
   "css": "https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@400;600&display=swap",
   "weight": 600
  },
- "motion": "cinematic",
+ "motion": "lively",
  "radius": "soft",
  "home": "practice",
  "pageImages": {
@@ -36,79 +36,81 @@
   "contact": "m003"
  },
  "fontPair": "own-playfair-display-inter",
- "ground": "warm",
- "brandAccent": "#b18543",
+ "ground": "plum",
+ "brandAccent": "#facc15",
  "mode": "light",
  "rhythm": "ground-first",
- "shape": "angled",
- "cards": "glass",
+ "shape": "arch",
+ "cards": "solid",
  "buttons": "pill",
  "heads": "caps",
- "eyebrow": "dot",
- "texture": "none",
+ "eyebrow": "none",
+ "texture": "grain",
  "recipe": {
-  "hero": "fullbleed",
-  "about": "badge",
-  "services": "stack",
-  "highlights": "icons",
-  "projects": "mosaic",
-  "stats": "band",
+  "hero": "arch",
+  "about": "statement",
+  "services": "cards",
+  "highlights": "statement",
+  "projects": "grid",
+  "stats": "cards",
   "process": "cards",
-  "reviews": "grid",
+  "reviews": "carousel",
   "logos": "cards",
   "cta": "minimal",
-  "pageHero": "minimal",
+  "pageHero": "centered",
   "footer": "panel"
  },
  "params": {
   "hero": {
-   "align": "center"
+   "flip": "no",
+   "orn": "line",
+   "plane": "flat"
   },
   "about": {
-   "flip": "no",
-   "ratio": "auto",
-   "orn": "line"
+   "orn": "grid",
+   "plane": "layered"
   },
   "services": {
-   "flip": "no",
-   "ratio": "auto",
    "orn": "none",
+   "align": "center",
    "plane": "flat"
   },
   "highlights": {
-   "orn": "line"
+   "orn": "none",
+   "align": "center"
   },
   "projects": {
+   "ratio": "auto",
    "orn": "none",
-   "align": "start",
    "plane": "flat"
   },
   "stats": {
-   "align": "start"
+   "orn": "none",
+   "align": "center",
+   "plane": "layered"
   },
   "process": {
    "orn": "none",
-   "align": "start",
+   "align": "center",
    "plane": "flat"
   },
   "reviews": {
    "orn": "none",
-   "align": "start",
-   "plane": "flat"
+   "plane": "layered"
   },
   "logos": {
    "orn": "none",
-   "align": "start",
+   "align": "center",
    "plane": "flat"
   },
   "cta": {
-   "orn": "line",
+   "orn": "grid",
    "align": "center"
   },
   "pageHero": {
-   "flip": "no",
-   "orn": "none",
-   "align": "center"
+   "ratio": "auto",
+   "orn": "line",
+   "plane": "flat"
   },
   "footer": {
    "orn": "none",
@@ -122,73 +124,67 @@
  },
  "layout": {
   "hero": {
-   "variant": "fullbleed",
+   "variant": "arch",
    "params": {
-    "align": "center"
+    "flip": "no",
+    "orn": "line",
+    "plane": "flat"
    }
   },
   "about": {
-   "variant": "badge",
+   "variant": "statement",
    "params": {
-    "flip": "no",
-    "ratio": "auto",
-    "orn": "line"
+    "orn": "grid",
+    "plane": "layered"
    }
   },
   "services": {
-   "variant": "stack",
+   "variant": "cards",
    "params": {
-    "flip": "no",
-    "ratio": "auto",
     "orn": "none",
+    "align": "center",
     "plane": "flat"
    }
   },
-  "highlights": {
-   "variant": "icons",
-   "params": {
-    "orn": "line"
-   }
-  },
-  "projects": {
-   "variant": "mosaic",
+  "highlights": null,
+  "projects": null,
+  "stats": {
+   "variant": "cards",
    "params": {
     "orn": "none",
-    "align": "start",
-    "plane": "flat"
+    "align": "center",
+    "plane": "layered"
    }
   },
-  "stats": null,
   "process": {
    "variant": "cards",
    "params": {
     "orn": "none",
-    "align": "start",
+    "align": "center",
     "plane": "flat"
    }
   },
   "reviews": {
-   "variant": "grid",
+   "variant": "carousel",
    "params": {
     "orn": "none",
-    "align": "start",
-    "plane": "flat"
+    "plane": "layered"
    }
   },
   "logos": null,
   "cta": {
    "variant": "minimal",
    "params": {
-    "orn": "line",
+    "orn": "grid",
     "align": "center"
    }
   },
   "pageHero": {
-   "variant": "minimal",
+   "variant": "centered",
    "params": {
-    "flip": "no",
-    "orn": "none",
-    "align": "center"
+    "ratio": "auto",
+    "orn": "line",
+    "plane": "flat"
    }
   },
   "footer": {
@@ -200,12 +196,12 @@
    }
   },
   "motion": {
-   "variant": "cinematic",
+   "variant": "lively",
    "params": {
     "reveal": "rise",
     "pace": "brisk"
    }
   }
  },
- "note": "A premium, warm‑grounded design with angled geometry and glass cards highlights Teki's interior expertise while staying distinct from competitor layouts. (chosen by openai/gpt-oss-120b; brand colours #786048, #604830, #787848, #b18543, #facc15)"
+ "note": "A premium, arch‑driven layout with warm plum ground and gold accent highlights Teki's upscale modular kitchens and contracts while staying distinct from competitor designs. (chosen by openai/gpt-oss-120b; brand colours #786048, #604830, #787848, #b18543, #facc15)"
 }

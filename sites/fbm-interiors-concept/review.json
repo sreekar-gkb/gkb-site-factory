@@ -1,0 +1,75 @@
+{
+ "pages": [
+  {
+   "page": "home-desktop",
+   "verdict": "worse",
+   "missing": [
+    "'Why Choose FBM Interiors' bullet list with the intro video block",
+    "The four process steps (Discovery & Planning, Design & Visualization, Execution & Management, Handover & Styling)",
+    "Client logo strip is present but unreadable/blurred compared with their crisp logos"
+   ],
+   "broken": [
+    "Hero: the large arched panel on the right is an empty white shape with a blank white rectangle inside — no photo",
+    "About section: body copy sits on top of the bedroom photo and is cut off mid-sentence ('Our team works closely with every…')",
+    "Our Values: the three text cards overlap the interior photo and their text is clipped at the card edges, giving grey-on-grey unreadable contrast",
+    "Projects logo grid contains two empty dark boxes and the remaining logos are blurred/illegible"
+   ]
+  },
+  {
+   "page": "home-phone",
+   "verdict": "worse",
+   "missing": [
+    "The full-bleed hero photograph of the living room that opens their mobile page"
+   ],
+   "broken": [
+    "Hero has no image at all — just a blank white area beside the headline",
+    "A 'Japushpa Imperia Tellapur' logo is pasted into a dark green box floating over an empty white panel",
+    "About section text runs over the bedroom photo and is cut off at the bottom of the card"
+   ]
+  },
+  {
+   "page": "services-desktop",
+   "verdict": "better",
+   "missing": [
+    "The 'Our Services' quick-jump list panel (now only in the footer)"
+   ],
+   "broken": []
+  },
+  {
+   "page": "gallery-desktop",
+   "verdict": "worse",
+   "missing": [
+    "The two video players shown at the top of their gallery"
+   ],
+   "broken": [
+    "Project 1 grid: only one photo is present, the other seven tiles are empty white boxes",
+    "Project 2 grid: the top row is empty white boxes",
+    "Gallery hero: grey body text sits directly on the dark photo and is barely legible, and the block is clipped by the 'GALLERY' title card"
+   ]
+  }
+ ],
+ "verdict": "hold",
+ "summary": "Worse than their site: home-desktop, home-phone, gallery-desktop. ",
+ "model": "particle-ai/particle-1:free",
+ "images": 12,
+ "second": null,
+ "agreed": [],
+ "notes": [
+  "home-desktop missing: 'Why Choose FBM Interiors' bullet list with the intro video block",
+  "home-desktop missing: The four process steps (Discovery & Planning, Design & Visualization, Execution & Management, Handover & Styling)",
+  "home-desktop missing: Client logo strip is present but unreadable/blurred compared with their crisp logos",
+  "home-desktop: Hero: the large arched panel on the right is an empty white shape with a blank white rectangle inside — no photo",
+  "home-desktop: About section: body copy sits on top of the bedroom photo and is cut off mid-sentence ('Our team works closely with every…')",
+  "home-desktop: Our Values: the three text cards overlap the interior photo and their text is clipped at the card edges, giving grey-on-grey unreadable contrast",
+  "home-desktop: Projects logo grid contains two empty dark boxes and the remaining logos are blurred/illegible",
+  "home-phone missing: The full-bleed hero photograph of the living room that opens their mobile page",
+  "home-phone: Hero has no image at all — just a blank white area beside the headline",
+  "home-phone: A 'Japushpa Imperia Tellapur' logo is pasted into a dark green box floating over an empty white panel",
+  "home-phone: About section text runs over the bedroom photo and is cut off at the bottom of the card",
+  "services-desktop missing: The 'Our Services' quick-jump list panel (now only in the footer)",
+  "gallery-desktop missing: The two video players shown at the top of their gallery",
+  "gallery-desktop: Project 1 grid: only one photo is present, the other seven tiles are empty white boxes",
+  "gallery-desktop: Project 2 grid: the top row is empty white boxes",
+  "gallery-desktop: Gallery hero: grey body text sits directly on the dark photo and is barely legible, and the block is clipped by the 'GALLERY' title card"
+ ]
+}

@@ -19,158 +19,266 @@
  ],
  "round1": {
   "choice": {
-   "accent": "#6b1111",
-   "ground": "warm",
+   "accent": "#5a0f0f",
+   "ground": "espresso",
    "fontPair": "own-lato",
-   "motion": "cinematic",
-   "radius": "round",
+   "motion": "drift",
+   "radius": "sharp",
    "mode": "light",
    "rhythm": "ground-first",
-   "shape": "pill",
-   "cards": "glass",
+   "shape": "angled",
+   "cards": "solid",
    "buttons": "pill",
-   "heads": "italic",
-   "eyebrow": "dot",
-   "texture": "none",
+   "heads": "caps",
+   "eyebrow": "line",
+   "texture": "grain",
    "recipe": {
-    "hero": "fullbleed",
+    "hero": "arch",
     "about": "layers",
-    "services": "stack",
-    "highlights": "cards",
-    "projects": "wall",
-    "stats": "ticker",
-    "process": "cards",
-    "reviews": "spotlight",
+    "services": "tiles",
+    "highlights": "ribbon",
+    "projects": "collage",
+    "stats": "rings",
+    "process": "ladder",
+    "reviews": "featured",
     "logos": "cards",
-    "cta": "card",
+    "cta": "accent",
+    "pageHero": "centered",
+    "footer": "panel"
+   },
+   "params": {
+    "hero": {
+     "orn": "line",
+     "plane": "layered"
+    },
+    "about": {
+     "ratio": "auto",
+     "orn": "grid",
+     "plane": "layered"
+    },
+    "services": {
+     "ratio": "auto",
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    },
+    "highlights": {
+     "orn": "line",
+     "align": "center",
+     "plane": "flat"
+    },
+    "projects": {
+     "ratio": "auto",
+     "orn": "grid",
+     "align": "center",
+     "plane": "layered"
+    },
+    "stats": {
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    },
+    "process": {
+     "orn": "line",
+     "plane": "flat"
+    },
+    "reviews": {
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    },
+    "logos": {
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    },
+    "cta": {
+     "orn": "line",
+     "align": "center"
+    },
+    "pageHero": {
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    },
+    "footer": {
+     "orn": "line",
+     "align": "center",
+     "plane": "layered"
+    },
+    "motion": {
+     "reveal": "fade",
+     "pace": "even"
+    }
+   },
+   "why": "A premium, espresso‑grounded design with angled geometry and deep‑red accents highlights FBM Interiors’ craftsmanship while staying fresh and airy for a light‑mode portfolio.",
+   "model": "openai/gpt-oss-120b"
+  },
+  "problems": [
+   "accent #5a0f0f with ground espresso is too close to ISHERA GROUPS (#c04020, same ground): pick a different brand colour or ground",
+   "accent #5a0f0f with ground espresso is too close to Vamshi interiors (#a83030, same ground): pick a different brand colour or ground"
+  ]
+ },
+ "round2": {
+  "choice": {
+   "accent": "#901818",
+   "ground": "plum",
+   "fontPair": "own-lato",
+   "motion": "drift",
+   "radius": "soft",
+   "mode": "light",
+   "rhythm": "ground-first",
+   "shape": "arch",
+   "cards": "outline",
+   "buttons": "square",
+   "heads": "caps",
+   "eyebrow": "index",
+   "texture": "grain",
+   "recipe": {
+    "hero": "arch",
+    "about": "panel",
+    "services": "cards",
+    "highlights": "photo",
+    "projects": "collage",
+    "stats": "rings",
+    "process": "rail",
+    "reviews": "spotlight",
+    "logos": "grid",
+    "cta": "minimal",
     "pageHero": "framed",
     "footer": "panel"
    },
    "params": {
     "hero": {
-     "align": "center"
+     "flip": "no",
+     "orn": "line",
+     "plane": "flat"
     },
     "about": {
-     "flip": "no",
-     "ratio": "auto",
-     "orn": "none",
-     "plane": "layered"
-    },
-    "services": {
-     "flip": "no",
+     "flip": "yes",
      "ratio": "tall",
      "orn": "none",
      "plane": "layered"
     },
+    "services": {
+     "orn": "line",
+     "align": "start",
+     "plane": "flat"
+    },
     "highlights": {
      "flip": "no",
-     "ratio": "auto",
-     "orn": "none",
+     "ratio": "wide",
+     "orn": "line",
      "plane": "layered"
     },
     "projects": {
      "ratio": "auto",
      "orn": "none",
-     "align": "center",
-     "plane": "flat"
-    },
-    "stats": {
-     "flip": "no",
-     "orn": "none"
-    },
-    "process": {
-     "orn": "none",
-     "align": "start",
-     "plane": "flat"
-    },
-    "reviews": {
-     "orn": "none",
-     "align": "start",
-     "plane": "flat"
-    },
-    "logos": {
-     "orn": "none",
-     "align": "start",
-     "plane": "flat"
-    },
-    "cta": {
-     "flip": "no",
-     "orn": "none",
      "align": "start",
      "plane": "layered"
     },
+    "stats": {
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    },
+    "process": {
+     "orn": "line",
+     "align": "start"
+    },
+    "reviews": {
+     "orn": "none",
+     "align": "center"
+    },
+    "logos": {
+     "orn": "grid",
+     "align": "center",
+     "plane": "flat"
+    },
+    "cta": {
+     "orn": "grid",
+     "align": "center"
+    },
     "pageHero": {
      "flip": "no",
-     "orn": "none",
+     "orn": "grid",
      "plane": "layered"
     },
     "footer": {
      "orn": "none",
-     "align": "center",
+     "align": "start",
      "plane": "layered"
     },
     "motion": {
-     "reveal": "rise",
-     "pace": "brisk"
+     "reveal": "slide",
+     "pace": "even"
     }
    },
-   "why": "The design uses warm, luxurious tones, premium glass cards and rounded elements that echo FBM Interiors’ rich red palette and 15‑year legacy of elegant craftsmanship.",
-   "model": "openai/gpt-oss-120b"
+   "why": "The deep plum ground and rich crimson accent create a sophisticated, premium atmosphere that complements FBM Interiors' 15+ years of experience and elegant residential focus.",
+   "model": "qwen/qwen3.8-27b"
   },
   "problems": []
  },
  "layouts": {
   "hero": {
-   "variant": "fullbleed",
+   "variant": "arch",
    "params": {
-    "align": "center"
+    "flip": "no",
+    "orn": "line",
+    "plane": "flat"
    },
-   "why": "model"
+   "why": "model variant, parameters changed"
   },
   "about": {
-   "variant": "layers",
+   "variant": "panel",
    "params": {
-    "flip": "no",
-    "ratio": "auto",
-    "orn": "none",
-    "plane": "layered"
-   },
-   "why": "model"
-  },
-  "services": {
-   "variant": "stack",
-   "params": {
-    "flip": "no",
+    "flip": "yes",
     "ratio": "tall",
     "orn": "none",
     "plane": "layered"
    },
    "why": "model"
   },
-  "highlights": {
+  "services": {
    "variant": "cards",
-   "shown": false
+   "params": {
+    "orn": "line",
+    "align": "start",
+    "plane": "flat"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "highlights": {
+   "variant": "photo",
+   "params": {
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "line",
+    "plane": "layered"
+   },
+   "why": "model"
   },
   "projects": {
-   "variant": "wall",
+   "variant": "collage",
    "params": {
     "ratio": "auto",
     "orn": "none",
-    "align": "center",
-    "plane": "flat"
+    "align": "start",
+    "plane": "layered"
    },
    "why": "model"
   },
   "stats": {
-   "variant": "ticker",
+   "variant": "rings",
    "params": {
-    "flip": "no",
-    "orn": "none"
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
    },
-   "why": "model"
+   "why": "model variant, parameters changed"
   },
   "process": {
-   "variant": "cards",
+   "variant": "rail",
    "shown": false
   },
   "reviews": {
@@ -178,16 +286,14 @@
    "shown": false
   },
   "logos": {
-   "variant": "cards",
+   "variant": "grid",
    "shown": false
   },
   "cta": {
-   "variant": "card",
+   "variant": "minimal",
    "params": {
-    "flip": "no",
-    "orn": "none",
-    "align": "start",
-    "plane": "layered"
+    "orn": "grid",
+    "align": "center"
    },
    "why": "model variant, parameters changed"
   },
@@ -195,25 +301,25 @@
    "variant": "framed",
    "params": {
     "flip": "no",
-    "orn": "none",
+    "orn": "grid",
     "plane": "layered"
    },
-   "why": "model"
+   "why": "model variant, parameters changed"
   },
   "footer": {
    "variant": "panel",
    "params": {
     "orn": "none",
-    "align": "center",
+    "align": "start",
     "plane": "layered"
    },
    "why": "model"
   },
   "motion": {
-   "variant": "cinematic",
+   "variant": "drift",
    "params": {
-    "reveal": "rise",
-    "pace": "brisk"
+    "reveal": "slide",
+    "pace": "even"
    },
    "why": "model variant, parameters changed"
   }
@@ -223,108 +329,108 @@
    "variants": 9,
    "unusedVariants": 0,
    "layouts": 324,
-   "usedLayouts": 13,
-   "unusedLayouts": 311
+   "usedLayouts": 20,
+   "unusedLayouts": 304
   },
   "about": {
    "variants": 7,
    "unusedVariants": 0,
    "layouts": 312,
-   "usedLayouts": 11,
-   "unusedLayouts": 301
+   "usedLayouts": 18,
+   "unusedLayouts": 294
   },
   "services": {
    "variants": 8,
    "unusedVariants": 0,
    "layouts": 352,
-   "usedLayouts": 13,
-   "unusedLayouts": 339
+   "usedLayouts": 20,
+   "unusedLayouts": 332
   },
   "highlights": {
    "variants": 7,
-   "unusedVariants": 2,
+   "unusedVariants": 0,
    "layouts": 156,
-   "usedLayouts": 6,
-   "unusedLayouts": 150
+   "usedLayouts": 13,
+   "unusedLayouts": 143
   },
   "projects": {
    "variants": 8,
-   "unusedVariants": 2,
+   "unusedVariants": 0,
    "layouts": 352,
-   "usedLayouts": 7,
-   "unusedLayouts": 345
+   "usedLayouts": 14,
+   "unusedLayouts": 338
   },
   "stats": {
    "variants": 6,
-   "unusedVariants": 1,
+   "unusedVariants": 0,
    "layouts": 114,
-   "usedLayouts": 9,
-   "unusedLayouts": 105
+   "usedLayouts": 14,
+   "unusedLayouts": 100
   },
   "process": {
    "variants": 6,
-   "unusedVariants": 3,
+   "unusedVariants": 0,
    "layouts": 88,
-   "usedLayouts": 3,
-   "unusedLayouts": 85
+   "usedLayouts": 7,
+   "unusedLayouts": 81
   },
   "reviews": {
    "variants": 6,
-   "unusedVariants": 2,
+   "unusedVariants": 0,
    "layouts": 128,
-   "usedLayouts": 4,
-   "unusedLayouts": 124
+   "usedLayouts": 8,
+   "unusedLayouts": 120
   },
   "logos": {
    "variants": 6,
-   "unusedVariants": 4,
+   "unusedVariants": 2,
    "layouts": 64,
-   "usedLayouts": 2,
-   "unusedLayouts": 62
+   "usedLayouts": 4,
+   "unusedLayouts": 60
   },
   "cta": {
    "variants": 7,
    "unusedVariants": 0,
    "layouts": 88,
-   "usedLayouts": 13,
-   "unusedLayouts": 75
+   "usedLayouts": 20,
+   "unusedLayouts": 68
   },
   "pageHero": {
    "variants": 7,
    "unusedVariants": 0,
    "layouts": 154,
-   "usedLayouts": 12,
-   "unusedLayouts": 142
+   "usedLayouts": 19,
+   "unusedLayouts": 135
   },
   "footer": {
    "variants": 6,
    "unusedVariants": 0,
    "layouts": 56,
-   "usedLayouts": 12,
-   "unusedLayouts": 44
+   "usedLayouts": 19,
+   "unusedLayouts": 37
   },
   "motion": {
    "variants": 6,
    "unusedVariants": 0,
    "layouts": 48,
-   "usedLayouts": 13,
-   "unusedLayouts": 35
+   "usedLayouts": 20,
+   "unusedLayouts": 28
   }
  },
  "spec": {
   "palette": {
-   "bg": "#161310",
-   "surface": "#211c18",
-   "raised": "#2c2620",
-   "ink": "#f2ede9",
-   "muted": "#afa8a1",
-   "accent": "#6b1111",
+   "bg": "#161016",
+   "surface": "#211821",
+   "raised": "#2c202c",
+   "ink": "#f2e9f2",
+   "muted": "#afa1af",
+   "accent": "#901818",
    "accentInk": "#ffffff",
-   "accentText": "#e76666",
+   "accentText": "#e56161",
    "paper": "#f8f0f0",
-   "paperInk": "#1e1915",
-   "paperMuted": "#67605c",
-   "paperAccent": "#6b1111"
+   "paperInk": "#1e151e",
+   "paperMuted": "#6d606d",
+   "paperAccent": "#901818"
   },
   "fonts": {
    "display": "Lato",
@@ -332,172 +438,180 @@
    "css": "https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap",
    "weight": 700
   },
-  "motion": "cinematic",
-  "radius": "round",
+  "motion": "drift",
+  "radius": "soft",
   "home": "practice",
   "pageImages": {
-   "about": "m022",
-   "products": "m023",
-   "services": "m025",
-   "process": "m035",
-   "careers": "m062",
-   "gallery": "m064",
-   "clients": "m069",
-   "team": "m078",
-   "news": "m081",
+   "about": "m017",
+   "products": "m022",
+   "services": "m023",
+   "process": "m081",
+   "careers": "m015",
+   "gallery": "m021",
+   "clients": "m011",
+   "team": "m012",
+   "news": "m014",
    "blog": "m020",
    "contact": "m004"
   },
   "fontPair": "own-lato",
-  "ground": "warm",
-  "brandAccent": "#6b1111",
+  "ground": "plum",
+  "brandAccent": "#901818",
   "mode": "light",
   "rhythm": "ground-first",
-  "shape": "pill",
-  "cards": "glass",
-  "buttons": "pill",
-  "heads": "italic",
-  "eyebrow": "dot",
-  "texture": "none",
+  "shape": "arch",
+  "cards": "outline",
+  "buttons": "square",
+  "heads": "caps",
+  "eyebrow": "index",
+  "texture": "grain",
   "recipe": {
-   "hero": "fullbleed",
-   "about": "layers",
-   "services": "stack",
-   "highlights": "cards",
-   "projects": "wall",
-   "stats": "ticker",
-   "process": "cards",
+   "hero": "arch",
+   "about": "panel",
+   "services": "cards",
+   "highlights": "photo",
+   "projects": "collage",
+   "stats": "rings",
+   "process": "rail",
    "reviews": "spotlight",
-   "logos": "cards",
-   "cta": "card",
+   "logos": "grid",
+   "cta": "minimal",
    "pageHero": "framed",
    "footer": "panel"
   },
   "params": {
    "hero": {
-    "align": "center"
+    "flip": "no",
+    "orn": "line",
+    "plane": "flat"
    },
    "about": {
-    "flip": "no",
-    "ratio": "auto",
-    "orn": "none",
-    "plane": "layered"
-   },
-   "services": {
-    "flip": "no",
+    "flip": "yes",
     "ratio": "tall",
     "orn": "none",
     "plane": "layered"
    },
-   "highlights": {
-    "orn": "none",
+   "services": {
+    "orn": "line",
     "align": "start",
+    "plane": "flat"
+   },
+   "highlights": {
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "line",
     "plane": "layered"
    },
    "projects": {
     "ratio": "auto",
     "orn": "none",
-    "align": "center",
-    "plane": "flat"
-   },
-   "stats": {
-    "flip": "no",
-    "orn": "none"
-   },
-   "process": {
-    "orn": "none",
-    "align": "start",
-    "plane": "flat"
-   },
-   "reviews": {
-    "orn": "none",
-    "align": "start"
-   },
-   "logos": {
-    "orn": "none",
-    "align": "start",
-    "plane": "flat"
-   },
-   "cta": {
-    "flip": "no",
-    "orn": "none",
     "align": "start",
     "plane": "layered"
    },
+   "stats": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "process": {
+    "orn": "line",
+    "align": "start"
+   },
+   "reviews": {
+    "orn": "none",
+    "align": "center"
+   },
+   "logos": {
+    "orn": "grid",
+    "align": "center",
+    "plane": "flat"
+   },
+   "cta": {
+    "orn": "grid",
+    "align": "center"
+   },
    "pageHero": {
     "flip": "no",
-    "orn": "none",
+    "orn": "grid",
     "plane": "layered"
    },
    "footer": {
     "orn": "none",
-    "align": "center",
+    "align": "start",
     "plane": "layered"
    },
    "motion": {
-    "reveal": "rise",
-    "pace": "brisk"
+    "reveal": "slide",
+    "pace": "even"
    }
   },
   "layout": {
    "hero": {
-    "variant": "fullbleed",
+    "variant": "arch",
     "params": {
-     "align": "center"
+     "flip": "no",
+     "orn": "line",
+     "plane": "flat"
     }
    },
    "about": {
-    "variant": "layers",
+    "variant": "panel",
     "params": {
-     "flip": "no",
-     "ratio": "auto",
-     "orn": "none",
-     "plane": "layered"
-    }
-   },
-   "services": {
-    "variant": "stack",
-    "params": {
-     "flip": "no",
+     "flip": "yes",
      "ratio": "tall",
      "orn": "none",
      "plane": "layered"
     }
    },
-   "highlights": null,
-   "projects": {
-    "variant": "wall",
+   "services": {
+    "variant": "cards",
     "params": {
-     "ratio": "auto",
-     "orn": "none",
-     "align": "center",
+     "orn": "line",
+     "align": "start",
      "plane": "flat"
     }
    },
-   "stats": {
-    "variant": "ticker",
+   "highlights": {
+    "variant": "photo",
     "params": {
      "flip": "no",
-     "orn": "none"
+     "ratio": "wide",
+     "orn": "line",
+     "plane": "layered"
+    }
+   },
+   "projects": {
+    "variant": "collage",
+    "params": {
+     "ratio": "auto",
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    }
+   },
+   "stats": {
+    "variant": "rings",
+    "params": {
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
     }
    },
    "process": null,
    "reviews": null,
    "logos": null,
    "cta": {
-    "variant": "card",
+    "variant": "minimal",
     "params": {
-     "flip": "no",
-     "orn": "none",
-     "align": "start",
-     "plane": "layered"
+     "orn": "grid",
+     "align": "center"
     }
    },
    "pageHero": {
     "variant": "framed",
     "params": {
      "flip": "no",
-     "orn": "none",
+     "orn": "grid",
      "plane": "layered"
     }
    },
@@ -505,64 +619,64 @@
     "variant": "panel",
     "params": {
      "orn": "none",
-     "align": "center",
+     "align": "start",
      "plane": "layered"
     }
    },
    "motion": {
-    "variant": "cinematic",
+    "variant": "drift",
     "params": {
-     "reveal": "rise",
-     "pace": "brisk"
+     "reveal": "slide",
+     "pace": "even"
     }
    }
   },
-  "note": "The design uses warm, luxurious tones, premium glass cards and rounded elements that echo FBM Interiors’ rich red palette and 15‑year legacy of elegant craftsmanship. (chosen by openai/gpt-oss-120b; brand colours #901818, #c01818, #a81818, #d5191a, #a886cd)"
+  "note": "The deep plum ground and rich crimson accent create a sophisticated, premium atmosphere that complements FBM Interiors' 15+ years of experience and elegant residential focus. (chosen by qwen/qwen3.8-27b; brand colours #901818, #c01818, #a81818, #d5191a, #a886cd)"
  },
  "contrast": [
   {
    "pair": "ink on bg",
-   "ratio": 15.92
+   "ratio": 15.82
   },
   {
    "pair": "muted on bg",
-   "ratio": 7.88
+   "ratio": 7.63
   },
   {
    "pair": "muted on surface",
-   "ratio": 7.19
+   "ratio": 7.02
   },
   {
    "pair": "accentText on bg",
-   "ratio": 5.72
+   "ratio": 5.55
   },
   {
    "pair": "accentText on surface",
-   "ratio": 5.22
+   "ratio": 5.1
   },
   {
    "pair": "accentInk on accent",
-   "ratio": 12.26
+   "ratio": 9.01
   },
   {
    "pair": "paperInk on paper",
-   "ratio": 15.53
+   "ratio": 15.84
   },
   {
    "pair": "paperMuted on paper",
-   "ratio": 5.5
+   "ratio": 5.28
   },
   {
    "pair": "paperAccent on paper",
-   "ratio": 10.92
+   "ratio": 8.03
   },
   {
    "pair": "paperMuted on paperSurface",
-   "ratio": 4.79
+   "ratio": 4.61
   },
   {
    "pair": "paperAccent on paperSurface",
-   "ratio": 9.53
+   "ratio": 7.01
   }
  ]
 }

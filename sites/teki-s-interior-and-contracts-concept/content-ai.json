@@ -1,23 +1,32 @@
 {
  "photos": {
-  "source": "gemini-3.8-flash",
-  "hero": "m001",
-  "intro": "m003",
+  "source": "size rules (no vision model)",
+  "hero": "m003",
+  "intro": "m004",
   "featured": [
    "m001",
    "m002"
   ],
   "logos": [],
   "people": [],
-  "decorative": [],
-  "notes": "All four images are high-quality, professional interior design renders and photographs."
+  "decorative": []
  },
  "rounds": [
   {
    "round": 1,
-   "model": "gemini-3.8-flash",
+   "model": "openai/gpt-oss-120b",
+   "problems": [
+    "services: [\"/\",19] is a list: add an item index"
+   ],
+   "unused": null,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 2,
+   "model": "qwen/qwen3.8-27b",
    "problems": [],
-   "unused": 7,
+   "unused": 4,
    "bigUnused": 0,
    "dropped": []
   }
@@ -29,20 +38,17 @@
    "hero",
    "intro",
    "services",
-   "highlights",
-   "featured",
+   "stats",
    "testimonials",
-   "products",
    "process",
    "contact"
   ],
-  "unused": 7,
+  "unused": 4,
   "pages": [
    "/ (home)"
   ],
   "pageNotes": [
    "process: their site has no page for it, so it is shown on the home page",
-   "products: their site has no page for it, so it is shown on the home page",
    "contact: their site has no page for it, so it is shown on the home page"
   ]
  }

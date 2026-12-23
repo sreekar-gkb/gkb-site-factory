@@ -1,13 +1,12 @@
 {
- "source": "gemini-3.8-flash",
- "hero": "m001",
- "intro": "m003",
+ "source": "size rules (no vision model)",
+ "hero": "m003",
+ "intro": "m004",
  "featured": [
   "m001",
   "m002"
  ],
  "logos": [],
  "people": [],
- "decorative": [],
- "notes": "All four images are high-quality, professional interior design renders and photographs."
+ "decorative": []
 }

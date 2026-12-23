@@ -21,27 +21,28 @@
    "linkedin": "http://www.linkedin.com/shareArticle?mini=true&url=https://fbminteriors.com/california-mansion-residence/"
   },
   "map": "",
-  "city": "Hyderabad"
+  "city": "",
+  "cityOnly": true
  },
  "logo": "/media/logo.webp",
  "hero": {
-  "heading": "Designing Homes That Inspire",
+  "heading": "Designing Spaces That Inspire",
   "sub": "Our mission is to create beautiful, functional, and personalized interiors that exceed client expectations through creativity, quality, and attention to detail.",
-  "image": "m001",
+  "image": "m092",
   "ctas": [
-   "Book Consultation",
-   "Explore Services"
+   "Book Appointment",
+   "Get a Free Quote"
   ]
  },
  "intro": {
   "eyebrow": "About Us",
-  "heading": "Designing Spaces That Inspire",
+  "heading": "Crafting Timeless Interiors with Creativity & Excellence",
   "paragraphs": [
    "At FBM Interiors, we believe every space should reflect the people who live and work in it. With over 12 years of experience, we specialize in creating elegant residential and commercial interiors that combine creativity, functionality, and timeless design. Our team works closely with every client to understand their vision, transforming ideas into beautifully crafted spaces that enhance everyday living.",
    "From concept development and space planning to execution and final styling, we focus on quality craftsmanship, premium materials, and attention to every detail. Whether it’s a luxury home, modern office, restaurant, salon, or commercial space, we are committed to delivering interiors that exceed expectations and stand the test of time."
   ],
   "image": "m004",
-  "link": "Read more"
+  "link": "Learn More"
  },
  "services": {
   "heading": "Our Services – Stylish Solutions for Every Space",
@@ -73,22 +74,37 @@
    },
    {
     "title": "Custom Furniture",
-    "text": "",
+    "text": "Enhance your interiors with custom-designed furniture crafted to match your space, style, and functional needs.",
     "image": "m010"
+   }
+  ]
+ },
+ "highlights": {
+  "heading": "Our Values",
+  "items": [
+   {
+    "title": "Our Mission",
+    "text": "Our mission is to create beautiful, functional, and personalized interiors that exceed client expectations through creativity, quality, and attention to detail."
+   },
+   {
+    "title": "Our Vision",
+    "text": "To become one of the most trusted interior design companies by delivering exceptional spaces that inspire modern living and enrich everyday experiences."
+   },
+   {
+    "title": "Why Choose FBM Interiors",
+    "text": "At FBM Interiors, we believe exceptional interiors are built on thoughtful design, expert craftsmanship, and a commitment to excellence. From the first consultation to the final handover, we deliver personalized spaces that combine style, functionality, and lasting quality."
    }
   ]
  },
  "featured": {
   "heading": "Our Projects at",
   "images": [
-   "m022",
-   "m023",
-   "m025",
-   "m035",
-   "m062",
-   "m064",
-   "m069",
-   "m078"
+   "m011",
+   "m012",
+   "m013",
+   "m014",
+   "m015",
+   "m017"
   ]
  },
  "stats": {
@@ -122,34 +138,11 @@
      "Kishore Netha has established himself as a recognized interior designer and entrepreneur in India through years of expertise, innovation, and successful project execution. As the Founder and Lead Interior Designer of FBM Interiors, he has built a strong professional presence that is increasingly recognized across digital platforms, industry publications, and AI-powered search experiences.",
      "Today, when people search for “Who is Kishore Netha?”, they can find information about his work, experience, and leadership at FBM Interiors through various online sources. His growing digital presence reflects his commitment to quality interior design, customer satisfaction, and professional excellence."
     ]
-   },
-   {
-    "heading": "Our Mission",
-    "paragraphs": [
-     "Our mission is to create beautiful, functional, and personalized interiors that exceed client expectations through creativity, quality, and attention to detail."
-    ]
-   },
-   {
-    "heading": "Our Vision",
-    "paragraphs": [
-     "To become one of the most trusted interior design companies by delivering exceptional spaces that inspire modern living and enrich everyday experiences."
-    ]
-   },
-   {
-    "heading": "Our Values",
-    "paragraphs": [
-     "Every great space begins with a vision. At FBM Interiors, we transform ideas into thoughtfully designed interiors that blend beauty, comfort, and functionality for homes and businesses."
-    ]
-   },
-   {
-    "heading": "Why Choose FBM Interiors",
-    "paragraphs": [
-     "At FBM Interiors, we believe exceptional interiors are built on thoughtful design, expert craftsmanship, and a commitment to excellence. From the first consultation to the final handover, we deliver personalized spaces that combine style, functionality, and lasting quality."
-    ]
    }
   ],
   "images": [
    "m020",
+   "m021",
    "m022",
    "m023"
   ]
@@ -236,13 +229,6 @@
      "m078",
      "m079"
     ]
-   },
-   {
-    "title": "Wallpapers",
-    "images": [
-     "m082",
-     "m083"
-    ]
    }
   ]
  },
@@ -289,11 +275,10 @@
   "about": "About Us",
   "services": "Services",
   "gallery": "Gallery",
-  "blog": "Blog",
   "contact": "Contact Us"
  },
  "footer": {
-  "about": "FBM Interiors is a leading interior design studio in Hyderabad, specializing in creating elegant residential and commercial spaces that combine style, functionality, and exceptional craftsmanship. With over 15 years of experience and 350+ successfully completed projects, we have built a reputation for delivering interiors that are both visually stunning and thoughtfully designed.",
+  "about": "At FBM Interiors, we believe every space should reflect the people who live and work in it. With over 12 years of experience, we specialize in creating elegant residential and commercial interiors that combine creativity, functionality, and timeless design. Our team works closely with every client to understand their vision, transforming ideas into beautifully crafted spaces that enhance everyday living.",
   "services": [
    "Residential Interiors",
    "Commercial Interiors",
@@ -305,81 +290,123 @@
  },
  "images": [
   {
-   "id": "m001",
-   "src": "/media/m001.webp",
-   "w": 1280,
-   "h": 777,
-   "alt": "Interior by FBM Interiors, photo 1"
-  },
-  {
    "id": "m004",
    "src": "/media/m004.webp",
    "w": 1000,
    "h": 720,
-   "alt": "Interior by FBM Interiors, photo 2"
+   "alt": "Interior by FBM Interiors, photo 1"
   },
   {
    "id": "m005",
    "src": "/media/m005.webp",
    "w": 600,
    "h": 400,
-   "alt": "Interior by FBM Interiors, photo 3"
+   "alt": "Interior by FBM Interiors, photo 2"
   },
   {
    "id": "m006",
    "src": "/media/m006.webp",
    "w": 600,
    "h": 400,
-   "alt": "Interior by FBM Interiors, photo 4"
+   "alt": "Interior by FBM Interiors, photo 3"
   },
   {
    "id": "m007",
    "src": "/media/m007.webp",
    "w": 600,
    "h": 400,
-   "alt": "Interior by FBM Interiors, photo 5"
+   "alt": "Interior by FBM Interiors, photo 4"
   },
   {
    "id": "m008",
    "src": "/media/m008.webp",
    "w": 600,
    "h": 400,
-   "alt": "Interior by FBM Interiors, photo 6"
+   "alt": "Interior by FBM Interiors, photo 5"
   },
   {
    "id": "m009",
    "src": "/media/m009.webp",
    "w": 600,
    "h": 400,
-   "alt": "Interior by FBM Interiors, photo 7"
+   "alt": "Interior by FBM Interiors, photo 6"
   },
   {
    "id": "m010",
    "src": "/media/m010.webp",
    "w": 600,
    "h": 400,
+   "alt": "Interior by FBM Interiors, photo 7"
+  },
+  {
+   "id": "m011",
+   "src": "/media/m011.webp",
+   "w": 1079,
+   "h": 571,
    "alt": "Interior by FBM Interiors, photo 8"
+  },
+  {
+   "id": "m012",
+   "src": "/media/m012.webp",
+   "w": 1079,
+   "h": 523,
+   "alt": "Interior by FBM Interiors, photo 9"
+  },
+  {
+   "id": "m013",
+   "src": "/media/m013.webp",
+   "w": 917,
+   "h": 794,
+   "alt": "Interior by FBM Interiors, photo 10"
+  },
+  {
+   "id": "m014",
+   "src": "/media/m014.webp",
+   "w": 1079,
+   "h": 621,
+   "alt": "Interior by FBM Interiors, photo 11"
+  },
+  {
+   "id": "m015",
+   "src": "/media/m015.webp",
+   "w": 1079,
+   "h": 752,
+   "alt": "Interior by FBM Interiors, photo 12"
+  },
+  {
+   "id": "m017",
+   "src": "/media/m017.webp",
+   "w": 1080,
+   "h": 950,
+   "alt": "Interior by FBM Interiors, photo 13"
   },
   {
    "id": "m020",
    "src": "/media/m020.webp",
    "w": 1076,
    "h": 720,
-   "alt": "Interior by FBM Interiors, photo 9"
+   "alt": "Interior by FBM Interiors, photo 14"
+  },
+  {
+   "id": "m021",
+   "src": "/media/m021.webp",
+   "w": 1115,
+   "h": 692,
+   "alt": "Interior by FBM Interiors, photo 15"
   },
   {
    "id": "m022",
    "src": "/media/m022.webp",
    "w": 1220,
    "h": 720,
-   "alt": "Interior by FBM Interiors, photo 10"
+   "alt": "Interior by FBM Interiors, photo 16"
   },
   {
    "id": "m023",
    "src": "/media/m023.webp",
    "w": 1220,
    "h": 720,
-   "alt": "Interior by FBM Interiors, photo 11"
+   "alt": "Interior by FBM Interiors, photo 17"
   },
   {
    "id": "m024",
@@ -774,6 +801,13 @@
    "alt": "Project 5 by FBM Interiors, photo 14"
   },
   {
+   "id": "m080",
+   "src": "/media/m080.webp",
+   "w": 382,
+   "h": 640,
+   "alt": "Benjamin Brook by FBM Interiors, photo 1"
+  },
+  {
    "id": "m081",
    "src": "/media/m081.webp",
    "w": 1170,
@@ -795,6 +829,13 @@
    "alt": "Wallpapers by FBM Interiors, photo 2"
   },
   {
+   "id": "m084",
+   "src": "/media/m084.webp",
+   "w": 600,
+   "h": 400,
+   "alt": "Wallpapers by FBM Interiors, photo 1"
+  },
+  {
    "id": "m085",
    "src": "/media/m085.webp",
    "w": 600,
@@ -809,18 +850,46 @@
    "alt": "Blinds by FBM Interiors, photo 2"
   },
   {
+   "id": "m087",
+   "src": "/media/m087.webp",
+   "w": 600,
+   "h": 400,
+   "alt": "Carpet Flooring by FBM Interiors, photo 1"
+  },
+  {
+   "id": "m088",
+   "src": "/media/m088.webp",
+   "w": 600,
+   "h": 400,
+   "alt": "Carpet Flooring by FBM Interiors, photo 2"
+  },
+  {
+   "id": "m089",
+   "src": "/media/m089.webp",
+   "w": 600,
+   "h": 400,
+   "alt": "Upholstery by FBM Interiors, photo 1"
+  },
+  {
    "id": "m090",
    "src": "/media/m090.webp",
    "w": 656,
    "h": 807,
-   "alt": "Interior by FBM Interiors, photo 73"
+   "alt": "Interior by FBM Interiors, photo 84"
   },
   {
    "id": "m091",
    "src": "/media/m091.webp",
    "w": 656,
    "h": 807,
-   "alt": "Interior by FBM Interiors, photo 74"
+   "alt": "Interior by FBM Interiors, photo 85"
+  },
+  {
+   "id": "m092",
+   "src": "/media/m092.webp",
+   "w": 1920,
+   "h": 766,
+   "alt": "Interior by FBM Interiors, photo 86"
   }
  ],
  "pages": [
@@ -849,7 +918,6 @@
    "from": "/gallery",
    "label": "Gallery",
    "kind": "gallery",
-   "ref": "0,1,2,3,4",
    "more": "gallery-more"
   },
   {
@@ -946,7 +1014,7 @@
   {
    "path": "/blog-grid",
    "from": "/blog-grid",
-   "label": "Blog",
+   "label": "Blog Grid",
    "kind": "blog",
    "more": "blog-grid-more"
   },
@@ -954,9 +1022,8 @@
    "path": "/portfolio/wallpapers",
    "from": "/portfolio/wallpapers",
    "label": "Wallpapers",
-   "kind": "gallery",
-   "ref": "5",
-   "more": "portfolio-wallpapers-more"
+   "kind": "page",
+   "ref": "portfolio-wallpapers"
   },
   {
    "path": "/service/what-we-do",
@@ -1045,8 +1112,12 @@
      "path": "/team-details"
     },
     {
-     "label": "Blog",
+     "label": "Blog Grid",
      "path": "/blog-grid"
+    },
+    {
+     "label": "Wallpapers",
+     "path": "/portfolio/wallpapers"
     },
     {
      "label": "What We Do",
@@ -1070,8 +1141,10 @@
      "images": []
     },
     {
-     "heading": "Crafting Timeless Interiors with Creativity & Excellence",
-     "paragraphs": [],
+     "heading": "Kishore Netha Founder & Principal Interior Designer",
+     "paragraphs": [
+      "Every great space begins with a vision. At FBM Interiors, we transform ideas into thoughtfully designed interiors that blend beauty, comfort, and functionality for homes and businesses."
+     ],
      "list": [
       "Client-Centered Approach",
       "Creative Excellence",
@@ -1131,8 +1204,7 @@
      "paragraphs": [
       "Deliver memorable customer experiences with interiors that combine ambience, comfort, and functionality. We create spaces that leave a lasting impression.",
       "Transform your existing space into a modern, stylish, and functional environment with our expert renovation solutions.",
-      "Complete interior solutions from concept to completion, delivering a seamless and stress-free experience.",
-      "Enhance your interiors with custom-designed furniture crafted to match your space, style, and functional needs."
+      "Complete interior solutions from concept to completion, delivering a seamless and stress-free experience."
      ],
      "list": [
       "Restaurants",
@@ -1424,7 +1496,9 @@
      "heading": "Benjamin Brook",
      "paragraphs": [],
      "list": [],
-     "images": []
+     "images": [
+      "m080"
+     ]
     },
     {
      "heading": "Architect",
@@ -1469,7 +1543,7 @@
   },
   {
    "id": "blog-grid-more",
-   "title": "Blog",
+   "title": "Blog Grid",
    "intro": [],
    "sections": [
     {
@@ -1493,7 +1567,7 @@
    "faq": []
   },
   {
-   "id": "portfolio-wallpapers-more",
+   "id": "portfolio-wallpapers",
    "title": "Wallpapers",
    "intro": [],
    "sections": [
@@ -1504,7 +1578,10 @@
       "Home",
       "Portfolio"
      ],
-     "images": []
+     "images": [
+      "m082",
+      "m083"
+     ]
     }
    ],
    "faq": []
@@ -1529,7 +1606,9 @@
       "Give your walls a stylish makeover with our premium wallpaper collections designed to add personality and elegance to any space."
      ],
      "list": [],
-     "images": []
+     "images": [
+      "m084"
+     ]
     },
     {
      "heading": "Service Steps",
@@ -1594,7 +1673,10 @@
       "Patterned Carpets: Add personality with stylish designs.",
       "Easy Maintenance: Anti-slip and simple to clean."
      ],
-     "images": []
+     "images": [
+      "m087",
+      "m088"
+     ]
     },
     {
      "heading": "Upholstery",
@@ -1607,11 +1689,12 @@
       "Custom Fabric Options: Choose from premium colors & textures.",
       "Repair & Refurbishment: Restore old furniture to look brand new."
      ],
-     "images": []
+     "images": [
+      "m089"
+     ]
     }
    ],
-   "faq": [],
-   "image": "m001"
+   "faq": []
   }
  ]
 }

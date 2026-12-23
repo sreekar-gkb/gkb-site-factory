@@ -1,17 +1,17 @@
 {
  "palette": {
-  "bg": "#161310",
-  "surface": "#211c18",
-  "raised": "#2c2620",
-  "ink": "#f2ede9",
-  "muted": "#afa8a1",
-  "accent": "#6b1111",
+  "bg": "#161016",
+  "surface": "#211821",
+  "raised": "#2c202c",
+  "ink": "#f2e9f2",
+  "muted": "#afa1af",
+  "accent": "#901818",
   "accentInk": "#ffffff",
-  "accentText": "#e76666",
+  "accentText": "#e56161",
   "paper": "#f8f0f0",
-  "paperInk": "#1e1915",
-  "paperMuted": "#67605c",
-  "paperAccent": "#6b1111"
+  "paperInk": "#1e151e",
+  "paperMuted": "#6d606d",
+  "paperAccent": "#901818"
  },
  "fonts": {
   "display": "Lato",
@@ -19,168 +19,180 @@
   "css": "https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap",
   "weight": 700
  },
- "motion": "cinematic",
- "radius": "round",
+ "motion": "drift",
+ "radius": "soft",
  "home": "practice",
  "pageImages": {
-  "about": "m022",
-  "products": "m023",
-  "services": "m001",
-  "process": "m001",
-  "careers": "m001",
-  "gallery": "m001",
-  "clients": "m001",
-  "team": "m001",
-  "news": "m081",
-  "blog": "m001",
-  "contact": "m001"
+  "about": "m092",
+  "products": "m022",
+  "services": "m023",
+  "process": "m081",
+  "careers": "m092",
+  "gallery": "m021",
+  "clients": "m092",
+  "team": "m092",
+  "news": "m092",
+  "blog": "m092",
+  "contact": "m092"
  },
  "fontPair": "own-lato",
- "ground": "warm",
- "brandAccent": "#6b1111",
+ "ground": "plum",
+ "brandAccent": "#901818",
  "mode": "light",
  "rhythm": "ground-first",
- "shape": "pill",
- "cards": "glass",
- "buttons": "pill",
- "heads": "italic",
- "eyebrow": "dot",
- "texture": "none",
+ "shape": "arch",
+ "cards": "outline",
+ "buttons": "square",
+ "heads": "caps",
+ "eyebrow": "index",
+ "texture": "grain",
  "recipe": {
-  "hero": "fullbleed",
-  "about": "layers",
-  "services": "stack",
-  "highlights": "cards",
-  "projects": "wall",
-  "stats": "ticker",
-  "process": "cards",
+  "hero": "arch",
+  "about": "panel",
+  "services": "cards",
+  "highlights": "photo",
+  "projects": "collage",
+  "stats": "rings",
+  "process": "rail",
   "reviews": "spotlight",
-  "logos": "cards",
-  "cta": "photo",
+  "logos": "grid",
+  "cta": "minimal",
   "pageHero": "framed",
   "footer": "panel"
  },
  "params": {
   "hero": {
-   "align": "center"
+   "flip": "no",
+   "orn": "line",
+   "plane": "flat"
   },
   "about": {
-   "flip": "no",
-   "ratio": "auto",
-   "orn": "none",
-   "plane": "layered"
-  },
-  "services": {
-   "flip": "no",
+   "flip": "yes",
    "ratio": "tall",
    "orn": "none",
    "plane": "layered"
   },
-  "highlights": {
-   "orn": "none",
+  "services": {
+   "orn": "line",
    "align": "start",
+   "plane": "flat"
+  },
+  "highlights": {
+   "flip": "no",
+   "ratio": "wide",
+   "orn": "line",
    "plane": "layered"
   },
   "projects": {
    "ratio": "auto",
    "orn": "none",
+   "align": "start",
+   "plane": "layered"
+  },
+  "stats": {
+   "orn": "none",
    "align": "center",
    "plane": "flat"
   },
-  "stats": {
-   "flip": "no",
-   "orn": "none"
-  },
   "process": {
-   "orn": "none",
-   "align": "start",
-   "plane": "flat"
+   "orn": "line",
+   "align": "start"
   },
   "reviews": {
    "orn": "none",
-   "align": "start"
+   "align": "center"
   },
   "logos": {
-   "orn": "none",
-   "align": "start",
+   "orn": "grid",
+   "align": "center",
    "plane": "flat"
   },
   "cta": {
-   "ratio": "tall",
-   "align": "start"
+   "orn": "grid",
+   "align": "center"
   },
   "pageHero": {
    "flip": "no",
-   "orn": "none",
+   "orn": "grid",
    "plane": "layered"
   },
   "footer": {
    "orn": "none",
-   "align": "center",
+   "align": "start",
    "plane": "layered"
   },
   "motion": {
-   "reveal": "rise",
-   "pace": "brisk"
+   "reveal": "slide",
+   "pace": "even"
   }
  },
  "layout": {
   "hero": {
-   "variant": "fullbleed",
+   "variant": "arch",
    "params": {
-    "align": "center"
+    "flip": "no",
+    "orn": "line",
+    "plane": "flat"
    }
   },
   "about": {
-   "variant": "layers",
+   "variant": "panel",
    "params": {
-    "flip": "no",
-    "ratio": "auto",
-    "orn": "none",
-    "plane": "layered"
-   }
-  },
-  "services": {
-   "variant": "stack",
-   "params": {
-    "flip": "no",
+    "flip": "yes",
     "ratio": "tall",
     "orn": "none",
     "plane": "layered"
    }
   },
-  "highlights": null,
-  "projects": {
-   "variant": "wall",
+  "services": {
+   "variant": "cards",
    "params": {
-    "ratio": "auto",
-    "orn": "none",
-    "align": "center",
+    "orn": "line",
+    "align": "start",
     "plane": "flat"
    }
   },
-  "stats": {
-   "variant": "ticker",
+  "highlights": {
+   "variant": "photo",
    "params": {
     "flip": "no",
-    "orn": "none"
+    "ratio": "wide",
+    "orn": "line",
+    "plane": "layered"
+   }
+  },
+  "projects": {
+   "variant": "collage",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   }
+  },
+  "stats": {
+   "variant": "rings",
+   "params": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
    }
   },
   "process": null,
   "reviews": null,
   "logos": null,
   "cta": {
-   "variant": "photo",
+   "variant": "minimal",
    "params": {
-    "ratio": "tall",
-    "align": "start"
+    "orn": "grid",
+    "align": "center"
    }
   },
   "pageHero": {
    "variant": "framed",
    "params": {
     "flip": "no",
-    "orn": "none",
+    "orn": "grid",
     "plane": "layered"
    }
   },
@@ -188,17 +200,17 @@
    "variant": "panel",
    "params": {
     "orn": "none",
-    "align": "center",
+    "align": "start",
     "plane": "layered"
    }
   },
   "motion": {
-   "variant": "cinematic",
+   "variant": "drift",
    "params": {
-    "reveal": "rise",
-    "pace": "brisk"
+    "reveal": "slide",
+    "pace": "even"
    }
   }
  },
- "note": "The design uses warm, luxurious tones, premium glass cards and rounded elements that echo FBM Interiors’ rich red palette and 15‑year legacy of elegant craftsmanship. (chosen by openai/gpt-oss-120b; brand colours #901818, #c01818, #a81818, #d5191a, #a886cd)"
+ "note": "The deep plum ground and rich crimson accent create a sophisticated, premium atmosphere that complements FBM Interiors' 15+ years of experience and elegant residential focus. (chosen by qwen/qwen3.8-27b; brand colours #901818, #c01818, #a81818, #d5191a, #a886cd)"
 }

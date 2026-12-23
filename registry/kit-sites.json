@@ -3422,5 +3422,181 @@
    }
   },
   "built": "2026-12-22"
+ },
+ {
+  "project": "teki-s-interior-and-contracts-concept",
+  "slug": "069-teki-s-interior-and-contra",
+  "name": "Teki's Interior and Contracts",
+  "url": "https://teki-s-interior-and-contracts-concept.pages.dev",
+  "fontPair": "own-playfair-display-inter",
+  "ground": "plum",
+  "accent": "#facc15",
+  "mode": "light",
+  "shape": "arch",
+  "cards": "solid",
+  "buttons": "pill",
+  "heads": "caps",
+  "eyebrow": "none",
+  "texture": "grain",
+  "rhythm": "ground-first",
+  "recipe": {
+   "hero": "arch",
+   "about": "statement",
+   "services": "cards",
+   "highlights": "statement",
+   "projects": "grid",
+   "stats": "cards",
+   "process": "cards",
+   "reviews": "carousel",
+   "logos": "cards",
+   "cta": "minimal",
+   "pageHero": "centered",
+   "footer": "panel"
+  },
+  "motion": "lively",
+  "params": {
+   "hero": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "flat"
+   },
+   "about": {
+    "orn": "grid",
+    "plane": "layered"
+   },
+   "services": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "highlights": {
+    "orn": "none",
+    "align": "center"
+   },
+   "projects": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "stats": {
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   },
+   "process": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "reviews": {
+    "orn": "none",
+    "plane": "layered"
+   },
+   "logos": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "cta": {
+    "orn": "grid",
+    "align": "center"
+   },
+   "pageHero": {
+    "ratio": "auto",
+    "orn": "line",
+    "plane": "flat"
+   },
+   "footer": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "motion": {
+    "reveal": "rise",
+    "pace": "brisk"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "arch",
+    "params": {
+     "flip": "no",
+     "orn": "line",
+     "plane": "flat"
+    }
+   },
+   "about": {
+    "variant": "statement",
+    "params": {
+     "orn": "grid",
+     "plane": "layered"
+    }
+   },
+   "services": {
+    "variant": "cards",
+    "params": {
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    }
+   },
+   "highlights": null,
+   "projects": null,
+   "stats": {
+    "variant": "cards",
+    "params": {
+     "orn": "none",
+     "align": "center",
+     "plane": "layered"
+    }
+   },
+   "process": {
+    "variant": "cards",
+    "params": {
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    }
+   },
+   "reviews": {
+    "variant": "carousel",
+    "params": {
+     "orn": "none",
+     "plane": "layered"
+    }
+   },
+   "logos": null,
+   "cta": {
+    "variant": "minimal",
+    "params": {
+     "orn": "grid",
+     "align": "center"
+    }
+   },
+   "pageHero": {
+    "variant": "centered",
+    "params": {
+     "ratio": "auto",
+     "orn": "line",
+     "plane": "flat"
+    }
+   },
+   "footer": {
+    "variant": "panel",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    }
+   },
+   "motion": {
+    "variant": "lively",
+    "params": {
+     "reveal": "rise",
+     "pace": "brisk"
+    }
+   }
+  },
+  "built": "2026-12-23"
  }
 ]

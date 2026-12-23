@@ -2,7 +2,7 @@
  "business": {
   "name": "Teki's Interior and Contracts",
   "tagline": "TEKI'S Interior & Contracts — Professional interior design and contracting company specializing in modular kitchens, commercial interiors, and contract works.",
-  "description": "And create stunning interiors.",
+  "description": "WHAT WE DO",
   "website": "https://tekisinteriorscontracts.com/",
   "phones": [
    "+91 63017 80982",
@@ -16,12 +16,12 @@
   "hours": "",
   "socials": {},
   "map": "",
-  "city": "Hyderabad"
+  "city": ""
  },
  "logo": "/media/logo.webp",
  "hero": {
   "heading": "Design Your Dream Home",
-  "sub": "And create stunning interiors.",
+  "sub": "Click any design to get instant details on WhatsApp",
   "image": "m001",
   "ctas": [
    "Call Now",
@@ -29,61 +29,50 @@
   ]
  },
  "intro": {
-  "eyebrow": "What Sets Us Apart",
-  "heading": "Our Specialties",
+  "eyebrow": "About",
+  "heading": "Our Services",
   "paragraphs": [
    "Acrylic Cream & Blue Finish Kitchens",
    "Modern False & Floating Ceilings",
    "Luxury Marble & Texture Finishes",
    "Elegant White & Aqua Theme Concepts"
   ],
-  "image": "m003",
-  "link": "Explore Designs"
+  "image": "m002",
+  "link": "Read more"
  },
  "services": {
   "heading": "Our Services",
   "items": [
    {
     "title": "Modular Kitchen Designs",
-    "text": ""
+    "text": "✓ Acrylic Finish Kitchens",
+    "image": "m003"
    },
    {
     "title": "Commercial Interiors",
-    "text": ""
+    "text": "✓ Office Interiors",
+    "image": "m004"
    },
    {
     "title": "Contract Works",
-    "text": ""
+    "text": "✓ Experienced & Skilled Team"
    }
   ]
  },
- "highlights": {
-  "heading": "Brands We Trust",
+ "stats": {
   "items": [
    {
-    "title": "Plywood",
-    "text": "Premium grade plywood for lasting durability"
+    "value": "2.34 Lakhs",
+    "label": "Starts at @ ₹2.34 Lakhs*"
    },
    {
-    "title": "Laminates / Acrylics / Veneers",
-    "text": "Stunning surface finishes for every taste"
+    "value": "3.59 Lakhs",
+    "label": "Starts at @ ₹3.59 Lakhs*"
    },
    {
-    "title": "Hardware & Kitchen Accessories",
-    "text": "Precision-engineered fittings & mechanisms"
-   },
-   {
-    "title": "False Ceiling",
-    "text": "Industry-standard ceiling solutions"
+    "value": "4.59 Lakhs",
+    "label": "Starts at @ ₹4.59 Lakhs*"
    }
-  ]
- },
- "featured": {
-  "heading": "Our Specialties",
-  "images": [
-   "m001",
-   "m002",
-   "m004"
   ]
  },
  "testimonials": {
@@ -127,41 +116,8 @@
    }
   ]
  },
- "products": {
-  "heading": "Design Your Dream Home",
-  "intro": [],
-  "groups": [
-   {
-    "title": "1 Bhk",
-    "paragraphs": [
-     "Starts at @ ₹2.34 Lakhs*"
-    ],
-    "images": [
-     "m002"
-    ]
-   },
-   {
-    "title": "2 Bhk ⭐",
-    "paragraphs": [
-     "Starts at @ ₹3.59 Lakhs*"
-    ],
-    "images": [
-     "m003"
-    ]
-   },
-   {
-    "title": "3 Bhk",
-    "paragraphs": [
-     "Starts at @ ₹4.59 Lakhs*"
-    ],
-    "images": [
-     "m004"
-    ]
-   }
-  ]
- },
  "process": {
-  "heading": "How It Works",
+  "heading": "Simple Process",
   "intro": "",
   "steps": [
    {
@@ -182,9 +138,13 @@
   "heading": "Let's Collaborate!",
   "intro": "And create stunning interiors."
  },
- "labels": {},
+ "labels": {
+  "services": "Our Services",
+  "process": "Our Process",
+  "contact": "Contact Us"
+ },
  "footer": {
-  "about": "We partner with industry-leading brands to ensure durability, aesthetics, and premium quality in every project.",
+  "about": "WHAT WE DO",
   "services": [
    "Modular Kitchen Designs",
    "Commercial Interiors",
@@ -204,21 +164,21 @@
    "src": "/media/m002.webp",
    "w": 850,
    "h": 567,
-   "alt": "1 Bhk by Teki's Interior and Contracts, photo 1"
+   "alt": "Interior by Teki's Interior and Contracts, photo 2"
   },
   {
    "id": "m003",
    "src": "/media/m003.webp",
    "w": 1920,
    "h": 1280,
-   "alt": "2 Bhk ⭐ by Teki's Interior and Contracts, photo 1"
+   "alt": "Interior by Teki's Interior and Contracts, photo 3"
   },
   {
    "id": "m004",
    "src": "/media/m004.webp",
    "w": 1920,
    "h": 1280,
-   "alt": "3 Bhk by Teki's Interior and Contracts, photo 1"
+   "alt": "Interior by Teki's Interior and Contracts, photo 4"
   }
  ],
  "pages": [

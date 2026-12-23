@@ -20,50 +20,52 @@
  "round1": {
   "choice": {
    "accent": "#b18543",
-   "ground": "neutral",
+   "ground": "espresso",
    "fontPair": "own-playfair-display-inter",
-   "motion": "cinematic",
-   "radius": "sharp",
+   "motion": "calm",
+   "radius": "soft",
    "mode": "light",
    "rhythm": "ground-first",
-   "shape": "rect",
-   "cards": "outline",
-   "buttons": "square",
-   "heads": "caps",
-   "eyebrow": "index",
+   "shape": "soft",
+   "cards": "lifted",
+   "buttons": "soft",
+   "heads": "normal",
+   "eyebrow": "line",
    "texture": "grain",
    "recipe": {
-    "hero": "panorama",
-    "about": "statement",
-    "services": "stack",
-    "highlights": "ribbon",
+    "hero": "split",
+    "about": "panel",
+    "services": "accordion",
+    "highlights": "split",
     "projects": "mosaic",
-    "stats": "band",
-    "process": "ladder",
-    "reviews": "split",
+    "stats": "cards",
+    "process": "steps",
+    "reviews": "carousel",
     "logos": "wall",
-    "cta": "photo",
-    "pageHero": "framed",
-    "footer": "wordmark"
+    "cta": "band",
+    "pageHero": "split",
+    "footer": "columns"
    },
    "params": {
     "hero": {
      "flip": "no",
      "ratio": "wide",
      "orn": "line",
-     "align": "start"
-    },
-    "about": {
-     "orn": "line",
      "plane": "layered"
     },
-    "services": {
+    "about": {
      "flip": "no",
-     "ratio": "tall",
+     "ratio": "wide",
      "orn": "none",
      "plane": "flat"
     },
+    "services": {
+     "flip": "no",
+     "ratio": "wide",
+     "orn": "none"
+    },
     "highlights": {
+     "flip": "no",
      "orn": "line",
      "align": "start",
      "plane": "flat"
@@ -71,19 +73,19 @@
     "projects": {
      "orn": "none",
      "align": "start",
-     "plane": "layered"
+     "plane": "flat"
     },
     "stats": {
-     "align": "center"
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
     },
     "process": {
      "flip": "no",
-     "orn": "line",
+     "orn": "none",
      "plane": "flat"
     },
     "reviews": {
-     "flip": "no",
-     "ratio": "tall",
      "orn": "none",
      "plane": "flat"
     },
@@ -91,12 +93,13 @@
      "orn": "none"
     },
     "cta": {
-     "ratio": "wide",
+     "orn": "none",
      "align": "center"
     },
     "pageHero": {
      "flip": "no",
-     "orn": "line",
+     "ratio": "wide",
+     "orn": "none",
      "plane": "flat"
     },
     "footer": {
@@ -108,96 +111,98 @@
      "pace": "even"
     }
    },
-   "why": "The dark, cinematic direction with sharp geometry and gold accents elevates the brand's 'stunning interiors' promise into a premium, architectural experience.",
+   "why": "The warm espresso ground and gold accents reflect the earthy tones of their brand, while the calm motion and lifted cards create a premium, residential feel suitable for their kitchen and contract services.",
    "model": "qwen/qwen3.8-27b"
   },
   "problems": [
-   "accent #b18543 with ground neutral is too close to Nestova Interiors (#d4af37, same ground): pick a different brand colour or ground",
-   "accent #b18543 with ground neutral is too close to B & B Associates (#b8562b, same ground): pick a different brand colour or ground",
-   "accent #b18543 with ground neutral is too close to Roiretni Interior (#3d3a36, same ground): pick a different brand colour or ground"
+   "accent #b18543 with ground espresso is too close to Tanmaya Interiors (#a87848, same ground): pick a different brand colour or ground",
+   "accent #b18543 with ground espresso is too close to ISHERA GROUPS (#c04020, same ground): pick a different brand colour or ground"
   ]
  },
  "round2": {
+  "error": "Expected ',' or '}' after property value in JSON at position 907 (line 45 column 6)"
+ },
+ "round3": {
   "choice": {
-   "accent": "#b18543",
-   "ground": "warm",
+   "accent": "#facc15",
+   "ground": "plum",
    "fontPair": "own-playfair-display-inter",
-   "motion": "cinematic",
+   "motion": "lively",
    "radius": "soft",
    "mode": "light",
    "rhythm": "ground-first",
-   "shape": "angled",
-   "cards": "glass",
+   "shape": "arch",
+   "cards": "solid",
    "buttons": "pill",
    "heads": "caps",
-   "eyebrow": "dot",
-   "texture": "none",
+   "eyebrow": "none",
+   "texture": "grain",
    "recipe": {
-    "hero": "fullbleed",
-    "about": "badge",
-    "services": "stack",
-    "highlights": "photo",
-    "projects": "mosaic",
-    "stats": "band",
+    "hero": "arch",
+    "about": "statement",
+    "services": "cards",
+    "highlights": "statement",
+    "projects": "grid",
+    "stats": "cards",
     "process": "cards",
-    "reviews": "grid",
+    "reviews": "carousel",
     "logos": "cards",
     "cta": "minimal",
-    "pageHero": "minimal",
+    "pageHero": "centered",
     "footer": "panel"
    },
    "params": {
     "hero": {
-     "align": "center"
+     "flip": "no",
+     "orn": "line",
+     "plane": "flat"
     },
     "about": {
-     "flip": "no",
-     "ratio": "auto",
-     "orn": "line"
+     "orn": "grid",
+     "plane": "layered"
     },
     "services": {
-     "flip": "no",
-     "ratio": "auto",
      "orn": "none",
+     "align": "center",
      "plane": "flat"
     },
     "highlights": {
-     "flip": "no",
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    },
+    "projects": {
      "ratio": "auto",
      "orn": "none",
      "plane": "flat"
     },
-    "projects": {
-     "orn": "none",
-     "align": "start",
-     "plane": "flat"
-    },
     "stats": {
-     "align": "start"
+     "orn": "none",
+     "align": "center",
+     "plane": "layered"
     },
     "process": {
      "orn": "none",
-     "align": "start",
+     "align": "center",
      "plane": "flat"
     },
     "reviews": {
      "orn": "none",
-     "align": "start",
-     "plane": "flat"
+     "plane": "layered"
     },
     "logos": {
      "orn": "none",
-     "align": "start",
+     "align": "center",
      "plane": "flat"
     },
     "cta": {
-     "orn": "line",
+     "orn": "grid",
      "align": "center"
     },
     "pageHero": {
-     "flip": "no",
-     "orn": "none",
-     "align": "center"
+     "ratio": "auto",
+     "orn": "line",
+     "plane": "flat"
     },
     "footer": {
      "orn": "none",
@@ -209,78 +214,75 @@
      "pace": "brisk"
     }
    },
-   "why": "A premium, warm‑grounded design with angled geometry and glass cards highlights Teki's interior expertise while staying distinct from competitor layouts.",
+   "why": "A premium, arch‑driven layout with warm plum ground and gold accent highlights Teki's upscale modular kitchens and contracts while staying distinct from competitor designs.",
    "model": "openai/gpt-oss-120b"
   },
   "problems": []
  },
+ "uniqueness": [
+  "looked too much like Nestova Interiors: now light mode, plum ground, arch hero, 19 of 23 choices differ",
+  "1 design(s) of theirs looked alike: now hero arch, rhythm ground-first; heroes tried mosaic, stack"
+ ],
  "layouts": {
   "hero": {
-   "variant": "fullbleed",
-   "params": {
-    "align": "center"
-   },
-   "why": "model"
-  },
-  "about": {
-   "variant": "badge",
+   "variant": "arch",
    "params": {
     "flip": "no",
-    "ratio": "auto",
-    "orn": "line"
+    "orn": "line",
+    "plane": "flat"
    },
    "why": "model variant, parameters changed"
   },
-  "services": {
-   "variant": "stack",
+  "about": {
+   "variant": "statement",
    "params": {
-    "flip": "no",
-    "ratio": "auto",
+    "orn": "grid",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "services": {
+   "variant": "cards",
+   "params": {
     "orn": "none",
+    "align": "center",
     "plane": "flat"
    },
    "why": "model"
   },
   "highlights": {
-   "variant": "photo",
-   "params": {
-    "flip": "no",
-    "ratio": "auto",
-    "orn": "none",
-    "plane": "flat"
-   },
-   "why": "model"
+   "variant": "statement",
+   "shown": false
   },
   "projects": {
-   "variant": "mosaic",
-   "params": {
-    "orn": "none",
-    "align": "start",
-    "plane": "flat"
-   },
-   "why": "model"
+   "variant": "grid",
+   "shown": false
   },
   "stats": {
-   "variant": "band",
-   "shown": false
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   },
+   "why": "model variant, parameters changed"
   },
   "process": {
    "variant": "cards",
    "params": {
     "orn": "none",
-    "align": "start",
+    "align": "center",
     "plane": "flat"
    },
    "why": "model"
   },
   "reviews": {
-   "variant": "grid",
+   "variant": "carousel",
    "params": {
     "orn": "none",
-    "align": "start",
-    "plane": "flat"
+    "plane": "layered"
    },
-   "why": "model"
+   "why": "model variant, parameters changed"
   },
   "logos": {
    "variant": "cards",
@@ -289,19 +291,19 @@
   "cta": {
    "variant": "minimal",
    "params": {
-    "orn": "line",
+    "orn": "grid",
     "align": "center"
    },
    "why": "model variant, parameters changed"
   },
   "pageHero": {
-   "variant": "minimal",
+   "variant": "centered",
    "params": {
-    "flip": "no",
-    "orn": "none",
-    "align": "center"
+    "ratio": "auto",
+    "orn": "line",
+    "plane": "flat"
    },
-   "why": "model"
+   "why": "model variant, parameters changed"
   },
   "footer": {
    "variant": "panel",
@@ -313,7 +315,7 @@
    "why": "model variant, parameters changed"
   },
   "motion": {
-   "variant": "cinematic",
+   "variant": "lively",
    "params": {
     "reveal": "rise",
     "pace": "brisk"
@@ -326,108 +328,108 @@
    "variants": 9,
    "unusedVariants": 0,
    "layouts": 324,
-   "usedLayouts": 13,
-   "unusedLayouts": 311
+   "usedLayouts": 20,
+   "unusedLayouts": 304
   },
   "about": {
    "variants": 7,
    "unusedVariants": 0,
    "layouts": 312,
-   "usedLayouts": 11,
-   "unusedLayouts": 301
+   "usedLayouts": 18,
+   "unusedLayouts": 294
   },
   "services": {
+   "variants": 8,
+   "unusedVariants": 0,
+   "layouts": 352,
+   "usedLayouts": 20,
+   "unusedLayouts": 332
+  },
+  "highlights": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 156,
+   "usedLayouts": 12,
+   "unusedLayouts": 144
+  },
+  "projects": {
    "variants": 8,
    "unusedVariants": 0,
    "layouts": 352,
    "usedLayouts": 13,
    "unusedLayouts": 339
   },
-  "highlights": {
-   "variants": 7,
-   "unusedVariants": 1,
-   "layouts": 156,
-   "usedLayouts": 7,
-   "unusedLayouts": 149
-  },
-  "projects": {
-   "variants": 8,
-   "unusedVariants": 2,
-   "layouts": 352,
-   "usedLayouts": 7,
-   "unusedLayouts": 345
-  },
   "stats": {
    "variants": 6,
-   "unusedVariants": 2,
+   "unusedVariants": 0,
    "layouts": 114,
-   "usedLayouts": 8,
-   "unusedLayouts": 106
+   "usedLayouts": 14,
+   "unusedLayouts": 100
   },
   "process": {
    "variants": 6,
-   "unusedVariants": 2,
+   "unusedVariants": 0,
    "layouts": 88,
-   "usedLayouts": 4,
-   "unusedLayouts": 84
+   "usedLayouts": 8,
+   "unusedLayouts": 80
   },
   "reviews": {
    "variants": 6,
-   "unusedVariants": 1,
+   "unusedVariants": 0,
    "layouts": 128,
-   "usedLayouts": 5,
-   "unusedLayouts": 123
+   "usedLayouts": 9,
+   "unusedLayouts": 119
   },
   "logos": {
    "variants": 6,
-   "unusedVariants": 4,
+   "unusedVariants": 2,
    "layouts": 64,
-   "usedLayouts": 2,
-   "unusedLayouts": 62
+   "usedLayouts": 4,
+   "unusedLayouts": 60
   },
   "cta": {
    "variants": 7,
    "unusedVariants": 0,
    "layouts": 88,
-   "usedLayouts": 13,
-   "unusedLayouts": 75
+   "usedLayouts": 20,
+   "unusedLayouts": 68
   },
   "pageHero": {
    "variants": 7,
    "unusedVariants": 0,
    "layouts": 154,
-   "usedLayouts": 12,
-   "unusedLayouts": 142
+   "usedLayouts": 19,
+   "unusedLayouts": 135
   },
   "footer": {
    "variants": 6,
    "unusedVariants": 0,
    "layouts": 56,
-   "usedLayouts": 12,
-   "unusedLayouts": 44
+   "usedLayouts": 19,
+   "unusedLayouts": 37
   },
   "motion": {
    "variants": 6,
    "unusedVariants": 0,
    "layouts": 48,
-   "usedLayouts": 13,
-   "unusedLayouts": 35
+   "usedLayouts": 20,
+   "unusedLayouts": 28
   }
  },
  "spec": {
   "palette": {
-   "bg": "#161310",
-   "surface": "#211c18",
-   "raised": "#2c2620",
-   "ink": "#f2ede9",
-   "muted": "#afa8a1",
-   "accent": "#b18543",
-   "accentInk": "#161310",
-   "accentText": "#b58844",
-   "paper": "#f8f4f0",
-   "paperInk": "#1e1915",
-   "paperMuted": "#6a635e",
-   "paperAccent": "#7d5e30"
+   "bg": "#161016",
+   "surface": "#211821",
+   "raised": "#2c202c",
+   "ink": "#f2e9f2",
+   "muted": "#afa1af",
+   "accent": "#facc15",
+   "accentInk": "#161016",
+   "accentText": "#facc15",
+   "paper": "#f8f6f0",
+   "paperInk": "#1e151e",
+   "paperMuted": "#6d606d",
+   "paperAccent": "#796103"
   },
   "fonts": {
    "display": "Playfair Display",
@@ -435,7 +437,7 @@
    "css": "https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@400;600&display=swap",
    "weight": 600
   },
-  "motion": "cinematic",
+  "motion": "lively",
   "radius": "soft",
   "home": "practice",
   "pageImages": {
@@ -452,82 +454,81 @@
    "contact": "m003"
   },
   "fontPair": "own-playfair-display-inter",
-  "ground": "warm",
-  "brandAccent": "#b18543",
+  "ground": "plum",
+  "brandAccent": "#facc15",
   "mode": "light",
   "rhythm": "ground-first",
-  "shape": "angled",
-  "cards": "glass",
+  "shape": "arch",
+  "cards": "solid",
   "buttons": "pill",
   "heads": "caps",
-  "eyebrow": "dot",
-  "texture": "none",
+  "eyebrow": "none",
+  "texture": "grain",
   "recipe": {
-   "hero": "fullbleed",
-   "about": "badge",
-   "services": "stack",
-   "highlights": "photo",
-   "projects": "mosaic",
-   "stats": "band",
+   "hero": "arch",
+   "about": "statement",
+   "services": "cards",
+   "highlights": "statement",
+   "projects": "grid",
+   "stats": "cards",
    "process": "cards",
-   "reviews": "grid",
+   "reviews": "carousel",
    "logos": "cards",
    "cta": "minimal",
-   "pageHero": "minimal",
+   "pageHero": "centered",
    "footer": "panel"
   },
   "params": {
    "hero": {
-    "align": "center"
+    "flip": "no",
+    "orn": "line",
+    "plane": "flat"
    },
    "about": {
-    "flip": "no",
-    "ratio": "auto",
-    "orn": "line"
+    "orn": "grid",
+    "plane": "layered"
    },
    "services": {
-    "flip": "no",
-    "ratio": "auto",
     "orn": "none",
+    "align": "center",
     "plane": "flat"
    },
    "highlights": {
-    "flip": "no",
+    "orn": "none",
+    "align": "center"
+   },
+   "projects": {
     "ratio": "auto",
     "orn": "none",
     "plane": "flat"
    },
-   "projects": {
-    "orn": "none",
-    "align": "start",
-    "plane": "flat"
-   },
    "stats": {
-    "align": "start"
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
    },
    "process": {
     "orn": "none",
-    "align": "start",
+    "align": "center",
     "plane": "flat"
    },
    "reviews": {
     "orn": "none",
-    "align": "start",
-    "plane": "flat"
+    "plane": "layered"
    },
    "logos": {
     "orn": "none",
-    "align": "start",
+    "align": "center",
     "plane": "flat"
    },
    "cta": {
-    "orn": "line",
+    "orn": "grid",
     "align": "center"
    },
    "pageHero": {
-    "flip": "no",
-    "orn": "none",
-    "align": "center"
+    "ratio": "auto",
+    "orn": "line",
+    "plane": "flat"
    },
    "footer": {
     "orn": "none",
@@ -541,76 +542,67 @@
   },
   "layout": {
    "hero": {
-    "variant": "fullbleed",
+    "variant": "arch",
     "params": {
-     "align": "center"
+     "flip": "no",
+     "orn": "line",
+     "plane": "flat"
     }
    },
    "about": {
-    "variant": "badge",
+    "variant": "statement",
     "params": {
-     "flip": "no",
-     "ratio": "auto",
-     "orn": "line"
+     "orn": "grid",
+     "plane": "layered"
     }
    },
    "services": {
-    "variant": "stack",
+    "variant": "cards",
     "params": {
-     "flip": "no",
-     "ratio": "auto",
      "orn": "none",
+     "align": "center",
      "plane": "flat"
     }
    },
-   "highlights": {
-    "variant": "photo",
-    "params": {
-     "flip": "no",
-     "ratio": "auto",
-     "orn": "none",
-     "plane": "flat"
-    }
-   },
-   "projects": {
-    "variant": "mosaic",
+   "highlights": null,
+   "projects": null,
+   "stats": {
+    "variant": "cards",
     "params": {
      "orn": "none",
-     "align": "start",
-     "plane": "flat"
+     "align": "center",
+     "plane": "layered"
     }
    },
-   "stats": null,
    "process": {
     "variant": "cards",
     "params": {
      "orn": "none",
-     "align": "start",
+     "align": "center",
      "plane": "flat"
     }
    },
    "reviews": {
-    "variant": "grid",
+    "variant": "carousel",
     "params": {
      "orn": "none",
-     "align": "start",
-     "plane": "flat"
+     "plane": "layered"
     }
    },
    "logos": null,
    "cta": {
     "variant": "minimal",
     "params": {
-     "orn": "line",
+     "orn": "grid",
      "align": "center"
     }
    },
    "pageHero": {
-    "variant": "minimal",
+    "variant": "centered",
     "params": {
-     "flip": "no",
-     "orn": "none",
-     "align": "center"
+     "ratio": "auto",
+     "orn": "line",
+     "plane": "flat"
     }
    },
    "footer": {
@@ -622,59 +614,59 @@
     }
    },
    "motion": {
-    "variant": "cinematic",
+    "variant": "lively",
     "params": {
      "reveal": "rise",
      "pace": "brisk"
     }
    }
   },
-  "note": "A premium, warm‑grounded design with angled geometry and glass cards highlights Teki's interior expertise while staying distinct from competitor layouts. (chosen by openai/gpt-oss-120b; brand colours #786048, #604830, #787848, #b18543, #facc15)"
+  "note": "A premium, arch‑driven layout with warm plum ground and gold accent highlights Teki's upscale modular kitchens and contracts while staying distinct from competitor designs. (chosen by openai/gpt-oss-120b; brand colours #786048, #604830, #787848, #b18543, #facc15)"
  },
  "contrast": [
   {
    "pair": "ink on bg",
-   "ratio": 15.92
+   "ratio": 15.82
   },
   {
    "pair": "muted on bg",
-   "ratio": 7.88
+   "ratio": 7.63
   },
   {
    "pair": "muted on surface",
-   "ratio": 7.19
+   "ratio": 7.02
   },
   {
    "pair": "accentText on bg",
-   "ratio": 5.79
+   "ratio": 12.25
   },
   {
    "pair": "accentText on surface",
-   "ratio": 5.28
+   "ratio": 11.27
   },
   {
    "pair": "accentInk on accent",
-   "ratio": 5.56
+   "ratio": 12.25
   },
   {
    "pair": "paperInk on paper",
-   "ratio": 15.92
+   "ratio": 16.45
   },
   {
    "pair": "paperMuted on paper",
-   "ratio": 5.39
+   "ratio": 5.48
   },
   {
    "pair": "paperAccent on paper",
-   "ratio": 5.46
+   "ratio": 5.51
   },
   {
    "pair": "paperMuted on paperSurface",
-   "ratio": 4.71
+   "ratio": 4.76
   },
   {
    "pair": "paperAccent on paperSurface",
-   "ratio": 4.77
+   "ratio": 4.79
   }
  ]
 }

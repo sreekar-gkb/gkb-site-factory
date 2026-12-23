@@ -1,69 +1,117 @@
 {
- "started": "2026-12-13T14:30:57.015Z",
+ "started": "2026-12-23T00:32:25.728Z",
  "steps": [
   {
    "name": "Pick the next business",
    "ok": true,
    "seconds": 0,
-   "reused": true
+   "exit": 0
   },
   {
    "name": "Harvest their website (slow, polite)",
    "ok": true,
-   "seconds": 0,
-   "reused": true
+   "seconds": 6,
+   "exit": 0
   },
   {
    "name": "Screenshot their current site",
    "ok": true,
-   "seconds": 0,
-   "reused": true
+   "seconds": 16,
+   "exit": 0
   },
   {
-   "name": "Content from the earlier map",
+   "name": "AI content map",
    "ok": true,
-   "seconds": 0,
+   "seconds": 26,
    "exit": 0
   },
   {
    "name": "AI design spec",
    "ok": true,
-   "seconds": 0,
-   "reused": true
+   "seconds": 404,
+   "exit": 0
   },
   {
    "name": "Build the site",
    "ok": true,
-   "seconds": 15,
+   "seconds": 11,
    "exit": 0
   },
   {
    "name": "Verify (16 checks)",
+   "ok": true,
+   "seconds": 89,
+   "exit": 0
+  },
+  {
+   "name": "Looks different from earlier sites",
    "ok": false,
-   "seconds": 142,
+   "seconds": 0,
    "exit": 1
   },
   {
-   "name": "Automatic fix 1 (16 checks)",
-   "ok": false,
+   "name": "AI design spec, moved away from look-alikes (1)",
+   "ok": true,
+   "seconds": 45,
+   "exit": 0
+  },
+  {
+   "name": "Build the site again (1)",
+   "ok": true,
+   "seconds": 11,
+   "exit": 0
+  },
+  {
+   "name": "Verify (look-alike 1)",
+   "ok": true,
+   "seconds": 97,
+   "exit": 0
+  },
+  {
+   "name": "Looks different from earlier sites (try 2)",
+   "ok": true,
    "seconds": 0,
-   "exit": 3
+   "exit": 0
   },
   {
    "name": "Side-by-side comparison",
    "ok": true,
-   "seconds": 20,
+   "seconds": 11,
+   "exit": 0
+  },
+  {
+   "name": "AI design review",
+   "ok": true,
+   "seconds": 212,
+   "exit": 0
+  },
+  {
+   "name": "Deploy to Cloudflare Pages (checked there, repaired if needed)",
+   "ok": true,
+   "seconds": 160,
+   "exit": 0
+  },
+  {
+   "name": "Save its look for future comparisons",
+   "ok": true,
+   "seconds": 0,
    "exit": 0
   }
  ],
- "resumedFrom": "build",
  "attempts": [
+  {
+   "name": "FBM Interiors",
+   "website": "https://fbminteriors.com/",
+   "outcome": "failed",
+   "why": "design review says hold: Worse than their site: home-desktop, home-phone, gallery-desktop. ",
+   "minutes": 33
+  },
   {
    "name": "Teki's Interior and Contracts",
    "website": "https://tekisinteriorscontracts.com/",
-   "outcome": "failed",
-   "why": "verification failed",
-   "minutes": 3
+   "outcome": "live",
+   "why": "",
+   "minutes": 51
   }
  ],
  "target": {
@@ -80,7 +128,14 @@
    "photos": 4
   }
  },
- "outcome": "failed",
- "why": "verification failed",
- "finished": "2026-12-13T14:33:53.721Z"
+ "outcome": "live",
+ "why": "",
+ "finished": "2026-12-23T01:23:35.081Z",
+ "degraded": [
+  {
+   "name": "Looks different from earlier sites",
+   "exit": 1
+  }
+ ],
+ "live": "https://teki-s-interior-and-contracts-concept.pages.dev"
 }
