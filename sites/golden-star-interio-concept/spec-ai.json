@@ -20,28 +20,28 @@
  ],
  "round1": {
   "choice": {
-   "accent": "#b00000",
+   "accent": "#d86018",
    "ground": "navy",
    "fontPair": "own-poppins-roboto",
-   "motion": "drift",
+   "motion": "cinematic",
    "radius": "sharp",
    "mode": "light",
-   "rhythm": "ground-first",
-   "shape": "arch",
+   "rhythm": "band-first",
+   "shape": "angled",
    "cards": "glass",
    "buttons": "pill",
-   "heads": "italic",
+   "heads": "normal",
    "eyebrow": "none",
    "texture": "grain",
    "recipe": {
-    "hero": "arch",
+    "hero": "frame",
     "about": "layers",
-    "services": "stack",
+    "services": "cards",
     "highlights": "cards",
-    "projects": "mosaic",
-    "stats": "ticker",
+    "projects": "collage",
+    "stats": "rings",
     "process": "cards",
-    "reviews": "grid",
+    "reviews": "spotlight",
     "logos": "cards",
     "cta": "card",
     "pageHero": "framed",
@@ -50,7 +50,8 @@
    "params": {
     "hero": {
      "flip": "no",
-     "orn": "grid",
+     "orn": "line",
+     "align": "center",
      "plane": "layered"
     },
     "about": {
@@ -60,35 +61,34 @@
      "plane": "layered"
     },
     "services": {
-     "flip": "no",
-     "ratio": "auto",
-     "orn": "none",
-     "plane": "layered"
+     "orn": "line",
+     "align": "start",
+     "plane": "flat"
     },
     "highlights": {
-     "flip": "no",
-     "ratio": "auto",
-     "orn": "none",
-     "plane": "layered"
-    },
-    "projects": {
      "orn": "none",
      "align": "center",
      "plane": "layered"
     },
+    "projects": {
+     "ratio": "wide",
+     "orn": "grid",
+     "align": "center",
+     "plane": "layered"
+    },
     "stats": {
-     "flip": "no",
-     "orn": "none"
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
     },
     "process": {
-     "orn": "none",
+     "orn": "line",
      "align": "start",
      "plane": "layered"
     },
     "reviews": {
      "orn": "none",
-     "align": "start",
-     "plane": "layered"
+     "align": "center"
     },
     "logos": {
      "orn": "none",
@@ -97,35 +97,37 @@
     },
     "cta": {
      "flip": "no",
-     "orn": "none",
-     "align": "start",
+     "orn": "line",
+     "align": "center",
      "plane": "layered"
     },
     "pageHero": {
      "flip": "no",
-     "orn": "none",
-     "plane": "flat"
+     "orn": "grid",
+     "plane": "layered"
     },
     "footer": {
-     "orn": "none",
+     "orn": "line",
      "align": "start",
      "plane": "layered"
     },
     "motion": {
-     "reveal": "rise",
-     "pace": "even"
+     "reveal": "slide",
+     "pace": "brisk"
     }
    },
+   "why": "A premium, navy‑grounded light design with angled geometry, glass cards and cinematic motion highlights Golden Star Interio’s upscale architectural expertise.",
    "model": "openai/gpt-oss-120b"
   },
   "problems": []
  },
  "layouts": {
   "hero": {
-   "variant": "arch",
+   "variant": "frame",
    "params": {
     "flip": "no",
-    "orn": "grid",
+    "orn": "line",
+    "align": "center",
     "plane": "layered"
    },
    "why": "model"
@@ -141,12 +143,11 @@
    "why": "model"
   },
   "services": {
-   "variant": "stack",
+   "variant": "cards",
    "params": {
-    "flip": "no",
-    "ratio": "auto",
-    "orn": "none",
-    "plane": "layered"
+    "orn": "line",
+    "align": "start",
+    "plane": "flat"
    },
    "why": "model"
   },
@@ -155,77 +156,83 @@
    "shown": false
   },
   "projects": {
-   "variant": "mosaic",
+   "variant": "collage",
    "params": {
-    "orn": "none",
+    "ratio": "wide",
+    "orn": "grid",
     "align": "center",
     "plane": "layered"
    },
    "why": "model"
   },
   "stats": {
-   "variant": "ticker",
+   "variant": "rings",
    "params": {
-    "flip": "no",
-    "orn": "none"
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
    },
    "why": "model"
   },
   "process": {
    "variant": "cards",
    "params": {
-    "orn": "none",
+    "orn": "line",
     "align": "start",
     "plane": "layered"
    },
    "why": "model"
   },
   "reviews": {
-   "variant": "grid",
+   "variant": "spotlight",
    "params": {
     "orn": "none",
-    "align": "start",
-    "plane": "layered"
+    "align": "center"
    },
    "why": "model"
   },
   "logos": {
    "variant": "cards",
-   "shown": false
-  },
-  "cta": {
-   "variant": "card",
    "params": {
-    "flip": "no",
     "orn": "none",
     "align": "start",
     "plane": "layered"
    },
    "why": "model"
   },
+  "cta": {
+   "variant": "card",
+   "params": {
+    "flip": "no",
+    "orn": "line",
+    "align": "center",
+    "plane": "layered"
+   },
+   "why": "model variant, parameters changed"
+  },
   "pageHero": {
    "variant": "framed",
    "params": {
     "flip": "no",
-    "orn": "none",
-    "plane": "flat"
+    "orn": "grid",
+    "plane": "layered"
    },
-   "why": "model"
+   "why": "model variant, parameters changed"
   },
   "footer": {
    "variant": "panel",
    "params": {
-    "orn": "none",
+    "orn": "line",
     "align": "start",
     "plane": "layered"
    },
    "why": "model variant, parameters changed"
   },
   "motion": {
-   "variant": "drift",
+   "variant": "cinematic",
    "params": {
-    "reveal": "rise",
-    "pace": "even"
+    "reveal": "slide",
+    "pace": "brisk"
    },
    "why": "model"
   }
@@ -235,92 +242,92 @@
    "variants": 9,
    "unusedVariants": 0,
    "layouts": 324,
-   "usedLayouts": 13,
-   "unusedLayouts": 311
+   "usedLayouts": 21,
+   "unusedLayouts": 303
   },
   "about": {
    "variants": 7,
    "unusedVariants": 0,
    "layouts": 312,
-   "usedLayouts": 11,
-   "unusedLayouts": 301
+   "usedLayouts": 19,
+   "unusedLayouts": 293
   },
   "services": {
    "variants": 8,
    "unusedVariants": 0,
    "layouts": 352,
-   "usedLayouts": 13,
-   "unusedLayouts": 339
+   "usedLayouts": 21,
+   "unusedLayouts": 331
   },
   "highlights": {
    "variants": 7,
-   "unusedVariants": 2,
+   "unusedVariants": 0,
    "layouts": 156,
-   "usedLayouts": 6,
-   "unusedLayouts": 150
+   "usedLayouts": 12,
+   "unusedLayouts": 144
   },
   "projects": {
    "variants": 8,
-   "unusedVariants": 2,
+   "unusedVariants": 0,
    "layouts": 352,
-   "usedLayouts": 7,
-   "unusedLayouts": 345
+   "usedLayouts": 14,
+   "unusedLayouts": 338
   },
   "stats": {
    "variants": 6,
-   "unusedVariants": 1,
+   "unusedVariants": 0,
    "layouts": 114,
-   "usedLayouts": 9,
-   "unusedLayouts": 105
+   "usedLayouts": 15,
+   "unusedLayouts": 99
   },
   "process": {
    "variants": 6,
-   "unusedVariants": 2,
+   "unusedVariants": 0,
    "layouts": 88,
-   "usedLayouts": 4,
-   "unusedLayouts": 84
+   "usedLayouts": 9,
+   "unusedLayouts": 79
   },
   "reviews": {
    "variants": 6,
-   "unusedVariants": 1,
+   "unusedVariants": 0,
    "layouts": 128,
-   "usedLayouts": 5,
-   "unusedLayouts": 123
+   "usedLayouts": 10,
+   "unusedLayouts": 118
   },
   "logos": {
    "variants": 6,
-   "unusedVariants": 4,
+   "unusedVariants": 1,
    "layouts": 64,
-   "usedLayouts": 2,
-   "unusedLayouts": 62
+   "usedLayouts": 5,
+   "unusedLayouts": 59
   },
   "cta": {
    "variants": 7,
    "unusedVariants": 0,
    "layouts": 88,
-   "usedLayouts": 13,
-   "unusedLayouts": 75
+   "usedLayouts": 21,
+   "unusedLayouts": 67
   },
   "pageHero": {
    "variants": 7,
    "unusedVariants": 0,
    "layouts": 154,
-   "usedLayouts": 12,
-   "unusedLayouts": 142
+   "usedLayouts": 20,
+   "unusedLayouts": 134
   },
   "footer": {
    "variants": 6,
    "unusedVariants": 0,
    "layouts": 56,
-   "usedLayouts": 12,
-   "unusedLayouts": 44
+   "usedLayouts": 20,
+   "unusedLayouts": 36
   },
   "motion": {
    "variants": 6,
    "unusedVariants": 0,
    "layouts": 48,
-   "usedLayouts": 13,
-   "unusedLayouts": 35
+   "usedLayouts": 21,
+   "unusedLayouts": 27
   }
  },
  "spec": {
@@ -330,13 +337,13 @@
    "raised": "#182035",
    "ink": "#e9ebf2",
    "muted": "#a1a6af",
-   "accent": "#b00000",
-   "accentInk": "#ffffff",
-   "accentText": "#ff4040",
-   "paper": "#f8f0f0",
+   "accent": "#d86018",
+   "accentInk": "#0c101a",
+   "accentText": "#e16419",
+   "paper": "#f8f3f0",
    "paperInk": "#101623",
    "paperMuted": "#60646d",
-   "paperAccent": "#b00000"
+   "paperAccent": "#a54a12"
   },
   "fonts": {
    "display": "Poppins",
@@ -344,42 +351,42 @@
    "css": "https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Roboto:wght@400;600&display=swap",
    "weight": 600
   },
-  "motion": "drift",
+  "motion": "cinematic",
   "radius": "sharp",
   "home": "practice",
   "pageImages": {
-   "about": "m044",
-   "products": "m045",
-   "services": "m046",
-   "process": "m048",
+   "about": "m077",
+   "products": "m068",
+   "services": "m074",
+   "process": "m076",
    "careers": "m049",
-   "gallery": "m050",
-   "clients": "m074",
-   "team": "m078",
-   "news": "m043",
-   "blog": "m047",
-   "contact": "m054"
+   "gallery": "m061",
+   "clients": "m075",
+   "team": "m043",
+   "news": "m045",
+   "blog": "m046",
+   "contact": "m047"
   },
   "fontPair": "own-poppins-roboto",
   "ground": "navy",
-  "brandAccent": "#b00000",
+  "brandAccent": "#d86018",
   "mode": "light",
-  "rhythm": "ground-first",
-  "shape": "arch",
+  "rhythm": "band-first",
+  "shape": "angled",
   "cards": "glass",
   "buttons": "pill",
-  "heads": "italic",
+  "heads": "normal",
   "eyebrow": "none",
   "texture": "grain",
   "recipe": {
-   "hero": "arch",
+   "hero": "frame",
    "about": "layers",
-   "services": "stack",
+   "services": "cards",
    "highlights": "cards",
-   "projects": "mosaic",
-   "stats": "ticker",
+   "projects": "collage",
+   "stats": "rings",
    "process": "cards",
-   "reviews": "grid",
+   "reviews": "spotlight",
    "logos": "cards",
    "cta": "card",
    "pageHero": "framed",
@@ -388,7 +395,8 @@
   "params": {
    "hero": {
     "flip": "no",
-    "orn": "grid",
+    "orn": "line",
+    "align": "center",
     "plane": "layered"
    },
    "about": {
@@ -398,34 +406,34 @@
     "plane": "layered"
    },
    "services": {
-    "flip": "no",
-    "ratio": "auto",
-    "orn": "none",
-    "plane": "layered"
+    "orn": "line",
+    "align": "start",
+    "plane": "flat"
    },
    "highlights": {
-    "orn": "none",
-    "align": "start",
-    "plane": "layered"
-   },
-   "projects": {
     "orn": "none",
     "align": "center",
     "plane": "layered"
    },
+   "projects": {
+    "ratio": "wide",
+    "orn": "grid",
+    "align": "center",
+    "plane": "layered"
+   },
    "stats": {
-    "flip": "no",
-    "orn": "none"
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
    },
    "process": {
-    "orn": "none",
+    "orn": "line",
     "align": "start",
     "plane": "layered"
    },
    "reviews": {
     "orn": "none",
-    "align": "start",
-    "plane": "layered"
+    "align": "center"
    },
    "logos": {
     "orn": "none",
@@ -434,31 +442,32 @@
    },
    "cta": {
     "flip": "no",
-    "orn": "none",
-    "align": "start",
+    "orn": "line",
+    "align": "center",
     "plane": "layered"
    },
    "pageHero": {
     "flip": "no",
-    "orn": "none",
-    "plane": "flat"
+    "orn": "grid",
+    "plane": "layered"
    },
    "footer": {
-    "orn": "none",
+    "orn": "line",
     "align": "start",
     "plane": "layered"
    },
    "motion": {
-    "reveal": "rise",
-    "pace": "even"
+    "reveal": "slide",
+    "pace": "brisk"
    }
   },
   "layout": {
    "hero": {
-    "variant": "arch",
+    "variant": "frame",
     "params": {
      "flip": "no",
-     "orn": "grid",
+     "orn": "line",
+     "align": "center",
      "plane": "layered"
     }
    },
@@ -472,31 +481,47 @@
     }
    },
    "services": {
-    "variant": "stack",
+    "variant": "cards",
     "params": {
-     "flip": "no",
-     "ratio": "auto",
-     "orn": "none",
-     "plane": "layered"
+     "orn": "line",
+     "align": "start",
+     "plane": "flat"
     }
    },
    "highlights": null,
    "projects": {
-    "variant": "mosaic",
+    "variant": "collage",
     "params": {
-     "orn": "none",
+     "ratio": "wide",
+     "orn": "grid",
      "align": "center",
      "plane": "layered"
     }
    },
    "stats": {
-    "variant": "ticker",
+    "variant": "rings",
     "params": {
-     "flip": "no",
-     "orn": "none"
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
     }
    },
    "process": {
+    "variant": "cards",
+    "params": {
+     "orn": "line",
+     "align": "start",
+     "plane": "layered"
+    }
+   },
+   "reviews": {
+    "variant": "spotlight",
+    "params": {
+     "orn": "none",
+     "align": "center"
+    }
+   },
+   "logos": {
     "variant": "cards",
     "params": {
      "orn": "none",
@@ -504,21 +529,12 @@
      "plane": "layered"
     }
    },
-   "reviews": {
-    "variant": "grid",
-    "params": {
-     "orn": "none",
-     "align": "start",
-     "plane": "layered"
-    }
-   },
-   "logos": null,
    "cta": {
     "variant": "card",
     "params": {
      "flip": "no",
-     "orn": "none",
-     "align": "start",
+     "orn": "line",
+     "align": "center",
      "plane": "layered"
     }
    },
@@ -526,27 +542,27 @@
     "variant": "framed",
     "params": {
      "flip": "no",
-     "orn": "none",
-     "plane": "flat"
+     "orn": "grid",
+     "plane": "layered"
     }
    },
    "footer": {
     "variant": "panel",
     "params": {
-     "orn": "none",
+     "orn": "line",
      "align": "start",
      "plane": "layered"
     }
    },
    "motion": {
-    "variant": "drift",
+    "variant": "cinematic",
     "params": {
-     "reveal": "rise",
-     "pace": "even"
+     "reveal": "slide",
+     "pace": "brisk"
     }
    }
   },
-  "note": " (chosen by openai/gpt-oss-120b; brand colours #f00808, #604830, #d86018, #ffeb00, #233049, #ff5c00)"
+  "note": "A premium, navy‑grounded light design with angled geometry, glass cards and cinematic motion highlights Golden Star Interio’s upscale architectural expertise. (chosen by openai/gpt-oss-120b; brand colours #f00808, #604830, #d86018, #ffeb00, #233049, #ff5c00)"
  },
  "contrast": [
   {
@@ -563,35 +579,35 @@
   },
   {
    "pair": "accentText on bg",
-   "ratio": 5.49
+   "ratio": 5.47
   },
   {
    "pair": "accentText on surface",
-   "ratio": 5.12
+   "ratio": 5.1
   },
   {
    "pair": "accentInk on accent",
-   "ratio": 7.38
+   "ratio": 5.07
   },
   {
    "pair": "paperInk on paper",
-   "ratio": 16.12
+   "ratio": 16.42
   },
   {
    "pair": "paperMuted on paper",
-   "ratio": 5.28
+   "ratio": 5.39
   },
   {
    "pair": "paperAccent on paper",
-   "ratio": 6.58
+   "ratio": 5.31
   },
   {
    "pair": "paperMuted on paperSurface",
-   "ratio": 4.6
+   "ratio": 4.7
   },
   {
    "pair": "paperAccent on paperSurface",
-   "ratio": 5.73
+   "ratio": 4.63
   }
  ]
 }

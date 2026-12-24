@@ -1,45 +1,15 @@
 {
  "decorative": [
   "m001",
-  "m002",
-  "m003",
-  "m004",
-  "m005",
-  "m006",
-  "m007",
-  "m008",
-  "m009",
   "m010",
-  "m011",
   "m012",
-  "m013",
-  "m014",
-  "m015",
-  "m016",
-  "m017",
-  "m018",
-  "m019",
-  "m021",
+  "m020",
   "m031",
-  "m032",
-  "m033",
-  "m034",
-  "m035",
   "m036",
-  "m037",
-  "m038",
   "m039",
   "m040",
   "m041",
-  "m051",
-  "m053",
-  "m056",
-  "m057",
-  "m058",
-  "m059",
-  "m060",
-  "m062",
-  "m080"
+  "m042"
  ],
  "business": {
   "phones": [
@@ -66,13 +36,13 @@
    10
   ],
   "sub": [
-   "/architecture-services-in-hyderabad",
-   8
+   "/about-us",
+   2
   ],
-  "image": "m052",
+  "image": "m044",
   "ctas": [
-   "Book Appointment",
-   "Get Suggestions"
+   "Call Now",
+   "Get A Quote"
   ]
  },
  "stats": {
@@ -119,8 +89,8 @@
     11
    ]
   ],
-  "image": "m047",
-  "link": "Read More"
+  "image": "m067",
+  "link": "Read more"
  },
  "services": {
   "heading": [
@@ -130,8 +100,8 @@
   "items": [
    {
     "title": [
-     "/",
-     23
+     "/interiors-design-in-hyderabad",
+     1
     ],
     "text": [
      "/interiors-design-in-hyderabad",
@@ -141,8 +111,8 @@
    },
    {
     "title": [
-     "/",
-     26
+     "/interiors-design-in-hyderabad",
+     4
     ],
     "text": [
      "/interiors-design-in-hyderabad",
@@ -152,8 +122,8 @@
    },
    {
     "title": [
-     "/",
-     28
+     "/interiors-design-in-hyderabad",
+     7
     ],
     "text": [
      "/interiors-design-in-hyderabad",
@@ -163,8 +133,8 @@
    },
    {
     "title": [
-     "/",
-     30
+     "/interiors-design-in-hyderabad",
+     10
     ],
     "text": [
      "/interiors-design-in-hyderabad",
@@ -174,8 +144,8 @@
    },
    {
     "title": [
-     "/",
-     32
+     "/interiors-design-in-hyderabad",
+     13
     ],
     "text": [
      "/interiors-design-in-hyderabad",
@@ -185,8 +155,8 @@
    },
    {
     "title": [
-     "/",
-     34
+     "/interiors-design-in-hyderabad",
+     16
     ],
     "text": [
      "/interiors-design-in-hyderabad",
@@ -207,8 +177,8 @@
    },
    {
     "title": [
-     "/",
-     38
+     "/interiors-design-in-hyderabad",
+     22
     ],
     "text": [
      "/interiors-design-in-hyderabad",
@@ -218,19 +188,8 @@
    },
    {
     "title": [
-     "/",
-     44
-    ],
-    "text": [
      "/interiors-design-in-hyderabad",
-     26
-    ],
-    "image": "m031"
-   },
-   {
-    "title": [
-     "/",
-     42
+     28
     ],
     "text": [
      "/interiors-design-in-hyderabad",
@@ -259,6 +218,17 @@
      37
     ],
     "image": "m035"
+   },
+   {
+    "title": [
+     "/interiors-design-in-hyderabad",
+     42
+    ],
+    "text": [
+     "/interiors-design-in-hyderabad",
+     43
+    ],
+    "image": "m037"
    }
   ]
  },
@@ -316,14 +286,13 @@
    1
   ],
   "images": [
-   "m044",
-   "m045",
-   "m046",
-   "m048",
-   "m049",
-   "m050",
+   "m077",
+   "m068",
    "m074",
-   "m078"
+   "m076",
+   "m049",
+   "m061",
+   "m075"
   ]
  },
  "testimonials": {
@@ -378,6 +347,19 @@
    ]
   ]
  },
+ "clients": {
+  "heading": [
+   "/",
+   47
+  ],
+  "logos": [
+   "m014",
+   "m015",
+   "m016",
+   "m017",
+   "m018"
+  ]
+ },
  "aboutPage": {
   "heading": [
    "/about-us",
@@ -417,36 +399,23 @@
       9
      ]
     ]
-   }
-  ],
-  "images": [
-   "m047",
-   "m052"
-  ]
- },
- "team": {
-  "heading": [
-   "/about-us",
-   10
-  ],
-  "members": [
+   },
    {
-    "name": [
+    "heading": [
      "/about-us",
-     12
-    ],
-    "role": [
-     "/about-us",
-     12
+     10
     ],
     "paragraphs": [
      [
       "/about-us",
-      6
+      12
      ]
-    ],
-    "image": "m022"
+    ]
    }
+  ],
+  "images": [
+   "m021",
+   "m022"
   ]
  },
  "gallery": {
@@ -471,12 +440,13 @@
  },
  "contact": {
   "heading": [
-   "/get-a-quote",
-   1
+   "/contact-us",
+   0
   ],
   "intro": [
-   "/get-a-quote",
-   2
+   "/contact-us",
+   1,
+   0
   ]
  },
  "labels": {
@@ -488,33 +458,33 @@
  },
  "footer": {
   "about": [
-   "/about-us",
-   3
+   "/",
+   11
   ],
   "services": [
    [
-    "/",
-    23
+    "/interiors-design-in-hyderabad",
+    1
    ],
    [
-    "/",
-    26
+    "/interiors-design-in-hyderabad",
+    4
    ],
    [
-    "/",
-    28
+    "/interiors-design-in-hyderabad",
+    7
    ],
    [
-    "/",
-    30
+    "/interiors-design-in-hyderabad",
+    10
    ],
    [
-    "/",
-    32
+    "/interiors-design-in-hyderabad",
+    13
    ],
    [
-    "/",
-    34
+    "/interiors-design-in-hyderabad",
+    16
    ]
   ]
  }

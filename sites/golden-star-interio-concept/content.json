@@ -21,16 +21,16 @@
    "youtube": "https://www.youtube.com/channel/UCJJa2KDhvCUlI_30k_NYLQw/featured"
   },
   "map": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d15223.468035253629!2d78.4733802!3d17.4660783!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x252554e7f593f02e!2sGolden%20Star%20Interio!5e0!3m2!1sen!2sin!4v1643551543982!5m2!1sen!2sin",
-  "city": "Hyderabad"
+  "city": ""
  },
  "logo": "/media/logo.webp",
  "hero": {
   "heading": "Welcome to Golden Star Interio",
-  "sub": "Golden Star Interio is a full service architecture and interior design firm, specializing in commercial and residential design. we provide complete range of architectural services required to take a project from programming through construction. We also offer urban planning and furniture services. And though our focus is the built environment, we’re committed to total design solutions – balancing buildings, branding, and experiences. Here at Golden Star Interio, we specialize in creating unique interiors, TRADITIONAL or CONTEMPORARY or an ECLECTIC MIX. Great emphasis is placed on understanding our clients' needs before arriving at design solutions aimed at surpassing expectations. As a result we have an enviable list of clients who return to us time and again for all their interior design requirements. Golden Star Interio is a full service architecture and interior design firm, specializing in commercial and residential design. we provide complete range of architectural services required to take a project from programming through construction. We also offer urban planning and furniture services. And though our focus is the built environment, we’re committed to total design solutions – balancing buildings, branding, and experiences.",
-  "image": "m052",
+  "sub": "Golden Star Interio designers successfully participate in projects from the initial concepts, furniture and decorative item selections",
+  "image": "m044",
   "ctas": [
-   "Book Appointment",
-   "Get Suggestions"
+   "Call Now",
+   "Get A Quote"
   ]
  },
  "intro": {
@@ -40,8 +40,8 @@
    "Golden Star Interio designers successfully participate in projects from the initial concepts, furniture and decorative item selections, decorative material selections, construction document production, budgeting, city submittals, project coordination - always with precision, professionalism, attention to detail, exceptional customer service and expert project management skills. Founded in 2014, Golden Star Interio provides one stop interiors and decor solutions in Hyderabad and other cities.",
    "Being a decade old company in the silicon city our Design firm is consistently recognized for its business acumen and its variety of innovative design solutions that impeccably blend functional and aesthetic needs. Be it classy, warm and vibrant home interiors or elegant, edgy but equally tranquil office interior spaces or effective and functional commercial interior spaces we deliver it all."
   ],
-  "image": "m047",
-  "link": "Read More"
+  "image": "m067",
+  "link": "Read more"
  },
  "services": {
   "heading": "What We Do",
@@ -87,11 +87,6 @@
     "image": "m030"
    },
    {
-    "title": "Granite",
-    "text": "Owing to our years of industry experience, we are offering a wide range of Granite. The provided granite is cut and polished by our skilled professionals using the modern techniques. This granite is available in various beautiful patterns as per the demands of our clients. Owing to its wonderful look and optimum finish, the offered granite is widely demanded by our clients. Moreover, the provided granite can be availed by our clients at most reasonable price.",
-    "image": "m031"
-   },
-   {
     "title": "Electrical Works",
     "text": "we are engrossed in the business of offering Electrical Works to our clients. Credited and valued due to their reasonable rates, these services are widely praised and appreciated amongst our clients. More to this, our adroit workers are rendering these services in the most planned manner. Our organization is rendering Electrical Work. This service is completed at low prices. This service is handled by professionals who have affluent industry practice and skill. Additionally, this service is widely admired in the market for their timely completion.",
     "image": "m032"
@@ -105,20 +100,24 @@
     "title": "Wooden flooring",
     "text": "Are you looking for a floor of real beauty, then a real Chocolate Wooden Flooring can meet all your requirements. Available in a wide range of different species, stains and finishes we will almost certainly have a floor to meet you requirements. Features: High gloss finish Scratch resistance Durability",
     "image": "m035"
+   },
+   {
+    "title": "Glass Design",
+    "text": "In order to cater the different needs of our esteemed clients, we are involved in providing the best series of Designer Glass. The mentioned range is fabricated using quality certified factor inputs adhering by the industry set norms. We make sure our clients that the supplied range is quality verified on various quality measures to meet the global norms.",
+    "image": "m037"
    }
   ]
  },
  "featured": {
   "heading": "Golden Star Interio",
   "images": [
-   "m044",
-   "m045",
-   "m046",
-   "m048",
-   "m049",
-   "m050",
+   "m077",
+   "m068",
    "m074",
-   "m078"
+   "m076",
+   "m049",
+   "m061",
+   "m075"
   ]
  },
  "stats": {
@@ -186,11 +185,17 @@
     "paragraphs": [
      "1. Own Manufacturing Facility. 2. Product quality. 3. Professional designer’s team. 4. Wide range of options to choose like PU, Acrylic, Veneer, and Laminate. 5. Customization according to the needs of the Customer. 6. Professionally Trained Personnel for Best space management solutions. 7. Post sales assistance and service. 8. Quality Assurance."
     ]
+   },
+   {
+    "heading": "Our Founder",
+    "paragraphs": [
+     "MOHAMMAD SHAFEEQ (Managing Director and Owner)"
+    ]
    }
   ],
   "images": [
-   "m047",
-   "m052"
+   "m021",
+   "m022"
   ]
  },
  "process": {
@@ -215,17 +220,16 @@
    }
   ]
  },
- "team": {
-  "heading": "Our Founder",
-  "members": [
-   {
-    "name": "MOHAMMAD SHAFEEQ (Managing Director and Owner)",
-    "role": "MOHAMMAD SHAFEEQ (Managing Director and Owner)",
-    "paragraphs": [
-     "To stand as best interior designers in Hyderabad (India), as we spread our business in other parts of Andhra Pradesh and Telangana. Our sole aim as leading interior designers in Hyderabad is to implement innovative ideas while designing your space and to provide our customers with high quality interior design services. We assist our clients in building their brand value in the market and put their thought into the practical use with our explicit home interior design."
-    ],
-    "image": "m022"
-   }
+ "clients": {
+  "heading": "Our products",
+  "intro": "",
+  "names": [],
+  "logos": [
+   "m014",
+   "m015",
+   "m016",
+   "m017",
+   "m018"
   ]
  },
  "gallery": {
@@ -240,10 +244,18 @@
      "m048",
      "m049",
      "m050",
+     "m051",
      "m052",
+     "m053",
      "m054",
      "m055",
+     "m056",
+     "m057",
+     "m058",
+     "m059",
+     "m060",
      "m061",
+     "m062",
      "m063",
      "m064",
      "m065",
@@ -260,14 +272,15 @@
      "m076",
      "m077",
      "m078",
-     "m079"
+     "m079",
+     "m080"
     ]
    }
   ]
  },
  "contact": {
-  "heading": "Get A Quote",
-  "intro": "Golden Star Interio designers successfully participate in projects from the initial concepts, furniture and decorative item selections"
+  "heading": "Office Address",
+  "intro": "1-11-136, New Bowenpally, Hyderabad., Bowenpally, Telangana 500011"
  },
  "labels": {
   "about": "About Us",
@@ -289,102 +302,151 @@
  },
  "images": [
   {
+   "id": "m014",
+   "src": "/media/m014.webp",
+   "w": 160,
+   "h": 80,
+   "alt": "Client logo 1"
+  },
+  {
+   "id": "m015",
+   "src": "/media/m015.webp",
+   "w": 160,
+   "h": 80,
+   "alt": "Client logo 2"
+  },
+  {
+   "id": "m016",
+   "src": "/media/m016.webp",
+   "w": 160,
+   "h": 80,
+   "alt": "Client logo 3"
+  },
+  {
+   "id": "m017",
+   "src": "/media/m017.webp",
+   "w": 160,
+   "h": 80,
+   "alt": "Client logo 4"
+  },
+  {
+   "id": "m018",
+   "src": "/media/m018.webp",
+   "w": 160,
+   "h": 80,
+   "alt": "Client logo 5"
+  },
+  {
+   "id": "m021",
+   "src": "/media/m021.webp",
+   "w": 499,
+   "h": 548,
+   "alt": "Get A Quote by Golden Star Interio, photo 1"
+  },
+  {
    "id": "m022",
    "src": "/media/m022.webp",
    "w": 350,
    "h": 384,
-   "alt": "MOHAMMAD SHAFEEQ (Managing Director and Owner), MOHAMMAD SHAFEEQ (Managing Director and Owner)"
+   "alt": "Interior by Golden Star Interio, photo 7"
   },
   {
    "id": "m023",
    "src": "/media/m023.webp",
    "w": 870,
    "h": 359,
-   "alt": "Interior by Golden Star Interio, photo 2"
+   "alt": "Interior by Golden Star Interio, photo 8"
   },
   {
    "id": "m024",
    "src": "/media/m024.webp",
    "w": 870,
    "h": 359,
-   "alt": "Interior by Golden Star Interio, photo 3"
+   "alt": "Interior by Golden Star Interio, photo 9"
   },
   {
    "id": "m025",
    "src": "/media/m025.webp",
    "w": 870,
    "h": 359,
-   "alt": "Interior by Golden Star Interio, photo 4"
+   "alt": "Interior by Golden Star Interio, photo 10"
   },
   {
    "id": "m026",
    "src": "/media/m026.webp",
    "w": 870,
    "h": 359,
-   "alt": "Interior by Golden Star Interio, photo 5"
+   "alt": "Interior by Golden Star Interio, photo 11"
   },
   {
    "id": "m027",
    "src": "/media/m027.webp",
    "w": 870,
    "h": 359,
-   "alt": "Interior by Golden Star Interio, photo 6"
+   "alt": "Interior by Golden Star Interio, photo 12"
   },
   {
    "id": "m028",
    "src": "/media/m028.webp",
    "w": 870,
    "h": 359,
-   "alt": "Interior by Golden Star Interio, photo 7"
+   "alt": "Interior by Golden Star Interio, photo 13"
   },
   {
    "id": "m029",
    "src": "/media/m029.webp",
    "w": 870,
    "h": 359,
-   "alt": "Interior by Golden Star Interio, photo 8"
+   "alt": "Interior by Golden Star Interio, photo 14"
   },
   {
    "id": "m030",
    "src": "/media/m030.webp",
    "w": 870,
    "h": 359,
-   "alt": "Interior by Golden Star Interio, photo 9"
-  },
-  {
-   "id": "m031",
-   "src": "/media/m031.webp",
-   "w": 870,
-   "h": 359,
-   "alt": "Interior by Golden Star Interio, photo 10"
+   "alt": "Interior by Golden Star Interio, photo 15"
   },
   {
    "id": "m032",
    "src": "/media/m032.webp",
    "w": 870,
    "h": 359,
-   "alt": "Interior by Golden Star Interio, photo 11"
+   "alt": "Interior by Golden Star Interio, photo 16"
+  },
+  {
+   "id": "m033",
+   "src": "/media/m033.webp",
+   "w": 870,
+   "h": 359,
+   "alt": "Office Furniture & Cabins by Golden Star Interio, photo 1"
   },
   {
    "id": "m034",
    "src": "/media/m034.webp",
    "w": 870,
    "h": 359,
-   "alt": "Interior by Golden Star Interio, photo 12"
+   "alt": "Interior by Golden Star Interio, photo 18"
   },
   {
    "id": "m035",
    "src": "/media/m035.webp",
    "w": 870,
    "h": 359,
-   "alt": "Interior by Golden Star Interio, photo 13"
+   "alt": "Interior by Golden Star Interio, photo 19"
   },
   {
-   "id": "m042",
-   "src": "/media/m042.webp",
-   "w": 1000,
-   "h": 513,
-   "alt": "Process by Golden Star Interio, photo 1"
+   "id": "m037",
+   "src": "/media/m037.webp",
+   "w": 870,
+   "h": 359,
+   "alt": "Interior by Golden Star Interio, photo 20"
+  },
+  {
+   "id": "m038",
+   "src": "/media/m038.webp",
+   "w": 870,
+   "h": 359,
+   "alt": "Conference Halls by Golden Star Interio, photo 1"
   },
   {
    "id": "m043",
@@ -443,151 +505,214 @@
    "alt": "Golden Star Interio by Golden Star Interio, photo 7"
   },
   {
+   "id": "m051",
+   "src": "/media/m051.webp",
+   "w": 1536,
+   "h": 1167,
+   "alt": "Golden Star Interio by Golden Star Interio, photo 8"
+  },
+  {
    "id": "m052",
    "src": "/media/m052.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Golden Star Interio by Golden Star Interio, photo 8"
+   "alt": "Golden Star Interio by Golden Star Interio, photo 9"
+  },
+  {
+   "id": "m053",
+   "src": "/media/m053.webp",
+   "w": 1536,
+   "h": 1167,
+   "alt": "Golden Star Interio by Golden Star Interio, photo 10"
   },
   {
    "id": "m054",
    "src": "/media/m054.webp",
    "w": 1920,
    "h": 960,
-   "alt": "Golden Star Interio by Golden Star Interio, photo 9"
+   "alt": "Golden Star Interio by Golden Star Interio, photo 11"
   },
   {
    "id": "m055",
    "src": "/media/m055.webp",
    "w": 500,
    "h": 303,
-   "alt": "Golden Star Interio by Golden Star Interio, photo 10"
+   "alt": "Golden Star Interio by Golden Star Interio, photo 12"
+  },
+  {
+   "id": "m056",
+   "src": "/media/m056.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Golden Star Interio by Golden Star Interio, photo 13"
+  },
+  {
+   "id": "m057",
+   "src": "/media/m057.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Golden Star Interio by Golden Star Interio, photo 14"
+  },
+  {
+   "id": "m058",
+   "src": "/media/m058.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Golden Star Interio by Golden Star Interio, photo 15"
+  },
+  {
+   "id": "m059",
+   "src": "/media/m059.webp",
+   "w": 1920,
+   "h": 1080,
+   "alt": "Golden Star Interio by Golden Star Interio, photo 16"
+  },
+  {
+   "id": "m060",
+   "src": "/media/m060.webp",
+   "w": 378,
+   "h": 267,
+   "alt": "Golden Star Interio by Golden Star Interio, photo 17"
   },
   {
    "id": "m061",
    "src": "/media/m061.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Golden Star Interio by Golden Star Interio, photo 11"
+   "alt": "Golden Star Interio by Golden Star Interio, photo 18"
+  },
+  {
+   "id": "m062",
+   "src": "/media/m062.webp",
+   "w": 480,
+   "h": 240,
+   "alt": "Golden Star Interio by Golden Star Interio, photo 19"
   },
   {
    "id": "m063",
    "src": "/media/m063.webp",
    "w": 1536,
    "h": 1167,
-   "alt": "Golden Star Interio by Golden Star Interio, photo 12"
+   "alt": "Golden Star Interio by Golden Star Interio, photo 20"
   },
   {
    "id": "m064",
    "src": "/media/m064.webp",
    "w": 1521,
    "h": 1167,
-   "alt": "Golden Star Interio by Golden Star Interio, photo 13"
+   "alt": "Golden Star Interio by Golden Star Interio, photo 21"
   },
   {
    "id": "m065",
    "src": "/media/m065.webp",
    "w": 1536,
    "h": 1167,
-   "alt": "Golden Star Interio by Golden Star Interio, photo 14"
+   "alt": "Golden Star Interio by Golden Star Interio, photo 22"
   },
   {
    "id": "m066",
    "src": "/media/m066.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Golden Star Interio by Golden Star Interio, photo 15"
+   "alt": "Golden Star Interio by Golden Star Interio, photo 23"
   },
   {
    "id": "m067",
    "src": "/media/m067.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Golden Star Interio by Golden Star Interio, photo 16"
+   "alt": "Golden Star Interio by Golden Star Interio, photo 24"
   },
   {
    "id": "m068",
    "src": "/media/m068.webp",
    "w": 1890,
    "h": 1080,
-   "alt": "Golden Star Interio by Golden Star Interio, photo 17"
+   "alt": "Golden Star Interio by Golden Star Interio, photo 25"
   },
   {
    "id": "m069",
    "src": "/media/m069.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Golden Star Interio by Golden Star Interio, photo 18"
+   "alt": "Golden Star Interio by Golden Star Interio, photo 26"
   },
   {
    "id": "m070",
    "src": "/media/m070.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Golden Star Interio by Golden Star Interio, photo 19"
+   "alt": "Golden Star Interio by Golden Star Interio, photo 27"
   },
   {
    "id": "m071",
    "src": "/media/m071.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Golden Star Interio by Golden Star Interio, photo 20"
+   "alt": "Golden Star Interio by Golden Star Interio, photo 28"
   },
   {
    "id": "m072",
    "src": "/media/m072.webp",
    "w": 600,
    "h": 400,
-   "alt": "Golden Star Interio by Golden Star Interio, photo 21"
+   "alt": "Golden Star Interio by Golden Star Interio, photo 29"
   },
   {
    "id": "m073",
    "src": "/media/m073.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Golden Star Interio by Golden Star Interio, photo 22"
+   "alt": "Golden Star Interio by Golden Star Interio, photo 30"
   },
   {
    "id": "m074",
    "src": "/media/m074.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Golden Star Interio by Golden Star Interio, photo 23"
+   "alt": "Golden Star Interio by Golden Star Interio, photo 31"
   },
   {
    "id": "m075",
    "src": "/media/m075.webp",
    "w": 1920,
    "h": 1280,
-   "alt": "Golden Star Interio by Golden Star Interio, photo 24"
+   "alt": "Golden Star Interio by Golden Star Interio, photo 32"
   },
   {
    "id": "m076",
    "src": "/media/m076.webp",
    "w": 1536,
    "h": 1167,
-   "alt": "Golden Star Interio by Golden Star Interio, photo 25"
+   "alt": "Golden Star Interio by Golden Star Interio, photo 33"
   },
   {
    "id": "m077",
    "src": "/media/m077.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Golden Star Interio by Golden Star Interio, photo 26"
+   "alt": "Golden Star Interio by Golden Star Interio, photo 34"
   },
   {
    "id": "m078",
    "src": "/media/m078.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Golden Star Interio by Golden Star Interio, photo 27"
+   "alt": "Golden Star Interio by Golden Star Interio, photo 35"
   },
   {
    "id": "m079",
    "src": "/media/m079.webp",
    "w": 1920,
    "h": 2560,
-   "alt": "Golden Star Interio by Golden Star Interio, photo 28"
+   "alt": "Golden Star Interio by Golden Star Interio, photo 36"
+  },
+  {
+   "id": "m080",
+   "src": "/media/m080.webp",
+   "w": 500,
+   "h": 500,
+   "alt": "Golden Star Interio by Golden Star Interio, photo 37"
   }
  ],
  "pages": [
@@ -648,14 +773,15 @@
    "path": "/contact-us",
    "from": "/contact-us",
    "label": "Contact",
-   "kind": "page",
-   "ref": "contact-us"
+   "kind": "contact",
+   "more": "contact-us-more"
   },
   {
    "path": "/get-a-quote",
    "from": "/get-a-quote",
    "label": "Get A Quote",
-   "kind": "contact"
+   "kind": "page",
+   "ref": "get-a-quote"
   }
  ],
  "menu": [
@@ -720,17 +846,25 @@
    "intro": [],
    "sections": [
     {
-     "heading": "Fabrication",
+     "heading": "Granite",
      "paragraphs": [
-      "Being a quality oriented organization; we are engaged in providing a quality assured range of Fabrication Work. These are engineered under the firm direction of expert quality controllers. Our offered range of MS Fabrication Work is highly acclaimed among our clients. Our products ranges are defect less and for that we test them on different quality parameters. Our entire products ranges are acknowledge for their unique attributes."
+      "Owing to our years of industry experience, we are offering a wide range of Granite. The provided granite is cut and polished by our skilled professionals using the modern techniques. This granite is available in various beautiful patterns as per the demands of our clients. Owing to its wonderful look and optimum finish, the offered granite is widely demanded by our clients. Moreover, the provided granite can be availed by our clients at most reasonable price."
      ],
      "list": [],
      "images": []
     },
     {
-     "heading": "Glass Design",
+     "heading": "Office Furniture & Cabins",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m033"
+     ]
+    },
+    {
+     "heading": "Fabrication",
      "paragraphs": [
-      "In order to cater the different needs of our esteemed clients, we are involved in providing the best series of Designer Glass. The mentioned range is fabricated using quality certified factor inputs adhering by the industry set norms. We make sure our clients that the supplied range is quality verified on various quality measures to meet the global norms."
+      "Being a quality oriented organization; we are engaged in providing a quality assured range of Fabrication Work. These are engineered under the firm direction of expert quality controllers. Our offered range of MS Fabrication Work is highly acclaimed among our clients. Our products ranges are defect less and for that we test them on different quality parameters. Our entire products ranges are acknowledge for their unique attributes."
      ],
      "list": [],
      "images": []
@@ -741,7 +875,9 @@
       "We are among the prominent manufacturers and suppliers of Conference Room in the industry. Owing to their optimal design, high load bearing capacity and outstanding finish, these chairs are highly appreciated by the customers. Optimum quality materials are procured from established vendors of the industry for manufacturing these chairs."
      ],
      "list": [],
-     "images": []
+     "images": [
+      "m038"
+     ]
     }
    ],
    "faq": []
@@ -757,7 +893,9 @@
       "3D Architectural designing is a process of making images that exactly reflects the planned atmosphere. Acute provides you some latest 3D trendy designs, which have great quality output and are also easy to execute. We also provide our services with on time delivery and competitive prices. Our services include 3D Architectural Elevation Services, 3D Architecture Planning Services, 3D Architectural Designing Services, Exterior and Interior Building Architectural Services, Constructions and Turnkey projects completed by the best professionals catering to all the requirement of our clients."
      ],
      "list": [],
-     "images": []
+     "images": [
+      "m033"
+     ]
     }
    ],
    "faq": []
@@ -801,25 +939,16 @@
   {
    "id": "process-more",
    "title": "Process",
-   "intro": [],
-   "sections": [
-    {
-     "heading": "",
-     "paragraphs": [
-      "Meet the interior designer Once you have shortlisted an interior designer, try and understand his/her aesthetic sense and work methodology. Remember you are on the lookout for a designer who is receptive to your ideas and design needs and will work within your comfort zone. Establishing clear communication will go a long way in strengthening mutual trust before actual work on the project begins. Set a clear budget Nothing is in place if the budget has not been decided.",
-      "Defining budget and timelines are paramount as most misunderstandings arise from lack of clarity on one or both these counts. It’s imperative that your interior designer and you thrash out the financial minutiae and project timelines right at the beginning to avoid any confusion at a later stage. While some designers ask for a fixed fee for all services, others charge an hourly rate. Some designers may ask for what is known as ‘cost-plus’.",
-      "This fee is charged to buy furnishings and décor items, and the designer also adds a mark-up to this. In some cases, designers use a combination of fee structures, such as charging a fixed fee to develop the initial plan and a cost-plus to execute it. Insist on designs and inventory As a client, you have the right and responsibility to ask for a visual representation of the project that may be in the form of designs and blue print.",
-      "Ensure that the design of the house is in accordance with local and municipal laws. It is vital to understand the structure of the house to avoid any mistakes that might land you in a spot of bother later. Why to do it yourself? ” Here’s some food for thought. When to do it yourself? You’re on a budget: Dealing with budget constraints does not mean you have to compromise on the final look and feel of your space.",
-      "Instead of seeking professional help, the idea is to allocate maximum funds towards high-quality purchases for your home. A word of caution though: Make sure you have a clear vision for the interior style you want to incorporate in your home before you begin. You’re passionate, creative, and have an eye for design: If you find yourself immersed in interior design blogs and magazines – pinning ideas for inspiration, then this might just be the perfect opportunity for your creativity to express itself.",
-      "You’re looking to make modest design changes or quick refreshes for singular spaces, for example, a kitchen revamp or a bedroom makeover: Small scale projects present the perfect opportunity for the DIY’er in you. You want to be flexible with timelines: Projects developed by professionals are executed on specific timelines and estimates. This means you need to have the cash reserves to ensure that the project flow isn’t disturbed.",
-      "On the other hand, when you do it yourself you have the flexibility to pace things, based on your cash flow and the expenses for the month."
-     ],
-     "list": [],
-     "images": [
-      "m042"
-     ]
-    }
+   "intro": [
+    "Meet the interior designer Once you have shortlisted an interior designer, try and understand his/her aesthetic sense and work methodology. Remember you are on the lookout for a designer who is receptive to your ideas and design needs and will work within your comfort zone. Establishing clear communication will go a long way in strengthening mutual trust before actual work on the project begins. Set a clear budget Nothing is in place if the budget has not been decided.",
+    "Defining budget and timelines are paramount as most misunderstandings arise from lack of clarity on one or both these counts. It’s imperative that your interior designer and you thrash out the financial minutiae and project timelines right at the beginning to avoid any confusion at a later stage. While some designers ask for a fixed fee for all services, others charge an hourly rate. Some designers may ask for what is known as ‘cost-plus’.",
+    "This fee is charged to buy furnishings and décor items, and the designer also adds a mark-up to this. In some cases, designers use a combination of fee structures, such as charging a fixed fee to develop the initial plan and a cost-plus to execute it. Insist on designs and inventory As a client, you have the right and responsibility to ask for a visual representation of the project that may be in the form of designs and blue print.",
+    "Ensure that the design of the house is in accordance with local and municipal laws. It is vital to understand the structure of the house to avoid any mistakes that might land you in a spot of bother later. Why to do it yourself? ” Here’s some food for thought. When to do it yourself? You’re on a budget: Dealing with budget constraints does not mean you have to compromise on the final look and feel of your space.",
+    "Instead of seeking professional help, the idea is to allocate maximum funds towards high-quality purchases for your home. A word of caution though: Make sure you have a clear vision for the interior style you want to incorporate in your home before you begin. You’re passionate, creative, and have an eye for design: If you find yourself immersed in interior design blogs and magazines – pinning ideas for inspiration, then this might just be the perfect opportunity for your creativity to express itself.",
+    "You’re looking to make modest design changes or quick refreshes for singular spaces, for example, a kitchen revamp or a bedroom makeover: Small scale projects present the perfect opportunity for the DIY’er in you. You want to be flexible with timelines: Projects developed by professionals are executed on specific timelines and estimates. This means you need to have the cash reserves to ensure that the project flow isn’t disturbed.",
+    "On the other hand, when you do it yourself you have the flexibility to pace things, based on your cash flow and the expenses for the month."
    ],
+   "sections": [],
    "faq": []
   },
   {
@@ -839,27 +968,10 @@
    "image": "m043"
   },
   {
-   "id": "contact-us",
+   "id": "contact-us-more",
    "title": "Contact",
    "intro": [],
    "sections": [
-    {
-     "heading": "Office Address",
-     "paragraphs": [],
-     "list": [
-      "1-11-136, New Bowenpally, Hyderabad., Bowenpally, Telangana 500011"
-     ],
-     "images": []
-    },
-    {
-     "heading": "Email",
-     "paragraphs": [],
-     "list": [
-      "info@goldenstarinterio.in",
-      "mdshafeeq15@gmail.com"
-     ],
-     "images": []
-    },
     {
      "heading": "Phone",
      "paragraphs": [],
@@ -871,6 +983,25 @@
     }
    ],
    "faq": []
+  },
+  {
+   "id": "get-a-quote",
+   "title": "Get A Quote",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Get A Quote",
+     "paragraphs": [
+      "Golden Star Interio designers successfully participate in projects from the initial concepts, furniture and decorative item selections"
+     ],
+     "list": [],
+     "images": [
+      "m021"
+     ]
+    }
+   ],
+   "faq": [],
+   "form": true
   }
  ]
 }

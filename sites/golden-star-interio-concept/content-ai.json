@@ -1,79 +1,60 @@
 {
  "photos": {
-  "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
-  "hero": "m052",
-  "intro": "m047",
+  "source": "gemini-3.8-flash",
+  "hero": "m044",
+  "intro": "m067",
   "featured": [
-   "m044",
-   "m045",
-   "m046",
-   "m048",
-   "m049",
-   "m050",
+   "m077",
+   "m068",
    "m074",
-   "m078"
+   "m076",
+   "m049",
+   "m061",
+   "m075"
   ],
   "logos": [
    "m014",
    "m015",
    "m016",
    "m017",
-   "m020",
-   "m042",
-   "m055"
+   "m018"
   ],
   "people": [
+   "m011",
+   "m013",
+   "m019",
    "m022",
-   "m023"
+   "m032",
+   "m043"
   ],
   "decorative": [
    "m001",
-   "m002",
-   "m003",
-   "m004",
-   "m005",
-   "m006",
-   "m007",
-   "m008",
-   "m009",
    "m010",
-   "m011",
    "m012",
-   "m013",
-   "m018",
-   "m019",
-   "m021",
+   "m020",
    "m031",
-   "m032",
-   "m033",
-   "m034",
-   "m035",
    "m036",
-   "m037",
-   "m038",
    "m039",
    "m040",
    "m041",
-   "m051",
-   "m053",
-   "m056",
-   "m057",
-   "m058",
-   "m059",
-   "m060",
-   "m062",
-   "m080"
+   "m042"
   ],
-  "notes": "Most photos are high-quality, but some have low resolution or are not relevant to interior design projects."
+  "notes": "High-resolution 3D interior renderings in 1080p showcase contemporary living rooms, bedrooms, and modular kitchens."
  },
  "rounds": [
   {
    "round": 1,
    "model": "gemini-3.8-flash",
-   "problems": [],
-   "unused": 5,
-   "bigUnused": 1,
-   "dropped": []
+   "problems": [
+    "section hero.sub shortened from 892 to 168 characters; the rest opens the intro: point to the right blocks, or leave the section out",
+    "section team: no members: point to the right blocks, or leave the section out"
+   ],
+   "unused": 4,
+   "bigUnused": 0,
+   "dropped": [
+    "hero.sub shortened from 892 to 168 characters; the rest opens the intro",
+    "team: no members"
+   ]
   },
   {
    "round": 2,
@@ -86,7 +67,7 @@
  ],
  "result": {
   "dropped": [],
-  "photos": "43/80",
+  "photos": "59/80",
   "sections": [
    "hero",
    "intro",
@@ -96,7 +77,7 @@
    "testimonials",
    "aboutPage",
    "process",
-   "team",
+   "clients",
    "gallery",
    "contact"
   ],
@@ -110,11 +91,11 @@
    "/process (process + more)",
    "/home-automation (page)",
    "/completed-projects (gallery)",
-   "/contact-us (page)",
-   "/get-a-quote (contact)"
+   "/contact-us (contact + more)",
+   "/get-a-quote (page)"
   ],
   "pageNotes": [
-   "team: their site has no page for it, so it is shown on the home page",
+   "clients: their site has no page for it, so it is shown on the home page",
    "menu: / (\"Home\") repeats a menu entry: left out of the menu"
   ]
  }

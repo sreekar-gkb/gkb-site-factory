@@ -3598,5 +3598,208 @@
    }
   },
   "built": "2026-12-23"
+ },
+ {
+  "project": "golden-star-interio-concept",
+  "slug": "128-golden-star-interio",
+  "name": "Golden Star Interio",
+  "url": "https://golden-star-interio-concept.pages.dev",
+  "fontPair": "own-poppins-roboto",
+  "ground": "navy",
+  "accent": "#d86018",
+  "mode": "light",
+  "shape": "angled",
+  "cards": "glass",
+  "buttons": "pill",
+  "heads": "normal",
+  "eyebrow": "none",
+  "texture": "grain",
+  "rhythm": "band-first",
+  "recipe": {
+   "hero": "frame",
+   "about": "layers",
+   "services": "cards",
+   "highlights": "cards",
+   "projects": "collage",
+   "stats": "rings",
+   "process": "cards",
+   "reviews": "spotlight",
+   "logos": "cards",
+   "cta": "card",
+   "pageHero": "framed",
+   "footer": "panel"
+  },
+  "motion": "cinematic",
+  "params": {
+   "hero": {
+    "flip": "no",
+    "orn": "line",
+    "align": "center",
+    "plane": "layered"
+   },
+   "about": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "services": {
+    "orn": "line",
+    "align": "start",
+    "plane": "flat"
+   },
+   "highlights": {
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   },
+   "projects": {
+    "ratio": "wide",
+    "orn": "grid",
+    "align": "center",
+    "plane": "layered"
+   },
+   "stats": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "process": {
+    "orn": "line",
+    "align": "start",
+    "plane": "layered"
+   },
+   "reviews": {
+    "orn": "none",
+    "align": "center"
+   },
+   "logos": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "cta": {
+    "flip": "no",
+    "orn": "line",
+    "align": "center",
+    "plane": "layered"
+   },
+   "pageHero": {
+    "flip": "no",
+    "orn": "grid",
+    "plane": "layered"
+   },
+   "footer": {
+    "orn": "line",
+    "align": "start",
+    "plane": "layered"
+   },
+   "motion": {
+    "reveal": "slide",
+    "pace": "brisk"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "frame",
+    "params": {
+     "flip": "no",
+     "orn": "line",
+     "align": "center",
+     "plane": "layered"
+    }
+   },
+   "about": {
+    "variant": "layers",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "layered"
+    }
+   },
+   "services": {
+    "variant": "cards",
+    "params": {
+     "orn": "line",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "highlights": null,
+   "projects": {
+    "variant": "collage",
+    "params": {
+     "ratio": "wide",
+     "orn": "grid",
+     "align": "center",
+     "plane": "layered"
+    }
+   },
+   "stats": {
+    "variant": "rings",
+    "params": {
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    }
+   },
+   "process": {
+    "variant": "cards",
+    "params": {
+     "orn": "line",
+     "align": "start",
+     "plane": "layered"
+    }
+   },
+   "reviews": {
+    "variant": "spotlight",
+    "params": {
+     "orn": "none",
+     "align": "center"
+    }
+   },
+   "logos": {
+    "variant": "cards",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    }
+   },
+   "cta": {
+    "variant": "card",
+    "params": {
+     "flip": "no",
+     "orn": "line",
+     "align": "center",
+     "plane": "layered"
+    }
+   },
+   "pageHero": {
+    "variant": "framed",
+    "params": {
+     "flip": "no",
+     "orn": "grid",
+     "plane": "layered"
+    }
+   },
+   "footer": {
+    "variant": "panel",
+    "params": {
+     "orn": "line",
+     "align": "start",
+     "plane": "layered"
+    }
+   },
+   "motion": {
+    "variant": "cinematic",
+    "params": {
+     "reveal": "slide",
+     "pace": "brisk"
+    }
+   }
+  },
+  "built": "2026-12-24"
  }
 ]

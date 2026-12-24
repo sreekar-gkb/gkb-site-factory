@@ -1,19 +1,15 @@
 {
- "passed": false,
- "at": "2026-12-13T16:35:20.401Z",
+ "passed": true,
+ "at": "2026-12-24T00:48:14.466Z",
  "lighthouse": {
-  "perf": 94,
+  "perf": 97,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 2.7,
+  "lcp_s": 2.4,
   "cls": 0,
   "tbt_ms": 6,
-  "weight_kb": 466,
-  "runs": [
-   94,
-   94,
-   94
-  ]
+  "weight_kb": 300,
+  "url": "https://golden-star-interio-concept.pages.dev"
  },
  "results": [
   {
@@ -27,12 +23,12 @@
    "details": ""
   },
   {
-   "check": "all 43 photos appear and load",
+   "check": "all 59 photos appear and load",
    "pass": true,
    "details": "missing 0 ; broken 0 "
   },
   {
-   "check": "all 130 text blocks and contact facts present",
+   "check": "all 128 text blocks and contact facts present",
    "pass": true,
    "details": ""
   },
@@ -84,12 +80,12 @@
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 0.78 s, 1210 KB loaded before scrolling (158 KB JS)"
+   "details": "LCP 0.82 s, 444 KB loaded before scrolling (159 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
    "pass": true,
-   "details": "7748 chars"
+   "details": "7647 chars"
   },
   {
    "check": "every photo, frame and section has its content (phone and desktop, every page)",
@@ -112,9 +108,9 @@
    "details": ""
   },
   {
-   "check": "components work (dropdowns, lightbox, cards and links, forms)",
-   "pass": false,
-   "details": "/: a link cannot be clicked: \"VIEW SERVICE\" covered by div.ss__text | /: a link cannot be clicked: \"VIEW SERVICE\" covered by div.ss__card | /: a link cannot be clicked: \"VIEW SERVICE\" covered by h3."
+   "check": "components work (dropdowns, lightbox, carousels, cards and links, forms)",
+   "pass": true,
+   "details": ""
   },
   {
    "check": "every call, email and WhatsApp link is theirs",
@@ -128,8 +124,8 @@
   },
   {
    "check": "every page on a phone: no layout shift, right-sized photos, light first load",
-   "pass": false,
-   "details": "/completed-projects: 1.6 MB before scrolling"
+   "pass": true,
+   "details": "heaviest: /contact-us 770 KB"
   },
   {
    "check": "no console or network errors",
@@ -139,12 +135,26 @@
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "294 frames, 95th percentile 16.7 ms, 0 over 50 ms"
+   "details": "315 frames, 95th percentile 16.8 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":94,\"a11y\":100,\"bp\":100,\"lcp_s\":2.7,\"cls\":0,\"tbt_ms\":6,\"weight_kb\":466,\"runs\":[94,94,94]}"
+   "details": "{\"perf\":94,\"a11y\":100,\"bp\":100,\"lcp_s\":2.7,\"cls\":0,\"tbt_ms\":25,\"weight_kb\":518,\"runs\":[94,94,94]}"
   }
- ]
+ ],
+ "lighthouse_local": {
+  "perf": 94,
+  "a11y": 100,
+  "bp": 100,
+  "lcp_s": 2.7,
+  "cls": 0,
+  "tbt_ms": 25,
+  "weight_kb": 518,
+  "runs": [
+   94,
+   94,
+   94
+  ]
+ }
 }
