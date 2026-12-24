@@ -4,6 +4,7 @@
 // Columns: A # | B Studio | C Area | D Phone | E Email | F WhatsApp | G Other phones | H Other emails |
 //          I Their website | J Redesign (live) | K Status (dropdown)
 const TAB = 'Sites';
+const SHEET_ID = '1fKvrwcvhgEcFX2jYAYoqYwDhVa853VlOaSWoUR8NjQc'; // standalone script: opens the sheet by ID
 const FIRST_ROW = 4; // rows 1-3: title, summary line, header
 
 function doPost(e) {
@@ -24,16 +25,18 @@ function doPost(e) {
 
 function addSite(x) {
   if (!x || !/^https:\/\/[a-z0-9-]+\.pages\.dev\/?$/.test(x.redesign || '') || !x.studio) return false;
-  const sh = SpreadsheetApp.getActive().getSheetByName(TAB);
+  const sh = SpreadsheetApp.openById(SHEET_ID).getSheetByName(TAB);
   const last = Math.max(sh.getLastRow(), FIRST_ROW - 1);
   if (last >= FIRST_ROW) {
-    const links = sh.getRange(FIRST_ROW, 10, last - FIRST_ROW + 1, 1).getFormulas().flat().join('\n');
-    if (links.indexOf(x.redesign.replace(/\/$/, '')) !== -1) return false;
+    // Formulas and shown text both count, so rows typed by hand (plain links) are not added twice.
+    const col = sh.getRange(FIRST_ROW, 10, last - FIRST_ROW + 1, 1);
+    const links = col.getFormulas().flat().concat(col.getDisplayValues().flat()).join('\n').toLowerCase();
+    if (links.indexOf(hostOf(x.redesign).toLowerCase()) !== -1) return false;
   }
   const row = last + 1;
   // The new row looks like the one above it: fonts, banding, borders, dropdown and its colours.
   if (last >= FIRST_ROW) sh.getRange(last, 1, 1, 11).copyTo(sh.getRange(row, 1, 1, 11), SpreadsheetApp.CopyPasteType.PASTE_FORMAT, false);
-  const host = u => String(u || '').replace(/^https?:\/\//, '').replace(/^www\./, '').split('/')[0];
+  const host = hostOf;
   const link = u => u ? `=HYPERLINK("${u}","${host(u)}")` : '';
   const text = v => v ? "'" + v : '';
   sh.getRange(row, 1, 1, 11).setValues([[
@@ -42,6 +45,10 @@ function addSite(x) {
   ]]);
   sh.setRowHeight(row, sh.getRowHeight(last));
   return true;
+}
+
+function hostOf(u) {
+  return String(u || '').replace(/^https?:\/\//, '').replace(/^www\./, '').split('/')[0];
 }
 
 function out(o) {
