@@ -1,76 +1,85 @@
 {
  "photos": {
-  "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
-  "hero": "m002",
-  "intro": "m014",
+  "source": "gemini-3.8-flash",
+  "hero": "m001",
+  "intro": "m062",
   "featured": [
+   "m002",
    "m044",
-   "m052",
-   "m060",
-   "m063",
-   "m072",
+   "m024",
+   "m039",
    "m084",
-   "m086"
+   "m085",
+   "m046",
+   "m088"
   ],
   "logos": [
+   "m016",
+   "m017",
+   "m018",
+   "m019",
+   "m020",
    "m021",
-   "m026",
-   "m027",
-   "m028",
-   "m029",
-   "m030",
-   "m051"
+   "m022",
+   "m023"
   ],
-  "people": [],
+  "people": [
+   "m033"
+  ],
   "decorative": [
    "m003",
    "m004",
    "m005",
    "m006",
    "m007",
-   "m008",
-   "m015",
-   "m017",
-   "m018",
-   "m019",
-   "m020",
-   "m022",
-   "m023",
+   "m025",
+   "m026",
+   "m027",
+   "m028",
+   "m029",
+   "m030",
+   "m031",
    "m032",
-   "m033",
    "m035",
+   "m040",
+   "m041",
+   "m042",
+   "m043",
+   "m047",
+   "m048",
+   "m049",
    "m050",
+   "m051",
+   "m057",
+   "m058",
+   "m059",
+   "m060",
+   "m061",
+   "m063",
+   "m072",
+   "m073",
+   "m077",
+   "m078",
+   "m081",
+   "m082",
    "m090",
    "m091"
   ],
-  "notes": "Most photos are high-quality, but some have low resolution or are not interior design related."
+  "notes": "Features several sharp, high-resolution 3D renders and photos of living rooms, bedrooms, and modular kitchens alongside extensive material swatches and stock illustrations."
  },
  "rounds": [
   {
    "round": 1,
    "model": "gemini-3.8-flash",
-   "error": "Expected ',' or ']' after array element in JSON at position 3276 (line 164 column 19)"
-  },
-  {
-   "round": 2,
-   "model": "@cf/openai/gpt-oss-120b",
    "problems": [],
-   "unused": 22,
-   "bigUnused": 2,
-   "dropped": []
-  },
-  {
-   "round": 3,
-   "model": "gemini-3.7-flash",
-   "problems": [],
-   "unused": 19,
+   "unused": 20,
    "bigUnused": 0,
    "dropped": []
   }
  ],
  "result": {
   "dropped": [],
-  "photos": "72/91",
+  "photos": "54/91",
   "sections": [
    "hero",
    "intro",
@@ -80,24 +89,28 @@
    "stats",
    "aboutPage",
    "servicePages",
-   "clients"
+   "clients",
+   "team",
+   "contact"
   ],
-  "unused": 19,
+  "unused": 20,
   "pages": [
    "/ (home)",
+   "/index (page)",
    "/about (about)",
    "/kitchen (service + more)",
    "/wadrobe (service + more)",
    "/shop (page)",
-   "/t-c (page)",
-   "/page-6 (page)",
-   "/living-room (page)",
+   "/t-c (contact + more)",
+   "/living-room (services + more)",
    "/kitchen-layout (page)",
    "/wadrobe-layout (page)"
   ],
   "pageNotes": [
    "clients: their site has no page for it, so it is shown on the home page",
-   "menu: / (\"Home\") repeats a menu entry: left out of the menu"
+   "team: their site has no page for it, so it is shown on the home page",
+   "menu: / (\"Home\") repeats a menu entry: left out of the menu",
+   "menu: their menu has more entries than one row holds: Terms & Conditions under \"More\""
   ]
  }
 }

@@ -3801,5 +3801,198 @@
    }
   },
   "built": "2026-12-24"
+ },
+ {
+  "project": "studio-patron-concept",
+  "slug": "146-studio-patron",
+  "name": "STUDIO PATRON",
+  "url": "https://studio-patron-concept.pages.dev",
+  "fontPair": "own-montserrat-open-sans",
+  "ground": "neutral",
+  "accent": "#f9d260",
+  "mode": "light",
+  "shape": "rect",
+  "cards": "outline",
+  "buttons": "square",
+  "heads": "caps",
+  "eyebrow": "index",
+  "texture": "grain",
+  "rhythm": "ground-first",
+  "recipe": {
+   "hero": "panorama",
+   "about": "columns",
+   "services": "accordion",
+   "highlights": "statement",
+   "projects": "wall",
+   "stats": "split",
+   "process": "zigzag",
+   "reviews": "spotlight",
+   "logos": "grid",
+   "cta": "minimal",
+   "pageHero": "framed",
+   "footer": "split"
+  },
+  "motion": "editorial",
+  "params": {
+   "hero": {
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "line",
+    "align": "start"
+   },
+   "about": {
+    "ratio": "wide",
+    "orn": "grid",
+    "align": "start",
+    "plane": "flat"
+   },
+   "services": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start"
+   },
+   "highlights": {
+    "orn": "line",
+    "align": "start"
+   },
+   "projects": {
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "stats": {
+    "flip": "no",
+    "ratio": "tall",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "process": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "flat"
+   },
+   "reviews": {
+    "orn": "none",
+    "align": "start"
+   },
+   "logos": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "cta": {
+    "orn": "grid",
+    "align": "start"
+   },
+   "pageHero": {
+    "flip": "no",
+    "orn": "grid",
+    "plane": "flat"
+   },
+   "footer": {
+    "flip": "no",
+    "orn": "grid"
+   },
+   "motion": {
+    "reveal": "fade",
+    "pace": "brisk"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "panorama",
+    "params": {
+     "flip": "no",
+     "ratio": "wide",
+     "orn": "line",
+     "align": "start"
+    }
+   },
+   "about": {
+    "variant": "columns",
+    "params": {
+     "ratio": "wide",
+     "orn": "grid",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "services": {
+    "variant": "accordion",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "align": "start"
+    }
+   },
+   "highlights": {
+    "variant": "statement",
+    "params": {
+     "orn": "line",
+     "align": "start"
+    }
+   },
+   "projects": {
+    "variant": "wall",
+    "params": {
+     "ratio": "auto",
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    }
+   },
+   "stats": {
+    "variant": "split",
+    "params": {
+     "flip": "no",
+     "ratio": "tall",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "process": null,
+   "reviews": null,
+   "logos": {
+    "variant": "grid",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "cta": {
+    "variant": "minimal",
+    "params": {
+     "orn": "grid",
+     "align": "start"
+    }
+   },
+   "pageHero": {
+    "variant": "framed",
+    "params": {
+     "flip": "no",
+     "orn": "grid",
+     "plane": "flat"
+    }
+   },
+   "footer": {
+    "variant": "split",
+    "params": {
+     "flip": "no",
+     "orn": "grid"
+    }
+   },
+   "motion": {
+    "variant": "editorial",
+    "params": {
+     "reveal": "fade",
+     "pace": "brisk"
+    }
+   }
+  },
+  "built": "2026-12-25"
  }
 ]

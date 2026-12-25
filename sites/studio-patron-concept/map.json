@@ -5,24 +5,42 @@
   "m005",
   "m006",
   "m007",
-  "m015",
-  "m017",
-  "m018",
-  "m019",
-  "m020",
-  "m022",
-  "m023",
+  "m025",
+  "m026",
+  "m027",
+  "m028",
+  "m029",
+  "m030",
+  "m031",
   "m032",
   "m035",
+  "m040",
+  "m041",
+  "m042",
+  "m043",
+  "m047",
+  "m048",
+  "m049",
   "m050",
+  "m051",
+  "m057",
+  "m058",
+  "m059",
+  "m060",
+  "m061",
+  "m063",
+  "m072",
+  "m073",
+  "m077",
+  "m078",
+  "m081",
+  "m082",
   "m090",
-  "m091",
-  "m008",
-  "m033"
+  "m091"
  ],
  "business": {
   "phones": [
-   "7207105444"
+   "+917207105444"
   ],
   "emails": [
    "care@studiopatron.in"
@@ -33,8 +51,8 @@
   ]
  },
  "description": [
-  "/",
-  41
+  "/about",
+  7
  ],
  "hero": {
   "heading": [
@@ -45,59 +63,49 @@
    "/",
    2
   ],
-  "image": "m002",
+  "image": "m001",
   "ctas": [
    "Call Now",
-   "Book Free Consultation"
+   "Book Consultation"
   ]
  },
  "stats": {
   "items": [
    [
+    "40+",
+    "Years of Family Legacy"
+   ],
+   [
     "45",
-    [
-     "/",
-     9
-    ]
+    "Days Move-in Guarantee"
    ],
    [
     "12",
-    [
-     "/",
-     11
-    ]
-   ],
-   [
-    "40+",
-    "Years of Family Legacy"
+    "Years Warranty"
    ]
   ]
  },
  "intro": {
-  "eyebrow": "About",
+  "eyebrow": "About Studio Patron",
   "heading": [
-   "/",
-   14
+   "/about",
+   4
   ],
   "paragraphs": [
    [
-    "/",
-    36
+    "/about",
+    5
    ],
    [
-    "/",
-    37
+    "/about",
+    6
    ],
    [
-    "/",
-    38
-   ],
-   [
-    "/",
-    39
+    "/about",
+    7
    ]
   ],
-  "image": "m014",
+  "image": "m062",
   "link": "Read more"
  },
  "services": {
@@ -111,63 +119,72 @@
      "/",
      17,
      0
-    ]
+    ],
+    "image": "m002"
    },
    {
     "title": [
      "/",
      17,
      1
-    ]
+    ],
+    "image": "m039"
    },
    {
     "title": [
      "/",
      17,
      2
-    ]
+    ],
+    "image": "m062"
    },
    {
     "title": [
      "/",
      17,
      3
-    ]
+    ],
+    "image": "m084"
    },
    {
     "title": [
      "/",
      17,
      4
-    ]
+    ],
+    "image": "m085"
    },
    {
     "title": [
      "/",
      17,
      5
-    ]
+    ],
+    "image": "m046"
    },
    {
     "title": [
      "/",
      17,
      6
-    ]
+    ],
+    "image": "m088"
    },
    {
     "title": [
      "/",
      17,
      7
-    ]
+    ],
+    "image": "m024"
    },
    {
     "title": [
      "/",
      17,
      8
-    ]
+    ],
+    "image": "m044"
    }
   ]
  },
@@ -184,15 +201,11 @@
     ],
     [
      "/kitchen",
-     9
+     114
     ],
     [
      "/kitchen",
-     12
-    ],
-    [
-     "/kitchen",
-     24
+     115
     ]
    ],
    "list": [
@@ -202,15 +215,9 @@
    "images": [
     "m034",
     "m036",
-    "m013",
     "m037",
     "m038",
-    "m039",
-    "m040",
-    "m041",
-    "m042",
-    "m043",
-    "m044"
+    "m039"
    ]
   },
   {
@@ -225,15 +232,11 @@
     ],
     [
      "/wadrobe",
-     9
+     107
     ],
     [
      "/wadrobe",
-     12
-    ],
-    [
-     "/wadrobe",
-     24
+     108
     ]
    ],
    "list": [
@@ -241,12 +244,8 @@
     4
    ],
    "images": [
-    "m062",
     "m064",
     "m065",
-    "m066",
-    "m067",
-    "m068",
     "m069",
     "m070",
     "m071"
@@ -297,13 +296,14 @@
    30
   ],
   "images": [
+   "m002",
    "m044",
-   "m052",
-   "m060",
-   "m063",
-   "m072",
+   "m024",
+   "m039",
    "m084",
-   "m086"
+   "m085",
+   "m046",
+   "m088"
   ]
  },
  "clients": {
@@ -311,47 +311,33 @@
    "/",
    33
   ],
-  "names": [],
   "logos": [
    "m016",
+   "m017",
+   "m018",
+   "m019",
+   "m020",
    "m021",
-   "m024"
+   "m022",
+   "m023"
   ]
  },
- "aboutPage": {
+ "team": {
   "heading": [
    "/about",
    4
   ],
-  "intro": [
-   [
-    "/about",
-    5
-   ],
-   [
-    "/about",
-    6
-   ],
-   [
-    "/about",
-    7
-   ],
-   [
-    "/about",
-    8
-   ]
-  ],
-  "sections": [
+  "members": [
    {
-    "heading": [
+    "name": [
      "/about",
      2
     ],
+    "role": [
+     "/about",
+     3
+    ],
     "paragraphs": [
-     [
-      "/about",
-      3
-     ],
      [
       "/about",
       5
@@ -368,21 +354,60 @@
       "/about",
       8
      ]
+    ],
+    "image": "m033"
+   }
+  ]
+ },
+ "aboutPage": {
+  "heading": [
+   "/about",
+   4
+  ],
+  "intro": [
+   [
+    "/about",
+    5
+   ],
+   [
+    "/about",
+    6
+   ]
+  ],
+  "sections": [
+   {
+    "heading": [
+     "/about",
+     0
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      7
+     ],
+     [
+      "/about",
+      8
+     ]
     ]
    },
    {
     "heading": [
      "/",
-     42
+     7
     ],
     "paragraphs": [
      [
       "/",
-      43
+      39
      ],
      [
       "/",
-      44
+      40
+     ],
+     [
+      "/",
+      41
      ]
     ]
    }
@@ -391,12 +416,15 @@
    "m033"
   ]
  },
- "labels": {
-  "about": "About Us",
-  "services": "Our Services",
-  "gallery": "Portfolio",
-  "clients": "Partners",
-  "contact": "Contact Us"
+ "contact": {
+  "heading": [
+   "/t-c",
+   25
+  ],
+  "intro": [
+   "/t-c",
+   27
+  ]
  },
  "footer": {
   "about": [
@@ -427,12 +455,12 @@
    [
     "/",
     17,
-    4
+    7
    ],
    [
     "/",
     17,
-    7
+    8
    ]
   ]
  }

@@ -1,19 +1,15 @@
 {
- "passed": false,
- "at": "2026-12-13T18:41:28.335Z",
+ "passed": true,
+ "at": "2026-12-25T00:43:14.573Z",
  "lighthouse": {
-  "perf": 95,
+  "perf": 97,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 2.8,
+  "lcp_s": 2.4,
   "cls": 0,
   "tbt_ms": 0,
-  "weight_kb": 660,
-  "runs": [
-   95,
-   95,
-   95
-  ]
+  "weight_kb": 266,
+  "url": "https://studio-patron-concept.pages.dev"
  },
  "results": [
   {
@@ -27,19 +23,19 @@
    "details": ""
   },
   {
-   "check": "all 72 photos appear and load",
+   "check": "all 54 photos appear and load",
    "pass": true,
    "details": "missing 0 ; broken 0 "
   },
   {
-   "check": "all 383 text blocks and contact facts present",
+   "check": "all 379 text blocks and contact facts present",
    "pass": true,
    "details": ""
   },
   {
    "check": "every page of their site has a page here (10 pages)",
    "pass": true,
-   "details": "/, /about, /kitchen, /wadrobe, /shop, /t-c, /page-6, /living-room, /kitchen-layout, /wadrobe-layout"
+   "details": "/, /index, /about, /kitchen, /wadrobe, /shop, /t-c, /living-room, /kitchen-layout, /wadrobe-layout"
   },
   {
    "check": "no broken internal links",
@@ -78,18 +74,18 @@
   },
   {
    "check": "navigation reads well (one row, no overlaps, no repeats, real labels)",
-   "pass": false,
-   "details": "9 top-level menu entries (at most 8)"
+   "pass": true,
+   "details": ""
   },
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 2.10 s, 635 KB loaded before scrolling (158 KB JS)"
+   "details": "LCP 1.40 s, 400 KB loaded before scrolling (159 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
    "pass": true,
-   "details": "824 chars"
+   "details": "885 chars"
   },
   {
    "check": "every photo, frame and section has its content (phone and desktop, every page)",
@@ -104,7 +100,7 @@
   {
    "check": "contact map pins the business (phone and desktop)",
    "pass": true,
-   "details": "no contact page or address: no map expected"
+   "details": "https://maps.google.com/maps?q=17.443994,78.383154&z=16&output=embed"
   },
   {
    "check": "phone: call bar, watermark and chat never cover each other or the footer",
@@ -112,7 +108,7 @@
    "details": ""
   },
   {
-   "check": "components work (dropdowns, lightbox, cards and links)",
+   "check": "components work (dropdowns, lightbox, accordions, cards and links, forms)",
    "pass": true,
    "details": ""
   },
@@ -129,7 +125,7 @@
   {
    "check": "every page on a phone: no layout shift, right-sized photos, light first load",
    "pass": true,
-   "details": "heaviest: / 684 KB"
+   "details": "heaviest: /t-c 775 KB"
   },
   {
    "check": "no console or network errors",
@@ -139,12 +135,26 @@
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "319 frames, 95th percentile 16.8 ms, 0 over 50 ms"
+   "details": "339 frames, 95th percentile 16.8 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":95,\"a11y\":100,\"bp\":100,\"lcp_s\":2.8,\"cls\":0,\"tbt_ms\":0,\"weight_kb\":660,\"runs\":[95,95,95]}"
+   "details": "{\"perf\":93,\"a11y\":100,\"bp\":100,\"lcp_s\":2.8,\"cls\":0,\"tbt_ms\":55,\"weight_kb\":474,\"runs\":[93,93,94]}"
   }
- ]
+ ],
+ "lighthouse_local": {
+  "perf": 93,
+  "a11y": 100,
+  "bp": 100,
+  "lcp_s": 2.8,
+  "cls": 0,
+  "tbt_ms": 55,
+  "weight_kb": 474,
+  "runs": [
+   93,
+   93,
+   94
+  ]
+ }
 }

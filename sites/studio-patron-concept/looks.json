@@ -1,0 +1,47 @@
+{
+ "passed": true,
+ "limit": {
+  "structure": 0.93,
+  "colour": 0.96
+ },
+ "compared": 21,
+ "closest": [
+  {
+   "site": "pristine-interno-concept",
+   "desktop": {
+    "structure": 0.805,
+    "colour": 0.868
+   },
+   "phone": {
+    "structure": 0.919,
+    "colour": 0.8
+   },
+   "tooAlike": false
+  },
+  {
+   "site": "roiretni-interior-concept",
+   "desktop": {
+    "structure": 0.719,
+    "colour": 0.835
+   },
+   "phone": {
+    "structure": 0.866,
+    "colour": 0.903
+   },
+   "tooAlike": false
+  },
+  {
+   "site": "green-oak-interio-concept",
+   "desktop": {
+    "structure": 0.68,
+    "colour": 0.771
+   },
+   "phone": {
+    "structure": 0.863,
+    "colour": 0.724
+   },
+   "tooAlike": false
+  }
+ ],
+ "alike": []
+}

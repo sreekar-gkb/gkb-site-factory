@@ -1,87 +1,86 @@
 {
- "started": "2026-12-13T18:31:35.232Z",
+ "started": "2026-12-25T00:31:59.821Z",
  "steps": [
   {
    "name": "Pick the next business",
    "ok": true,
    "seconds": 0,
-   "reused": true
+   "exit": 0
   },
   {
    "name": "Harvest their website (slow, polite)",
    "ok": true,
-   "seconds": 0,
-   "reused": true
+   "seconds": 152,
+   "exit": 0
   },
   {
    "name": "Screenshot their current site",
    "ok": true,
-   "seconds": 0,
-   "reused": true
+   "seconds": 156,
+   "exit": 0
   },
   {
-   "name": "Content from the earlier map",
+   "name": "AI content map",
    "ok": true,
-   "seconds": 0,
+   "seconds": 42,
    "exit": 0
   },
   {
    "name": "AI design spec",
    "ok": true,
-   "seconds": 0,
-   "reused": true
+   "seconds": 8,
+   "exit": 0
   },
   {
    "name": "Build the site",
    "ok": true,
-   "seconds": 25,
+   "seconds": 31,
    "exit": 0
   },
   {
    "name": "Verify (16 checks)",
-   "ok": false,
-   "seconds": 273,
-   "exit": 1
-  },
-  {
-   "name": "Automatic fix 1 (16 checks)",
    "ok": true,
-   "seconds": 0,
+   "seconds": 285,
    "exit": 0
   },
   {
-   "name": "Build the site (fix 1 (16 checks))",
+   "name": "Looks different from earlier sites",
    "ok": true,
-   "seconds": 13,
-   "exit": 0
-  },
-  {
-   "name": "Verify after fix 1 (16 checks)",
-   "ok": false,
-   "seconds": 282,
-   "exit": 1
-  },
-  {
-   "name": "Automatic fix 2 (16 checks)",
-   "ok": false,
    "seconds": 0,
-   "exit": 3
+   "exit": 0
   },
   {
    "name": "Side-by-side comparison",
    "ok": true,
-   "seconds": 22,
+   "seconds": 24,
+   "exit": 0
+  },
+  {
+   "name": "AI design review",
+   "ok": true,
+   "seconds": 97,
+   "exit": 0
+  },
+  {
+   "name": "Deploy to Cloudflare Pages (checked there, repaired if needed)",
+   "ok": true,
+   "seconds": 175,
+   "exit": 0
+  },
+  {
+   "name": "Save its look for future comparisons",
+   "ok": true,
+   "seconds": 0,
    "exit": 0
   }
  ],
- "resumedFrom": "build",
  "attempts": [
   {
    "name": "STUDIO PATRON",
    "website": "https://www.studiopatron.in/",
-   "outcome": "failed",
-   "why": "verification failed",
-   "minutes": 10
+   "outcome": "live",
+   "why": "",
+   "minutes": 16
   }
  ],
  "target": {
@@ -98,7 +97,8 @@
    "photos": 71
   }
  },
- "outcome": "failed",
- "why": "verification failed",
- "finished": "2026-12-13T18:41:50.724Z"
+ "live": "https://studio-patron-concept.pages.dev",
+ "outcome": "live",
+ "why": "",
+ "finished": "2026-12-25T00:48:10.881Z"
 }

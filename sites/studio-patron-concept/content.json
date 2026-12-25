@@ -2,7 +2,7 @@
  "business": {
   "name": "STUDIO PATRON",
   "tagline": "Studio Patron offers premium interior design, modular kitchens, wardrobes & full home interiors in Hyderabad. 45-day delivery, 12-year warranty & free",
-  "description": "Studio Patron redefines premium with well-being at its core.",
+  "description": "Through Studio Patron, I bring together this legacy with a modern, minimal design philosophy, crafting spaces that are functional, elegant, and timeless.",
   "website": "https://www.studiopatron.in/",
   "phones": [
    "+91 72071 05444"
@@ -18,7 +18,7 @@
    "pinterest": "https://in.pinterest.com/STUDIO_PATRON/?invite_code=1c0f2eb62fa64acd99927ea713ba3807&sender=1139481280627528648"
   },
   "map": "",
-  "city": "Hyderabad",
+  "city": "",
   "geo": {
    "lat": 17.443994,
    "lng": 78.383154
@@ -28,22 +28,21 @@
  "hero": {
   "heading": "Hyderabad Interiors Designed Just for You",
   "sub": "Book a Free Design Consultation with Experts Today",
-  "image": "m002",
+  "image": "m001",
   "ctas": [
    "Call Now",
-   "Book Free Consultation"
+   "Book Consultation"
   ]
  },
  "intro": {
-  "eyebrow": "About",
-  "heading": "What We Offer",
+  "eyebrow": "About Studio Patron",
+  "heading": "About Us",
   "paragraphs": [
-   "We promise on-time delivery within 45 days, ensuring your dream interiors come to life without delay.",
-   "Our streamlined design-to-installation process guarantees efficiency, precision, and care at every step.",
-   "Experience reliability you can count on—because your time matters as much as your design.",
-   "Ethics and transparency have been the foundation of our journey. We hold ourselves accountable, fostering a bond of trust and integrity with our clients, that stand the test of time."
+   "Hi, I’m Raj Kishore Ponaganti, a third-generation interior designer from Hyderabad, continuing a family legacy of over 40 years in interior craftsmanship,",
+   "My father and grandfather, both respected interior contractors, built their reputation on quality, honesty, and trust — principles that remain at the heart of everything I do.",
+   "Through Studio Patron, I bring together this legacy with a modern, minimal design philosophy, crafting spaces that are functional, elegant, and timeless."
   ],
-  "image": "m014",
+  "image": "m062",
   "link": "Read more"
  },
  "services": {
@@ -59,7 +58,8 @@
    },
    {
     "title": "Modular wardrobes",
-    "text": ""
+    "text": "",
+    "image": "m062"
    },
    {
     "title": "Lighting",
@@ -107,28 +107,29 @@
  "featured": {
   "heading": "Be Inspired by This Gallery",
   "images": [
-   "m044",
-   "m052",
-   "m060",
-   "m086",
-   "m072",
+   "m002",
+   "m088",
+   "m024",
+   "m039",
    "m084",
-   "m063"
+   "m085",
+   "m046",
+   "m044"
   ]
  },
  "stats": {
   "items": [
    {
+    "value": "40+",
+    "label": "Years of Family Legacy"
+   },
+   {
     "value": "45",
-    "label": "45 days move-in guarantee"
+    "label": "Days Move-in Guarantee"
    },
    {
     "value": "12",
-    "label": "Flat 12-year warranty"
-   },
-   {
-    "value": "40+",
-    "label": "Years of Family Legacy"
+    "label": "Years Warranty"
    }
   ]
  },
@@ -136,30 +137,28 @@
   "heading": "About Us",
   "intro": [
    "Hi, I’m Raj Kishore Ponaganti, a third-generation interior designer from Hyderabad, continuing a family legacy of over 40 years in interior craftsmanship,",
-   "My father and grandfather, both respected interior contractors, built their reputation on quality, honesty, and trust — principles that remain at the heart of everything I do.",
-   "Through Studio Patron, I bring together this legacy with a modern, minimal design philosophy, crafting spaces that are functional, elegant, and timeless.",
-   "Every project is a reflection of my family’s values and my own belief that great design comes from integrity, attention to detail, and genuine connection with every client."
+   "My father and grandfather, both respected interior contractors, built their reputation on quality, honesty, and trust — principles that remain at the heart of everything I do."
   ],
   "sections": [
    {
-    "heading": "Rajkishor Ponaganti",
+    "heading": "Studio Patron",
     "paragraphs": [
-     "FOUNDER & CEO",
-     "Hi, I’m Raj Kishore Ponaganti, a third-generation interior designer from Hyderabad, continuing a family legacy of over 40 years in interior craftsmanship,",
-     "My father and grandfather, both respected interior contractors, built their reputation on quality, honesty, and trust — principles that remain at the heart of everything I do.",
      "Through Studio Patron, I bring together this legacy with a modern, minimal design philosophy, crafting spaces that are functional, elegant, and timeless.",
      "Every project is a reflection of my family’s values and my own belief that great design comes from integrity, attention to detail, and genuine connection with every client."
     ]
    },
    {
-    "heading": "12 Years Warranty",
+    "heading": "We Promise You",
     "paragraphs": [
-     "Our interiors come with a 12-year warranty, a mark of our unwavering commitment to superior craftsmanship and enduring quality. Each design is thoughtfully built to stand the test of time—beautiful, functional, and reliable.",
-     "Experience peace of mind knowing your space is crafted to last, backed by our promise of durability and excellence."
+     "Ethics and transparency have been the foundation of our journey. We hold ourselves accountable, fostering a bond of trust and integrity with our clients, that stand the test of time.",
+     "Sustainably crafted, human-safe certified, designed with precision, and timeless in appeal.",
+     "Studio Patron redefines premium with well-being at its core."
     ]
    }
   ],
-  "images": []
+  "images": [
+   "m033"
+  ]
  },
  "servicePages": [
   {
@@ -167,9 +166,8 @@
    "title": "Experience Your Studio Patron Kitchen",
    "paragraphs": [
     "Start off your journey, selecting from our amazing range of kitchens with varying styles, offerings and budgets.",
-    "Fully customisable units engineered for seamless installation and enduring strength.",
-    "A semi-modular kitchen is a blend of traditional construction and modern modular design — ideal when the countertop or base is already made on-site.",
-    "T&Cs apply: *Flat 10-years for modular and semi-modular products. For full scope on warranty, please visit studiopatron.com | **For select finishes on modular products."
+    "BEAUTIFUL KITCHENS BUILT FOR THE HEART OF YOUR HOME",
+    "Where every design blends warmth, efficiency, and sophistication."
    ],
    "list": [
     "Base Units",
@@ -187,16 +185,9 @@
    "images": [
     "m034",
     "m036",
-    "m057",
     "m037",
     "m038",
-    "m039",
-    "m040",
-    "m041",
-    "m042",
-    "m043",
-    "m044",
-    "m013"
+    "m039"
    ]
   },
   {
@@ -204,9 +195,8 @@
    "title": "Discover Your Studio Patron Wardrobe",
    "paragraphs": [
     "Select from our range of wardrobes suited for varying styles and budgets.",
-    "Custom wardrobes built for precision, durability, and a sleek, modern finish.",
-    "Blends fixed carpentry with modular flexibility — ideal for existing setups.",
-    "T&Cs apply: *Flat 10-years for modular products. For full scope on warranty, please visit studiopatron/in/service **For select finishes on modular products."
+    "STYLE MEETS SPACE IN EVERY WARDROBE WE CRAFT",
+    "Where design, detail, and comfort come together effortlessly."
    ],
    "list": [
     "Advance connector mechanism for robust cabinet construction.",
@@ -216,12 +206,8 @@
     "Gap between walls and cabinets to prevent moisture from affecting the woodwork."
    ],
    "images": [
-    "m062",
     "m064",
     "m065",
-    "m066",
-    "m067",
-    "m068",
     "m069",
     "m070",
     "m071"
@@ -234,17 +220,36 @@
   "names": [],
   "logos": [
    "m016",
+   "m017",
+   "m018",
+   "m019",
+   "m020",
    "m021",
-   "m024"
+   "m022",
+   "m023"
   ]
  },
- "labels": {
-  "about": "About Us",
-  "services": "Our Services",
-  "gallery": "Portfolio",
-  "clients": "Partners",
-  "contact": "Contact Us"
+ "team": {
+  "heading": "About Us",
+  "members": [
+   {
+    "name": "Rajkishor Ponaganti",
+    "role": "Founder & Ceo",
+    "paragraphs": [
+     "Hi, I’m Raj Kishore Ponaganti, a third-generation interior designer from Hyderabad, continuing a family legacy of over 40 years in interior craftsmanship,",
+     "My father and grandfather, both respected interior contractors, built their reputation on quality, honesty, and trust — principles that remain at the heart of everything I do.",
+     "Through Studio Patron, I bring together this legacy with a modern, minimal design philosophy, crafting spaces that are functional, elegant, and timeless.",
+     "Every project is a reflection of my family’s values and my own belief that great design comes from integrity, attention to detail, and genuine connection with every client."
+    ],
+    "image": "m033"
+   }
+  ]
  },
+ "contact": {
+  "heading": "9. Contact Us",
+  "intro": "Opposite IKEA, Plot No.18/2, Sector-III, HUDA Techno Enclave, HITEC City, Hyderabad, Telangana – 500081"
+ },
+ "labels": {},
  "footer": {
   "about": "Through Studio Patron, I bring together this legacy with a modern, minimal design philosophy, crafting spaces that are functional, elegant, and timeless.",
   "services": [
@@ -252,8 +257,8 @@
    "Modular kitchens",
    "Modular wardrobes",
    "Lighting",
-   "Flooring",
-   "False ceiling"
+   "False ceiling",
+   "Wall design & painting"
   ]
  },
  "images": [
@@ -262,56 +267,70 @@
    "src": "/media/m001.webp",
    "w": 1805,
    "h": 1080,
-   "alt": "Hyderabad Interiors Designed Just for You by STUDIO PATRON, photo 1"
+   "alt": "Index by STUDIO PATRON"
   },
   {
    "id": "m002",
    "src": "/media/m002.webp",
    "w": 1920,
    "h": 1392,
-   "alt": "Hyderabad Interiors Designed Just for You by STUDIO PATRON, photo 2"
+   "alt": "Interior by STUDIO PATRON, photo 2"
+  },
+  {
+   "id": "m008",
+   "src": "/media/m008.webp",
+   "w": 736,
+   "h": 1052,
+   "alt": "Our Trusted Partners by STUDIO PATRON, photo 1"
   },
   {
    "id": "m009",
    "src": "/media/m009.webp",
    "w": 666,
    "h": 999,
-   "alt": "Our Trusted Partners by STUDIO PATRON, photo 1"
+   "alt": "Our Trusted Partners by STUDIO PATRON, photo 2"
   },
   {
    "id": "m010",
    "src": "/media/m010.webp",
    "w": 640,
    "h": 960,
-   "alt": "Our Trusted Partners by STUDIO PATRON, photo 2"
+   "alt": "Our Trusted Partners by STUDIO PATRON, photo 3"
   },
   {
    "id": "m011",
    "src": "/media/m011.webp",
    "w": 810,
    "h": 1000,
-   "alt": "Our Trusted Partners by STUDIO PATRON, photo 3"
+   "alt": "Our Trusted Partners by STUDIO PATRON, photo 4"
   },
   {
    "id": "m012",
    "src": "/media/m012.webp",
    "w": 666,
    "h": 999,
-   "alt": "Our Trusted Partners by STUDIO PATRON, photo 4"
+   "alt": "Our Trusted Partners by STUDIO PATRON, photo 5"
   },
   {
    "id": "m013",
    "src": "/media/m013.webp",
    "w": 736,
    "h": 1104,
-   "alt": "Experience Your Studio Patron Kitchen by STUDIO PATRON, photo 3"
+   "alt": "Our Trusted Partners by STUDIO PATRON, photo 6"
   },
   {
    "id": "m014",
    "src": "/media/m014.webp",
    "w": 1079,
    "h": 1350,
-   "alt": "Our Trusted Partners by STUDIO PATRON, photo 6"
+   "alt": "Our Trusted Partners by STUDIO PATRON, photo 7"
+  },
+  {
+   "id": "m015",
+   "src": "/media/m015.webp",
+   "w": 1200,
+   "h": 1600,
+   "alt": "Our Trusted Partners by STUDIO PATRON, photo 8"
   },
   {
    "id": "m016",
@@ -321,67 +340,67 @@
    "alt": "Client logo 1"
   },
   {
+   "id": "m017",
+   "src": "/media/m017.webp",
+   "w": 1547,
+   "h": 682,
+   "alt": "Client logo 2"
+  },
+  {
+   "id": "m018",
+   "src": "/media/m018.webp",
+   "w": 400,
+   "h": 400,
+   "alt": "Client logo 3"
+  },
+  {
+   "id": "m019",
+   "src": "/media/m019.webp",
+   "w": 600,
+   "h": 600,
+   "alt": "Client logo 4"
+  },
+  {
+   "id": "m020",
+   "src": "/media/m020.webp",
+   "w": 433,
+   "h": 97,
+   "alt": "Client logo 5"
+  },
+  {
    "id": "m021",
    "src": "/media/m021.webp",
    "w": 600,
    "h": 600,
-   "alt": "Client logo 2"
+   "alt": "Client logo 6"
+  },
+  {
+   "id": "m022",
+   "src": "/media/m022.webp",
+   "w": 1200,
+   "h": 1151,
+   "alt": "Client logo 7"
+  },
+  {
+   "id": "m023",
+   "src": "/media/m023.webp",
+   "w": 512,
+   "h": 512,
+   "alt": "Client logo 8"
   },
   {
    "id": "m024",
    "src": "/media/m024.webp",
    "w": 1536,
    "h": 1024,
-   "alt": "Client logo 3"
+   "alt": "Our Trusted Partners by STUDIO PATRON, photo 9"
   },
   {
-   "id": "m025",
-   "src": "/media/m025.webp",
-   "w": 750,
-   "h": 500,
-   "alt": "Faqs by STUDIO PATRON, photo 1"
-  },
-  {
-   "id": "m026",
-   "src": "/media/m026.webp",
-   "w": 500,
-   "h": 500,
-   "alt": "Faqs by STUDIO PATRON, photo 2"
-  },
-  {
-   "id": "m027",
-   "src": "/media/m027.webp",
-   "w": 500,
-   "h": 500,
-   "alt": "Faqs by STUDIO PATRON, photo 3"
-  },
-  {
-   "id": "m028",
-   "src": "/media/m028.webp",
-   "w": 500,
-   "h": 500,
-   "alt": "Faqs by STUDIO PATRON, photo 4"
-  },
-  {
-   "id": "m029",
-   "src": "/media/m029.webp",
-   "w": 500,
-   "h": 500,
-   "alt": "Faqs by STUDIO PATRON, photo 5"
-  },
-  {
-   "id": "m030",
-   "src": "/media/m030.webp",
-   "w": 500,
-   "h": 500,
-   "alt": "Faqs by STUDIO PATRON, photo 6"
-  },
-  {
-   "id": "m031",
-   "src": "/media/m031.webp",
-   "w": 500,
-   "h": 500,
-   "alt": "Faqs by STUDIO PATRON, photo 7"
+   "id": "m033",
+   "src": "/media/m033.webp",
+   "w": 960,
+   "h": 1280,
+   "alt": "Rajkishor Ponaganti, Founder & Ceo"
   },
   {
    "id": "m034",
@@ -402,56 +421,28 @@
    "src": "/media/m037.webp",
    "w": 780,
    "h": 520,
-   "alt": "Experience Your Studio Patron Kitchen by STUDIO PATRON, photo 4"
+   "alt": "Experience Your Studio Patron Kitchen by STUDIO PATRON, photo 3"
   },
   {
    "id": "m038",
    "src": "/media/m038.webp",
    "w": 736,
    "h": 552,
-   "alt": "Experience Your Studio Patron Kitchen by STUDIO PATRON, photo 5"
+   "alt": "Experience Your Studio Patron Kitchen by STUDIO PATRON, photo 4"
   },
   {
    "id": "m039",
    "src": "/media/m039.webp",
    "w": 1200,
    "h": 800,
-   "alt": "Experience Your Studio Patron Kitchen by STUDIO PATRON, photo 6"
-  },
-  {
-   "id": "m040",
-   "src": "/media/m040.webp",
-   "w": 1512,
-   "h": 1080,
-   "alt": "Experience Your Studio Patron Kitchen by STUDIO PATRON, photo 7"
-  },
-  {
-   "id": "m041",
-   "src": "/media/m041.webp",
-   "w": 736,
-   "h": 526,
-   "alt": "Experience Your Studio Patron Kitchen by STUDIO PATRON, photo 8"
-  },
-  {
-   "id": "m042",
-   "src": "/media/m042.webp",
-   "w": 794,
-   "h": 567,
-   "alt": "Experience Your Studio Patron Kitchen by STUDIO PATRON, photo 9"
-  },
-  {
-   "id": "m043",
-   "src": "/media/m043.webp",
-   "w": 736,
-   "h": 1104,
-   "alt": "Experience Your Studio Patron Kitchen by STUDIO PATRON, photo 10"
+   "alt": "Experience Your Studio Patron Kitchen by STUDIO PATRON, photo 5"
   },
   {
    "id": "m044",
    "src": "/media/m044.webp",
    "w": 1600,
    "h": 1200,
-   "alt": "Experience Your Studio Patron Kitchen by STUDIO PATRON, photo 11"
+   "alt": "Interior by STUDIO PATRON, photo 26"
   },
   {
    "id": "m045",
@@ -465,42 +456,14 @@
    "src": "/media/m046.webp",
    "w": 1200,
    "h": 1200,
-   "alt": "Edge Profile by STUDIO PATRON, photo 1"
-  },
-  {
-   "id": "m047",
-   "src": "/media/m047.webp",
-   "w": 736,
-   "h": 932,
-   "alt": "Gola by STUDIO PATRON, photo 1"
-  },
-  {
-   "id": "m048",
-   "src": "/media/m048.webp",
-   "w": 696,
-   "h": 522,
-   "alt": "Granite by STUDIO PATRON, photo 1"
-  },
-  {
-   "id": "m049",
-   "src": "/media/m049.webp",
-   "w": 696,
-   "h": 522,
-   "alt": "Quartz by STUDIO PATRON, photo 1"
-  },
-  {
-   "id": "m051",
-   "src": "/media/m051.webp",
-   "w": 700,
-   "h": 700,
-   "alt": "Cabinets and Hardware by STUDIO PATRON, photo 1"
+   "alt": "Interior by STUDIO PATRON, photo 28"
   },
   {
    "id": "m052",
    "src": "/media/m052.webp",
    "w": 1500,
    "h": 844,
-   "alt": "Interior by STUDIO PATRON, photo 35"
+   "alt": "Cabinets and Hardware by STUDIO PATRON, photo 1"
   },
   {
    "id": "m053",
@@ -531,123 +494,67 @@
    "alt": "Other Appliances by STUDIO PATRON, photo 1"
   },
   {
-   "id": "m057",
-   "src": "/media/m057.webp",
-   "w": 1267,
-   "h": 1267,
-   "alt": "Under-mount Sink by STUDIO PATRON, photo 1"
-  },
-  {
-   "id": "m058",
-   "src": "/media/m058.webp",
-   "w": 800,
-   "h": 800,
-   "alt": "Top-mount Sink by STUDIO PATRON, photo 1"
-  },
-  {
-   "id": "m059",
-   "src": "/media/m059.webp",
-   "w": 1000,
-   "h": 1000,
-   "alt": "Flush Sink by STUDIO PATRON, photo 1"
-  },
-  {
-   "id": "m060",
-   "src": "/media/m060.webp",
-   "w": 1200,
-   "h": 1200,
-   "alt": "Interior by STUDIO PATRON, photo 43"
-  },
-  {
-   "id": "m061",
-   "src": "/media/m061.webp",
-   "w": 800,
-   "h": 800,
-   "alt": "Wall-mounted Faucet by STUDIO PATRON, photo 1"
-  },
-  {
    "id": "m062",
    "src": "/media/m062.webp",
    "w": 1200,
    "h": 800,
-   "alt": "Discover Your Studio Patron Wardrobe by STUDIO PATRON, photo 1"
-  },
-  {
-   "id": "m063",
-   "src": "/media/m063.webp",
-   "w": 1600,
-   "h": 898,
-   "alt": "Interior by STUDIO PATRON, photo 46"
+   "alt": "Interior by STUDIO PATRON, photo 34"
   },
   {
    "id": "m064",
    "src": "/media/m064.webp",
    "w": 736,
    "h": 736,
-   "alt": "Discover Your Studio Patron Wardrobe by STUDIO PATRON, photo 2"
+   "alt": "Discover Your Studio Patron Wardrobe by STUDIO PATRON, photo 1"
   },
   {
    "id": "m065",
    "src": "/media/m065.webp",
    "w": 1080,
    "h": 1080,
-   "alt": "Discover Your Studio Patron Wardrobe by STUDIO PATRON, photo 3"
+   "alt": "Discover Your Studio Patron Wardrobe by STUDIO PATRON, photo 2"
   },
   {
    "id": "m066",
    "src": "/media/m066.webp",
    "w": 696,
    "h": 522,
-   "alt": "Discover Your Studio Patron Wardrobe by STUDIO PATRON, photo 4"
+   "alt": "His by STUDIO PATRON, photo 1"
   },
   {
    "id": "m067",
    "src": "/media/m067.webp",
    "w": 696,
    "h": 522,
-   "alt": "Discover Your Studio Patron Wardrobe by STUDIO PATRON, photo 5"
+   "alt": "Hers by STUDIO PATRON, photo 1"
   },
   {
    "id": "m068",
    "src": "/media/m068.webp",
    "w": 696,
    "h": 522,
-   "alt": "Discover Your Studio Patron Wardrobe by STUDIO PATRON, photo 6"
+   "alt": "Kids by STUDIO PATRON, photo 1"
   },
   {
    "id": "m069",
    "src": "/media/m069.webp",
    "w": 735,
    "h": 490,
-   "alt": "Discover Your Studio Patron Wardrobe by STUDIO PATRON, photo 7"
+   "alt": "Discover Your Studio Patron Wardrobe by STUDIO PATRON, photo 3"
   },
   {
    "id": "m070",
    "src": "/media/m070.webp",
    "w": 736,
    "h": 589,
-   "alt": "Discover Your Studio Patron Wardrobe by STUDIO PATRON, photo 8"
+   "alt": "Discover Your Studio Patron Wardrobe by STUDIO PATRON, photo 4"
   },
   {
    "id": "m071",
    "src": "/media/m071.webp",
    "w": 800,
    "h": 800,
-   "alt": "Discover Your Studio Patron Wardrobe by STUDIO PATRON, photo 9"
-  },
-  {
-   "id": "m072",
-   "src": "/media/m072.webp",
-   "w": 600,
-   "h": 600,
-   "alt": "Interior by STUDIO PATRON, photo 55"
-  },
-  {
-   "id": "m073",
-   "src": "/media/m073.webp",
-   "w": 736,
-   "h": 1102,
-   "alt": "Knobs by STUDIO PATRON, photo 1"
+   "alt": "Discover Your Studio Patron Wardrobe by STUDIO PATRON, photo 5"
   },
   {
    "id": "m074",
@@ -671,20 +578,6 @@
    "alt": "External Drawer Cabinet by STUDIO PATRON, photo 1"
   },
   {
-   "id": "m077",
-   "src": "/media/m077.webp",
-   "w": 564,
-   "h": 725,
-   "alt": "Drawers by STUDIO PATRON, photo 1"
-  },
-  {
-   "id": "m078",
-   "src": "/media/m078.webp",
-   "w": 696,
-   "h": 522,
-   "alt": "Shelves by STUDIO PATRON, photo 1"
-  },
-  {
    "id": "m079",
    "src": "/media/m079.webp",
    "w": 568,
@@ -699,20 +592,6 @@
    "alt": "Pull-down Wardrobe Lift by STUDIO PATRON, photo 1"
   },
   {
-   "id": "m081",
-   "src": "/media/m081.webp",
-   "w": 696,
-   "h": 522,
-   "alt": "Trouser Rack by STUDIO PATRON, photo 1"
-  },
-  {
-   "id": "m082",
-   "src": "/media/m082.webp",
-   "w": 696,
-   "h": 522,
-   "alt": "Jewellery Tray by STUDIO PATRON, photo 1"
-  },
-  {
    "id": "m083",
    "src": "/media/m083.webp",
    "w": 736,
@@ -724,14 +603,14 @@
    "src": "/media/m084.webp",
    "w": 735,
    "h": 904,
-   "alt": "Select Your Bhk Type by STUDIO PATRON, photo 2"
+   "alt": "Interior by STUDIO PATRON, photo 49"
   },
   {
    "id": "m085",
    "src": "/media/m085.webp",
    "w": 736,
    "h": 873,
-   "alt": "Select Your Bhk Type by STUDIO PATRON, photo 3"
+   "alt": "Interior by STUDIO PATRON, photo 50"
   },
   {
    "id": "m086",
@@ -770,6 +649,13 @@
    "kind": "home"
   },
   {
+   "path": "/index",
+   "from": "/index",
+   "label": "Index",
+   "kind": "page",
+   "ref": "index"
+  },
+  {
    "path": "/about",
    "from": "/about",
    "label": "About us",
@@ -802,22 +688,15 @@
    "path": "/t-c",
    "from": "/t-c",
    "label": "Warranty",
-   "kind": "page",
-   "ref": "t-c"
-  },
-  {
-   "path": "/page-6",
-   "from": "/page-6",
-   "label": "Hyderabad Interiors Designed Just for You",
-   "kind": "page",
-   "ref": "page-6"
+   "kind": "contact",
+   "more": "t-c-more"
   },
   {
    "path": "/living-room",
    "from": "/living-room",
    "label": "Select Your Bhk Type",
-   "kind": "page",
-   "ref": "living-room"
+   "kind": "services",
+   "more": "living-room-more"
   },
   {
    "path": "/kitchen-layout",
@@ -871,17 +750,16 @@
    "children": []
   },
   {
-   "label": "Terms & Conditions",
-   "path": "/t-c",
-   "children": []
-  },
-  {
    "label": "More",
    "path": null,
    "children": [
     {
-     "label": "Hyderabad Interiors Designed Just for You",
-     "path": "/page-6"
+     "label": "Terms & Conditions",
+     "path": "/t-c"
+    },
+    {
+     "label": "Index",
+     "path": "/index"
     },
     {
      "label": "Select Your Bhk Type",
@@ -900,10 +778,146 @@
  ],
  "extraPages": [
   {
+   "id": "index",
+   "title": "Index",
+   "intro": [
+    "Book a Free Design Consultation with Experts Today",
+    "Meet a designer",
+    "(5% payment) Initial Advance",
+    "(60% payment) Execution Begins",
+    "Settle the final 35% at modular dispatch and move in to enjoy your new home!"
+   ],
+   "sections": [
+    {
+     "heading": "We Promise You",
+     "paragraphs": [
+      "45 days move-in guarantee",
+      "Flat 12-year warranty",
+      "No hidden cost guarantee"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "What We Offer",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Our Services",
+     "paragraphs": [],
+     "list": [
+      "Expert in interior designing",
+      "Modular kitchens",
+      "Modular wardrobes",
+      "Lighting",
+      "Flooring",
+      "Electrical work",
+      "Civil work",
+      "False ceiling",
+      "Wall design & painting"
+     ],
+     "images": []
+    },
+    {
+     "heading": "Price Benefits",
+     "paragraphs": [],
+     "list": [
+      "Flexible payment options with EMI plans.",
+      "No hidden costs – transparent pricing."
+     ],
+     "images": []
+    },
+    {
+     "heading": "Warranty",
+     "paragraphs": [],
+     "list": [
+      "12-year warranty on modular products.",
+      "Up to 5-year on-site service warranty."
+     ],
+     "images": []
+    },
+    {
+     "heading": "Be Inspired by This Gallery",
+     "paragraphs": [
+      "Crafted to inspire your next creation, where vision meets craftsmanship."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Our Trusted Partners",
+     "paragraphs": [
+      "Winning collaborations that produce winning designs.",
+      "We promise on-time delivery within 45 days, ensuring your dream interiors come to life without delay.",
+      "Our streamlined design-to-installation process guarantees efficiency, precision, and care at every step.",
+      "Experience reliability you can count on—because your time matters as much as your design.",
+      "Ethics and transparency have been the foundation of our journey. We hold ourselves accountable, fostering a bond of trust and integrity with our clients, that stand the test of time.",
+      "Sustainably crafted, human-safe certified, designed with precision, and timeless in appeal.",
+      "Studio Patron redefines premium with well-being at its core.",
+      "12 YEARS WARRANTY",
+      "Our interiors come with a 12-year warranty, a mark of our unwavering commitment to superior craftsmanship and enduring quality. Each design is thoughtfully built to stand the test of time—beautiful, functional, and reliable.",
+      "Experience peace of mind knowing your space is crafted to last, backed by our promise of durability and excellence.",
+      "Lifetime* Quality"
+     ],
+     "list": [],
+     "images": [
+      "m008",
+      "m009",
+      "m010",
+      "m011",
+      "m012",
+      "m013",
+      "m014",
+      "m015",
+      "m024"
+     ]
+    },
+    {
+     "heading": "Faqs",
+     "paragraphs": [
+      "1. How much does interior design cost in Hyderabad? +",
+      "Interior design costs in Hyderabad can vary based on project size and requirements, generally starting from ₹3 lakh and above.",
+      "2. How much does a 2BHK interior cost in Hyderabad? +",
+      "A 2BHK interior design can cost between ₹3 lakh to ₹6 lakh, depending on the scope and materials used.",
+      "3. How much does 3BHK interior design cost in Hyderabad? +",
+      "For a 3BHK, expect the costs to range from ₹4 lakh to ₹10 lakh depending on complexity and finishes.",
+      "4. Why is Studio Patron perfect for your home interior design? +",
+      "Studio Patron offers end-to-end interior solutions, transparent pricing, professional designers, and quality assurance.",
+      "5. What will be the timelines for my project completion? +",
+      "Timelines vary, but most interior projects take 45–90 days depending on the project size and complexity.",
+      "6. What services are included under home interior design? +",
+      "Services include space planning, modular kitchen, wardrobes, false ceiling, lighting, painting, and furniture."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": [],
+   "image": "m001"
+  },
+  {
    "id": "kitchen-more",
    "title": "Know Your Kitchen",
    "intro": [],
    "sections": [
+    {
+     "heading": "Modular",
+     "paragraphs": [
+      "Fully customisable units engineered for seamless installation and enduring strength."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Semi-modular",
+     "paragraphs": [
+      "A semi-modular kitchen is a blend of traditional construction and modern modular design — ideal when the countertop or base is already made on-site."
+     ],
+     "list": [],
+     "images": []
+    },
     {
      "heading": "DuraBuild Cabinets",
      "paragraphs": [
@@ -916,6 +930,14 @@
      "heading": "Precision Engineered Manufacturing",
      "paragraphs": [
       "with an automated process for error-free cabinets."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "45-day Delivery**",
+     "paragraphs": [
+      "T&Cs apply: *Flat 10-years for modular and semi-modular products. For full scope on warranty, please visit studiopatron.com | **For select finishes on modular products."
      ],
      "list": [],
      "images": []
@@ -1024,9 +1046,7 @@
       "Placed along the edges, it gives an illusion of being handle-less."
      ],
      "list": [],
-     "images": [
-      "m046"
-     ]
+     "images": []
     },
     {
      "heading": "Gola",
@@ -1034,17 +1054,7 @@
       "Attached to the carcass cabinet, they give a seamless look."
      ],
      "list": [],
-     "images": [
-      "m047"
-     ]
-    },
-    {
-     "heading": "Granite",
-     "paragraphs": [],
-     "list": [],
-     "images": [
-      "m048"
-     ]
+     "images": []
     },
     {
      "heading": "Quartz",
@@ -1052,9 +1062,7 @@
       "Tough, gives a polished look and comes in different colours."
      ],
      "list": [],
-     "images": [
-      "m049"
-     ]
+     "images": []
     },
     {
      "heading": "Splashback",
@@ -1081,7 +1089,7 @@
      ],
      "list": [],
      "images": [
-      "m051",
+      "m052",
       "m053"
      ]
     },
@@ -1113,9 +1121,7 @@
       "Sleek and seamless design that fits below the countertop for easy cleaning."
      ],
      "list": [],
-     "images": [
-      "m057"
-     ]
+     "images": []
     },
     {
      "heading": "Top-mount Sink",
@@ -1123,9 +1129,7 @@
       "Mounted above the countertop for easy installation."
      ],
      "list": [],
-     "images": [
-      "m058"
-     ]
+     "images": []
     },
     {
      "heading": "Flush Sink",
@@ -1133,9 +1137,7 @@
       "Edges sit level with the countertop for a smooth finish."
      ],
      "list": [],
-     "images": [
-      "m059"
-     ]
+     "images": []
     },
     {
      "heading": "Deck-mounted Faucet",
@@ -1151,16 +1153,6 @@
       "Fixed to the wall, leaving the countertop clutter-free."
      ],
      "list": [],
-     "images": [
-      "m061"
-     ]
-    },
-    {
-     "heading": "Beautiful Kitchens Built for the Heart of Your Home",
-     "paragraphs": [
-      "Where every design blends warmth, efficiency, and sophistication."
-     ],
-     "list": [],
      "images": []
     }
    ],
@@ -1171,6 +1163,22 @@
    "title": "Know Your Wardrobe",
    "intro": [],
    "sections": [
+    {
+     "heading": "Modular",
+     "paragraphs": [
+      "Custom wardrobes built for precision, durability, and a sleek, modern finish."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Semi-Modular",
+     "paragraphs": [
+      "Blends fixed carpentry with modular flexibility — ideal for existing setups."
+     ],
+     "list": [],
+     "images": []
+    },
     {
      "heading": "DuraBuild Cabinets",
      "paragraphs": [
@@ -1183,6 +1191,14 @@
      "heading": "Precision Engineered Manufacturing",
      "paragraphs": [
       "with an automated process for error-free cabinets."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "45-day Delivery**",
+     "paragraphs": [
+      "T&Cs apply: *Flat 10-years for modular products. For full scope on warranty, please visit studiopatron/in/service **For select finishes on modular products."
      ],
      "list": [],
      "images": []
@@ -1201,7 +1217,9 @@
       "With organisers, shelves for bulky clothes, and double hanger rails."
      ],
      "list": [],
-     "images": []
+     "images": [
+      "m066"
+     ]
     },
     {
      "heading": "Hers",
@@ -1209,7 +1227,9 @@
       "With pullout hanger rails for clothes, and lockers for valuables."
      ],
      "list": [],
-     "images": []
+     "images": [
+      "m067"
+     ]
     },
     {
      "heading": "Kids",
@@ -1217,7 +1237,9 @@
       "With accessible bottom drawers, open shelves and cubby holes."
      ],
      "list": [],
-     "images": []
+     "images": [
+      "m068"
+     ]
     },
     {
      "heading": "Types of wardrobes",
@@ -1321,9 +1343,7 @@
       "Round or square shaped. Used for pull-outs."
      ],
      "list": [],
-     "images": [
-      "m073"
-     ]
+     "images": []
     },
     {
      "heading": "What's in your wardrobe",
@@ -1369,9 +1389,7 @@
       "Units to store necessary items. Can add 2-3 drawer sets."
      ],
      "list": [],
-     "images": [
-      "m077"
-     ]
+     "images": []
     },
     {
      "heading": "Shelves",
@@ -1379,9 +1397,7 @@
       "Placed within the cabinets as per your storage needs."
      ],
      "list": [],
-     "images": [
-      "m078"
-     ]
+     "images": []
     },
     {
      "heading": "Lofts",
@@ -1407,24 +1423,12 @@
       "Hang ironed clothes and access clothes easily."
      ],
      "list": [],
-     "images": [
-      "m081"
-     ]
+     "images": []
     },
     {
      "heading": "Jewellery Tray",
      "paragraphs": [
       "Comes in multiple sections and ideal to organise jewellery."
-     ],
-     "list": [],
-     "images": [
-      "m082"
-     ]
-    },
-    {
-     "heading": "Style Meets Space in Every Wardrobe We Craft",
-     "paragraphs": [
-      "Where design, detail, and comfort come together effortlessly."
      ],
      "list": [],
      "images": []
@@ -1509,10 +1513,9 @@
    "faq": []
   },
   {
-   "id": "t-c",
+   "id": "t-c-more",
    "title": "Warranty",
    "intro": [
-    "Effective Date: November-2025",
     "Welcome to Studio Patron. By accessing or using our website (https://studiopatron.in), you agree to these Terms & Conditions."
    ],
    "sections": [
@@ -1594,16 +1597,7 @@
     {
      "heading": "9. Governing Law",
      "paragraphs": [
-      "These Terms & Conditions are governed by the laws of India, and any disputes will fall under the jurisdiction of the courts in Hyderabad, Telangana."
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "9. Contact Us",
-     "paragraphs": [
-      "Studio Patron LLP",
-      "Opposite IKEA, Plot No.18/2, Sector-III, HUDA Techno Enclave, HITEC City, Hyderabad, Telangana – 500081",
+      "These Terms & Conditions are governed by the laws of India, and any disputes will fall under the jurisdiction of the courts in Hyderabad, Telangana.",
       "📞 +91 7207105444 | 📧 care@studiopatron.in"
      ],
      "list": [],
@@ -1646,23 +1640,8 @@
      "images": []
     },
     {
-     "heading": "4. Exclusions",
-     "paragraphs": [
-      "This warranty does not cover:"
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "5. Product-Specific Note",
-     "paragraphs": [],
-     "list": [],
-     "images": []
-    },
-    {
      "heading": "6. Warranty Claim Process",
      "paragraphs": [
-      "To raise a claim:",
       "The decision of Studio Patron on warranty claims shall be final and binding."
      ],
      "list": [],
@@ -1706,12 +1685,6 @@
      "paragraphs": [
       "All design concepts, drawings, layouts, and visuals created by Studio Patron remain the intellectual property of Studio Patron until full payment is made. Clients are not permitted to share, reproduce, or use any design content without prior written consent."
      ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "4. Quotations and Payments",
-     "paragraphs": [],
      "list": [],
      "images": []
     },
@@ -1770,171 +1743,25 @@
      ],
      "list": [],
      "images": []
-    },
-    {
-     "heading": "12. Contact Us",
-     "paragraphs": [],
-     "list": [],
-     "images": []
     }
    ],
    "faq": []
   },
   {
-   "id": "page-6",
-   "title": "Hyderabad Interiors Designed Just for You",
-   "intro": [],
-   "sections": [
-    {
-     "heading": "",
-     "paragraphs": [
-      "Book a Free Design Consultation with Experts Today",
-      "Meet a designer",
-      "(5% payment) Initial Advance",
-      "(60% payment) Execution Begins",
-      "Settle the final 35% at modular dispatch and move in to enjoy your new home!"
-     ],
-     "list": [],
-     "images": [
-      "m001",
-      "m002"
-     ]
-    },
-    {
-     "heading": "We Promise You",
-     "paragraphs": [
-      "45 days move-in guarantee",
-      "Flat 12-year warranty",
-      "No hidden cost guarantee"
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "What We Offer",
-     "paragraphs": [],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "Our Services",
-     "paragraphs": [],
-     "list": [
-      "Expert in interior designing",
-      "Modular kitchens",
-      "Modular wardrobes",
-      "Lighting",
-      "Flooring",
-      "Electrical work",
-      "Civil work",
-      "False ceiling",
-      "Wall design & painting"
-     ],
-     "images": []
-    },
-    {
-     "heading": "Price Benefits",
-     "paragraphs": [],
-     "list": [
-      "Flexible payment options with EMI plans.",
-      "No hidden costs – transparent pricing."
-     ],
-     "images": []
-    },
-    {
-     "heading": "Warranty",
-     "paragraphs": [],
-     "list": [
-      "12-year warranty on modular products.",
-      "Up to 5-year on-site service warranty."
-     ],
-     "images": []
-    },
-    {
-     "heading": "Be Inspired by This Gallery",
-     "paragraphs": [
-      "Crafted to inspire your next creation, where vision meets craftsmanship."
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "Our Trusted Partners",
-     "paragraphs": [
-      "Winning collaborations that produce winning designs.",
-      "We promise on-time delivery within 45 days, ensuring your dream interiors come to life without delay.",
-      "Our streamlined design-to-installation process guarantees efficiency, precision, and care at every step.",
-      "Experience reliability you can count on—because your time matters as much as your design.",
-      "Ethics and transparency have been the foundation of our journey. We hold ourselves accountable, fostering a bond of trust and integrity with our clients, that stand the test of time.",
-      "Sustainably crafted, human-safe certified, designed with precision, and timeless in appeal.",
-      "Studio Patron redefines premium with well-being at its core.",
-      "12 YEARS WARRANTY",
-      "Our interiors come with a 12-year warranty, a mark of our unwavering commitment to superior craftsmanship and enduring quality. Each design is thoughtfully built to stand the test of time—beautiful, functional, and reliable.",
-      "Experience peace of mind knowing your space is crafted to last, backed by our promise of durability and excellence.",
-      "Lifetime* Quality"
-     ],
-     "list": [],
-     "images": [
-      "m009",
-      "m010",
-      "m011",
-      "m012",
-      "m057",
-      "m014"
-     ]
-    },
-    {
-     "heading": "Faqs",
-     "paragraphs": [
-      "1. How much does interior design cost in Hyderabad? +",
-      "Interior design costs in Hyderabad can vary based on project size and requirements, generally starting from ₹3 lakh and above.",
-      "2. How much does a 2BHK interior cost in Hyderabad? +",
-      "A 2BHK interior design can cost between ₹3 lakh to ₹6 lakh, depending on the scope and materials used.",
-      "3. How much does 3BHK interior design cost in Hyderabad? +",
-      "For a 3BHK, expect the costs to range from ₹4 lakh to ₹10 lakh depending on complexity and finishes.",
-      "4. Why is Studio Patron perfect for your home interior design? +",
-      "Studio Patron offers end-to-end interior solutions, transparent pricing, professional designers, and quality assurance.",
-      "5. What will be the timelines for my project completion? +",
-      "Timelines vary, but most interior projects take 45–90 days depending on the project size and complexity.",
-      "6. What services are included under home interior design? +",
-      "Services include space planning, modular kitchen, wardrobes, false ceiling, lighting, painting, and furniture."
-     ],
-     "list": [],
-     "images": [
-      "m025",
-      "m026",
-      "m027",
-      "m028",
-      "m029",
-      "m030",
-      "m031"
-     ]
-    }
-   ],
-   "faq": []
-  },
-  {
-   "id": "living-room",
+   "id": "living-room-more",
    "title": "Select Your Bhk Type",
    "intro": [],
    "sections": [
     {
      "heading": "",
-     "paragraphs": [
-      "BHK TYPE",
-      "ROOMS TO DESIGN",
-      "GET QUOTE"
-     ],
+     "paragraphs": [],
      "list": [],
      "images": [
-      "m083",
-      "m084",
-      "m085"
+      "m083"
      ]
     }
    ],
-   "faq": [],
-   "image": "m002"
+   "faq": []
   },
   {
    "id": "kitchen-layout",
@@ -1954,8 +1781,7 @@
      ]
     }
    ],
-   "faq": [],
-   "image": "m002"
+   "faq": []
   },
   {
    "id": "wadrobe-layout",
@@ -1971,17 +1797,11 @@
      "images": [
       "m070",
       "m089",
-      "m042",
-      "m043",
-      "m041",
-      "m040",
-      "m079",
-      "m077"
+      "m079"
      ]
     }
    ],
-   "faq": [],
-   "image": "m002"
+   "faq": []
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "brandTheme": {
-  "fonts": "Open Sans (for their Segoe UI) (theirs: {\"heading\":\"Montserrat, sans-serif\",\"body\":\"ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \\\"Segoe UI\\\", Roboto, \\\"Helvetica Neue\\\", Arial, \\\"Noto Sans\\\", sans-serif, \\\"Apple Color Emoji\\\", \\\"Segoe UI Emoji\\\", \\\"Segoe UI Symbol\\\", \\\"Noto Color Emoji\\\"\"})",
+  "fonts": "Montserrat + Open Sans (for their Segoe UI) (theirs: {\"heading\":\"Montserrat, sans-serif\",\"body\":\"ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \\\"Segoe UI\\\", Roboto, \\\"Helvetica Neue\\\", Arial, \\\"Noto Sans\\\", sans-serif, \\\"Apple Color Emoji\\\", \\\"Segoe UI Emoji\\\", \\\"Segoe UI Symbol\\\", \\\"Noto Color Emoji\\\"\"})",
   "mode": "light",
   "ground": "neutral",
   "measured": {
@@ -18,156 +18,166 @@
  ],
  "round1": {
   "choice": {
-   "accent": "#d4a02a",
+   "accent": "#f9d260",
    "ground": "neutral",
-   "fontPair": "own-open-sans",
-   "motion": "drift",
-   "radius": "soft",
+   "fontPair": "own-montserrat-open-sans",
+   "motion": "editorial",
+   "radius": "sharp",
    "mode": "light",
    "rhythm": "ground-first",
-   "shape": "pill",
-   "cards": "glass",
-   "buttons": "pill",
+   "shape": "rect",
+   "cards": "outline",
+   "buttons": "square",
    "heads": "caps",
-   "eyebrow": "dot",
+   "eyebrow": "index",
    "texture": "grain",
    "recipe": {
-    "hero": "fullbleed",
-    "about": "stack",
-    "services": "stack",
-    "highlights": "photo",
-    "projects": "mosaic",
-    "stats": "band",
-    "process": "cards",
+    "hero": "panorama",
+    "about": "columns",
+    "services": "accordion",
+    "highlights": "statement",
+    "projects": "wall",
+    "stats": "split",
+    "process": "zigzag",
     "reviews": "spotlight",
-    "logos": "cards",
-    "cta": "accent",
-    "pageHero": "centered",
-    "footer": "panel"
+    "logos": "grid",
+    "cta": "minimal",
+    "pageHero": "framed",
+    "footer": "split"
    },
    "params": {
     "hero": {
-     "align": "center"
+     "flip": "no",
+     "ratio": "wide",
+     "orn": "line",
+     "align": "start"
     },
     "about": {
-     "flip": "no",
-     "orn": "line",
-     "plane": "layered"
+     "ratio": "wide",
+     "orn": "grid",
+     "align": "start",
+     "plane": "flat"
     },
     "services": {
      "flip": "no",
      "ratio": "auto",
-     "orn": "line",
-     "plane": "layered"
+     "orn": "none",
+     "align": "start"
     },
     "highlights": {
-     "flip": "no",
-     "ratio": "auto",
      "orn": "line",
-     "plane": "layered"
+     "align": "start"
     },
     "projects": {
-     "orn": "line",
-     "align": "center",
+     "ratio": "auto",
+     "orn": "none",
+     "align": "start",
      "plane": "layered"
     },
     "stats": {
-     "align": "center"
+     "flip": "no",
+     "ratio": "tall",
+     "orn": "none",
+     "plane": "flat"
     },
     "process": {
+     "flip": "no",
      "orn": "line",
-     "align": "center",
-     "plane": "layered"
+     "plane": "flat"
     },
     "reviews": {
-     "orn": "line",
-     "align": "center",
-     "plane": "layered"
+     "orn": "none",
+     "align": "start"
     },
     "logos": {
-     "orn": "line",
-     "align": "center",
-     "plane": "layered"
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
     },
     "cta": {
-     "orn": "none",
-     "align": "center"
+     "orn": "grid",
+     "align": "start"
     },
     "pageHero": {
-     "ratio": "auto",
-     "orn": "line",
-     "plane": "layered"
+     "flip": "no",
+     "orn": "grid",
+     "plane": "flat"
     },
     "footer": {
-     "orn": "line",
-     "align": "center",
-     "plane": "layered"
+     "flip": "no",
+     "orn": "grid"
     },
     "motion": {
-     "reveal": "rise",
-     "pace": "even"
+     "reveal": "fade",
+     "pace": "brisk"
     }
    },
-   "why": "The design uses a dark, warm ground with premium glass cards and pill‑shaped elements, echoing Studio Patron’s focus on wellbeing and luxury while staying true to its gold accent palette.",
-   "model": "openai/gpt-oss-120b"
+   "why": "The sharp, architectural layout with warm gold accents and editorial typography reflects the brand's modern, minimal philosophy and timeless elegance.",
+   "model": "qwen/qwen3.8-27b"
   },
   "problems": []
  },
  "layouts": {
   "hero": {
-   "variant": "fullbleed",
+   "variant": "panorama",
    "params": {
-    "align": "center"
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "line",
+    "align": "start"
    },
    "why": "model"
   },
   "about": {
-   "variant": "stack",
+   "variant": "columns",
    "params": {
-    "flip": "no",
-    "orn": "line",
-    "plane": "layered"
+    "ratio": "wide",
+    "orn": "grid",
+    "align": "start",
+    "plane": "flat"
    },
    "why": "model"
   },
   "services": {
-   "variant": "stack",
+   "variant": "accordion",
    "params": {
     "flip": "no",
     "ratio": "auto",
-    "orn": "line",
-    "plane": "layered"
+    "orn": "none",
+    "align": "start"
    },
    "why": "model"
   },
   "highlights": {
-   "variant": "photo",
+   "variant": "statement",
    "params": {
-    "flip": "no",
-    "ratio": "auto",
     "orn": "line",
-    "plane": "layered"
+    "align": "start"
    },
    "why": "model"
   },
   "projects": {
-   "variant": "mosaic",
+   "variant": "wall",
    "params": {
-    "orn": "line",
-    "align": "center",
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start",
     "plane": "layered"
    },
-   "why": "model"
+   "why": "model variant, parameters changed"
   },
   "stats": {
-   "variant": "band",
+   "variant": "split",
    "params": {
-    "align": "center"
+    "flip": "no",
+    "ratio": "tall",
+    "orn": "none",
+    "plane": "flat"
    },
    "why": "model"
   },
   "process": {
-   "variant": "cards",
+   "variant": "zigzag",
    "shown": false
   },
   "reviews": {
@@ -175,47 +185,46 @@
    "shown": false
   },
   "logos": {
-   "variant": "cards",
-   "params": {
-    "orn": "line",
-    "align": "center",
-    "plane": "layered"
-   },
-   "why": "model"
-  },
-  "cta": {
-   "variant": "accent",
+   "variant": "grid",
    "params": {
     "orn": "none",
-    "align": "center"
+    "align": "start",
+    "plane": "flat"
    },
-   "why": "model"
+   "why": "band is used by green-oak-interio-concept"
+  },
+  "cta": {
+   "variant": "minimal",
+   "params": {
+    "orn": "grid",
+    "align": "start"
+   },
+   "why": "model variant, parameters changed"
   },
   "pageHero": {
-   "variant": "centered",
+   "variant": "framed",
    "params": {
-    "ratio": "auto",
-    "orn": "line",
-    "plane": "layered"
+    "flip": "no",
+    "orn": "grid",
+    "plane": "flat"
    },
-   "why": "model"
+   "why": "model variant, parameters changed"
   },
   "footer": {
-   "variant": "panel",
+   "variant": "split",
    "params": {
-    "orn": "line",
-    "align": "center",
-    "plane": "layered"
+    "flip": "no",
+    "orn": "grid"
    },
-   "why": "model"
+   "why": "model variant, parameters changed"
   },
   "motion": {
-   "variant": "drift",
+   "variant": "editorial",
    "params": {
-    "reveal": "rise",
-    "pace": "even"
+    "reveal": "fade",
+    "pace": "brisk"
    },
-   "why": "model"
+   "why": "model variant, parameters changed"
   }
  },
  "capacity": {
@@ -223,92 +232,92 @@
    "variants": 9,
    "unusedVariants": 0,
    "layouts": 324,
-   "usedLayouts": 13,
-   "unusedLayouts": 311
+   "usedLayouts": 22,
+   "unusedLayouts": 302
   },
   "about": {
    "variants": 7,
    "unusedVariants": 0,
    "layouts": 312,
-   "usedLayouts": 11,
-   "unusedLayouts": 301
+   "usedLayouts": 20,
+   "unusedLayouts": 292
   },
   "services": {
    "variants": 8,
    "unusedVariants": 0,
    "layouts": 352,
-   "usedLayouts": 13,
-   "unusedLayouts": 339
+   "usedLayouts": 22,
+   "unusedLayouts": 330
   },
   "highlights": {
    "variants": 7,
-   "unusedVariants": 1,
+   "unusedVariants": 0,
    "layouts": 156,
-   "usedLayouts": 7,
-   "unusedLayouts": 149
+   "usedLayouts": 13,
+   "unusedLayouts": 143
   },
   "projects": {
    "variants": 8,
-   "unusedVariants": 2,
+   "unusedVariants": 0,
    "layouts": 352,
-   "usedLayouts": 7,
-   "unusedLayouts": 345
+   "usedLayouts": 15,
+   "unusedLayouts": 337
   },
   "stats": {
    "variants": 6,
-   "unusedVariants": 1,
+   "unusedVariants": 0,
    "layouts": 114,
-   "usedLayouts": 9,
-   "unusedLayouts": 105
+   "usedLayouts": 16,
+   "unusedLayouts": 98
   },
   "process": {
    "variants": 6,
-   "unusedVariants": 3,
+   "unusedVariants": 0,
    "layouts": 88,
-   "usedLayouts": 3,
-   "unusedLayouts": 85
+   "usedLayouts": 9,
+   "unusedLayouts": 79
   },
   "reviews": {
    "variants": 6,
-   "unusedVariants": 2,
+   "unusedVariants": 0,
    "layouts": 128,
-   "usedLayouts": 4,
-   "unusedLayouts": 124
+   "usedLayouts": 10,
+   "unusedLayouts": 118
   },
   "logos": {
    "variants": 6,
-   "unusedVariants": 3,
+   "unusedVariants": 0,
    "layouts": 64,
-   "usedLayouts": 3,
-   "unusedLayouts": 61
+   "usedLayouts": 6,
+   "unusedLayouts": 58
   },
   "cta": {
    "variants": 7,
    "unusedVariants": 0,
    "layouts": 88,
-   "usedLayouts": 13,
-   "unusedLayouts": 75
+   "usedLayouts": 22,
+   "unusedLayouts": 66
   },
   "pageHero": {
    "variants": 7,
    "unusedVariants": 0,
    "layouts": 154,
-   "usedLayouts": 12,
-   "unusedLayouts": 142
+   "usedLayouts": 21,
+   "unusedLayouts": 133
   },
   "footer": {
    "variants": 6,
    "unusedVariants": 0,
    "layouts": 56,
-   "usedLayouts": 12,
-   "unusedLayouts": 44
+   "usedLayouts": 21,
+   "unusedLayouts": 35
   },
   "motion": {
    "variants": 6,
    "unusedVariants": 0,
    "layouts": 48,
-   "usedLayouts": 13,
-   "unusedLayouts": 35
+   "usedLayouts": 22,
+   "unusedLayouts": 26
   }
  },
  "spec": {
@@ -318,212 +327,222 @@
    "raised": "#292624",
    "ink": "#f2ede9",
    "muted": "#afa8a1",
-   "accent": "#d4a02a",
+   "accent": "#f9d260",
    "accentInk": "#141312",
-   "accentText": "#d4a02a",
+   "accentText": "#f9d260",
    "paper": "#f8f5f0",
    "paperInk": "#1c1917",
    "paperMuted": "#6a635e",
-   "paperAccent": "#7f5f19"
+   "paperAccent": "#7e5f04"
   },
   "fonts": {
-   "display": "Open Sans",
+   "display": "Montserrat",
    "body": "Open Sans",
-   "css": "https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&display=swap",
+   "css": "https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Open+Sans:wght@400;600&display=swap",
    "weight": 600
   },
-  "motion": "drift",
-  "radius": "soft",
+  "motion": "editorial",
+  "radius": "sharp",
   "home": "showcase",
   "pageImages": {
-   "about": "m044",
-   "products": "m052",
-   "services": "m060",
-   "process": "m063",
-   "careers": "m072",
-   "gallery": "m084",
-   "clients": "m086",
-   "team": "m001",
-   "news": "m024",
-   "blog": "m040",
-   "contact": "m039"
+   "about": "m002",
+   "products": "m044",
+   "services": "m024",
+   "process": "m039",
+   "careers": "m084",
+   "gallery": "m085",
+   "clients": "m046",
+   "team": "m088",
+   "news": "m052",
+   "blog": "m054",
+   "contact": "m062"
   },
-  "fontPair": "own-open-sans",
+  "fontPair": "own-montserrat-open-sans",
   "ground": "neutral",
-  "brandAccent": "#d4a02a",
+  "brandAccent": "#f9d260",
   "mode": "light",
   "rhythm": "ground-first",
-  "shape": "pill",
-  "cards": "glass",
-  "buttons": "pill",
+  "shape": "rect",
+  "cards": "outline",
+  "buttons": "square",
   "heads": "caps",
-  "eyebrow": "dot",
+  "eyebrow": "index",
   "texture": "grain",
   "recipe": {
-   "hero": "fullbleed",
-   "about": "stack",
-   "services": "stack",
-   "highlights": "photo",
-   "projects": "mosaic",
-   "stats": "band",
-   "process": "cards",
+   "hero": "panorama",
+   "about": "columns",
+   "services": "accordion",
+   "highlights": "statement",
+   "projects": "wall",
+   "stats": "split",
+   "process": "zigzag",
    "reviews": "spotlight",
-   "logos": "cards",
-   "cta": "accent",
-   "pageHero": "centered",
-   "footer": "panel"
+   "logos": "grid",
+   "cta": "minimal",
+   "pageHero": "framed",
+   "footer": "split"
   },
   "params": {
    "hero": {
-    "align": "center"
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "line",
+    "align": "start"
    },
    "about": {
-    "flip": "no",
-    "orn": "line",
-    "plane": "layered"
+    "ratio": "wide",
+    "orn": "grid",
+    "align": "start",
+    "plane": "flat"
    },
    "services": {
     "flip": "no",
     "ratio": "auto",
-    "orn": "line",
-    "plane": "layered"
+    "orn": "none",
+    "align": "start"
    },
    "highlights": {
-    "flip": "no",
-    "ratio": "auto",
     "orn": "line",
-    "plane": "layered"
+    "align": "start"
    },
    "projects": {
-    "orn": "line",
-    "align": "center",
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start",
     "plane": "layered"
    },
    "stats": {
-    "align": "center"
+    "flip": "no",
+    "ratio": "tall",
+    "orn": "none",
+    "plane": "flat"
    },
    "process": {
+    "flip": "no",
     "orn": "line",
-    "align": "center",
-    "plane": "layered"
+    "plane": "flat"
    },
    "reviews": {
-    "orn": "line",
-    "align": "center"
+    "orn": "none",
+    "align": "start"
    },
    "logos": {
-    "orn": "line",
-    "align": "center",
-    "plane": "layered"
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
    },
    "cta": {
-    "orn": "none",
-    "align": "center"
+    "orn": "grid",
+    "align": "start"
    },
    "pageHero": {
-    "ratio": "auto",
-    "orn": "line",
-    "plane": "layered"
+    "flip": "no",
+    "orn": "grid",
+    "plane": "flat"
    },
    "footer": {
-    "orn": "line",
-    "align": "center",
-    "plane": "layered"
+    "flip": "no",
+    "orn": "grid"
    },
    "motion": {
-    "reveal": "rise",
-    "pace": "even"
+    "reveal": "fade",
+    "pace": "brisk"
    }
   },
   "layout": {
    "hero": {
-    "variant": "fullbleed",
+    "variant": "panorama",
     "params": {
-     "align": "center"
+     "flip": "no",
+     "ratio": "wide",
+     "orn": "line",
+     "align": "start"
     }
    },
    "about": {
-    "variant": "stack",
+    "variant": "columns",
     "params": {
-     "flip": "no",
-     "orn": "line",
-     "plane": "layered"
+     "ratio": "wide",
+     "orn": "grid",
+     "align": "start",
+     "plane": "flat"
     }
    },
    "services": {
-    "variant": "stack",
+    "variant": "accordion",
     "params": {
      "flip": "no",
      "ratio": "auto",
-     "orn": "line",
-     "plane": "layered"
+     "orn": "none",
+     "align": "start"
     }
    },
    "highlights": {
-    "variant": "photo",
+    "variant": "statement",
     "params": {
-     "flip": "no",
-     "ratio": "auto",
      "orn": "line",
-     "plane": "layered"
+     "align": "start"
     }
    },
    "projects": {
-    "variant": "mosaic",
+    "variant": "wall",
     "params": {
-     "orn": "line",
-     "align": "center",
+     "ratio": "auto",
+     "orn": "none",
+     "align": "start",
      "plane": "layered"
     }
    },
    "stats": {
-    "variant": "band",
+    "variant": "split",
     "params": {
-     "align": "center"
+     "flip": "no",
+     "ratio": "tall",
+     "orn": "none",
+     "plane": "flat"
     }
    },
    "process": null,
    "reviews": null,
    "logos": {
-    "variant": "cards",
+    "variant": "grid",
     "params": {
-     "orn": "line",
-     "align": "center",
-     "plane": "layered"
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
     }
    },
    "cta": {
-    "variant": "accent",
+    "variant": "minimal",
     "params": {
-     "orn": "none",
-     "align": "center"
+     "orn": "grid",
+     "align": "start"
     }
    },
    "pageHero": {
-    "variant": "centered",
+    "variant": "framed",
     "params": {
-     "ratio": "auto",
-     "orn": "line",
-     "plane": "layered"
+     "flip": "no",
+     "orn": "grid",
+     "plane": "flat"
     }
    },
    "footer": {
-    "variant": "panel",
+    "variant": "split",
     "params": {
-     "orn": "line",
-     "align": "center",
-     "plane": "layered"
+     "flip": "no",
+     "orn": "grid"
     }
    },
    "motion": {
-    "variant": "drift",
+    "variant": "editorial",
     "params": {
-     "reveal": "rise",
-     "pace": "even"
+     "reveal": "fade",
+     "pace": "brisk"
     }
    }
   },
-  "note": "The design uses a dark, warm ground with premium glass cards and pill‑shaped elements, echoing Studio Patron’s focus on wellbeing and luxury while staying true to its gold accent palette. (chosen by openai/gpt-oss-120b; brand colours #1f2937, #f9d260, #fbbf24, #ffcc33)"
+  "note": "The sharp, architectural layout with warm gold accents and editorial typography reflects the brand's modern, minimal philosophy and timeless elegance. (chosen by qwen/qwen3.8-27b; brand colours #1f2937, #f9d260, #fbbf24, #ffcc33)"
  },
  "contrast": [
   {
@@ -540,15 +559,15 @@
   },
   {
    "pair": "accentText on bg",
-   "ratio": 7.83
+   "ratio": 12.74
   },
   {
    "pair": "accentText on surface",
-   "ratio": 7.17
+   "ratio": 11.66
   },
   {
    "pair": "accentInk on accent",
-   "ratio": 7.83
+   "ratio": 12.74
   },
   {
    "pair": "paperInk on paper",
@@ -560,7 +579,7 @@
   },
   {
    "pair": "paperAccent on paper",
-   "ratio": 5.43
+   "ratio": 5.48
   },
   {
    "pair": "paperMuted on paperSurface",
@@ -568,7 +587,7 @@
   },
   {
    "pair": "paperAccent on paperSurface",
-   "ratio": 4.75
+   "ratio": 4.78
   }
  ]
 }
