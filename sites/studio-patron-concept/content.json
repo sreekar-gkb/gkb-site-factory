@@ -28,21 +28,21 @@
  "hero": {
   "heading": "Hyderabad Interiors Designed Just for You",
   "sub": "Book a Free Design Consultation with Experts Today",
-  "image": "m001",
+  "image": "m002",
   "ctas": [
    "Call Now",
-   "Book Consultation"
+   "Book Free Consultation"
   ]
  },
  "intro": {
-  "eyebrow": "About Studio Patron",
+  "eyebrow": "About",
   "heading": "About Us",
   "paragraphs": [
    "Hi, I’m Raj Kishore Ponaganti, a third-generation interior designer from Hyderabad, continuing a family legacy of over 40 years in interior craftsmanship,",
    "My father and grandfather, both respected interior contractors, built their reputation on quality, honesty, and trust — principles that remain at the heart of everything I do.",
    "Through Studio Patron, I bring together this legacy with a modern, minimal design philosophy, crafting spaces that are functional, elegant, and timeless."
   ],
-  "image": "m062",
+  "image": "m014",
   "link": "Read more"
  },
  "services": {
@@ -58,8 +58,7 @@
    },
    {
     "title": "Modular wardrobes",
-    "text": "",
-    "image": "m062"
+    "text": ""
    },
    {
     "title": "Lighting",
@@ -107,29 +106,26 @@
  "featured": {
   "heading": "Be Inspired by This Gallery",
   "images": [
-   "m002",
-   "m088",
-   "m024",
-   "m039",
-   "m084",
-   "m085",
-   "m046",
-   "m044"
+   "m009",
+   "m010",
+   "m011",
+   "m012",
+   "m013"
   ]
  },
  "stats": {
   "items": [
    {
     "value": "40+",
-    "label": "Years of Family Legacy"
+    "label": "Hi, I’m Raj Kishore Ponaganti, a third-generation interior designer from Hyderabad, continuing a family legacy of over 40 years in interior craftsmanship,"
    },
    {
     "value": "45",
-    "label": "Days Move-in Guarantee"
+    "label": "45 days move-in guarantee"
    },
    {
     "value": "12",
-    "label": "Years Warranty"
+    "label": "Flat 12-year warranty"
    }
   ]
  },
@@ -141,23 +137,15 @@
   ],
   "sections": [
    {
-    "heading": "Studio Patron",
+    "heading": "Rajkishor Ponaganti",
     "paragraphs": [
      "Through Studio Patron, I bring together this legacy with a modern, minimal design philosophy, crafting spaces that are functional, elegant, and timeless.",
      "Every project is a reflection of my family’s values and my own belief that great design comes from integrity, attention to detail, and genuine connection with every client."
     ]
-   },
-   {
-    "heading": "We Promise You",
-    "paragraphs": [
-     "Ethics and transparency have been the foundation of our journey. We hold ourselves accountable, fostering a bond of trust and integrity with our clients, that stand the test of time.",
-     "Sustainably crafted, human-safe certified, designed with precision, and timeless in appeal.",
-     "Studio Patron redefines premium with well-being at its core."
-    ]
    }
   ],
   "images": [
-   "m033"
+   "m014"
   ]
  },
  "servicePages": [
@@ -166,7 +154,16 @@
    "title": "Experience Your Studio Patron Kitchen",
    "paragraphs": [
     "Start off your journey, selecting from our amazing range of kitchens with varying styles, offerings and budgets.",
-    "BEAUTIFUL KITCHENS BUILT FOR THE HEART OF YOUR HOME",
+    "Fully customisable units engineered for seamless installation and enduring strength.",
+    "A semi-modular kitchen is a blend of traditional construction and modern modular design — ideal when the countertop or base is already made on-site.",
+    "T&Cs apply: *Flat 10-years for modular and semi-modular products. For full scope on warranty, please visit studiopatron.com | **For select finishes on modular products.",
+    "Understanding a kitchen layout is the first step to planning a perfect kitchen. Your kitchen would have one of the following layouts.",
+    "Cabinets placed on two opposite walls for a balanced and efficient layout.",
+    "2 adjoining countertops with corner spaces.",
+    "3 connected walls of cabinets with an open entrance.",
+    "Your kitchen goes through a lot. Superior quality materials at the core ensure it lasts a lifetime.",
+    "Give your kitchen a distinct look as per your wants. Choose from multiple finishes, handles and backsplashes.",
+    "Get familiar with the components that make your kitchen, and the role they play in making your cooking experience easy and convenient.",
     "Where every design blends warmth, efficiency, and sophistication."
    ],
    "list": [
@@ -185,9 +182,20 @@
    "images": [
     "m034",
     "m036",
+    "m013",
     "m037",
     "m038",
-    "m039"
+    "m039",
+    "m041",
+    "m043",
+    "m044",
+    "m046",
+    "m048",
+    "m051",
+    "m052",
+    "m055",
+    "m060",
+    "m061"
    ]
   },
   {
@@ -195,7 +203,14 @@
    "title": "Discover Your Studio Patron Wardrobe",
    "paragraphs": [
     "Select from our range of wardrobes suited for varying styles and budgets.",
-    "STYLE MEETS SPACE IN EVERY WARDROBE WE CRAFT",
+    "Custom wardrobes built for precision, durability, and a sleek, modern finish.",
+    "Blends fixed carpentry with modular flexibility — ideal for existing setups.",
+    "T&Cs apply: *Flat 10-years for modular products. For full scope on warranty, please visit studiopatron/in/service **For select finishes on modular products.",
+    "A wardrobe is personal. Let's create one unique to your needs.",
+    "Your wardrobe influences your daily routine. Choose one that fits right.",
+    "Your kitchen goes through a lot. Superior quality materials at the core ensure it lasts a lifetime.",
+    "Add elegance to your room by getting the look that you want.",
+    "Choose from our cabinets, add-ons and accessories",
     "Where design, detail, and comfort come together effortlessly."
    ],
    "list": [
@@ -206,11 +221,23 @@
     "Gap between walls and cabinets to prevent moisture from affecting the woodwork."
    ],
    "images": [
+    "m062",
     "m064",
     "m065",
+    "m066",
+    "m067",
+    "m068",
     "m069",
-    "m070",
-    "m071"
+    "m071",
+    "m072",
+    "m073",
+    "m074",
+    "m075",
+    "m076",
+    "m078",
+    "m080",
+    "m081",
+    "m082"
    ]
   }
  ],
@@ -220,13 +247,8 @@
   "names": [],
   "logos": [
    "m016",
-   "m017",
-   "m018",
-   "m019",
-   "m020",
    "m021",
-   "m022",
-   "m023"
+   "m024"
   ]
  },
  "team": {
@@ -245,13 +267,35 @@
    }
   ]
  },
+ "gallery": {
+  "groups": [
+   {
+    "title": "Be Inspired by This Gallery",
+    "images": [
+     "m009",
+     "m010",
+     "m011",
+     "m012",
+     "m013",
+     "m014"
+    ]
+   }
+  ]
+ },
  "contact": {
   "heading": "9. Contact Us",
   "intro": "Opposite IKEA, Plot No.18/2, Sector-III, HUDA Techno Enclave, HITEC City, Hyderabad, Telangana – 500081"
  },
- "labels": {},
+ "labels": {
+  "about": "About Us",
+  "services": "Our Services",
+  "gallery": "Gallery",
+  "clients": "Partners",
+  "team": "Team",
+  "contact": "Contact Us"
+ },
  "footer": {
-  "about": "Through Studio Patron, I bring together this legacy with a modern, minimal design philosophy, crafting spaces that are functional, elegant, and timeless.",
+  "about": "Hi, I’m Raj Kishore Ponaganti, a third-generation interior designer from Hyderabad, continuing a family legacy of over 40 years in interior craftsmanship,",
   "services": [
    "Expert in interior designing",
    "Modular kitchens",
@@ -277,60 +321,46 @@
    "alt": "Interior by STUDIO PATRON, photo 2"
   },
   {
-   "id": "m008",
-   "src": "/media/m008.webp",
-   "w": 736,
-   "h": 1052,
-   "alt": "Our Trusted Partners by STUDIO PATRON, photo 1"
-  },
-  {
    "id": "m009",
    "src": "/media/m009.webp",
    "w": 666,
    "h": 999,
-   "alt": "Our Trusted Partners by STUDIO PATRON, photo 2"
+   "alt": "Be Inspired by This Gallery by STUDIO PATRON, photo 1"
   },
   {
    "id": "m010",
    "src": "/media/m010.webp",
    "w": 640,
    "h": 960,
-   "alt": "Our Trusted Partners by STUDIO PATRON, photo 3"
+   "alt": "Be Inspired by This Gallery by STUDIO PATRON, photo 2"
   },
   {
    "id": "m011",
    "src": "/media/m011.webp",
    "w": 810,
    "h": 1000,
-   "alt": "Our Trusted Partners by STUDIO PATRON, photo 4"
+   "alt": "Be Inspired by This Gallery by STUDIO PATRON, photo 3"
   },
   {
    "id": "m012",
    "src": "/media/m012.webp",
    "w": 666,
    "h": 999,
-   "alt": "Our Trusted Partners by STUDIO PATRON, photo 5"
+   "alt": "Be Inspired by This Gallery by STUDIO PATRON, photo 4"
   },
   {
    "id": "m013",
    "src": "/media/m013.webp",
    "w": 736,
    "h": 1104,
-   "alt": "Our Trusted Partners by STUDIO PATRON, photo 6"
+   "alt": "Experience Your Studio Patron Kitchen by STUDIO PATRON, photo 3"
   },
   {
    "id": "m014",
    "src": "/media/m014.webp",
    "w": 1079,
    "h": 1350,
-   "alt": "Our Trusted Partners by STUDIO PATRON, photo 7"
-  },
-  {
-   "id": "m015",
-   "src": "/media/m015.webp",
-   "w": 1200,
-   "h": 1600,
-   "alt": "Our Trusted Partners by STUDIO PATRON, photo 8"
+   "alt": "Be Inspired by This Gallery by STUDIO PATRON, photo 6"
   },
   {
    "id": "m016",
@@ -340,60 +370,67 @@
    "alt": "Client logo 1"
   },
   {
-   "id": "m017",
-   "src": "/media/m017.webp",
-   "w": 1547,
-   "h": 682,
-   "alt": "Client logo 2"
-  },
-  {
-   "id": "m018",
-   "src": "/media/m018.webp",
-   "w": 400,
-   "h": 400,
-   "alt": "Client logo 3"
-  },
-  {
-   "id": "m019",
-   "src": "/media/m019.webp",
-   "w": 600,
-   "h": 600,
-   "alt": "Client logo 4"
-  },
-  {
-   "id": "m020",
-   "src": "/media/m020.webp",
-   "w": 433,
-   "h": 97,
-   "alt": "Client logo 5"
-  },
-  {
    "id": "m021",
    "src": "/media/m021.webp",
    "w": 600,
    "h": 600,
-   "alt": "Client logo 6"
-  },
-  {
-   "id": "m022",
-   "src": "/media/m022.webp",
-   "w": 1200,
-   "h": 1151,
-   "alt": "Client logo 7"
-  },
-  {
-   "id": "m023",
-   "src": "/media/m023.webp",
-   "w": 512,
-   "h": 512,
-   "alt": "Client logo 8"
+   "alt": "Client logo 2"
   },
   {
    "id": "m024",
    "src": "/media/m024.webp",
    "w": 1536,
    "h": 1024,
-   "alt": "Our Trusted Partners by STUDIO PATRON, photo 9"
+   "alt": "Client logo 3"
+  },
+  {
+   "id": "m025",
+   "src": "/media/m025.webp",
+   "w": 750,
+   "h": 500,
+   "alt": "Faqs by STUDIO PATRON, photo 1"
+  },
+  {
+   "id": "m026",
+   "src": "/media/m026.webp",
+   "w": 500,
+   "h": 500,
+   "alt": "Faqs by STUDIO PATRON, photo 2"
+  },
+  {
+   "id": "m027",
+   "src": "/media/m027.webp",
+   "w": 500,
+   "h": 500,
+   "alt": "Faqs by STUDIO PATRON, photo 3"
+  },
+  {
+   "id": "m028",
+   "src": "/media/m028.webp",
+   "w": 500,
+   "h": 500,
+   "alt": "Faqs by STUDIO PATRON, photo 4"
+  },
+  {
+   "id": "m029",
+   "src": "/media/m029.webp",
+   "w": 500,
+   "h": 500,
+   "alt": "Faqs by STUDIO PATRON, photo 5"
+  },
+  {
+   "id": "m030",
+   "src": "/media/m030.webp",
+   "w": 500,
+   "h": 500,
+   "alt": "Faqs by STUDIO PATRON, photo 6"
+  },
+  {
+   "id": "m031",
+   "src": "/media/m031.webp",
+   "w": 500,
+   "h": 500,
+   "alt": "Faqs by STUDIO PATRON, photo 7"
   },
   {
    "id": "m033",
@@ -421,161 +458,203 @@
    "src": "/media/m037.webp",
    "w": 780,
    "h": 520,
-   "alt": "Experience Your Studio Patron Kitchen by STUDIO PATRON, photo 3"
+   "alt": "Experience Your Studio Patron Kitchen by STUDIO PATRON, photo 4"
   },
   {
    "id": "m038",
    "src": "/media/m038.webp",
    "w": 736,
    "h": 552,
-   "alt": "Experience Your Studio Patron Kitchen by STUDIO PATRON, photo 4"
+   "alt": "Experience Your Studio Patron Kitchen by STUDIO PATRON, photo 5"
   },
   {
    "id": "m039",
    "src": "/media/m039.webp",
    "w": 1200,
    "h": 800,
-   "alt": "Experience Your Studio Patron Kitchen by STUDIO PATRON, photo 5"
+   "alt": "Experience Your Studio Patron Kitchen by STUDIO PATRON, photo 6"
+  },
+  {
+   "id": "m041",
+   "src": "/media/m041.webp",
+   "w": 736,
+   "h": 526,
+   "alt": "Experience Your Studio Patron Kitchen by STUDIO PATRON, photo 7"
+  },
+  {
+   "id": "m043",
+   "src": "/media/m043.webp",
+   "w": 736,
+   "h": 1104,
+   "alt": "Experience Your Studio Patron Kitchen by STUDIO PATRON, photo 8"
   },
   {
    "id": "m044",
    "src": "/media/m044.webp",
    "w": 1600,
    "h": 1200,
-   "alt": "Interior by STUDIO PATRON, photo 26"
-  },
-  {
-   "id": "m045",
-   "src": "/media/m045.webp",
-   "w": 1200,
-   "h": 1046,
-   "alt": "Regular Handles by STUDIO PATRON, photo 1"
+   "alt": "Experience Your Studio Patron Kitchen by STUDIO PATRON, photo 9"
   },
   {
    "id": "m046",
    "src": "/media/m046.webp",
    "w": 1200,
    "h": 1200,
-   "alt": "Interior by STUDIO PATRON, photo 28"
+   "alt": "Experience Your Studio Patron Kitchen by STUDIO PATRON, photo 10"
+  },
+  {
+   "id": "m048",
+   "src": "/media/m048.webp",
+   "w": 696,
+   "h": 522,
+   "alt": "Experience Your Studio Patron Kitchen by STUDIO PATRON, photo 11"
+  },
+  {
+   "id": "m051",
+   "src": "/media/m051.webp",
+   "w": 700,
+   "h": 700,
+   "alt": "Experience Your Studio Patron Kitchen by STUDIO PATRON, photo 12"
   },
   {
    "id": "m052",
    "src": "/media/m052.webp",
    "w": 1500,
    "h": 844,
-   "alt": "Cabinets and Hardware by STUDIO PATRON, photo 1"
-  },
-  {
-   "id": "m053",
-   "src": "/media/m053.webp",
-   "w": 750,
-   "h": 548,
-   "alt": "Cabinets and Hardware by STUDIO PATRON, photo 2"
-  },
-  {
-   "id": "m054",
-   "src": "/media/m054.webp",
-   "w": 1200,
-   "h": 697,
-   "alt": "Hobs by STUDIO PATRON, photo 1"
+   "alt": "Experience Your Studio Patron Kitchen by STUDIO PATRON, photo 13"
   },
   {
    "id": "m055",
    "src": "/media/m055.webp",
    "w": 720,
    "h": 720,
-   "alt": "Hobs by STUDIO PATRON, photo 2"
+   "alt": "Experience Your Studio Patron Kitchen by STUDIO PATRON, photo 14"
   },
   {
-   "id": "m056",
-   "src": "/media/m056.webp",
-   "w": 865,
-   "h": 1080,
-   "alt": "Other Appliances by STUDIO PATRON, photo 1"
+   "id": "m060",
+   "src": "/media/m060.webp",
+   "w": 1200,
+   "h": 1200,
+   "alt": "Experience Your Studio Patron Kitchen by STUDIO PATRON, photo 15"
+  },
+  {
+   "id": "m061",
+   "src": "/media/m061.webp",
+   "w": 800,
+   "h": 800,
+   "alt": "Experience Your Studio Patron Kitchen by STUDIO PATRON, photo 16"
   },
   {
    "id": "m062",
    "src": "/media/m062.webp",
    "w": 1200,
    "h": 800,
-   "alt": "Interior by STUDIO PATRON, photo 34"
+   "alt": "Discover Your Studio Patron Wardrobe by STUDIO PATRON, photo 1"
+  },
+  {
+   "id": "m063",
+   "src": "/media/m063.webp",
+   "w": 1600,
+   "h": 898,
+   "alt": "The Studio Patron wardrobe range"
   },
   {
    "id": "m064",
    "src": "/media/m064.webp",
    "w": 736,
    "h": 736,
-   "alt": "Discover Your Studio Patron Wardrobe by STUDIO PATRON, photo 1"
+   "alt": "Discover Your Studio Patron Wardrobe by STUDIO PATRON, photo 2"
   },
   {
    "id": "m065",
    "src": "/media/m065.webp",
    "w": 1080,
    "h": 1080,
-   "alt": "Discover Your Studio Patron Wardrobe by STUDIO PATRON, photo 2"
+   "alt": "Discover Your Studio Patron Wardrobe by STUDIO PATRON, photo 3"
   },
   {
    "id": "m066",
    "src": "/media/m066.webp",
    "w": 696,
    "h": 522,
-   "alt": "His by STUDIO PATRON, photo 1"
+   "alt": "Discover Your Studio Patron Wardrobe by STUDIO PATRON, photo 4"
   },
   {
    "id": "m067",
    "src": "/media/m067.webp",
    "w": 696,
    "h": 522,
-   "alt": "Hers by STUDIO PATRON, photo 1"
+   "alt": "Discover Your Studio Patron Wardrobe by STUDIO PATRON, photo 5"
   },
   {
    "id": "m068",
    "src": "/media/m068.webp",
    "w": 696,
    "h": 522,
-   "alt": "Kids by STUDIO PATRON, photo 1"
+   "alt": "Discover Your Studio Patron Wardrobe by STUDIO PATRON, photo 6"
   },
   {
    "id": "m069",
    "src": "/media/m069.webp",
    "w": 735,
    "h": 490,
-   "alt": "Discover Your Studio Patron Wardrobe by STUDIO PATRON, photo 3"
-  },
-  {
-   "id": "m070",
-   "src": "/media/m070.webp",
-   "w": 736,
-   "h": 589,
-   "alt": "Discover Your Studio Patron Wardrobe by STUDIO PATRON, photo 4"
+   "alt": "Discover Your Studio Patron Wardrobe by STUDIO PATRON, photo 7"
   },
   {
    "id": "m071",
    "src": "/media/m071.webp",
    "w": 800,
    "h": 800,
-   "alt": "Discover Your Studio Patron Wardrobe by STUDIO PATRON, photo 5"
+   "alt": "Discover Your Studio Patron Wardrobe by STUDIO PATRON, photo 8"
+  },
+  {
+   "id": "m072",
+   "src": "/media/m072.webp",
+   "w": 600,
+   "h": 600,
+   "alt": "Discover Your Studio Patron Wardrobe by STUDIO PATRON, photo 9"
+  },
+  {
+   "id": "m073",
+   "src": "/media/m073.webp",
+   "w": 736,
+   "h": 1102,
+   "alt": "Discover Your Studio Patron Wardrobe by STUDIO PATRON, photo 10"
   },
   {
    "id": "m074",
    "src": "/media/m074.webp",
    "w": 696,
    "h": 522,
-   "alt": "Double Hanging Cabinet by STUDIO PATRON, photo 1"
+   "alt": "Discover Your Studio Patron Wardrobe by STUDIO PATRON, photo 11"
   },
   {
    "id": "m075",
    "src": "/media/m075.webp",
    "w": 696,
    "h": 522,
-   "alt": "Long Hanging Cabinet by STUDIO PATRON, photo 1"
+   "alt": "Discover Your Studio Patron Wardrobe by STUDIO PATRON, photo 12"
   },
   {
    "id": "m076",
    "src": "/media/m076.webp",
    "w": 696,
    "h": 522,
-   "alt": "External Drawer Cabinet by STUDIO PATRON, photo 1"
+   "alt": "Discover Your Studio Patron Wardrobe by STUDIO PATRON, photo 13"
+  },
+  {
+   "id": "m077",
+   "src": "/media/m077.webp",
+   "w": 564,
+   "h": 725,
+   "alt": "Drawers by STUDIO PATRON, photo 1"
+  },
+  {
+   "id": "m078",
+   "src": "/media/m078.webp",
+   "w": 696,
+   "h": 522,
+   "alt": "Discover Your Studio Patron Wardrobe by STUDIO PATRON, photo 14"
   },
   {
    "id": "m079",
@@ -589,7 +668,21 @@
    "src": "/media/m080.webp",
    "w": 675,
    "h": 900,
-   "alt": "Pull-down Wardrobe Lift by STUDIO PATRON, photo 1"
+   "alt": "Discover Your Studio Patron Wardrobe by STUDIO PATRON, photo 15"
+  },
+  {
+   "id": "m081",
+   "src": "/media/m081.webp",
+   "w": 696,
+   "h": 522,
+   "alt": "Discover Your Studio Patron Wardrobe by STUDIO PATRON, photo 16"
+  },
+  {
+   "id": "m082",
+   "src": "/media/m082.webp",
+   "w": 696,
+   "h": 522,
+   "alt": "Discover Your Studio Patron Wardrobe by STUDIO PATRON, photo 17"
   },
   {
    "id": "m083",
@@ -603,14 +696,14 @@
    "src": "/media/m084.webp",
    "w": 735,
    "h": 904,
-   "alt": "Interior by STUDIO PATRON, photo 49"
+   "alt": "Select Your Bhk Type by STUDIO PATRON, photo 2"
   },
   {
    "id": "m085",
    "src": "/media/m085.webp",
    "w": 736,
    "h": 873,
-   "alt": "Interior by STUDIO PATRON, photo 50"
+   "alt": "Select Your Bhk Type by STUDIO PATRON, photo 3"
   },
   {
    "id": "m086",
@@ -638,7 +731,7 @@
    "src": "/media/m089.webp",
    "w": 736,
    "h": 915,
-   "alt": "Select the Height of Your Wardrobe by STUDIO PATRON, photo 2"
+   "alt": "Select the Height of Your Wardrobe by STUDIO PATRON, photo 1"
   }
  ],
  "pages": [
@@ -695,8 +788,8 @@
    "path": "/living-room",
    "from": "/living-room",
    "label": "Select Your Bhk Type",
-   "kind": "services",
-   "more": "living-room-more"
+   "kind": "page",
+   "ref": "living-room"
   },
   {
    "path": "/kitchen-layout",
@@ -863,15 +956,12 @@
      ],
      "list": [],
      "images": [
-      "m008",
       "m009",
       "m010",
       "m011",
       "m012",
       "m013",
-      "m014",
-      "m015",
-      "m024"
+      "m014"
      ]
     },
     {
@@ -891,7 +981,15 @@
       "Services include space planning, modular kitchen, wardrobes, false ceiling, lighting, painting, and furniture."
      ],
      "list": [],
-     "images": []
+     "images": [
+      "m025",
+      "m026",
+      "m027",
+      "m028",
+      "m029",
+      "m030",
+      "m031"
+     ]
     }
    ],
    "faq": [],
@@ -902,22 +1000,6 @@
    "title": "Know Your Kitchen",
    "intro": [],
    "sections": [
-    {
-     "heading": "Modular",
-     "paragraphs": [
-      "Fully customisable units engineered for seamless installation and enduring strength."
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "Semi-modular",
-     "paragraphs": [
-      "A semi-modular kitchen is a blend of traditional construction and modern modular design — ideal when the countertop or base is already made on-site."
-     ],
-     "list": [],
-     "images": []
-    },
     {
      "heading": "DuraBuild Cabinets",
      "paragraphs": [
@@ -935,54 +1017,6 @@
      "images": []
     },
     {
-     "heading": "45-day Delivery**",
-     "paragraphs": [
-      "T&Cs apply: *Flat 10-years for modular and semi-modular products. For full scope on warranty, please visit studiopatron.com | **For select finishes on modular products."
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "Know your kitchen layout",
-     "paragraphs": [
-      "Understanding a kitchen layout is the first step to planning a perfect kitchen. Your kitchen would have one of the following layouts."
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "Parallel",
-     "paragraphs": [
-      "Cabinets placed on two opposite walls for a balanced and efficient layout."
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "L-shaped Kitchen",
-     "paragraphs": [
-      "2 adjoining countertops with corner spaces."
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "U-shaped Kitchen",
-     "paragraphs": [
-      "3 connected walls of cabinets with an open entrance."
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "Core materials we use",
-     "paragraphs": [
-      "Your kitchen goes through a lot. Superior quality materials at the core ensure it lasts a lifetime."
-     ],
-     "list": [],
-     "images": []
-    },
-    {
      "heading": "HDF-Hmr",
      "paragraphs": [
       "Lightweight, budget-friendly with a varying range of load and screw-holding capacities."
@@ -994,14 +1028,6 @@
      "heading": "Plywood - BWR, BWP",
      "paragraphs": [
       "High strength, termite-resistant and low on emission."
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "Aesthetics that add elegance",
-     "paragraphs": [
-      "Give your kitchen a distinct look as per your wants. Choose from multiple finishes, handles and backsplashes."
      ],
      "list": [],
      "images": []
@@ -1036,9 +1062,7 @@
       "Low-maintenance and easy to use. These come in linear and classic designs."
      ],
      "list": [],
-     "images": [
-      "m045"
-     ]
+     "images": []
     },
     {
      "heading": "Edge Profile",
@@ -1073,14 +1097,6 @@
      "images": []
     },
     {
-     "heading": "Components that make your kitchen",
-     "paragraphs": [
-      "Get familiar with the components that make your kitchen, and the role they play in making your cooking experience easy and convenient."
-     ],
-     "list": [],
-     "images": []
-    },
-    {
      "heading": "Cabinets and Hardware",
      "paragraphs": [
       "Placed on the floor. Goes up to the countertop.",
@@ -1088,10 +1104,7 @@
       "Located on the floor. Runs up above the countertop height."
      ],
      "list": [],
-     "images": [
-      "m052",
-      "m053"
-     ]
+     "images": []
     },
     {
      "heading": "Hobs",
@@ -1100,10 +1113,7 @@
       "Removes odour while cooking and keeps the kitchen clean."
      ],
      "list": [],
-     "images": [
-      "m054",
-      "m055"
-     ]
+     "images": []
     },
     {
      "heading": "Other Appliances",
@@ -1111,9 +1121,7 @@
       "Includes microwave ovens, dishwashers and wine chillers."
      ],
      "list": [],
-     "images": [
-      "m056"
-     ]
+     "images": []
     },
     {
      "heading": "Under-mount Sink",
@@ -1164,20 +1172,24 @@
    "intro": [],
    "sections": [
     {
-     "heading": "Modular",
-     "paragraphs": [
-      "Custom wardrobes built for precision, durability, and a sleek, modern finish."
-     ],
+     "heading": "Know your wardrobe inside-out",
+     "paragraphs": [],
      "list": [],
-     "images": []
-    },
-    {
-     "heading": "Semi-Modular",
-     "paragraphs": [
-      "Blends fixed carpentry with modular flexibility — ideal for existing setups."
-     ],
-     "list": [],
-     "images": []
+     "images": [],
+     "tiles": [
+      {
+       "image": "m063",
+       "title": "The Studio Patron wardrobe range"
+      },
+      {
+       "image": "m064",
+       "title": "Modular"
+      },
+      {
+       "image": "m065",
+       "title": "Semi-Modular"
+      }
+     ]
     },
     {
      "heading": "DuraBuild Cabinets",
@@ -1196,30 +1208,12 @@
      "images": []
     },
     {
-     "heading": "45-day Delivery**",
-     "paragraphs": [
-      "T&Cs apply: *Flat 10-years for modular products. For full scope on warranty, please visit studiopatron/in/service **For select finishes on modular products."
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "Wardrobes for everyone",
-     "paragraphs": [
-      "A wardrobe is personal. Let's create one unique to your needs."
-     ],
-     "list": [],
-     "images": []
-    },
-    {
      "heading": "His",
      "paragraphs": [
       "With organisers, shelves for bulky clothes, and double hanger rails."
      ],
      "list": [],
-     "images": [
-      "m066"
-     ]
+     "images": []
     },
     {
      "heading": "Hers",
@@ -1227,24 +1221,12 @@
       "With pullout hanger rails for clothes, and lockers for valuables."
      ],
      "list": [],
-     "images": [
-      "m067"
-     ]
+     "images": []
     },
     {
      "heading": "Kids",
      "paragraphs": [
       "With accessible bottom drawers, open shelves and cubby holes."
-     ],
-     "list": [],
-     "images": [
-      "m068"
-     ]
-    },
-    {
-     "heading": "Types of wardrobes",
-     "paragraphs": [
-      "Your wardrobe influences your daily routine. Choose one that fits right."
      ],
      "list": [],
      "images": []
@@ -1274,14 +1256,6 @@
      "images": []
     },
     {
-     "heading": "Core materials we use",
-     "paragraphs": [
-      "Your kitchen goes through a lot. Superior quality materials at the core ensure it lasts a lifetime."
-     ],
-     "list": [],
-     "images": []
-    },
-    {
      "heading": "HDF-Hmr",
      "paragraphs": [
       "Lightweight, budget-friendly with a varying range of load and screw-holding capacities."
@@ -1293,14 +1267,6 @@
      "heading": "Plywood - BWR, BWP",
      "paragraphs": [
       "High strength, termite-resistant and low on emission."
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "Style your wardrobe",
-     "paragraphs": [
-      "Add elegance to your room by getting the look that you want."
      ],
      "list": [],
      "images": []
@@ -1346,22 +1312,12 @@
      "images": []
     },
     {
-     "heading": "What's in your wardrobe",
-     "paragraphs": [
-      "Choose from our cabinets, add-ons and accessories"
-     ],
-     "list": [],
-     "images": []
-    },
-    {
      "heading": "Double Hanging Cabinet",
      "paragraphs": [
       "Equally divided sections for double hanging rails."
      ],
      "list": [],
-     "images": [
-      "m074"
-     ]
+     "images": []
     },
     {
      "heading": "Long Hanging Cabinet",
@@ -1369,9 +1325,7 @@
       "Long hanging space is divided. Each section has drawers or shelves."
      ],
      "list": [],
-     "images": [
-      "m075"
-     ]
+     "images": []
     },
     {
      "heading": "External Drawer Cabinet",
@@ -1379,9 +1333,7 @@
       "An external drawer storage to make everyday items handy."
      ],
      "list": [],
-     "images": [
-      "m076"
-     ]
+     "images": []
     },
     {
      "heading": "Drawers",
@@ -1389,7 +1341,9 @@
       "Units to store necessary items. Can add 2-3 drawer sets."
      ],
      "list": [],
-     "images": []
+     "images": [
+      "m077"
+     ]
     },
     {
      "heading": "Shelves",
@@ -1407,14 +1361,6 @@
      "list": [],
      "images": [
       "m079"
-     ]
-    },
-    {
-     "heading": "Pull-down Wardrobe Lift",
-     "paragraphs": [],
-     "list": [],
-     "images": [
-      "m080"
      ]
     },
     {
@@ -1748,16 +1694,22 @@
    "faq": []
   },
   {
-   "id": "living-room-more",
+   "id": "living-room",
    "title": "Select Your Bhk Type",
    "intro": [],
    "sections": [
     {
      "heading": "",
-     "paragraphs": [],
+     "paragraphs": [
+      "BHK TYPE",
+      "ROOMS TO DESIGN",
+      "GET QUOTE"
+     ],
      "list": [],
      "images": [
-      "m083"
+      "m083",
+      "m084",
+      "m085"
      ]
     }
    ],
@@ -1795,9 +1747,11 @@
      ],
      "list": [],
      "images": [
-      "m070",
       "m089",
-      "m079"
+      "m043",
+      "m041",
+      "m079",
+      "m077"
      ]
     }
    ],
