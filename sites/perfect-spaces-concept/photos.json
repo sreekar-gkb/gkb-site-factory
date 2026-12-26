@@ -1,20 +1,34 @@
 {
- "source": "size rules (no vision model)",
+ "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
  "hero": "m001",
- "intro": "m028",
+ "intro": "m038",
  "featured": [
-  "m029",
+  "m012",
+  "m014",
+  "m016",
+  "m021",
+  "m027",
   "m030",
-  "m033",
-  "m034",
-  "m075",
-  "m076",
-  "m077",
-  "m078"
+  "m048",
+  "m060"
  ],
  "logos": [
   "m006"
  ],
  "people": [],
- "decorative": []
+ "decorative": [
+  "m072",
+  "m105",
+  "m111",
+  "m112",
+  "m113",
+  "m114",
+  "m115",
+  "m116",
+  "m117",
+  "m118",
+  "m119",
+  "m120"
+ ],
+ "notes": "Most photos are high-quality interior design images, but some have low resolution or appear to be non-project photos."
 }

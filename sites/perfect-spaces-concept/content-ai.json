@@ -1,84 +1,99 @@
 {
  "photos": {
-  "source": "size rules (no vision model)",
+  "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
   "hero": "m001",
-  "intro": "m028",
+  "intro": "m038",
   "featured": [
-   "m029",
+   "m012",
+   "m014",
+   "m016",
+   "m021",
+   "m027",
    "m030",
-   "m033",
-   "m034",
-   "m075",
-   "m076",
-   "m077",
-   "m078"
+   "m048",
+   "m060"
   ],
   "logos": [
    "m006"
   ],
   "people": [],
-  "decorative": []
+  "decorative": [
+   "m072",
+   "m105",
+   "m111",
+   "m112",
+   "m113",
+   "m114",
+   "m115",
+   "m116",
+   "m117",
+   "m118",
+   "m119",
+   "m120"
+  ],
+  "notes": "Most photos are high-quality interior design images, but some have low resolution or appear to be non-project photos."
  },
  "rounds": [
   {
    "round": 1,
-   "model": "gemini-3.7-flash",
-   "problems": [],
-   "unused": 7,
-   "bigUnused": 1,
+   "model": "@cf/openai/gpt-oss-120b",
+   "problems": [
+    "gallery: no harvested page \"undefined\" (pages: /, /about, /project, /gallery, /contact, /navyabuilderslbnager, /kkgaru3bhknrt, /satyanarayanagarunrt, /simhagaruguntur, /anilgaru3bhkgunturs, /bharathi-garuhyderabad3bhk, /bhaskarreddygaruvillhyderabad, /guravaiah-garu3bhknrtandhrapradesh, /harishgaruvillaremanguda, /kishore-garu4bhkhyderabadsaidabad, /mani-garu3bhkashokahyderabad, /prasad-garu3bhknrtandhrapradesh, /raj-garu-villavijayawadaandhrapradesh, /seshagirigaru3bhknrtandhrapradesh, /seshagiriraogaru3bhknrtandhrapradesh, /tvrgaruvillagunturandhrapradesh, /anilgaru3bhkntr, /vamsigaru4bhkmanikondahyderabad, /satyamgaru2bhknrt, /dsr-classe-4bhk-hyderabad, /rnp-stellar-3bhk-kondapur, /aditya-athena-3bhk-2100sft, /jayabheri-3bhk-2200-sft, /myra-villas-kollur-hyderabad-duplex-3400-sft, /myra-villas-3600sft-kollur-hyderabad, /fwdlodha-3bhk, /rnp-stellar, /index)"
+   ],
+   "unused": null,
+   "bigUnused": 0,
    "dropped": []
   },
   {
    "round": 2,
    "model": "@cf/openai/gpt-oss-120b",
-   "problems": [
-    "stats value \"/,17\" does not appear in their text: remove it"
-   ],
+   "problems": [],
    "unused": 6,
-   "bigUnused": 0,
+   "bigUnused": 1,
    "dropped": []
   },
   {
    "round": 3,
    "model": "@cf/openai/gpt-oss-120b",
    "problems": [
-    "stats value \"/,17\" does not appear in their text: remove it"
+    "stats.items[0] label is only a number: point the label to the words that say what the number counts"
    ],
-   "unused": 7,
+   "unused": 6,
    "bigUnused": 1,
    "dropped": []
   },
   {
    "round": 4,
    "model": "@cf/openai/gpt-oss-120b",
-   "problems": [],
-   "unused": 7,
+   "problems": [
+    "business.emails \"/,3\" is not in their harvest: dropped: use their harvested value instead",
+    "business.emails \"/contact,3\" is not in their harvest: dropped: use their harvested value instead"
+   ],
+   "unused": 6,
    "bigUnused": 1,
    "dropped": []
   }
  ],
  "result": {
   "dropped": [],
-  "photos": "555/559",
+  "photos": "547/559",
   "sections": [
    "hero",
    "intro",
    "services",
-   "highlights",
    "featured",
    "stats",
-   "aboutPage",
    "process",
    "gallery",
    "contact"
   ],
-  "unused": 7,
+  "unused": 6,
   "pages": [
    "/ (home)",
-   "/about (about + more)",
+   "/about (process + more)",
    "/project (page)",
    "/gallery (gallery + more)",
-   "/contact (contact)",
+   "/contact (contact + more)",
    "/navyabuilderslbnager (page)",
    "/kkgaru3bhknrt (page)",
    "/satyanarayanagarunrt (page)",
@@ -105,7 +120,8 @@
    "/myra-villas-kollur-hyderabad-duplex-3400-sft (page)",
    "/myra-villas-3600sft-kollur-hyderabad (page)",
    "/fwdlodha-3bhk (page)",
-   "/rnp-stellar (page)"
+   "/rnp-stellar (page)",
+   "/index (page)"
   ],
   "pageNotes": [
    "pages: /seshagirigaru3bhknrtandhrapradesh has headings only on their site",
@@ -116,7 +132,7 @@
    "pages: /satyamgaru2bhknrt has headings only on their site",
    "pages: /rnp-stellar-3bhk-kondapur has headings only on their site",
    "pages: /fwdlodha-3bhk has headings only on their site",
-   "process: their site has no page for it, so it is shown on the home page"
+   "menu: /index (\"Home\") repeats a menu entry: left out of the menu"
   ]
  }
 }

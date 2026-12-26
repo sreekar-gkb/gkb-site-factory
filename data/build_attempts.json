@@ -320,14 +320,18 @@
  "247-the-zencraft-interiors": {
   "failed": 2,
   "passed": 0,
-  "last": "2026-12-14",
-  "lastOutcome": "verification failed"
+  "last": "2026-12-26",
+  "lastOutcome": "verification failed",
+  "total": 3,
+  "code": "98d0a9e80e0b88a3"
  },
  "17-perfect-spaces": {
   "failed": 2,
   "passed": 0,
-  "last": "2026-12-14",
-  "lastOutcome": "verification failed"
+  "last": "2026-12-26",
+  "lastOutcome": "design review says hold: Worse than their site: gallery-desktop. Both reviewers found broken pages: gallery-desktop. (stopped by the run deadline; resumable, no",
+  "total": 2,
+  "code": "98d0a9e80e0b88a3"
  },
  "124-na-interior-studio-llp": {
   "failed": 2,

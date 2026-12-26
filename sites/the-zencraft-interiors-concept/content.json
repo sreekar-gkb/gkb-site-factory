@@ -6,9 +6,7 @@
   "website": "https://www.thezencraftinteriors.com/",
   "phones": [
    "+91 91096 27282",
-   "+91 90631 92671",
-   "+91 95732 87143",
-   "+91910627282"
+   "+91 90631 92671"
   ],
   "emails": [
    "enquiry@thezencraftinteriors.com"
@@ -20,13 +18,13 @@
    "instagram": "https://www.instagram.com/thezencraftinteriors/"
   },
   "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.611814638222!2d78.40662157684555!3d17.430407158952537!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb917e96b5aacb%3A0x47e107554558a8c1!2sThe%20Zencraft%20Interiors!5e0!3m2!1sen!2sin!4v1788435247334!5m2!1sen!2sin",
-  "city": "Hyderabad"
+  "city": ""
  },
  "logo": "/media/logo.webp",
  "hero": {
   "heading": "We design spaces you'll Love coming home to.",
-  "sub": "From the initial architectural sketches to the final placement of curated art, our services are designed to offer a seamless, turnkey transformation of your environment.",
-  "image": "m003",
+  "sub": "We are a collective of architects, interior designers, and artisans dedicated to creating uncompromising spaces that balance raw textures with refined elegance.",
+  "image": "m069",
   "ctas": [
    "Call Now",
    "View Projects"
@@ -39,11 +37,11 @@
    "We study natural light, flow, and material warmth to craft environments that serve your daily routines effortlessly.",
    "At The Zencraft, we believe that true luxury is not defined by excess, but by intention. Every texture we select, every light we place, and every layout we draft is rooted in a deep understanding of how you live and interact with your environment."
   ],
-  "image": "m062",
+  "image": "m078",
   "link": "Read more"
  },
  "services": {
-  "heading": "Signature Services",
+  "heading": "The discipline of beautiful engineering.",
   "items": [
    {
     "title": "Residential Sanctuaries",
@@ -62,8 +60,7 @@
    },
    {
     "title": "Bespoke Furniture & Styling",
-    "text": "The final layer of soul. We curate rare artifacts, source global art pieces, and design custom furniture tailored to the exact dimensions of your space.",
-    "image": "m021"
+    "text": "The final layer of soul. We curate rare artifacts, source global art pieces, and design custom furniture tailored to the exact dimensions of your space."
    }
   ]
  },
@@ -87,20 +84,19 @@
  "featured": {
   "heading": "Selected Works.",
   "images": [
-   "m075",
-   "m076",
-   "m077",
-   "m003",
-   "m005",
-   "m006",
-   "m007",
-   "m008"
+   "m063",
+   "m057",
+   "m081",
+   "m064",
+   "m062",
+   "m036",
+   "m075"
   ]
  },
  "stats": {
   "items": [
    {
-    "value": "1.8 M",
+    "value": "1.8M",
     "label": "sq.ft Designed"
    },
    {
@@ -108,11 +104,11 @@
     "label": "Design Experience"
    },
    {
-    "value": "100 %",
+    "value": "100%",
     "label": "Customized Designs"
    },
    {
-    "value": "430 +",
+    "value": "430+",
     "label": "COMPLETED PROJECTS"
    }
   ]
@@ -180,7 +176,6 @@
     "images": [
      "m030",
      "m031",
-     "m032",
      "m033",
      "m034",
      "m035",
@@ -197,7 +192,7 @@
     ]
    },
    {
-    "title": "Prudhvi Bollineni Bion",
+    "title": "Prudhvi - Bollineni Bion",
     "images": [
      "m007",
      "m046",
@@ -278,9 +273,7 @@
  "labels": {
   "about": "About",
   "services": "Services",
-  "process": "Methodology",
-  "gallery": "Portfolio",
-  "team": "Founder",
+  "gallery": "Projects",
   "contact": "Contact"
  },
  "footer": {
@@ -294,13 +287,6 @@
  },
  "images": [
   {
-   "id": "m001",
-   "src": "/media/m001.webp",
-   "w": 430,
-   "h": 580,
-   "alt": "Portfolio by The Zencraft Interiors, photo 1"
-  },
-  {
    "id": "m003",
    "src": "/media/m003.webp",
    "w": 1920,
@@ -312,35 +298,35 @@
    "src": "/media/m004.webp",
    "w": 1280,
    "h": 720,
-   "alt": "Sumith by The Zencraft Interiors, photo 10"
+   "alt": "Sumith by The Zencraft Interiors, photo 9"
   },
   {
    "id": "m005",
    "src": "/media/m005.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Interior by The Zencraft Interiors, photo 4"
+   "alt": "Sumith by The Zencraft Interiors, photo 16"
   },
   {
    "id": "m006",
    "src": "/media/m006.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Prudhvi Bollineni Bion by The Zencraft Interiors, photo 9"
+   "alt": "Prudhvi - Bollineni Bion by The Zencraft Interiors, photo 9"
   },
   {
    "id": "m007",
    "src": "/media/m007.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Prudhvi Bollineni Bion by The Zencraft Interiors, photo 1"
+   "alt": "Prudhvi - Bollineni Bion by The Zencraft Interiors, photo 1"
   },
   {
    "id": "m008",
    "src": "/media/m008.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Interior by The Zencraft Interiors, photo 7"
+   "alt": "Projects by The Zencraft Interiors, photo 1"
   },
   {
    "id": "m009",
@@ -354,7 +340,7 @@
    "src": "/media/m010.webp",
    "w": 1672,
    "h": 941,
-   "alt": "Dharmateja"
+   "alt": "Projects by The Zencraft Interiors, photo 2"
   },
   {
    "id": "m011",
@@ -368,7 +354,7 @@
    "src": "/media/m012.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Bharani"
+   "alt": "Projects by The Zencraft Interiors, photo 3"
   },
   {
    "id": "m013",
@@ -382,7 +368,7 @@
    "src": "/media/m014.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Ramakrishna"
+   "alt": "Projects by The Zencraft Interiors, photo 4"
   },
   {
    "id": "m015",
@@ -392,53 +378,32 @@
    "alt": "Ramakrishna by The Zencraft Interiors, photo 1"
   },
   {
-   "id": "m016",
-   "src": "/media/m016.webp",
-   "w": 1920,
-   "h": 768,
-   "alt": "Portfolio by The Zencraft Interiors, photo 1"
-  },
-  {
-   "id": "m017",
-   "src": "/media/m017.webp",
-   "w": 1536,
-   "h": 1024,
-   "alt": "Portfolio by The Zencraft Interiors, photo 2"
-  },
-  {
    "id": "m018",
    "src": "/media/m018.webp",
    "w": 1672,
    "h": 941,
-   "alt": "Interior by The Zencraft Interiors, photo 17"
+   "alt": "Interior by The Zencraft Interiors, photo 14"
   },
   {
    "id": "m019",
    "src": "/media/m019.webp",
    "w": 1672,
    "h": 941,
-   "alt": "Interior by The Zencraft Interiors, photo 18"
+   "alt": "Interior by The Zencraft Interiors, photo 15"
   },
   {
    "id": "m020",
    "src": "/media/m020.webp",
    "w": 1536,
    "h": 837,
-   "alt": "Interior by The Zencraft Interiors, photo 19"
-  },
-  {
-   "id": "m021",
-   "src": "/media/m021.webp",
-   "w": 1536,
-   "h": 1024,
-   "alt": "Interior by The Zencraft Interiors, photo 20"
+   "alt": "Interior by The Zencraft Interiors, photo 16"
   },
   {
    "id": "m028",
    "src": "/media/m028.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Prudhvi Bollineni Bion by The Zencraft Interiors, photo 6"
+   "alt": "Prudhvi - Bollineni Bion by The Zencraft Interiors, photo 6"
   },
   {
    "id": "m029",
@@ -462,165 +427,158 @@
    "alt": "Sumith by The Zencraft Interiors, photo 2"
   },
   {
-   "id": "m032",
-   "src": "/media/m032.webp",
-   "w": 1258,
-   "h": 1026,
-   "alt": "Sumith by The Zencraft Interiors, photo 3"
-  },
-  {
    "id": "m033",
    "src": "/media/m033.webp",
    "w": 1280,
    "h": 720,
-   "alt": "Sumith by The Zencraft Interiors, photo 4"
+   "alt": "Sumith by The Zencraft Interiors, photo 3"
   },
   {
    "id": "m034",
    "src": "/media/m034.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Sumith by The Zencraft Interiors, photo 5"
+   "alt": "Sumith by The Zencraft Interiors, photo 4"
   },
   {
    "id": "m035",
    "src": "/media/m035.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Sumith by The Zencraft Interiors, photo 6"
+   "alt": "Sumith by The Zencraft Interiors, photo 5"
   },
   {
    "id": "m036",
    "src": "/media/m036.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Sumith by The Zencraft Interiors, photo 7"
+   "alt": "Sumith by The Zencraft Interiors, photo 6"
   },
   {
    "id": "m037",
    "src": "/media/m037.webp",
    "w": 1280,
    "h": 720,
-   "alt": "Sumith by The Zencraft Interiors, photo 8"
+   "alt": "Sumith by The Zencraft Interiors, photo 7"
   },
   {
    "id": "m038",
    "src": "/media/m038.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Sumith by The Zencraft Interiors, photo 9"
+   "alt": "Sumith by The Zencraft Interiors, photo 8"
   },
   {
    "id": "m039",
    "src": "/media/m039.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Sumith by The Zencraft Interiors, photo 11"
+   "alt": "Sumith by The Zencraft Interiors, photo 10"
   },
   {
    "id": "m040",
    "src": "/media/m040.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Sumith by The Zencraft Interiors, photo 12"
+   "alt": "Sumith by The Zencraft Interiors, photo 11"
   },
   {
    "id": "m041",
    "src": "/media/m041.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Sumith by The Zencraft Interiors, photo 13"
+   "alt": "Sumith by The Zencraft Interiors, photo 12"
   },
   {
    "id": "m042",
    "src": "/media/m042.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Sumith by The Zencraft Interiors, photo 14"
+   "alt": "Sumith by The Zencraft Interiors, photo 13"
   },
   {
    "id": "m043",
    "src": "/media/m043.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Sumith by The Zencraft Interiors, photo 15"
+   "alt": "Sumith by The Zencraft Interiors, photo 14"
   },
   {
    "id": "m044",
    "src": "/media/m044.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Sumith by The Zencraft Interiors, photo 16"
+   "alt": "Sumith by The Zencraft Interiors, photo 15"
   },
   {
    "id": "m045",
    "src": "/media/m045.webp",
    "w": 1890,
    "h": 1080,
-   "alt": "Prudhvi Bollineni Bion by The Zencraft Interiors, photo 1"
+   "alt": "Praveen by The Zencraft Interiors, photo 1"
   },
   {
    "id": "m046",
    "src": "/media/m046.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Prudhvi Bollineni Bion by The Zencraft Interiors, photo 2"
+   "alt": "Prudhvi - Bollineni Bion by The Zencraft Interiors, photo 2"
   },
   {
    "id": "m047",
    "src": "/media/m047.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Prudhvi Bollineni Bion by The Zencraft Interiors, photo 3"
+   "alt": "Prudhvi - Bollineni Bion by The Zencraft Interiors, photo 3"
   },
   {
    "id": "m048",
    "src": "/media/m048.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Prudhvi Bollineni Bion by The Zencraft Interiors, photo 4"
+   "alt": "Prudhvi - Bollineni Bion by The Zencraft Interiors, photo 4"
   },
   {
    "id": "m049",
    "src": "/media/m049.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Prudhvi Bollineni Bion by The Zencraft Interiors, photo 5"
+   "alt": "Prudhvi - Bollineni Bion by The Zencraft Interiors, photo 5"
   },
   {
    "id": "m050",
    "src": "/media/m050.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Prudhvi Bollineni Bion by The Zencraft Interiors, photo 7"
+   "alt": "Prudhvi - Bollineni Bion by The Zencraft Interiors, photo 7"
   },
   {
    "id": "m051",
    "src": "/media/m051.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Prudhvi Bollineni Bion by The Zencraft Interiors, photo 8"
+   "alt": "Prudhvi - Bollineni Bion by The Zencraft Interiors, photo 8"
   },
   {
    "id": "m052",
    "src": "/media/m052.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Prudhvi Bollineni Bion by The Zencraft Interiors, photo 10"
+   "alt": "Prudhvi - Bollineni Bion by The Zencraft Interiors, photo 10"
   },
   {
    "id": "m053",
    "src": "/media/m053.webp",
    "w": 1920,
    "h": 1080,
-   "alt": "Prudhvi Bollineni Bion by The Zencraft Interiors, photo 11"
+   "alt": "Prudhvi - Bollineni Bion by The Zencraft Interiors, photo 11"
   },
   {
    "id": "m054",
    "src": "/media/m054.webp",
    "w": 1600,
    "h": 900,
-   "alt": "Prudhvi Bollineni Bion by The Zencraft Interiors, photo 12"
+   "alt": "Prudhvi - Bollineni Bion by The Zencraft Interiors, photo 12"
   },
   {
    "id": "m055",
@@ -850,7 +808,7 @@
   {
    "path": "/projects",
    "from": "/projects",
-   "label": "Portfolio",
+   "label": "Projects",
    "kind": "gallery",
    "more": "projects-more"
   },
@@ -865,44 +823,43 @@
    "path": "/projects/sumith",
    "from": "/projects/sumith",
    "label": "Sumith",
-   "kind": "gallery",
-   "ref": "0"
+   "kind": "page",
+   "ref": "projects-sumith"
   },
   {
    "path": "/projects/prudhvi-bollineni-bion",
    "from": "/projects/prudhvi-bollineni-bion",
    "label": "Prudhvi Bollineni Bion",
-   "kind": "gallery",
-   "ref": "1",
-   "more": "projects-prudhvi-bollineni-bion-more"
+   "kind": "page",
+   "ref": "projects-prudhvi-bollineni-bion"
   },
   {
    "path": "/projects/praveen",
    "from": "/projects/praveen",
    "label": "Praveen",
-   "kind": "gallery",
-   "ref": "2"
+   "kind": "page",
+   "ref": "projects-praveen"
   },
   {
    "path": "/projects/dharmateja",
    "from": "/projects/dharmateja",
    "label": "Dharmateja",
-   "kind": "gallery",
-   "ref": "3"
+   "kind": "page",
+   "ref": "projects-dharmateja"
   },
   {
    "path": "/projects/bharani",
    "from": "/projects/bharani",
    "label": "Bharani",
-   "kind": "gallery",
-   "ref": "4"
+   "kind": "page",
+   "ref": "projects-bharani"
   },
   {
    "path": "/projects/ramakrishna",
    "from": "/projects/ramakrishna",
    "label": "Ramakrishna",
-   "kind": "gallery",
-   "ref": "5"
+   "kind": "page",
+   "ref": "projects-ramakrishna"
   },
   {
    "path": "/services",
@@ -922,7 +879,7 @@
  "extraPages": [
   {
    "id": "projects-more",
-   "title": "Portfolio",
+   "title": "Projects",
    "intro": [],
    "sections": [
     {
@@ -932,36 +889,10 @@
      ],
      "list": [],
      "images": [
-      "m001"
-     ]
-    },
-    {
-     "heading": "",
-     "paragraphs": [],
-     "list": [],
-     "images": [],
-     "tiles": [
-      {
-       "image": "m010",
-       "title": "Dharmateja"
-      },
-      {
-       "image": "m012",
-       "title": "Bharani"
-      },
-      {
-       "image": "m014",
-       "title": "Ramakrishna"
-      }
-     ]
-    },
-    {
-     "heading": "",
-     "paragraphs": [],
-     "list": [],
-     "images": [
-      "m016",
-      "m017"
+      "m008",
+      "m010",
+      "m012",
+      "m014"
      ]
     }
    ],
@@ -978,16 +909,167 @@
    "faq": []
   },
   {
-   "id": "projects-prudhvi-bollineni-bion-more",
-   "title": "Prudhvi Bollineni Bion",
+   "id": "projects-sumith",
+   "title": "Sumith",
    "intro": [],
    "sections": [
     {
      "heading": "",
+     "paragraphs": [
+      "Next Project"
+     ],
+     "list": [],
+     "images": [
+      "m030",
+      "m031",
+      "m033",
+      "m034",
+      "m035",
+      "m036",
+      "m037",
+      "m038",
+      "m004",
+      "m039",
+      "m040",
+      "m041",
+      "m042",
+      "m043",
+      "m044",
+      "m005"
+     ]
+    },
+    {
+     "heading": "Bollineni Bion",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "projects-prudhvi-bollineni-bion",
+   "title": "Prudhvi Bollineni Bion",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Praveen",
      "paragraphs": [],
      "list": [],
      "images": [
-      "m045"
+      "m045",
+      "m007",
+      "m046",
+      "m047",
+      "m048",
+      "m049",
+      "m028",
+      "m050",
+      "m051",
+      "m006",
+      "m052",
+      "m053",
+      "m054"
+     ]
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "projects-praveen",
+   "title": "Praveen",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Dharmateja",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m008",
+      "m009",
+      "m055",
+      "m056",
+      "m057",
+      "m058",
+      "m059",
+      "m003",
+      "m060",
+      "m061",
+      "m062",
+      "m063",
+      "m064"
+     ]
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "projects-dharmateja",
+   "title": "Dharmateja",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Bharani",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m010",
+      "m065",
+      "m011",
+      "m066",
+      "m067",
+      "m068",
+      "m069"
+     ]
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "projects-bharani",
+   "title": "Bharani",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Ramakrishna",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m012",
+      "m013",
+      "m070",
+      "m071",
+      "m072",
+      "m073",
+      "m074",
+      "m075",
+      "m076"
+     ]
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "projects-ramakrishna",
+   "title": "Ramakrishna",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Sumith",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m014",
+      "m015",
+      "m077",
+      "m078",
+      "m079",
+      "m080",
+      "m081",
+      "m082",
+      "m083",
+      "m084",
+      "m085"
      ]
     }
    ],
@@ -997,6 +1079,7 @@
    "id": "services-more",
    "title": "Services",
    "intro": [
+    "From the initial architectural sketches to the final placement of curated art, our services are designed to offer a seamless, turnkey transformation of your environment.",
     "SPACE PLANNING CUSTOM MILLWORK MATERIAL SELECTION TURNKEY INSTALLATION",
     "BRAND TRANSLATION FLOW OPTIMIZATION ACOUSTIC DESIGN COMMERCIAL LIGHTING",
     "STRUCTURAL DRAFTING PERMIT MANAGEMENT CONTRACTOR OVERSIGHT 3D VISUALIZATION",

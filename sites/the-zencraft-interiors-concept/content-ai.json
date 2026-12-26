@@ -1,35 +1,48 @@
 {
  "photos": {
-  "source": "size rules (no vision model)",
-  "hero": "m003",
-  "intro": "m062",
+  "source": "gemini-3.7-flash",
+  "hero": "m069",
+  "intro": "m078",
   "featured": [
-   "m075",
-   "m076",
-   "m077",
-   "m003",
-   "m005",
-   "m006",
-   "m007",
-   "m008"
+   "m063",
+   "m057",
+   "m081",
+   "m064",
+   "m062",
+   "m036",
+   "m018",
+   "m075"
   ],
   "logos": [],
-  "people": [],
-  "decorative": []
+  "people": [
+   "m029"
+  ],
+  "decorative": [
+   "m001",
+   "m016",
+   "m017",
+   "m021",
+   "m022",
+   "m023",
+   "m024",
+   "m025",
+   "m032"
+  ],
+  "notes": "Crisp, high-definition 3D visualization renders displaying clean residential spaces across multiple room types."
  },
  "rounds": [
   {
    "round": 1,
-   "model": "gemini-3.8-flash",
+   "model": "gemini-3.7-flash",
    "problems": [],
-   "unused": 16,
+   "unused": 19,
    "bigUnused": 0,
    "dropped": []
   }
  ],
  "result": {
   "dropped": [],
-  "photos": "78/85",
+  "photos": "73/85",
   "sections": [
    "hero",
    "intro",
@@ -43,17 +56,17 @@
    "gallery",
    "contact"
   ],
-  "unused": 16,
+  "unused": 19,
   "pages": [
    "/ (home)",
    "/projects (gallery + more)",
    "/about (about + more)",
-   "/projects/sumith (gallery)",
-   "/projects/prudhvi-bollineni-bion (gallery + more)",
-   "/projects/praveen (gallery)",
-   "/projects/dharmateja (gallery)",
-   "/projects/bharani (gallery)",
-   "/projects/ramakrishna (gallery)",
+   "/projects/sumith (page)",
+   "/projects/prudhvi-bollineni-bion (page)",
+   "/projects/praveen (page)",
+   "/projects/dharmateja (page)",
+   "/projects/bharani (page)",
+   "/projects/ramakrishna (page)",
    "/services (services + more)",
    "/contact (contact)"
   ],

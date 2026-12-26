@@ -1,18 +1,18 @@
 {
  "passed": false,
- "at": "2026-12-14T04:38:14.319Z",
+ "at": "2026-12-26T02:50:11.974Z",
  "lighthouse": {
-  "perf": 95,
+  "perf": 94,
   "a11y": 100,
   "bp": 100,
   "lcp_s": 2.8,
   "cls": 0,
-  "tbt_ms": 13,
-  "weight_kb": 1010,
+  "tbt_ms": 0,
+  "weight_kb": 458,
   "runs": [
-   95,
-   95,
-   96
+   94,
+   94,
+   94
   ]
  },
  "results": [
@@ -27,12 +27,12 @@
    "details": ""
   },
   {
-   "check": "all 78 photos appear and load",
+   "check": "all 73 photos appear and load",
    "pass": true,
    "details": "missing 0 ; broken 0 "
   },
   {
-   "check": "all 83 text blocks and contact facts present",
+   "check": "all 91 text blocks and contact facts present",
    "pass": true,
    "details": ""
   },
@@ -78,18 +78,18 @@
   },
   {
    "check": "navigation reads well (one row, no overlaps, no repeats, real labels)",
-   "pass": true,
-   "details": ""
+   "pass": false,
+   "details": "11 top-level menu entries (at most 8)"
   },
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 0.99 s, 951 KB loaded before scrolling (65 KB JS)"
+   "details": "LCP 0.55 s, 387 KB loaded before scrolling (159 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
    "pass": true,
-   "details": "1471 chars"
+   "details": "1651 chars"
   },
   {
    "check": "every photo, frame and section has its content (phone and desktop, every page)",
@@ -112,7 +112,7 @@
    "details": ""
   },
   {
-   "check": "components work (dropdowns, rails, filters, lightbox, cards and links, forms)",
+   "check": "components work (lightbox, filters, cards and links, forms)",
    "pass": true,
    "details": ""
   },
@@ -128,8 +128,8 @@
   },
   {
    "check": "every page on a phone: no layout shift, right-sized photos, light first load",
-   "pass": false,
-   "details": "/projects: 4.9 MB before scrolling"
+   "pass": true,
+   "details": "heaviest: /contact 833 KB"
   },
   {
    "check": "no console or network errors",
@@ -139,12 +139,12 @@
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "388 frames, 95th percentile 16.8 ms, 0 over 50 ms"
+   "details": "338 frames, 95th percentile 16.8 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":95,\"a11y\":100,\"bp\":100,\"lcp_s\":2.8,\"cls\":0,\"tbt_ms\":13,\"weight_kb\":1010,\"runs\":[95,95,96]}"
+   "details": "{\"perf\":94,\"a11y\":100,\"bp\":100,\"lcp_s\":2.8,\"cls\":0,\"tbt_ms\":0,\"weight_kb\":458,\"runs\":[94,94,94]}"
   }
  ]
 }

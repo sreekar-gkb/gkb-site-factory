@@ -19,84 +19,84 @@
   "css": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&display=swap",
   "weight": 600
  },
- "motion": "drift",
+ "motion": "editorial",
  "radius": "sharp",
  "home": "practice",
  "pageImages": {
-  "about": "m075",
-  "products": "m076",
-  "services": "m077",
-  "process": "m003",
-  "careers": "m005",
-  "gallery": "m006",
-  "clients": "m007",
-  "team": "m008",
-  "news": "m009",
-  "blog": "m012",
-  "contact": "m013"
+  "about": "m063",
+  "products": "m057",
+  "services": "m081",
+  "process": "m064",
+  "careers": "m062",
+  "gallery": "m036",
+  "clients": "m018",
+  "team": "m075",
+  "news": "m003",
+  "blog": "m005",
+  "contact": "m006"
  },
  "fontPair": "own-dm-sans",
  "ground": "espresso",
  "brandAccent": "#b58a3a",
  "mode": "light",
  "rhythm": "ground-first",
- "shape": "angled",
- "cards": "glass",
- "buttons": "pill",
- "heads": "italic",
- "eyebrow": "dot",
- "texture": "none",
+ "shape": "rect",
+ "cards": "outline",
+ "buttons": "square",
+ "heads": "caps",
+ "eyebrow": "index",
+ "texture": "grain",
  "recipe": {
-  "hero": "frame",
-  "about": "layers",
-  "services": "stack",
-  "highlights": "photo",
-  "projects": "rail",
-  "stats": "ticker",
-  "process": "cards",
+  "hero": "panorama",
+  "about": "statement",
+  "services": "index",
+  "highlights": "ribbon",
+  "projects": "wall",
+  "stats": "split",
+  "process": "ladder",
   "reviews": "spotlight",
-  "logos": "cards",
+  "logos": "band",
   "cta": "minimal",
-  "pageHero": "framed",
-  "footer": "panel"
+  "pageHero": "type",
+  "footer": "columns"
  },
  "params": {
   "hero": {
    "flip": "no",
+   "ratio": "auto",
+   "orn": "line",
+   "align": "start"
+  },
+  "about": {
+   "orn": "ring",
+   "plane": "flat"
+  },
+  "services": {
+   "ratio": "square",
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "highlights": {
    "orn": "line",
    "align": "start",
    "plane": "layered"
   },
-  "about": {
-   "flip": "no",
-   "ratio": "auto",
-   "orn": "none",
-   "plane": "layered"
-  },
-  "services": {
-   "flip": "no",
-   "ratio": "auto",
-   "orn": "none",
-   "plane": "layered"
-  },
-  "highlights": {
-   "flip": "no",
-   "ratio": "auto",
-   "orn": "none",
-   "plane": "layered"
-  },
   "projects": {
    "ratio": "auto",
-   "orn": "none",
-   "plane": "layered"
+   "orn": "line",
+   "align": "start",
+   "plane": "flat"
   },
   "stats": {
    "flip": "no",
-   "orn": "none"
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "flat"
   },
   "process": {
-   "orn": "none",
-   "align": "start",
+   "flip": "no",
+   "orn": "line",
    "plane": "layered"
   },
   "reviews": {
@@ -104,86 +104,84 @@
    "align": "start"
   },
   "logos": {
-   "orn": "none",
-   "align": "start",
-   "plane": "layered"
+   "flip": "no",
+   "orn": "line",
+   "align": "start"
   },
   "cta": {
-   "orn": "line",
-   "align": "center"
+   "orn": "ring",
+   "align": "start"
   },
   "pageHero": {
-   "flip": "no",
    "orn": "none",
-   "plane": "layered"
+   "align": "start"
   },
   "footer": {
-   "orn": "none",
-   "align": "start",
-   "plane": "layered"
+   "orn": "line",
+   "align": "start"
   },
   "motion": {
-   "reveal": "rise",
-   "pace": "even"
+   "reveal": "scale",
+   "pace": "brisk"
   }
  },
  "layout": {
   "hero": {
-   "variant": "frame",
+   "variant": "panorama",
    "params": {
     "flip": "no",
+    "ratio": "auto",
+    "orn": "line",
+    "align": "start"
+   }
+  },
+  "about": {
+   "variant": "statement",
+   "params": {
+    "orn": "ring",
+    "plane": "flat"
+   }
+  },
+  "services": {
+   "variant": "index",
+   "params": {
+    "ratio": "square",
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "highlights": {
+   "variant": "ribbon",
+   "params": {
     "orn": "line",
     "align": "start",
     "plane": "layered"
    }
   },
-  "about": {
-   "variant": "layers",
-   "params": {
-    "flip": "no",
-    "ratio": "auto",
-    "orn": "none",
-    "plane": "layered"
-   }
-  },
-  "services": {
-   "variant": "stack",
-   "params": {
-    "flip": "no",
-    "ratio": "auto",
-    "orn": "none",
-    "plane": "layered"
-   }
-  },
-  "highlights": {
-   "variant": "photo",
-   "params": {
-    "flip": "no",
-    "ratio": "auto",
-    "orn": "none",
-    "plane": "layered"
-   }
-  },
   "projects": {
-   "variant": "rail",
+   "variant": "wall",
    "params": {
     "ratio": "auto",
-    "orn": "none",
-    "plane": "layered"
+    "orn": "line",
+    "align": "start",
+    "plane": "flat"
    }
   },
   "stats": {
-   "variant": "ticker",
+   "variant": "split",
    "params": {
     "flip": "no",
-    "orn": "none"
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
    }
   },
   "process": {
-   "variant": "cards",
+   "variant": "ladder",
    "params": {
-    "orn": "none",
-    "align": "start",
+    "flip": "no",
+    "orn": "line",
     "plane": "layered"
    }
   },
@@ -192,33 +190,31 @@
   "cta": {
    "variant": "minimal",
    "params": {
-    "orn": "line",
-    "align": "center"
+    "orn": "ring",
+    "align": "start"
    }
   },
   "pageHero": {
-   "variant": "framed",
+   "variant": "type",
    "params": {
-    "flip": "no",
     "orn": "none",
-    "plane": "layered"
+    "align": "start"
    }
   },
   "footer": {
-   "variant": "panel",
+   "variant": "columns",
    "params": {
-    "orn": "none",
-    "align": "start",
-    "plane": "layered"
+    "orn": "line",
+    "align": "start"
    }
   },
   "motion": {
-   "variant": "drift",
+   "variant": "editorial",
    "params": {
-    "reveal": "rise",
-    "pace": "even"
+    "reveal": "scale",
+    "pace": "brisk"
    }
   }
  },
- "note": "The design blends raw textures with refined elegance through angled geometry, glassy panels and subtle motion, echoing Zencraft’s premium, artisanal ethos. (chosen by openai/gpt-oss-120b; brand colours #c09078, #f0d8c0, #f0c090, #b58a3a)"
+ "note": "The architectural rect shapes, grain texture, and editorial pacing reflect the brand's dedication to balancing raw textures with refined elegance. (chosen by qwen/qwen3.8-27b; brand colours #c09078, #f0d8c0, #f0c090, #b58a3a)"
 }

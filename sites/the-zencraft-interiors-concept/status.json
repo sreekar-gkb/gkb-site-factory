@@ -1,46 +1,46 @@
 {
- "started": "2026-12-14T04:31:11.212Z",
+ "started": "2026-12-26T02:30:56.900Z",
  "steps": [
   {
    "name": "Pick the next business",
    "ok": true,
    "seconds": 0,
-   "reused": true
+   "exit": 0
   },
   {
    "name": "Harvest their website (slow, polite)",
    "ok": true,
-   "seconds": 0,
-   "reused": true
+   "seconds": 126,
+   "exit": 0
   },
   {
    "name": "Screenshot their current site",
    "ok": true,
-   "seconds": 0,
-   "reused": true
+   "seconds": 201,
+   "exit": 0
   },
   {
-   "name": "Content from the earlier map",
+   "name": "AI content map",
    "ok": true,
-   "seconds": 0,
+   "seconds": 430,
    "exit": 0
   },
   {
    "name": "AI design spec",
    "ok": true,
-   "seconds": 0,
-   "reused": true
+   "seconds": 8,
+   "exit": 0
   },
   {
    "name": "Build the site",
    "ok": true,
-   "seconds": 26,
+   "seconds": 19,
    "exit": 0
   },
   {
    "name": "Verify (16 checks)",
    "ok": false,
-   "seconds": 397,
+   "seconds": 371,
    "exit": 1
   },
   {
@@ -52,18 +52,20 @@
   {
    "name": "Side-by-side comparison",
    "ok": true,
-   "seconds": 47,
+   "seconds": 44,
    "exit": 0
   }
  ],
- "resumedFrom": "build",
  "attempts": [
   {
    "name": "The Zencraft Interiors",
    "website": "https://www.thezencraftinteriors.com/",
    "outcome": "failed",
    "why": "verification failed",
-   "minutes": 8
+   "failedChecks": [
+    "navigation reads well (one row, no overlaps, no repeats, real labels)"
+   ],
+   "minutes": 20
   }
  ],
  "target": {
@@ -80,7 +82,17 @@
    "photos": 70
   }
  },
+ "degraded": [
+  {
+   "name": "Verify (16 checks)",
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 1 (16 checks)",
+   "exit": 3
+  }
+ ],
  "outcome": "failed",
  "why": "verification failed",
- "finished": "2026-12-14T04:39:01.403Z"
+ "finished": "2026-12-26T02:50:56.489Z"
 }

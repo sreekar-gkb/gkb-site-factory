@@ -2,12 +2,12 @@
  "brandTheme": {
   "fonts": "Montserrat (theirs: {\"heading\":\"Montserrat, sans-serif\",\"body\":\"Montserrat, sans-serif\"})",
   "mode": "light",
-  "ground": "neutral",
+  "ground": "(model)",
   "measured": {
    "mode": "light",
-   "light": 0.96,
+   "light": 1,
    "main": "#ffffff",
-   "dark": "#181818"
+   "dark": ""
   }
  },
  "brandColours": [
@@ -16,116 +16,126 @@
   "#a8d848",
   "#9ecc47"
  ],
- "round1": {
-  "choice": {
-   "accent": "#6b9c30",
-   "ground": "neutral",
-   "fontPair": "own-montserrat",
-   "motion": "lively",
-   "radius": "soft",
-   "mode": "light",
-   "rhythm": "ground-first",
-   "shape": "arch",
-   "cards": "glass",
-   "buttons": "pill",
-   "heads": "italic",
-   "eyebrow": "none",
-   "texture": "none",
-   "recipe": {
-    "hero": "fullbleed",
-    "about": "statement",
-    "services": "stack",
-    "highlights": "cards",
-    "projects": "mosaic",
-    "stats": "band",
-    "process": "cards",
-    "reviews": "spotlight",
-    "logos": "cards",
-    "cta": "minimal",
-    "pageHero": "centered",
-    "footer": "panel"
-   },
-   "params": {
-    "hero": {
-     "align": "center"
-    },
-    "services": {
-     "flip": "no",
-     "ratio": "auto",
-     "orn": "none",
-     "plane": "layered"
-    },
-    "highlights": {
-     "orn": "none",
-     "align": "center",
-     "plane": "layered"
-    },
-    "projects": {
-     "orn": "none",
-     "align": "center",
-     "plane": "layered"
-    },
-    "stats": {
-     "align": "center"
-    },
-    "process": {
-     "orn": "none",
-     "align": "start",
-     "plane": "flat"
-    },
-    "reviews": {
-     "orn": "none",
-     "align": "center",
-     "plane": "flat"
-    },
-    "logos": {
-     "orn": "none",
-     "align": "center",
-     "plane": "flat"
-    },
-    "cta": {
-     "orn": "line",
-     "align": "center"
-    },
-    "pageHero": {
-     "ratio": "auto",
-     "orn": "none",
-     "plane": "layered"
-    },
-    "footer": {
-     "orn": "none",
-     "align": "center",
-     "plane": "layered"
-    },
-    "about": {
-     "orn": "none",
-     "plane": "flat"
-    },
-    "motion": {
-     "reveal": "rise",
-     "pace": "brisk"
-    }
-   },
-   "why": "A light, airy layout with premium glass cards, soft corners and italic headings lets Perfect Spaces showcase its green brand and upscale interior expertise while staying distinct from competitor designs.",
-   "model": "openai/gpt-oss-120b"
-  },
+ "reusedChoice": {
+  "from": "spec-ai.json",
   "problems": []
  },
- "layouts": {
-  "hero": {
-   "variant": "fullbleed",
-   "params": {
+ "choice": {
+  "accent": "#6b9435",
+  "ground": "olive",
+  "fontPair": "own-montserrat",
+  "motion": "editorial",
+  "radius": "sharp",
+  "mode": "light",
+  "rhythm": "ground-first",
+  "shape": "rect",
+  "cards": "outline",
+  "buttons": "square",
+  "heads": "caps",
+  "eyebrow": "index",
+  "texture": "grain",
+  "recipe": {
+   "hero": "split",
+   "about": "columns",
+   "services": "bento",
+   "highlights": "statement",
+   "projects": "wall",
+   "stats": "rings",
+   "process": "ladder",
+   "reviews": "spotlight",
+   "logos": "wall",
+   "cta": "minimal",
+   "pageHero": "minimal",
+   "footer": "stacked"
+  },
+  "params": {
+   "hero": {
+    "flip": "no",
+    "ratio": "tall",
+    "orn": "grid",
+    "plane": "layered"
+   },
+   "about": {
+    "ratio": "auto",
+    "orn": "line",
+    "align": "start",
+    "plane": "flat"
+   },
+   "services": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "highlights": {
+    "orn": "line",
+    "align": "start"
+   },
+   "projects": {
+    "ratio": "auto",
+    "orn": "line",
+    "align": "start",
+    "plane": "flat"
+   },
+   "stats": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "process": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "layered"
+   },
+   "reviews": {
+    "orn": "none",
+    "align": "start"
+   },
+   "logos": {
+    "orn": "none"
+   },
+   "cta": {
+    "orn": "ring",
+    "align": "start"
+   },
+   "pageHero": {
+    "flip": "no",
+    "orn": "none",
     "align": "center"
    },
-   "why": "model"
+   "footer": {
+    "orn": "ring",
+    "align": "start"
+   },
+   "motion": {
+    "reveal": "scale",
+    "pace": "brisk"
+   }
+  },
+  "why": "A dark, architectural aesthetic with sharp edges and a deepened olive accent elevates Perfect Spaces' green identity into a premium, confident brand suitable for a national interior design leader.",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "uniqueness": [
+  "looked too much like SRI AARADHYA INTERIORS: now light mode, olive ground, mosaic hero, 17 of 23 choices differ",
+  "1 design(s) of theirs looked alike: now hero mosaic, rhythm band-first; heroes tried split"
+ ],
+ "layouts": {
+  "hero": {
+   "variant": "mosaic",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "layered"
+   },
+   "why": "model variant, parameters changed"
   },
   "about": {
-   "variant": "statement",
+   "variant": "stack",
    "params": {
+    "flip": "no",
     "orn": "none",
     "plane": "flat"
    },
-   "why": "model"
+   "why": "model variant, parameters changed"
   },
   "services": {
    "variant": "stack",
@@ -135,39 +145,37 @@
     "orn": "none",
     "plane": "layered"
    },
-   "why": "model"
-  },
-  "highlights": {
-   "variant": "cards",
-   "params": {
-    "orn": "none",
-    "align": "center",
-    "plane": "layered"
-   },
    "why": "model variant, parameters changed"
   },
+  "highlights": {
+   "variant": "statement",
+   "shown": false
+  },
   "projects": {
-   "variant": "mosaic",
+   "variant": "wall",
    "params": {
-    "orn": "none",
-    "align": "center",
-    "plane": "layered"
+    "ratio": "auto",
+    "orn": "line",
+    "align": "start",
+    "plane": "flat"
    },
    "why": "model"
   },
   "stats": {
-   "variant": "band",
-   "params": {
-    "align": "center"
-   },
-   "why": "model"
-  },
-  "process": {
-   "variant": "cards",
+   "variant": "rings",
    "params": {
     "orn": "none",
     "align": "start",
     "plane": "flat"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "process": {
+   "variant": "ladder",
+   "params": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "layered"
    },
    "why": "model"
   },
@@ -176,42 +184,41 @@
    "shown": false
   },
   "logos": {
-   "variant": "cards",
+   "variant": "wall",
    "shown": false
   },
   "cta": {
    "variant": "minimal",
    "params": {
-    "orn": "line",
-    "align": "center"
+    "orn": "ring",
+    "align": "start"
    },
-   "why": "model variant, parameters changed"
+   "why": "model"
   },
   "pageHero": {
-   "variant": "centered",
+   "variant": "minimal",
    "params": {
-    "ratio": "auto",
+    "flip": "no",
     "orn": "none",
-    "plane": "layered"
+    "align": "center"
    },
-   "why": "model variant, parameters changed"
+   "why": "model"
   },
   "footer": {
-   "variant": "panel",
+   "variant": "stacked",
    "params": {
-    "orn": "none",
-    "align": "center",
-    "plane": "layered"
+    "orn": "ring",
+    "align": "start"
    },
    "why": "model"
   },
   "motion": {
-   "variant": "lively",
+   "variant": "editorial",
    "params": {
-    "reveal": "rise",
+    "reveal": "scale",
     "pace": "brisk"
    },
-   "why": "model variant, parameters changed"
+   "why": "model"
   }
  },
  "capacity": {
@@ -219,108 +226,108 @@
    "variants": 9,
    "unusedVariants": 0,
    "layouts": 324,
-   "usedLayouts": 13,
-   "unusedLayouts": 311
+   "usedLayouts": 23,
+   "unusedLayouts": 301
   },
   "about": {
    "variants": 7,
    "unusedVariants": 0,
    "layouts": 312,
-   "usedLayouts": 11,
-   "unusedLayouts": 301
+   "usedLayouts": 21,
+   "unusedLayouts": 291
   },
   "services": {
    "variants": 8,
    "unusedVariants": 0,
    "layouts": 352,
-   "usedLayouts": 13,
-   "unusedLayouts": 339
+   "usedLayouts": 23,
+   "unusedLayouts": 329
   },
   "highlights": {
    "variants": 7,
-   "unusedVariants": 2,
+   "unusedVariants": 0,
    "layouts": 156,
-   "usedLayouts": 7,
-   "unusedLayouts": 149
+   "usedLayouts": 13,
+   "unusedLayouts": 143
   },
   "projects": {
    "variants": 8,
-   "unusedVariants": 2,
+   "unusedVariants": 0,
    "layouts": 352,
-   "usedLayouts": 7,
-   "unusedLayouts": 345
+   "usedLayouts": 16,
+   "unusedLayouts": 336
   },
   "stats": {
    "variants": 6,
-   "unusedVariants": 1,
+   "unusedVariants": 0,
    "layouts": 114,
-   "usedLayouts": 9,
-   "unusedLayouts": 105
+   "usedLayouts": 17,
+   "unusedLayouts": 97
   },
   "process": {
    "variants": 6,
-   "unusedVariants": 2,
+   "unusedVariants": 0,
    "layouts": 88,
-   "usedLayouts": 4,
-   "unusedLayouts": 84
+   "usedLayouts": 10,
+   "unusedLayouts": 78
   },
   "reviews": {
    "variants": 6,
-   "unusedVariants": 2,
+   "unusedVariants": 0,
    "layouts": 128,
-   "usedLayouts": 4,
-   "unusedLayouts": 124
+   "usedLayouts": 10,
+   "unusedLayouts": 118
   },
   "logos": {
    "variants": 6,
-   "unusedVariants": 4,
+   "unusedVariants": 0,
    "layouts": 64,
-   "usedLayouts": 2,
-   "unusedLayouts": 62
+   "usedLayouts": 6,
+   "unusedLayouts": 58
   },
   "cta": {
    "variants": 7,
    "unusedVariants": 0,
    "layouts": 88,
-   "usedLayouts": 13,
-   "unusedLayouts": 75
+   "usedLayouts": 23,
+   "unusedLayouts": 65
   },
   "pageHero": {
    "variants": 7,
    "unusedVariants": 0,
    "layouts": 154,
-   "usedLayouts": 12,
-   "unusedLayouts": 142
+   "usedLayouts": 22,
+   "unusedLayouts": 132
   },
   "footer": {
    "variants": 6,
    "unusedVariants": 0,
    "layouts": 56,
-   "usedLayouts": 12,
-   "unusedLayouts": 44
+   "usedLayouts": 22,
+   "unusedLayouts": 34
   },
   "motion": {
    "variants": 6,
    "unusedVariants": 0,
    "layouts": 48,
-   "usedLayouts": 13,
-   "unusedLayouts": 35
+   "usedLayouts": 23,
+   "unusedLayouts": 25
   }
  },
  "spec": {
   "palette": {
-   "bg": "#141312",
-   "surface": "#1e1c1a",
-   "raised": "#292624",
-   "ink": "#f2ede9",
-   "muted": "#afa8a1",
-   "accent": "#6b9c30",
-   "accentInk": "#141312",
-   "accentText": "#6ea031",
+   "bg": "#151710",
+   "surface": "#1f2117",
+   "raised": "#2a2d1f",
+   "ink": "#eff2e9",
+   "muted": "#acafa1",
+   "accent": "#6b9435",
+   "accentInk": "#151710",
+   "accentText": "#76a33a",
    "paper": "#f4f8f0",
-   "paperInk": "#1c1917",
-   "paperMuted": "#6a635e",
-   "paperAccent": "#4b6d21"
+   "paperInk": "#1c1e15",
+   "paperMuted": "#64685b",
+   "paperAccent": "#506f28"
   },
   "fonts": {
    "display": "Montserrat",
@@ -328,52 +335,55 @@
    "css": "https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap",
    "weight": 600
   },
-  "motion": "lively",
-  "radius": "soft",
+  "motion": "editorial",
+  "radius": "sharp",
   "home": "practice",
   "pageImages": {
-   "about": "m079",
-   "products": "m089",
-   "services": "m171",
-   "process": "m177",
-   "careers": "m183",
-   "gallery": "m187",
-   "clients": "m200",
-   "team": "m203",
+   "about": "m012",
+   "products": "m014",
+   "services": "m016",
+   "process": "m021",
+   "careers": "m027",
+   "gallery": "m030",
+   "clients": "m048",
+   "team": "m060",
    "news": "m003",
-   "blog": "m035",
-   "contact": "m036"
+   "blog": "m005",
+   "contact": "m035"
   },
   "fontPair": "own-montserrat",
-  "ground": "neutral",
-  "brandAccent": "#6b9c30",
+  "ground": "olive",
+  "brandAccent": "#6b9435",
   "mode": "light",
-  "rhythm": "ground-first",
-  "shape": "arch",
-  "cards": "glass",
-  "buttons": "pill",
-  "heads": "italic",
-  "eyebrow": "none",
-  "texture": "none",
+  "rhythm": "band-first",
+  "shape": "rect",
+  "cards": "outline",
+  "buttons": "square",
+  "heads": "caps",
+  "eyebrow": "index",
+  "texture": "grain",
   "recipe": {
-   "hero": "fullbleed",
-   "about": "statement",
+   "hero": "mosaic",
+   "about": "stack",
    "services": "stack",
-   "highlights": "cards",
-   "projects": "mosaic",
-   "stats": "band",
-   "process": "cards",
+   "highlights": "statement",
+   "projects": "wall",
+   "stats": "rings",
+   "process": "ladder",
    "reviews": "spotlight",
-   "logos": "cards",
+   "logos": "wall",
    "cta": "minimal",
-   "pageHero": "centered",
-   "footer": "panel"
+   "pageHero": "minimal",
+   "footer": "stacked"
   },
   "params": {
    "hero": {
-    "align": "center"
+    "flip": "no",
+    "orn": "none",
+    "plane": "layered"
    },
    "about": {
+    "flip": "no",
     "orn": "none",
     "plane": "flat"
    },
@@ -384,61 +394,63 @@
     "plane": "layered"
    },
    "highlights": {
-    "orn": "none",
-    "align": "center",
-    "plane": "layered"
+    "orn": "line",
+    "align": "start"
    },
    "projects": {
-    "orn": "none",
-    "align": "center",
-    "plane": "layered"
+    "ratio": "auto",
+    "orn": "line",
+    "align": "start",
+    "plane": "flat"
    },
    "stats": {
-    "align": "center"
-   },
-   "process": {
     "orn": "none",
     "align": "start",
     "plane": "flat"
    },
+   "process": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "layered"
+   },
    "reviews": {
     "orn": "none",
-    "align": "center"
+    "align": "start"
    },
    "logos": {
-    "orn": "none",
-    "align": "center",
-    "plane": "flat"
+    "orn": "none"
    },
    "cta": {
-    "orn": "line",
-    "align": "center"
+    "orn": "ring",
+    "align": "start"
    },
    "pageHero": {
-    "ratio": "auto",
+    "flip": "no",
     "orn": "none",
-    "plane": "layered"
+    "align": "center"
    },
    "footer": {
-    "orn": "none",
-    "align": "center",
-    "plane": "layered"
+    "orn": "ring",
+    "align": "start"
    },
    "motion": {
-    "reveal": "rise",
+    "reveal": "scale",
     "pace": "brisk"
    }
   },
   "layout": {
    "hero": {
-    "variant": "fullbleed",
+    "variant": "mosaic",
     "params": {
-     "align": "center"
+     "flip": "no",
+     "orn": "none",
+     "plane": "layered"
     }
    },
    "about": {
-    "variant": "statement",
+    "variant": "stack",
     "params": {
+     "flip": "no",
      "orn": "none",
      "plane": "flat"
     }
@@ -452,34 +464,30 @@
      "plane": "layered"
     }
    },
-   "highlights": {
-    "variant": "cards",
-    "params": {
-     "orn": "none",
-     "align": "center",
-     "plane": "layered"
-    }
-   },
+   "highlights": null,
    "projects": {
-    "variant": "mosaic",
+    "variant": "wall",
     "params": {
-     "orn": "none",
-     "align": "center",
-     "plane": "layered"
+     "ratio": "auto",
+     "orn": "line",
+     "align": "start",
+     "plane": "flat"
     }
    },
    "stats": {
-    "variant": "band",
-    "params": {
-     "align": "center"
-    }
-   },
-   "process": {
-    "variant": "cards",
+    "variant": "rings",
     "params": {
      "orn": "none",
      "align": "start",
      "plane": "flat"
+    }
+   },
+   "process": {
+    "variant": "ladder",
+    "params": {
+     "flip": "no",
+     "orn": "line",
+     "plane": "layered"
     }
    },
    "reviews": null,
@@ -487,35 +495,34 @@
    "cta": {
     "variant": "minimal",
     "params": {
-     "orn": "line",
-     "align": "center"
+     "orn": "ring",
+     "align": "start"
     }
    },
    "pageHero": {
-    "variant": "centered",
+    "variant": "minimal",
     "params": {
-     "ratio": "auto",
+     "flip": "no",
      "orn": "none",
-     "plane": "layered"
+     "align": "center"
     }
    },
    "footer": {
-    "variant": "panel",
+    "variant": "stacked",
     "params": {
-     "orn": "none",
-     "align": "center",
-     "plane": "layered"
+     "orn": "ring",
+     "align": "start"
     }
    },
    "motion": {
-    "variant": "lively",
+    "variant": "editorial",
     "params": {
-     "reveal": "rise",
+     "reveal": "scale",
      "pace": "brisk"
     }
    }
   },
-  "note": "A light, airy layout with premium glass cards, soft corners and italic headings lets Perfect Spaces showcase its green brand and upscale interior expertise while staying distinct from competitor designs. (chosen by openai/gpt-oss-120b; brand colours #90c048, #a8c048, #a8d848, #9ecc47)"
+  "note": "A dark, architectural aesthetic with sharp edges and a deepened olive accent elevates Perfect Spaces' green identity into a premium, confident brand suitable for a national interior design leader. (chosen by qwen/qwen3.8-27b; brand colours #90c048, #a8c048, #a8d848, #9ecc47)"
  },
  "contrast": [
   {
@@ -524,43 +531,43 @@
   },
   {
    "pair": "muted on bg",
-   "ratio": 7.9
+   "ratio": 8.09
   },
   {
    "pair": "muted on surface",
-   "ratio": 7.23
+   "ratio": 7.3
   },
   {
    "pair": "accentText on bg",
-   "ratio": 5.95
+   "ratio": 6.08
   },
   {
    "pair": "accentText on surface",
-   "ratio": 5.45
-  },
-  {
-   "pair": "accentInk on accent",
-   "ratio": 5.68
-  },
-  {
-   "pair": "paperInk on paper",
-   "ratio": 16.27
-  },
-  {
-   "pair": "paperMuted on paper",
    "ratio": 5.49
   },
   {
+   "pair": "accentInk on accent",
+   "ratio": 5.09
+  },
+  {
+   "pair": "paperInk on paper",
+   "ratio": 15.68
+  },
+  {
+   "pair": "paperMuted on paper",
+   "ratio": 5.32
+  },
+  {
    "pair": "paperAccent on paper",
-   "ratio": 5.57
+   "ratio": 5.36
   },
   {
    "pair": "paperMuted on paperSurface",
-   "ratio": 4.77
+   "ratio": 4.65
   },
   {
    "pair": "paperAccent on paperSurface",
-   "ratio": 4.83
+   "ratio": 4.68
   }
  ]
 }

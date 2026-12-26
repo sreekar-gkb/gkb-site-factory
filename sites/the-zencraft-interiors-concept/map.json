@@ -1,10 +1,19 @@
 {
+ "decorative": [
+  "m001",
+  "m016",
+  "m017",
+  "m021",
+  "m022",
+  "m023",
+  "m024",
+  "m025",
+  "m032"
+ ],
  "business": {
   "phones": [
    "+919109627282",
-   "+919063192671",
-   "+919573287143",
-   "+91910627282"
+   "+919063192671"
   ],
   "emails": [
    "enquiry@thezencraftinteriors.com"
@@ -24,10 +33,10 @@
    1
   ],
   "sub": [
-   "/services",
-   2
+   "/about",
+   3
   ],
-  "image": "m003",
+  "image": "m069",
   "ctas": [
    "Call Now",
    "View Projects"
@@ -36,7 +45,7 @@
  "stats": {
   "items": [
    [
-    "1.8 M",
+    "1.8M",
     [
      "/",
      4
@@ -50,14 +59,14 @@
     ]
    ],
    [
-    "100 %",
+    "100%",
     [
      "/",
      8
     ]
    ],
    [
-    "430 +",
+    "430+",
     [
      "/",
      17
@@ -81,13 +90,13 @@
     7
    ]
   ],
-  "image": "m062",
+  "image": "m078",
   "link": "Read more"
  },
  "services": {
   "heading": [
-   "/",
-   80
+   "/services",
+   1
   ],
   "items": [
    {
@@ -131,8 +140,7 @@
     "text": [
      "/services",
      17
-    ],
-    "image": "m021"
+    ]
    }
   ]
  },
@@ -180,14 +188,14 @@
    2
   ],
   "images": [
-   "m075",
-   "m076",
-   "m077",
-   "m003",
-   "m005",
-   "m006",
-   "m007",
-   "m008"
+   "m063",
+   "m057",
+   "m081",
+   "m064",
+   "m062",
+   "m036",
+   "m018",
+   "m075"
   ]
  },
  "process": {
@@ -238,39 +246,6 @@
    ]
   ]
  },
- "team": {
-  "heading": [
-   "/about",
-   21
-  ],
-  "members": [
-   {
-    "name": [
-     "/about",
-     22
-    ],
-    "role": [
-     "/about",
-     23
-    ],
-    "paragraphs": [
-     [
-      "/about",
-      24
-     ],
-     [
-      "/about",
-      25
-     ],
-     [
-      "/about",
-      26
-     ]
-    ],
-    "image": "m029"
-   }
-  ]
- },
  "aboutPage": {
   "heading": [
    "/about",
@@ -305,12 +280,45 @@
    "m006"
   ]
  },
+ "team": {
+  "heading": [
+   "/about",
+   21
+  ],
+  "members": [
+   {
+    "name": [
+     "/about",
+     22
+    ],
+    "role": [
+     "/about",
+     23
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      24
+     ],
+     [
+      "/about",
+      25
+     ],
+     [
+      "/about",
+      26
+     ]
+    ],
+    "image": "m029"
+   }
+  ]
+ },
  "gallery": {
   "groups": [
    {
     "title": [
-     "/projects/sumith",
-     1
+     "/projects",
+     6
     ],
     "images": [
      [
@@ -321,8 +329,8 @@
    },
    {
     "title": [
-     "/projects/prudhvi-bollineni-bion",
-     1
+     "/projects",
+     9
     ],
     "images": [
      [
@@ -333,8 +341,8 @@
    },
    {
     "title": [
-     "/projects/praveen",
-     1
+     "/projects",
+     11
     ],
     "images": [
      [
@@ -345,8 +353,8 @@
    },
    {
     "title": [
-     "/projects/dharmateja",
-     1
+     "/projects",
+     13
     ],
     "images": [
      [
@@ -357,8 +365,8 @@
    },
    {
     "title": [
-     "/projects/bharani",
-     1
+     "/projects",
+     15
     ],
     "images": [
      [
@@ -369,8 +377,8 @@
    },
    {
     "title": [
-     "/projects/ramakrishna",
-     1
+     "/projects",
+     17
     ],
     "images": [
      [
@@ -394,13 +402,8 @@
  "labels": {
   "about": "About",
   "services": "Services",
-  "process": "Methodology",
-  "gallery": "Portfolio",
-  "team": "Founder",
+  "gallery": "Projects",
   "contact": "Contact"
- },
- "pages": {
-  "/projects": "gallery"
  },
  "footer": {
   "about": [
@@ -425,6 +428,5 @@
     16
    ]
   ]
- },
- "decorative": []
+ }
 }

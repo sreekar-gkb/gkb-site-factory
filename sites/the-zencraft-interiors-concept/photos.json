@@ -1,18 +1,31 @@
 {
- "source": "size rules (no vision model)",
- "hero": "m003",
- "intro": "m062",
+ "source": "gemini-3.7-flash",
+ "hero": "m069",
+ "intro": "m078",
  "featured": [
-  "m075",
-  "m076",
-  "m077",
-  "m003",
-  "m005",
-  "m006",
-  "m007",
-  "m008"
+  "m063",
+  "m057",
+  "m081",
+  "m064",
+  "m062",
+  "m036",
+  "m018",
+  "m075"
  ],
  "logos": [],
- "people": [],
- "decorative": []
+ "people": [
+  "m029"
+ ],
+ "decorative": [
+  "m001",
+  "m016",
+  "m017",
+  "m021",
+  "m022",
+  "m023",
+  "m024",
+  "m025",
+  "m032"
+ ],
+ "notes": "Crisp, high-definition 3D visualization renders displaying clean residential spaces across multiple room types."
 }

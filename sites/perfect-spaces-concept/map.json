@@ -1,29 +1,43 @@
 {
- "decorative": [],
+ "decorative": [
+  "m072",
+  "m105",
+  "m111",
+  "m112",
+  "m113",
+  "m114",
+  "m115",
+  "m116",
+  "m117",
+  "m118",
+  "m119",
+  "m120"
+ ],
  "business": {
   "phones": [
-   "+91 96992 09999"
+   "9699209999"
   ],
   "emails": [
-   "info@perfectspaces.in"
+   "info@perfectspaces.in",
+   "anil@perfectspaces.in"
   ],
   "address": [
-   "/",
-   29
+   "/contact",
+   2
   ]
  },
  "description": [
   "/",
-  21
+  20
  ],
  "hero": {
   "heading": [
    "/",
-   8
+   7
   ],
   "sub": [
    "/",
-   21
+   8
   ],
   "image": "m001",
   "ctas": [
@@ -35,23 +49,26 @@
   "items": [
    [
     "11+",
-    "Years Experience"
+    [
+     "/",
+     17
+    ]
    ]
   ]
  },
  "intro": {
   "eyebrow": "About",
   "heading": [
-   "/",
-   20
+   "/about",
+   0
   ],
   "paragraphs": [
    [
-    "/",
-    21
+    "/about",
+    4
    ]
   ],
-  "image": "m003",
+  "image": "m031",
   "link": "Read more"
  },
  "services": {
@@ -60,6 +77,12 @@
    14
   ],
   "items": [
+   {
+    "title": [
+     "/",
+     21
+    ]
+   },
    {
     "title": [
      "/",
@@ -77,67 +100,43 @@
      "/",
      24
     ]
-   },
-   {
-    "title": [
-     "/",
-     25
-    ]
-   }
-  ]
- },
- "highlights": {
-  "heading": [
-   "/about",
-   11
-  ],
-  "items": [
-   {
-    "title": [
-     "/about",
-     12
-    ],
-    "text": [
-     "/about",
-     13
-    ]
    }
   ]
  },
  "process": {
   "heading": [
    "/about",
-   17
+   8
   ],
   "steps": [
    [
     [
      "/about",
-     18
+     9
     ],
     [
      "/about",
-     19
+     10
     ]
    ],
    [
     [
      "/about",
-     20
+     11
     ],
     [
      "/about",
-     21
+     12
     ]
    ],
    [
     [
      "/about",
-     22
+     13
     ],
     [
      "/about",
-     23
+     14
     ]
    ]
   ]
@@ -145,7 +144,7 @@
  "featured": {
   "heading": [
    "/",
-   26
+   25
   ],
   "images": [
    "m007",
@@ -153,59 +152,7 @@
    "m009",
    "m010",
    "m011",
-   "m012",
-   "m013",
-   "m014"
-  ]
- },
- "aboutPage": {
-  "heading": [
-   "/about",
-   0
-  ],
-  "intro": [
-   [
-    "/about",
-    6
-   ]
-  ],
-  "sections": [
-   {
-    "heading": [
-     "/about",
-     11
-    ],
-    "paragraphs": [
-     [
-      "/about",
-      13
-     ]
-    ]
-   },
-   {
-    "heading": [
-     "/about",
-     17
-    ],
-    "paragraphs": [
-     [
-      "/about",
-      19
-     ],
-     [
-      "/about",
-      21
-     ],
-     [
-      "/about",
-      23
-     ]
-    ]
-   }
-  ],
-  "images": [
-   "m031",
-   "m032"
+   "m012"
   ]
  },
  "gallery": {
@@ -221,7 +168,9 @@
      "m037",
      "m038",
      "m039",
-     "m040"
+     "m040",
+     "m041",
+     "m042"
     ]
    }
   ]
@@ -238,17 +187,21 @@
  },
  "labels": {
   "about": "About Us",
-  "services": "Services",
-  "process": "How We Work",
+  "services": "Our Services",
+  "process": "Our Process",
   "gallery": "Portfolio",
   "contact": "Contact Us"
  },
  "footer": {
   "about": [
    "/",
-   21
+   20
   ],
   "services": [
+   [
+    "/",
+    21
+   ],
    [
     "/",
     22
@@ -260,10 +213,6 @@
    [
     "/",
     24
-   ],
-   [
-    "/",
-    25
    ]
   ]
  }

@@ -1,0 +1,47 @@
+{
+ "passed": true,
+ "limit": {
+  "structure": 0.93,
+  "colour": 0.96
+ },
+ "compared": 22,
+ "closest": [
+  {
+   "site": "ishera-groups-concept",
+   "desktop": {
+    "structure": 0.946,
+    "colour": 0.939
+   },
+   "phone": {
+    "structure": 0.914,
+    "colour": 0.76
+   },
+   "tooAlike": false
+  },
+  {
+   "site": "nestova-interiors-concept",
+   "desktop": {
+    "structure": 0.942,
+    "colour": 0.899
+   },
+   "phone": {
+    "structure": 0.844,
+    "colour": 0.69
+   },
+   "tooAlike": false
+  },
+  {
+   "site": "hygge-interiors-concept",
+   "desktop": {
+    "structure": 0.918,
+    "colour": 0.902
+   },
+   "phone": {
+    "structure": 0.557,
+    "colour": 0.719
+   },
+   "tooAlike": false
+  }
+ ],
+ "alike": []
+}

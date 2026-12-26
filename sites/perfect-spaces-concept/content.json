@@ -8,10 +8,11 @@
    "+91 96992 09999"
   ],
   "emails": [
-   "info@perfectspaces.in"
+   "info@perfectspaces.in",
+   "anil@perfectspaces.in"
   ],
   "whatsapp": "+919699209999",
-  "address": "THE NEST apartment, AR infra & developers B2 Block , Flat no : 105 Survey no : 196/AA,195/E & 197/3 Sri Laxmi Nagar colony, Rajendra Nagar mandal , Manikonda, Near Manikonda marri chetu, R.R Dist - 500089 Hyderabad Telangana.",
+  "address": "Sri Laxmi Nagar colony, Rajendra Nagar mandal , Manikonda",
   "hours": "",
   "socials": {
    "x": "https://twitter.com/perfectspaces02",
@@ -19,12 +20,12 @@
    "instagram": "https://www.instagram.com/perfectspaces02/"
   },
   "map": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d15228.519484808705!2d78.3755784!3d17.405554!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0xe160044dff3490e6!2sPerfect%20Spaces!5e0!3m2!1sen!2sin!4v1602519285560!5m2!1sen!2sin",
-  "city": "Hyderabad"
+  "city": ""
  },
  "logo": "/media/logo.webp",
  "hero": {
-  "heading": "Creative Interior Design",
-  "sub": "Perfect spaces is a pioneer in providing interior designing services all over India and located in Hyderabad.",
+  "heading": "CREATIVE INTERIOR DESIGN",
+  "sub": "Make Your Home Better",
   "image": "m001",
   "ctas": [
    "Call Now",
@@ -33,15 +34,15 @@
  },
  "intro": {
   "eyebrow": "About",
-  "heading": "We Are The Best Interior Designing Firm In Your City",
+  "heading": "About Us",
   "paragraphs": [
-   "Perfect spaces is a pioneer in providing interior designing services all over India and located in Hyderabad."
+   "Modern and Minimalistic designs CREATIVITY at its best by making PERFECT use of available SPACE"
   ],
-  "image": "m003",
+  "image": "m027",
   "link": "Read more"
  },
  "services": {
-  "heading": "Creative Interior Design",
+  "heading": "Perfect Spaces",
   "items": [
    {
     "title": "Project Planning",
@@ -61,15 +62,6 @@
    }
   ]
  },
- "highlights": {
-  "heading": "Why Choose Us?",
-  "items": [
-   {
-    "title": "11+ Years Experience In The Interior Design Industry",
-    "text": "Modern and Minimalistic designs CREATIVITY at its best by making PERFECT use of available SPACE"
-   }
-  ]
- },
  "featured": {
   "heading": "Our Projects",
   "images": [
@@ -78,9 +70,7 @@
    "m009",
    "m010",
    "m011",
-   "m012",
-   "m013",
-   "m014"
+   "m012"
   ]
  },
  "stats": {
@@ -89,32 +79,6 @@
     "value": "11+",
     "label": "Years Experience"
    }
-  ]
- },
- "aboutPage": {
-  "heading": "About Us",
-  "intro": [
-   "Perfect spaces is a pioneer in providing interior designing services all over India and located in Hyderabad."
-  ],
-  "sections": [
-   {
-    "heading": "Why Choose Us?",
-    "paragraphs": [
-     "Modern and Minimalistic designs CREATIVITY at its best by making PERFECT use of available SPACE"
-    ]
-   },
-   {
-    "heading": "How We Work",
-    "paragraphs": [
-     "Our expert designers are well trained and equipped with major modern interior designing tools that help us provide you with innovative solutions and unique Interior decor plans that stand out.",
-     "We are a one-stop-shop solution to all your interior designing needs and our computer imaging will offer you detailed views of the complete commercial/residence project. Our talented designer team will work with the clients to custom design their spaces.",
-     "Our construction lead will ensure a perfect execution onsite per the agreed timelines."
-    ]
-   }
-  ],
-  "images": [
-   "m031",
-   "m032"
   ]
  },
  "process": {
@@ -145,7 +109,9 @@
      "m037",
      "m038",
      "m039",
-     "m040"
+     "m040",
+     "m041",
+     "m042"
     ]
    }
   ]
@@ -156,8 +122,8 @@
  },
  "labels": {
   "about": "About Us",
-  "services": "Services",
-  "process": "How We Work",
+  "services": "Our Services",
+  "process": "Our Process",
   "gallery": "Portfolio",
   "contact": "Contact Us"
  },
@@ -176,70 +142,98 @@
    "src": "/media/m001.webp",
    "w": 1920,
    "h": 895,
-   "alt": "Interior by PERFECT SPACES, photo 1"
+   "alt": "Creative Interior Design by PERFECT SPACES, photo 1"
+  },
+  {
+   "id": "m002",
+   "src": "/media/m002.webp",
+   "w": 480,
+   "h": 380,
+   "alt": "Creative Interior Design by PERFECT SPACES, photo 2"
   },
   {
    "id": "m003",
    "src": "/media/m003.webp",
    "w": 1920,
    "h": 895,
-   "alt": "Interior by PERFECT SPACES, photo 2"
+   "alt": "Stay At Home In Peace by PERFECT SPACES, photo 1"
+  },
+  {
+   "id": "m004",
+   "src": "/media/m004.webp",
+   "w": 480,
+   "h": 380,
+   "alt": "Stay At Home In Peace by PERFECT SPACES, photo 2"
+  },
+  {
+   "id": "m005",
+   "src": "/media/m005.webp",
+   "w": 1920,
+   "h": 895,
+   "alt": "Perfect Spaces by PERFECT SPACES, photo 1"
+  },
+  {
+   "id": "m006",
+   "src": "/media/m006.webp",
+   "w": 480,
+   "h": 380,
+   "alt": "Perfect Spaces by PERFECT SPACES, photo 2"
   },
   {
    "id": "m007",
    "src": "/media/m007.webp",
    "w": 1110,
    "h": 714,
-   "alt": "Our Projects by PERFECT SPACES, photo 1"
+   "alt": "Projects by PERFECT SPACES, photo 1"
   },
   {
    "id": "m008",
    "src": "/media/m008.webp",
    "w": 1110,
    "h": 714,
-   "alt": "Our Projects by PERFECT SPACES, photo 2"
+   "alt": "Projects by PERFECT SPACES, photo 2"
   },
   {
    "id": "m009",
    "src": "/media/m009.webp",
    "w": 1110,
    "h": 714,
-   "alt": "Our Projects by PERFECT SPACES, photo 3"
+   "alt": "Projects by PERFECT SPACES, photo 3"
   },
   {
    "id": "m010",
    "src": "/media/m010.webp",
    "w": 1110,
    "h": 714,
-   "alt": "Our Projects by PERFECT SPACES, photo 4"
+   "alt": "Projects by PERFECT SPACES, photo 4"
   },
   {
    "id": "m011",
    "src": "/media/m011.webp",
    "w": 1110,
    "h": 714,
-   "alt": "Our Projects by PERFECT SPACES, photo 5"
+   "alt": "Projects by PERFECT SPACES, photo 5"
   },
   {
    "id": "m012",
    "src": "/media/m012.webp",
    "w": 1110,
    "h": 714,
-   "alt": "Our Projects by PERFECT SPACES, photo 6"
+   "alt": "Projects by PERFECT SPACES, photo 6"
   },
   {
    "id": "m013",
    "src": "/media/m013.webp",
    "w": 1110,
    "h": 714,
-   "alt": "Our Projects by PERFECT SPACES, photo 7"
+   "alt": "Ashoka A la maison duplex Villa Hyderabad - 4800 sft by PERFECT SPACES, photo 1"
   },
   {
    "id": "m014",
    "src": "/media/m014.webp",
    "w": 1110,
    "h": 714,
-   "alt": "Our Projects by PERFECT SPACES, photo 8"
+   "alt": "Guravaiah garu 3bhk NRT Andhra Pradesh - 2600 sft by PERFECT SPACES, photo 1"
   },
   {
    "id": "m015",
@@ -316,70 +310,70 @@
    "src": "/media/m025.webp",
    "w": 1110,
    "h": 714,
-   "alt": "Our Projects by PERFECT SPACES, photo 19"
+   "alt": "Projects by PERFECT SPACES, photo 19"
   },
   {
    "id": "m026",
    "src": "/media/m026.webp",
    "w": 1110,
    "h": 714,
-   "alt": "Our Projects by PERFECT SPACES, photo 20"
+   "alt": "Projects by PERFECT SPACES, photo 20"
   },
   {
    "id": "m027",
    "src": "/media/m027.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Our Projects by PERFECT SPACES, photo 21"
+   "alt": "Projects by PERFECT SPACES, photo 21"
   },
   {
    "id": "m028",
    "src": "/media/m028.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Our Projects by PERFECT SPACES, photo 24"
+   "alt": "Projects by PERFECT SPACES, photo 24"
   },
   {
    "id": "m029",
    "src": "/media/m029.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Our Projects by PERFECT SPACES, photo 25"
+   "alt": "Projects by PERFECT SPACES, photo 25"
   },
   {
    "id": "m030",
    "src": "/media/m030.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Our Projects by PERFECT SPACES, photo 26"
+   "alt": "Projects by PERFECT SPACES, photo 26"
   },
   {
    "id": "m031",
    "src": "/media/m031.webp",
    "w": 637,
    "h": 714,
-   "alt": "Interior by PERFECT SPACES, photo 27"
+   "alt": "Interior by PERFECT SPACES, photo 31"
   },
   {
    "id": "m032",
    "src": "/media/m032.webp",
    "w": 637,
    "h": 714,
-   "alt": "Raj Garu villa Vijayawada Andhra Pradesh by PERFECT SPACES, photo 1"
+   "alt": "Go To Projects by PERFECT SPACES, photo 1"
   },
   {
    "id": "m033",
    "src": "/media/m033.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Our Projects by PERFECT SPACES, photo 22"
+   "alt": "Projects by PERFECT SPACES, photo 22"
   },
   {
    "id": "m034",
    "src": "/media/m034.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Our Projects by PERFECT SPACES, photo 23"
+   "alt": "Projects by PERFECT SPACES, photo 23"
   },
   {
    "id": "m035",
@@ -428,658 +422,574 @@
    "src": "/media/m041.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Gallery by PERFECT SPACES, photo 1"
+   "alt": "Our Gallery by PERFECT SPACES, photo 7"
   },
   {
    "id": "m042",
    "src": "/media/m042.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Gallery by PERFECT SPACES, photo 2"
+   "alt": "Our Gallery by PERFECT SPACES, photo 8"
   },
   {
    "id": "m043",
    "src": "/media/m043.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Gallery by PERFECT SPACES, photo 3"
+   "alt": "Gallery by PERFECT SPACES, photo 1"
   },
   {
    "id": "m044",
    "src": "/media/m044.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Gallery by PERFECT SPACES, photo 4"
+   "alt": "Gallery by PERFECT SPACES, photo 2"
   },
   {
    "id": "m045",
    "src": "/media/m045.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Gallery by PERFECT SPACES, photo 5"
+   "alt": "Gallery by PERFECT SPACES, photo 3"
   },
   {
    "id": "m046",
    "src": "/media/m046.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Gallery by PERFECT SPACES, photo 6"
+   "alt": "Gallery by PERFECT SPACES, photo 4"
   },
   {
    "id": "m047",
    "src": "/media/m047.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Gallery by PERFECT SPACES, photo 7"
+   "alt": "Gallery by PERFECT SPACES, photo 5"
   },
   {
    "id": "m048",
    "src": "/media/m048.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Gallery by PERFECT SPACES, photo 8"
+   "alt": "Gallery by PERFECT SPACES, photo 6"
   },
   {
    "id": "m049",
    "src": "/media/m049.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Gallery by PERFECT SPACES, photo 9"
+   "alt": "Gallery by PERFECT SPACES, photo 7"
   },
   {
    "id": "m050",
    "src": "/media/m050.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Gallery by PERFECT SPACES, photo 10"
+   "alt": "Gallery by PERFECT SPACES, photo 8"
   },
   {
    "id": "m051",
    "src": "/media/m051.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Gallery by PERFECT SPACES, photo 11"
+   "alt": "Gallery by PERFECT SPACES, photo 9"
   },
   {
    "id": "m052",
    "src": "/media/m052.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Gallery by PERFECT SPACES, photo 12"
+   "alt": "Gallery by PERFECT SPACES, photo 10"
   },
   {
    "id": "m053",
    "src": "/media/m053.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Gallery by PERFECT SPACES, photo 13"
+   "alt": "Gallery by PERFECT SPACES, photo 11"
   },
   {
    "id": "m054",
    "src": "/media/m054.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Gallery by PERFECT SPACES, photo 14"
+   "alt": "Gallery by PERFECT SPACES, photo 12"
   },
   {
    "id": "m055",
    "src": "/media/m055.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Gallery by PERFECT SPACES, photo 15"
+   "alt": "Gallery by PERFECT SPACES, photo 13"
   },
   {
    "id": "m056",
    "src": "/media/m056.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Gallery by PERFECT SPACES, photo 16"
+   "alt": "Gallery by PERFECT SPACES, photo 14"
   },
   {
    "id": "m057",
    "src": "/media/m057.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Gallery by PERFECT SPACES, photo 17"
+   "alt": "Gallery by PERFECT SPACES, photo 15"
   },
   {
    "id": "m058",
    "src": "/media/m058.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Gallery by PERFECT SPACES, photo 18"
+   "alt": "Gallery by PERFECT SPACES, photo 16"
   },
   {
    "id": "m059",
    "src": "/media/m059.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Gallery by PERFECT SPACES, photo 19"
+   "alt": "Gallery by PERFECT SPACES, photo 17"
   },
   {
    "id": "m060",
    "src": "/media/m060.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Gallery by PERFECT SPACES, photo 20"
+   "alt": "Gallery by PERFECT SPACES, photo 18"
   },
   {
    "id": "m061",
    "src": "/media/m061.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Gallery by PERFECT SPACES, photo 21"
+   "alt": "Gallery by PERFECT SPACES, photo 19"
   },
   {
    "id": "m062",
    "src": "/media/m062.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Gallery by PERFECT SPACES, photo 22"
+   "alt": "Gallery by PERFECT SPACES, photo 20"
   },
   {
    "id": "m063",
    "src": "/media/m063.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Gallery by PERFECT SPACES, photo 23"
+   "alt": "Gallery by PERFECT SPACES, photo 21"
   },
   {
    "id": "m064",
    "src": "/media/m064.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Gallery by PERFECT SPACES, photo 24"
+   "alt": "Gallery by PERFECT SPACES, photo 22"
   },
   {
    "id": "m065",
    "src": "/media/m065.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Gallery by PERFECT SPACES, photo 25"
+   "alt": "Gallery by PERFECT SPACES, photo 23"
   },
   {
    "id": "m066",
    "src": "/media/m066.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Gallery by PERFECT SPACES, photo 26"
+   "alt": "Gallery by PERFECT SPACES, photo 24"
   },
   {
    "id": "m067",
    "src": "/media/m067.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Gallery by PERFECT SPACES, photo 27"
+   "alt": "Gallery by PERFECT SPACES, photo 25"
   },
   {
    "id": "m068",
    "src": "/media/m068.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Gallery by PERFECT SPACES, photo 28"
+   "alt": "Gallery by PERFECT SPACES, photo 26"
   },
   {
    "id": "m069",
    "src": "/media/m069.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Gallery by PERFECT SPACES, photo 29"
+   "alt": "Gallery by PERFECT SPACES, photo 27"
   },
   {
    "id": "m070",
    "src": "/media/m070.webp",
    "w": 1280,
    "h": 853,
-   "alt": "Gallery by PERFECT SPACES, photo 30"
+   "alt": "Gallery by PERFECT SPACES, photo 28"
   },
   {
    "id": "m071",
    "src": "/media/m071.webp",
    "w": 624,
    "h": 519,
-   "alt": "Gallery by PERFECT SPACES, photo 31"
-  },
-  {
-   "id": "m072",
-   "src": "/media/m072.webp",
-   "w": 624,
-   "h": 527,
-   "alt": "Gallery by PERFECT SPACES, photo 32"
+   "alt": "Gallery by PERFECT SPACES, photo 29"
   },
   {
    "id": "m073",
    "src": "/media/m073.webp",
    "w": 624,
    "h": 527,
-   "alt": "Gallery by PERFECT SPACES, photo 33"
+   "alt": "Gallery by PERFECT SPACES, photo 30"
   },
   {
    "id": "m074",
    "src": "/media/m074.webp",
    "w": 624,
    "h": 635,
-   "alt": "Gallery by PERFECT SPACES, photo 34"
+   "alt": "Gallery by PERFECT SPACES, photo 31"
   },
   {
    "id": "m075",
    "src": "/media/m075.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Gallery by PERFECT SPACES, photo 35"
+   "alt": "Gallery by PERFECT SPACES, photo 32"
   },
   {
    "id": "m076",
    "src": "/media/m076.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Gallery by PERFECT SPACES, photo 36"
+   "alt": "Gallery by PERFECT SPACES, photo 33"
   },
   {
    "id": "m077",
    "src": "/media/m077.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Gallery by PERFECT SPACES, photo 37"
+   "alt": "Gallery by PERFECT SPACES, photo 34"
   },
   {
    "id": "m078",
    "src": "/media/m078.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Gallery by PERFECT SPACES, photo 38"
+   "alt": "Gallery by PERFECT SPACES, photo 35"
   },
   {
    "id": "m079",
    "src": "/media/m079.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Gallery by PERFECT SPACES, photo 39"
+   "alt": "Gallery by PERFECT SPACES, photo 36"
   },
   {
    "id": "m080",
    "src": "/media/m080.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Gallery by PERFECT SPACES, photo 40"
+   "alt": "Gallery by PERFECT SPACES, photo 37"
   },
   {
    "id": "m081",
    "src": "/media/m081.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Gallery by PERFECT SPACES, photo 41"
+   "alt": "Gallery by PERFECT SPACES, photo 38"
   },
   {
    "id": "m082",
    "src": "/media/m082.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Gallery by PERFECT SPACES, photo 42"
+   "alt": "Gallery by PERFECT SPACES, photo 39"
   },
   {
    "id": "m083",
    "src": "/media/m083.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Gallery by PERFECT SPACES, photo 43"
+   "alt": "Gallery by PERFECT SPACES, photo 40"
   },
   {
    "id": "m084",
    "src": "/media/m084.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Gallery by PERFECT SPACES, photo 44"
+   "alt": "Gallery by PERFECT SPACES, photo 41"
   },
   {
    "id": "m085",
    "src": "/media/m085.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Gallery by PERFECT SPACES, photo 45"
+   "alt": "Gallery by PERFECT SPACES, photo 42"
   },
   {
    "id": "m086",
    "src": "/media/m086.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Gallery by PERFECT SPACES, photo 46"
+   "alt": "Gallery by PERFECT SPACES, photo 43"
   },
   {
    "id": "m087",
    "src": "/media/m087.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Gallery by PERFECT SPACES, photo 47"
+   "alt": "Gallery by PERFECT SPACES, photo 44"
   },
   {
    "id": "m088",
    "src": "/media/m088.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Gallery by PERFECT SPACES, photo 48"
+   "alt": "Gallery by PERFECT SPACES, photo 45"
   },
   {
    "id": "m089",
    "src": "/media/m089.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Gallery by PERFECT SPACES, photo 49"
+   "alt": "Gallery by PERFECT SPACES, photo 46"
   },
   {
    "id": "m090",
    "src": "/media/m090.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Gallery by PERFECT SPACES, photo 50"
+   "alt": "Gallery by PERFECT SPACES, photo 47"
   },
   {
    "id": "m091",
    "src": "/media/m091.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Gallery by PERFECT SPACES, photo 51"
+   "alt": "Gallery by PERFECT SPACES, photo 48"
   },
   {
    "id": "m092",
    "src": "/media/m092.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Gallery by PERFECT SPACES, photo 52"
+   "alt": "Gallery by PERFECT SPACES, photo 49"
   },
   {
    "id": "m093",
    "src": "/media/m093.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Gallery by PERFECT SPACES, photo 53"
+   "alt": "Gallery by PERFECT SPACES, photo 50"
   },
   {
    "id": "m094",
    "src": "/media/m094.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Gallery by PERFECT SPACES, photo 54"
+   "alt": "Gallery by PERFECT SPACES, photo 51"
   },
   {
    "id": "m095",
    "src": "/media/m095.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Gallery by PERFECT SPACES, photo 55"
+   "alt": "Gallery by PERFECT SPACES, photo 52"
   },
   {
    "id": "m096",
    "src": "/media/m096.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Gallery by PERFECT SPACES, photo 56"
+   "alt": "Gallery by PERFECT SPACES, photo 53"
   },
   {
    "id": "m097",
    "src": "/media/m097.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Gallery by PERFECT SPACES, photo 57"
+   "alt": "Gallery by PERFECT SPACES, photo 54"
   },
   {
    "id": "m098",
    "src": "/media/m098.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Gallery by PERFECT SPACES, photo 58"
+   "alt": "Gallery by PERFECT SPACES, photo 55"
   },
   {
    "id": "m099",
    "src": "/media/m099.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Gallery by PERFECT SPACES, photo 59"
+   "alt": "Gallery by PERFECT SPACES, photo 56"
   },
   {
    "id": "m100",
    "src": "/media/m100.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Gallery by PERFECT SPACES, photo 60"
+   "alt": "Gallery by PERFECT SPACES, photo 57"
   },
   {
    "id": "m101",
    "src": "/media/m101.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Gallery by PERFECT SPACES, photo 61"
+   "alt": "Gallery by PERFECT SPACES, photo 58"
   },
   {
    "id": "m102",
    "src": "/media/m102.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Gallery by PERFECT SPACES, photo 62"
+   "alt": "Gallery by PERFECT SPACES, photo 59"
   },
   {
    "id": "m103",
    "src": "/media/m103.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Gallery by PERFECT SPACES, photo 63"
+   "alt": "Gallery by PERFECT SPACES, photo 60"
   },
   {
    "id": "m104",
    "src": "/media/m104.webp",
    "w": 1920,
    "h": 1920,
-   "alt": "Gallery by PERFECT SPACES, photo 64"
-  },
-  {
-   "id": "m105",
-   "src": "/media/m105.webp",
-   "w": 637,
-   "h": 322,
-   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 1"
+   "alt": "Gallery by PERFECT SPACES, photo 61"
   },
   {
    "id": "m106",
    "src": "/media/m106.webp",
    "w": 637,
    "h": 321,
-   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 2"
+   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 1"
   },
   {
    "id": "m107",
    "src": "/media/m107.webp",
    "w": 637,
    "h": 321,
-   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 3"
+   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 2"
   },
   {
    "id": "m108",
    "src": "/media/m108.webp",
    "w": 637,
    "h": 321,
-   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 4"
+   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 3"
   },
   {
    "id": "m109",
    "src": "/media/m109.webp",
    "w": 637,
    "h": 321,
-   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 5"
+   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 4"
   },
   {
    "id": "m110",
    "src": "/media/m110.webp",
    "w": 637,
    "h": 321,
-   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 6"
-  },
-  {
-   "id": "m111",
-   "src": "/media/m111.webp",
-   "w": 637,
-   "h": 321,
-   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 7"
-  },
-  {
-   "id": "m112",
-   "src": "/media/m112.webp",
-   "w": 637,
-   "h": 321,
-   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 8"
-  },
-  {
-   "id": "m113",
-   "src": "/media/m113.webp",
-   "w": 637,
-   "h": 321,
-   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 9"
-  },
-  {
-   "id": "m114",
-   "src": "/media/m114.webp",
-   "w": 637,
-   "h": 321,
-   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 10"
-  },
-  {
-   "id": "m115",
-   "src": "/media/m115.webp",
-   "w": 637,
-   "h": 321,
-   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 11"
-  },
-  {
-   "id": "m116",
-   "src": "/media/m116.webp",
-   "w": 637,
-   "h": 321,
-   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 12"
-  },
-  {
-   "id": "m117",
-   "src": "/media/m117.webp",
-   "w": 637,
-   "h": 321,
-   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 13"
-  },
-  {
-   "id": "m118",
-   "src": "/media/m118.webp",
-   "w": 637,
-   "h": 321,
-   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 14"
-  },
-  {
-   "id": "m119",
-   "src": "/media/m119.webp",
-   "w": 637,
-   "h": 321,
-   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 15"
-  },
-  {
-   "id": "m120",
-   "src": "/media/m120.webp",
-   "w": 637,
-   "h": 321,
-   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 16"
+   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 5"
   },
   {
    "id": "m121",
    "src": "/media/m121.webp",
    "w": 637,
    "h": 321,
-   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 17"
+   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 6"
   },
   {
    "id": "m122",
    "src": "/media/m122.webp",
    "w": 637,
    "h": 321,
-   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 18"
+   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 7"
   },
   {
    "id": "m123",
    "src": "/media/m123.webp",
    "w": 637,
    "h": 321,
-   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 19"
+   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 8"
   },
   {
    "id": "m124",
    "src": "/media/m124.webp",
    "w": 637,
    "h": 321,
-   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 20"
+   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 9"
   },
   {
    "id": "m125",
    "src": "/media/m125.webp",
    "w": 637,
    "h": 321,
-   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 21"
+   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 10"
   },
   {
    "id": "m126",
    "src": "/media/m126.webp",
    "w": 637,
    "h": 321,
-   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 22"
+   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 11"
   },
   {
    "id": "m127",
    "src": "/media/m127.webp",
    "w": 637,
    "h": 321,
-   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 23"
+   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 12"
   },
   {
    "id": "m128",
    "src": "/media/m128.webp",
    "w": 637,
    "h": 321,
-   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 24"
+   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 13"
   },
   {
    "id": "m129",
    "src": "/media/m129.webp",
    "w": 637,
    "h": 321,
-   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 25"
+   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 14"
   },
   {
    "id": "m130",
    "src": "/media/m130.webp",
    "w": 637,
    "h": 321,
-   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 26"
+   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 15"
   },
   {
    "id": "m131",
    "src": "/media/m131.webp",
    "w": 637,
    "h": 321,
-   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 27"
+   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 16"
   },
   {
    "id": "m132",
    "src": "/media/m132.webp",
    "w": 637,
    "h": 321,
-   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 28"
+   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 17"
   },
   {
    "id": "m133",
    "src": "/media/m133.webp",
    "w": 637,
    "h": 321,
-   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 29"
+   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 18"
   },
   {
    "id": "m134",
    "src": "/media/m134.webp",
    "w": 637,
    "h": 321,
-   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 30"
+   "alt": "Ramarao garu 3bhk flat Navya builders LB Nagar by PERFECT SPACES, photo 19"
   },
   {
    "id": "m135",
@@ -4068,7 +3978,7 @@
    "path": "/about",
    "from": "/about",
    "label": "About Us",
-   "kind": "about",
+   "kind": "process",
    "more": "about-more"
   },
   {
@@ -4089,7 +3999,8 @@
    "path": "/contact",
    "from": "/contact",
    "label": "Contact Us",
-   "kind": "contact"
+   "kind": "contact",
+   "more": "contact-more"
   },
   {
    "path": "/navyabuilderslbnager",
@@ -4279,6 +4190,13 @@
    "label": "Rnp Stellar 3Bhk",
    "kind": "page",
    "ref": "rnp-stellar"
+  },
+  {
+   "path": "/index",
+   "from": "/index",
+   "label": "Home",
+   "kind": "page",
+   "ref": "index"
   }
  ],
  "menu": [
@@ -4429,7 +4347,7 @@
    "intro": [],
    "sections": [
     {
-     "heading": "Learn About Us",
+     "heading": "11+ Years Experience In The Interior Design Industry",
      "paragraphs": [],
      "list": [
       "11+ Years Experience",
@@ -4437,6 +4355,14 @@
       "Customer Satisfaction"
      ],
      "images": []
+    },
+    {
+     "heading": "Go To Projects",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m032"
+     ]
     },
     {
      "heading": "Kishore garu 4bhk Hyderabad saidabad- 6300 sft",
@@ -4511,6 +4437,22 @@
      ]
     },
     {
+     "heading": "Ashoka A la maison duplex Villa Hyderabad - 4800 sft",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m013"
+     ]
+    },
+    {
+     "heading": "Guravaiah garu 3bhk NRT Andhra Pradesh - 2600 sft",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m014"
+     ]
+    },
+    {
      "heading": "Harish garu Villa remanguda Telangana - 5400 sft",
      "paragraphs": [],
      "list": [],
@@ -4524,13 +4466,13 @@
   {
    "id": "project",
    "title": "Projects",
-   "intro": [
-    "Home Projects"
-   ],
+   "intro": [],
    "sections": [
     {
-     "heading": "Our Projects",
-     "paragraphs": [],
+     "heading": "",
+     "paragraphs": [
+      "Home Projects"
+     ],
      "list": [],
      "images": [
       "m007",
@@ -4558,7 +4500,8 @@
       "m034",
       "m028",
       "m029",
-      "m030"
+      "m030",
+      "m031"
      ]
     }
    ],
@@ -4574,8 +4517,6 @@
      "paragraphs": [],
      "list": [],
      "images": [
-      "m041",
-      "m042",
       "m043",
       "m044",
       "m045",
@@ -4605,7 +4546,6 @@
       "m069",
       "m070",
       "m071",
-      "m072",
       "m073",
       "m074",
       "m075",
@@ -4644,6 +4584,22 @@
    "faq": []
   },
   {
+   "id": "contact-more",
+   "title": "Contact Us",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Address",
+     "paragraphs": [
+      "THE NEST apartment, AR infra & developers B2 Block , Flat no : 105 Survey no : 196/AA,195/E & 197/3 Sri Laxmi Nagar colony, Rajendra Nagar mandal , Manikonda, Near Manikonda marri chetu, R.R Dist - 500089 Hyderabad Telangana"
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
    "id": "navyabuilderslbnager",
    "title": "Ramarao Garu 3Bhk Flat Navya Builders Lb",
    "intro": [],
@@ -4659,22 +4615,11 @@
      "paragraphs": [],
      "list": [],
      "images": [
-      "m105",
       "m106",
       "m107",
       "m108",
       "m109",
       "m110",
-      "m111",
-      "m112",
-      "m113",
-      "m114",
-      "m115",
-      "m116",
-      "m117",
-      "m118",
-      "m119",
-      "m120",
       "m121",
       "m122",
       "m123",
@@ -5535,6 +5480,75 @@
      "list": [],
      "images": [
       "m034"
+     ]
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "index",
+   "title": "Home",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Creative Interior Design",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m001",
+      "m002"
+     ]
+    },
+    {
+     "heading": "Make Your Home Better",
+     "paragraphs": [
+      "Learn More"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Stay At Home In Peace",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m003",
+      "m004"
+     ]
+    },
+    {
+     "heading": "Perfect Spaces",
+     "paragraphs": [
+      "LIVE THE DREAM"
+     ],
+     "list": [],
+     "images": [
+      "m005",
+      "m006",
+      "m007",
+      "m008",
+      "m009",
+      "m010",
+      "m011",
+      "m012",
+      "m013",
+      "m014",
+      "m015",
+      "m016",
+      "m017",
+      "m018",
+      "m019",
+      "m020",
+      "m021",
+      "m022",
+      "m023",
+      "m024",
+      "m025",
+      "m026",
+      "m027",
+      "m028",
+      "m029",
+      "m030"
      ]
     }
    ],
