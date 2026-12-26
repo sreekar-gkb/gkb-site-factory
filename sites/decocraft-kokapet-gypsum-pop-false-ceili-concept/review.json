@@ -4,28 +4,18 @@
    "page": "home-desktop",
    "verdict": "worse",
    "missing": [
-    "Stats counter section (500+ Projects Completed, 10+ Years Experience, 1000+ Happy Clients, 50+ Expert Designers)",
-    "Why Choose Us feature grid",
-    "Our Gallery section",
-    "Invisible Grills and Wooden Works Interior service cards",
-    "Hero consultation lead capture form"
+    "Hero consultation lead capture form directly visible in hero",
+    "Visible photographs for 7 out of the 9 service cards (POP/Gypsum, PVC, Grit/Thermocol, Painting, Electricals, Wall Decoration, Wooden Works)"
    ],
    "broken": [
-    "Empty image boxes with missing photos on the Electricals and Wall Decoration / Wall Moulding service cards"
+    "In the Services section, seven cards are missing photos and appear as solid or gradient dark placeholder blocks",
+    "In the About Us section, there is a large blurred brown blob/placeholder where imagery should appear",
+    "Contact form input fields have almost invisible contrast against the card background"
    ]
-  },
-  {
-   "page": "home-phone",
-   "verdict": "similar",
-   "missing": [
-    "Stats counter block below About Us",
-    "Hero lead generation consultation form"
-   ],
-   "broken": []
   }
  ],
  "verdict": "hold",
- "summary": "Worse than their site: home-desktop (second model: home-desktop, home-phone). Both reviewers flagged: home-desktop, home-phone.",
+ "summary": "Worse than their site: home-desktop. Both reviewers found broken pages: home-desktop.",
  "model": "gemini-3.8-flash",
  "images": 6,
  "second": {
@@ -33,44 +23,26 @@
   "pages": [
    {
     "page": "home-desktop",
-    "verdict": "worse",
+    "verdict": "similar",
     "missing": [
-     "Interactive 'Book Free Consultation' lead capture form from the hero section",
-     "Key statistics counter row (500+ Projects, 10+ Years Experience, 1000+ Happy Clients, 50+ Expert Designers)",
-     "'Why Choose Us' features section",
-     "'Our Gallery' project showcase",
-     "'Invisible Grills' and 'Wooden Works Interior' service offerings"
+     "Interactive consultation booking form in the hero section",
+     "WhatsApp direct chat link in the hero"
     ],
     "broken": [
-     "Empty image slots with missing photos on both the 'Electricals' and 'Wall Decoration / Wall Moulding' service cards"
+     "About Us section contains a blurred placeholder blob instead of a proper photograph",
+     "Multiple Service cards lack proper photos (the Wooden Works card has no photo, while POP, PVC, Grit, Painting, Electricals, and Wall Moulding cards show abstract gradient placeholders instead of actual work photos)"
     ]
-   },
-   {
-    "page": "home-phone",
-    "verdict": "worse",
-    "missing": [
-     "Embedded 'Book Free Consultation' lead form",
-     "Key statistics counter row",
-     "'Why Choose Us' section",
-     "'Our Gallery' section",
-     "Multiple services including 'Invisible Grills' and 'Wooden Works Interior'"
-    ],
-    "broken": []
    }
   ]
  },
  "agreed": [
-  "home-desktop: missing: Stats counter section (500+ Projects Completed, 10+ Years Experience, 1000+ Happy Clients, 50+ Expert Designers); missing: Why Choose Us feature grid; missing: Our Gallery section; missing: Invisible Grills and Wooden Works Interior service cards; missing: Hero consultation lead capture form; broken: Empty image boxes with missing photos on the Electricals and Wall Decoration / Wall Moulding service cards | second model: missing: Interactive 'Book Free Consultation' lead capture form from the hero section; missing: Key statistics counter row (500+ Projects, 10+ Years Experience, 1000+ Happy Clients, 50+ Expert Designers); missing: 'Why Choose Us' features section; missing: 'Our Gallery' project showcase; missing: 'Invisible Grills' and 'Wooden Works Interior' service offerings; broken: Empty image slots with missing photos on both the 'Electricals' and 'Wall Decoration / Wall Moulding' service cards",
-  "home-phone: missing: Stats counter block below About Us; missing: Hero lead generation consultation form | second model: missing: Embedded 'Book Free Consultation' lead form; missing: Key statistics counter row; missing: 'Why Choose Us' section; missing: 'Our Gallery' section; missing: Multiple services including 'Invisible Grills' and 'Wooden Works Interior'"
+  "home-desktop: In the Services section, seven cards are missing photos and appear as solid or gradient dark placeholder blocks; In the About Us section, there is a large blurred brown blob/placeholder where imagery should appear; Contact form input fields have almost invisible contrast against the card background | second model: About Us section contains a blurred placeholder blob instead of a proper photograph; Multiple Service cards lack proper photos (the Wooden Works card has no photo, while POP, PVC, Grit, Painting, Electricals, and Wall Moulding cards show abstract gradient placeholders instead of actual work photos)"
  ],
  "notes": [
-  "home-desktop missing: Stats counter section (500+ Projects Completed, 10+ Years Experience, 1000+ Happy Clients, 50+ Expert Designers)",
-  "home-desktop missing: Why Choose Us feature grid",
-  "home-desktop missing: Our Gallery section",
-  "home-desktop missing: Invisible Grills and Wooden Works Interior service cards",
-  "home-desktop missing: Hero consultation lead capture form",
-  "home-desktop: Empty image boxes with missing photos on the Electricals and Wall Decoration / Wall Moulding service cards",
-  "home-phone missing: Stats counter block below About Us",
-  "home-phone missing: Hero lead generation consultation form"
+  "home-desktop missing: Hero consultation lead capture form directly visible in hero",
+  "home-desktop missing: Visible photographs for 7 out of the 9 service cards (POP/Gypsum, PVC, Grit/Thermocol, Painting, Electricals, Wall Decoration, Wooden Works)",
+  "home-desktop: In the Services section, seven cards are missing photos and appear as solid or gradient dark placeholder blocks",
+  "home-desktop: In the About Us section, there is a large blurred brown blob/placeholder where imagery should appear",
+  "home-desktop: Contact form input fields have almost invisible contrast against the card background"
  ]
 }

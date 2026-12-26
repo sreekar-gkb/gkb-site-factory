@@ -1,44 +1,44 @@
 {
  "passed": true,
  "limit": {
-  "structure": 0.85,
-  "colour": 0.9
+  "structure": 0.93,
+  "colour": 0.96
  },
- "compared": 12,
+ "compared": 22,
  "closest": [
   {
-   "site": "idesign-interiors-and-decors-concept",
+   "site": "sri-aaradhya-interiors-concept",
    "desktop": {
-    "structure": 0.914,
-    "colour": 0.855
+    "structure": 0.95,
+    "colour": 0.946
    },
    "phone": {
-    "structure": 0.431,
-    "colour": 0.712
+    "structure": 0.786,
+    "colour": 0.835
    },
    "tooAlike": false
   },
   {
-   "site": "tanmaya-interiors-concept",
+   "site": "green-oak-interio-concept",
    "desktop": {
-    "structure": 0.878,
-    "colour": 0.885
+    "structure": 0.929,
+    "colour": 0.952
    },
    "phone": {
-    "structure": 0.33,
-    "colour": 0.84
+    "structure": 0.908,
+    "colour": 0.853
    },
    "tooAlike": false
   },
   {
-   "site": "sn-space-studio-concept",
+   "site": "teki-s-interior-and-contracts-concept",
    "desktop": {
-    "structure": 0.941,
-    "colour": 0.785
+    "structure": 0.946,
+    "colour": 0.911
    },
    "phone": {
-    "structure": 0.923,
-    "colour": 0.864
+    "structure": 0.926,
+    "colour": 0.775
    },
    "tooAlike": false
   }

@@ -19,27 +19,27 @@
    "youtube": "https://youtube.com/@decocraft_false_ceiling_hyd?si=K62n9nm-XV2BlmJL"
   },
   "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3805.123!2d78.3123!3d17.4956!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTfCsDI5JzQ0LjIiTiA3OMKwMTgnNDQuMyJF!5e0!3m2!1sen!2sin!4v1",
-  "city": "Hyderabad"
+  "city": ""
  },
  "logo": "/media/logo.webp",
  "hero": {
-  "heading": "Classic Ceiling Designs",
-  "sub": "Royal POP & LED Finishing",
-  "image": "m023",
+  "heading": "HYDERABAD'S TRUSTED INTERIOR EXPERTS",
+  "sub": "Classic Ceiling Designs",
+  "image": "m001",
   "ctas": [
    "Call Now",
    "Book Free Consultation"
   ]
  },
  "intro": {
-  "eyebrow": "Hyderabad's Trusted Interior Experts",
+  "eyebrow": "About",
   "heading": "About Us",
   "paragraphs": [
    "Deco Craft Interiors is a leading interior design and execution company based in Hyderabad. We specialize in transforming ordinary spaces into extraordinary living environments with premium materials, innovative designs, and expert craftsmanship.",
    "From elegant false ceilings to stunning wall décor, our team of experienced designers and skilled craftsmen deliver customized solutions tailored to your vision and budget. With years of expertise in the Hyderabad market, we pride ourselves on quality work, timely delivery, and complete customer satisfaction."
   ],
-  "image": "m021",
-  "link": ""
+  "image": "m003",
+  "link": "Read more"
  },
  "services": {
   "heading": "Our Services",
@@ -47,7 +47,7 @@
    {
     "title": "POP / Gypsum False Ceiling",
     "text": "Elegant false ceiling designs with premium gypsum and POP finishing.",
-    "image": "m027"
+    "image": "m015"
    },
    {
     "title": "PVC Ceiling / Fluted / WPC Panels",
@@ -66,26 +66,27 @@
    },
    {
     "title": "Electricals",
-    "text": "Complete electrical wiring, lighting, and smart home solutions."
+    "text": "Complete electrical wiring, lighting, and smart home solutions.",
+    "image": "m019"
    },
    {
     "title": "Wall Decoration / Wall Moulding",
     "text": "Exquisite wall moulding and decorative wall panel installations.",
-    "image": "m020"
+    "image": "m021"
    },
    {
     "title": "Wallpaper",
     "text": "Premium designer wallpapers to elevate your space.",
-    "image": "m028"
+    "image": "m022"
    },
    {
     "title": "Invisible Grills",
-    "text": "Safety grills with invisible design for balconies and windows."
+    "text": "Safety grills with invisible design for balconies and windows.",
+    "image": "m023"
    },
    {
     "title": "Wooden Works Interior",
-    "text": "Custom woodwork — wardrobes, TV units, modular kitchens, and more.",
-    "image": "m029"
+    "text": "Custom woodwork — wardrobes, TV units, modular kitchens, and more."
    }
   ]
  },
@@ -121,11 +122,14 @@
  "featured": {
   "heading": "Our Gallery",
   "images": [
-   "m026",
+   "m024",
    "m025",
-   "m014",
-   "m010",
-   "m005"
+   "m026",
+   "m027",
+   "m028",
+   "m029",
+   "m030",
+   "m031"
   ]
  },
  "stats": {
@@ -148,35 +152,9 @@
    }
   ]
  },
- "gallery": {
-  "groups": [
-   {
-    "title": "Our Gallery",
-    "images": [
-     "m024",
-     "m025",
-     "m026",
-     "m027",
-     "m020",
-     "m016",
-     "m028",
-     "m029",
-     "m030",
-     "m001",
-     "m032",
-     "m002",
-     "m003",
-     "m004",
-     "m033",
-     "m034",
-     "m005"
-    ]
-   }
-  ]
- },
  "contact": {
   "heading": "Contact Us",
-  "intro": "Get a callback from our design experts"
+  "intro": ""
  },
  "labels": {
   "about": "About Us",
@@ -191,8 +169,8 @@
    "PVC Ceiling / Fluted / WPC Panels",
    "Grit / Thermocol Ceiling",
    "Painting",
-   "Wall Decoration / Wall Moulding",
-   "Wooden Works Interior"
+   "Electricals",
+   "Wall Decoration / Wall Moulding"
   ]
  },
  "images": [
@@ -201,161 +179,126 @@
    "src": "/media/m001.webp",
    "w": 1075,
    "h": 1920,
-   "alt": "Our Gallery by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 10"
-  },
-  {
-   "id": "m002",
-   "src": "/media/m002.webp",
-   "w": 693,
-   "h": 810,
-   "alt": "Our Gallery by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 12"
+   "alt": "Interior by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 1"
   },
   {
    "id": "m003",
    "src": "/media/m003.webp",
    "w": 612,
    "h": 918,
-   "alt": "Our Gallery by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 13"
+   "alt": "Interior by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 2"
   },
   {
-   "id": "m004",
-   "src": "/media/m004.webp",
-   "w": 612,
-   "h": 918,
-   "alt": "Our Gallery by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 14"
-  },
-  {
-   "id": "m005",
-   "src": "/media/m005.webp",
-   "w": 750,
-   "h": 750,
-   "alt": "Our Gallery by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 17"
-  },
-  {
-   "id": "m010",
-   "src": "/media/m010.webp",
-   "w": 736,
-   "h": 736,
-   "alt": "Interior by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 6"
-  },
-  {
-   "id": "m014",
-   "src": "/media/m014.webp",
-   "w": 720,
-   "h": 1280,
-   "alt": "Interior by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 7"
+   "id": "m015",
+   "src": "/media/m015.webp",
+   "w": 686,
+   "h": 386,
+   "alt": "Interior by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 3"
   },
   {
    "id": "m016",
    "src": "/media/m016.webp",
    "w": 736,
    "h": 1308,
-   "alt": "Our Gallery by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 6"
+   "alt": "Interior by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 4"
   },
   {
    "id": "m017",
    "src": "/media/m017.webp",
    "w": 1920,
    "h": 922,
-   "alt": "Interior by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 9"
+   "alt": "Interior by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 5"
   },
   {
    "id": "m018",
    "src": "/media/m018.webp",
    "w": 815,
    "h": 611,
-   "alt": "Interior by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 10"
+   "alt": "Interior by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 6"
   },
   {
-   "id": "m020",
-   "src": "/media/m020.webp",
-   "w": 1440,
-   "h": 1440,
-   "alt": "Our Gallery by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 5"
+   "id": "m019",
+   "src": "/media/m019.webp",
+   "w": 847,
+   "h": 496,
+   "alt": "Interior by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 7"
   },
   {
    "id": "m021",
    "src": "/media/m021.webp",
    "w": 1200,
    "h": 1200,
-   "alt": "Interior by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 12"
+   "alt": "Interior by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 8"
+  },
+  {
+   "id": "m022",
+   "src": "/media/m022.webp",
+   "w": 400,
+   "h": 400,
+   "alt": "Interior by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 9"
   },
   {
    "id": "m023",
    "src": "/media/m023.webp",
    "w": 1920,
    "h": 1172,
-   "alt": "Interior by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 13"
+   "alt": "Interior by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 10"
   },
   {
    "id": "m024",
    "src": "/media/m024.webp",
    "w": 800,
    "h": 800,
-   "alt": "Our Gallery by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 1"
+   "alt": "Interior by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 11"
   },
   {
    "id": "m025",
    "src": "/media/m025.webp",
    "w": 800,
    "h": 800,
-   "alt": "Our Gallery by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 2"
+   "alt": "Interior by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 12"
   },
   {
    "id": "m026",
    "src": "/media/m026.webp",
    "w": 800,
    "h": 800,
-   "alt": "Our Gallery by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 3"
+   "alt": "Interior by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 13"
   },
   {
    "id": "m027",
    "src": "/media/m027.webp",
    "w": 800,
    "h": 800,
-   "alt": "Our Gallery by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 4"
+   "alt": "Interior by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 14"
   },
   {
    "id": "m028",
    "src": "/media/m028.webp",
    "w": 800,
    "h": 800,
-   "alt": "Our Gallery by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 7"
+   "alt": "Interior by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 15"
   },
   {
    "id": "m029",
    "src": "/media/m029.webp",
    "w": 800,
    "h": 800,
-   "alt": "Our Gallery by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 8"
+   "alt": "Interior by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 16"
   },
   {
    "id": "m030",
    "src": "/media/m030.webp",
    "w": 800,
    "h": 800,
-   "alt": "Our Gallery by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 9"
+   "alt": "Interior by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 17"
   },
   {
-   "id": "m032",
-   "src": "/media/m032.webp",
-   "w": 649,
-   "h": 866,
-   "alt": "Our Gallery by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 11"
-  },
-  {
-   "id": "m033",
-   "src": "/media/m033.webp",
-   "w": 666,
-   "h": 843,
-   "alt": "Our Gallery by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 15"
-  },
-  {
-   "id": "m034",
-   "src": "/media/m034.webp",
-   "w": 562,
-   "h": 1000,
-   "alt": "Our Gallery by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 16"
+   "id": "m031",
+   "src": "/media/m031.webp",
+   "w": 648,
+   "h": 867,
+   "alt": "Interior by DecoCraft Kokapet Gypsum POP False Ceiling Contractor Hyderabad, photo 18"
   }
  ],
  "pages": [

@@ -17,14 +17,14 @@
    "info@cuttingedgeds.com"
   ],
   "address": [
-   "/contact",
-   6,
+   "/",
+   59,
    0
   ]
  },
  "description": [
-  "/",
-  13
+  "/about-us",
+  3
  ],
  "hero": {
   "heading": [
@@ -60,7 +60,7 @@
   ]
  },
  "intro": {
-  "eyebrow": "About",
+  "eyebrow": "About Us",
   "heading": [
    "/",
    16
@@ -68,103 +68,435 @@
   "paragraphs": [
    [
     "/",
-    17
+    13
    ],
    [
     "/",
-    13
+    17
    ]
   ],
-  "image": "m002",
+  "image": "m024",
   "link": "LEARN MORE"
  },
  "services": {
   "heading": [
    "/",
-   12
+   21
   ],
   "items": [
    {
     "title": [
-     "/about-us",
-     6
+     "/",
+     23
     ],
     "text": [
-     "/about-us",
-     7
-    ],
-    "image": "m036"
-   },
-   {
-    "title": [
-     "/about-us",
-     12
-    ],
-    "text": [
-     "/about-us",
-     13
-    ],
-    "image": "m037"
-   },
-   {
-    "title": [
-     "/projects",
-     1
-    ],
-    "text": [
-     "/projects",
-     4
+     "/",
+     24
     ],
     "image": "m021"
    },
    {
     "title": [
-     "/contact",
-     3
+     "/",
+     27
     ],
     "text": [
-     "/contact",
-     4
+     "/",
+     28
     ],
-    "image": "m045"
+    "image": "m004"
+   },
+   {
+    "title": [
+     "/",
+     30
+    ],
+    "text": [
+     "/",
+     31
+    ],
+    "image": "m022"
+   },
+   {
+    "title": [
+     "/",
+     33
+    ],
+    "text": [
+     "/",
+     34
+    ],
+    "image": "m023"
+   },
+   {
+    "title": [
+     "/",
+     36
+    ],
+    "text": [
+     "/",
+     37
+    ],
+    "image": "m020"
+   },
+   {
+    "title": [
+     "/",
+     39
+    ],
+    "text": [
+     "/",
+     40
+    ],
+    "image": "m024"
+   },
+   {
+    "title": [
+     "/",
+     42
+    ],
+    "text": [
+     "/",
+     43
+    ],
+    "image": "m025"
+   },
+   {
+    "title": [
+     "/",
+     45
+    ],
+    "text": [
+     "/",
+     46
+    ],
+    "image": "m026"
+   },
+   {
+    "title": [
+     "/",
+     48
+    ],
+    "text": [
+     "/",
+     49
+    ],
+    "image": "m027"
    }
   ]
  },
  "featured": {
   "heading": [
    "/",
-   5
+   16
   ],
   "images": [
    "m002",
-   "m003",
-   "m004",
    "m005",
-   "m006",
-   "m007",
-   "m008"
+   "m009",
+   "m014",
+   "m018",
+   "m019",
+   "m025",
+   "m026"
   ]
  },
- "gallery": {
-  "groups": [
+ "aboutPage": {
+  "heading": [
+   "/about-us",
+   1
+  ],
+  "intro": [
+   [
+    "/about-us",
+    3
+   ]
+  ],
+  "sections": [
    {
-    "title": [
-     "/",
-     5
+    "heading": [
+     "/about-us",
+     6
     ],
-    "images": [
-     "m021",
-     "m004",
-     "m022",
-     "m023",
-     "m010",
-     "m024",
-     "m025",
-     "m026",
-     "m027"
+    "paragraphs": [
+     [
+      "/about-us",
+      7
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/category/home-interiors",
+     1
+    ],
+    "paragraphs": [
+     [
+      "/category/home-interiors",
+      4
+     ],
+     [
+      "/category/home-interiors",
+      7
+     ],
+     [
+      "/category/home-interiors",
+      9
+     ],
+     [
+      "/category/home-interiors",
+      12
+     ],
+     [
+      "/category/home-interiors",
+      13
+     ],
+     [
+      "/category/home-interiors",
+      15
+     ],
+     [
+      "/category/home-interiors",
+      17
+     ],
+     [
+      "/category/home-interiors",
+      19
+     ],
+     [
+      "/category/home-interiors",
+      21
+     ],
+     [
+      "/category/home-interiors",
+      23
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/category/cowrking-space-interior-designs",
+     1
+    ],
+    "paragraphs": [
+     [
+      "/category/cowrking-space-interior-designs",
+      3
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/category/office-interior-designs",
+     1
+    ],
+    "paragraphs": [
+     [
+      "/category/office-interior-designs",
+      6
+     ],
+     [
+      "/category/office-interior-designs",
+      7
+     ],
+     [
+      "/category/office-interior-designs",
+      10
+     ],
+     [
+      "/category/office-interior-designs",
+      12
+     ],
+     [
+      "/category/office-interior-designs",
+      14
+     ],
+     [
+      "/category/office-interior-designs",
+      16
+     ],
+     [
+      "/category/office-interior-designs",
+      18
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/category/interior-designs",
+     1
+    ],
+    "paragraphs": [
+     [
+      "/category/interior-designs",
+      5
+     ],
+     [
+      "/category/interior-designs",
+      8
+     ],
+     [
+      "/category/interior-designs",
+      12
+     ],
+     [
+      "/category/interior-designs",
+      14
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/category/kitchen-interior-designs",
+     1
+    ],
+    "paragraphs": [
+     [
+      "/category/kitchen-interior-designs",
+      3
+     ],
+     [
+      "/category/kitchen-interior-designs",
+      5
+     ]
     ]
    }
+  ],
+  "images": [
+   "m036",
+   "m002",
+   "m037"
   ]
+ },
+ "testimonials": {
+  "heading": [
+   "/",
+   50
+  ],
+  "intro": [
+   "/",
+   51
+  ],
+  "items": [
+   [
+    [
+     "/",
+     51
+    ],
+    [
+     "/",
+     52
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     51
+    ],
+    [
+     "/",
+     53
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     51
+    ],
+    [
+     "/",
+     54
+    ],
+    null
+   ],
+   [
+    [
+     "/",
+     51
+    ],
+    [
+     "/",
+     55
+    ],
+    null
+   ]
+  ]
+ },
+ "blog": {
+  "posts": [
+   [
+    "m039",
+    [
+     "/blogs",
+     4
+    ],
+    [
+     "/blogs",
+     5
+    ]
+   ],
+   [
+    "m040",
+    [
+     "/blogs",
+     9
+    ],
+    [
+     "/blogs",
+     10
+    ]
+   ],
+   [
+    "m041",
+    [
+     "/blogs",
+     13
+    ],
+    [
+     "/blogs",
+     14
+    ]
+   ],
+   [
+    "m042",
+    [
+     "/blogs",
+     17
+    ],
+    [
+     "/blogs",
+     18
+    ]
+   ],
+   [
+    "m043",
+    [
+     "/blogs",
+     21
+    ],
+    [
+     "/blogs",
+     22
+    ]
+   ],
+   [
+    "m044",
+    [
+     "/blogs",
+     25
+    ],
+    [
+     "/blogs",
+     26
+    ]
+   ]
+  ]
+ },
+ "video": {
+  "title": "Cutting Edge Design Studio",
+  "youtube": "ffBwfK96SXA"
  },
  "contact": {
   "heading": [
@@ -178,11 +510,12 @@
  },
  "labels": {
   "about": "About Us",
-  "services": "Services",
-  "gallery": "Projects",
+  "services": "Projects",
   "blog": "Blogs",
-  "contact": "Contact Us",
-  "home": "Home"
+  "contact": "Contact Us"
+ },
+ "pages": {
+  "/projects": "services"
  },
  "footer": {
   "about": [
@@ -191,20 +524,28 @@
   ],
   "services": [
    [
-    "/about-us",
-    6
+    "/",
+    23
    ],
    [
-    "/about-us",
-    12
+    "/",
+    27
    ],
    [
-    "/projects",
-    1
+    "/",
+    30
    ],
    [
-    "/contact",
-    3
+    "/",
+    33
+   ],
+   [
+    "/",
+    36
+   ],
+   [
+    "/",
+    39
    ]
   ]
  }

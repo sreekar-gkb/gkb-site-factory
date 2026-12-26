@@ -1,17 +1,17 @@
 {
  "palette": {
-  "bg": "#151710",
-  "surface": "#1f2117",
-  "raised": "#2a2d1f",
-  "ink": "#eff2e9",
-  "muted": "#acafa1",
-  "accent": "#897245",
+  "bg": "#161310",
+  "surface": "#211c18",
+  "raised": "#2c2620",
+  "ink": "#f2ede9",
+  "muted": "#afa8a1",
+  "accent": "#8a743c",
   "accentInk": "#ffffff",
-  "accentText": "#ac915a",
-  "paper": "#f7f5f0",
-  "paperInk": "#1c1e15",
-  "paperMuted": "#616559",
-  "paperAccent": "#75623b"
+  "accentText": "#a68c48",
+  "paper": "#f8f5f0",
+  "paperInk": "#1e1915",
+  "paperMuted": "#6a635e",
+  "paperAccent": "#746232"
  },
  "fonts": {
   "display": "Playfair Display",
@@ -19,191 +19,195 @@
   "css": "https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@400;600&display=swap",
   "weight": 600
  },
- "motion": "drift",
- "radius": "sharp",
+ "motion": "lively",
+ "radius": "soft",
  "home": "showcase",
  "pageImages": {
   "about": "m017",
   "products": "m017",
   "services": "m017",
-  "process": "m017",
+  "process": "m021",
   "careers": "m017",
   "gallery": "m017",
   "clients": "m017",
   "team": "m017",
-  "news": "m017",
+  "news": "m023",
   "blog": "m017",
   "contact": "m017"
  },
  "fontPair": "own-playfair-display-poppins",
- "ground": "olive",
- "brandAccent": "#907848",
+ "ground": "warm",
+ "brandAccent": "#8a743c",
  "mode": "light",
  "rhythm": "ground-first",
- "shape": "rect",
- "cards": "outline",
- "buttons": "square",
- "heads": "caps",
- "eyebrow": "index",
+ "shape": "pill",
+ "cards": "glass",
+ "buttons": "soft",
+ "heads": "normal",
+ "eyebrow": "none",
  "texture": "grain",
  "recipe": {
-  "hero": "fullbleed",
-  "about": "columns",
-  "services": "stack",
-  "highlights": "photo",
-  "projects": "mosaic",
-  "stats": "ticker",
-  "process": "zigzag",
+  "hero": "arch",
+  "about": "statement",
+  "services": "cards",
+  "highlights": "cards",
+  "projects": "grid",
+  "stats": "cards",
+  "process": "cards",
   "reviews": "carousel",
-  "logos": "marquee",
-  "cta": "band",
-  "pageHero": "framed",
+  "logos": "cards",
+  "cta": "card",
+  "pageHero": "centered",
   "footer": "panel"
  },
  "params": {
   "hero": {
-   "align": "center"
+   "flip": "no",
+   "orn": "none",
+   "plane": "flat"
   },
   "about": {
-   "ratio": "wide",
-   "orn": "grid",
-   "align": "start",
+   "orn": "line",
    "plane": "layered"
   },
   "services": {
-   "flip": "no",
-   "ratio": "tall",
    "orn": "none",
+   "align": "start",
    "plane": "layered"
   },
   "highlights": {
-   "flip": "no",
-   "ratio": "auto",
-   "orn": "line",
+   "orn": "none",
+   "align": "center",
    "plane": "layered"
   },
   "projects": {
+   "ratio": "auto",
    "orn": "none",
-   "align": "start",
    "plane": "flat"
   },
   "stats": {
-   "flip": "no",
-   "orn": "none"
-  },
-  "process": {
-   "flip": "no",
-   "orn": "line",
-   "plane": "flat"
-  },
-  "reviews": {
-   "orn": "none",
-   "plane": "flat"
-  },
-  "logos": {
-   "orn": "none"
-  },
-  "cta": {
-   "orn": "none",
-   "align": "center"
-  },
-  "pageHero": {
-   "flip": "no",
-   "orn": "none",
-   "plane": "layered"
-  },
-  "footer": {
    "orn": "none",
    "align": "start",
    "plane": "layered"
   },
+  "process": {
+   "orn": "none",
+   "align": "center",
+   "plane": "layered"
+  },
+  "reviews": {
+   "orn": "none",
+   "plane": "layered"
+  },
+  "logos": {
+   "orn": "none",
+   "align": "center",
+   "plane": "layered"
+  },
+  "cta": {
+   "flip": "no",
+   "orn": "grid",
+   "align": "center",
+   "plane": "layered"
+  },
+  "pageHero": {
+   "ratio": "auto",
+   "orn": "grid",
+   "plane": "flat"
+  },
+  "footer": {
+   "orn": "line",
+   "align": "center",
+   "plane": "layered"
+  },
   "motion": {
-   "reveal": "rise",
-   "pace": "even"
+   "reveal": "slide",
+   "pace": "brisk"
   }
  },
  "layout": {
   "hero": {
-   "variant": "fullbleed",
+   "variant": "arch",
    "params": {
-    "align": "center"
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
    }
   },
   "about": {
-   "variant": "columns",
+   "variant": "statement",
    "params": {
-    "ratio": "wide",
-    "orn": "grid",
-    "align": "start",
-    "plane": "layered"
-   }
-  },
-  "services": {
-   "variant": "stack",
-   "params": {
-    "flip": "no",
-    "ratio": "tall",
-    "orn": "none",
-    "plane": "layered"
-   }
-  },
-  "highlights": {
-   "variant": "photo",
-   "params": {
-    "flip": "no",
-    "ratio": "auto",
     "orn": "line",
     "plane": "layered"
    }
   },
-  "projects": {
-   "variant": "mosaic",
+  "services": {
+   "variant": "cards",
    "params": {
     "orn": "none",
     "align": "start",
+    "plane": "layered"
+   }
+  },
+  "highlights": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   }
+  },
+  "projects": {
+   "variant": "grid",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
     "plane": "flat"
    }
   },
   "stats": {
-   "variant": "ticker",
+   "variant": "cards",
    "params": {
-    "flip": "no",
-    "orn": "none"
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
    }
   },
   "process": null,
   "reviews": null,
   "logos": null,
   "cta": {
-   "variant": "band",
+   "variant": "card",
    "params": {
-    "orn": "none",
-    "align": "center"
+    "flip": "no",
+    "orn": "grid",
+    "align": "center",
+    "plane": "layered"
    }
   },
   "pageHero": {
-   "variant": "framed",
+   "variant": "centered",
    "params": {
-    "flip": "no",
-    "orn": "none",
-    "plane": "layered"
+    "ratio": "auto",
+    "orn": "grid",
+    "plane": "flat"
    }
   },
   "footer": {
    "variant": "panel",
    "params": {
-    "orn": "none",
-    "align": "start",
+    "orn": "line",
+    "align": "center",
     "plane": "layered"
    }
   },
   "motion": {
-   "variant": "drift",
+   "variant": "lively",
    "params": {
-    "reveal": "rise",
-    "pace": "even"
+    "reveal": "slide",
+    "pace": "brisk"
    }
   }
  },
- "note": "A dark, architectural design with olive ground and gold accents elevates the 'premium craftsmanship' promise, using sharp geometry and grainy textures to convey the solidity of gypsum and the luxury of the execution. (chosen by qwen/qwen3.8-27b; brand colours #a89048, #907848, #a89060, #c79e4d, #25d366)"
+ "note": "A light‑mode, warm‑grounded layout with premium glass cards, soft rounded edges and lively motion showcases DecoCraft’s upscale interiors while staying true to its brand colours and typography. (chosen by openai/gpt-oss-120b; brand colours #a89048, #907848, #a89060, #c79e4d, #25d366)"
 }

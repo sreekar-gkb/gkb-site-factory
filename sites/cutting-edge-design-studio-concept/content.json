@@ -12,7 +12,7 @@
    "info@cuttingedgeds.com"
   ],
   "whatsapp": "",
-  "address": "Purva Summit, 2nd Floor, White Field, HITECH CITY, Hyderabad, Telangana 500081.",
+  "address": "Purva Summit, 2nd Floor, White Field, HITECH CITY, Hyderabad, Telangana 500081",
   "hours": "",
   "socials": {
    "facebook": "https://www.facebook.com/cuttingedgeds",
@@ -23,7 +23,7 @@
    "instagram": "https://www.instagram.com/cuttingedge_designstudio/"
   },
   "map": "",
-  "city": "Hyderabad",
+  "city": "",
   "geo": {
    "lat": 17.453586,
    "lng": 78.370119
@@ -40,49 +40,74 @@
   ]
  },
  "intro": {
-  "eyebrow": "About",
+  "eyebrow": "About Us",
   "heading": "Where Every Detail Tells a Story",
   "paragraphs": [
-   "Our work extends beyond just kitchens and wardrobes, weaving together furniture, decor and artistic accents with a unique narrative.",
-   "Founded in 2010, Cutting Edge Design Studio blends functionality, aesthetics, and visual appeal to transform spaces into immersive experiences. Our passionate team takes pride in delivering customized design solutions, whether for homes or businesses, across India. Each project reflects our commitment to quality, innovation, and attention to detail."
+   "Founded in 2010, Cutting Edge Design Studio blends functionality, aesthetics, and visual appeal to transform spaces into immersive experiences. Our passionate team takes pride in delivering customized design solutions, whether for homes or businesses, across India. Each project reflects our commitment to quality, innovation, and attention to detail.",
+   "Our work extends beyond just kitchens and wardrobes, weaving together furniture, decor and artistic accents with a unique narrative."
   ],
-  "image": "m002",
+  "image": "m024",
   "link": "LEARN MORE"
  },
  "services": {
-  "heading": "About Us",
+  "heading": "Our Projects",
   "items": [
    {
-    "title": "Our Process",
-    "text": "At Cutting Edge Design Studio, we believe that exceptional design goes beyond aesthetics – it’s about crafting spaces that enrich the lives of those who inhabit them. We take pride in our ability to deeply understand each client’s unique vision, offering bespoke solutions that blend practicality with breathtaking beauty. Our journey is marked by an unwavering commitment to pushing creative boundaries, while never losing sight of functionality. As we evolve, our mission remains constant: to create spaces that transcend expectations and leave an indelible impression on all who experience them.",
-    "image": "m036"
-   },
-   {
-    "title": "Our Values",
-    "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.",
-    "image": "m037"
-   },
-   {
-    "title": "Projects",
+    "title": "Isle of Sky",
     "text": "7500sqft at Financial District",
     "image": "m021"
    },
    {
-    "title": "Let’s Design Your Vision",
-    "text": "Reach Out to Create the Extraordinary!",
-    "image": "m045"
+    "title": "The Jasti Residence",
+    "text": "A 4800sqft apartment at Myscape Mea",
+    "image": "m004"
+   },
+   {
+    "title": "The Wave",
+    "text": "A 2800sqft Apartment at Aparna One",
+    "image": "m022"
+   },
+   {
+    "title": "The Neesh Residence",
+    "text": "A 4070sqft residence at My Home Bhooja",
+    "image": "m023"
+   },
+   {
+    "title": "The Aakriti Residence",
+    "text": "A 4070sqft apartment at My Home Bhooja",
+    "image": "m020"
+   },
+   {
+    "title": "The Shilpa Residence",
+    "text": "A 7500sqft Triplex at Kolla Luxuria",
+    "image": "m024"
+   },
+   {
+    "title": "The Vaikuntapuram",
+    "text": "A 7000sqft Duplex in Eluru",
+    "image": "m025"
+   },
+   {
+    "title": "The Kurra Residence",
+    "text": "A 6500sqft triplex at Fortune Esmeralda",
+    "image": "m026"
+   },
+   {
+    "title": "The Swasta Residence",
+    "text": "A 3500sqft residence at My Home Bhooja",
+    "image": "m027"
    }
   ]
  },
  "featured": {
-  "heading": "Our Projects",
+  "heading": "Where Every Detail Tells a Story",
   "images": [
-   "m003",
-   "m004",
+   "m002",
    "m005",
-   "m006",
-   "m007",
-   "m008"
+   "m009",
+   "m014",
+   "m018",
+   "m019"
   ]
  },
  "stats": {
@@ -97,21 +122,132 @@
    }
   ]
  },
- "gallery": {
-  "groups": [
+ "testimonials": {
+  "heading": "Testimonials",
+  "intro": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sed nisi vel nulla tincidunt iaculis. Proin efficitur ac tellus sed dignissim. Maecenas et sapien lacinia, consectetur odio sed, pretium arcu. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus.",
+  "items": [
    {
-    "title": "Our Projects",
-    "images": [
-     "m021",
-     "m004",
-     "m022",
-     "m023",
-     "m010",
-     "m024",
-     "m025",
-     "m026",
-     "m027"
+    "quote": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sed nisi vel nulla tincidunt iaculis. Proin efficitur ac tellus sed dignissim. Maecenas et sapien lacinia, consectetur odio sed, pretium arcu. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus.",
+    "name": "Penny Lawson Contractor",
+    "role": ""
+   },
+   {
+    "quote": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sed nisi vel nulla tincidunt iaculis. Proin efficitur ac tellus sed dignissim. Maecenas et sapien lacinia, consectetur odio sed, pretium arcu. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus.",
+    "name": "James Newton Contractor",
+    "role": ""
+   },
+   {
+    "quote": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sed nisi vel nulla tincidunt iaculis. Proin efficitur ac tellus sed dignissim. Maecenas et sapien lacinia, consectetur odio sed, pretium arcu. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus.",
+    "name": "Isaac Lucas Homeowner",
+    "role": ""
+   },
+   {
+    "quote": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sed nisi vel nulla tincidunt iaculis. Proin efficitur ac tellus sed dignissim. Maecenas et sapien lacinia, consectetur odio sed, pretium arcu. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus.",
+    "name": "Lisa Damian Architect",
+    "role": ""
+   }
+  ]
+ },
+ "aboutPage": {
+  "heading": "About Us",
+  "intro": [
+   "Founded in 2010, Cutting Edge Design Studio blends functionality, aesthetics, and visual appeal to transform spaces into immersive experiences. Our passionate team takes pride in delivering customized design solutions, whether for homes or businesses, across India. Each project reflects our commitment to quality, innovation, and attention to detail."
+  ],
+  "sections": [
+   {
+    "heading": "Our Process",
+    "paragraphs": [
+     "At Cutting Edge Design Studio, we believe that exceptional design goes beyond aesthetics – it’s about crafting spaces that enrich the lives of those who inhabit them. We take pride in our ability to deeply understand each client’s unique vision, offering bespoke solutions that blend practicality with breathtaking beauty. Our journey is marked by an unwavering commitment to pushing creative boundaries, while never losing sight of functionality. As we evolve, our mission remains constant: to create spaces that transcend expectations and leave an indelible impression on all who experience them."
     ]
+   },
+   {
+    "heading": "Category: Home Interiors",
+    "paragraphs": [
+     "The villa owners have always been in a search for aesthetic home designs. Those artistic themes, beautiful wallpapers villa interior designs, and glamorous mood lights have the potential to turn a bland home to an extravagant one. The changing decade will surely change the interior designing trends in India and abroad. Moreover, theme-based interior designs […]",
+     "Your home should tell the story who you are, and be a collection of what you love. ~Nate Berkus Houses dictate much about the people living in it and thus should be designed to bring out the utmost positivity and elegance. To Bring out the high quality interior designs Being more than just a bricked […]",
+     "Listen To This Post: A home is a very vital aspect of all of our lives. Everyone doesn’t get the opportunity of owning a house. Home is the one place where you can completely be yourself. You don’t have to worry about anything else in this world when you’re in your home. It is necessary that […]",
+     "Listen To This Post: The contemporary interior design or style has been in homes all over the world since the end of the 20th century. This design has survived the test of time and is still considered a modern option to choose from when you are renovating your house. The best part about this […]",
+     "Listen To This Post: The factor of love added with the concept of living in our dream house is the easiest way to bring happiness around. The field of interior design has been flourishing these days that any idea of yours can easily be made into reality. A lot of home interior designers in […]",
+     "Listen To This Post: Home is one of the most precious things a person beholds close to his or her heart. No place can beat the soothing feeling of a home. For this reason, a home is called home sweet home. Due to this lovely attachment to our house, we must keep our home […]",
+     "Listen To This Post: Lighting is a crucial part of interior design. It can add effect and enhance the beauty of a room. But what are the different kinds of lighting? How do we make them work? It isn’t as easy as buying a light bulb and fitting it in one corner of the […]",
+     "Listen To This Post: When styling your wardrobe, it important to make sure it doesn’t overcrowd the room. Having a walk-in wardrobe is a luxury that few can afford but that doesn’t mean you can’t have the elegance and beauty that comes with it! wardrobe designs for bedroom Indian laminate sheets have to meet […]",
+     "Listen To This Post: We spend most of our time in our living room or drawing room when we are at home. The living room can affect our mood and behaviour throughout the day and it could affect our work as well. There are a number of ways to make your drawing room seem […]",
+     "Listen to The Post: When we buy a newly constructed house, does it come with all the necessary interiors and beauty? Most of the cases, the answer is no. When you buy a newly constructed property, you only get empty houses with no wall paint, furniture, or even fancy doors. So, when you are […]"
+    ]
+   },
+   {
+    "heading": "Category: cowrking space interior designs",
+    "paragraphs": [
+     "Coworking spaces can have a great influence on your lives. These are the places where corporates will be working together, cultivating relations, meeting with the clients, and designing their future. The place where professionals will be carving a path towards their future should be beautifully designed to leave an incredible impression on the visitors. Coworking […]"
+    ]
+   },
+   {
+    "heading": "Category: Office interior designs",
+    "paragraphs": [
+     "Offices are pretty influential. A client walks into an office and immediately starts judging the services through the place’s interior. Those hefty board lighting, marble floors, luxurious furnishings, and much more say volumes about the office without speaking a word. Well, if this is the scenario, an office owner shouldn’t hesitate to contact a corporate […]",
+     "Listen To This Post: It is not unknown that the employees in a company or an organization spend most of their time in the office itself. It becomes like their second home. As an employee, wouldn’t you want to feel comfortable and happy in the environment that you are working in? Different aspects play […]",
+     "Listen To This Post: If someone is opting for the Best Office Interior Design Ideas to update and remodel the workspace, then there are certain things to be kept in mind. The customers, clients, vendors, and employees, all have equal contribution towards the upbringing of business. Hence, it’s important to plan crisply as per individual […]",
+     "The modern office-goer isn’t a drab, one dimensional being with no appreciation for art and other good things in life. Stark blue lights and cubicles are a thing of the past. Today’s workplaces have recognized their employees’ wellbeing and are moving along with time. Modern contemporary office interior design is the norm now, and if […]",
+     "Listen To This Post: The concept of an office has changed almost completely over the years and traditional office spaces are becoming a thing of the past. More and more offices and startups are choosing to work with co-working spaces where almost all amenities are provided to the company. But when we analyze this, […]",
+     "Listen To This Post: The office space is slowly evolving into a more friendly environment where employees can be more at ease. Co-working spaces are taking over the real estate market and the meeting rooms are shared between companies. It is often an advantage to have interior design ideas for conference rooms that meet […]",
+     "Listen To This Post: An office space needs to have Interior Designers for Commercial Space to find specific needs ranging from plants, bookshelves, couches, and other additional furniture. When relating the same to a house, everything from the paint and wallpaper is just a part of the interior designer’s portfolio. When taking an office space on […]"
+    ]
+   },
+   {
+    "heading": "Category: interior designs",
+    "paragraphs": [
+     "Listen To This Post: Your home is your sanctuary and is a representation of who you are. Villa interior design in Hyderabad is all about giving you the villa of your dreams. They know exactly what to place where and what kind of furniture or installation fits your aesthetic needs. Every villa is unique and should […]",
+     "Listen To This Post: Are you planning to decorate or redecorate your home or office space? Do you need a little help in deciding what to choose? If such is the case then relying upon the services of some of the best Interior Designers in Hyderabad can fulfill this objective. Of course, you […]",
+     "The kitchen is deemed as the most essential part of a house as it provides the source of energy for all of us. Also, anyone who is looking forward to a new house requires the kitchen to be well furnished, spacious and modern. The Amazing Kitchen Cupboard Interior Design plays a vital role here because they […]",
+     "Listen To This Post: It’s 2020, and interior design trends are becoming more beautiful than ever. The future of interior design is becoming an elegant spectrum that is slowly resonating with the need for 2020. So how do you find the best designs for the time being? How do we know that those interiors […]"
+    ]
+   },
+   {
+    "heading": "Category: kitchen interior designs",
+    "paragraphs": [
+     "Listen To This Post: “The food is as healthy as the kitchen” is a very accurate phrase. The kitchen resonates a lot when it comes to a home, how a kitchen looks and is maintained can tell the whole story. A beautiful looking kitchen is very pleasing to the eye and would also make […]",
+     "Listen to Post: Kitchens can make or break the beauty of the house. For this reason, when it comes to interior designing, the first priority is given to the kitchen decoration. People always look for small kitchen interior design ideas in Indian apartments that will transform the look of the house. In order to […]"
+    ]
+   }
+  ],
+  "images": [
+   "m036",
+   "m002",
+   "m037"
+  ]
+ },
+ "blog": {
+  "intro": [],
+  "posts": [
+   {
+    "image": "m039",
+    "title": "6 Easy Ways to Choose the Best Interior Design for Your Villa",
+    "text": "The villa owners have always been in a search for aesthetic home designs. Those artistic themes,…"
+   },
+   {
+    "image": "m040",
+    "title": "Best Co working Space Interior Designs By Cutting Edge",
+    "text": "Coworking spaces can have a great influence on your lives. These are the places where corporates…"
+   },
+   {
+    "image": "m041",
+    "title": "Great Tips for Bringing High Quality in Interior Design",
+    "text": "Your home should tell the story who you are, and be a collection of what you…"
+   },
+   {
+    "image": "m042",
+    "title": "Best Office Cabin Interior Designs 2020",
+    "text": "Offices are pretty influential. A client walks into an office and immediately starts judging the services…"
+   },
+   {
+    "image": "m043",
+    "title": "10 Tips to Design a Happier Home by Cutting Edge Design Studio",
+    "text": "Listen To This Post: A home is a very vital aspect of all of our lives.…"
+   },
+   {
+    "image": "m044",
+    "title": "Stylish Contemporary Interiors for Contemporary Homes",
+    "text": "Listen To This Post: The contemporary interior design or style has been in homes all…"
    }
   ]
  },
@@ -121,19 +257,19 @@
  },
  "labels": {
   "about": "About Us",
-  "services": "Services",
-  "gallery": "Projects",
+  "services": "Projects",
   "blog": "Blogs",
-  "contact": "Contact Us",
-  "home": "Home"
+  "contact": "Contact Us"
  },
  "footer": {
   "about": "Founded in 2010, Cutting Edge Design Studio blends functionality, aesthetics, and visual appeal to transform spaces into immersive experiences.",
   "services": [
-   "Our Process",
-   "Our Values",
-   "Projects",
-   "Let’s Design Your Vision"
+   "Isle of Sky",
+   "The Jasti Residence",
+   "The Wave",
+   "The Neesh Residence",
+   "The Aakriti Residence",
+   "The Shilpa Residence"
   ]
  },
  "images": [
@@ -145,144 +281,144 @@
    "alt": "Interior by CUTTING EDGE DESIGN STUDIO, photo 1"
   },
   {
-   "id": "m003",
-   "src": "/media/m003.webp",
-   "w": 1166,
-   "h": 1457,
-   "alt": "Interior by CUTTING EDGE DESIGN STUDIO, photo 2"
-  },
-  {
    "id": "m004",
    "src": "/media/m004.webp",
    "w": 1167,
    "h": 1459,
-   "alt": "Our Projects by CUTTING EDGE DESIGN STUDIO, photo 2"
+   "alt": "Interior by CUTTING EDGE DESIGN STUDIO, photo 2"
   },
   {
    "id": "m005",
    "src": "/media/m005.webp",
    "w": 1124,
    "h": 1574,
+   "alt": "Interior by CUTTING EDGE DESIGN STUDIO, photo 3"
+  },
+  {
+   "id": "m009",
+   "src": "/media/m009.webp",
+   "w": 1167,
+   "h": 1459,
    "alt": "Interior by CUTTING EDGE DESIGN STUDIO, photo 4"
   },
   {
-   "id": "m006",
-   "src": "/media/m006.webp",
+   "id": "m014",
+   "src": "/media/m014.webp",
    "w": 1168,
-   "h": 1752,
+   "h": 1460,
    "alt": "Interior by CUTTING EDGE DESIGN STUDIO, photo 5"
   },
   {
-   "id": "m007",
-   "src": "/media/m007.webp",
-   "w": 1124,
-   "h": 1573,
+   "id": "m018",
+   "src": "/media/m018.webp",
+   "w": 1168,
+   "h": 1460,
    "alt": "Interior by CUTTING EDGE DESIGN STUDIO, photo 6"
   },
   {
-   "id": "m008",
-   "src": "/media/m008.webp",
-   "w": 1168,
-   "h": 1460,
+   "id": "m019",
+   "src": "/media/m019.webp",
+   "w": 1136,
+   "h": 1704,
    "alt": "Interior by CUTTING EDGE DESIGN STUDIO, photo 7"
   },
   {
-   "id": "m010",
-   "src": "/media/m010.webp",
+   "id": "m020",
+   "src": "/media/m020.webp",
    "w": 1167,
    "h": 1459,
-   "alt": "Our Projects by CUTTING EDGE DESIGN STUDIO, photo 5"
+   "alt": "Interior by CUTTING EDGE DESIGN STUDIO, photo 8"
   },
   {
    "id": "m021",
    "src": "/media/m021.webp",
    "w": 1167,
    "h": 1634,
-   "alt": "Our Projects by CUTTING EDGE DESIGN STUDIO, photo 1"
+   "alt": "Interior by CUTTING EDGE DESIGN STUDIO, photo 9"
   },
   {
    "id": "m022",
    "src": "/media/m022.webp",
    "w": 1154,
    "h": 1731,
-   "alt": "Our Projects by CUTTING EDGE DESIGN STUDIO, photo 3"
+   "alt": "Interior by CUTTING EDGE DESIGN STUDIO, photo 10"
   },
   {
    "id": "m023",
    "src": "/media/m023.webp",
    "w": 1164,
    "h": 1455,
-   "alt": "Our Projects by CUTTING EDGE DESIGN STUDIO, photo 4"
+   "alt": "Interior by CUTTING EDGE DESIGN STUDIO, photo 11"
   },
   {
    "id": "m024",
    "src": "/media/m024.webp",
    "w": 1920,
    "h": 2400,
-   "alt": "Our Projects by CUTTING EDGE DESIGN STUDIO, photo 6"
+   "alt": "Interior by CUTTING EDGE DESIGN STUDIO, photo 12"
   },
   {
    "id": "m025",
    "src": "/media/m025.webp",
    "w": 1159,
    "h": 1448,
-   "alt": "Our Projects by CUTTING EDGE DESIGN STUDIO, photo 7"
+   "alt": "Interior by CUTTING EDGE DESIGN STUDIO, photo 13"
   },
   {
    "id": "m026",
    "src": "/media/m026.webp",
    "w": 1920,
    "h": 2400,
-   "alt": "Our Projects by CUTTING EDGE DESIGN STUDIO, photo 8"
+   "alt": "Interior by CUTTING EDGE DESIGN STUDIO, photo 14"
   },
   {
    "id": "m027",
    "src": "/media/m027.webp",
    "w": 982,
    "h": 1227,
-   "alt": "Our Projects by CUTTING EDGE DESIGN STUDIO, photo 9"
+   "alt": "Interior by CUTTING EDGE DESIGN STUDIO, photo 15"
   },
   {
    "id": "m028",
    "src": "/media/m028.webp",
    "w": 1707,
    "h": 2560,
-   "alt": "Frequently Asked Questions by CUTTING EDGE DESIGN STUDIO, photo 8"
+   "alt": "Frequently Asked Questions by CUTTING EDGE DESIGN STUDIO, photo 4"
   },
   {
    "id": "m029",
    "src": "/media/m029.webp",
-   "w": 1707,
+   "w": 1829,
    "h": 2560,
    "alt": "Frequently Asked Questions by CUTTING EDGE DESIGN STUDIO, photo 7"
   },
   {
    "id": "m030",
    "src": "/media/m030.webp",
-   "w": 1829,
+   "w": 1697,
    "h": 2560,
-   "alt": "Frequently Asked Questions by CUTTING EDGE DESIGN STUDIO, photo 1"
+   "alt": "Frequently Asked Questions by CUTTING EDGE DESIGN STUDIO, photo 8"
   },
   {
    "id": "m031",
    "src": "/media/m031.webp",
-   "w": 1829,
+   "w": 1707,
    "h": 2560,
-   "alt": "Frequently Asked Questions by CUTTING EDGE DESIGN STUDIO, photo 4"
+   "alt": "Frequently Asked Questions by CUTTING EDGE DESIGN STUDIO, photo 3"
   },
   {
    "id": "m032",
    "src": "/media/m032.webp",
    "w": 1707,
    "h": 2560,
-   "alt": "Frequently Asked Questions by CUTTING EDGE DESIGN STUDIO, photo 6"
+   "alt": "Frequently Asked Questions by CUTTING EDGE DESIGN STUDIO, photo 5"
   },
   {
    "id": "m033",
    "src": "/media/m033.webp",
-   "w": 1707,
+   "w": 1829,
    "h": 2560,
-   "alt": "Frequently Asked Questions by CUTTING EDGE DESIGN STUDIO, photo 5"
+   "alt": "Frequently Asked Questions by CUTTING EDGE DESIGN STUDIO, photo 1"
   },
   {
    "id": "m034",
@@ -294,9 +430,9 @@
   {
    "id": "m035",
    "src": "/media/m035.webp",
-   "w": 1697,
+   "w": 1707,
    "h": 2560,
-   "alt": "Frequently Asked Questions by CUTTING EDGE DESIGN STUDIO, photo 3"
+   "alt": "Frequently Asked Questions by CUTTING EDGE DESIGN STUDIO, photo 6"
   },
   {
    "id": "m036",
@@ -320,11 +456,53 @@
    "alt": "Blogs by CUTTING EDGE DESIGN STUDIO, photo 1"
   },
   {
+   "id": "m039",
+   "src": "/media/m039.webp",
+   "w": 1200,
+   "h": 628,
+   "alt": "Interior by CUTTING EDGE DESIGN STUDIO, photo 27"
+  },
+  {
+   "id": "m040",
+   "src": "/media/m040.webp",
+   "w": 1200,
+   "h": 628,
+   "alt": "Interior by CUTTING EDGE DESIGN STUDIO, photo 28"
+  },
+  {
+   "id": "m041",
+   "src": "/media/m041.webp",
+   "w": 1200,
+   "h": 628,
+   "alt": "Interior by CUTTING EDGE DESIGN STUDIO, photo 29"
+  },
+  {
+   "id": "m042",
+   "src": "/media/m042.webp",
+   "w": 1200,
+   "h": 628,
+   "alt": "Interior by CUTTING EDGE DESIGN STUDIO, photo 30"
+  },
+  {
+   "id": "m043",
+   "src": "/media/m043.webp",
+   "w": 1200,
+   "h": 628,
+   "alt": "Interior by CUTTING EDGE DESIGN STUDIO, photo 31"
+  },
+  {
+   "id": "m044",
+   "src": "/media/m044.webp",
+   "w": 1200,
+   "h": 628,
+   "alt": "Interior by CUTTING EDGE DESIGN STUDIO, photo 32"
+  },
+  {
    "id": "m045",
    "src": "/media/m045.webp",
    "w": 1600,
    "h": 1067,
-   "alt": "Interior by CUTTING EDGE DESIGN STUDIO, photo 27"
+   "alt": "Let’s Design Your Vision by CUTTING EDGE DESIGN STUDIO, photo 1"
   }
  ],
  "pages": [
@@ -338,28 +516,28 @@
    "path": "/about-us",
    "from": "/about-us",
    "label": "About",
-   "kind": "services",
+   "kind": "about",
    "more": "about-us-more"
   },
   {
    "path": "/blogs",
    "from": "/blogs",
    "label": "Blogs",
-   "kind": "page",
-   "ref": "blogs"
+   "kind": "blog",
+   "more": "blogs-more"
   },
   {
    "path": "/contact",
    "from": "/contact",
    "label": "Contact",
-   "kind": "contact"
+   "kind": "contact",
+   "more": "contact-more"
   },
   {
    "path": "/projects",
    "from": "/projects",
    "label": "Projects",
-   "kind": "gallery",
-   "more": "projects-more"
+   "kind": "services"
   },
   {
    "path": "/easy-ways-to-choose-the-best-interior-design-for-your-villa",
@@ -730,10 +908,17 @@
   {
    "id": "about-us-more",
    "title": "About",
-   "intro": [
-    "Lorem ipsum dolor sit amet, consec tetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis."
-   ],
+   "intro": [],
    "sections": [
+    {
+     "heading": "Our Values",
+     "paragraphs": [
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.",
+      "Lorem ipsum dolor sit amet, consec tetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis."
+     ],
+     "list": [],
+     "images": []
+    },
     {
      "heading": "Frequently Asked Questions",
      "paragraphs": [
@@ -742,14 +927,14 @@
      ],
      "list": [],
      "images": [
-      "m030",
-      "m034",
-      "m035",
-      "m031",
       "m033",
+      "m034",
+      "m031",
+      "m028",
       "m032",
+      "m035",
       "m029",
-      "m028"
+      "m030"
      ]
     }
    ],
@@ -769,80 +954,22 @@
    ]
   },
   {
-   "id": "blogs",
+   "id": "blogs-more",
    "title": "Blogs",
    "intro": [],
    "sections": [
     {
      "heading": "",
-     "paragraphs": [
-      "26 Aug"
-     ],
+     "paragraphs": [],
      "list": [],
      "images": [
       "m038"
      ]
     },
     {
-     "heading": "6 Easy Ways to Choose the Best Interior Design for Your Villa",
-     "paragraphs": [
-      "The villa owners have always been in a search for aesthetic home designs. Those artistic themes,…",
-      "READ MORE",
-      "25 Aug"
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "Best Co working Space Interior Designs By Cutting Edge",
-     "paragraphs": [
-      "Coworking spaces can have a great influence on your lives. These are the places where corporates…",
-      "23 Aug"
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "Great Tips for Bringing High Quality in Interior Design",
-     "paragraphs": [
-      "Your home should tell the story who you are, and be a collection of what you…",
-      "21 Aug"
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "Best Office Cabin Interior Designs 2020",
-     "paragraphs": [
-      "Offices are pretty influential. A client walks into an office and immediately starts judging the services…",
-      "27 Jul"
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "10 Tips to Design a Happier Home by Cutting Edge Design Studio",
-     "paragraphs": [
-      "Listen To This Post: A home is a very vital aspect of all of our lives.…",
-      "26 Jul"
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "Stylish Contemporary Interiors for Contemporary Homes",
-     "paragraphs": [
-      "Listen To This Post: The contemporary interior design or style has been in homes all…",
-      "25 Jul"
-     ],
-     "list": [],
-     "images": []
-    },
-    {
      "heading": "Beautiful Villa Interior Design in Hyderabad With Custom Elements",
      "paragraphs": [
-      "Listen To This Post: Your home is your sanctuary and is a representation of who you…",
-      "24 Jul"
+      "Listen To This Post: Your home is your sanctuary and is a representation of who you…"
      ],
      "list": [],
      "images": []
@@ -850,8 +977,7 @@
     {
      "heading": "Essential Checklist for Your Office Interior Design in Hyderabad",
      "paragraphs": [
-      "Listen To This Post: It is not unknown that the employees in a company or…",
-      "26 Mar"
+      "Listen To This Post: It is not unknown that the employees in a company or…"
      ],
      "list": [],
      "images": []
@@ -859,8 +985,7 @@
     {
      "heading": "Latest home office designs 2020",
      "paragraphs": [
-      "Listen To This Post: The factor of love added with the concept of living in…",
-      "19 Mar"
+      "Listen To This Post: The factor of love added with the concept of living in…"
      ],
      "list": [],
      "images": []
@@ -868,8 +993,7 @@
     {
      "heading": "Best Office Interior Design Ideas to Increase Productivity",
      "paragraphs": [
-      "Listen To This Post: If someone is opting for the Best Office Interior Design Ideas to…",
-      "12 Mar"
+      "Listen To This Post: If someone is opting for the Best Office Interior Design Ideas to…"
      ],
      "list": [],
      "images": []
@@ -877,8 +1001,7 @@
     {
      "heading": "5 Different Types of Interior Designs",
      "paragraphs": [
-      "Listen To This Post: Are you planning to decorate or redecorate your home or…",
-      "06 Mar"
+      "Listen To This Post: Are you planning to decorate or redecorate your home or…"
      ],
      "list": [],
      "images": []
@@ -890,71 +1013,29 @@
      ],
      "list": [],
      "images": []
-    },
-    {
-     "heading": "Always helping you craft the best houses",
-     "paragraphs": [
-      "GET STARTED",
-      "LEARN MORE"
-     ],
-     "list": [],
-     "images": []
     }
    ],
    "faq": []
   },
   {
-   "id": "projects-more",
-   "title": "Projects",
+   "id": "contact-more",
+   "title": "Contact",
    "intro": [],
    "sections": [
     {
-     "heading": "The Jasti Residence",
-     "paragraphs": [
-      "A 4800sqft apartment at Myscape Mea"
-     ],
+     "heading": "Let’s Design Your Vision",
+     "paragraphs": [],
      "list": [],
-     "images": []
+     "images": [
+      "m045"
+     ]
     },
     {
-     "heading": "The Wave",
-     "paragraphs": [
-      "A 2800sqft Apartment at Aparna One"
+     "heading": "Contact Info",
+     "paragraphs": [],
+     "list": [
+      "(+91) 9618044567"
      ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "The Neesh Residence",
-     "paragraphs": [
-      "A 4070sqft residence at My Home Bhooja"
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "The Aakriti Residence",
-     "paragraphs": [
-      "A 4070sqft apartment at My Home Bhooja"
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "The Shilpa Residence",
-     "paragraphs": [
-      "A 7500sqft Triplex at Kolla Luxuria"
-     ],
-     "list": [],
-     "images": []
-    },
-    {
-     "heading": "The Kurra Residence",
-     "paragraphs": [
-      "A 6500sqft triplex at Fortune Esmeralda",
-      "A 3500sqft residence at My Home Bhooja"
-     ],
-     "list": [],
      "images": []
     }
    ],

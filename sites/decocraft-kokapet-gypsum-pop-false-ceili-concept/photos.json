@@ -1,16 +1,16 @@
 {
  "source": "gemini-3.8-flash",
  "hero": "m023",
- "intro": "m021",
+ "intro": "m020",
  "featured": [
-  "m026",
-  "m027",
   "m025",
+  "m026",
   "m028",
-  "m014",
+  "m021",
   "m029",
-  "m010",
-  "m005"
+  "m030",
+  "m005",
+  "m024"
  ],
  "logos": [],
  "people": [
@@ -21,8 +21,7 @@
   "m015",
   "m019",
   "m022",
-  "m031",
   "m035"
  ],
- "notes": "Good selection of false ceiling and full interior fit-out projects with several high-resolution options."
+ "notes": "Good selection of false ceiling and interior finishing project photos with several high-resolution options."
 }

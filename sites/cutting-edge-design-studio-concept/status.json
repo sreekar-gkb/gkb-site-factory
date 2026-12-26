@@ -1,5 +1,5 @@
 {
- "started": "2026-12-14T00:31:41.732Z",
+ "started": "2026-12-26T00:31:48.850Z",
  "steps": [
   {
    "name": "Pick the next business",
@@ -16,49 +16,43 @@
   {
    "name": "Screenshot their current site",
    "ok": true,
-   "seconds": 913,
+   "seconds": 921,
    "exit": 0
   },
   {
    "name": "AI content map",
    "ok": true,
-   "seconds": 296,
+   "seconds": 587,
    "exit": 0
   },
   {
    "name": "AI design spec",
    "ok": true,
-   "seconds": 10,
+   "seconds": 7,
    "exit": 0
   },
   {
    "name": "Build the site",
    "ok": true,
-   "seconds": 26,
+   "seconds": 28,
    "exit": 0
   },
   {
    "name": "Verify (16 checks)",
-   "ok": true,
-   "seconds": 451,
-   "exit": 0
+   "ok": false,
+   "seconds": 450,
+   "exit": 1
   },
   {
-   "name": "Looks different from earlier sites",
-   "ok": true,
+   "name": "Automatic fix 1 (16 checks)",
+   "ok": false,
    "seconds": 0,
-   "exit": 0
+   "exit": 3
   },
   {
    "name": "Side-by-side comparison",
    "ok": true,
-   "seconds": 30,
-   "exit": 0
-  },
-  {
-   "name": "AI design review",
-   "ok": true,
-   "seconds": 94,
+   "seconds": 37,
    "exit": 0
   }
  ],
@@ -67,8 +61,11 @@
    "name": "CUTTING EDGE DESIGN STUDIO",
    "website": "https://cuttingedgeds.com/",
    "outcome": "failed",
-   "why": "design review says hold: Worse than their site: home-desktop (second model: home-desktop). Both reviewers flagged: home-desktop.",
-   "minutes": 38
+   "why": "verification failed",
+   "failedChecks": [
+    "demo chat assistant opens and answers from site facts"
+   ],
+   "minutes": 41
   }
  ],
  "target": {
@@ -85,7 +82,17 @@
    "photos": 41
   }
  },
+ "degraded": [
+  {
+   "name": "Verify (16 checks)",
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 1 (16 checks)",
+   "exit": 3
+  }
+ ],
  "outcome": "failed",
- "why": "design review says hold: Worse than their site: home-desktop (second model: home-desktop). Both reviewers flagged: home-desktop.",
- "finished": "2026-12-14T01:09:16.356Z"
+ "why": "verification failed",
+ "finished": "2026-12-26T01:12:53.732Z"
 }
