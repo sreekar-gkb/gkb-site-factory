@@ -1,0 +1,422 @@
+{
+ "decorative": [
+  "m013"
+ ],
+ "business": {
+  "phones": [
+   "9063934545",
+   "9063933321",
+   "8349871153"
+  ],
+  "emails": [
+   "info@nainteriorstudio.in"
+  ],
+  "address": [
+   "/",
+   47
+  ]
+ },
+ "description": [
+  "/",
+  7
+ ],
+ "hero": {
+  "heading": [
+   "/",
+   2
+  ],
+  "sub": [
+   "/",
+   3
+  ],
+  "image": "m001",
+  "ctas": [
+   "Call Now",
+   "Explore Our Work"
+  ]
+ },
+ "stats": {
+  "items": [
+   [
+    "10%",
+    "/terms-conditions",
+    14
+   ],
+   [
+    "40%",
+    "/terms-conditions",
+    17
+   ],
+   [
+    "10%",
+    "/terms-conditions",
+    20
+   ]
+  ]
+ },
+ "intro": {
+  "eyebrow": "About",
+  "heading": [
+   "/about",
+   2
+  ],
+  "paragraphs": [
+   [
+    "/about",
+    3
+   ],
+   [
+    "/",
+    7
+   ]
+  ],
+  "image": "m014",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": [
+   "/services",
+   2
+  ],
+  "items": [
+   {
+    "title": [
+     "/services",
+     4
+    ]
+   },
+   {
+    "title": [
+     "/services",
+     7
+    ]
+   },
+   {
+    "title": [
+     "/services",
+     10
+    ]
+   },
+   {
+    "title": [
+     "/services",
+     13
+    ]
+   },
+   {
+    "title": [
+     "/services",
+     16
+    ]
+   },
+   {
+    "title": [
+     "/services",
+     18
+    ]
+   },
+   {
+    "title": [
+     "/services",
+     20
+    ]
+   },
+   {
+    "title": [
+     "/services",
+     22
+    ]
+   },
+   {
+    "title": [
+     "/services",
+     24
+    ]
+   },
+   {
+    "title": [
+     "/services",
+     27
+    ]
+   },
+   {
+    "title": [
+     "/services",
+     29
+    ]
+   },
+   {
+    "title": [
+     "/services",
+     31
+    ]
+   },
+   {
+    "title": [
+     "/services",
+     33
+    ]
+   },
+   {
+    "title": [
+     "/services",
+     35
+    ]
+   },
+   {
+    "title": [
+     "/services",
+     37
+    ]
+   },
+   {
+    "title": [
+     "/services",
+     39
+    ]
+   },
+   {
+    "title": [
+     "/services",
+     41
+    ]
+   }
+  ]
+ },
+ "process": {
+  "heading": [
+   "/",
+   34
+  ],
+  "steps": [
+   [
+    [
+     "/",
+     36
+    ],
+    [
+     "/",
+     37
+    ]
+   ],
+   [
+    [
+     "/",
+     38
+    ],
+    [
+     "/",
+     39
+    ]
+   ],
+   [
+    [
+     "/",
+     40
+    ],
+    [
+     "/",
+     41
+    ]
+   ]
+  ]
+ },
+ "highlights": {
+  "heading": [
+   "/about",
+   12
+  ],
+  "items": [
+   {
+    "title": [
+     "/about",
+     14
+    ],
+    "text": [
+     "/about",
+     15
+    ]
+   },
+   {
+    "title": [
+     "/about",
+     16
+    ],
+    "text": [
+     "/about",
+     17
+    ]
+   },
+   {
+    "title": [
+     "/about",
+     18
+    ],
+    "text": [
+     "/about",
+     19
+    ]
+   },
+   {
+    "title": [
+     "/about",
+     20
+    ],
+    "text": [
+     "/about",
+     21
+    ]
+   }
+  ]
+ },
+ "featured": {
+  "heading": [
+   "/",
+   5
+  ],
+  "images": [
+   "m001",
+   "m002",
+   "m003",
+   "m004",
+   "m005",
+   "m006"
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": [
+     "/portfolio",
+     2
+    ],
+    "images": [
+     "m017",
+     "m018",
+     "m019",
+     "m020",
+     "m021",
+     "m022",
+     "m023",
+     "m024",
+     "m025",
+     "m026"
+    ]
+   }
+  ]
+ },
+ "aboutPage": {
+  "heading": [
+   "/about",
+   2
+  ],
+  "intro": [
+   [
+    "/about",
+    3
+   ],
+   [
+    "/about",
+    6
+   ]
+  ],
+  "sections": [
+   {
+    "heading": [
+     "/about",
+     12
+    ],
+    "paragraphs": [
+     [
+      "/about",
+      13
+     ],
+     [
+      "/about",
+      14
+     ],
+     [
+      "/about",
+      15
+     ],
+     [
+      "/about",
+      16
+     ],
+     [
+      "/about",
+      17
+     ],
+     [
+      "/about",
+      18
+     ],
+     [
+      "/about",
+      19
+     ],
+     [
+      "/about",
+      20
+     ],
+     [
+      "/about",
+      21
+     ]
+    ]
+   }
+  ],
+  "images": [
+   "m014"
+  ]
+ },
+ "contact": {
+  "heading": [
+   "/",
+   42
+  ],
+  "intro": [
+   "/",
+   44
+  ]
+ },
+ "labels": {
+  "about": "About",
+  "services": "Services",
+  "process": "Our Process",
+  "gallery": "Portfolio",
+  "contact": "Contact Us"
+ },
+ "footer": {
+  "about": [
+   "/",
+   5
+  ],
+  "services": [
+   [
+    "/services",
+    4
+   ],
+   [
+    "/services",
+    7
+   ],
+   [
+    "/services",
+    10
+   ],
+   [
+    "/services",
+    13
+   ],
+   [
+    "/services",
+    16
+   ],
+   [
+    "/services",
+    18
+   ]
+  ]
+ }
+}

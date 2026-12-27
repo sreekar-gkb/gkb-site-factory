@@ -1,0 +1,47 @@
+{
+ "passed": true,
+ "limit": {
+  "structure": 0.93,
+  "colour": 0.96
+ },
+ "compared": 22,
+ "closest": [
+  {
+   "site": "sn-space-studio-concept",
+   "desktop": {
+    "structure": 0.907,
+    "colour": 0.949
+   },
+   "phone": {
+    "structure": 0.874,
+    "colour": 0.93
+   },
+   "tooAlike": false
+  },
+  {
+   "site": "vicky-infra-design-studio-concept",
+   "desktop": {
+    "structure": 0.884,
+    "colour": 0.947
+   },
+   "phone": {
+    "structure": 0.892,
+    "colour": 0.93
+   },
+   "tooAlike": false
+  },
+  {
+   "site": "vamshi-interiors-concept",
+   "desktop": {
+    "structure": 0.607,
+    "colour": 0.922
+   },
+   "phone": {
+    "structure": 0.721,
+    "colour": 0.64
+   },
+   "tooAlike": false
+  }
+ ],
+ "alike": []
+}

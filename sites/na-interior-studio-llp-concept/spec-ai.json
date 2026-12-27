@@ -1,0 +1,592 @@
+{
+ "brandTheme": {
+  "fonts": "Poppins (theirs: {\"heading\":\"Poppins, Arial, sans-serif\",\"body\":\"Poppins, Arial, sans-serif\"})",
+  "mode": "light",
+  "ground": "(model)",
+  "measured": {
+   "mode": "light",
+   "light": 1,
+   "main": "#f8f7f2",
+   "dark": ""
+  }
+ },
+ "brandColours": [],
+ "round1": {
+  "choice": {
+   "accent": "#2b2b2b",
+   "ground": "charcoal",
+   "fontPair": "own-poppins",
+   "motion": "drift",
+   "radius": "soft",
+   "mode": "light",
+   "rhythm": "ground-first",
+   "shape": "soft",
+   "cards": "outline",
+   "buttons": "pill",
+   "heads": "italic",
+   "eyebrow": "dot",
+   "texture": "grain",
+   "recipe": {
+    "hero": "frame",
+    "about": "stack",
+    "services": "rail",
+    "highlights": "split",
+    "projects": "mosaic",
+    "stats": "cards",
+    "process": "steps",
+    "reviews": "spotlight",
+    "logos": "cards",
+    "cta": "card",
+    "pageHero": "centered",
+    "footer": "panel"
+   },
+   "params": {
+    "hero": {
+     "flip": "no",
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    },
+    "about": {
+     "flip": "no",
+     "orn": "line",
+     "plane": "layered"
+    },
+    "services": {
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    },
+    "highlights": {
+     "flip": "no",
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    },
+    "projects": {
+     "orn": "none",
+     "align": "center",
+     "plane": "layered"
+    },
+    "stats": {
+     "orn": "line",
+     "align": "center",
+     "plane": "flat"
+    },
+    "process": {
+     "flip": "no",
+     "orn": "line",
+     "plane": "layered"
+    },
+    "reviews": {
+     "orn": "none",
+     "align": "center"
+    },
+    "logos": {
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    },
+    "cta": {
+     "flip": "no",
+     "orn": "grid",
+     "align": "center",
+     "plane": "layered"
+    },
+    "pageHero": {
+     "ratio": "auto",
+     "orn": "grid",
+     "plane": "flat"
+    },
+    "footer": {
+     "orn": "grid",
+     "align": "start",
+     "plane": "layered"
+    },
+    "motion": {
+     "reveal": "slide",
+     "pace": "even"
+    }
+   },
+   "why": "A muted charcoal palette with soft rounded forms, elegant italic headings and subtle grain texture creates a premium, timeless feel that highlights NA Interior Studio’s refined residential and commercial design expertise.",
+   "model": "openai/gpt-oss-120b"
+  },
+  "problems": []
+ },
+ "layouts": {
+  "hero": {
+   "variant": "frame",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "why": "editorial is used by sn-space-studio-concept (no unused variant suits their content)"
+  },
+  "about": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "services": {
+   "variant": "rail",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "highlights": {
+   "variant": "split",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "projects": {
+   "variant": "mosaic",
+   "params": {
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "stats": {
+   "variant": "cards",
+   "params": {
+    "orn": "line",
+    "align": "center",
+    "plane": "flat"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "process": {
+   "variant": "steps",
+   "params": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "layered"
+   },
+   "why": "model"
+  },
+  "reviews": {
+   "variant": "spotlight",
+   "shown": false
+  },
+  "logos": {
+   "variant": "cards",
+   "shown": false
+  },
+  "cta": {
+   "variant": "card",
+   "params": {
+    "flip": "no",
+    "orn": "grid",
+    "align": "center",
+    "plane": "layered"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "pageHero": {
+   "variant": "centered",
+   "params": {
+    "ratio": "auto",
+    "orn": "grid",
+    "plane": "flat"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "footer": {
+   "variant": "panel",
+   "params": {
+    "orn": "grid",
+    "align": "start",
+    "plane": "layered"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "motion": {
+   "variant": "drift",
+   "params": {
+    "reveal": "slide",
+    "pace": "even"
+   },
+   "why": "model variant, parameters changed"
+  }
+ },
+ "capacity": {
+  "hero": {
+   "variants": 9,
+   "unusedVariants": 0,
+   "layouts": 324,
+   "usedLayouts": 23,
+   "unusedLayouts": 301
+  },
+  "about": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 312,
+   "usedLayouts": 21,
+   "unusedLayouts": 291
+  },
+  "services": {
+   "variants": 8,
+   "unusedVariants": 0,
+   "layouts": 352,
+   "usedLayouts": 23,
+   "unusedLayouts": 329
+  },
+  "highlights": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 156,
+   "usedLayouts": 14,
+   "unusedLayouts": 142
+  },
+  "projects": {
+   "variants": 8,
+   "unusedVariants": 0,
+   "layouts": 352,
+   "usedLayouts": 16,
+   "unusedLayouts": 336
+  },
+  "stats": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 114,
+   "usedLayouts": 17,
+   "unusedLayouts": 97
+  },
+  "process": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 88,
+   "usedLayouts": 10,
+   "unusedLayouts": 78
+  },
+  "reviews": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 128,
+   "usedLayouts": 10,
+   "unusedLayouts": 118
+  },
+  "logos": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 64,
+   "usedLayouts": 6,
+   "unusedLayouts": 58
+  },
+  "cta": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 88,
+   "usedLayouts": 23,
+   "unusedLayouts": 65
+  },
+  "pageHero": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 154,
+   "usedLayouts": 22,
+   "unusedLayouts": 132
+  },
+  "footer": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 56,
+   "usedLayouts": 22,
+   "unusedLayouts": 34
+  },
+  "motion": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 48,
+   "usedLayouts": 23,
+   "unusedLayouts": 25
+  }
+ },
+ "spec": {
+  "palette": {
+   "bg": "#121314",
+   "surface": "#1b1d1d",
+   "raised": "#242728",
+   "ink": "#e9eff2",
+   "muted": "#a1abaf",
+   "accent": "#2b2b2b",
+   "accentInk": "#ffffff",
+   "accentText": "#919191",
+   "paper": "#f4f4f4",
+   "paperInk": "#171a1c",
+   "paperMuted": "#5e656a",
+   "paperAccent": "#2b2b2b"
+  },
+  "fonts": {
+   "display": "Poppins",
+   "body": "Poppins",
+   "css": "https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap",
+   "weight": 600
+  },
+  "motion": "drift",
+  "radius": "soft",
+  "home": "practice",
+  "pageImages": {
+   "about": "m018",
+   "products": "m022",
+   "services": "m019",
+   "process": "m001",
+   "careers": "m014",
+   "gallery": "m015",
+   "clients": "m006",
+   "team": "m020",
+   "news": "m002",
+   "blog": "m003",
+   "contact": "m004"
+  },
+  "fontPair": "own-poppins",
+  "ground": "charcoal",
+  "brandAccent": "#2b2b2b",
+  "mode": "light",
+  "rhythm": "ground-first",
+  "shape": "soft",
+  "cards": "outline",
+  "buttons": "pill",
+  "heads": "italic",
+  "eyebrow": "dot",
+  "texture": "grain",
+  "recipe": {
+   "hero": "frame",
+   "about": "stack",
+   "services": "rail",
+   "highlights": "split",
+   "projects": "mosaic",
+   "stats": "cards",
+   "process": "steps",
+   "reviews": "spotlight",
+   "logos": "cards",
+   "cta": "card",
+   "pageHero": "centered",
+   "footer": "panel"
+  },
+  "params": {
+   "hero": {
+    "flip": "no",
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "about": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "layered"
+   },
+   "services": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "highlights": {
+    "flip": "no",
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "projects": {
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   },
+   "stats": {
+    "orn": "line",
+    "align": "center",
+    "plane": "flat"
+   },
+   "process": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "layered"
+   },
+   "reviews": {
+    "orn": "none",
+    "align": "center"
+   },
+   "logos": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "cta": {
+    "flip": "no",
+    "orn": "grid",
+    "align": "center",
+    "plane": "layered"
+   },
+   "pageHero": {
+    "ratio": "auto",
+    "orn": "grid",
+    "plane": "flat"
+   },
+   "footer": {
+    "orn": "grid",
+    "align": "start",
+    "plane": "layered"
+   },
+   "motion": {
+    "reveal": "slide",
+    "pace": "even"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "frame",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    }
+   },
+   "about": {
+    "variant": "stack",
+    "params": {
+     "flip": "no",
+     "orn": "line",
+     "plane": "layered"
+    }
+   },
+   "services": {
+    "variant": "rail",
+    "params": {
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "highlights": {
+    "variant": "split",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "projects": {
+    "variant": "mosaic",
+    "params": {
+     "orn": "none",
+     "align": "center",
+     "plane": "layered"
+    }
+   },
+   "stats": {
+    "variant": "cards",
+    "params": {
+     "orn": "line",
+     "align": "center",
+     "plane": "flat"
+    }
+   },
+   "process": {
+    "variant": "steps",
+    "params": {
+     "flip": "no",
+     "orn": "line",
+     "plane": "layered"
+    }
+   },
+   "reviews": null,
+   "logos": null,
+   "cta": {
+    "variant": "card",
+    "params": {
+     "flip": "no",
+     "orn": "grid",
+     "align": "center",
+     "plane": "layered"
+    }
+   },
+   "pageHero": {
+    "variant": "centered",
+    "params": {
+     "ratio": "auto",
+     "orn": "grid",
+     "plane": "flat"
+    }
+   },
+   "footer": {
+    "variant": "panel",
+    "params": {
+     "orn": "grid",
+     "align": "start",
+     "plane": "layered"
+    }
+   },
+   "motion": {
+    "variant": "drift",
+    "params": {
+     "reveal": "slide",
+     "pace": "even"
+    }
+   }
+  },
+  "note": "A muted charcoal palette with soft rounded forms, elegant italic headings and subtle grain texture creates a premium, timeless feel that highlights NA Interior Studio’s refined residential and commercial design expertise. (chosen by openai/gpt-oss-120b; brand colours none)"
+ },
+ "contrast": [
+  {
+   "pair": "ink on bg",
+   "ratio": 16.03
+  },
+  {
+   "pair": "muted on bg",
+   "ratio": 7.94
+  },
+  {
+   "pair": "muted on surface",
+   "ratio": 7.22
+  },
+  {
+   "pair": "accentText on bg",
+   "ratio": 5.9
+  },
+  {
+   "pair": "accentText on surface",
+   "ratio": 5.37
+  },
+  {
+   "pair": "accentInk on accent",
+   "ratio": 14.16
+  },
+  {
+   "pair": "paperInk on paper",
+   "ratio": 15.9
+  },
+  {
+   "pair": "paperMuted on paper",
+   "ratio": 5.39
+  },
+  {
+   "pair": "paperAccent on paper",
+   "ratio": 12.87
+  },
+  {
+   "pair": "paperMuted on paperSurface",
+   "ratio": 4.7
+  },
+  {
+   "pair": "paperAccent on paperSurface",
+   "ratio": 11.24
+  }
+ ]
+}

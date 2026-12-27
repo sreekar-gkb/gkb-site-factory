@@ -1,0 +1,226 @@
+{
+ "palette": {
+  "bg": "#121314",
+  "surface": "#1b1d1d",
+  "raised": "#242728",
+  "ink": "#e9eff2",
+  "muted": "#a1abaf",
+  "accent": "#2b2b2b",
+  "accentInk": "#ffffff",
+  "accentText": "#919191",
+  "paper": "#f4f4f4",
+  "paperInk": "#171a1c",
+  "paperMuted": "#5e656a",
+  "paperAccent": "#2b2b2b"
+ },
+ "fonts": {
+  "display": "Poppins",
+  "body": "Poppins",
+  "css": "https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap",
+  "weight": 600
+ },
+ "motion": "drift",
+ "radius": "soft",
+ "home": "practice",
+ "pageImages": {
+  "about": "m018",
+  "products": "m022",
+  "services": "m019",
+  "process": "m001",
+  "careers": "m006",
+  "gallery": "m006",
+  "clients": "m006",
+  "team": "m020",
+  "news": "m006",
+  "blog": "m006",
+  "contact": "m006"
+ },
+ "fontPair": "own-poppins",
+ "ground": "charcoal",
+ "brandAccent": "#2b2b2b",
+ "mode": "light",
+ "rhythm": "ground-first",
+ "shape": "soft",
+ "cards": "outline",
+ "buttons": "pill",
+ "heads": "italic",
+ "eyebrow": "dot",
+ "texture": "grain",
+ "recipe": {
+  "hero": "frame",
+  "about": "stack",
+  "services": "rail",
+  "highlights": "split",
+  "projects": "mosaic",
+  "stats": "cards",
+  "process": "steps",
+  "reviews": "spotlight",
+  "logos": "cards",
+  "cta": "card",
+  "pageHero": "centered",
+  "footer": "panel"
+ },
+ "params": {
+  "hero": {
+   "flip": "no",
+   "orn": "none",
+   "align": "center",
+   "plane": "flat"
+  },
+  "about": {
+   "flip": "no",
+   "orn": "line",
+   "plane": "layered"
+  },
+  "services": {
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "highlights": {
+   "flip": "no",
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "projects": {
+   "orn": "none",
+   "align": "center",
+   "plane": "layered"
+  },
+  "stats": {
+   "orn": "line",
+   "align": "center",
+   "plane": "flat"
+  },
+  "process": {
+   "flip": "no",
+   "orn": "line",
+   "plane": "layered"
+  },
+  "reviews": {
+   "orn": "none",
+   "align": "center"
+  },
+  "logos": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "cta": {
+   "flip": "no",
+   "orn": "grid",
+   "align": "center",
+   "plane": "layered"
+  },
+  "pageHero": {
+   "ratio": "auto",
+   "orn": "grid",
+   "plane": "flat"
+  },
+  "footer": {
+   "orn": "grid",
+   "align": "start",
+   "plane": "layered"
+  },
+  "motion": {
+   "reveal": "slide",
+   "pace": "even"
+  }
+ },
+ "layout": {
+  "hero": {
+   "variant": "frame",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   }
+  },
+  "about": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "layered"
+   }
+  },
+  "services": {
+   "variant": "rail",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "highlights": {
+   "variant": "split",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "projects": {
+   "variant": "mosaic",
+   "params": {
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   }
+  },
+  "stats": {
+   "variant": "cards",
+   "params": {
+    "orn": "line",
+    "align": "center",
+    "plane": "flat"
+   }
+  },
+  "process": {
+   "variant": "steps",
+   "params": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "layered"
+   }
+  },
+  "reviews": null,
+  "logos": null,
+  "cta": {
+   "variant": "card",
+   "params": {
+    "flip": "no",
+    "orn": "grid",
+    "align": "center",
+    "plane": "layered"
+   }
+  },
+  "pageHero": {
+   "variant": "centered",
+   "params": {
+    "ratio": "auto",
+    "orn": "grid",
+    "plane": "flat"
+   }
+  },
+  "footer": {
+   "variant": "panel",
+   "params": {
+    "orn": "grid",
+    "align": "start",
+    "plane": "layered"
+   }
+  },
+  "motion": {
+   "variant": "drift",
+   "params": {
+    "reveal": "slide",
+    "pace": "even"
+   }
+  }
+ },
+ "note": "A muted charcoal palette with soft rounded forms, elegant italic headings and subtle grain texture creates a premium, timeless feel that highlights NA Interior Studio’s refined residential and commercial design expertise. (chosen by openai/gpt-oss-120b; brand colours none)"
+}

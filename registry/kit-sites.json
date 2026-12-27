@@ -3995,5 +3995,200 @@
   },
   "built": "2026-12-25",
   "restyled": "2026-12-25"
+ },
+ {
+  "project": "na-interior-studio-llp-concept",
+  "slug": "124-na-interior-studio-llp",
+  "name": "NA Interior Studio LLP",
+  "url": "https://na-interior-studio-llp-concept.pages.dev",
+  "fontPair": "own-poppins",
+  "ground": "charcoal",
+  "accent": "#2b2b2b",
+  "mode": "light",
+  "shape": "soft",
+  "cards": "outline",
+  "buttons": "pill",
+  "heads": "italic",
+  "eyebrow": "dot",
+  "texture": "grain",
+  "rhythm": "ground-first",
+  "recipe": {
+   "hero": "frame",
+   "about": "stack",
+   "services": "rail",
+   "highlights": "split",
+   "projects": "mosaic",
+   "stats": "cards",
+   "process": "steps",
+   "reviews": "spotlight",
+   "logos": "cards",
+   "cta": "card",
+   "pageHero": "centered",
+   "footer": "panel"
+  },
+  "motion": "drift",
+  "params": {
+   "hero": {
+    "flip": "no",
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "about": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "layered"
+   },
+   "services": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "highlights": {
+    "flip": "no",
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "projects": {
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   },
+   "stats": {
+    "orn": "line",
+    "align": "center",
+    "plane": "flat"
+   },
+   "process": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "layered"
+   },
+   "reviews": {
+    "orn": "none",
+    "align": "center"
+   },
+   "logos": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "cta": {
+    "flip": "no",
+    "orn": "grid",
+    "align": "center",
+    "plane": "layered"
+   },
+   "pageHero": {
+    "ratio": "auto",
+    "orn": "grid",
+    "plane": "flat"
+   },
+   "footer": {
+    "orn": "grid",
+    "align": "start",
+    "plane": "layered"
+   },
+   "motion": {
+    "reveal": "slide",
+    "pace": "even"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "frame",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    }
+   },
+   "about": {
+    "variant": "stack",
+    "params": {
+     "flip": "no",
+     "orn": "line",
+     "plane": "layered"
+    }
+   },
+   "services": {
+    "variant": "rail",
+    "params": {
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "highlights": {
+    "variant": "split",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "projects": {
+    "variant": "mosaic",
+    "params": {
+     "orn": "none",
+     "align": "center",
+     "plane": "layered"
+    }
+   },
+   "stats": {
+    "variant": "cards",
+    "params": {
+     "orn": "line",
+     "align": "center",
+     "plane": "flat"
+    }
+   },
+   "process": {
+    "variant": "steps",
+    "params": {
+     "flip": "no",
+     "orn": "line",
+     "plane": "layered"
+    }
+   },
+   "reviews": null,
+   "logos": null,
+   "cta": {
+    "variant": "card",
+    "params": {
+     "flip": "no",
+     "orn": "grid",
+     "align": "center",
+     "plane": "layered"
+    }
+   },
+   "pageHero": {
+    "variant": "centered",
+    "params": {
+     "ratio": "auto",
+     "orn": "grid",
+     "plane": "flat"
+    }
+   },
+   "footer": {
+    "variant": "panel",
+    "params": {
+     "orn": "grid",
+     "align": "start",
+     "plane": "layered"
+    }
+   },
+   "motion": {
+    "variant": "drift",
+    "params": {
+     "reveal": "slide",
+     "pace": "even"
+    }
+   }
+  },
+  "built": "2026-12-27"
  }
 ]

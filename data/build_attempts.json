@@ -335,10 +335,12 @@
  },
  "124-na-interior-studio-llp": {
   "failed": 2,
-  "passed": 0,
-  "last": "2026-12-15",
-  "lastOutcome": "Harvest their website (second try) failed (exit 2)",
-  "cheapOn": "2026-12-15"
+  "passed": 1,
+  "last": "2026-12-27",
+  "lastOutcome": "live",
+  "cheapOn": "2026-12-15",
+  "total": 2,
+  "code": "98d0a9e80e0b88a3"
  },
  "127-vicky-infra-design-studio": {
   "failed": 0,

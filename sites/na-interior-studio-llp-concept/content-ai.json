@@ -1,0 +1,74 @@
+{
+ "photos": {
+  "source": "size rules (no vision model)",
+  "hero": "m006",
+  "intro": "m006",
+  "featured": [
+   "m010",
+   "m011",
+   "m018",
+   "m022",
+   "m019",
+   "m001",
+   "m014",
+   "m015"
+  ],
+  "logos": [],
+  "people": [],
+  "decorative": [
+   "m013"
+  ]
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "model": "@cf/openai/gpt-oss-120b",
+   "problems": [
+    "stats.items[0] label is only a number: point the label to the words that say what the number counts"
+   ],
+   "unused": 11,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 2,
+   "model": "@cf/openai/gpt-oss-120b",
+   "problems": [],
+   "unused": 11,
+   "bigUnused": 0,
+   "dropped": []
+  }
+ ],
+ "result": {
+  "dropped": [],
+  "photos": "31/38",
+  "sections": [
+   "hero",
+   "intro",
+   "services",
+   "highlights",
+   "featured",
+   "stats",
+   "aboutPage",
+   "process",
+   "gallery",
+   "contact"
+  ],
+  "unused": 11,
+  "pages": [
+   "/ (home)",
+   "/about (about + more)",
+   "/services (services + more)",
+   "/portfolio (gallery + more)",
+   "/schedule-appointment (contact + more)",
+   "/our-office (page)",
+   "/terms-conditions (page)",
+   "/privacy-policy (page)"
+  ],
+  "pageNotes": [
+   "process: their site has no page for it, so it is shown on the home page",
+   "menu: / (\"Home\") repeats a menu entry: left out of the menu",
+   "menu: their menu has more entries than one row holds: Start a project ↗ under \"More\""
+  ]
+ }
+}

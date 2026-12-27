@@ -1,0 +1,1319 @@
+{
+ "business": {
+  "name": "NA Interior Studio LLP",
+  "tagline": "NA Interior Studio LLP — residential, commercial and custom interiors in Hyderabad.",
+  "description": "At NA Interior Studio LLP, we specialize in creating exquisite interior designs that resonate with your unique style and preferences. Our dedicated team combines innovation with attention to detail, ensuring every project reflects the client’s vision. Whether you seek elegant residential interiors or functional commercial spaces, we bring your ideas to life with creativity and professionalism. Experience unmatched quality and design that speaks to you, as we strive to elevate every environment we touch.",
+  "website": "https://www.nainteriorstudio.in/",
+  "phones": [
+   "+91 90639 34545",
+   "+91 90639 33321",
+   "+91 83498 71153"
+  ],
+  "emails": [
+   "info@nainteriorstudio.in"
+  ],
+  "whatsapp": "919063934545",
+  "address": "STUDIO NA Interior Studio LLP 2nd Floor, #221, Raichandani Business Bay, 7-90/5, Gandipet Main Rd, Manchirevula, Hyderabad, Telangana – 500075",
+  "hours": "",
+  "socials": {},
+  "map": "",
+  "city": "",
+  "geo": {
+   "lat": 17.380603,
+   "lng": 78.345685
+  }
+ },
+ "logo": "/media/logo.webp",
+ "hero": {
+  "heading": "Spaces that feel like you.",
+  "sub": "Thoughtful residential, commercial and bespoke interiors — designed around how people live, work and experience a space.",
+  "image": "m001",
+  "ctas": [
+   "Call Now",
+   "Explore Our Work"
+  ]
+ },
+ "intro": {
+  "eyebrow": "About",
+  "heading": "A studio built around how spaces feel.",
+  "paragraphs": [
+   "At NA Interior Studio LLP, every project begins with understanding the people behind the space.",
+   "At NA Interior Studio LLP, we specialize in creating exquisite interior designs that resonate with your unique style and preferences. Our dedicated team combines innovation with attention to detail, ensuring every project reflects the client’s vision. Whether you seek elegant residential interiors or functional commercial spaces, we bring your ideas to life with creativity and professionalism. Experience unmatched quality and design that speaks to you, as we strive to elevate every environment we touch."
+  ],
+  "image": "m014",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": "Design services built around how you live and work.",
+  "items": [
+   {
+    "title": "Residential Interiors",
+    "text": ""
+   },
+   {
+    "title": "Commercial Interiors",
+    "text": ""
+   },
+   {
+    "title": "Custom Designs",
+    "text": ""
+   },
+   {
+    "title": "Project Management",
+    "text": ""
+   },
+   {
+    "title": "Additional Services",
+    "text": ""
+   },
+   {
+    "title": "3D Planning",
+    "text": ""
+   },
+   {
+    "title": "Material Selection",
+    "text": ""
+   },
+   {
+    "title": "Mood Boards",
+    "text": ""
+   },
+   {
+    "title": "Budget Planning",
+    "text": ""
+   },
+   {
+    "title": "Carpentry",
+    "text": ""
+   },
+   {
+    "title": "False Ceiling",
+    "text": ""
+   },
+   {
+    "title": "Electrical",
+    "text": ""
+   },
+   {
+    "title": "Plumbing",
+    "text": ""
+   },
+   {
+    "title": "Painting",
+    "text": ""
+   },
+   {
+    "title": "Tiles & Stone Work",
+    "text": ""
+   },
+   {
+    "title": "Glass Work",
+    "text": ""
+   },
+   {
+    "title": "Masonry",
+    "text": ""
+   }
+  ]
+ },
+ "highlights": {
+  "heading": "Our Commitments",
+  "items": [
+   {
+    "title": "Client satisfaction",
+    "text": "We prioritize your needs and ensure your complete satisfaction."
+   },
+   {
+    "title": "Transparency",
+    "text": "No hidden costs, clear communication, and honest pricing."
+   },
+   {
+    "title": "Flexibility",
+    "text": "Our designs are adaptable to suit your preferences and requirements."
+   },
+   {
+    "title": "Customisation",
+    "text": "Unique, tailor-fit designs that reflect your vision."
+   }
+  ]
+ },
+ "featured": {
+  "heading": "Crafting Timeless Spaces",
+  "images": [
+   "m001",
+   "m002",
+   "m003",
+   "m004",
+   "m005",
+   "m006"
+  ]
+ },
+ "stats": {
+  "items": [
+   {
+    "value": "10%",
+    "label": "/terms-conditions"
+   },
+   {
+    "value": "40%",
+    "label": "/terms-conditions"
+   },
+   {
+    "value": "10%",
+    "label": "/terms-conditions"
+   }
+  ]
+ },
+ "aboutPage": {
+  "heading": "A studio built around how spaces feel.",
+  "intro": [
+   "At NA Interior Studio LLP, every project begins with understanding the people behind the space.",
+   "At NA Interior Studio LLP, we specialize in creating exquisite interior designs that resonate with your unique style and preferences. Our dedicated team combines innovation with attention to detail, ensuring every project reflects the client’s vision. Whether you seek elegant residential interiors or functional commercial spaces, we bring your ideas to life with creativity and professionalism. Experience unmatched quality and design that speaks to you, as we strive to elevate every environment we touch."
+  ],
+  "sections": [
+   {
+    "heading": "Our Commitments",
+    "paragraphs": [
+     "Four principles that shape every project.",
+     "Client satisfaction",
+     "We prioritize your needs and ensure your complete satisfaction.",
+     "Transparency",
+     "No hidden costs, clear communication, and honest pricing.",
+     "Flexibility",
+     "Our designs are adaptable to suit your preferences and requirements.",
+     "Customisation",
+     "Unique, tailor-fit designs that reflect your vision."
+    ]
+   }
+  ],
+  "images": [
+   "m014"
+  ]
+ },
+ "process": {
+  "heading": "Our Approach",
+  "intro": "",
+  "steps": [
+   {
+    "title": "Understand",
+    "text": "We listen to the brief, lifestyle, aspirations and practical requirements."
+   },
+   {
+    "title": "Shape",
+    "text": "We develop the spatial direction, materials, palette and visual language."
+   },
+   {
+    "title": "Refine",
+    "text": "We bring the details together to create a cohesive, functional interior."
+   }
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": "Spaces we have transformed.",
+    "images": [
+     "m017",
+     "m018",
+     "m019",
+     "m020",
+     "m021",
+     "m022",
+     "m023",
+     "m024",
+     "m025",
+     "m026"
+    ]
+   }
+  ]
+ },
+ "contact": {
+  "heading": "Let's Talk",
+  "intro": "Tell us about your project, your space and what you want it to become."
+ },
+ "labels": {
+  "about": "About",
+  "services": "Services",
+  "process": "Our Process",
+  "gallery": "Portfolio",
+  "contact": "Contact Us"
+ },
+ "footer": {
+  "about": "CRAFTING TIMELESS SPACES",
+  "services": [
+   "Residential Interiors",
+   "Commercial Interiors",
+   "Custom Designs",
+   "Project Management",
+   "Additional Services",
+   "3D Planning"
+  ]
+ },
+ "images": [
+  {
+   "id": "m001",
+   "src": "/media/m001.webp",
+   "w": 1280,
+   "h": 960,
+   "alt": "Interior by NA Interior Studio LLP, photo 1"
+  },
+  {
+   "id": "m002",
+   "src": "/media/m002.webp",
+   "w": 1024,
+   "h": 768,
+   "alt": "Interior by NA Interior Studio LLP, photo 2"
+  },
+  {
+   "id": "m003",
+   "src": "/media/m003.webp",
+   "w": 1024,
+   "h": 768,
+   "alt": "Interior by NA Interior Studio LLP, photo 3"
+  },
+  {
+   "id": "m004",
+   "src": "/media/m004.webp",
+   "w": 1024,
+   "h": 768,
+   "alt": "Interior by NA Interior Studio LLP, photo 4"
+  },
+  {
+   "id": "m005",
+   "src": "/media/m005.webp",
+   "w": 1024,
+   "h": 768,
+   "alt": "Interior by NA Interior Studio LLP, photo 5"
+  },
+  {
+   "id": "m006",
+   "src": "/media/m006.webp",
+   "w": 1920,
+   "h": 1526,
+   "alt": "Interior by NA Interior Studio LLP, photo 6"
+  },
+  {
+   "id": "m014",
+   "src": "/media/m014.webp",
+   "w": 960,
+   "h": 1280,
+   "alt": "A closer look. by NA Interior Studio LLP, photo 2"
+  },
+  {
+   "id": "m015",
+   "src": "/media/m015.webp",
+   "w": 960,
+   "h": 1280,
+   "alt": "Services by NA Interior Studio LLP, photo 1"
+  },
+  {
+   "id": "m016",
+   "src": "/media/m016.webp",
+   "w": 1024,
+   "h": 768,
+   "alt": "Projects by NA Interior Studio LLP, photo 1"
+  },
+  {
+   "id": "m017",
+   "src": "/media/m017.webp",
+   "w": 960,
+   "h": 1280,
+   "alt": "Spaces we have transformed. by NA Interior Studio LLP, photo 1"
+  },
+  {
+   "id": "m018",
+   "src": "/media/m018.webp",
+   "w": 1920,
+   "h": 1280,
+   "alt": "Spaces we have transformed. by NA Interior Studio LLP, photo 2"
+  },
+  {
+   "id": "m019",
+   "src": "/media/m019.webp",
+   "w": 1280,
+   "h": 1001,
+   "alt": "Spaces we have transformed. by NA Interior Studio LLP, photo 3"
+  },
+  {
+   "id": "m020",
+   "src": "/media/m020.webp",
+   "w": 1280,
+   "h": 960,
+   "alt": "Spaces we have transformed. by NA Interior Studio LLP, photo 4"
+  },
+  {
+   "id": "m021",
+   "src": "/media/m021.webp",
+   "w": 960,
+   "h": 1280,
+   "alt": "Spaces we have transformed. by NA Interior Studio LLP, photo 5"
+  },
+  {
+   "id": "m022",
+   "src": "/media/m022.webp",
+   "w": 1280,
+   "h": 1280,
+   "alt": "Spaces we have transformed. by NA Interior Studio LLP, photo 6"
+  },
+  {
+   "id": "m023",
+   "src": "/media/m023.webp",
+   "w": 751,
+   "h": 1280,
+   "alt": "Spaces we have transformed. by NA Interior Studio LLP, photo 7"
+  },
+  {
+   "id": "m024",
+   "src": "/media/m024.webp",
+   "w": 960,
+   "h": 1280,
+   "alt": "Spaces we have transformed. by NA Interior Studio LLP, photo 8"
+  },
+  {
+   "id": "m025",
+   "src": "/media/m025.webp",
+   "w": 960,
+   "h": 1280,
+   "alt": "Spaces we have transformed. by NA Interior Studio LLP, photo 9"
+  },
+  {
+   "id": "m026",
+   "src": "/media/m026.webp",
+   "w": 720,
+   "h": 1280,
+   "alt": "Spaces we have transformed. by NA Interior Studio LLP, photo 10"
+  },
+  {
+   "id": "m027",
+   "src": "/media/m027.webp",
+   "w": 1024,
+   "h": 768,
+   "alt": "Contact by NA Interior Studio LLP, photo 1"
+  },
+  {
+   "id": "m028",
+   "src": "/media/m028.webp",
+   "w": 960,
+   "h": 1280,
+   "alt": "A closer look. by NA Interior Studio LLP, photo 3"
+  },
+  {
+   "id": "m029",
+   "src": "/media/m029.webp",
+   "w": 960,
+   "h": 1280,
+   "alt": "A closer look. by NA Interior Studio LLP, photo 4"
+  },
+  {
+   "id": "m030",
+   "src": "/media/m030.webp",
+   "w": 960,
+   "h": 1280,
+   "alt": "A closer look. by NA Interior Studio LLP, photo 5"
+  },
+  {
+   "id": "m031",
+   "src": "/media/m031.webp",
+   "w": 960,
+   "h": 1280,
+   "alt": "A closer look. by NA Interior Studio LLP, photo 6"
+  },
+  {
+   "id": "m032",
+   "src": "/media/m032.webp",
+   "w": 960,
+   "h": 1280,
+   "alt": "A closer look. by NA Interior Studio LLP, photo 7"
+  },
+  {
+   "id": "m033",
+   "src": "/media/m033.webp",
+   "w": 960,
+   "h": 1280,
+   "alt": "A closer look. by NA Interior Studio LLP, photo 8"
+  },
+  {
+   "id": "m034",
+   "src": "/media/m034.webp",
+   "w": 960,
+   "h": 1280,
+   "alt": "A closer look. by NA Interior Studio LLP, photo 9"
+  },
+  {
+   "id": "m035",
+   "src": "/media/m035.webp",
+   "w": 960,
+   "h": 1280,
+   "alt": "A closer look. by NA Interior Studio LLP, photo 10"
+  },
+  {
+   "id": "m036",
+   "src": "/media/m036.webp",
+   "w": 960,
+   "h": 1280,
+   "alt": "A closer look. by NA Interior Studio LLP, photo 11"
+  },
+  {
+   "id": "m037",
+   "src": "/media/m037.webp",
+   "w": 960,
+   "h": 1280,
+   "alt": "A closer look. by NA Interior Studio LLP, photo 13"
+  },
+  {
+   "id": "m038",
+   "src": "/media/m038.webp",
+   "w": 1024,
+   "h": 768,
+   "alt": "Terms and Conditions by NA Interior Studio LLP"
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "from": "/",
+   "label": "Home",
+   "kind": "home"
+  },
+  {
+   "path": "/about",
+   "from": "/about",
+   "label": "About",
+   "kind": "about",
+   "more": "about-more"
+  },
+  {
+   "path": "/services",
+   "from": "/services",
+   "label": "Services",
+   "kind": "services",
+   "more": "services-more"
+  },
+  {
+   "path": "/portfolio",
+   "from": "/portfolio",
+   "label": "Projects",
+   "kind": "gallery",
+   "more": "portfolio-more"
+  },
+  {
+   "path": "/schedule-appointment",
+   "from": "/schedule-appointment",
+   "label": "Contact",
+   "kind": "contact",
+   "more": "schedule-appointment-more"
+  },
+  {
+   "path": "/our-office",
+   "from": "/our-office",
+   "label": "Our Office",
+   "kind": "page",
+   "ref": "our-office"
+  },
+  {
+   "path": "/terms-conditions",
+   "from": "/terms-conditions",
+   "label": "Terms and Conditions",
+   "kind": "page",
+   "ref": "terms-conditions"
+  },
+  {
+   "path": "/privacy-policy",
+   "from": "/privacy-policy",
+   "label": "Privacy Policy Trust in every detail.",
+   "kind": "page",
+   "ref": "privacy-policy"
+  }
+ ],
+ "menu": [
+  {
+   "label": "Home",
+   "path": "/",
+   "children": []
+  },
+  {
+   "label": "About",
+   "path": "/about",
+   "children": []
+  },
+  {
+   "label": "Services",
+   "path": "/services",
+   "children": []
+  },
+  {
+   "label": "Projects",
+   "path": "/portfolio",
+   "children": []
+  },
+  {
+   "label": "Contact",
+   "path": "/schedule-appointment",
+   "children": []
+  },
+  {
+   "label": "Our Office",
+   "path": "/our-office",
+   "children": []
+  },
+  {
+   "label": "Terms and Conditions",
+   "path": "/terms-conditions",
+   "children": []
+  },
+  {
+   "label": "More",
+   "path": null,
+   "children": [
+    {
+     "label": "Start a project ↗",
+     "path": "/schedule-appointment"
+    },
+    {
+     "label": "Privacy Policy Trust in every detail.",
+     "path": "/privacy-policy"
+    }
+   ]
+  }
+ ],
+ "extraPages": [
+  {
+   "id": "about-more",
+   "title": "About",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "Transforming visions into reality",
+     "paragraphs": [
+      "NA Interior Studio LLP began with a simple yet powerful vision: to design luxurious spaces at every budget. Our journey started as Sura Innovations in 2021, driven by a passion for creativity and a commitment to excellence.",
+      "From the very beginning, our aim has been to transform ordinary spaces into extraordinary environments, ensuring that every project reflects the unique personality and needs of our clients. We believe that great design should be accessible to everyone, regardless of budget, and we strive to deliver high-quality, tailor-fit solutions that exceed expectations.",
+      "Over the years, we have had the privilege of working on a diverse range of residential and commercial projects. Our dedication to client satisfaction has earned us a reputation for reliability and excellence. Each project we undertake is a testament to our unwavering commitment to bringing smiles to our clients' faces.",
+      "At NA Interior Studio LLP, we pride ourselves on our transparent approach, with no hidden costs and a focus on flexibility. Our team of skilled designers and project managers work seamlessly to ensure that every detail is meticulously planned and executed, resulting in spaces that are not only beautiful but also functional.",
+      "Join us on our journey as we continue to craft dreams and design realities, one project at a time."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "services-more",
+   "title": "Services",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [
+      "From a single room to a full commercial fit-out, every engagement starts with listening — then moves through planning, sourcing, and hands-on execution until the space is ready to use."
+     ],
+     "list": [],
+     "images": [
+      "m015"
+     ]
+    },
+    {
+     "heading": "Transform your living spaces into stunning retreats.",
+     "paragraphs": [
+      "Elevate your living experience with our residential interiors. We specialize in creating personalized designs that reflect your unique style and preferences. From cozy apartments to luxurious villas, our team collaborates closely with you to understand your vision. We focus on maximizing functionality while ensuring aesthetic appeal. Our comprehensive approach includes space planning, colour schemes, furniture selection, and decor recommendations.",
+      "Each project is tailored to meet your specific needs, ensuring that your space is not just beautiful but also comfortable and welcoming. Experience the difference of a home designed just for you."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Create inspiring workspaces for productivity.",
+     "paragraphs": [
+      "Enhance your business environment with our commercial interiors. We understand the importance of a well-designed workspace that promotes productivity and reflects your brand identity. Our team specializes in creating dynamic office layouts, retail spaces, and hospitality environments. We focus on functionality, aesthetics, and employee well-being, ensuring that each design fosters collaboration and innovation.",
+      "From concept to execution, we manage every aspect of the project, including space optimization, furniture selection, and branding elements. Trust us to transform your commercial space into an inspiring environment that leaves a lasting impression on clients and employees alike."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Bring your unique vision to life with tailored designs.",
+     "paragraphs": [
+      "Discover the power of personalized design with our custom designs service. We believe that every space should be a true reflection of its owner. Our team works closely with you to develop unique design concepts that align with your preferences and lifestyle. Whether you desire a specific theme, color palette, or unique furnishings, we take the time to listen and understand your vision. From initial sketches to final execution, we ensure that your custom design is executed flawlessly. Experience the joy of having a space that is uniquely yours and designed to inspire."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Efficiently oversee your design projects from start to finish.",
+     "paragraphs": [
+      "Ensure the success of your design endeavors with our project management expertise. We understand that managing a design project can be challenging, which is why we offer comprehensive project management services. Our team coordinates all aspects of the project, from planning and budgeting to execution and quality control. We work closely with contractors, suppliers, and stakeholders to ensure that timelines are met and expectations are exceeded.",
+      "With our focus on transparency and communication, you can trust us to keep your project on track while delivering exceptional results. Let us handle the details so you can enjoy the process."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Smaller services that support any project.",
+     "paragraphs": [
+      "Detailed 3D planning to help you visualize your space before the project begins.",
+      "Assistance selecting materials based on aesthetics, functionality, budget and durability.",
+      "Colour schemes, textures and design elements that guide the overall look and feel.",
+      "A transparent budget plan aligned with your specifications and requirements.",
+      "Custom furniture and fixtures including bespoke cabinetry, wardrobes and shelving.",
+      "Expertly designed false ceilings with functional and decorative solutions.",
+      "Safe and efficient installations for lighting, power and smart-home integrations.",
+      "Comprehensive plumbing installation and maintenance for fixtures, pipes and systems.",
+      "Transforming spaces with flawless finishes, refined textures, and colours that bring every wall to life.",
+      "Enhancing interiors with precision-laid tiles and premium stone finishes that blend elegance with durability.",
+      "Elevating spaces with sleek, contemporary glass solutions that enhance openness, light, and sophistication.",
+      "Building strong foundations and beautifully crafted spaces through precision masonry and quality workmanship."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "portfolio-more",
+   "title": "Projects",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [
+      "Explore our work by category. Select a project type on the left to view its interiors on the right."
+     ],
+     "list": [],
+     "images": [
+      "m016"
+     ]
+    },
+    {
+     "heading": "Designed around people, purpose & place.",
+     "paragraphs": [
+      "A curated selection of residential, commercial and hospitality interiors created with a balance of function, materiality and character."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "schedule-appointment-more",
+   "title": "Contact",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [],
+     "list": [],
+     "images": [
+      "m027"
+     ]
+    },
+    {
+     "heading": "Start with a conversation.",
+     "paragraphs": [
+      "Tell us about your project, your space and what you want it to become. The studio can be reached directly by email using the details provided here."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "our-office",
+   "title": "Our Office",
+   "intro": [],
+   "sections": [
+    {
+     "heading": "",
+     "paragraphs": [
+      "Skip to content",
+      "01 OUR STUDIO",
+      "NA INTERIOR STUDIO LLP · HYDERABAD",
+      "Our studio is more than an office. It is a working space where clients, designers and materials come together to turn an idea into an interior that feels complete.",
+      "STUDIO NA Interior Studio LLP",
+      "LOCATION Manchirevula, Hyderabad",
+      "Plan a studio visit ↗",
+      "INSIDE THE STUDIO"
+     ],
+     "list": [],
+     "images": [
+      "m017"
+     ]
+    },
+    {
+     "heading": "A closer look.",
+     "paragraphs": [
+      "Explore our reception, material displays, meeting areas, workstations and design details.",
+      "A SPACE FOR DESIGN"
+     ],
+     "list": [],
+     "images": [
+      "m017",
+      "m014",
+      "m028",
+      "m029",
+      "m030",
+      "m031",
+      "m032",
+      "m033",
+      "m034",
+      "m035",
+      "m036",
+      "m015",
+      "m037"
+     ]
+    },
+    {
+     "heading": "See our thinking in the real world.",
+     "paragraphs": [
+      "The studio gives our design process a physical dimension. You can experience proportions, lighting, finishes, textures and furniture combinations while discussing your project with our team.",
+      "From the first conversation to the final selection, we keep the environment relaxed, practical and focused on the details that make a space feel right.",
+      "WHEN YOU VISIT"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "A conversation, not a presentation.",
+     "paragraphs": [
+      "Tell us about your home, workplace, lifestyle, priorities and the feeling you want the finished space to have."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Explore",
+     "paragraphs": [
+      "Walk through materials, finishes, lighting ideas and spatial references with our team.",
+      "Turn the conversation into a clear design direction, scope and next step for your project.",
+      "VISIT OUR STUDIO"
+     ],
+     "list": [],
+     "images": [
+      "m037"
+     ]
+    },
+    {
+     "heading": "Let's meet in person.",
+     "paragraphs": [
+      "We welcome project discussions at our Hyderabad studio. Please get in touch before visiting so we can make time for your conversation.",
+      "NA Interior Studio LLP 2nd Floor, #221, Raichandani Business Bay, 7-90/5, Gandipet Main Rd, Manchirevula, Hyderabad, Telangana – 500075",
+      "MONDAY – SATURDAY 10 AM – 7 PM",
+      "SCHEDULE A VISIT ↗",
+      "READY WHEN YOU ARE"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Bring your idea. We'll shape the space.",
+     "paragraphs": [
+      "Start a conversation ↗"
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  },
+  {
+   "id": "terms-conditions",
+   "title": "Terms and Conditions",
+   "intro": [
+    "THE DETAILS MATTER",
+    "Clear expectations. Thoughtful collaboration. A shared understanding from the very beginning.",
+    "NA Interior Studio LLP POLICIES & AGREEMENTS / 01—10",
+    "PLEASE READ CAREFULLY",
+    "Welcome to NA Interior Studio LLP By accessing and using our services, you agree to comply with and be bound by the following terms and conditions. Please read them carefully."
+   ],
+   "sections": [
+    {
+     "heading": "Agreement",
+     "paragraphs": [
+      "By engaging our services, you agree to these terms and conditions. If you do not agree with any part of these terms, please do not use our services."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Services",
+     "paragraphs": [
+      "We provide interior design and project management services as described on our website. The scope of work, timelines, and deliverables will be outlined in the contract signed by both parties."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Payment terms",
+     "paragraphs": [
+      "Project payments are structured across three stages, as outlined below.",
+      "10 %"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Initial deposit",
+     "paragraphs": [
+      "A 10% deposit is required upon signing the contract.",
+      "40 %"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Progress payments",
+     "paragraphs": [
+      "40% of the total project cost is due upon approval of the final design and commencement of execution.",
+      "40% is during the final finishing works on site"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Final payment",
+     "paragraphs": [
+      "10% is due upon project completion and final inspection.",
+      "Late payments: Late payments may incur additional charges as specified in the contract."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Cancellation and refunds",
+     "paragraphs": [],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Cancellation by client",
+     "paragraphs": [
+      "If you wish to cancel the project, please notify us in writing. Refunds will be provided based on the stage of the project and the work completed."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Cancellation by us",
+     "paragraphs": [
+      "We reserve the right to cancel the project if terms are violated. In such cases, refunds will be provided for any uncompleted work."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Changes to scope",
+     "paragraphs": [
+      "Any changes to the project scope must be agreed upon in writing. Additional costs and timeframes will be discussed and approved before proceeding."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Intellectual property",
+     "paragraphs": [
+      "All designs, plans, and materials created by NA Interior Studio LLP remain our intellectual property until full payment is received. Upon full payment, ownership of the final designs will be transferred to the client."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Confidentiality",
+     "paragraphs": [
+      "We respect your privacy and will keep all project-related information confidential. We may use project images for our portfolio and marketing purposes unless otherwise agreed upon."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Liability",
+     "paragraphs": [
+      "We are committed to delivering high-quality work. However, we are not liable for any indirect, incidental, or consequential damages arising from the use of our services."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Governing law",
+     "paragraphs": [
+      "These terms and conditions are governed by the laws of India. Any disputes arising from these terms will be subject to the jurisdiction of the courts in Telangana."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Amendments",
+     "paragraphs": [
+      "We reserve the right to amend these terms and conditions at any time. Any changes will be communicated to you and will take effect immediately upon posting on our website.",
+      "NEED CLARITY?"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "Let’s talk it through.",
+     "paragraphs": [
+      "If you have questions about these terms, our studio is happy to help.",
+      "Email our studio ↗"
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": [],
+   "image": "m038"
+  },
+  {
+   "id": "privacy-policy",
+   "title": "Privacy Policy Trust in every detail.",
+   "intro": [
+    "YOUR PRIVACY MATTERS",
+    "At NA Interior Studio LLP, we respect your privacy and are committed to handling your personal information responsibly when you visit our website or contact us about an interior design project.",
+    "Last updated: 30 October 2026"
+   ],
+   "sections": [
+    {
+     "heading": "1. Introduction",
+     "paragraphs": [
+      "Welcome to the website of NA Interior Studio LLP (“Company”, “we”, “us”, or “our”).",
+      "We respect your privacy and are committed to protecting the personal information you share with us when visiting our website, enquiring about our services, requesting consultations, or engaging us for interior design, renovation, and project execution services.",
+      "This Privacy Policy explains how we collect, use, process, store, disclose, retain, and protect personal information, as well as the rights and choices available to individuals under applicable law.",
+      "This Policy applies to personal information collected through our website, enquiry forms, telephone, email, WhatsApp, social media platforms, online advertisements, consultations, site visits, and other business interactions.",
+      "We handle personal information in accordance with applicable Indian laws, including the Information Technology Act, 2000, relevant rules made under it, and the Digital Personal Data Protection Act, 2023 and Digital Personal Data Protection Rules, 2025, as their respective provisions become applicable."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "2. Information We Collect",
+     "paragraphs": [
+      "Depending on how you interact with us, we may collect the following categories of information."
+     ],
+     "list": [
+      "2.1 Personal and Contact Information Full name Mobile and WhatsApp numbers Email address City, locality, and residential or commercial property address Preferred method and time of communication Other information voluntarily provided during enquiries or consultations",
+      "2.2 Interior Design and Project Information To understand your requirements and deliver our services, we may collect: Property type, location, and approximate area Project budgets, design preferences, and timelines Architectural drawings, floor plans, and measurements Site photographs, videos, and reference images Material selections and design specifications 2D layouts, 3D visualizations, and project documentation Quotations, agreements, invoices, and payment records Project-related feedback and communications",
+      "2.3 Website and Technical Information Depending on our website configuration, we or our technology providers may collect: IP address Browser, device, and operating system information Pages visited and website interactions Referral sources and campaign information Approximate location derived from technical information Cookie identifiers and related analytics data",
+      "2.4 Advertising and Lead Information When you contact us through Google Ads, Facebook, Instagram, Meta lead forms, WhatsApp, or other advertising and communication platforms, we may receive information you choose to submit, including contact details and project requirements. The relevant third-party platforms may independently process information under their respective privacy policies.",
+      "2.5 Payment and Billing Information NA Interior Studio LLP does not currently accept payments directly through its website. Payments for consultations, interior design services, and project execution are arranged separately through approved offline or electronic payment methods. For billing, accounting, and legal compliance purposes, we may collect and maintain: Billing details and invoice information Payment amounts, status, and confirmations Transaction references and payment receipts Financial records required for accounting, taxation, and statutory compliance Where payments are facilitated through banks, payment applications, or external service providers, those providers may independently process payment information under their respective privacy policies and applicable laws. We do not request debit or credit card numbers, CVV numbers, PINs, or online banking credentials through our website. Visitors should avoid submitting passwords, banking credentials, payment authentication details, or unnecessary confidential financial documents through general enquiry forms. Payment-related information collected by the Company will be used for appropriate business purposes and protected and retained in accordance with applicable requirements."
+     ],
+     "images": []
+    },
+    {
+     "heading": "3. How We Use Your Information",
+     "paragraphs": [
+      "We collect and process personal information for specified business purposes, including:",
+      "We will not process personal information for unrelated purposes without an appropriate lawful basis."
+     ],
+     "list": [
+      "Responding to enquiries and consultation requests",
+      "Understanding residential and commercial interior design requirements",
+      "Scheduling consultations, meetings, and site visits",
+      "Preparing proposals, quotations, estimates, and design recommendations",
+      "Creating floor plans, 2D layouts, 3D visualizations, and project presentations",
+      "Managing interior design, renovation, and project execution activities",
+      "Coordinating with designers, site supervisors, contractors, manufacturers, suppliers, and vendors",
+      "Managing material procurement, fabrication, and installation",
+      "Communicating project updates, timelines, and service information",
+      "Processing invoices, payments, and contractual documentation",
+      "Maintaining customer relationships and responding to feedback",
+      "Improving website functionality and customer experience",
+      "Measuring website traffic and advertising performance",
+      "Sending marketing communications where permitted by law",
+      "Preventing fraud, unauthorized access, and security incidents",
+      "Maintaining accounting, taxation, and statutory records",
+      "Resolving disputes and complying with legal obligations"
+     ],
+     "images": []
+    },
+    {
+     "heading": "6. Sharing and Disclosure of Information",
+     "paragraphs": [
+      "NA Interior Studio LLP does not sell or rent personal information to third parties for their independent marketing purposes.",
+      "We may disclose relevant information to:",
+      "We aim to limit disclosure to information reasonably necessary for the relevant purpose.",
+      "Where applicable, we seek appropriate confidentiality, security, and data protection safeguards from service providers handling personal information on our behalf.",
+      "Information may also be disclosed where legally permitted to investigate fraud, protect legal rights, or address security incidents."
+     ],
+     "list": [
+      "Employees and Design Teams: For consultations, design development, and project management.",
+      "Contractors and Site Teams: For measurements, supervision, installation, and execution.",
+      "Manufacturers and Vendors: For procurement, fabrication, delivery, and installation.",
+      "Technology Providers: For hosting, CRM, cloud storage, communications, and technical support.",
+      "Analytics and Advertising Providers: For permitted website measurement and marketing activities.",
+      "Professional Advisers: Including accountants, auditors, and legal professionals.",
+      "Government and Legal Authorities: Where disclosure is required or permitted by applicable law."
+     ],
+     "images": []
+    },
+    {
+     "heading": "7. Data Retention",
+     "paragraphs": [
+      "NA Interior Studio LLP retains personal and project-related information only for as long as reasonably necessary for the purposes for which it was collected, subject to applicable legal, contractual, accounting, taxation, and regulatory obligations.",
+      "We use cloud storage, Customer Relationship Management (CRM) systems, and other authorized business platforms to manage enquiries, customer communications, project documentation, and business operations."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "7.1 Retention of Personal and Project Information",
+     "paragraphs": [
+      "Retention periods may vary according to the information involved and its intended purpose."
+     ],
+     "list": [
+      "Enquiries and Consultations: Information may be retained to respond to enquiries, prepare proposals, and manage prospective customer relationships.",
+      "Interior Design and Project Records: Drawings, floor plans, visualizations, photographs, specifications, and related documents may be retained during the project lifecycle and for an appropriate period afterward.",
+      "Contractual and Warranty Obligations: Relevant records may be retained for after-sales service, warranty claims, and contractual commitments.",
+      "Financial and Statutory Records: Invoices, payment confirmations, transaction references, and accounting records may be retained for legally required periods.",
+      "Customer Support and Disputes: Communications and documents may be retained where necessary to address complaints, disputes, and legal claims.",
+      "Legal Compliance: Information may be retained where required or otherwise permitted by applicable law."
+     ],
+     "images": []
+    },
+    {
+     "heading": "7.2 Cloud Storage, CRM, and Authorized Access",
+     "paragraphs": [
+      "Personal and project-related information may be stored or processed through authorized cloud storage, CRM, and technology service providers.",
+      "Access is intended to be restricted to authorized employees, designers, project coordinators, site supervisors, contractors, vendors, and service providers who require the information for appropriate business purposes.",
+      "We seek to maintain reasonable safeguards, including access restrictions, user permissions, password protection, confidentiality requirements, and controlled sharing of client documentation."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "7.3 Retention Review",
+     "paragraphs": [
+      "We periodically review enquiry records, CRM information, and project documentation to assess whether continued retention remains necessary.",
+      "Information no longer required for an applicable lawful purpose will be identified for deletion, anonymization, or secure disposal."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "7.4 Secure Deletion",
+     "paragraphs": [
+      "When information is no longer required, we take reasonable steps to securely delete, anonymize, or otherwise dispose of it.",
+      "Where relevant, we may request deletion from cloud storage, CRM, or other service providers.",
+      "Deletion from backups, archives, and third-party systems may be subject to technical limitations, established backup cycles, and applicable legal requirements."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "7.5 Data Deletion Requests",
+     "paragraphs": [
+      "Individuals may request deletion of eligible personal information by contacting:",
+      "Email: info@nainteriorstudio.in",
+      "Subject: Data Deletion Request",
+      "We will assess requests under applicable law.",
+      "Certain information may need to be retained for statutory compliance, accounting, contractual obligations, warranty support, ongoing services, dispute resolution, or other legally permitted purposes.",
+      "Where required, we will explain relevant limitations affecting a deletion request."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "8. Data Security",
+     "paragraphs": [
+      "We take reasonable technical and organizational measures to protect personal information against unauthorized access, misuse, alteration, disclosure, loss, and destruction.",
+      "Depending on the systems used, these measures may include:",
+      "Although we take reasonable precautions, no electronic transmission or storage method can be guaranteed to be completely secure.",
+      "In the event of a personal data breach, we will take appropriate steps, including notifications to affected individuals and relevant authorities where required by applicable law."
+     ],
+     "list": [
+      "Restricted access to customer and project information",
+      "Password-protected business systems",
+      "Access controls for project documentation",
+      "Appropriate website and communication security measures",
+      "Controlled storage and sharing of client files",
+      "Confidentiality requirements for authorized personnel",
+      "Periodic review of data handling and security practices"
+     ],
+     "images": []
+    },
+    {
+     "heading": "9. Your Privacy Rights",
+     "paragraphs": [
+      "Subject to applicable laws and their commencement provisions, you may have the right to:",
+      "To exercise your rights, contact info@nainteriorstudio.in with the subject line “Privacy Request”.",
+      "We may request reasonable information to verify your identity and process your request.",
+      "Requests will be handled according to applicable legal requirements and prescribed timelines."
+     ],
+     "list": [
+      "Request information about personal data processed about you",
+      "Request correction or updating of inaccurate information",
+      "Request completion of incomplete information",
+      "Request erasure of eligible personal information",
+      "Withdraw consent where processing is based on consent",
+      "Raise privacy-related complaints or grievances",
+      "Nominate another individual to exercise applicable rights on your behalf, where provided by law",
+      "Pursue available remedies through appropriate authorities"
+     ],
+     "images": []
+    },
+    {
+     "heading": "10. Third-Party Websites and Services",
+     "paragraphs": [
+      "Our website and business communications may contain links to third-party websites and services, including social media platforms, WhatsApp, Google Maps, payment service providers, and other external resources.",
+      "These third parties may independently collect and process personal information under their own privacy policies.",
+      "We do not control their independent data processing practices or security measures.",
+      "We encourage visitors to review the privacy policies of third-party services before sharing personal information."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "11. Children's Privacy",
+     "paragraphs": [
+      "Our website and services are primarily intended for adults seeking residential or commercial interior design services.",
+      "We do not knowingly solicit children's personal information for marketing or unrelated business purposes.",
+      "Where applicable law requires parental or lawful guardian consent or imposes restrictions on processing children's personal data, we will comply with those requirements.",
+      "If you believe a child has provided personal information inappropriately, please contact us so that we can review the matter and take appropriate action."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "12. Client Confidentiality, Photographs, and Portfolio Use",
+     "paragraphs": [
+      "As part of our interior design services, we may receive or create photographs, videos, architectural drawings, floor plans, 3D renderings, and other project documentation.",
+      "These materials may contain personal information, confidential property details, or information relating to private residential or commercial premises.",
+      "We use such materials for:",
+      "We will not publish identifiable photographs of a client's property, confidential project documentation, or other materials revealing personal or confidential information for promotional purposes without appropriate permission or another lawful basis.",
+      "Where permission is provided, approved materials may be used on our website, social media platforms, brochures, presentations, or other marketing channels within the agreed scope.",
+      "Clients may contact us regarding withdrawal of permission for future promotional use, subject to applicable law and contractual obligations.",
+      "We seek to protect client confidentiality and avoid unnecessary disclosure of property addresses, personal belongings, security features, and identifying details."
+     ],
+     "list": [
+      "Design planning and visualization",
+      "Site measurements and technical coordination",
+      "Project execution and installation",
+      "Quality assurance and project documentation",
+      "Client communication and approvals"
+     ],
+     "images": []
+    },
+    {
+     "heading": "13. Marketing Communications",
+     "paragraphs": [
+      "Where permitted by applicable law and relevant communication preferences, we may contact individuals regarding:",
+      "You may request to stop receiving optional marketing communications by contacting info@nainteriorstudio.in or using an available unsubscribe mechanism.",
+      "Opting out of promotional communications will not necessarily prevent essential communications concerning an active enquiry, contractual relationship, payment, or ongoing project."
+     ],
+     "list": [
+      "Interior design services",
+      "Consultation opportunities",
+      "Promotional campaigns",
+      "Portfolio updates",
+      "Service announcements and offers"
+     ],
+     "images": []
+    },
+    {
+     "heading": "14. International Data Processing",
+     "paragraphs": [
+      "NA Interior Studio LLP may engage third-party technology and service providers, including cloud storage platforms, CRM systems, website hosting providers, analytics services, advertising platforms, and communication providers, some of which may store, access, or process personal information outside India.",
+      "Where international transfers or processing occur, we will seek to comply with applicable Indian data protection laws, restrictions, and safeguards."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "14.1 Purposes of International Processing",
+     "paragraphs": [
+      "International service providers may process information for:"
+     ],
+     "list": [
+      "Website hosting, maintenance, and technical support",
+      "Cloud storage and data management",
+      "CRM and customer communications",
+      "Website analytics and performance monitoring",
+      "Digital advertising and campaign measurement",
+      "Interior design project coordination and documentation",
+      "Other authorized business operations"
+     ],
+     "images": []
+    },
+    {
+     "heading": "14.2 Security and Data Protection Safeguards",
+     "paragraphs": [
+      "Where applicable, we seek appropriate technical, organizational, and contractual safeguards to protect information against unauthorized access, disclosure, alteration, misuse, or loss.",
+      "Information will be shared for specified lawful purposes and limited to what is reasonably necessary for the relevant services."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "14.3 Third-Party Provider Review",
+     "paragraphs": [
+      "We may review relevant service providers' privacy practices, security measures, contractual commitments, and data processing locations where reasonably necessary and appropriate.",
+      "Where providers independently determine how they process information, their respective privacy policies and legal obligations may also apply."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "14.4 Compliance with Indian Law",
+     "paragraphs": [
+      "International transfers and processing will be subject to applicable Indian data protection requirements, including relevant provisions of the Digital Personal Data Protection Act, 2023 and Digital Personal Data Protection Rules, 2025 as they become applicable.",
+      "We will seek to comply with applicable government notifications, restrictions, and legal requirements concerning cross-border processing."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "15.Changes to This Privacy Policy",
+     "paragraphs": [
+      "NA Interior Studio LLP may update this Privacy Policy periodically to reflect changes in our services, website functionality, technology, data handling practices, or applicable laws.",
+      "Updates will be published on this page with a revised “Last Updated” date.",
+      "Where required by law, we will provide additional notice or obtain fresh consent for material changes in processing.",
+      "We encourage visitors to review this Policy periodically."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "16.Applicable Law",
+     "paragraphs": [
+      "This Privacy Policy is governed by the applicable laws of India, including relevant information technology, privacy, and data protection legislation and regulations, to the extent in force and applicable.",
+      "Our principal business operations are based in Hyderabad, Telangana, India.",
+      "Nothing in this Policy is intended to restrict rights or remedies available under mandatory applicable law."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "17. Grievance Redressal Officer",
+     "paragraphs": [
+      "NA Interior Studio LLP has designated a Grievance Officer to address privacy-related questions, requests, concerns, and complaints.",
+      "Individuals may contact the Grievance Officer regarding the collection, use, processing, storage, disclosure, or protection of personal information.",
+      "Designated Grievance Officer: Mr. Kalyan Mishra Organization: NA Interior Studio LLP Contact Number: +91 83498 71153 Email: info@nainteriorstudio.in Office Address: #221, 2nd Floor, Raichandani Business Bay, Gandipet Main Road, Manchirevula, Kokapet, Hyderabad, Telangana – 500075, India.",
+      "We aim to address grievances promptly and, where the applicable Information Technology Rules, 2011 require it, within one month of receiving the grievance.",
+      "Where other statutory timelines apply, we will follow those requirements.",
+      "If a grievance remains unresolved, individuals may pursue remedies available under applicable Indian law through the appropriate authorities."
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "18. Contact Information",
+     "paragraphs": [
+      "For general enquiries, privacy requests, or questions regarding this Privacy Policy, please contact:"
+     ],
+     "list": [],
+     "images": []
+    },
+    {
+     "heading": "NA Interior Studio LLP",
+     "paragraphs": [
+      "Office Address: #221, 2nd Floor, Raichandani Business Bay, Gandipet Main Road, Manchirevula, Kokapet, Hyderabad, Telangana – 500075, India. Email: info@nainteriorstudio.in Phone: +91 90639 34545 / +91 90639 33321 Website: nainteriorstudio.in",
+      "For privacy-related correspondence, please use the subject line “Privacy Request” or “Privacy Complaint”."
+     ],
+     "list": [],
+     "images": []
+    }
+   ],
+   "faq": []
+  }
+ ]
+}
