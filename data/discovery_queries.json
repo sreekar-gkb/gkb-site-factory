@@ -466,5 +466,39 @@
   "kind": "deeper re-run (old search was capped near 20 results)",
   "done_at": "2026-12-28T16:35:20.875Z",
   "found": 90
+ },
+ {
+  "q": "interior designers in Bengaluru",
+  "kind": "new city: Bengaluru",
+  "done_at": "2026-12-28T18:35:48.772Z",
+  "found": 90
+ },
+ {
+  "q": "interior design studio Bengaluru",
+  "kind": "new city: Bengaluru",
+  "done_at": "2026-12-28T18:43:38.705Z",
+  "found": 90
+ },
+ {
+  "q": "home interiors company Bengaluru",
+  "kind": "new city: Bengaluru",
+  "done_at": "2026-12-28T18:51:28.055Z",
+  "found": 90
+ },
+ {
+  "q": "modular kitchen interiors Bengaluru",
+  "kind": "new city: Bengaluru",
+  "done_at": "2026-12-28T19:01:40.220Z",
+  "found": 90
+ },
+ {
+  "q": "office interior designers Bengaluru",
+  "kind": "new city: Bengaluru",
+  "done_at": null
+ },
+ {
+  "q": "luxury interior designers Bengaluru",
+  "kind": "new city: Bengaluru",
+  "done_at": null
  }
 ]
