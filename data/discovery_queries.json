@@ -494,11 +494,13 @@
  {
   "q": "office interior designers Bengaluru",
   "kind": "new city: Bengaluru",
-  "done_at": null
+  "done_at": "2026-12-28T20:35:33.134Z",
+  "found": 90
  },
  {
   "q": "luxury interior designers Bengaluru",
   "kind": "new city: Bengaluru",
-  "done_at": null
+  "done_at": "2026-12-28T20:43:22.100Z",
+  "found": 90
  }
 ]
