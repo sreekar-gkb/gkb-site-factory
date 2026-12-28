@@ -502,5 +502,39 @@
   "kind": "new city: Bengaluru",
   "done_at": "2026-12-28T20:43:22.100Z",
   "found": 90
+ },
+ {
+  "q": "interior designers in Chennai",
+  "kind": "new city: Chennai",
+  "done_at": "2026-12-28T22:36:16.805Z",
+  "found": 90
+ },
+ {
+  "q": "interior design studio Chennai",
+  "kind": "new city: Chennai",
+  "done_at": "2026-12-28T22:42:56.038Z",
+  "found": 90
+ },
+ {
+  "q": "home interiors company Chennai",
+  "kind": "new city: Chennai",
+  "done_at": "2026-12-28T22:51:15.616Z",
+  "found": 90
+ },
+ {
+  "q": "modular kitchen interiors Chennai",
+  "kind": "new city: Chennai",
+  "done_at": "2026-12-28T22:58:51.768Z",
+  "found": 90
+ },
+ {
+  "q": "office interior designers Chennai",
+  "kind": "new city: Chennai",
+  "done_at": null
+ },
+ {
+  "q": "luxury interior designers Chennai",
+  "kind": "new city: Chennai",
+  "done_at": null
  }
 ]
