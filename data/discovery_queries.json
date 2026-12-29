@@ -646,5 +646,39 @@
   "kind": "new city: Visakhapatnam",
   "done_at": "2026-12-29T12:44:28.828Z",
   "found": 68
+ },
+ {
+  "q": "interior designers in Mumbai",
+  "kind": "new city: Mumbai",
+  "done_at": "2026-12-29T14:36:02.691Z",
+  "found": 90
+ },
+ {
+  "q": "interior design studio Mumbai",
+  "kind": "new city: Mumbai",
+  "done_at": "2026-12-29T14:45:59.264Z",
+  "found": 90
+ },
+ {
+  "q": "home interiors company Mumbai",
+  "kind": "new city: Mumbai",
+  "done_at": "2026-12-29T14:55:48.539Z",
+  "found": 90
+ },
+ {
+  "q": "modular kitchen interiors Mumbai",
+  "kind": "new city: Mumbai",
+  "done_at": "2026-12-29T15:05:02.082Z",
+  "found": 60
+ },
+ {
+  "q": "office interior designers Mumbai",
+  "kind": "new city: Mumbai",
+  "done_at": null
+ },
+ {
+  "q": "luxury interior designers Mumbai",
+  "kind": "new city: Mumbai",
+  "done_at": null
  }
 ]
