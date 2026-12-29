@@ -682,5 +682,39 @@
   "kind": "new city: Mumbai",
   "done_at": "2026-12-29T16:44:52.915Z",
   "found": 90
+ },
+ {
+  "q": "interior designers in Kochi",
+  "kind": "new city: Kochi",
+  "done_at": "2026-12-29T18:36:18.205Z",
+  "found": 90
+ },
+ {
+  "q": "interior design studio Kochi",
+  "kind": "new city: Kochi",
+  "done_at": "2026-12-29T18:44:51.542Z",
+  "found": 90
+ },
+ {
+  "q": "home interiors company Kochi",
+  "kind": "new city: Kochi",
+  "done_at": "2026-12-29T18:54:31.963Z",
+  "found": 81
+ },
+ {
+  "q": "modular kitchen interiors Kochi",
+  "kind": "new city: Kochi",
+  "done_at": "2026-12-29T19:03:16.207Z",
+  "found": 90
+ },
+ {
+  "q": "office interior designers Kochi",
+  "kind": "new city: Kochi",
+  "done_at": null
+ },
+ {
+  "q": "luxury interior designers Kochi",
+  "kind": "new city: Kochi",
+  "done_at": null
  }
 ]
