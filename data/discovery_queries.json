@@ -710,11 +710,13 @@
  {
   "q": "office interior designers Kochi",
   "kind": "new city: Kochi",
-  "done_at": null
+  "done_at": "2026-12-29T20:35:56.062Z",
+  "found": 90
  },
  {
   "q": "luxury interior designers Kochi",
   "kind": "new city: Kochi",
-  "done_at": null
+  "done_at": "2026-12-29T20:42:39.174Z",
+  "found": 81
  }
 ]
