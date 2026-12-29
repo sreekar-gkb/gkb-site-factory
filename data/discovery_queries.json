@@ -574,5 +574,39 @@
   "kind": "new city: Pune",
   "done_at": "2026-12-29T04:44:18.836Z",
   "found": 90
+ },
+ {
+  "q": "interior designers in Vijayawada",
+  "kind": "new city: Vijayawada",
+  "done_at": "2026-12-29T06:35:35.330Z",
+  "found": 90
+ },
+ {
+  "q": "interior design studio Vijayawada",
+  "kind": "new city: Vijayawada",
+  "done_at": "2026-12-29T06:43:56.497Z",
+  "found": 84
+ },
+ {
+  "q": "home interiors company Vijayawada",
+  "kind": "new city: Vijayawada",
+  "done_at": "2026-12-29T06:51:56.981Z",
+  "found": 90
+ },
+ {
+  "q": "modular kitchen interiors Vijayawada",
+  "kind": "new city: Vijayawada",
+  "done_at": "2026-12-29T06:59:21.398Z",
+  "found": 60
+ },
+ {
+  "q": "office interior designers Vijayawada",
+  "kind": "new city: Vijayawada",
+  "done_at": null
+ },
+ {
+  "q": "luxury interior designers Vijayawada",
+  "kind": "new city: Vijayawada",
+  "done_at": null
  }
 ]
