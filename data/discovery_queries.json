@@ -638,11 +638,13 @@
  {
   "q": "office interior designers Visakhapatnam",
   "kind": "new city: Visakhapatnam",
-  "done_at": null
+  "done_at": "2026-12-29T12:36:46.978Z",
+  "found": 90
  },
  {
   "q": "luxury interior designers Visakhapatnam",
   "kind": "new city: Visakhapatnam",
-  "done_at": null
+  "done_at": "2026-12-29T12:44:28.828Z",
+  "found": 68
  }
 ]
