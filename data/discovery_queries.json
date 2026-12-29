@@ -610,5 +610,39 @@
   "kind": "new city: Vijayawada",
   "done_at": "2026-12-29T08:45:20.150Z",
   "found": 90
+ },
+ {
+  "q": "interior designers in Visakhapatnam",
+  "kind": "new city: Visakhapatnam",
+  "done_at": "2026-12-29T10:35:49.862Z",
+  "found": 90
+ },
+ {
+  "q": "interior design studio Visakhapatnam",
+  "kind": "new city: Visakhapatnam",
+  "done_at": "2026-12-29T10:45:19.027Z",
+  "found": 90
+ },
+ {
+  "q": "home interiors company Visakhapatnam",
+  "kind": "new city: Visakhapatnam",
+  "done_at": "2026-12-29T10:54:45.223Z",
+  "found": 90
+ },
+ {
+  "q": "modular kitchen interiors Visakhapatnam",
+  "kind": "new city: Visakhapatnam",
+  "done_at": "2026-12-29T10:59:09.396Z",
+  "found": 17
+ },
+ {
+  "q": "office interior designers Visakhapatnam",
+  "kind": "new city: Visakhapatnam",
+  "done_at": null
+ },
+ {
+  "q": "luxury interior designers Visakhapatnam",
+  "kind": "new city: Visakhapatnam",
+  "done_at": null
  }
 ]
