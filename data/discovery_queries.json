@@ -602,11 +602,13 @@
  {
   "q": "office interior designers Vijayawada",
   "kind": "new city: Vijayawada",
-  "done_at": null
+  "done_at": "2026-12-29T08:35:43.835Z",
+  "found": 90
  },
  {
   "q": "luxury interior designers Vijayawada",
   "kind": "new city: Vijayawada",
-  "done_at": null
+  "done_at": "2026-12-29T08:45:20.150Z",
+  "found": 90
  }
 ]
