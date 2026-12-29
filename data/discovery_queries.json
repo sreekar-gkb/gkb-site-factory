@@ -718,5 +718,39 @@
   "kind": "new city: Kochi",
   "done_at": "2026-12-29T20:42:39.174Z",
   "found": 81
+ },
+ {
+  "q": "interior designers in Coimbatore",
+  "kind": "new city: Coimbatore",
+  "done_at": "2026-12-29T22:36:24.893Z",
+  "found": 90
+ },
+ {
+  "q": "interior design studio Coimbatore",
+  "kind": "new city: Coimbatore",
+  "done_at": "2026-12-29T22:46:17.325Z",
+  "found": 90
+ },
+ {
+  "q": "home interiors company Coimbatore",
+  "kind": "new city: Coimbatore",
+  "done_at": "2026-12-29T22:53:59.389Z",
+  "found": 90
+ },
+ {
+  "q": "modular kitchen interiors Coimbatore",
+  "kind": "new city: Coimbatore",
+  "done_at": "2026-12-29T23:01:23.016Z",
+  "found": 90
+ },
+ {
+  "q": "office interior designers Coimbatore",
+  "kind": "new city: Coimbatore",
+  "done_at": null
+ },
+ {
+  "q": "luxury interior designers Coimbatore",
+  "kind": "new city: Coimbatore",
+  "done_at": null
  }
 ]
