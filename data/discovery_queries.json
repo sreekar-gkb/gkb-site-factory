@@ -782,11 +782,13 @@
  {
   "q": "office interior designers Ahmedabad",
   "kind": "new city: Ahmedabad",
-  "done_at": null
+  "done_at": "2026-12-30T04:36:03.635Z",
+  "found": 90
  },
  {
   "q": "luxury interior designers Ahmedabad",
   "kind": "new city: Ahmedabad",
-  "done_at": null
+  "done_at": "2026-12-30T04:44:45.707Z",
+  "found": 81
  }
 ]
