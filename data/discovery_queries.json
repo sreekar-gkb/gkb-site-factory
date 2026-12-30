@@ -790,5 +790,39 @@
   "kind": "new city: Ahmedabad",
   "done_at": "2026-12-30T04:44:45.707Z",
   "found": 81
+ },
+ {
+  "q": "interior designers in Delhi",
+  "kind": "new city: Delhi",
+  "done_at": "2026-12-30T06:35:56.799Z",
+  "found": 90
+ },
+ {
+  "q": "interior design studio Delhi",
+  "kind": "new city: Delhi",
+  "done_at": "2026-12-30T06:43:31.882Z",
+  "found": 90
+ },
+ {
+  "q": "home interiors company Delhi",
+  "kind": "new city: Delhi",
+  "done_at": "2026-12-30T06:52:55.862Z",
+  "found": 90
+ },
+ {
+  "q": "modular kitchen interiors Delhi",
+  "kind": "new city: Delhi",
+  "done_at": "2026-12-30T07:01:44.863Z",
+  "found": 60
+ },
+ {
+  "q": "office interior designers Delhi",
+  "kind": "new city: Delhi",
+  "done_at": null
+ },
+ {
+  "q": "luxury interior designers Delhi",
+  "kind": "new city: Delhi",
+  "done_at": null
  }
 ]
