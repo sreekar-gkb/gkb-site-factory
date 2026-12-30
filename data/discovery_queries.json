@@ -754,5 +754,39 @@
   "kind": "new city: Coimbatore",
   "done_at": "2026-12-30T00:46:33.063Z",
   "found": 90
+ },
+ {
+  "q": "interior designers in Ahmedabad",
+  "kind": "new city: Ahmedabad",
+  "done_at": "2026-12-30T02:36:46.081Z",
+  "found": 90
+ },
+ {
+  "q": "interior design studio Ahmedabad",
+  "kind": "new city: Ahmedabad",
+  "done_at": "2026-12-30T02:43:44.148Z",
+  "found": 90
+ },
+ {
+  "q": "home interiors company Ahmedabad",
+  "kind": "new city: Ahmedabad",
+  "done_at": "2026-12-30T02:52:45.406Z",
+  "found": 90
+ },
+ {
+  "q": "modular kitchen interiors Ahmedabad",
+  "kind": "new city: Ahmedabad",
+  "done_at": "2026-12-30T03:01:07.508Z",
+  "found": 60
+ },
+ {
+  "q": "office interior designers Ahmedabad",
+  "kind": "new city: Ahmedabad",
+  "done_at": null
+ },
+ {
+  "q": "luxury interior designers Ahmedabad",
+  "kind": "new city: Ahmedabad",
+  "done_at": null
  }
 ]
