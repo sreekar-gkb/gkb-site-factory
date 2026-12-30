@@ -818,11 +818,13 @@
  {
   "q": "office interior designers Delhi",
   "kind": "new city: Delhi",
-  "done_at": null
+  "done_at": "2026-12-30T08:35:32.638Z",
+  "found": 90
  },
  {
   "q": "luxury interior designers Delhi",
   "kind": "new city: Delhi",
-  "done_at": null
+  "done_at": "2026-12-30T08:43:28.769Z",
+  "found": 90
  }
 ]
