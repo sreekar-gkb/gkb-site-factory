@@ -1,27 +1,17 @@
 // Reviewer share of the 100-point rubric (ui 15, ux 5, mob 1.5, cta 2, content 2.5), judged by a
-// free vision model from the screenshots, using the same brief and calibration table the original
+// free vision model from the screenshots (the shared chain in build/llm.mjs), using the same brief and calibration table the original
 // reviewers used (audit/REVIEW_BRIEF.md). Usage: node audit/review.mjs <slug> [<slug> ...]
 // Writes out/audit/<slug>/review.json. Model-judged scores are labelled as such everywhere.
 import fs from 'node:fs';
 import sharp from 'sharp';
 
-const KEY = process.env.OPENROUTER_API_KEY;
+import { ask, jsonOf } from '../build/llm.mjs';
+
 const sleep = ms => new Promise(r => setTimeout(r, ms));
-// Same usage accounting as build/llm.mjs, so audit quota burn is visible (out/llm-usage.json, not committed).
-const USAGE = 'out/llm-usage.json';
-const usage = (() => { try { return JSON.parse(fs.readFileSync(USAGE, 'utf8')); } catch { return { requests: 0, by_model: {}, failures: 0, rate_limited: 0 }; } })();
-const saveUsage = () => { fs.mkdirSync('out', { recursive: true }); fs.writeFileSync(USAGE, JSON.stringify(usage, null, 1)); };
-const PREFER = ['nvidia/nemotron-3.5-super-vl:free', 'google/gemma-4-31b-it:free', 'google/gemma-4-26b-a4b-it:free'];
 const RANGES = { ui: 15, ux: 5, mob: 1.5, cta: 2, content: 2.5 };
 
 const brief = fs.readFileSync('audit/REVIEW_BRIEF.md', 'utf8');
 const rubric = brief.slice(brief.indexOf('## The five fields'), brief.indexOf('## Output'));
-
-async function models() {
-  const d = await (await fetch('https://openrouter.ai/api/v1/models')).json();
-  const vis = d.data.filter(m => m.id.endsWith(':free') && (m.architecture?.input_modalities || []).includes('image')).map(m => m.id);
-  return [...PREFER.filter(id => vis.includes(id)), ...vis.filter(id => !PREFER.includes(id))];
-}
 
 async function img(path, width, maxH) {
   if (!fs.existsSync(path)) return null;
@@ -31,7 +21,7 @@ async function img(path, width, maxH) {
   return `data:image/jpeg;base64,${buf.toString('base64')}`;
 }
 
-async function review(slug, list) {
+async function review(slug) {
   const dir = `out/audit/${slug}`;
   const A = JSON.parse(fs.readFileSync(`${dir}/audit.json`, 'utf8'));
   const d = A.runs.desktop.dom || {};
@@ -50,35 +40,29 @@ How the 164 Hyderabad studio sites were scored by human reviewers (match this di
 - Typical WordPress/Wix template with stock-looking layout, sliders, generic headings: ui 5-7 even when tidy.
 - Start from the weaknesses you can SEE, then score.
 Answer ONLY with JSON (list weaknesses first): {"weaknesses": ["..."], "ui": n, "ux": n, "mob": n, "cta": n, "content": n, "mismatch": bool, "not_interior": bool, "broken": bool, "notes": "one or two factual sentences about what is visible"}`;
-  const content = [{ type: 'text', text }, ...images.map(([, url]) => ({ type: 'image_url', image_url: { url } }))];
-  const errs = [];
-  for (const model of list) {
-    for (let attempt = 0; attempt < 3; attempt++) {
-      const r = await fetch('https://openrouter.ai/api/v1/chat/completions', {
-        method: 'POST', headers: { Authorization: `Bearer ${KEY}`, 'Content-Type': 'application/json' },
-        body: JSON.stringify({ model, temperature: 0, max_tokens: 1500, messages: [{ role: 'user', content }] }),
-        signal: AbortSignal.timeout(180000),
-      }).catch(e => ({ ok: false, status: 0, json: async () => ({ error: { message: e.message } }) }));
-      const j = await r.json().catch(() => ({}));
-      if (r.status === 429) { usage.rate_limited++; saveUsage(); const w = Math.min(Number(r.headers?.get?.('retry-after')) || 45, 120); console.log(`  ${model} rate-limited, waiting ${w}s`); await sleep(w * 1000); continue; }
-      if (!r.ok) { usage.failures++; saveUsage(); errs.push(`${model}: ${r.status} ${(j.error?.message || '').slice(0, 120)}`); break; }
-      usage.requests++; usage.by_model[model] = (usage.by_model[model] || 0) + 1; saveUsage();
-      const m = (j.choices?.[0]?.message?.content || '').match(/\{[\s\S]*\}/);
-      try {
-        const v = JSON.parse(m[0]);
-        for (const [k, max] of Object.entries(RANGES)) { if (typeof v[k] !== 'number') throw new Error(`missing ${k}`); v[k] = Math.max(0, Math.min(max, Math.round(v[k] * 4) / 4)); }
-        return { ...v, model, judged_by: 'model', judged_at: new Date().toISOString() };
-      } catch (e) { errs.push(`${model}: bad JSON (${e.message})`); break; }
-    }
+  // The shared model chain (build/llm.mjs): Gemini Flash, GitHub Models, Cloudflare Workers AI, Gemini Pro, then
+  // OpenRouter's free vision models. Until 31 Dec 2026 this asked OpenRouter alone: its free models were rate-limited
+  // most of audit run 3, so reviewing 15 sites took 70 minutes and 3 of them were not reviewed at all. The chain skips
+  // a rate-limited model at once instead of waiting, and a reply with bad or incomplete JSON goes to the next model.
+  const tried = [], errs = [];
+  for (let i = 0; i < 4; i++) {
+    let reply;
+    try { reply = await ask({ system: 'You score interior design studio websites from screenshots. Answer with JSON only.', user: text, images: images.map(([, u]) => u), json: true, maxTokens: 1500, label: `audit review ${slug}`, prefer: 'fast', exclude: tried }); }
+    catch (e) { errs.push(e.message.slice(0, 400)); break; }
+    tried.push(reply.model);
+    try {
+      const v = jsonOf(reply.text);
+      for (const [k, max] of Object.entries(RANGES)) { if (typeof v[k] !== 'number') throw new Error(`missing ${k}`); v[k] = Math.max(0, Math.min(max, Math.round(v[k] * 4) / 4)); }
+      return { ...v, model: reply.model, judged_by: 'model', judged_at: new Date().toISOString() };
+    } catch (e) { errs.push(`${reply.model}: bad JSON (${e.message})`); }
   }
   return { error: errs };
 }
 
-const list = await models();
-console.log('Vision models (in order):', list.join(', ') || 'none');
 for (const slug of process.argv.slice(2)) {
-  const out = list.length ? await review(slug, list) : { error: 'no free vision model available' };
+  let out;
+  try { out = await review(slug); } catch (e) { out = { error: [e.message.slice(0, 400)] }; }
   fs.writeFileSync(`out/audit/${slug}/review.json`, JSON.stringify(out, null, 1));
   console.log(`${slug}: ${out.error ? 'FAILED ' + JSON.stringify(out.error) : `ui ${out.ui} ux ${out.ux} mob ${out.mob} cta ${out.cta} content ${out.content} (${out.model})`}`);
-  await sleep(8000);
+  await sleep(3000);
 }

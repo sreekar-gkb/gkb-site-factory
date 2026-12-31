@@ -73,7 +73,14 @@ if new:
     for r in new:
         cloud[r['slug']] = {**r, 'audited_on': today}
         if r['slug'] in by_slug:
-            by_slug[r['slug']]['audit_status'] = r['status'] if r['status'] != 'awaiting review' else 'pending'
+            # A failed model review goes back to "pending" (audited again, first, by the next run), at most 3 times:
+            # after that the business is set aside as "not audited" instead of being re-measured every run forever.
+            row = by_slug[r['slug']]
+            if r['status'] == 'awaiting review':
+                row['review_failed'] = row.get('review_failed', 0) + 1
+                row['audit_status'] = 'pending' if row['review_failed'] < 3 else 'not audited'
+            else:
+                row['audit_status'] = r['status']
             by_slug[r['slug']]['total'] = r.get('total')
     json.dump(sorted(cloud.values(), key=lambda r: r['slug']), open(P('data', 'cloud_scores.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
     json.dump(disc, open(P('data', 'discovered.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
