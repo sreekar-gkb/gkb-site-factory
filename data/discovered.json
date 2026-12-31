@@ -74,7 +74,7 @@
   ],
   "found_by": "interior designers in Mehdipatnam Hyderabad",
   "found_at": "2026-11-20T12:10:11.319Z",
-  "audit_status": "pending",
+  "audit_status": "not audited",
   "slug": "d003-budget-volume-interiors",
   "total": null
  },
@@ -101,7 +101,7 @@
   ],
   "found_by": "interior designers in Mehdipatnam Hyderabad",
   "found_at": "2026-11-20T12:10:11.319Z",
-  "audit_status": "pending",
+  "audit_status": "not audited",
   "slug": "d004-archway-interiors",
   "total": null
  },
@@ -430,7 +430,7 @@
   ],
   "found_by": "interior designers in Mehdipatnam Hyderabad",
   "found_at": "2026-11-20T12:10:11.319Z",
-  "audit_status": "pending",
+  "audit_status": "not audited",
   "slug": "d017-ms-painter-and-interiors-work",
   "total": null
  },
@@ -769,7 +769,9 @@
   ],
   "found_by": "interior designers in Mehdipatnam Hyderabad",
   "found_at": "2026-11-20T12:10:11.319Z",
-  "audit_status": "pending"
+  "audit_status": "audited",
+  "slug": "d030-seema-design-studio",
+  "total": 59.5
  },
  {
   "name": "Saanvi Design Studio ( A Architecture And Interior Design Firm)",
@@ -794,7 +796,9 @@
   ],
   "found_by": "interior designers in Mehdipatnam Hyderabad",
   "found_at": "2026-11-20T12:10:11.319Z",
-  "audit_status": "pending"
+  "audit_status": "not audited",
+  "slug": "d031-saanvi-design-studio-a-architect",
+  "total": null
  },
  {
   "name": "MAHEK CARPENTAR & INTERIOR WORKS",
@@ -843,7 +847,9 @@
   ],
   "found_by": "interior designers in Mehdipatnam Hyderabad",
   "found_at": "2026-11-20T12:10:11.319Z",
-  "audit_status": "pending"
+  "audit_status": "website not working",
+  "slug": "d033-aspen-interiors-top-and-best-int",
+  "total": null
  },
  {
   "name": "Our Dreamz World",
@@ -892,7 +898,9 @@
   ],
   "found_by": "interior designers in Mehdipatnam Hyderabad",
   "found_at": "2026-11-20T12:10:11.319Z",
-  "audit_status": "pending"
+  "audit_status": "audited",
+  "slug": "d035-aslam-architects-interior-design",
+  "total": 68.0
  },
  {
   "name": "Inhabit",
@@ -917,7 +925,9 @@
   ],
   "found_by": "interior designers in Mehdipatnam Hyderabad",
   "found_at": "2026-11-20T12:10:11.319Z",
-  "audit_status": "pending"
+  "audit_status": "audited",
+  "slug": "d036-inhabit",
+  "total": 50.5
  },
  {
   "name": "Regal Elegance Studio",
@@ -966,7 +976,9 @@
   ],
   "found_by": "interior designers in Mehdipatnam Hyderabad",
   "found_at": "2026-11-20T12:10:11.319Z",
-  "audit_status": "pending"
+  "audit_status": "not audited",
+  "slug": "d038-architects-and-engineers-bob-c-c",
+  "total": null
  },
  {
   "name": "Educadd Thinkworks Mehdipatnam",
@@ -991,7 +1003,9 @@
   ],
   "found_by": "interior designers in Mehdipatnam Hyderabad",
   "found_at": "2026-11-20T12:10:11.319Z",
-  "audit_status": "pending"
+  "audit_status": "not audited",
+  "slug": "d039-educadd-thinkworks-mehdipatnam",
+  "total": null
  },
  {
   "name": "Neo Kraft Interiors",
@@ -1040,7 +1054,9 @@
   ],
   "found_by": "interior designers in Mehdipatnam Hyderabad",
   "found_at": "2026-11-20T12:10:11.319Z",
-  "audit_status": "pending"
+  "audit_status": "audited",
+  "slug": "d041-innerspace-interiors",
+  "total": 48.1
  },
  {
   "name": "Ibrahim Sibgatullah's Architecture Academy",
@@ -1113,7 +1129,9 @@
   ],
   "found_by": "interior designers in Mehdipatnam Hyderabad",
   "found_at": "2026-11-20T12:10:11.319Z",
-  "audit_status": "pending"
+  "audit_status": "audited",
+  "slug": "d044-imode-studio",
+  "total": 81.8
  },
  {
   "name": "Luxium Furnitures",
@@ -1162,7 +1180,9 @@
   ],
   "found_by": "interior designers in Mehdipatnam Hyderabad",
   "found_at": "2026-11-20T12:10:11.319Z",
-  "audit_status": "pending"
+  "audit_status": "not audited",
+  "slug": "d046-r-homes-constructions-interiors-",
+  "total": null
  },
  {
   "name": "Happy Homes Furniture & Interior",
@@ -1187,7 +1207,9 @@
   ],
   "found_by": "interior designers in Mehdipatnam Hyderabad",
   "found_at": "2026-11-20T12:10:11.319Z",
-  "audit_status": "pending"
+  "audit_status": "not audited",
+  "slug": "d047-happy-homes-furniture-interior",
+  "total": null
  },
  {
   "name": "Suchitra",
@@ -1260,7 +1282,9 @@
   ],
   "found_by": "interior designers in Mehdipatnam Hyderabad",
   "found_at": "2026-11-20T12:10:11.319Z",
-  "audit_status": "pending"
+  "audit_status": "not audited",
+  "slug": "d050-f-s-designs",
+  "total": null
  },
  {
   "name": "NextGen Carpenters",
