@@ -9,6 +9,7 @@
 // Never invents values: anything that fails to load is recorded as an error.
 import { chromium } from 'playwright';
 import fs from 'node:fs';
+import { botCheck } from '../build/botcheck.mjs';
 
 const MAX_PAGES = 7;
 const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -95,7 +96,11 @@ for (const [i, t] of targets.entries()) {
   const out = { slug: t.slug, name: t.name, website: t.website, checked_at: new Date().toISOString(), pages: [], errors: [] };
   const ctx = await browser.newContext({ viewport: { width: 1366, height: 900 }, ignoreHTTPSErrors: false });
   const page = await ctx.newPage();
-  try {
+  // A site whose every page is a JavaScript bot check is rejected without crawling (build/botcheck.mjs):
+  // the factory does not get past those, so it could never harvest the site.
+  out.bot_check = await botCheck(t.website);
+  if (out.bot_check) out.errors.push(`behind a ${out.bot_check} bot check`);
+  else try {
     let resp;
     try { resp = await page.goto(t.website, { waitUntil: 'domcontentloaded', timeout: 45000 }); }
     catch (e) { out.errors.push('home: ' + e.message.split('\n')[0]); }

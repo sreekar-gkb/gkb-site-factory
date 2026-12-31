@@ -53,7 +53,8 @@ for t in targets:
         jd = {}
     s = g['summary']; sc = scores[slug]
     fails = []
-    if not s['loaded']: fails.append('G1 did not load: ' + '; '.join(g['errors'][:1]))
+    if g.get('bot_check'): fails.append(f"G1 behind a {g['bot_check']} bot check: cannot be harvested")
+    elif not s['loaded']: fails.append('G1 did not load: ' + '; '.join(g['errors'][:1]))
     elif s['parked']: fails.append('G1 parked / holding page')
     elif s['lorem']: fails.append('G1 placeholder (lorem ipsum) text')
     if s['loaded']:
