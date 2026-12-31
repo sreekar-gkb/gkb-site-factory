@@ -18,7 +18,11 @@ const pause = (a, b) => sleep(a + Math.random() * (b - a));
 const queries = JSON.parse(fs.readFileSync('data/discovery_queries.json', 'utf8'));
 // Hyderabad first (the planned list); when every planned search has run, the next city's searches are
 // added automatically, in this order, so discovery never stops.
-const CITIES = ['Bengaluru', 'Chennai', 'Pune', 'Vijayawada', 'Visakhapatnam', 'Mumbai', 'Kochi', 'Coimbatore', 'Ahmedabad', 'Delhi'];
+const CITIES = ['Bengaluru', 'Chennai', 'Pune', 'Vijayawada', 'Visakhapatnam', 'Mumbai', 'Kochi', 'Coimbatore', 'Ahmedabad', 'Delhi',
+  // Added 31 Dec 2026 when the first ten had all run: Telugu-state cities first, then other large cities.
+  'Warangal', 'Guntur', 'Nellore', 'Tirupati', 'Kakinada', 'Rajahmundry', 'Karimnagar', 'Nizamabad',
+  'Kolkata', 'Jaipur', 'Lucknow', 'Chandigarh', 'Indore', 'Nagpur', 'Surat', 'Vadodara', 'Bhubaneswar',
+  'Thiruvananthapuram', 'Mysuru', 'Mangaluru', 'Madurai', 'Goa', 'Nashik', 'Bhopal', 'Dehradun'];
 if (!queries.some(q => !q.done_at)) {
   const next = CITIES.find(c => !queries.some(q => q.q.includes(c)));
   if (next) for (const t of ['interior designers in', 'interior design studio', 'home interiors company', 'modular kitchen interiors', 'office interior designers', 'luxury interior designers'])

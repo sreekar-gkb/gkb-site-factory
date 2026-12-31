@@ -1,9 +1,7 @@
 name: Content gate (build the queue)
 on:
-  # Runs by itself after each audit run (automatic refill: judges only sites never judged before), or by hand.
-  workflow_run:
-    workflows: ["Audit new sites"]
-    types: [completed]
+  # Started by the last step of audit.yml (automatic refill, limit "new": judges only sites never judged before),
+  # or by hand.
   workflow_dispatch:
     inputs:
       limit:
@@ -17,7 +15,6 @@ concurrency:
   cancel-in-progress: false
 jobs:
   gate:
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 330
     steps:

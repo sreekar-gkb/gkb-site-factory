@@ -132,10 +132,20 @@ jobs:
           elif [ "$(python3 build/pick.py --left)" = "0" ]; then
             # Nothing to resume and no business left to build (every queued one is live, unreachable or failed twice
             # under the current code): an empty queue is not a failed build. Stop quietly instead of a red run and a
-            # "no site: failed" Issue every 2 hours (28-31 Dec 2026). The queue refills through Discover -> Audit ->
-            # Content gate; when Discover reports "All planned searches have run", add searches to
-            # data/discovery_queries.json. A code change also gives twice-failed businesses a fresh chance.
-            echo "::warning::No business left to build: the queue is empty. Add searches to data/discovery_queries.json to refill it."
+            # "no site: failed" Issue every 2 hours (28-31 Dec 2026). A code change also gives twice-failed businesses
+            # a fresh chance. Refill: new search locations first (Discover), then the audit of the next already-discovered businesses
+            # and the content gate, which adds the poorly built sites that can be rebuilt to the queue. Not started
+            # again while a link of that chain is still queued or running.
+            BUSY=0
+            for w in discover.yml audit.yml content-gate.yml; do
+              for s in queued in_progress; do
+                BUSY=$((BUSY + $(gh run list --workflow=$w --status $s --limit 5 --json databaseId --jq length)))
+              done
+            done
+            if [ "$BUSY" -eq 0 ]; then
+              gh workflow run discover.yml --ref main -f searches=4
+              echo "::warning::No business left to build: started a refill (Discover -> Audit -> Content gate)."
+            else echo "::warning::No business left to build: a refill is already running."; fi
             echo "skip=true" >> "$GITHUB_OUTPUT"
           elif [ -n "$RETRY_ONLY" ]; then
             # Nothing to resume and nothing live today: the day is not given up. The 00:30 run may never have started

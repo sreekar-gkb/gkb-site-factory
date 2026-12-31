@@ -1,9 +1,7 @@
 name: Audit new sites
 on:
-  # Runs by itself after each discovery run (the automatic queue refill), or by hand.
-  workflow_run:
-    workflows: ["Discover new businesses"]
-    types: [completed]
+  # Started by the last step of discover.yml (the automatic queue refill), or by hand. Not a workflow_run trigger:
+  # GitHub fires none for runs started with the job token, so it never fired after 20 Nov 2026.
   workflow_dispatch:
     inputs:
       mode:
@@ -17,12 +15,12 @@ on:
 permissions:
   contents: write
   issues: write
+  actions: write   # starts the Content gate at the end
 concurrency:
   group: audit
   cancel-in-progress: false
 jobs:
   audit:
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 180
     steps:
@@ -81,3 +79,14 @@ jobs:
             --body "$(cat out/audit.md)
 
           Evidence (screenshots, audit.json, Lighthouse, model review): artifact **audit-${{ github.run_number }}** on [this run](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }})."
+      # Next link: the content gate judges every newly audited site under 70 (74 when model-scored: borderline) and
+      # adds the ones that pass to data/queue.json, which the daily site build reads.
+      - name: Content gate for the new scores
+        if: (inputs.mode || 'new') == 'new'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 gate/targets.py new
+          if [ "$(python3 -c "import json;print(len(json.load(open('out/targets.json'))))")" -gt 0 ]; then
+            gh workflow run content-gate.yml --ref main -f limit=new
+          else echo "No newly audited site under the gate's limit: content gate not needed"; fi

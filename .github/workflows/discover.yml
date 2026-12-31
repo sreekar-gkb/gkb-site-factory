@@ -8,6 +8,7 @@ on:
 permissions:
   contents: write
   issues: write
+  actions: write   # starts Audit new sites at the end (see the last step)
 concurrency:
   group: discover
   cancel-in-progress: false
@@ -57,3 +58,12 @@ jobs:
             --body "$(cat out/discovery.md)
 
           Evidence: artifact **discover-${{ github.run_number }}** on [this run](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }})."
+      # Next link of the refill chain: Discover -> Audit -> Content gate -> data/queue.json. Started here, not by a
+      # workflow_run trigger: GitHub fires no workflow_run for a run started with the job token (the daily refill
+      # starts this one that way), so from 20 Nov to 31 Dec 2026 no audit ran and 2,577 discovered businesses with
+      # their own site were never scored. The audit takes the oldest unaudited businesses first, so it keeps working
+      # through that backlog even when a discovery run finds nothing new.
+      - name: Audit the next discovered businesses
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run audit.yml --ref main -f mode=new -f count_or_slugs=15
