@@ -129,6 +129,14 @@ jobs:
           else FROM=$(node pipeline/resume-step.mjs /tmp/last/status.json); fi
           if [ -n "$FROM" ]; then
             echo "run=$NUM" >> "$GITHUB_OUTPUT"; echo "from_step=$FROM" >> "$GITHUB_OUTPUT"; echo "::notice::Resuming Daily site run $NUM from $FROM"
+          elif [ "$(python3 build/pick.py --left)" = "0" ]; then
+            # Nothing to resume and no business left to build (every queued one is live, unreachable or failed twice
+            # under the current code): an empty queue is not a failed build. Stop quietly instead of a red run and a
+            # "no site: failed" Issue every 2 hours (28-31 Dec 2026). The queue refills through Discover -> Audit ->
+            # Content gate; when Discover reports "All planned searches have run", add searches to
+            # data/discovery_queries.json. A code change also gives twice-failed businesses a fresh chance.
+            echo "::warning::No business left to build: the queue is empty. Add searches to data/discovery_queries.json to refill it."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
           elif [ -n "$RETRY_ONLY" ]; then
             # Nothing to resume and nothing live today: the day is not given up. The 00:30 run may never have started
             # (GitHub dropped it on 7 Dec 2026) or both its businesses failed: a retry run builds the next business,
