@@ -47,7 +47,9 @@
   ],
   "found_by": "interior designers in Mehdipatnam Hyderabad",
   "found_at": "2026-11-20T12:10:11.319Z",
-  "audit_status": "pending"
+  "audit_status": "website not working",
+  "slug": "d002-urik-interiors",
+  "total": null
  },
  {
   "name": "Budget Volume Interiors",
@@ -72,7 +74,9 @@
   ],
   "found_by": "interior designers in Mehdipatnam Hyderabad",
   "found_at": "2026-11-20T12:10:11.319Z",
-  "audit_status": "pending"
+  "audit_status": "pending",
+  "slug": "d003-budget-volume-interiors",
+  "total": null
  },
  {
   "name": "ARCHWAY INTERIORS",
@@ -97,7 +101,9 @@
   ],
   "found_by": "interior designers in Mehdipatnam Hyderabad",
   "found_at": "2026-11-20T12:10:11.319Z",
-  "audit_status": "pending"
+  "audit_status": "pending",
+  "slug": "d004-archway-interiors",
+  "total": null
  },
  {
   "name": "Believe Art Interiors",
@@ -171,7 +177,9 @@
   ],
   "found_by": "interior designers in Mehdipatnam Hyderabad",
   "found_at": "2026-11-20T12:10:11.319Z",
-  "audit_status": "pending"
+  "audit_status": "audited",
+  "slug": "d007-om-creative-interior-designing",
+  "total": 64.4
  },
  {
   "name": "Interior concepts",
@@ -293,7 +301,9 @@
   ],
   "found_by": "interior designers in Mehdipatnam Hyderabad",
   "found_at": "2026-11-20T12:10:11.319Z",
-  "audit_status": "pending"
+  "audit_status": "audited",
+  "slug": "d012-m-designs-projects",
+  "total": 89.2
  },
  {
   "name": "Promax Interiors",
@@ -318,7 +328,9 @@
   ],
   "found_by": "interior designers in Mehdipatnam Hyderabad",
   "found_at": "2026-11-20T12:10:11.319Z",
-  "audit_status": "pending"
+  "audit_status": "audited",
+  "slug": "d013-promax-interiors",
+  "total": 84.8
  },
  {
   "name": "Modern Wallpapers & Interior Decorator",
@@ -367,7 +379,9 @@
   ],
   "found_by": "interior designers in Mehdipatnam Hyderabad",
   "found_at": "2026-11-20T12:10:11.319Z",
-  "audit_status": "pending"
+  "audit_status": "website not working",
+  "slug": "d015-crystal-waves-interior",
+  "total": null
  },
  {
   "name": "DELMON HILLS Interior Turnkey solution",
@@ -416,7 +430,9 @@
   ],
   "found_by": "interior designers in Mehdipatnam Hyderabad",
   "found_at": "2026-11-20T12:10:11.319Z",
-  "audit_status": "pending"
+  "audit_status": "pending",
+  "slug": "d017-ms-painter-and-interiors-work",
+  "total": null
  },
  {
   "name": "Masood Design Studio",
@@ -491,7 +507,9 @@
   ],
   "found_by": "interior designers in Mehdipatnam Hyderabad",
   "found_at": "2026-11-20T12:10:11.319Z",
-  "audit_status": "pending"
+  "audit_status": "website not working",
+  "slug": "d020-lida-design",
+  "total": null
  },
  {
   "name": "Eeshwar interiors..",
@@ -541,7 +559,9 @@
   ],
   "found_by": "interior designers in Mehdipatnam Hyderabad",
   "found_at": "2026-11-20T12:10:11.319Z",
-  "audit_status": "pending"
+  "audit_status": "audited",
+  "slug": "d022-deluxe-interiors",
+  "total": 65.9
  },
  {
   "name": "SP Interior Designs",
@@ -566,7 +586,9 @@
   ],
   "found_by": "interior designers in Mehdipatnam Hyderabad",
   "found_at": "2026-11-20T12:10:11.319Z",
-  "audit_status": "pending"
+  "audit_status": "audited",
+  "slug": "d023-sp-interior-designs",
+  "total": 87.9
  },
  {
   "name": "Woodkraft Studio",
@@ -591,7 +613,9 @@
   ],
   "found_by": "interior designers in Mehdipatnam Hyderabad",
   "found_at": "2026-11-20T12:10:11.319Z",
-  "audit_status": "pending"
+  "audit_status": "audited",
+  "slug": "d024-woodkraft-studio",
+  "total": 76.1
  },
  {
   "name": "Vertex Interior And Solutions",
@@ -616,7 +640,9 @@
   ],
   "found_by": "interior designers in Mehdipatnam Hyderabad",
   "found_at": "2026-11-20T12:10:11.319Z",
-  "audit_status": "pending"
+  "audit_status": "not audited",
+  "slug": "d025-vertex-interior-and-solutions",
+  "total": null
  },
  {
   "name": "Caddesk Mehdipatnam Hyderabad",
@@ -641,7 +667,9 @@
   ],
   "found_by": "interior designers in Mehdipatnam Hyderabad",
   "found_at": "2026-11-20T12:10:11.319Z",
-  "audit_status": "pending"
+  "audit_status": "not audited",
+  "slug": "d026-caddesk-mehdipatnam-hyderabad",
+  "total": null
  },
  {
   "name": "FA Architects",
@@ -690,7 +718,9 @@
   ],
   "found_by": "interior designers in Mehdipatnam Hyderabad",
   "found_at": "2026-11-20T12:10:11.319Z",
-  "audit_status": "pending"
+  "audit_status": "audited",
+  "slug": "d028-edifice-solutions-pvt-ltd",
+  "total": 48.2
  },
  {
   "name": "Buildbeast Arch Designers,construction,interior designer,landscape designer,architects",
