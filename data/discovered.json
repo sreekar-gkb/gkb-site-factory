@@ -1333,7 +1333,9 @@
   ],
   "found_by": "interior designers in Mehdipatnam Hyderabad",
   "found_at": "2026-11-20T12:10:11.319Z",
-  "audit_status": "pending"
+  "audit_status": "audited",
+  "slug": "d052-krti-designs-architecture-interi",
+  "total": 56.3
  },
  {
   "name": "Swetha Flowers",
@@ -1550,7 +1552,9 @@
   ],
   "found_by": "interior designers in Tolichowki Hyderabad",
   "found_at": "2026-12-13T18:50:31.932Z",
-  "audit_status": "pending"
+  "audit_status": "audited",
+  "slug": "d061-xpert-interiors",
+  "total": 63.3
  },
  {
   "name": "Zam zam home interiors",
@@ -1575,7 +1579,9 @@
   ],
   "found_by": "interior designers in Tolichowki Hyderabad",
   "found_at": "2026-12-13T18:50:31.932Z",
-  "audit_status": "pending"
+  "audit_status": "audited",
+  "slug": "d062-zam-zam-home-interiors",
+  "total": 67.6
  },
  {
   "name": "multiserve architects engineers interior designers pvt. ltd.",
@@ -1600,7 +1606,9 @@
   ],
   "found_by": "interior designers in Tolichowki Hyderabad",
   "found_at": "2026-12-13T18:50:31.932Z",
-  "audit_status": "pending"
+  "audit_status": "not audited",
+  "slug": "d063-multiserve-architects-engineers-",
+  "total": null
  },
  {
   "name": "Elite Design Forces",
@@ -1625,7 +1633,9 @@
   ],
   "found_by": "interior designers in Tolichowki Hyderabad",
   "found_at": "2026-12-13T18:50:31.932Z",
-  "audit_status": "pending"
+  "audit_status": "website not working",
+  "slug": "d064-elite-design-forces",
+  "total": null
  },
  {
   "name": "Aybil Interior & Construction Pvt. Ltd.",
@@ -1650,7 +1660,9 @@
   ],
   "found_by": "interior designers in Tolichowki Hyderabad",
   "found_at": "2026-12-13T18:50:31.932Z",
-  "audit_status": "pending"
+  "audit_status": "audited",
+  "slug": "d065-aybil-interior-construction-pvt-",
+  "total": 63.1
  },
  {
   "name": "Decor360",
@@ -1675,7 +1687,9 @@
   ],
   "found_by": "interior designers in Tolichowki Hyderabad",
   "found_at": "2026-12-13T18:50:31.932Z",
-  "audit_status": "pending"
+  "audit_status": "audited",
+  "slug": "d066-decor360",
+  "total": 68.1
  },
  {
   "name": "Mustafa Furnitures & Interior Decorators",
@@ -1774,7 +1788,9 @@
   ],
   "found_by": "interior designers in Tolichowki Hyderabad",
   "found_at": "2026-12-13T18:50:31.932Z",
-  "audit_status": "pending"
+  "audit_status": "website not working",
+  "slug": "d070-hometale-interior",
+  "total": null
  },
  {
   "name": "MS INTERIORS",
@@ -1848,7 +1864,9 @@
   ],
   "found_by": "interior designers in Tolichowki Hyderabad",
   "found_at": "2026-12-13T18:50:31.932Z",
-  "audit_status": "pending"
+  "audit_status": "website not working",
+  "slug": "d073-vista-home-interiors",
+  "total": null
  },
  {
   "name": "Intireo Concepts Private Limited",
@@ -1873,7 +1891,9 @@
   ],
   "found_by": "interior designers in Tolichowki Hyderabad",
   "found_at": "2026-12-13T18:50:31.932Z",
-  "audit_status": "pending"
+  "audit_status": "audited",
+  "slug": "d074-intireo-concepts-private-limited",
+  "total": 71.0
  },
  {
   "name": "RR INTERIORS",
@@ -1898,7 +1918,9 @@
   ],
   "found_by": "interior designers in Tolichowki Hyderabad",
   "found_at": "2026-12-13T18:50:31.932Z",
-  "audit_status": "pending"
+  "audit_status": "audited",
+  "slug": "d075-rr-interiors",
+  "total": 83.5
  },
  {
   "name": "Fine Living Interiors",
@@ -1923,7 +1945,9 @@
   ],
   "found_by": "interior designers in Tolichowki Hyderabad",
   "found_at": "2026-12-13T18:50:31.932Z",
-  "audit_status": "pending"
+  "audit_status": "audited",
+  "slug": "d076-fine-living-interiors",
+  "total": 64.7
  },
  {
   "name": "the prime kitchens & Interiors",
@@ -1948,7 +1972,9 @@
   ],
   "found_by": "interior designers in Tolichowki Hyderabad",
   "found_at": "2026-12-13T18:50:31.932Z",
-  "audit_status": "pending"
+  "audit_status": "website not working",
+  "slug": "d077-the-prime-kitchens-interiors",
+  "total": null
  },
  {
   "name": "Architecture Designer Building Drafting & Designing | Autocad Construction Drawings",
@@ -2070,7 +2096,9 @@
   ],
   "found_by": "interior designers in Tolichowki Hyderabad",
   "found_at": "2026-12-13T18:50:31.932Z",
-  "audit_status": "pending"
+  "audit_status": "website not working",
+  "slug": "d082-space-top",
+  "total": null
  },
  {
   "name": "AM Designs",
@@ -2095,7 +2123,9 @@
   ],
   "found_by": "interior designers in Tolichowki Hyderabad",
   "found_at": "2026-12-13T18:50:31.932Z",
-  "audit_status": "pending"
+  "audit_status": "not audited",
+  "slug": "d083-am-designs",
+  "total": null
  },
  {
   "name": "Best interior designer hyderabad",
