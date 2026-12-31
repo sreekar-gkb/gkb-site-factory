@@ -3,6 +3,59 @@
  "rule": "score < 70, content gate G1-G6, ranked by lowest Reach then lowest score",
  "queue": [
   {
+   "slug": "d074-intireo-concepts-private-limited",
+   "name": "Intireo Concepts Private Limited",
+   "website": "https://www.intireo.com/",
+   "score": 71.0,
+   "ui": 11,
+   "ux": 11.5,
+   "reviewer": "model",
+   "reach": 26.7,
+   "reviews": 0,
+   "social": [],
+   "pages": 7,
+   "words": 2642,
+   "photos": 19,
+   "stock_photos": 0,
+   "contact": [
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "The site is a multi‑page interior design studio with specific project portfolios.",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-12-31T09:37:02.694Z",
+   "borderline": true,
+   "rank": 1
+  },
+  {
+   "slug": "d052-krti-designs-architecture-interi",
+   "name": "kRti Designs – Architecture & Interior Design",
+   "website": "https://www.krti.design/",
+   "score": 56.3,
+   "ui": 5,
+   "ux": 9.5,
+   "reviewer": "model",
+   "reach": 27.5,
+   "reviews": 0,
+   "social": [],
+   "pages": 7,
+   "words": 395,
+   "photos": 58,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "email"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "Multiple pages with specific interior design projects and team info",
+   "passed": true,
+   "fails": [],
+   "checked_at": "2026-12-31T09:30:30.481Z",
+   "borderline": false,
+   "rank": 2
+  },
+  {
    "slug": "101-nestova-interiors",
    "name": "Nestova Interiors™",
    "website": "https://nestovainteriors.com/Default/Pages/default.aspx",
@@ -28,7 +81,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T11:34:22.604Z",
-   "rank": 1
+   "rank": 3
   },
   {
    "slug": "d035-aslam-architects-interior-design",
@@ -58,7 +111,7 @@
    "fails": [],
    "checked_at": "2026-12-31T09:02:09.091Z",
    "borderline": true,
-   "rank": 2
+   "rank": 4
   },
   {
    "slug": "d007-om-creative-interior-designing",
@@ -90,7 +143,7 @@
    "fails": [],
    "checked_at": "2026-12-31T07:38:07.870Z",
    "borderline": false,
-   "rank": 3
+   "rank": 5
   },
   {
    "slug": "209-green-oak-interio",
@@ -119,7 +172,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T10:27:34.348Z",
-   "rank": 4
+   "rank": 6
   },
   {
    "slug": "d030-seema-design-studio",
@@ -149,7 +202,7 @@
    "fails": [],
    "checked_at": "2026-12-31T09:01:15.553Z",
    "borderline": false,
-   "rank": 5
+   "rank": 7
   },
   {
    "slug": "118-inspace-projects",
@@ -175,7 +228,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T10:55:39.797Z",
-   "rank": 6
+   "rank": 8
   },
   {
    "slug": "182-vemanachary-interiors",
@@ -200,7 +253,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T10:52:55.936Z",
-   "rank": 7
+   "rank": 9
   },
   {
    "slug": "069-teki-s-interior-and-contra",
@@ -226,7 +279,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T11:23:23.290Z",
-   "rank": 8
+   "rank": 10
   },
   {
    "slug": "190-sn-space-studio",
@@ -256,7 +309,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T10:41:25.127Z",
-   "rank": 9
+   "rank": 11
   },
   {
    "slug": "170-hygge-interiors",
@@ -283,7 +336,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T10:59:58.447Z",
-   "rank": 10
+   "rank": 12
   },
   {
    "slug": "060-fbm-interiors",
@@ -310,7 +363,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T11:22:17.368Z",
-   "rank": 11
+   "rank": 13
   },
   {
    "slug": "117-dmor-interiors",
@@ -336,7 +389,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T11:20:56.059Z",
-   "rank": 12
+   "rank": 14
   },
   {
    "slug": "113-sakae-studio-pvt-ltd",
@@ -362,7 +415,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T10:58:48.507Z",
-   "rank": 13
+   "rank": 15
   },
   {
    "slug": "165-sri-aaradhya-interiors",
@@ -388,7 +441,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T10:46:25.363Z",
-   "rank": 14
+   "rank": 16
   },
   {
    "slug": "085-tanmaya-interiors",
@@ -414,7 +467,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T10:37:25.453Z",
-   "rank": 15
+   "rank": 17
   },
   {
    "slug": "133-immaculate-interiors",
@@ -443,7 +496,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T11:09:43.209Z",
-   "rank": 16
+   "rank": 18
   },
   {
    "slug": "051-b---b-associates",
@@ -471,7 +524,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T10:30:09.608Z",
-   "rank": 17
+   "rank": 19
   },
   {
    "slug": "075-ishera-groups",
@@ -500,7 +553,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T10:47:44.267Z",
-   "rank": 18
+   "rank": 20
   },
   {
    "slug": "094-decocraft-kokapet-gypsum-p",
@@ -527,7 +580,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T11:31:19.840Z",
-   "rank": 19
+   "rank": 21
   },
   {
    "slug": "097-eleganzee-interiors",
@@ -553,7 +606,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T11:25:20.642Z",
-   "rank": 20
+   "rank": 22
   },
   {
    "slug": "247-the-zencraft-interiors",
@@ -578,7 +631,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T11:33:07.596Z",
-   "rank": 21
+   "rank": 23
   },
   {
    "slug": "124-na-interior-studio-llp",
@@ -604,7 +657,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T11:40:27.501Z",
-   "rank": 22
+   "rank": 24
   },
   {
    "slug": "11-pristine-interno",
@@ -634,7 +687,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T10:58:23.861Z",
-   "rank": 23
+   "rank": 25
   },
   {
    "slug": "063-viviktha-interiors",
@@ -661,7 +714,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T11:02:54.611Z",
-   "rank": 24
+   "rank": 26
   },
   {
    "slug": "073-kaarigari-interiors",
@@ -691,7 +744,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T11:03:40.561Z",
-   "rank": 25
+   "rank": 27
   },
   {
    "slug": "129-space-design-studio",
@@ -717,7 +770,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T11:05:41.528Z",
-   "rank": 26
+   "rank": 28
   },
   {
    "slug": "181-tejas-interiors-pvt-ltd",
@@ -744,7 +797,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T10:53:44.278Z",
-   "rank": 27
+   "rank": 29
   },
   {
    "slug": "246-elaan-interiors",
@@ -776,7 +829,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T10:56:46.421Z",
-   "rank": 28
+   "rank": 30
   },
   {
    "slug": "217-urban-sketch-infra",
@@ -801,7 +854,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T11:02:41.904Z",
-   "rank": 29
+   "rank": 31
   },
   {
    "slug": "043-home-swarga",
@@ -831,7 +884,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T10:33:51.062Z",
-   "rank": 30
+   "rank": 32
   },
   {
    "slug": "127-vicky-infra-design-studio",
@@ -858,7 +911,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T11:42:19.214Z",
-   "rank": 31
+   "rank": 33
   },
   {
    "slug": "187-homestyles-interiors",
@@ -884,7 +937,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T11:22:02.870Z",
-   "rank": 32
+   "rank": 34
   },
   {
    "slug": "049-idesign-interiors-and-deco",
@@ -914,7 +967,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T10:32:24.250Z",
-   "rank": 33
+   "rank": 35
   },
   {
    "slug": "042-lucky-interiors",
@@ -940,7 +993,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T10:51:26.803Z",
-   "rank": 34
+   "rank": 36
   },
   {
    "slug": "17-perfect-spaces",
@@ -970,7 +1023,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T11:37:14.956Z",
-   "rank": 35
+   "rank": 37
   },
   {
    "slug": "220-roiretni-interior",
@@ -995,7 +1048,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T10:55:16.012Z",
-   "rank": 36
+   "rank": 38
   },
   {
    "slug": "15-vamshi-interiors",
@@ -1026,7 +1079,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T10:50:12.385Z",
-   "rank": 37
+   "rank": 39
   },
   {
    "slug": "091-my-house-interiors--renova",
@@ -1054,7 +1107,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T10:28:56.956Z",
-   "rank": 38
+   "rank": 40
   },
   {
    "slug": "146-studio-patron",
@@ -1083,7 +1136,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T11:28:26.568Z",
-   "rank": 39
+   "rank": 41
   },
   {
    "slug": "232-discounted-interior",
@@ -1112,7 +1165,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T11:10:51.334Z",
-   "rank": 40
+   "rank": 42
   },
   {
    "slug": "155-one-space-design-studio",
@@ -1142,7 +1195,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T11:09:02.452Z",
-   "rank": 41
+   "rank": 43
   },
   {
    "slug": "072-rainbow-home-renovation",
@@ -1171,7 +1224,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T10:39:53.299Z",
-   "rank": 42
+   "rank": 44
   },
   {
    "slug": "047-dev-interiors",
@@ -1201,7 +1254,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T11:18:23.738Z",
-   "rank": 43
+   "rank": 45
   },
   {
    "slug": "128-golden-star-interio",
@@ -1231,7 +1284,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T11:26:43.402Z",
-   "rank": 44
+   "rank": 46
   },
   {
    "slug": "184-luxus-india-pvt--ltd",
@@ -1262,7 +1315,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T11:16:52.786Z",
-   "rank": 45
+   "rank": 47
   },
   {
    "slug": "38-cutting-edge-design-studio",
@@ -1293,7 +1346,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T11:30:19.877Z",
-   "rank": 46
+   "rank": 48
   },
   {
    "slug": "244-decore-designz-interior-de",
@@ -1324,7 +1377,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T11:14:44.660Z",
-   "rank": 47
+   "rank": 49
   },
   {
    "slug": "27-soudha-group--architecture-l",
@@ -1355,7 +1408,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T11:07:26.932Z",
-   "rank": 48
+   "rank": 50
   },
   {
    "slug": "20-aadya-interiors-and-infrastr",
@@ -1386,7 +1439,7 @@
    "passed": true,
    "fails": [],
    "checked_at": "2026-11-20T11:12:29.009Z",
-   "rank": 49
+   "rank": 51
   }
  ],
  "rejected": [
@@ -2134,6 +2187,34 @@
    "checked_at": "2026-11-20T11:05:20.676Z"
   },
   {
+   "slug": "d065-aybil-interior-construction-pvt-",
+   "name": "Aybil Interior & Construction Pvt. Ltd.",
+   "website": "http://www.aybilinterior.com/",
+   "score": 63.1,
+   "ui": 7,
+   "ux": 13.5,
+   "reviewer": "model",
+   "reach": 22.4,
+   "reviews": 0,
+   "social": [
+    "instagram",
+    "facebook"
+   ],
+   "pages": 0,
+   "words": 0,
+   "photos": 0,
+   "stock_photos": 0,
+   "contact": [],
+   "model": null,
+   "model_reason": null,
+   "passed": false,
+   "fails": [
+    "G1 did not load: home: page.goto: Timeout 45000ms exceeded."
+   ],
+   "checked_at": "2026-12-31T09:31:44.094Z",
+   "borderline": false
+  },
+  {
    "slug": "08-best-interior",
    "name": "best Interior",
    "website": "https://bestinterior.co.in/",
@@ -2162,6 +2243,31 @@
     "G4 no project work visible"
    ],
    "checked_at": "2026-11-20T11:07:59.996Z"
+  },
+  {
+   "slug": "d061-xpert-interiors",
+   "name": "Xpert Interiors",
+   "website": "http://www.xpertinteriors.co.in/",
+   "score": 63.3,
+   "ui": 4,
+   "ux": 10.5,
+   "reviewer": "model",
+   "reach": 25.0,
+   "reviews": 0,
+   "social": [],
+   "pages": 0,
+   "words": 0,
+   "photos": 0,
+   "stock_photos": 0,
+   "contact": [],
+   "model": null,
+   "model_reason": null,
+   "passed": false,
+   "fails": [
+    "G1 did not load: home: page.goto: Timeout 45000ms exceeded."
+   ],
+   "checked_at": "2026-12-31T09:32:37.542Z",
+   "borderline": false
   },
   {
    "slug": "071-custom-edge-interior-desig",
@@ -2278,6 +2384,38 @@
     "G3 only 286 words of own text"
    ],
    "checked_at": "2026-11-20T11:14:30.323Z"
+  },
+  {
+   "slug": "d076-fine-living-interiors",
+   "name": "Fine Living Interiors",
+   "website": "https://finelivinginteriors.co/",
+   "score": 64.7,
+   "ui": 7,
+   "ux": 10.5,
+   "reviewer": "model",
+   "reach": 30.2,
+   "reviews": 0,
+   "social": [
+    "instagram",
+    "facebook"
+   ],
+   "pages": 7,
+   "words": 2528,
+   "photos": 63,
+   "stock_photos": 0,
+   "contact": [
+    "tel",
+    "whatsapp",
+    "form"
+   ],
+   "model": "openai/gpt-oss-120b",
+   "model_reason": "The site has multiple pages, specific interior design content, and a projects gallery indicating a real interior design business.",
+   "passed": false,
+   "fails": [
+    "G1 placeholder (lorem ipsum) text"
+   ],
+   "checked_at": "2026-12-31T09:33:31.223Z",
+   "borderline": false
   },
   {
    "slug": "33-d-design-door",
@@ -2422,6 +2560,33 @@
    "checked_at": "2026-11-20T11:26:28.237Z"
   },
   {
+   "slug": "d062-zam-zam-home-interiors",
+   "name": "Zam zam home interiors",
+   "website": "https://zamzamhomeinteriors.in/",
+   "score": 67.6,
+   "ui": 8,
+   "ux": 12.5,
+   "reviewer": "model",
+   "reach": 21.7,
+   "reviews": 0,
+   "social": [
+    "instagram"
+   ],
+   "pages": 0,
+   "words": 0,
+   "photos": 0,
+   "stock_photos": 0,
+   "contact": [],
+   "model": null,
+   "model_reason": null,
+   "passed": false,
+   "fails": [
+    "G1 did not load: home: page.goto: Timeout 45000ms exceeded."
+   ],
+   "checked_at": "2026-12-31T09:35:16.812Z",
+   "borderline": true
+  },
+  {
    "slug": "108-ira-creative-design-studio",
    "name": "Ira Creative Design Studio",
    "website": "https://www.iracreativedesignstudio.com/",
@@ -2470,6 +2635,31 @@
     "G5 no contact details"
    ],
    "checked_at": "2026-11-20T11:29:32.247Z"
+  },
+  {
+   "slug": "d066-decor360",
+   "name": "Decor360",
+   "website": "https://decor360.in/",
+   "score": 68.1,
+   "ui": 7,
+   "ux": 10.5,
+   "reviewer": "model",
+   "reach": 19.2,
+   "reviews": 0,
+   "social": [],
+   "pages": 0,
+   "words": 0,
+   "photos": 0,
+   "stock_photos": 0,
+   "contact": [],
+   "model": null,
+   "model_reason": null,
+   "passed": false,
+   "fails": [
+    "G1 did not load: home: page.goto: Timeout 45000ms exceeded."
+   ],
+   "checked_at": "2026-12-31T09:36:08.405Z",
+   "borderline": true
   },
   {
    "slug": "249-scraft-interior-designers",
