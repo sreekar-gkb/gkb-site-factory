@@ -1,0 +1,86 @@
+{
+ "photos": {
+  "source": "size rules (no vision model)",
+  "hero": "m003",
+  "intro": "m003",
+  "featured": [
+   "m128",
+   "m138",
+   "m142",
+   "m143",
+   "m144",
+   "m011",
+   "m032",
+   "m017"
+  ],
+  "logos": [
+   "m027",
+   "m199",
+   "m269"
+  ],
+  "people": [],
+  "decorative": []
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "model": "gemini-3.8-flash",
+   "problems": [],
+   "unused": 1,
+   "bigUnused": 1,
+   "dropped": []
+  },
+  {
+   "round": 2,
+   "model": "gemini-3.8-flash",
+   "problems": [],
+   "unused": 0,
+   "bigUnused": 0,
+   "dropped": []
+  }
+ ],
+ "result": {
+  "dropped": [],
+  "photos": "336/342",
+  "sections": [
+   "hero",
+   "intro",
+   "services",
+   "featured",
+   "stats",
+   "aboutPage",
+   "team",
+   "gallery",
+   "contact"
+  ],
+  "unused": 0,
+  "pages": [
+   "/ (home)",
+   "/about-us (about)",
+   "/portfolio (gallery + more)",
+   "/contact (contact + more)",
+   "/project/flat-b1105-in-myhome-abhra (page)",
+   "/project/flat-in-lodha-casa (gallery)",
+   "/project/mr-v-r-k-sastrys-residence-malkajgiri (gallery)",
+   "/project/mr-prasad-residence-myhome-abhra (gallery)",
+   "/project/mr-rao-residence-in-film-nagar (page)",
+   "/project/mr-salam-residence-myhome-abhra (gallery)",
+   "/project/mr-sridhar-residence-in-pragati-nagar-kukatpally (page)",
+   "/project/residence-tirumalgiri (gallery)",
+   "/project/smr-symphony-gachibowli (gallery)",
+   "/project/hotel-amalapuram (page)",
+   "/project/mr-kranti-residence-in-vikarabad (page)",
+   "/project/a-plus-showroom-srinagar-colony (gallery)",
+   "/project/mr-pratap-residence-ravulapalem (page)",
+   "/project/office-space-icrisat (page)",
+   "/project/palmeto-training-center (page)",
+   "/project/swanlake (page)",
+   "/project/t-hub-concept-icrisat (page)",
+   "/project/vishal-sanjivini-projects-hyderabad (gallery)",
+   "/project/layout-planning-chilkur (page)"
+  ],
+  "pageNotes": [
+   "team: their site has no page for it, so it is shown on the home page"
+  ]
+ }
+}

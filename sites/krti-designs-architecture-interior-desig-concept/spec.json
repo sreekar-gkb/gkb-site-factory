@@ -1,0 +1,209 @@
+{
+ "palette": {
+  "bg": "#141312",
+  "surface": "#1e1c1a",
+  "raised": "#292624",
+  "ink": "#f2ede9",
+  "muted": "#afa8a1",
+  "accent": "#0808f0",
+  "accentInk": "#ffffff",
+  "accentText": "#8282fb",
+  "paper": "#f0f0f8",
+  "paperInk": "#1c1917",
+  "paperMuted": "#67605c",
+  "paperAccent": "#0808f0"
+ },
+ "fonts": {
+  "display": "Montserrat",
+  "body": "Martel Sans",
+  "css": "https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Martel+Sans:wght@400;600&display=swap",
+  "weight": 600
+ },
+ "motion": "cinematic",
+ "radius": "sharp",
+ "home": "practice",
+ "pageImages": {
+  "about": "m128",
+  "products": "m138",
+  "services": "m142",
+  "process": "m143",
+  "careers": "m144",
+  "gallery": "m011",
+  "clients": "m032",
+  "team": "m017",
+  "news": "m014",
+  "blog": "m015",
+  "contact": "m016"
+ },
+ "fontPair": "own-montserrat-martel-sans",
+ "ground": "neutral",
+ "brandAccent": "#0808f0",
+ "mode": "dark",
+ "rhythm": "ground-first",
+ "shape": "angled",
+ "cards": "glass",
+ "buttons": "pill",
+ "heads": "normal",
+ "eyebrow": "none",
+ "texture": "none",
+ "recipe": {
+  "hero": "frame",
+  "about": "stack",
+  "services": "cards",
+  "highlights": "statement",
+  "projects": "grid",
+  "stats": "cards",
+  "process": "cards",
+  "reviews": "carousel",
+  "logos": "cards",
+  "cta": "card",
+  "pageHero": "centered",
+  "footer": "panel"
+ },
+ "params": {
+  "hero": {
+   "flip": "no",
+   "orn": "line",
+   "align": "start",
+   "plane": "flat"
+  },
+  "about": {
+   "flip": "no",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "services": {
+   "orn": "none",
+   "align": "start",
+   "plane": "layered"
+  },
+  "highlights": {
+   "orn": "none",
+   "align": "start"
+  },
+  "projects": {
+   "ratio": "auto",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "stats": {
+   "orn": "none",
+   "align": "start",
+   "plane": "layered"
+  },
+  "process": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "reviews": {
+   "orn": "none",
+   "plane": "flat"
+  },
+  "logos": {
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
+  },
+  "cta": {
+   "flip": "no",
+   "orn": "line",
+   "align": "start",
+   "plane": "flat"
+  },
+  "pageHero": {
+   "ratio": "auto",
+   "orn": "ring",
+   "plane": "flat"
+  },
+  "footer": {
+   "orn": "grid",
+   "align": "start",
+   "plane": "flat"
+  },
+  "motion": {
+   "reveal": "rise",
+   "pace": "brisk"
+  }
+ },
+ "layout": {
+  "hero": {
+   "variant": "frame",
+   "params": {
+    "flip": "no",
+    "orn": "line",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "about": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "services": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   }
+  },
+  "highlights": null,
+  "projects": {
+   "variant": "grid",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "stats": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   }
+  },
+  "process": null,
+  "reviews": null,
+  "logos": null,
+  "cta": {
+   "variant": "card",
+   "params": {
+    "flip": "no",
+    "orn": "line",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "pageHero": {
+   "variant": "centered",
+   "params": {
+    "ratio": "auto",
+    "orn": "ring",
+    "plane": "flat"
+   }
+  },
+  "footer": {
+   "variant": "panel",
+   "params": {
+    "orn": "grid",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "motion": {
+   "variant": "cinematic",
+   "params": {
+    "reveal": "rise",
+    "pace": "brisk"
+   }
+  }
+ },
+ "note": "A dark, premium layout with angled geometry and glass cards highlights kRti Designs’ architectural expertise while keeping the brand’s vivid accent colour and custom font pair for a sophisticated, modern feel. (chosen by openai/gpt-oss-120b; brand colours #08d800, #08d818, #0808f0, #f32a10, #f3ec10)"
+}

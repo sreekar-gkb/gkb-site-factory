@@ -1,0 +1,326 @@
+{
+ "business": {
+  "phones": [
+   "+91 9866672571",
+   "+91 9989262571"
+  ],
+  "emails": [
+   "hello@krti.design",
+   "krtistudio@gmail.com"
+  ],
+  "address": [
+   "/contact",
+   8
+  ]
+ },
+ "description": [
+  "/about-us",
+  17
+ ],
+ "hero": {
+  "heading": [
+   "/",
+   1
+  ],
+  "sub": [
+   "/",
+   4
+  ],
+  "image": "m003",
+  "ctas": [
+   "Call Now",
+   "Contact Us"
+  ]
+ },
+ "stats": {
+  "items": [
+   [
+    "2009",
+    "Established in"
+   ]
+  ]
+ },
+ "intro": {
+  "eyebrow": "About Us",
+  "heading": [
+   "/",
+   7
+  ],
+  "paragraphs": [
+   [
+    "/",
+    8
+   ]
+  ],
+  "image": "m002",
+  "link": "Read more"
+ },
+ "services": {
+  "heading": [
+   "/",
+   11
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     12
+    ]
+   },
+   {
+    "title": [
+     "/",
+     13
+    ]
+   },
+   {
+    "title": [
+     "/",
+     14
+    ]
+   }
+  ]
+ },
+ "featured": {
+  "heading": [
+   "/",
+   16
+  ],
+  "images": [
+   "m128",
+   "m138",
+   "m142",
+   "m143",
+   "m144",
+   "m011",
+   "m032",
+   "m017"
+  ]
+ },
+ "aboutPage": {
+  "heading": [
+   "/about-us",
+   2
+  ],
+  "intro": [
+   [
+    "/about-us",
+    17
+   ],
+   [
+    "/about-us",
+    18
+   ]
+  ],
+  "sections": [
+   {
+    "heading": [
+     "/about-us",
+     20
+    ],
+    "paragraphs": [
+     [
+      "/about-us",
+      21
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/about-us",
+     23
+    ],
+    "paragraphs": [
+     [
+      "/about-us",
+      24
+     ]
+    ]
+   }
+  ],
+  "images": [
+   "m014",
+   "m015",
+   "m016"
+  ]
+ },
+ "team": {
+  "heading": [
+   "/about-us",
+   4
+  ],
+  "members": [
+   {
+    "name": [
+     "/about-us",
+     6
+    ],
+    "role": [
+     "/about-us",
+     7
+    ],
+    "paragraphs": [
+     [
+      "/about-us",
+      8
+     ]
+    ],
+    "image": "m012"
+   },
+   {
+    "name": [
+     "/about-us",
+     9
+    ],
+    "role": [
+     "/about-us",
+     10
+    ],
+    "paragraphs": [
+     [
+      "/about-us",
+      11
+     ]
+    ],
+    "image": "m013"
+   }
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": [
+     "/project/mr-salam-residence-myhome-abhra",
+     1
+    ],
+    "images": [
+     [
+      "/project/mr-salam-residence-myhome-abhra",
+      2
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/project/mr-prasad-residence-myhome-abhra",
+     1
+    ],
+    "images": [
+     [
+      "/project/mr-prasad-residence-myhome-abhra",
+      2
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/project/mr-v-r-k-sastrys-residence-malkajgiri",
+     1
+    ],
+    "images": [
+     [
+      "/project/mr-v-r-k-sastrys-residence-malkajgiri",
+      2
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/project/flat-in-lodha-casa",
+     1
+    ],
+    "images": [
+     [
+      "/project/flat-in-lodha-casa",
+      2
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/project/residence-tirumalgiri",
+     1
+    ],
+    "images": [
+     [
+      "/project/residence-tirumalgiri",
+      2
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/project/smr-symphony-gachibowli",
+     1
+    ],
+    "images": [
+     [
+      "/project/smr-symphony-gachibowli",
+      2
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/project/a-plus-showroom-srinagar-colony",
+     1
+    ],
+    "images": [
+     [
+      "/project/a-plus-showroom-srinagar-colony",
+      2
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/project/vishal-sanjivini-projects-hyderabad",
+     1
+    ],
+    "images": [
+     [
+      "/project/vishal-sanjivini-projects-hyderabad",
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ "contact": {
+  "heading": [
+   "/contact",
+   2
+  ],
+  "intro": [
+   "/contact",
+   1
+  ]
+ },
+ "labels": {
+  "about": "About Us",
+  "team": "Our Team",
+  "gallery": "Portfolio",
+  "contact": "Contact Us"
+ },
+ "footer": {
+  "about": [
+   "/about-us",
+   17
+  ],
+  "services": [
+   [
+    "/",
+    12
+   ],
+   [
+    "/",
+    13
+   ],
+   [
+    "/",
+    14
+   ]
+  ]
+ },
+ "decorative": []
+}

@@ -1,0 +1,550 @@
+{
+ "brandTheme": {
+  "fonts": "Montserrat + Martel Sans (theirs: {\"heading\":\"Montserrat\",\"body\":\"\\\"Martel Sans\\\"\"})",
+  "mode": "dark",
+  "ground": "neutral",
+  "measured": {
+   "mode": "dark",
+   "light": 0,
+   "main": "#000000",
+   "dark": "#000000"
+  }
+ },
+ "brandColours": [
+  "#08d800",
+  "#08d818",
+  "#0808f0",
+  "#f32a10",
+  "#f3ec10"
+ ],
+ "round1": {
+  "choice": {
+   "accent": "#0808f0",
+   "ground": "neutral",
+   "fontPair": "own-montserrat-martel-sans",
+   "motion": "cinematic",
+   "radius": "sharp",
+   "mode": "dark",
+   "rhythm": "ground-first",
+   "shape": "angled",
+   "cards": "glass",
+   "buttons": "pill",
+   "heads": "normal",
+   "eyebrow": "none",
+   "texture": "none",
+   "recipe": {
+    "hero": "frame",
+    "about": "stack",
+    "services": "cards",
+    "highlights": "statement",
+    "projects": "grid",
+    "stats": "cards",
+    "process": "cards",
+    "reviews": "carousel",
+    "logos": "cards",
+    "cta": "card",
+    "pageHero": "centered",
+    "footer": "panel"
+   },
+   "params": {
+    "hero": {
+     "flip": "no",
+     "orn": "line",
+     "align": "start",
+     "plane": "flat"
+    },
+    "about": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "flat"
+    },
+    "services": {
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    },
+    "projects": {
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    },
+    "stats": {
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    },
+    "cta": {
+     "flip": "no",
+     "orn": "line",
+     "align": "start",
+     "plane": "flat"
+    },
+    "pageHero": {
+     "ratio": "auto",
+     "orn": "ring",
+     "plane": "flat"
+    },
+    "footer": {
+     "orn": "grid",
+     "align": "start",
+     "plane": "flat"
+    },
+    "motion": {
+     "reveal": "rise",
+     "pace": "brisk"
+    }
+   },
+   "why": "A dark, premium layout with angled geometry and glass cards highlights kRti Designs’ architectural expertise while keeping the brand’s vivid accent colour and custom font pair for a sophisticated, modern feel.",
+   "model": "openai/gpt-oss-120b"
+  },
+  "problems": []
+ },
+ "layouts": {
+  "hero": {
+   "variant": "frame",
+   "params": {
+    "flip": "no",
+    "orn": "line",
+    "align": "start",
+    "plane": "flat"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "about": {
+   "variant": "stack",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "services": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "highlights": {
+   "variant": "statement",
+   "shown": false
+  },
+  "projects": {
+   "variant": "grid",
+   "params": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "why": "model"
+  },
+  "stats": {
+   "variant": "cards",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "process": {
+   "variant": "cards",
+   "shown": false
+  },
+  "reviews": {
+   "variant": "carousel",
+   "shown": false
+  },
+  "logos": {
+   "variant": "cards",
+   "shown": false
+  },
+  "cta": {
+   "variant": "card",
+   "params": {
+    "flip": "no",
+    "orn": "line",
+    "align": "start",
+    "plane": "flat"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "pageHero": {
+   "variant": "centered",
+   "params": {
+    "ratio": "auto",
+    "orn": "ring",
+    "plane": "flat"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "footer": {
+   "variant": "panel",
+   "params": {
+    "orn": "grid",
+    "align": "start",
+    "plane": "flat"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "motion": {
+   "variant": "cinematic",
+   "params": {
+    "reveal": "rise",
+    "pace": "brisk"
+   },
+   "why": "model variant, parameters changed"
+  }
+ },
+ "capacity": {
+  "hero": {
+   "variants": 9,
+   "unusedVariants": 0,
+   "layouts": 324,
+   "usedLayouts": 24,
+   "unusedLayouts": 300
+  },
+  "about": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 312,
+   "usedLayouts": 22,
+   "unusedLayouts": 290
+  },
+  "services": {
+   "variants": 8,
+   "unusedVariants": 0,
+   "layouts": 352,
+   "usedLayouts": 24,
+   "unusedLayouts": 328
+  },
+  "highlights": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 156,
+   "usedLayouts": 14,
+   "unusedLayouts": 142
+  },
+  "projects": {
+   "variants": 8,
+   "unusedVariants": 0,
+   "layouts": 352,
+   "usedLayouts": 17,
+   "unusedLayouts": 335
+  },
+  "stats": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 114,
+   "usedLayouts": 18,
+   "unusedLayouts": 96
+  },
+  "process": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 88,
+   "usedLayouts": 10,
+   "unusedLayouts": 78
+  },
+  "reviews": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 128,
+   "usedLayouts": 10,
+   "unusedLayouts": 118
+  },
+  "logos": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 64,
+   "usedLayouts": 6,
+   "unusedLayouts": 58
+  },
+  "cta": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 88,
+   "usedLayouts": 24,
+   "unusedLayouts": 64
+  },
+  "pageHero": {
+   "variants": 7,
+   "unusedVariants": 0,
+   "layouts": 154,
+   "usedLayouts": 23,
+   "unusedLayouts": 131
+  },
+  "footer": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 56,
+   "usedLayouts": 23,
+   "unusedLayouts": 33
+  },
+  "motion": {
+   "variants": 6,
+   "unusedVariants": 0,
+   "layouts": 48,
+   "usedLayouts": 24,
+   "unusedLayouts": 24
+  }
+ },
+ "spec": {
+  "palette": {
+   "bg": "#141312",
+   "surface": "#1e1c1a",
+   "raised": "#292624",
+   "ink": "#f2ede9",
+   "muted": "#afa8a1",
+   "accent": "#0808f0",
+   "accentInk": "#ffffff",
+   "accentText": "#8282fb",
+   "paper": "#f0f0f8",
+   "paperInk": "#1c1917",
+   "paperMuted": "#67605c",
+   "paperAccent": "#0808f0"
+  },
+  "fonts": {
+   "display": "Montserrat",
+   "body": "Martel Sans",
+   "css": "https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Martel+Sans:wght@400;600&display=swap",
+   "weight": 600
+  },
+  "motion": "cinematic",
+  "radius": "sharp",
+  "home": "practice",
+  "pageImages": {
+   "about": "m128",
+   "products": "m138",
+   "services": "m142",
+   "process": "m143",
+   "careers": "m144",
+   "gallery": "m011",
+   "clients": "m032",
+   "team": "m017",
+   "news": "m014",
+   "blog": "m015",
+   "contact": "m016"
+  },
+  "fontPair": "own-montserrat-martel-sans",
+  "ground": "neutral",
+  "brandAccent": "#0808f0",
+  "mode": "dark",
+  "rhythm": "ground-first",
+  "shape": "angled",
+  "cards": "glass",
+  "buttons": "pill",
+  "heads": "normal",
+  "eyebrow": "none",
+  "texture": "none",
+  "recipe": {
+   "hero": "frame",
+   "about": "stack",
+   "services": "cards",
+   "highlights": "statement",
+   "projects": "grid",
+   "stats": "cards",
+   "process": "cards",
+   "reviews": "carousel",
+   "logos": "cards",
+   "cta": "card",
+   "pageHero": "centered",
+   "footer": "panel"
+  },
+  "params": {
+   "hero": {
+    "flip": "no",
+    "orn": "line",
+    "align": "start",
+    "plane": "flat"
+   },
+   "about": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "services": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "highlights": {
+    "orn": "none",
+    "align": "start"
+   },
+   "projects": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "stats": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "process": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "reviews": {
+    "orn": "none",
+    "plane": "flat"
+   },
+   "logos": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "cta": {
+    "flip": "no",
+    "orn": "line",
+    "align": "start",
+    "plane": "flat"
+   },
+   "pageHero": {
+    "ratio": "auto",
+    "orn": "ring",
+    "plane": "flat"
+   },
+   "footer": {
+    "orn": "grid",
+    "align": "start",
+    "plane": "flat"
+   },
+   "motion": {
+    "reveal": "rise",
+    "pace": "brisk"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "frame",
+    "params": {
+     "flip": "no",
+     "orn": "line",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "about": {
+    "variant": "stack",
+    "params": {
+     "flip": "no",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "services": {
+    "variant": "cards",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    }
+   },
+   "highlights": null,
+   "projects": {
+    "variant": "grid",
+    "params": {
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "stats": {
+    "variant": "cards",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    }
+   },
+   "process": null,
+   "reviews": null,
+   "logos": null,
+   "cta": {
+    "variant": "card",
+    "params": {
+     "flip": "no",
+     "orn": "line",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "pageHero": {
+    "variant": "centered",
+    "params": {
+     "ratio": "auto",
+     "orn": "ring",
+     "plane": "flat"
+    }
+   },
+   "footer": {
+    "variant": "panel",
+    "params": {
+     "orn": "grid",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "motion": {
+    "variant": "cinematic",
+    "params": {
+     "reveal": "rise",
+     "pace": "brisk"
+    }
+   }
+  },
+  "note": "A dark, premium layout with angled geometry and glass cards highlights kRti Designs’ architectural expertise while keeping the brand’s vivid accent colour and custom font pair for a sophisticated, modern feel. (chosen by openai/gpt-oss-120b; brand colours #08d800, #08d818, #0808f0, #f32a10, #f3ec10)"
+ },
+ "contrast": [
+  {
+   "pair": "ink on bg",
+   "ratio": 15.96
+  },
+  {
+   "pair": "muted on bg",
+   "ratio": 7.9
+  },
+  {
+   "pair": "muted on surface",
+   "ratio": 7.23
+  },
+  {
+   "pair": "accentText on bg",
+   "ratio": 5.78
+  },
+  {
+   "pair": "accentText on surface",
+   "ratio": 5.29
+  },
+  {
+   "pair": "accentInk on accent",
+   "ratio": 9.12
+  },
+  {
+   "pair": "paperInk on paper",
+   "ratio": 15.43
+  },
+  {
+   "pair": "paperMuted on paper",
+   "ratio": 5.44
+  },
+  {
+   "pair": "paperAccent on paper",
+   "ratio": 8.04
+  },
+  {
+   "pair": "paperMuted on paperSurface",
+   "ratio": 4.74
+  },
+  {
+   "pair": "paperAccent on paperSurface",
+   "ratio": 7.01
+  }
+ ]
+}

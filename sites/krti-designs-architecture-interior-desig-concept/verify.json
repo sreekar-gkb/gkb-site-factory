@@ -1,0 +1,160 @@
+{
+ "passed": true,
+ "at": "2026-12-31T11:27:41.840Z",
+ "lighthouse": {
+  "perf": 99,
+  "a11y": 100,
+  "bp": 100,
+  "lcp_s": 1.9,
+  "cls": 0.004,
+  "tbt_ms": 0,
+  "weight_kb": 216,
+  "url": "https://krti-designs-architecture-interior-desig-concept.pages.dev"
+ },
+ "results": [
+  {
+   "check": "all 23 pages load",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "noindex, GKB strip, watermark and credit band on every page",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "all 336 photos appear and load",
+   "pass": true,
+   "details": "missing 0 ; broken 0 "
+  },
+  {
+   "check": "all 70 text blocks and contact facts present",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "every page of their site has a page here (23 pages)",
+   "pass": true,
+   "details": "/, /about-us, /portfolio, /contact, /project/flat-b1105-in-myhome-abhra, /project/flat-in-lodha-casa, /project/mr-v-r-k-sastrys-residence-malkajgiri, /project/mr-prasad-residence-myhome-abhra, /project/mr-rao-residence-in-film-nagar, /project/mr-salam-residence-myhome-abhra, /project/mr-sridhar-residence-in-pragati-nagar-kukatpally, /project/residence-tirumalgiri, /project/smr-symphony-gachibowli, /project/hotel-amalapuram, /project/mr-kranti-residence-in-vikarabad, /project/a-plus-showroom-srinagar-colony, /project/mr-pratap-residence-ravulapalem, /project/office-space-icrisat, /project/palmeto-training-center, /project/swanlake, /project/t-hub-concept-icrisat, /project/vishal-sanjivini-projects-hyderabad, /project/layout-planning-chilkur"
+  },
+  {
+   "check": "no broken internal links",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "no sideways scrolling at 360-1920 px",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "3D moment loads and responds",
+   "pass": true,
+   "details": "CSS depth layer follows the pointer"
+  },
+  {
+   "check": "every section appears when scrolled to",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "accessibility: no serious/critical axe issues",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "demo chat assistant opens and answers from site facts",
+   "pass": true,
+   "details": "ok"
+  },
+  {
+   "check": "page transition (nav click) works",
+   "pass": true,
+   "details": "ok (/about-us)"
+  },
+  {
+   "check": "navigation reads well (one row, no overlaps, no repeats, real labels)",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "home: LCP under 2.5 s on a throttled phone",
+   "pass": true,
+   "details": "LCP 0.82 s, 375 KB loaded before scrolling (159 KB JS)"
+  },
+  {
+   "check": "llms.txt describes the business",
+   "pass": true,
+   "details": "818 chars"
+  },
+  {
+   "check": "every photo, frame and section has its content (phone and desktop, every page)",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "photos shown well: not stretched, not cropped away, not repeated, no overlapping sections",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "contact map pins the business (phone and desktop)",
+   "pass": true,
+   "details": "https://maps.google.com/maps?q=17.418708,78.442478&z=16&output=embed"
+  },
+  {
+   "check": "phone: call bar, watermark and chat never cover each other or the footer",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "components work (dropdowns, lightbox, filters, cards and links, forms)",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "every call, email and WhatsApp link is theirs",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "page titles and the 404 page",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "every page on a phone: no layout shift, right-sized photos, light first load",
+   "pass": true,
+   "details": "heaviest: /contact 813 KB"
+  },
+  {
+   "check": "no console or network errors",
+   "pass": true,
+   "details": ""
+  },
+  {
+   "check": "smooth scrolling (home page, mouse wheel)",
+   "pass": true,
+   "details": "325 frames, 95th percentile 16.8 ms, 0 over 50 ms"
+  },
+  {
+   "check": "Lighthouse mobile: performance 80+, accessibility 90+",
+   "pass": true,
+   "details": "{\"perf\":97,\"a11y\":100,\"bp\":100,\"lcp_s\":2.4,\"cls\":0.004,\"tbt_ms\":7,\"weight_kb\":410,\"runs\":[97,97,97]}"
+  }
+ ],
+ "lighthouse_local": {
+  "perf": 97,
+  "a11y": 100,
+  "bp": 100,
+  "lcp_s": 2.4,
+  "cls": 0.004,
+  "tbt_ms": 7,
+  "weight_kb": 410,
+  "runs": [
+   97,
+   97,
+   97
+  ]
+ }
+}

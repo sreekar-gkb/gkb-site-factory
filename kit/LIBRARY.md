@@ -12,19 +12,19 @@ The daily run's Issue warns when a slot has fewer than 10 unused layouts left.
 
 | Slot | Variants (unused) | Layouts | Used | Unused |
 |---|---|---|---|---|
-| hero | 9 (0) | 324 | 23 | 301 |
-| about | 7 (0) | 312 | 21 | 291 |
-| services | 8 (0) | 352 | 23 | 329 |
+| hero | 9 (0) | 324 | 24 | 300 |
+| about | 7 (0) | 312 | 22 | 290 |
+| services | 8 (0) | 352 | 24 | 328 |
 | highlights | 7 (0) | 156 | 14 | 142 |
-| projects | 8 (0) | 352 | 16 | 336 |
-| stats | 6 (0) | 114 | 17 | 97 |
+| projects | 8 (0) | 352 | 17 | 335 |
+| stats | 6 (0) | 114 | 18 | 96 |
 | process | 6 (0) | 88 | 10 | 78 |
 | reviews | 6 (0) | 128 | 10 | 118 |
 | logos | 6 (0) | 64 | 6 | 58 |
-| cta | 7 (0) | 88 | 23 | 65 |
-| pageHero | 7 (0) | 154 | 22 | 132 |
-| footer | 6 (0) | 56 | 22 | 34 |
-| motion | 6 (0) | 48 | 23 | 25 |
+| cta | 7 (0) | 88 | 24 | 64 |
+| pageHero | 7 (0) | 154 | 23 | 131 |
+| footer | 6 (0) | 56 | 23 | 33 |
+| motion | 6 (0) | 48 | 24 | 24 |
 
 ## Parameters
 
@@ -51,7 +51,7 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 | mosaic | headline left, three photos layered at different depths (portfolio-rich studios) | flip, orn, plane | - | 16 | rainbow-home-renovation (orn=grid, plane=layered) |
 | stack | headline and buttons above three of their photos fanned in 3D like prints on a table (warm, crafted) | ratio, orn, align, plane | 3+ photos, else fullbleed | 64 | nestova-interiors (orn=ring, plane=layered); urban-sketch-infra (plane=layered) |
 | panorama | large two-line headline with the buttons beside it, then a wide letterbox photo band that leans in 3D (calm, architectural) | flip, ratio, orn, align | - | 64 | tanmaya-interiors (align=center); roiretni-interior (ratio=wide, align=center); pristine-interno (ratio=wide, orn=line, align=center); studio-patron (ratio=wide, orn=line) |
-| frame | photo inside a deep passe-partout frame with the headline card overlapping its edge (gallery-like, luxury) | flip, orn, align, plane | - | 32 | bnb-associates; vamshi-interiors (plane=layered); golden-star-interio (orn=line, align=center, plane=layered); na-interior-studio-llp (align=center) |
+| frame | photo inside a deep passe-partout frame with the headline card overlapping its edge (gallery-like, luxury) | flip, orn, align, plane | - | 32 | bnb-associates; vamshi-interiors (plane=layered); golden-star-interio (orn=line, align=center, plane=layered); na-interior-studio-llp (align=center); krti-designs-architecture-interior-desig (orn=line) |
 | columns | headline beside three tall photo columns moving at different speeds (portfolio-rich, dynamic) | flip, ratio, orn, plane | 3+ photos, else split | 64 | ishera-groups (plane=layered) |
 
 ## about
@@ -59,7 +59,7 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 | Variant | What it looks like | Parameters | Needs | Layouts | Used by |
 |---|---|---|---|---|---|
 | badge | photo in an offset frame with a floating number | flip, ratio, orn | - | 32 | bnb-associates (ratio=wide); home-swarga (ratio=wide, orn=line); vamshi-interiors (ratio=wide, orn=grid); roiretni-interior; urban-sketch-infra (orn=line) |
-| stack | text beside two overlapping photos | flip, orn, plane | - | 16 | hygge-interiors (orn=line); na-interior-studio-llp (orn=line, plane=layered) |
+| stack | text beside two overlapping photos | flip, orn, plane | - | 16 | hygge-interiors (orn=line); na-interior-studio-llp (orn=line, plane=layered); krti-designs-architecture-interior-desig |
 | statement | opening sentence set large, rest in columns, strip of three photos | orn, plane | - | 8 | green-oak-interio (orn=line); immaculate-interiors (orn=grid); homestyles-interiors; teki-s-interior-and-contracts (orn=grid, plane=layered) |
 | quote | their opening paragraph set large as a pull-quote beside a round photo (personal, founder-led) | flip, ratio, orn, align | - | 64 | ishera-groups; pristine-interno (flip=yes, ratio=tall, orn=ring) |
 | panel | wide photo with a floating text panel overlapping it (layered, hospitality) | flip, ratio, orn, plane | - | 64 | sn-space-studio (ratio=wide, orn=line, plane=layered); sri-aaradhya-interiors (ratio=wide, plane=layered); decore-designz-interior-designer-studio (orn=line, plane=layered) |
@@ -70,7 +70,7 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 
 | Variant | What it looks like | Parameters | Needs | Layouts | Used by |
 |---|---|---|---|---|---|
-| cards | tall photo cards with hover reveal (3-6 services) | orn, align, plane | - | 16 | roiretni-interior (orn=grid, align=center, plane=layered); sri-aaradhya-interiors; immaculate-interiors (align=center, plane=layered); decore-designz-interior-designer-studio (orn=grid); teki-s-interior-and-contracts (align=center); golden-star-interio (orn=line) |
+| cards | tall photo cards with hover reveal (3-6 services) | orn, align, plane | - | 16 | roiretni-interior (orn=grid, align=center, plane=layered); sri-aaradhya-interiors; immaculate-interiors (align=center, plane=layered); decore-designz-interior-designer-studio (orn=grid); teki-s-interior-and-contracts (align=center); golden-star-interio (orn=line); krti-designs-architecture-interior-desig (plane=layered) |
 | list | numbered list with photo preview on hover (many services, commercial) | flip, ratio, orn | - | 32 | bnb-associates; green-oak-interio (ratio=wide); tanmaya-interiors (ratio=wide, orn=line); sn-space-studio (ratio=wide, orn=grid) |
 | rail | draggable sideways rail of photo cards (4+ services) | ratio, orn, plane | 4+ services, else cards | 32 | home-swarga (ratio=wide, plane=layered); idesign-interiors-and-decors (ratio=wide); ishera-groups (ratio=wide, orn=line); na-interior-studio-llp |
 | bento | mixed-size tile grid (4+ services with photos) | orn, align, plane | 4+ services, else cards | 16 | vamshi-interiors; homestyles-interiors (plane=layered) |
@@ -95,7 +95,7 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 
 | Variant | What it looks like | Parameters | Needs | Layouts | Used by |
 |---|---|---|---|---|---|
-| grid | edge-to-edge 4-column grid | ratio, orn, plane | 3+ photos | 32 | bnb-associates (ratio=wide); ishera-groups (ratio=wide, plane=layered) |
+| grid | edge-to-edge 4-column grid | ratio, orn, plane | 3+ photos | 32 | bnb-associates (ratio=wide); ishera-groups (ratio=wide, plane=layered); krti-designs-architecture-interior-desig |
 | mosaic | bento of one large and smaller photos | orn, align, plane | 3+ photos | 16 | pristine-interno (plane=layered); na-interior-studio-llp (align=center, plane=layered) |
 | masonry | staggered columns, photos uncropped (4+ photos) | orn, align, plane | 4+ photos, else grid | 16 | nestova-interiors |
 | rail | large draggable sideways rail (4+ photos) | ratio, orn, plane | 4+ photos, else grid | 32 | vicky-infra-design-studio (ratio=tall) |
@@ -110,7 +110,7 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 |---|---|---|---|---|---|
 | band | numbers over a parallax photo | align | - | 2 | vicky-infra-design-studio; homestyles-interiors (align=center) |
 | inline | large numbers on the ground with dividers | orn, align | - | 8 | bnb-associates; home-swarga (align=center); sn-space-studio (orn=line); roiretni-interior (orn=grid) |
-| cards | each number on its own raised card (clear, corporate) | orn, align, plane | - | 16 | hygge-interiors; immaculate-interiors (align=center); teki-s-interior-and-contracts (align=center, plane=layered); na-interior-studio-llp (orn=line, align=center) |
+| cards | each number on its own raised card (clear, corporate) | orn, align, plane | - | 16 | hygge-interiors; immaculate-interiors (align=center); teki-s-interior-and-contracts (align=center, plane=layered); na-interior-studio-llp (orn=line, align=center); krti-designs-architecture-interior-desig (plane=layered) |
 | split | numbers stacked beside one of their photos (established firms) | flip, ratio, orn, plane | - | 64 | rainbow-home-renovation (ratio=wide); vamshi-interiors (ratio=wide, plane=layered); studio-patron (ratio=tall) |
 | ticker | numbers gliding past in a slow band on the brand colour (bold) | flip, orn | 2+ numbers, else inline | 8 | urban-sketch-infra; decore-designz-interior-designer-studio (orn=line) |
 | rings | each number inside a ring that draws itself (refined) | orn, align, plane | - | 16 | nestova-interiors (orn=ring, align=center); golden-star-interio (align=center) |
@@ -155,7 +155,7 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 | band | large heading and buttons on a tinted dark band | orn, align | - | 8 | home-swarga; homestyles-interiors (align=center) |
 | split | photo half and contact details half | flip, orn | - | 8 | bnb-associates |
 | accent | brand colour as the ground with a rotating badge (bold) | orn, align | - | 8 | nestova-interiors; urban-sketch-infra (align=center) |
-| card | their photo full width with a contact card floating over it (hospitality, luxury) | flip, orn, align, plane | - | 32 | sn-space-studio (orn=line, plane=layered); roiretni-interior (align=center, plane=layered); hygge-interiors; vicky-infra-design-studio (orn=ring); sri-aaradhya-interiors (plane=layered); pristine-interno (orn=ring, align=center, plane=layered); immaculate-interiors (align=center); golden-star-interio (orn=line, align=center, plane=layered); na-interior-studio-llp (orn=grid, align=center, plane=layered) |
+| card | their photo full width with a contact card floating over it (hospitality, luxury) | flip, orn, align, plane | - | 32 | sn-space-studio (orn=line, plane=layered); roiretni-interior (align=center, plane=layered); hygge-interiors; vicky-infra-design-studio (orn=ring); sri-aaradhya-interiors (plane=layered); pristine-interno (orn=ring, align=center, plane=layered); immaculate-interiors (align=center); golden-star-interio (orn=line, align=center, plane=layered); na-interior-studio-llp (orn=grid, align=center, plane=layered); krti-designs-architecture-interior-desig (orn=line) |
 | minimal | one huge call-to-action line with an arrow, facts beneath (quiet, confident) | orn, align | - | 8 | idesign-interiors-and-decors; rainbow-home-renovation (orn=line); ishera-groups (align=center); decore-designz-interior-designer-studio (orn=line, align=center); teki-s-interior-and-contracts (orn=grid, align=center); studio-patron (orn=grid) |
 | photo | call to action over a darkened photo that moves slower than the page (dramatic) | ratio, align | - | 8 | green-oak-interio (ratio=wide); vamshi-interiors (ratio=wide, align=center) |
 | columns | cards to call, write, visit and send an enquiry, each with its action (practical, corporate) | orn, align, plane | - | 16 | tanmaya-interiors |
@@ -167,7 +167,7 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 | photo | inner pages open with a darkened full-width photo | align | - | 2 | tanmaya-interiors (align=center) |
 | split | title beside a photo in the signature shape | flip, ratio, orn, plane | - | 64 | home-swarga; rainbow-home-renovation (plane=layered); sn-space-studio (orn=line); ishera-groups (orn=grid) |
 | type | very large title and a thin photo strip | orn, align | - | 8 | nestova-interiors (orn=line) |
-| centered | centred title above a wide rounded photo band that leans in 3D (calm) | ratio, orn, plane | - | 32 | idesign-interiors-and-decors (ratio=wide); hygge-interiors; urban-sketch-infra (plane=layered); teki-s-interior-and-contracts (orn=line); na-interior-studio-llp (orn=grid) |
+| centered | centred title above a wide rounded photo band that leans in 3D (calm) | ratio, orn, plane | - | 32 | idesign-interiors-and-decors (ratio=wide); hygge-interiors; urban-sketch-infra (plane=layered); teki-s-interior-and-contracts (orn=line); na-interior-studio-llp (orn=grid); krti-designs-architecture-interior-desig (orn=ring) |
 | framed | photo inside a deep frame with the title card overlapping its lower edge (gallery-like) | flip, orn, plane | - | 16 | vamshi-interiors (orn=line); vicky-infra-design-studio (flip=yes); sri-aaradhya-interiors (orn=line, plane=layered); pristine-interno; immaculate-interiors (plane=layered); golden-star-interio (orn=grid, plane=layered); studio-patron (orn=grid) |
 | mosaic | title beside two of their photos layered at different depths (portfolio-rich) | flip, orn, plane | - | 16 | roiretni-interior (plane=layered) |
 | minimal | title only, very large, with a small round photo and a fine rule (quiet, typographic) | flip, orn, align | - | 16 | green-oak-interio (orn=line); decore-designz-interior-designer-studio; homestyles-interiors (orn=line, align=center) |
@@ -181,7 +181,7 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 | centered | logo, links and contact centred in rows (calm, residential) | orn, plane | - | 8 | idesign-interiors-and-decors; ishera-groups (plane=layered); roiretni-interior (orn=line) |
 | split | their phone and email set large on one side, links on the other (direct) | flip, orn | - | 8 | rainbow-home-renovation; tanmaya-interiors (orn=line); studio-patron (orn=grid) |
 | stacked | brand, links, services and contact as ruled rows (structured) | orn, align | - | 8 | green-oak-interio (orn=line); hygge-interiors; sri-aaradhya-interiors (align=center); decore-designz-interior-designer-studio (orn=line, align=center); homestyles-interiors (orn=grid) |
-| panel | the footer on a raised rounded panel floating over a deeper ground (layered, premium) | orn, align, plane | - | 16 | sn-space-studio (orn=line); vamshi-interiors; vicky-infra-design-studio (align=center); pristine-interno (align=center, plane=layered); immaculate-interiors (orn=grid, align=center, plane=layered); teki-s-interior-and-contracts (plane=layered); golden-star-interio (orn=line, plane=layered); na-interior-studio-llp (orn=grid, plane=layered) |
+| panel | the footer on a raised rounded panel floating over a deeper ground (layered, premium) | orn, align, plane | - | 16 | sn-space-studio (orn=line); vamshi-interiors; vicky-infra-design-studio (align=center); pristine-interno (align=center, plane=layered); immaculate-interiors (orn=grid, align=center, plane=layered); teki-s-interior-and-contracts (plane=layered); golden-star-interio (orn=line, plane=layered); na-interior-studio-llp (orn=grid, plane=layered); krti-designs-architecture-interior-desig (orn=grid) |
 
 ## motion
 
@@ -192,4 +192,4 @@ Set per slot in `spec.json` `params`, e.g. `"params": { "hero": { "flip": "yes",
 | lively | quick, larger moves and stronger parallax: young, bold | reveal, pace | - | 8 | nestova-interiors; teki-s-interior-and-contracts (pace=brisk) |
 | drift | slow, floating moves with deep parallax: luxury, spa-like | reveal, pace | - | 8 | green-oak-interio (pace=brisk); ishera-groups (reveal=fade); vicky-infra-design-studio; pristine-interno (reveal=scale); immaculate-interiors (reveal=fade, pace=brisk); na-interior-studio-llp (reveal=slide) |
 | crisp | very short, precise moves and little parallax: corporate, technical | reveal, pace | - | 8 | rainbow-home-renovation |
-| cinematic | long, dramatic reveals with photos uncovered: bold studios, hospitality | reveal, pace | - | 8 | idesign-interiors-and-decors (reveal=fade); roiretni-interior; urban-sketch-infra (reveal=fade, pace=brisk); golden-star-interio (reveal=slide, pace=brisk) |
+| cinematic | long, dramatic reveals with photos uncovered: bold studios, hospitality | reveal, pace | - | 8 | idesign-interiors-and-decors (reveal=fade); roiretni-interior; urban-sketch-infra (reveal=fade, pace=brisk); golden-star-interio (reveal=slide, pace=brisk); krti-designs-architecture-interior-desig (pace=brisk) |
