@@ -1,78 +1,71 @@
 {
  "photos": {
-  "source": "gemini-3.8-flash",
+  "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
   "hero": "m001",
-  "intro": "m020",
+  "intro": "m011",
   "featured": [
+   "m004",
    "m006",
-   "m009",
-   "m012",
-   "m013",
-   "m015",
+   "m010",
+   "m014",
    "m016",
-   "m018",
-   "m031"
+   "m020",
+   "m026",
+   "m030"
   ],
   "logos": [],
   "people": [
-   "m003",
-   "m004"
+   "m003"
   ],
   "decorative": [
-   "m007",
    "m008",
-   "m019",
-   "m026",
-   "m028",
-   "m030"
+   "m009",
+   "m027",
+   "m028"
   ],
-  "notes": "High-quality modern interior renders and photos mixed with stock renovation imagery and unrelated event photos."
+  "notes": "Some photos have text overlays or watermarks, and a few are not interior design related."
  },
  "rounds": [
   {
    "round": 1,
-   "model": "gemini-3.7-flash",
+   "model": "@cf/openai/gpt-oss-120b",
    "problems": [
-    "section careers: no sections with text: point to the right blocks, or leave the section out"
+    "hero: [\"/\",0] is a list: add an item index"
    ],
-   "unused": 3,
+   "unused": null,
    "bigUnused": 0,
-   "dropped": [
-    "careers: no sections with text"
-   ]
+   "dropped": []
   },
   {
    "round": 2,
-   "model": "gemini-3.7-flash",
+   "model": "@cf/openai/gpt-oss-120b",
    "problems": [],
-   "unused": 3,
+   "unused": 1,
    "bigUnused": 0,
    "dropped": []
   }
  ],
  "result": {
   "dropped": [],
-  "photos": "26/33",
+  "photos": "30/33",
   "sections": [
    "hero",
    "intro",
    "services",
    "highlights",
-   "featured",
    "testimonials",
-   "aboutPage",
    "servicePages",
    "gallery",
    "contact"
   ],
-  "unused": 3,
+  "unused": 1,
   "pages": [
    "/ (home)",
-   "/why-my-house-hyd (about + more)",
+   "/why-my-house-hyd (service + more)",
    "/our-news (page)",
    "/construction (service)",
    "/interiors (service)",
-   "/renovation (service)",
+   "/renovation (services)",
    "/gallery (gallery + more)",
    "/testimonials (page)",
    "/get-in-touch (contact)",
@@ -80,11 +73,12 @@
    "/privacy-policy (page)",
    "/cookie-policy (page)",
    "/paintings (service)",
-   "/get-quote (services + more)"
+   "/get-quote (page)"
   ],
   "pageNotes": [
    "pages: /cookie-policy has headings only on their site",
-   "menu: / (\"Home\") repeats a menu entry: left out of the menu"
+   "menu: / (\"Home\") repeats a menu entry: left out of the menu",
+   "menu: /get-quote (\"Get in Touch\") repeats a menu entry: left out of the menu"
   ]
  }
 }

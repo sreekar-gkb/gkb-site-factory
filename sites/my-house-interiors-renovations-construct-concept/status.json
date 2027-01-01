@@ -1,5 +1,5 @@
 {
- "started": "2026-12-16T00:31:44.445Z",
+ "started": "2027-01-01T00:31:45.660Z",
  "steps": [
   {
    "name": "Pick the next business",
@@ -10,68 +10,62 @@
   {
    "name": "Harvest their website (slow, polite)",
    "ok": true,
-   "seconds": 152,
+   "seconds": 146,
    "exit": 0
   },
   {
    "name": "Screenshot their current site",
    "ok": true,
-   "seconds": 288,
+   "seconds": 285,
    "exit": 0
   },
   {
    "name": "AI content map",
    "ok": true,
-   "seconds": 72,
+   "seconds": 131,
    "exit": 0
   },
   {
    "name": "AI design spec",
    "ok": true,
-   "seconds": 5,
+   "seconds": 54,
    "exit": 0
   },
   {
    "name": "Build the site",
    "ok": true,
-   "seconds": 19,
+   "seconds": 15,
    "exit": 0
   },
   {
    "name": "Verify (16 checks)",
-   "ok": false,
-   "seconds": 277,
-   "exit": 1
-  },
-  {
-   "name": "Automatic fix 1 (16 checks)",
    "ok": true,
-   "seconds": 0,
+   "seconds": 217,
    "exit": 0
   },
   {
-   "name": "Build the site (fix 1 (16 checks))",
+   "name": "Looks different from earlier sites",
    "ok": true,
-   "seconds": 20,
-   "exit": 0
-  },
-  {
-   "name": "Verify after fix 1 (16 checks)",
-   "ok": false,
-   "seconds": 305,
-   "exit": 1
-  },
-  {
-   "name": "Automatic fix 2 (16 checks)",
-   "ok": false,
    "seconds": 0,
-   "exit": 3
+   "exit": 0
   },
   {
    "name": "Side-by-side comparison",
    "ok": true,
-   "seconds": 41,
+   "seconds": 27,
    "exit": 0
+  },
+  {
+   "name": "AI design review",
+   "ok": true,
+   "seconds": 53,
+   "exit": 0
+  },
+  {
+   "name": "Deploy to Cloudflare Pages (checked there, repaired if needed)",
+   "ok": false,
+   "seconds": 18,
+   "exit": 1
   }
  ],
  "attempts": [
@@ -79,12 +73,8 @@
    "name": "My House Interiors, Renovations & Constructions",
    "website": "https://myhousehyd.com/",
    "outcome": "failed",
-   "why": "verification failed",
-   "failedChecks": [
-    "home: LCP under 2.5 s on a throttled phone",
-    "components work (dropdowns, lightbox, cards and links, forms)"
-   ],
-   "minutes": 20
+   "why": "Deploy to Cloudflare Pages failed (exit 1)",
+   "minutes": 16
   }
  ],
  "target": {
@@ -93,7 +83,7 @@
   "website": "https://myhousehyd.com/",
   "score": 49.7,
   "reach": 67.9,
-  "rank": 35,
+  "rank": 40,
   "project": "my-house-interiors-renovations-construct-concept",
   "gate": {
    "pages": 7,
@@ -103,19 +93,11 @@
  },
  "degraded": [
   {
-   "name": "Verify (16 checks)",
+   "name": "Deploy to Cloudflare Pages (checked there, repaired if needed)",
    "exit": 1
-  },
-  {
-   "name": "Verify after fix 1 (16 checks)",
-   "exit": 1
-  },
-  {
-   "name": "Automatic fix 2 (16 checks)",
-   "exit": 3
   }
  ],
  "outcome": "failed",
- "why": "verification failed",
- "finished": "2026-12-16T00:51:26.523Z"
+ "why": "Deploy to Cloudflare Pages failed (exit 1)",
+ "finished": "2027-01-01T00:47:35.356Z"
 }

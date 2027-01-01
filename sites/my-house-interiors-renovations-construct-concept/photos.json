@@ -1,29 +1,26 @@
 {
- "source": "gemini-3.8-flash",
+ "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
  "hero": "m001",
- "intro": "m020",
+ "intro": "m011",
  "featured": [
+  "m004",
   "m006",
-  "m009",
-  "m012",
-  "m013",
-  "m015",
+  "m010",
+  "m014",
   "m016",
-  "m018",
-  "m031"
+  "m020",
+  "m026",
+  "m030"
  ],
  "logos": [],
  "people": [
-  "m003",
-  "m004"
+  "m003"
  ],
  "decorative": [
-  "m007",
   "m008",
-  "m019",
-  "m026",
-  "m028",
-  "m030"
+  "m009",
+  "m027",
+  "m028"
  ],
- "notes": "High-quality modern interior renders and photos mixed with stock renovation imagery and unrelated event photos."
+ "notes": "Some photos have text overlays or watermarks, and a few are not interior design related."
 }

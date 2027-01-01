@@ -1,0 +1,47 @@
+{
+ "passed": true,
+ "limit": {
+  "structure": 0.93,
+  "colour": 0.96
+ },
+ "compared": 24,
+ "closest": [
+  {
+   "site": "green-oak-interio-concept",
+   "desktop": {
+    "structure": 0.928,
+    "colour": 0.953
+   },
+   "phone": {
+    "structure": 0.926,
+    "colour": 0.839
+   },
+   "tooAlike": false
+  },
+  {
+   "site": "sri-aaradhya-interiors-concept",
+   "desktop": {
+    "structure": 0.928,
+    "colour": 0.938
+   },
+   "phone": {
+    "structure": 0.789,
+    "colour": 0.837
+   },
+   "tooAlike": false
+  },
+  {
+   "site": "teki-s-interior-and-contracts-concept",
+   "desktop": {
+    "structure": 0.948,
+    "colour": 0.897
+   },
+   "phone": {
+    "structure": 0.949,
+    "colour": 0.785
+   },
+   "tooAlike": false
+  }
+ ],
+ "alike": []
+}

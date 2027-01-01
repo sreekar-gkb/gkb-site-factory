@@ -1,92 +1,94 @@
 {
  "palette": {
-  "bg": "#0f1713",
-  "surface": "#16221c",
-  "raised": "#1f2e26",
-  "ink": "#e9f2ed",
-  "muted": "#a1afa8",
-  "accent": "#6b8a1e",
-  "accentInk": "#0f1713",
-  "accentText": "#7b9f23",
-  "paper": "#f5f8f0",
-  "paperInk": "#141f1a",
-  "paperMuted": "#5c6760",
-  "paperAccent": "#546c17"
+  "bg": "#161310",
+  "surface": "#211c18",
+  "raised": "#2c2620",
+  "ink": "#f2ede9",
+  "muted": "#afa8a1",
+  "accent": "#a8c030",
+  "accentInk": "#161310",
+  "accentText": "#a8c030",
+  "paper": "#f6f8f0",
+  "paperInk": "#1e1915",
+  "paperMuted": "#6a635e",
+  "paperAccent": "#5d6b1b"
  },
  "fonts": {
-  "display": "Bodoni Moda",
+  "display": "Rufina",
   "body": "Figtree",
-  "css": "https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@600&family=Figtree:wght@400;600&display=swap",
-  "weight": 600
+  "css": "https://fonts.googleapis.com/css2?family=Rufina:wght@700&family=Figtree:wght@400;600&display=swap",
+  "weight": 700
  },
  "motion": "drift",
- "radius": "sharp",
+ "radius": "soft",
  "home": "showcase",
  "pageImages": {
-  "about": "m006",
-  "products": "m009",
-  "services": "m012",
-  "process": "m013",
-  "careers": "m015",
-  "gallery": "m016",
-  "clients": "m018",
-  "team": "m031",
-  "news": "m004",
-  "blog": "m005",
-  "contact": "m010"
+  "about": "m004",
+  "products": "m006",
+  "services": "m010",
+  "process": "m014",
+  "careers": "m016",
+  "gallery": "m020",
+  "clients": "m026",
+  "team": "m030",
+  "news": "m005",
+  "blog": "m007",
+  "contact": "m029"
  },
- "fontPair": "bodoni-figtree",
- "ground": "green",
- "brandAccent": "#6b8a1e",
+ "fontPair": "rufina-figtree",
+ "ground": "warm",
+ "brandAccent": "#a8c030",
  "mode": "light",
  "rhythm": "ground-first",
- "shape": "angled",
- "cards": "glass",
+ "shape": "pill",
+ "cards": "solid",
  "buttons": "pill",
- "heads": "caps",
- "eyebrow": "line",
+ "heads": "normal",
+ "eyebrow": "none",
  "texture": "grain",
  "recipe": {
-  "hero": "fullbleed",
+  "hero": "arch",
   "about": "statement",
-  "services": "cards",
-  "highlights": "photo",
-  "projects": "mosaic",
-  "stats": "inline",
+  "services": "bento",
+  "highlights": "ribbon",
+  "projects": "grid",
+  "stats": "cards",
   "process": "cards",
-  "reviews": "split",
+  "reviews": "grid",
   "logos": "cards",
   "cta": "minimal",
-  "pageHero": "centered",
-  "footer": "centered"
+  "pageHero": "type",
+  "footer": "panel"
  },
  "params": {
   "hero": {
-   "align": "center"
+   "flip": "yes",
+   "orn": "line",
+   "plane": "layered"
   },
   "about": {
-   "orn": "line",
+   "orn": "none",
    "plane": "layered"
   },
   "services": {
    "orn": "none",
-   "align": "start",
-   "plane": "flat"
+   "align": "center",
+   "plane": "layered"
   },
   "highlights": {
-   "flip": "no",
+   "orn": "none",
+   "align": "start",
+   "plane": "layered"
+  },
+  "projects": {
    "ratio": "auto",
    "orn": "none",
    "plane": "flat"
   },
-  "projects": {
-   "orn": "none",
-   "align": "center",
-   "plane": "layered"
-  },
   "stats": {
-   "orn": "line",
-   "align": "start"
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
   },
   "process": {
    "orn": "none",
@@ -94,10 +96,9 @@
    "plane": "flat"
   },
   "reviews": {
-   "flip": "yes",
-   "ratio": "auto",
    "orn": "none",
-   "plane": "flat"
+   "align": "start",
+   "plane": "layered"
   },
   "logos": {
    "orn": "none",
@@ -105,93 +106,86 @@
    "plane": "flat"
   },
   "cta": {
-   "orn": "line",
-   "align": "center"
+   "orn": "ring",
+   "align": "start"
   },
   "pageHero": {
-   "ratio": "auto",
    "orn": "none",
-   "plane": "layered"
+   "align": "start"
   },
   "footer": {
-   "orn": "grid",
+   "orn": "ring",
+   "align": "start",
    "plane": "flat"
   },
   "motion": {
    "reveal": "scale",
-   "pace": "even"
+   "pace": "brisk"
   }
  },
  "layout": {
   "hero": {
-   "variant": "fullbleed",
+   "variant": "arch",
    "params": {
-    "align": "center"
+    "flip": "yes",
+    "orn": "line",
+    "plane": "layered"
    }
   },
   "about": {
    "variant": "statement",
    "params": {
-    "orn": "line",
+    "orn": "none",
     "plane": "layered"
    }
   },
   "services": {
-   "variant": "cards",
-   "params": {
-    "orn": "none",
-    "align": "start",
-    "plane": "flat"
-   }
-  },
-  "highlights": {
-   "variant": "photo",
-   "params": {
-    "flip": "no",
-    "ratio": "auto",
-    "orn": "none",
-    "plane": "flat"
-   }
-  },
-  "projects": {
-   "variant": "mosaic",
+   "variant": "bento",
    "params": {
     "orn": "none",
     "align": "center",
     "plane": "layered"
    }
   },
+  "highlights": {
+   "variant": "ribbon",
+   "params": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   }
+  },
+  "projects": null,
   "stats": null,
   "process": null,
   "reviews": {
-   "variant": "split",
+   "variant": "grid",
    "params": {
-    "flip": "yes",
-    "ratio": "auto",
     "orn": "none",
-    "plane": "flat"
+    "align": "start",
+    "plane": "layered"
    }
   },
   "logos": null,
   "cta": {
    "variant": "minimal",
    "params": {
-    "orn": "line",
-    "align": "center"
+    "orn": "ring",
+    "align": "start"
    }
   },
   "pageHero": {
-   "variant": "centered",
+   "variant": "type",
    "params": {
-    "ratio": "auto",
     "orn": "none",
-    "plane": "layered"
+    "align": "start"
    }
   },
   "footer": {
-   "variant": "centered",
+   "variant": "panel",
    "params": {
-    "orn": "grid",
+    "orn": "ring",
+    "align": "start",
     "plane": "flat"
    }
   },
@@ -199,9 +193,9 @@
    "variant": "drift",
    "params": {
     "reveal": "scale",
-    "pace": "even"
+    "pace": "brisk"
    }
   }
  },
- "note": "The premium, green‑accented design uses a high‑fashion font pair and elegant angled layout to convey confidence and quality for My House Interiors. (chosen by openai/gpt-oss-120b; brand colours #a8c030, #90a830, #c0d878)"
+ "note": "The soft‑pill silhouette, grainy texture and premium Rufina‑Figtree pairing give My House Interiors a warm, trustworthy yet upscale feel that highlights their collaborative, long‑term client focus. (rules completed the design) (chosen by @cf/openai/gpt-oss-120b + rules; brand colours #a8c030, #90a830, #c0d878)"
 }

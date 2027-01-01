@@ -14,10 +14,10 @@
  "091-my-house-interiors--renova": {
   "failed": 2,
   "passed": 0,
-  "last": "2026-12-16",
-  "lastOutcome": "verification failed",
+  "last": "2027-01-01",
+  "lastOutcome": "Deploy to Cloudflare Pages failed (exit 1)",
   "total": 3,
-  "code": "98d0a9e80e0b88a3"
+  "code": "030905b29de48d9f"
  },
  "049-idesign-interiors-and-deco": {
   "failed": 1,

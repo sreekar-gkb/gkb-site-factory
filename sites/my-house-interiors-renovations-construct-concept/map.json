@@ -1,73 +1,75 @@
 {
  "decorative": [
-  "m007",
-  "m008",
-  "m019",
-  "m026",
+  "m027",
   "m028",
-  "m030"
+  "m008",
+  "m009"
  ],
  "business": {
   "phones": [
-   "+919396494414"
+   "9396494414"
   ],
   "emails": [
    "info@myhousehyd.com",
-   "careers@myhousehyd.com"
+   "careers@myhousehyd.com",
+   "info@prco.com"
   ]
  },
  "description": [
-  "/why-my-house-hyd",
-  2
+  "/",
+  3
  ],
  "hero": {
   "heading": [
    "/",
-   4
+   2
   ],
   "sub": [
    "/",
-   5
+   3
   ],
   "image": "m001",
   "ctas": [
-   "Ask for a Quote",
-   "Get in Touch"
+   "Call Now",
+   "Ask for a Quote"
   ]
  },
  "intro": {
-  "eyebrow": "Why My House",
+  "eyebrow": "About",
   "heading": [
-   "/why-my-house-hyd",
-   0
+   "/",
+   4
   ],
   "paragraphs": [
    [
-    "/why-my-house-hyd",
-    2
+    "/",
+    3
    ],
    [
-    "/why-my-house-hyd",
-    3
+    "/",
+    5
    ]
   ],
-  "image": "m020",
-  "link": "Find out more"
+  "image": "m002",
+  "link": "Read more"
  },
  "services": {
   "heading": [
-   "/get-quote",
-   3
+   "/",
+   12
   ],
   "items": [
    {
     "title": [
-     "/interiors",
+     "/construction",
      0
     ],
-    "text": [
+    "image": "m005"
+   },
+   {
+    "title": [
      "/interiors",
-     3
+     0
     ],
     "image": "m009"
    },
@@ -76,36 +78,40 @@
      "/renovation",
      0
     ],
-    "text": [
-     "/renovation",
-     3
-    ],
     "image": "m006"
    },
    {
     "title": [
-     "/construction",
-     0
-    ],
-    "text": [
-     "/construction",
-     3
-    ],
-    "image": "m005"
-   },
-   {
-    "title": [
      "/paintings",
      0
     ],
-    "text": [
-     "/paintings",
-     3
-    ]
+    "image": "m008"
    }
   ]
  },
  "servicePages": [
+  {
+   "title": [
+    "/construction",
+    0
+   ],
+   "paragraphs": [
+    [
+     "/construction",
+     3
+    ],
+    [
+     "/construction",
+     4
+    ]
+   ],
+   "images": [
+    "m005",
+    "m006",
+    "m008",
+    "m009"
+   ]
+  },
   {
    "title": [
     "/interiors",
@@ -114,15 +120,14 @@
    "paragraphs": [
     [
      "/interiors",
-     2
-    ],
-    [
-     "/interiors",
      3
     ]
    ],
    "images": [
-    "m009"
+    "m009",
+    "m008",
+    "m006",
+    "m005"
    ]
   },
   {
@@ -133,38 +138,14 @@
    "paragraphs": [
     [
      "/renovation",
-     2
-    ],
-    [
-     "/renovation",
      3
     ]
    ],
    "images": [
-    "m006"
-   ]
-  },
-  {
-   "title": [
-    "/construction",
-    0
-   ],
-   "paragraphs": [
-    [
-     "/construction",
-     2
-    ],
-    [
-     "/construction",
-     3
-    ],
-    [
-     "/construction",
-     4
-    ]
-   ],
-   "images": [
-    "m005"
+    "m006",
+    "m005",
+    "m006",
+    "m009"
    ]
   },
   {
@@ -175,10 +156,6 @@
    "paragraphs": [
     [
      "/paintings",
-     2
-    ],
-    [
-     "/paintings",
      3
     ],
     [
@@ -187,52 +164,49 @@
     ]
    ],
    "images": [
+    "m008",
+    "m006",
+    "m005",
     "m009"
    ]
   }
  ],
  "highlights": {
   "heading": [
-   "/",
-   2
+   "/why-my-house-hyd",
+   0
   ],
   "items": [
    {
     "title": [
-     "/",
-     4
+     "/why-my-house-hyd",
+     2
     ],
     "text": [
-     "/",
-     5
+     "/why-my-house-hyd",
+     3
     ]
    },
    {
     "title": [
-     "/construction",
-     2
+     "/why-my-house-hyd",
+     5
     ],
     "text": [
-     "/construction",
-     4
+     "/why-my-house-hyd",
+     6
+    ]
+   },
+   {
+    "title": [
+     "/why-my-house-hyd",
+     8
+    ],
+    "text": [
+     "/why-my-house-hyd",
+     9
     ]
    }
-  ]
- },
- "featured": {
-  "heading": [
-   "/",
-   12
-  ],
-  "images": [
-   "m006",
-   "m009",
-   "m012",
-   "m013",
-   "m015",
-   "m016",
-   "m018",
-   "m031"
   ]
  },
  "testimonials": {
@@ -321,58 +295,27 @@
      1
     ],
     "images": [
-     [
-      "/gallery",
-      5
-     ]
+     "m010",
+     "m011",
+     "m012",
+     "m013",
+     "m014",
+     "m015",
+     "m016",
+     "m017",
+     "m018",
+     "m019",
+     "m020",
+     "m021",
+     "m022",
+     "m023",
+     "m024",
+     "m025",
+     "m026",
+     "m027",
+     "m028"
     ]
    }
-  ]
- },
- "aboutPage": {
-  "heading": [
-   "/why-my-house-hyd",
-   0
-  ],
-  "intro": [
-   [
-    "/why-my-house-hyd",
-    2
-   ],
-   [
-    "/why-my-house-hyd",
-    3
-   ]
-  ],
-  "sections": [
-   {
-    "heading": [
-     "/",
-     2
-    ],
-    "paragraphs": [
-     [
-      "/",
-      3
-     ]
-    ]
-   },
-   {
-    "heading": [
-     "/",
-     4
-    ],
-    "paragraphs": [
-     [
-      "/",
-      5
-     ]
-    ]
-   }
-  ],
-  "images": [
-   "m004",
-   "m002"
   ]
  },
  "contact": {
@@ -386,11 +329,12 @@
   ]
  },
  "labels": {
-  "about": "Why My House",
-  "services": "Our Services",
+  "about": "About",
+  "services": "Services",
+  "gallery": "Portfolio",
+  "contact": "Contact Us",
   "testimonials": "Testimonials",
-  "gallery": "Gallery",
-  "contact": "Get in Touch"
+  "news": "News"
  },
  "footer": {
   "about": [
@@ -399,15 +343,15 @@
   ],
   "services": [
    [
+    "/construction",
+    0
+   ],
+   [
     "/interiors",
     0
    ],
    [
     "/renovation",
-    0
-   ],
-   [
-    "/construction",
     0
    ],
    [
