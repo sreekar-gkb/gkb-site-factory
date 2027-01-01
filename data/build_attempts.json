@@ -13,9 +13,9 @@
  },
  "091-my-house-interiors--renova": {
   "failed": 2,
-  "passed": 0,
+  "passed": 1,
   "last": "2027-01-01",
-  "lastOutcome": "Deploy to Cloudflare Pages failed (exit 1)",
+  "lastOutcome": "live",
   "total": 3,
   "code": "030905b29de48d9f"
  },

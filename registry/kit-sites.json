@@ -4368,5 +4368,175 @@
    }
   },
   "built": "2026-12-31"
+ },
+ {
+  "project": "my-house-interiors-renovations-construct-concept",
+  "slug": "091-my-house-interiors--renova",
+  "name": "My House Interiors, Renovations & Constructions",
+  "url": "https://my-house-interiors-renovations-construct-concept.pages.dev",
+  "fontPair": "rufina-figtree",
+  "ground": "warm",
+  "accent": "#a8c030",
+  "mode": "light",
+  "shape": "pill",
+  "cards": "solid",
+  "buttons": "pill",
+  "heads": "normal",
+  "eyebrow": "none",
+  "texture": "grain",
+  "rhythm": "ground-first",
+  "recipe": {
+   "hero": "arch",
+   "about": "statement",
+   "services": "bento",
+   "highlights": "ribbon",
+   "projects": "grid",
+   "stats": "cards",
+   "process": "cards",
+   "reviews": "grid",
+   "logos": "cards",
+   "cta": "minimal",
+   "pageHero": "type",
+   "footer": "panel"
+  },
+  "motion": "drift",
+  "params": {
+   "hero": {
+    "flip": "yes",
+    "orn": "line",
+    "plane": "layered"
+   },
+   "about": {
+    "orn": "none",
+    "plane": "layered"
+   },
+   "services": {
+    "orn": "none",
+    "align": "center",
+    "plane": "layered"
+   },
+   "highlights": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "projects": {
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "stats": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "process": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "reviews": {
+    "orn": "none",
+    "align": "start",
+    "plane": "layered"
+   },
+   "logos": {
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
+   },
+   "cta": {
+    "orn": "ring",
+    "align": "start"
+   },
+   "pageHero": {
+    "orn": "none",
+    "align": "start"
+   },
+   "footer": {
+    "orn": "ring",
+    "align": "start",
+    "plane": "flat"
+   },
+   "motion": {
+    "reveal": "scale",
+    "pace": "brisk"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "arch",
+    "params": {
+     "flip": "yes",
+     "orn": "line",
+     "plane": "layered"
+    }
+   },
+   "about": {
+    "variant": "statement",
+    "params": {
+     "orn": "none",
+     "plane": "layered"
+    }
+   },
+   "services": {
+    "variant": "bento",
+    "params": {
+     "orn": "none",
+     "align": "center",
+     "plane": "layered"
+    }
+   },
+   "highlights": {
+    "variant": "ribbon",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    }
+   },
+   "projects": null,
+   "stats": null,
+   "process": null,
+   "reviews": {
+    "variant": "grid",
+    "params": {
+     "orn": "none",
+     "align": "start",
+     "plane": "layered"
+    }
+   },
+   "logos": null,
+   "cta": {
+    "variant": "minimal",
+    "params": {
+     "orn": "ring",
+     "align": "start"
+    }
+   },
+   "pageHero": {
+    "variant": "type",
+    "params": {
+     "orn": "none",
+     "align": "start"
+    }
+   },
+   "footer": {
+    "variant": "panel",
+    "params": {
+     "orn": "ring",
+     "align": "start",
+     "plane": "flat"
+    }
+   },
+   "motion": {
+    "variant": "drift",
+    "params": {
+     "reveal": "scale",
+     "pace": "brisk"
+    }
+   }
+  },
+  "built": "2027-01-01"
  }
 ]

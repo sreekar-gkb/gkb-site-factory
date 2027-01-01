@@ -1,80 +1,75 @@
 {
- "started": "2027-01-01T00:31:45.660Z",
+ "started": "2027-01-01T00:48:33.440Z",
  "steps": [
   {
    "name": "Pick the next business",
    "ok": true,
    "seconds": 0,
-   "exit": 0
+   "reused": true
   },
   {
    "name": "Harvest their website (slow, polite)",
    "ok": true,
-   "seconds": 146,
-   "exit": 0
+   "seconds": 0,
+   "reused": true
   },
   {
    "name": "Screenshot their current site",
    "ok": true,
-   "seconds": 285,
-   "exit": 0
+   "seconds": 0,
+   "reused": true
   },
   {
-   "name": "AI content map",
-   "ok": true,
-   "seconds": 131,
-   "exit": 0
-  },
-  {
-   "name": "AI design spec",
-   "ok": true,
-   "seconds": 54,
-   "exit": 0
-  },
-  {
-   "name": "Build the site",
-   "ok": true,
-   "seconds": 15,
-   "exit": 0
-  },
-  {
-   "name": "Verify (16 checks)",
-   "ok": true,
-   "seconds": 217,
-   "exit": 0
-  },
-  {
-   "name": "Looks different from earlier sites",
+   "name": "Content from the earlier map",
    "ok": true,
    "seconds": 0,
    "exit": 0
   },
   {
+   "name": "AI design spec",
+   "ok": true,
+   "seconds": 0,
+   "reused": true
+  },
+  {
+   "name": "Build the site",
+   "ok": true,
+   "seconds": 22,
+   "exit": 0
+  },
+  {
    "name": "Side-by-side comparison",
    "ok": true,
-   "seconds": 27,
-   "exit": 0
+   "seconds": 0,
+   "reused": true
   },
   {
    "name": "AI design review",
    "ok": true,
-   "seconds": 53,
-   "exit": 0
+   "seconds": 0,
+   "reused": true
   },
   {
    "name": "Deploy to Cloudflare Pages (checked there, repaired if needed)",
-   "ok": false,
-   "seconds": 18,
-   "exit": 1
+   "ok": true,
+   "seconds": 172,
+   "exit": 0
+  },
+  {
+   "name": "Save its look for future comparisons",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
   }
  ],
+ "resumedFrom": "deploy",
  "attempts": [
   {
    "name": "My House Interiors, Renovations & Constructions",
    "website": "https://myhousehyd.com/",
-   "outcome": "failed",
-   "why": "Deploy to Cloudflare Pages failed (exit 1)",
-   "minutes": 16
+   "outcome": "live",
+   "why": "",
+   "minutes": 3
   }
  ],
  "target": {
@@ -91,13 +86,8 @@
    "photos": 31
   }
  },
- "degraded": [
-  {
-   "name": "Deploy to Cloudflare Pages (checked there, repaired if needed)",
-   "exit": 1
-  }
- ],
- "outcome": "failed",
- "why": "Deploy to Cloudflare Pages failed (exit 1)",
- "finished": "2027-01-01T00:47:35.356Z"
+ "live": "https://my-house-interiors-renovations-construct-concept.pages.dev",
+ "outcome": "live",
+ "why": "",
+ "finished": "2027-01-01T00:51:47.397Z"
 }
