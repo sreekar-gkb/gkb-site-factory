@@ -1,0 +1,67 @@
+{
+ "photos": {
+  "source": "gemini-3.8-flash",
+  "hero": "m006",
+  "intro": "m007",
+  "featured": [
+   "m001",
+   "m008",
+   "m002",
+   "m005",
+   "m003"
+  ],
+  "logos": [
+   "m004"
+  ],
+  "people": [],
+  "decorative": [
+   "m004"
+  ],
+  "notes": "Limited selection consisting largely of 3D renderings, several of which feature watermark logo overlays."
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "model": "gemini-3.8-flash",
+   "problems": [
+    "services.items[0].title points to a sentence (\"Construction Your architectural Construction shoul...\"): point to the service's heading and put the sentence in text",
+    "services.items[1].title points to a sentence (\"Commercial Interiors As the best interior designer...\"): point to the service's heading and put the sentence in text",
+    "services.items[2].title points to a sentence (\"Residential Interiors Seema Design Studio offers b...\"): point to the service's heading and put the sentence in text",
+    "services.items[3].title points to a sentence (\"Modular We provide interiors that fuse an assortme...\"): point to the service's heading and put the sentence in text"
+   ],
+   "unused": 1,
+   "bigUnused": 0,
+   "dropped": []
+  },
+  {
+   "round": 2,
+   "model": "gemini-3.8-flash",
+   "problems": [],
+   "unused": 1,
+   "bigUnused": 0,
+   "dropped": []
+  }
+ ],
+ "result": {
+  "dropped": [],
+  "photos": "7/8",
+  "sections": [
+   "hero",
+   "intro",
+   "services",
+   "featured",
+   "aboutPage",
+   "process"
+  ],
+  "unused": 1,
+  "pages": [
+   "/ (home)"
+  ],
+  "pageNotes": [
+   "aboutPage: their site has no page for it, so it is shown on the home page",
+   "process: their site has no page for it, so it is shown on the home page",
+   "menu: a second \"Home\" entry left out",
+   "menu: a second \"Home\" entry left out"
+  ]
+ }
+}

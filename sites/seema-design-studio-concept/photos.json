@@ -1,0 +1,20 @@
+{
+ "source": "gemini-3.8-flash",
+ "hero": "m006",
+ "intro": "m007",
+ "featured": [
+  "m001",
+  "m008",
+  "m002",
+  "m005",
+  "m003"
+ ],
+ "logos": [
+  "m004"
+ ],
+ "people": [],
+ "decorative": [
+  "m004"
+ ],
+ "notes": "Limited selection consisting largely of 3D renderings, several of which feature watermark logo overlays."
+}

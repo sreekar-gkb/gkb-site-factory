@@ -1,49 +1,47 @@
 {
- "passed": false,
+ "passed": true,
  "limit": {
-  "structure": 0.85,
-  "colour": 0.9
+  "structure": 0.93,
+  "colour": 0.96
  },
- "compared": 10,
+ "compared": 25,
  "closest": [
   {
-   "site": "bnb-associates-concept",
+   "site": "hygge-interiors-concept",
    "desktop": {
-    "structure": 0.886,
-    "colour": 0.94
+    "structure": 0.922,
+    "colour": 0.956
    },
    "phone": {
-    "structure": 0.868,
-    "colour": 0.767
-   },
-   "tooAlike": true
-  },
-  {
-   "site": "green-oak-interio-concept",
-   "desktop": {
-    "structure": 0.59,
-    "colour": 0.793
-   },
-   "phone": {
-    "structure": 0.758,
-    "colour": 0.604
+    "structure": 0.796,
+    "colour": 0.827
    },
    "tooAlike": false
   },
   {
-   "site": "tanmaya-interiors-concept",
+   "site": "ishera-groups-concept",
    "desktop": {
-    "structure": 0.615,
-    "colour": 0.757
+    "structure": 0.875,
+    "colour": 0.922
    },
    "phone": {
-    "structure": 0.748,
-    "colour": 0.655
+    "structure": 0.907,
+    "colour": 0.912
+   },
+   "tooAlike": false
+  },
+  {
+   "site": "bnb-associates-concept",
+   "desktop": {
+    "structure": 0.86,
+    "colour": 0.924
+   },
+   "phone": {
+    "structure": 0.736,
+    "colour": 0.852
    },
    "tooAlike": false
   }
  ],
- "alike": [
-  "bnb-associates-concept"
- ]
+ "alike": []
 }

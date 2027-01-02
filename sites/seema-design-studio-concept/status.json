@@ -1,0 +1,127 @@
+{
+ "started": "2027-01-02T00:31:36.446Z",
+ "steps": [
+  {
+   "name": "Pick the next business",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Harvest their website (slow, polite)",
+   "ok": true,
+   "seconds": 59,
+   "exit": 0
+  },
+  {
+   "name": "Screenshot their current site",
+   "ok": true,
+   "seconds": 22,
+   "exit": 0
+  },
+  {
+   "name": "AI content map",
+   "ok": true,
+   "seconds": 114,
+   "exit": 0
+  },
+  {
+   "name": "AI design spec",
+   "ok": true,
+   "seconds": 6,
+   "exit": 0
+  },
+  {
+   "name": "Build the site",
+   "ok": true,
+   "seconds": 16,
+   "exit": 0
+  },
+  {
+   "name": "Verify (16 checks)",
+   "ok": false,
+   "seconds": 109,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 1 (16 checks)",
+   "ok": true,
+   "seconds": 0,
+   "exit": 0
+  },
+  {
+   "name": "Build the site (fix 1 (16 checks))",
+   "ok": true,
+   "seconds": 16,
+   "exit": 0
+  },
+  {
+   "name": "Verify after fix 1 (16 checks)",
+   "ok": false,
+   "seconds": 111,
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 2 (16 checks)",
+   "ok": false,
+   "seconds": 0,
+   "exit": 3
+  },
+  {
+   "name": "Side-by-side comparison",
+   "ok": true,
+   "seconds": 13,
+   "exit": 0
+  }
+ ],
+ "attempts": [
+  {
+   "name": "Lucky interiors",
+   "website": "https://www.luckyinteriorshyd.com/",
+   "outcome": "failed",
+   "why": "design review says hold: Worse than their site: gallery-desktop. Both reviewers found broken pages: home-desktop, gallery-desktop.",
+   "minutes": 45
+  },
+  {
+   "name": "Seema Design Studio",
+   "website": "https://www.seemadesignstudio.org/",
+   "outcome": "failed",
+   "why": "verification failed",
+   "failedChecks": [
+    "photos shown well: not stretched, not cropped away, not repeated, no overlapping sections"
+   ],
+   "minutes": 52
+  }
+ ],
+ "target": {
+  "slug": "d030-seema-design-studio",
+  "name": "Seema Design Studio",
+  "website": "https://www.seemadesignstudio.org/",
+  "score": 59.5,
+  "reach": 40.9,
+  "rank": 7,
+  "project": "seema-design-studio-concept",
+  "gate": {
+   "pages": 1,
+   "words": 974,
+   "photos": 8
+  }
+ },
+ "outcome": "failed",
+ "why": "verification failed",
+ "finished": "2027-01-02T01:23:58.057Z",
+ "degraded": [
+  {
+   "name": "Verify (16 checks)",
+   "exit": 1
+  },
+  {
+   "name": "Verify after fix 1 (16 checks)",
+   "exit": 1
+  },
+  {
+   "name": "Automatic fix 2 (16 checks)",
+   "exit": 3
+  }
+ ]
+}

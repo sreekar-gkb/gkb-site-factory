@@ -1,0 +1,204 @@
+{
+ "palette": {
+  "bg": "#141312",
+  "surface": "#1e1c1a",
+  "raised": "#292624",
+  "ink": "#f2ede9",
+  "muted": "#afa8a1",
+  "accent": "#a8825a",
+  "accentInk": "#141312",
+  "accentText": "#ad8a64",
+  "paper": "#f7f4f0",
+  "paperInk": "#1c1917",
+  "paperMuted": "#6a635e",
+  "paperAccent": "#7b5e40"
+ },
+ "fonts": {
+  "display": "Spectral",
+  "body": "Work Sans",
+  "css": "https://fonts.googleapis.com/css2?family=Spectral:wght@600&family=Work+Sans:wght@400;600&display=swap",
+  "weight": 600
+ },
+ "motion": "drift",
+ "radius": "soft",
+ "home": "showcase",
+ "pageImages": {
+  "about": "m001",
+  "products": "m008",
+  "services": "m002",
+  "process": "m001",
+  "careers": "m003",
+  "gallery": "m007",
+  "clients": "m001",
+  "team": "m008",
+  "news": "m002",
+  "blog": "m001",
+  "contact": "m003"
+ },
+ "fontPair": "spectral-worksans",
+ "ground": "neutral",
+ "brandAccent": "#a8825a",
+ "mode": "light",
+ "rhythm": "ground-first",
+ "shape": "arch",
+ "cards": "lifted",
+ "buttons": "pill",
+ "heads": "italic",
+ "eyebrow": "line",
+ "texture": "grain",
+ "recipe": {
+  "hero": "frame",
+  "about": "panel",
+  "services": "cards",
+  "highlights": "icons",
+  "projects": "feature",
+  "stats": "rings",
+  "process": "ladder",
+  "reviews": "carousel",
+  "logos": "marquee",
+  "cta": "band",
+  "pageHero": "mosaic",
+  "footer": "wordmark"
+ },
+ "params": {
+  "hero": {
+   "flip": "no",
+   "orn": "grid",
+   "align": "start",
+   "plane": "flat"
+  },
+  "about": {
+   "flip": "no",
+   "ratio": "wide",
+   "orn": "line",
+   "plane": "flat"
+  },
+  "services": {
+   "orn": "grid",
+   "align": "start",
+   "plane": "layered"
+  },
+  "highlights": {
+   "orn": "none"
+  },
+  "projects": {
+   "flip": "no",
+   "ratio": "wide",
+   "orn": "line",
+   "plane": "layered"
+  },
+  "stats": {
+   "orn": "none",
+   "align": "center",
+   "plane": "flat"
+  },
+  "process": {
+   "flip": "no",
+   "orn": "line",
+   "plane": "layered"
+  },
+  "reviews": {
+   "orn": "none",
+   "plane": "flat"
+  },
+  "logos": {
+   "orn": "line"
+  },
+  "cta": {
+   "orn": "ring",
+   "align": "center"
+  },
+  "pageHero": {
+   "flip": "no",
+   "orn": "none",
+   "plane": "flat"
+  },
+  "footer": {
+   "orn": "line",
+   "align": "start"
+  },
+  "motion": {
+   "reveal": "slide",
+   "pace": "brisk"
+  }
+ },
+ "layout": {
+  "hero": {
+   "variant": "frame",
+   "params": {
+    "flip": "no",
+    "orn": "grid",
+    "align": "start",
+    "plane": "flat"
+   }
+  },
+  "about": {
+   "variant": "panel",
+   "params": {
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "line",
+    "plane": "flat"
+   }
+  },
+  "services": {
+   "variant": "cards",
+   "params": {
+    "orn": "grid",
+    "align": "start",
+    "plane": "layered"
+   }
+  },
+  "highlights": null,
+  "projects": {
+   "variant": "feature",
+   "params": {
+    "flip": "no",
+    "ratio": "wide",
+    "orn": "line",
+    "plane": "layered"
+   }
+  },
+  "stats": null,
+  "process": {
+   "variant": "ladder",
+   "params": {
+    "flip": "no",
+    "orn": "line",
+    "plane": "layered"
+   }
+  },
+  "reviews": null,
+  "logos": null,
+  "cta": {
+   "variant": "band",
+   "params": {
+    "orn": "ring",
+    "align": "center"
+   }
+  },
+  "pageHero": {
+   "variant": "mosaic",
+   "params": {
+    "flip": "no",
+    "orn": "none",
+    "plane": "flat"
+   }
+  },
+  "footer": {
+   "variant": "wordmark",
+   "params": {
+    "orn": "line",
+    "align": "start"
+   }
+  },
+  "motion": {
+   "variant": "drift",
+   "params": {
+    "reveal": "slide",
+    "pace": "brisk"
+   }
+  }
+ },
+ "note": "The warm, literary Spectral and Work Sans pairing with arched shapes and a soft grain texture creates a calm, high-end residential feel that elevates Seema Design Studio's residential focus. (chosen by qwen/qwen3.8-27b; brand colours #c8a47e)"
+}

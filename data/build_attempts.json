@@ -77,11 +77,11 @@
  "042-lucky-interiors": {
   "failed": 2,
   "passed": 0,
-  "last": "2026-12-17",
-  "lastOutcome": "verification failed",
+  "last": "2027-01-02",
+  "lastOutcome": "design review says hold: Worse than their site: gallery-desktop. Both reviewers found broken pages: home-desktop, gallery-desktop.",
   "note": "reset 2026-12-08: failures were pipeline bugs (content map, menu, photos, gallery refs), fixed",
-  "total": 3,
-  "code": "98d0a9e80e0b88a3"
+  "total": 4,
+  "code": "030905b29de48d9f"
  },
  "182-vemanachary-interiors": {
   "failed": 2,
@@ -364,5 +364,13 @@
   "code": "98d0a9e80e0b88a3",
   "last": "2026-12-31",
   "lastOutcome": "live"
+ },
+ "d030-seema-design-studio": {
+  "failed": 1,
+  "passed": 0,
+  "total": 1,
+  "code": "030905b29de48d9f",
+  "last": "2027-01-02",
+  "lastOutcome": "verification failed"
  }
 }

@@ -20,10 +20,10 @@
    "accent": "#d84848",
    "ground": "espresso",
    "fontPair": "own-arimo",
-   "motion": "lively",
+   "motion": "drift",
    "radius": "soft",
    "mode": "light",
-   "rhythm": "ground-first",
+   "rhythm": "band-first",
    "shape": "arch",
    "cards": "glass",
    "buttons": "pill",
@@ -32,18 +32,20 @@
    "texture": "grain",
    "recipe": {
     "hero": "arch",
-    "about": "layers",
+    "about": "stack",
     "services": "cards",
     "highlights": "statement",
     "projects": "mosaic",
-    "stats": "inline",
-    "process": "accordion",
-    "reviews": "spotlight",
-    "logos": "grid",
+    "stats": "cards",
+    "process": "rail",
+    "reviews": "carousel",
+    "logos": "cards",
     "cta": "accent",
-    "pageHero": "centered",
-    "footer": "wordmark"
+    "pageHero": "type",
+    "footer": "panel"
    },
+   "why": "A premium, warm‑toned design that leverages the rich red accent and espresso ground to showcase Lucky Interiors’ upscale, custom home interiors.",
+   "model": "openai/gpt-oss-120b",
    "params": {
     "hero": {
      "flip": "no",
@@ -52,14 +54,13 @@
     },
     "about": {
      "flip": "no",
-     "ratio": "auto",
      "orn": "none",
-     "plane": "flat"
+     "plane": "layered"
     },
     "services": {
-     "orn": "none",
+     "orn": "ring",
      "align": "start",
-     "plane": "layered"
+     "plane": "flat"
     },
     "projects": {
      "orn": "none",
@@ -67,12 +68,13 @@
      "plane": "flat"
     },
     "stats": {
-     "orn": "ring",
-     "align": "start"
+     "orn": "line",
+     "align": "start",
+     "plane": "flat"
     },
     "reviews": {
-     "orn": "none",
-     "align": "center"
+     "orn": "line",
+     "plane": "flat"
     },
     "logos": {
      "orn": "none",
@@ -80,25 +82,23 @@
      "plane": "flat"
     },
     "cta": {
-     "orn": "none",
-     "align": "center"
+     "orn": "line",
+     "align": "start"
     },
     "pageHero": {
-     "ratio": "auto",
-     "orn": "none",
-     "plane": "layered"
-    },
-    "footer": {
      "orn": "none",
      "align": "center"
     },
+    "footer": {
+     "orn": "line",
+     "align": "center",
+     "plane": "flat"
+    },
     "motion": {
-     "reveal": "rise",
+     "reveal": "slide",
      "pace": "brisk"
     }
-   },
-   "why": "A premium, arch‑shaped layout in rich red accent and espresso ground highlights Lucky Interiors’ upscale, custom home designs.",
-   "model": "openai/gpt-oss-120b"
+   }
   },
   "problems": []
  },
@@ -110,24 +110,23 @@
     "orn": "none",
     "plane": "flat"
    },
-   "why": "model"
+   "why": "fullbleed is used by home-swarga-concept (no unused variant suits their content)"
   },
   "about": {
-   "variant": "layers",
+   "variant": "stack",
    "params": {
     "flip": "no",
-    "ratio": "auto",
     "orn": "none",
-    "plane": "flat"
+    "plane": "layered"
    },
-   "why": "model"
+   "why": "model variant, parameters changed"
   },
   "services": {
    "variant": "cards",
    "params": {
-    "orn": "none",
+    "orn": "ring",
     "align": "start",
-    "plane": "layered"
+    "plane": "flat"
    },
    "why": "model variant, parameters changed"
   },
@@ -145,27 +144,28 @@
    "why": "model"
   },
   "stats": {
-   "variant": "inline",
+   "variant": "cards",
    "params": {
-    "orn": "ring",
-    "align": "start"
+    "orn": "line",
+    "align": "start",
+    "plane": "flat"
    },
    "why": "model variant, parameters changed"
   },
   "process": {
-   "variant": "accordion",
+   "variant": "rail",
    "shown": false
   },
   "reviews": {
-   "variant": "spotlight",
+   "variant": "carousel",
    "params": {
-    "orn": "none",
-    "align": "center"
+    "orn": "line",
+    "plane": "flat"
    },
    "why": "model variant, parameters changed"
   },
   "logos": {
-   "variant": "grid",
+   "variant": "cards",
    "params": {
     "orn": "none",
     "align": "start",
@@ -176,32 +176,32 @@
   "cta": {
    "variant": "accent",
    "params": {
-    "orn": "none",
-    "align": "center"
+    "orn": "line",
+    "align": "start"
    },
    "why": "model variant, parameters changed"
   },
   "pageHero": {
-   "variant": "centered",
-   "params": {
-    "ratio": "auto",
-    "orn": "none",
-    "plane": "layered"
-   },
-   "why": "model variant, parameters changed"
-  },
-  "footer": {
-   "variant": "wordmark",
+   "variant": "type",
    "params": {
     "orn": "none",
     "align": "center"
    },
    "why": "model variant, parameters changed"
   },
-  "motion": {
-   "variant": "lively",
+  "footer": {
+   "variant": "panel",
    "params": {
-    "reveal": "rise",
+    "orn": "line",
+    "align": "center",
+    "plane": "flat"
+   },
+   "why": "model variant, parameters changed"
+  },
+  "motion": {
+   "variant": "drift",
+   "params": {
+    "reveal": "slide",
     "pace": "brisk"
    },
    "why": "model variant, parameters changed"
@@ -212,92 +212,92 @@
    "variants": 9,
    "unusedVariants": 0,
    "layouts": 324,
-   "usedLayouts": 15,
-   "unusedLayouts": 309
+   "usedLayouts": 26,
+   "unusedLayouts": 298
   },
   "about": {
    "variants": 7,
    "unusedVariants": 0,
    "layouts": 312,
-   "usedLayouts": 13,
-   "unusedLayouts": 299
+   "usedLayouts": 24,
+   "unusedLayouts": 288
   },
   "services": {
    "variants": 8,
    "unusedVariants": 0,
    "layouts": 352,
-   "usedLayouts": 15,
-   "unusedLayouts": 337
+   "usedLayouts": 26,
+   "unusedLayouts": 326
   },
   "highlights": {
    "variants": 7,
    "unusedVariants": 0,
    "layouts": 156,
-   "usedLayouts": 8,
-   "unusedLayouts": 148
+   "usedLayouts": 15,
+   "unusedLayouts": 141
   },
   "projects": {
    "variants": 8,
    "unusedVariants": 0,
    "layouts": 352,
-   "usedLayouts": 9,
-   "unusedLayouts": 343
+   "usedLayouts": 18,
+   "unusedLayouts": 334
   },
   "stats": {
    "variants": 6,
-   "unusedVariants": 1,
+   "unusedVariants": 0,
    "layouts": 114,
-   "usedLayouts": 10,
-   "unusedLayouts": 104
+   "usedLayouts": 19,
+   "unusedLayouts": 95
   },
   "process": {
    "variants": 6,
-   "unusedVariants": 2,
+   "unusedVariants": 0,
    "layouts": 88,
-   "usedLayouts": 4,
-   "unusedLayouts": 84
+   "usedLayouts": 10,
+   "unusedLayouts": 78
   },
   "reviews": {
    "variants": 6,
    "unusedVariants": 0,
    "layouts": 128,
-   "usedLayouts": 7,
-   "unusedLayouts": 121
+   "usedLayouts": 12,
+   "unusedLayouts": 116
   },
   "logos": {
    "variants": 6,
-   "unusedVariants": 3,
+   "unusedVariants": 0,
    "layouts": 64,
-   "usedLayouts": 3,
-   "unusedLayouts": 61
+   "usedLayouts": 7,
+   "unusedLayouts": 57
   },
   "cta": {
    "variants": 7,
    "unusedVariants": 0,
    "layouts": 88,
-   "usedLayouts": 15,
-   "unusedLayouts": 73
+   "usedLayouts": 26,
+   "unusedLayouts": 62
   },
   "pageHero": {
    "variants": 7,
    "unusedVariants": 0,
    "layouts": 154,
-   "usedLayouts": 14,
-   "unusedLayouts": 140
+   "usedLayouts": 25,
+   "unusedLayouts": 129
   },
   "footer": {
    "variants": 6,
    "unusedVariants": 0,
    "layouts": 56,
-   "usedLayouts": 14,
-   "unusedLayouts": 42
+   "usedLayouts": 25,
+   "unusedLayouts": 31
   },
   "motion": {
    "variants": 6,
    "unusedVariants": 0,
    "layouts": 48,
-   "usedLayouts": 15,
-   "unusedLayouts": 33
+   "usedLayouts": 26,
+   "unusedLayouts": 22
   }
  },
  "spec": {
@@ -321,27 +321,27 @@
    "css": "https://fonts.googleapis.com/css2?family=Arimo:wght@400;600&display=swap",
    "weight": 600
   },
-  "motion": "lively",
+  "motion": "drift",
   "radius": "soft",
   "home": "practice",
   "pageImages": {
-   "about": "m005",
-   "products": "m016",
+   "about": "m007",
+   "products": "m010",
    "services": "m017",
-   "process": "m024",
-   "careers": "m030",
-   "gallery": "m041",
-   "clients": "m048",
-   "team": "m078",
-   "news": "m052",
-   "blog": "m005",
-   "contact": "m016"
+   "process": "m025",
+   "careers": "m046",
+   "gallery": "m068",
+   "clients": "m070",
+   "team": "m053",
+   "news": "m078",
+   "blog": "m079",
+   "contact": "m018"
   },
   "fontPair": "own-arimo",
   "ground": "espresso",
   "brandAccent": "#d84848",
   "mode": "light",
-  "rhythm": "ground-first",
+  "rhythm": "band-first",
   "shape": "arch",
   "cards": "glass",
   "buttons": "pill",
@@ -350,17 +350,17 @@
   "texture": "grain",
   "recipe": {
    "hero": "arch",
-   "about": "layers",
+   "about": "stack",
    "services": "cards",
    "highlights": "statement",
    "projects": "mosaic",
-   "stats": "inline",
-   "process": "accordion",
-   "reviews": "spotlight",
-   "logos": "grid",
+   "stats": "cards",
+   "process": "rail",
+   "reviews": "carousel",
+   "logos": "cards",
    "cta": "accent",
-   "pageHero": "centered",
-   "footer": "wordmark"
+   "pageHero": "type",
+   "footer": "panel"
   },
   "params": {
    "hero": {
@@ -370,14 +370,13 @@
    },
    "about": {
     "flip": "no",
-    "ratio": "auto",
     "orn": "none",
-    "plane": "flat"
+    "plane": "layered"
    },
    "services": {
-    "orn": "none",
+    "orn": "ring",
     "align": "start",
-    "plane": "layered"
+    "plane": "flat"
    },
    "highlights": {
     "orn": "none",
@@ -389,17 +388,17 @@
     "plane": "flat"
    },
    "stats": {
-    "orn": "ring",
-    "align": "start"
+    "orn": "line",
+    "align": "start",
+    "plane": "flat"
    },
    "process": {
-    "flip": "no",
     "orn": "none",
     "align": "start"
    },
    "reviews": {
-    "orn": "none",
-    "align": "center"
+    "orn": "line",
+    "plane": "flat"
    },
    "logos": {
     "orn": "none",
@@ -407,20 +406,20 @@
     "plane": "flat"
    },
    "cta": {
-    "orn": "none",
-    "align": "center"
+    "orn": "line",
+    "align": "start"
    },
    "pageHero": {
-    "ratio": "auto",
-    "orn": "none",
-    "plane": "layered"
-   },
-   "footer": {
     "orn": "none",
     "align": "center"
    },
+   "footer": {
+    "orn": "line",
+    "align": "center",
+    "plane": "flat"
+   },
    "motion": {
-    "reveal": "rise",
+    "reveal": "slide",
     "pace": "brisk"
    }
   },
@@ -434,20 +433,19 @@
     }
    },
    "about": {
-    "variant": "layers",
+    "variant": "stack",
     "params": {
      "flip": "no",
-     "ratio": "auto",
      "orn": "none",
-     "plane": "flat"
+     "plane": "layered"
     }
    },
    "services": {
     "variant": "cards",
     "params": {
-     "orn": "none",
+     "orn": "ring",
      "align": "start",
-     "plane": "layered"
+     "plane": "flat"
     }
    },
    "highlights": null,
@@ -460,22 +458,23 @@
     }
    },
    "stats": {
-    "variant": "inline",
+    "variant": "cards",
     "params": {
-     "orn": "ring",
-     "align": "start"
+     "orn": "line",
+     "align": "start",
+     "plane": "flat"
     }
    },
    "process": null,
    "reviews": {
-    "variant": "spotlight",
+    "variant": "carousel",
     "params": {
-     "orn": "none",
-     "align": "center"
+     "orn": "line",
+     "plane": "flat"
     }
    },
    "logos": {
-    "variant": "grid",
+    "variant": "cards",
     "params": {
      "orn": "none",
      "align": "start",
@@ -485,34 +484,34 @@
    "cta": {
     "variant": "accent",
     "params": {
-     "orn": "none",
-     "align": "center"
+     "orn": "line",
+     "align": "start"
     }
    },
    "pageHero": {
-    "variant": "centered",
-    "params": {
-     "ratio": "auto",
-     "orn": "none",
-     "plane": "layered"
-    }
-   },
-   "footer": {
-    "variant": "wordmark",
+    "variant": "type",
     "params": {
      "orn": "none",
      "align": "center"
     }
    },
-   "motion": {
-    "variant": "lively",
+   "footer": {
+    "variant": "panel",
     "params": {
-     "reveal": "rise",
+     "orn": "line",
+     "align": "center",
+     "plane": "flat"
+    }
+   },
+   "motion": {
+    "variant": "drift",
+    "params": {
+     "reveal": "slide",
      "pace": "brisk"
     }
    }
   },
-  "note": "A premium, arch‑shaped layout in rich red accent and espresso ground highlights Lucky Interiors’ upscale, custom home designs. (chosen by openai/gpt-oss-120b; brand colours #08f008, #f0c0c0, #d84848)"
+  "note": "A premium, warm‑toned design that leverages the rich red accent and espresso ground to showcase Lucky Interiors’ upscale, custom home interiors. (chosen by openai/gpt-oss-120b; brand colours #08f008, #f0c0c0, #d84848)"
  },
  "contrast": [
   {

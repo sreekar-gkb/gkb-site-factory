@@ -1,0 +1,203 @@
+{
+ "business": {
+  "name": "Seema Design Studio",
+  "tagline": "Are you looking for best interior designers in banjara hills Hyderabad? get \nyour interiors done by top interior designers In Hyderabad at affordable \nbudget",
+  "description": "The best Construction and Interior Designing firm in Hyderabad. Seema Design Studio",
+  "website": "https://www.seemadesignstudio.org/",
+  "phones": [
+   "+91 96760 28887"
+  ],
+  "emails": [
+   "studioseemadesign@gmail.com"
+  ],
+  "whatsapp": "",
+  "address": "Hyderabad, Telangana, 500034",
+  "hours": "",
+  "socials": {},
+  "map": "",
+  "city": "",
+  "geo": {
+   "lat": 17.418708,
+   "lng": 78.442478
+  }
+ },
+ "logo": "/media/logo.webp",
+ "hero": {
+  "heading": "“Creating spaces that are comfortable, memorable and inspiring.”",
+  "sub": "The best Construction and Interior Designing firm in Hyderabad. Seema Design Studio",
+  "image": "m006",
+  "ctas": [
+   "Call Now",
+   "Our Services"
+  ]
+ },
+ "intro": {
+  "eyebrow": "About Us",
+  "heading": "Best | top interior designers in Hyderabad",
+  "paragraphs": [
+   "Get your interiors done by the best interior designers in Hyderabad One of our core beliefs at Seema Design Studio is that everyone deserves to live in an incredible space that brings you comfort and joy. Your space should not only look amazing, but it should be a reflection of your personality and style, and it should function in a way that works with how you live your life. It might sound impossible, and that’s because incredible interior design does not happen by chance.",
+   "Great spaces are carefully explored, planned, and curated by professionals. Unfortunately, many people get confused or intimidated by the idea of hiring a professionals. You might be concerned about the process of working with a designer as well as the costs of doing so. At Seema Design Studio, we totally understand these fears and have done our best to alleviate them by providing access to our design specialists and offering a full suite of interior design and construction services provided by our team at Seema Design Studio.",
+   "Why Seema Design Studio? Your architectural Construction should be harmonious with a degree of unity. Unity makes the different elements and components of the construction seem to be one, a whole instead of parts. There are different ways to achieve unity. One way is by Repetition of an element throughout the constriction to form a sort of a pattern. Hence it is always best to work with experienced team for construction of your DREAM HOME.",
+   "Interior designing is a procedure that furnishes its clients with a lot of stylishly satisfying yet proficient answers for better utilization of the space being referred to. The objective of interior designing is to improve the client experience by better dealing with the space accessible in the mediated condition."
+  ],
+  "image": "m007",
+  "link": ""
+ },
+ "services": {
+  "heading": "Our Services",
+  "items": [
+   {
+    "title": "Residential Design",
+    "text": "Apartments, homes and vacation properties (interiors).",
+    "image": "m005"
+   }
+  ]
+ },
+ "featured": {
+  "heading": "Our Projects",
+  "images": [
+   "m001",
+   "m002",
+   "m003",
+   "m006",
+   "m008"
+  ]
+ },
+ "aboutPage": {
+  "heading": "Our Vision And Mission",
+  "intro": [
+   "Get your interiors done by the best interior designers in Hyderabad One of our core beliefs at Seema Design Studio is that everyone deserves to live in an incredible space that brings you comfort and joy. Your space should not only look amazing, but it should be a reflection of your personality and style, and it should function in a way that works with how you live your life. It might sound impossible, and that’s because incredible interior design does not happen by chance.",
+   "Great spaces are carefully explored, planned, and curated by professionals. Unfortunately, many people get confused or intimidated by the idea of hiring a professionals. You might be concerned about the process of working with a designer as well as the costs of doing so. At Seema Design Studio, we totally understand these fears and have done our best to alleviate them by providing access to our design specialists and offering a full suite of interior design and construction services provided by our team at Seema Design Studio."
+  ],
+  "sections": [
+   {
+    "heading": "Our Vision And Mission",
+    "paragraphs": [
+     "Our vision is to acquire new development everyday carrying on with way of life with best quality standard items execution. We give the Best and Professional help which speaks to a decent Value for Money, our point is to bring the Professionalism and Punctuality into this industry.",
+     "2. Extraordinary interior starts with the essentials of plan, which incorporate structure, line, scale and extent. We utilize these fundamentals as our way to deal with interior design. The group is Professional, Creative, Inspirational, Trustworthy and Fun! It is our arrangement to listen first, take notes and help our customers in the improvement of their own style.",
+     "3. We love pushing the cutoff points with innovativeness to fulfill the requirements of our customer space while making welcoming wonderful spaces. We are consistently mindful of spending plan, ensuring we meet money related objectives. Making devices to help imagine our ideas, setting aside effort to comprehend the full range of our tasks and outstanding correspondence permits Seema Design Studios to sparkle in this field."
+    ]
+   },
+   {
+    "heading": "Our Services",
+    "paragraphs": [
+     "Construction Your architectural Construction should be harmonious with a degree of unity. Unity makes the different elements and components of the construction seem to be one, a whole instead of parts. There are different ways to achieve unity. One way is by Repetition of an element throughout the constriction to form a sort of a pattern",
+     "Commercial Interiors As the best interior designers in Hyderabad, We offer the best interiors to the customers. The work environment factors is a display of the way of life and qualities that you are planning out We Give you modernized structures and interiors for the Luxury Hotels and Leisure places. We give top notch administration or distinctive scope of colors' , surfaces for office designs. Our organization offers interiors for workplaces at a reasonable cost .",
+     "Residential Interiors Seema Design Studio offers best interiors in Hyderabad. We structure a home that supplements the dynamic ways the world adjusts. We make viable Solutions for Home Interiors from idea to finish , offering modern interiors . We provide a blend of extravagance private styling with our customer's budget.",
+     "Modular We provide interiors that fuse an assortment of cupboards or 'modules' to make a cutting edge and adaptable space. To boost the usefulness of the space, you can modify these modules to meet your storage space without agreeing to average stockpiling frameworks that don't completely serve your necessities. For example, a particular kitchen could accompany an implicit flavor rack or capacity for your dish sets or even wine assortment."
+    ]
+   }
+  ],
+  "images": [
+   "m002",
+   "m003"
+  ]
+ },
+ "process": {
+  "heading": "Our Process.",
+  "intro": "",
+  "steps": [
+   {
+    "title": "Initial consultation",
+    "text": "Discuss scope of services, determine goals for project, establish base timeline, develop preliminary budget"
+   },
+   {
+    "title": "2.Schematic Design",
+    "text": "Design services agreement, measure and take pictures of all relevant spaces, design presentation (including plans, renderings and conceptual photos as needed.)"
+   },
+   {
+    "title": "3. Final Design",
+    "text": "Make all requisite changes to drawings and design concepts as determined during preliminary design presentation, review and approve final drawings with client."
+   },
+   {
+    "title": "4.Purchasing and Installation",
+    "text": "Review drawings with contractor and sub-contractor as needed for project, review purchase order with client and place orders upon approval, oversee installation of furnishings and design concepts to include regular site visits ."
+   },
+   {
+    "title": "5. Final delivery",
+    "text": "Final walk-through with client, helpful tips and advice, make final payment, space is ready for occupancy!"
+   }
+  ]
+ },
+ "labels": {
+  "process": "Our Process",
+  "gallery": "Projects"
+ },
+ "footer": {
+  "about": "The best Construction and Interior Designing firm in Hyderabad. Seema Design Studio",
+  "services": [
+   "Residential Design"
+  ]
+ },
+ "images": [
+  {
+   "id": "m001",
+   "src": "/media/m001.webp",
+   "w": 1920,
+   "h": 1152,
+   "alt": "Interior by Seema Design Studio, photo 1"
+  },
+  {
+   "id": "m002",
+   "src": "/media/m002.webp",
+   "w": 1920,
+   "h": 1280,
+   "alt": "Interior by Seema Design Studio, photo 2"
+  },
+  {
+   "id": "m003",
+   "src": "/media/m003.webp",
+   "w": 1748,
+   "h": 1240,
+   "alt": "Interior by Seema Design Studio, photo 3"
+  },
+  {
+   "id": "m005",
+   "src": "/media/m005.webp",
+   "w": 500,
+   "h": 436,
+   "alt": "Interior by Seema Design Studio, photo 4"
+  },
+  {
+   "id": "m006",
+   "src": "/media/m006.webp",
+   "w": 1149,
+   "h": 752,
+   "alt": "Interior by Seema Design Studio, photo 5"
+  },
+  {
+   "id": "m007",
+   "src": "/media/m007.webp",
+   "w": 1800,
+   "h": 1350,
+   "alt": "Interior by Seema Design Studio, photo 6"
+  },
+  {
+   "id": "m008",
+   "src": "/media/m008.webp",
+   "w": 1400,
+   "h": 788,
+   "alt": "Interior by Seema Design Studio, photo 7"
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "from": "/",
+   "label": "Skip to Content",
+   "kind": "home"
+  }
+ ],
+ "menu": [
+  {
+   "label": "Skip to Content",
+   "path": "/",
+   "children": []
+  },
+  {
+   "label": "Home",
+   "path": "/",
+   "children": []
+  }
+ ]
+}

@@ -19,27 +19,27 @@
   "css": "https://fonts.googleapis.com/css2?family=Arimo:wght@400;600&display=swap",
   "weight": 600
  },
- "motion": "lively",
+ "motion": "drift",
  "radius": "soft",
  "home": "practice",
  "pageImages": {
-  "about": "m005",
+  "about": "m052",
   "products": "m052",
   "services": "m052",
   "process": "m052",
   "careers": "m052",
   "gallery": "m052",
   "clients": "m052",
-  "team": "m078",
-  "news": "m052",
-  "blog": "m005",
+  "team": "m053",
+  "news": "m078",
+  "blog": "m079",
   "contact": "m052"
  },
  "fontPair": "own-arimo",
  "ground": "espresso",
  "brandAccent": "#d84848",
  "mode": "light",
- "rhythm": "ground-first",
+ "rhythm": "band-first",
  "shape": "arch",
  "cards": "glass",
  "buttons": "pill",
@@ -48,17 +48,17 @@
  "texture": "grain",
  "recipe": {
   "hero": "arch",
-  "about": "badge",
+  "about": "stack",
   "services": "cards",
   "highlights": "statement",
   "projects": "mosaic",
-  "stats": "inline",
-  "process": "accordion",
-  "reviews": "spotlight",
-  "logos": "grid",
+  "stats": "cards",
+  "process": "rail",
+  "reviews": "carousel",
+  "logos": "cards",
   "cta": "accent",
-  "pageHero": "centered",
-  "footer": "wordmark"
+  "pageHero": "type",
+  "footer": "panel"
  },
  "params": {
   "hero": {
@@ -68,12 +68,12 @@
   },
   "about": {
    "flip": "no",
-   "ratio": "tall",
-   "orn": "none"
+   "orn": "none",
+   "plane": "layered"
   },
   "services": {
-   "orn": "none",
-   "align": "center",
+   "orn": "ring",
+   "align": "start",
    "plane": "flat"
   },
   "highlights": {
@@ -86,17 +86,17 @@
    "plane": "flat"
   },
   "stats": {
-   "orn": "ring",
-   "align": "start"
+   "orn": "line",
+   "align": "start",
+   "plane": "flat"
   },
   "process": {
-   "flip": "no",
    "orn": "none",
    "align": "start"
   },
   "reviews": {
-   "orn": "none",
-   "align": "center"
+   "orn": "line",
+   "plane": "flat"
   },
   "logos": {
    "orn": "none",
@@ -104,20 +104,20 @@
    "plane": "flat"
   },
   "cta": {
-   "orn": "none",
-   "align": "center"
+   "orn": "line",
+   "align": "start"
   },
   "pageHero": {
-   "ratio": "tall",
-   "orn": "none",
-   "plane": "flat"
-  },
-  "footer": {
    "orn": "none",
    "align": "center"
   },
+  "footer": {
+   "orn": "line",
+   "align": "center",
+   "plane": "flat"
+  },
   "motion": {
-   "reveal": "rise",
+   "reveal": "slide",
    "pace": "brisk"
   }
  },
@@ -131,18 +131,18 @@
    }
   },
   "about": {
-   "variant": "badge",
+   "variant": "stack",
    "params": {
     "flip": "no",
-    "ratio": "tall",
-    "orn": "none"
+    "orn": "none",
+    "plane": "layered"
    }
   },
   "services": {
    "variant": "cards",
    "params": {
-    "orn": "none",
-    "align": "center",
+    "orn": "ring",
+    "align": "start",
     "plane": "flat"
    }
   },
@@ -156,22 +156,23 @@
    }
   },
   "stats": {
-   "variant": "inline",
+   "variant": "cards",
    "params": {
-    "orn": "ring",
-    "align": "start"
+    "orn": "line",
+    "align": "start",
+    "plane": "flat"
    }
   },
   "process": null,
   "reviews": {
-   "variant": "spotlight",
+   "variant": "carousel",
    "params": {
-    "orn": "none",
-    "align": "center"
+    "orn": "line",
+    "plane": "flat"
    }
   },
   "logos": {
-   "variant": "grid",
+   "variant": "cards",
    "params": {
     "orn": "none",
     "align": "start",
@@ -181,32 +182,32 @@
   "cta": {
    "variant": "accent",
    "params": {
-    "orn": "none",
-    "align": "center"
+    "orn": "line",
+    "align": "start"
    }
   },
   "pageHero": {
-   "variant": "centered",
-   "params": {
-    "ratio": "tall",
-    "orn": "none",
-    "plane": "flat"
-   }
-  },
-  "footer": {
-   "variant": "wordmark",
+   "variant": "type",
    "params": {
     "orn": "none",
     "align": "center"
    }
   },
-  "motion": {
-   "variant": "lively",
+  "footer": {
+   "variant": "panel",
    "params": {
-    "reveal": "rise",
+    "orn": "line",
+    "align": "center",
+    "plane": "flat"
+   }
+  },
+  "motion": {
+   "variant": "drift",
+   "params": {
+    "reveal": "slide",
     "pace": "brisk"
    }
   }
  },
- "note": "A premium, arch‑shaped layout in rich red accent and espresso ground highlights Lucky Interiors’ upscale, custom home designs. (chosen by openai/gpt-oss-120b; brand colours #08f008, #f0c0c0, #d84848)"
+ "note": "A premium, warm‑toned design that leverages the rich red accent and espresso ground to showcase Lucky Interiors’ upscale, custom home interiors. (chosen by openai/gpt-oss-120b; brand colours #08f008, #f0c0c0, #d84848)"
 }
