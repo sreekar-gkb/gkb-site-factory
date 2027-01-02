@@ -1,49 +1,48 @@
 {
  "decorative": [
   "m012",
-  "m013",
-  "m014"
+  "m015"
  ],
  "business": {
   "phones": [
-   "+919177903035"
+   "9177903035"
   ],
   "emails": [
    "info@vemanacharyinteriors.in"
   ],
   "address": [
    "/locations-kml",
-   4
+   11
   ]
  },
  "description": [
   "/",
-  2
+  3
  ],
  "hero": {
   "heading": [
    "/",
-   1
+   2
   ],
   "sub": [
    "/",
-   2
+   3
   ],
-  "image": "m002",
+  "image": "m001",
   "ctas": [
    "Call Now",
-   "Request Service"
+   "Request Your Service"
   ]
  },
  "stats": {
   "items": [
    [
     "10+",
-    "Years of hands-on experience"
+    "Years of Experience"
    ],
    [
     "2010",
-    "Serving Hyderabad since"
+    "Delivering quality interiors since"
    ]
   ]
  },
@@ -51,150 +50,165 @@
   "eyebrow": "About Us",
   "heading": [
    "/",
-   13
+   14
   ],
   "paragraphs": [
    [
     "/",
-    14
+    15
+   ],
+   [
+    "/",
+    16,
+    0
+   ],
+   [
+    "/",
+    16,
+    1
+   ],
+   [
+    "/",
+    16,
+    2
    ]
   ],
-  "image": "m001"
- },
- "highlights": {
-  "heading": [
-   "/",
-   12,
-   0
-  ],
-  "items": [
-   {
-    "title": [
-     "/",
-     4
-    ],
-    "text": [
-     "/",
-     5
-    ]
-   },
-   {
-    "title": [
-     "/",
-     6
-    ],
-    "text": [
-     "/",
-     7
-    ]
-   },
-   {
-    "title": [
-     "/",
-     8
-    ],
-    "text": [
-     "/",
-     9
-    ]
-   },
-   {
-    "title": [
-     "/",
-     10
-    ],
-    "text": [
-     "/",
-     11
-    ]
-   }
-  ]
+  "image": "m004"
  },
  "services": {
   "heading": [
    "/",
-   19
+   20
   ],
   "items": [
    {
     "title": [
      "/",
-     22
+     23
     ],
     "text": [
      "/",
-     23
+     24
     ],
     "image": "m006"
    },
    {
     "title": [
      "/",
-     26
+     27
     ],
     "text": [
      "/",
-     27
+     28
     ],
     "image": "m007"
    },
    {
     "title": [
      "/",
-     29
+     30
     ],
     "text": [
      "/",
-     30
+     31
     ],
     "image": "m008"
    },
    {
     "title": [
      "/",
-     32
+     33
     ],
     "text": [
      "/",
-     33
+     34
     ],
     "image": "m009"
    },
    {
     "title": [
      "/",
-     35
+     36
     ],
     "text": [
      "/",
-     36
+     37
     ],
     "image": "m010"
    },
    {
     "title": [
      "/",
-     38
+     39
     ],
     "text": [
      "/",
-     39
+     40
     ],
     "image": "m011"
+   }
+  ]
+ },
+ "highlights": {
+  "heading": [
+   "/",
+   13,
+   0
+  ],
+  "items": [
+   {
+    "title": [
+     "/",
+     5
+    ],
+    "text": [
+     "/",
+     6
+    ]
+   },
+   {
+    "title": [
+     "/",
+     7
+    ],
+    "text": [
+     "/",
+     8
+    ]
+   },
+   {
+    "title": [
+     "/",
+     9
+    ],
+    "text": [
+     "/",
+     10
+    ]
+   },
+   {
+    "title": [
+     "/",
+     11
+    ],
+    "text": [
+     "/",
+     12
+    ]
    }
   ]
  },
  "featured": {
   "heading": [
    "/",
-   56
+   42
   ],
   "images": [
+   "m002",
    "m003",
    "m005",
    "m007",
    "m008",
-   "m009",
    "m010",
    "m011"
   ]
@@ -202,26 +216,26 @@
  "aboutPage": {
   "heading": [
    "/",
-   13
+   14
   ],
   "intro": [
    [
     "/",
-    14
+    15
    ],
    [
     "/",
-    15,
+    16,
     0
    ],
    [
     "/",
-    15,
+    16,
     1
    ],
    [
     "/",
-    15,
+    16,
     2
    ]
   ],
@@ -229,40 +243,60 @@
    {
     "heading": [
      "/",
-     41
+     42
     ],
     "paragraphs": [
      [
       "/",
-      42
-     ],
-     [
-      "/",
-      48
+      43
      ]
     ]
    },
    {
     "heading": [
      "/",
-     45
+     46
     ],
     "paragraphs": [
      [
       "/",
-      46
+      47
      ]
     ]
    },
    {
     "heading": [
      "/",
-     56
+     48
     ],
     "paragraphs": [
      [
       "/",
-      57
+      49
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/",
+     52
+    ],
+    "paragraphs": [
+     [
+      "/",
+      53
+     ]
+    ]
+   },
+   {
+    "heading": [
+     "/",
+     57
+    ],
+    "paragraphs": [
+     [
+      "/",
+      58
      ]
     ]
    }
@@ -272,40 +306,35 @@
    "m005"
   ]
  },
- "labels": {
-  "about": "About Us",
-  "services": "Our Services",
-  "contact": "Contact Us"
- },
  "footer": {
   "about": [
    "/",
-   42
+   43
   ],
   "services": [
    [
     "/",
-    22
+    23
    ],
    [
     "/",
-    26
+    27
    ],
    [
     "/",
-    29
+    30
    ],
    [
     "/",
-    32
+    33
    ],
    [
     "/",
-    35
+    36
    ],
    [
     "/",
-    38
+    39
    ]
   ]
  }

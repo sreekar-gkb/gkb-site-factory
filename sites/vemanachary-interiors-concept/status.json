@@ -1,5 +1,5 @@
 {
- "started": "2026-12-17T00:31:42.912Z",
+ "started": "2027-01-02T02:30:56.186Z",
  "steps": [
   {
    "name": "Pick the next business",
@@ -10,37 +10,37 @@
   {
    "name": "Harvest their website (slow, polite)",
    "ok": true,
-   "seconds": 123,
+   "seconds": 49,
    "exit": 0
   },
   {
    "name": "Screenshot their current site",
    "ok": true,
-   "seconds": 152,
+   "seconds": 41,
    "exit": 0
   },
   {
    "name": "AI content map",
    "ok": true,
-   "seconds": 268,
+   "seconds": 77,
    "exit": 0
   },
   {
    "name": "AI design spec",
    "ok": true,
-   "seconds": 7,
+   "seconds": 5,
    "exit": 0
   },
   {
    "name": "Build the site",
    "ok": true,
-   "seconds": 20,
+   "seconds": 21,
    "exit": 0
   },
   {
    "name": "Verify (16 checks)",
    "ok": false,
-   "seconds": 134,
+   "seconds": 115,
    "exit": 1
   },
   {
@@ -52,13 +52,13 @@
   {
    "name": "Build the site (fix 1 (16 checks))",
    "ok": true,
-   "seconds": 18,
+   "seconds": 17,
    "exit": 0
   },
   {
    "name": "Verify after fix 1 (16 checks)",
    "ok": false,
-   "seconds": 132,
+   "seconds": 119,
    "exit": 1
   },
   {
@@ -70,20 +70,21 @@
   {
    "name": "Side-by-side comparison",
    "ok": true,
-   "seconds": 16,
+   "seconds": 15,
    "exit": 0
   }
  ],
+ "resumedFrom": "build",
  "attempts": [
   {
-   "name": "Lucky interiors",
-   "website": "https://www.luckyinteriorshyd.com/",
+   "name": "Seema Design Studio",
+   "website": "https://www.seemadesignstudio.org/",
    "outcome": "failed",
    "why": "verification failed",
    "failedChecks": [
-    "no sideways scrolling at 360-1920 px"
+    "photos shown well: not stretched, not cropped away, not repeated, no overlapping sections"
    ],
-   "minutes": 37
+   "minutes": 2
   },
   {
    "name": "Vemanachary Interiors",
@@ -91,10 +92,9 @@
    "outcome": "failed",
    "why": "verification failed",
    "failedChecks": [
-    "accessibility: no serious/critical axe issues",
     "components work (lightbox, cards and links)"
    ],
-   "minutes": 52
+   "minutes": 10
   }
  ],
  "target": {
@@ -103,7 +103,7 @@
   "website": "https://vemanacharyinteriors.in/",
   "score": 60.3,
   "reach": 46.1,
-  "rank": 4,
+  "rank": 9,
   "project": "vemanachary-interiors-concept",
   "gate": {
    "pages": 1,
@@ -113,7 +113,7 @@
  },
  "outcome": "failed",
  "why": "verification failed",
- "finished": "2026-12-17T01:23:23.292Z",
+ "finished": "2027-01-02T02:41:01.863Z",
  "degraded": [
   {
    "name": "Verify (16 checks)",

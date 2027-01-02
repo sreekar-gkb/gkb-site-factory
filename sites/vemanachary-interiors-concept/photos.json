@@ -1,24 +1,23 @@
 {
- "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
- "hero": "m002",
- "intro": "m001",
+ "source": "gemini-3.8-flash",
+ "hero": "m001",
+ "intro": "m004",
  "featured": [
+  "m002",
   "m003",
   "m005",
   "m007",
   "m008",
-  "m009",
   "m010",
   "m011"
  ],
  "logos": [
-  "m014",
-  "m015"
+  "m014"
  ],
  "people": [],
  "decorative": [
   "m012",
-  "m013"
+  "m015"
  ],
- "notes": "Photos are generally sharp and of good quality, but some have text overlays or are logos."
+ "notes": "Features a strong mix of high-resolution stock interior visuals alongside authentic completed modular kitchen and cabinetry projects."
 }

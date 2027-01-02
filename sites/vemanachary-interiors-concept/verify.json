@@ -1,18 +1,18 @@
 {
  "passed": false,
- "at": "2026-12-17T01:23:07.595Z",
+ "at": "2027-01-02T02:40:46.735Z",
  "lighthouse": {
-  "perf": 96,
+  "perf": 97,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 2.5,
+  "lcp_s": 2.3,
   "cls": 0,
-  "tbt_ms": 28,
+  "tbt_ms": 13,
   "weight_kb": 442,
   "runs": [
-   95,
-   96,
-   96
+   97,
+   97,
+   98
   ]
  },
  "results": [
@@ -32,7 +32,7 @@
    "details": "missing 0 ; broken 0 "
   },
   {
-   "check": "all 59 text blocks and contact facts present",
+   "check": "all 89 text blocks and contact facts present",
    "pass": true,
    "details": ""
   },
@@ -63,8 +63,8 @@
   },
   {
    "check": "accessibility: no serious/critical axe issues",
-   "pass": false,
-   "details": "/ color-contrast (4): .hr--first > p[data-astro-cid-pq7acdkm=\"\"]"
+   "pass": true,
+   "details": ""
   },
   {
    "check": "demo chat assistant opens and answers from site facts",
@@ -84,12 +84,12 @@
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 1.09 s, 393 KB loaded before scrolling (159 KB JS)"
+   "details": "LCP 0.47 s, 389 KB loaded before scrolling (159 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
    "pass": true,
-   "details": "1748 chars"
+   "details": "1725 chars"
   },
   {
    "check": "every photo, frame and section has its content (phone and desktop, every page)",
@@ -129,7 +129,7 @@
   {
    "check": "every page on a phone: no layout shift, right-sized photos, light first load",
    "pass": true,
-   "details": "heaviest: / 452 KB"
+   "details": "heaviest: / 532 KB"
   },
   {
    "check": "no console or network errors",
@@ -139,12 +139,12 @@
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "394 frames, 95th percentile 16.8 ms, 0 over 50 ms"
+   "details": "318 frames, 95th percentile 16.7 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":96,\"a11y\":100,\"bp\":100,\"lcp_s\":2.5,\"cls\":0,\"tbt_ms\":28,\"weight_kb\":442,\"runs\":[95,96,96]}"
+   "details": "{\"perf\":97,\"a11y\":100,\"bp\":100,\"lcp_s\":2.3,\"cls\":0,\"tbt_ms\":13,\"weight_kb\":442,\"runs\":[97,97,98]}"
   }
  ]
 }

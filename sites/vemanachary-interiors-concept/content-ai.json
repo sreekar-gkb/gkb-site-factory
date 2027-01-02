@@ -1,42 +1,45 @@
 {
  "photos": {
-  "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
-  "hero": "m002",
-  "intro": "m001",
+  "source": "gemini-3.8-flash",
+  "hero": "m001",
+  "intro": "m004",
   "featured": [
+   "m002",
    "m003",
    "m005",
    "m007",
    "m008",
-   "m009",
    "m010",
    "m011"
   ],
   "logos": [
-   "m014",
-   "m015"
+   "m014"
   ],
   "people": [],
   "decorative": [
    "m012",
-   "m013"
+   "m015"
   ],
-  "notes": "Photos are generally sharp and of good quality, but some have text overlays or are logos."
+  "notes": "Features a strong mix of high-resolution stock interior visuals alongside authentic completed modular kitchen and cabinetry projects."
  },
  "rounds": [
   {
    "round": 1,
-   "model": "gemini-3.7-flash",
-   "problems": [],
-   "unused": 7,
+   "model": "gemini-3.8-flash",
+   "problems": [
+    "section testimonials: no reviews: point to the right blocks, or leave the section out"
+   ],
+   "unused": 6,
    "bigUnused": 1,
-   "dropped": []
+   "dropped": [
+    "testimonials: no reviews"
+   ]
   },
   {
    "round": 2,
-   "model": "gemini-3.7-flash",
+   "model": "gemini-3.8-flash",
    "problems": [],
-   "unused": 5,
+   "unused": 3,
    "bigUnused": 0,
    "dropped": []
   }
@@ -53,7 +56,7 @@
    "stats",
    "aboutPage"
   ],
-  "unused": 5,
+  "unused": 3,
   "pages": [
    "/ (home)",
    "/locations-kml (page)"

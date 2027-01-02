@@ -1,137 +1,138 @@
 {
  "palette": {
-  "bg": "#161310",
-  "surface": "#211c18",
-  "raised": "#2c2620",
-  "ink": "#f2ede9",
-  "muted": "#afa8a1",
+  "bg": "#0d1819",
+  "surface": "#142324",
+  "raised": "#1b3032",
+  "ink": "#e9f1f2",
+  "muted": "#a1aeaf",
   "accent": "#836b55",
   "accentInk": "#ffffff",
-  "accentText": "#a58c75",
+  "accentText": "#a9917b",
   "paper": "#f6f3f1",
-  "paperInk": "#1e1915",
-  "paperMuted": "#6a635e",
+  "paperInk": "#122021",
+  "paperMuted": "#5c6567",
   "paperAccent": "#77604d"
  },
  "fonts": {
   "display": "Saira Condensed",
-  "body": "Roboto",
-  "css": "https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600&family=Roboto:wght@400;600&display=swap",
+  "body": "Saira Condensed",
+  "css": "https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@400;600&display=swap",
   "weight": 600
  },
  "motion": "drift",
  "radius": "soft",
  "home": "practice",
  "pageImages": {
-  "about": "m003",
-  "products": "m005",
-  "services": "m001",
+  "about": "m002",
+  "products": "m003",
+  "services": "m005",
   "process": "m001",
   "careers": "m001",
   "gallery": "m001",
   "clients": "m001",
-  "team": "m001",
-  "news": "m004",
-  "blog": "m003",
-  "contact": "m005"
+  "team": "m004",
+  "news": "m001",
+  "blog": "m002",
+  "contact": "m003"
  },
- "fontPair": "own-saira-condensed-roboto",
- "ground": "warm",
+ "fontPair": "own-saira-condensed",
+ "ground": "teal",
  "brandAccent": "#836b55",
  "mode": "light",
  "rhythm": "ground-first",
- "shape": "soft",
+ "shape": "pill",
  "cards": "glass",
  "buttons": "pill",
- "heads": "caps",
- "eyebrow": "line",
+ "heads": "italic",
+ "eyebrow": "dot",
  "texture": "grain",
  "recipe": {
-  "hero": "arch",
+  "hero": "stack",
   "about": "badge",
-  "services": "cards",
-  "highlights": "ribbon",
-  "projects": "mosaic",
+  "services": "tiles",
+  "highlights": "photo",
+  "projects": "feature",
   "stats": "ticker",
-  "process": "accordion",
-  "reviews": "carousel",
-  "logos": "cards",
+  "process": "rail",
+  "reviews": "spotlight",
+  "logos": "marquee",
   "cta": "card",
   "pageHero": "centered",
-  "footer": "panel"
+  "footer": "centered"
  },
  "params": {
   "hero": {
-   "flip": "no",
-   "orn": "line",
-   "plane": "layered"
+   "ratio": "auto",
+   "orn": "none",
+   "align": "start",
+   "plane": "flat"
   },
   "about": {
    "flip": "no",
    "ratio": "auto",
-   "orn": "line"
+   "orn": "grid"
   },
   "services": {
-   "orn": "line",
+   "ratio": "auto",
+   "orn": "none",
    "align": "start",
-   "plane": "layered"
+   "plane": "flat"
   },
   "highlights": {
+   "flip": "no",
+   "ratio": "auto",
    "orn": "none",
-   "align": "center",
    "plane": "flat"
   },
   "projects": {
+   "flip": "no",
+   "ratio": "auto",
    "orn": "none",
-   "align": "start",
-   "plane": "flat"
+   "plane": "layered"
   },
   "stats": {
    "flip": "no",
-   "orn": "none"
+   "orn": "grid"
   },
   "process": {
-   "flip": "no",
    "orn": "none",
    "align": "start"
   },
   "reviews": {
    "orn": "none",
-   "plane": "flat"
+   "align": "start"
   },
   "logos": {
-   "orn": "none",
-   "align": "start",
-   "plane": "flat"
+   "orn": "none"
   },
   "cta": {
    "flip": "no",
-   "orn": "none",
-   "align": "center",
+   "orn": "grid",
+   "align": "start",
    "plane": "flat"
   },
   "pageHero": {
-   "ratio": "auto",
+   "ratio": "tall",
    "orn": "none",
-   "plane": "layered"
+   "plane": "flat"
   },
   "footer": {
-   "orn": "none",
-   "align": "start",
-   "plane": "layered"
+   "orn": "grid",
+   "plane": "flat"
   },
   "motion": {
-   "reveal": "scale",
-   "pace": "even"
+   "reveal": "slide",
+   "pace": "brisk"
   }
  },
  "layout": {
   "hero": {
-   "variant": "arch",
+   "variant": "stack",
    "params": {
-    "flip": "no",
-    "orn": "line",
-    "plane": "layered"
+    "ratio": "auto",
+    "orn": "none",
+    "align": "start",
+    "plane": "flat"
    }
   },
   "about": {
@@ -139,38 +140,41 @@
    "params": {
     "flip": "no",
     "ratio": "auto",
-    "orn": "line"
+    "orn": "grid"
    }
   },
   "services": {
-   "variant": "cards",
+   "variant": "tiles",
    "params": {
-    "orn": "line",
+    "ratio": "auto",
+    "orn": "none",
     "align": "start",
-    "plane": "layered"
+    "plane": "flat"
    }
   },
   "highlights": {
-   "variant": "ribbon",
+   "variant": "photo",
    "params": {
+    "flip": "no",
+    "ratio": "auto",
     "orn": "none",
-    "align": "center",
     "plane": "flat"
    }
   },
   "projects": {
-   "variant": "mosaic",
+   "variant": "feature",
    "params": {
+    "flip": "no",
+    "ratio": "auto",
     "orn": "none",
-    "align": "start",
-    "plane": "flat"
+    "plane": "layered"
    }
   },
   "stats": {
    "variant": "ticker",
    "params": {
     "flip": "no",
-    "orn": "none"
+    "orn": "grid"
    }
   },
   "process": null,
@@ -180,34 +184,33 @@
    "variant": "card",
    "params": {
     "flip": "no",
-    "orn": "none",
-    "align": "center",
+    "orn": "grid",
+    "align": "start",
     "plane": "flat"
    }
   },
   "pageHero": {
    "variant": "centered",
    "params": {
-    "ratio": "auto",
+    "ratio": "tall",
     "orn": "none",
-    "plane": "layered"
+    "plane": "flat"
    }
   },
   "footer": {
-   "variant": "panel",
+   "variant": "centered",
    "params": {
-    "orn": "none",
-    "align": "start",
-    "plane": "layered"
+    "orn": "grid",
+    "plane": "flat"
    }
   },
   "motion": {
    "variant": "drift",
    "params": {
-    "reveal": "scale",
-    "pace": "even"
+    "reveal": "slide",
+    "pace": "brisk"
    }
   }
  },
- "note": " (chosen by openai/gpt-oss-120b; brand colours #08f0f0, #836b55, #dfd4c9)"
+ "note": "A light, airy layout with soft pill shapes, glass cards and drift motion highlights Vemanachary's premium, timeless interiors while staying true to their teal accent and own Saira Condensed typography. (chosen by openai/gpt-oss-120b; brand colours #08f0f0, #836b55, #dfd4c9)"
 }
