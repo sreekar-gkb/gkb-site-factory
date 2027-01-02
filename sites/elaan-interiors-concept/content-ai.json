@@ -24,12 +24,12 @@
    "round": 1,
    "model": "gemini-3.8-flash",
    "problems": [
-    "section hero.sub shortened from 292 to 60 characters; the rest opens the intro: point to the right blocks, or leave the section out"
+    "section hero.sub shortened from 266 to 173 characters; the rest opens the intro: point to the right blocks, or leave the section out"
    ],
    "unused": 30,
    "bigUnused": 3,
    "dropped": [
-    "hero.sub shortened from 292 to 60 characters; the rest opens the intro"
+    "hero.sub shortened from 266 to 173 characters; the rest opens the intro"
    ]
   },
   {
@@ -43,7 +43,7 @@
  ],
  "result": {
   "dropped": [],
-  "photos": "90/109",
+  "photos": "98/109",
   "sections": [
    "hero",
    "intro",
@@ -53,6 +53,7 @@
    "stats",
    "aboutPage",
    "careers",
+   "gallery",
    "blog",
    "contact"
   ],
@@ -61,7 +62,7 @@
    "/ (home)",
    "/about-us (about + more)",
    "/best-premium-interior-designers-in-hyderabad (page)",
-   "/luxury-interior-designers-in-hyderabad (page)",
+   "/luxury-interior-designers-in-hyderabad (gallery + more)",
    "/job-openings (careers + more)",
    "/blogs (blog + more)",
    "/contact-us (contact)",

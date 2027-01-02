@@ -4538,5 +4538,188 @@
    }
   },
   "built": "2027-01-01"
+ },
+ {
+  "project": "sakae-studio-pvt-ltd-concept",
+  "slug": "113-sakae-studio-pvt-ltd",
+  "name": "sakae studio pvt ltd",
+  "url": "https://sakae-studio-pvt-ltd-concept.pages.dev",
+  "fontPair": "own-cormorant-garamond-inter",
+  "ground": "green",
+  "accent": "#604830",
+  "mode": "dark",
+  "shape": "arch",
+  "cards": "glass",
+  "buttons": "pill",
+  "heads": "caps",
+  "eyebrow": "none",
+  "texture": "grain",
+  "rhythm": "band-first",
+  "recipe": {
+   "hero": "split",
+   "about": "statement",
+   "services": "cards",
+   "highlights": "cards",
+   "projects": "grid",
+   "stats": "cards",
+   "process": "cards",
+   "reviews": "spotlight",
+   "logos": "cards",
+   "cta": "card",
+   "pageHero": "centered",
+   "footer": "panel"
+  },
+  "motion": "drift",
+  "params": {
+   "hero": {
+    "flip": "no",
+    "ratio": "auto",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "about": {
+    "orn": "line",
+    "plane": "layered"
+   },
+   "services": {
+    "orn": "line",
+    "align": "center",
+    "plane": "layered"
+   },
+   "highlights": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "projects": {
+    "ratio": "tall",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "stats": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "process": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "reviews": {
+    "orn": "grid",
+    "align": "center"
+   },
+   "logos": {
+    "orn": "none",
+    "align": "center",
+    "plane": "flat"
+   },
+   "cta": {
+    "flip": "no",
+    "orn": "line",
+    "align": "center",
+    "plane": "flat"
+   },
+   "pageHero": {
+    "ratio": "tall",
+    "orn": "none",
+    "plane": "flat"
+   },
+   "footer": {
+    "orn": "line",
+    "align": "center",
+    "plane": "flat"
+   },
+   "motion": {
+    "reveal": "slide",
+    "pace": "brisk"
+   }
+  },
+  "layout": {
+   "hero": {
+    "variant": "split",
+    "params": {
+     "flip": "no",
+     "ratio": "auto",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "about": {
+    "variant": "statement",
+    "params": {
+     "orn": "line",
+     "plane": "layered"
+    }
+   },
+   "services": {
+    "variant": "cards",
+    "params": {
+     "orn": "line",
+     "align": "center",
+     "plane": "layered"
+    }
+   },
+   "highlights": {
+    "variant": "cards",
+    "params": {
+     "orn": "none",
+     "align": "center",
+     "plane": "flat"
+    }
+   },
+   "projects": {
+    "variant": "grid",
+    "params": {
+     "ratio": "tall",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "stats": null,
+   "process": null,
+   "reviews": {
+    "variant": "spotlight",
+    "params": {
+     "orn": "grid",
+     "align": "center"
+    }
+   },
+   "logos": null,
+   "cta": {
+    "variant": "card",
+    "params": {
+     "flip": "no",
+     "orn": "line",
+     "align": "center",
+     "plane": "flat"
+    }
+   },
+   "pageHero": {
+    "variant": "centered",
+    "params": {
+     "ratio": "tall",
+     "orn": "none",
+     "plane": "flat"
+    }
+   },
+   "footer": {
+    "variant": "panel",
+    "params": {
+     "orn": "line",
+     "align": "center",
+     "plane": "flat"
+    }
+   },
+   "motion": {
+    "variant": "drift",
+    "params": {
+     "reveal": "slide",
+     "pace": "brisk"
+    }
+   }
+  },
+  "built": "2027-01-02"
  }
 ]

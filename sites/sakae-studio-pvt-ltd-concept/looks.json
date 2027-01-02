@@ -4,41 +4,41 @@
   "structure": 0.93,
   "colour": 0.96
  },
- "compared": 15,
+ "compared": 25,
  "closest": [
   {
-   "site": "rainbow-home-renovation-concept",
+   "site": "na-interior-studio-llp-concept",
    "desktop": {
-    "structure": 0.883,
-    "colour": 0.889
+    "structure": 0.908,
+    "colour": 0.89
    },
    "phone": {
-    "structure": 0.933,
+    "structure": 0.881,
     "colour": 0.887
    },
    "tooAlike": false
   },
   {
-   "site": "vamshi-interiors-concept",
+   "site": "sn-space-studio-concept",
    "desktop": {
-    "structure": 0.872,
-    "colour": 0.875
+    "structure": 0.913,
+    "colour": 0.85
    },
    "phone": {
-    "structure": 0.786,
-    "colour": 0.781
+    "structure": 0.885,
+    "colour": 0.885
    },
    "tooAlike": false
   },
   {
-   "site": "home-swarga-concept",
+   "site": "vicky-infra-design-studio-concept",
    "desktop": {
-    "structure": 0.842,
-    "colour": 0.865
+    "structure": 0.905,
+    "colour": 0.855
    },
    "phone": {
-    "structure": 0.869,
-    "colour": 0.796
+    "structure": 0.912,
+    "colour": 0.868
    },
    "tooAlike": false
   }

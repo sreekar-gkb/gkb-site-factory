@@ -1,23 +1,19 @@
 {
  "passed": true,
- "at": "2026-12-18T00:48:03.737Z",
+ "at": "2027-01-02T05:29:54.062Z",
  "lighthouse": {
-  "perf": 92,
+  "perf": 99,
   "a11y": 100,
   "bp": 100,
-  "lcp_s": 3.1,
+  "lcp_s": 1.9,
   "cls": 0,
-  "tbt_ms": 32,
-  "weight_kb": 526,
-  "runs": [
-   92,
-   92,
-   93
-  ]
+  "tbt_ms": 38,
+  "weight_kb": 254,
+  "url": "https://sakae-studio-pvt-ltd-concept.pages.dev"
  },
  "results": [
   {
-   "check": "all 5 pages load",
+   "check": "all 8 pages load",
    "pass": true,
    "details": ""
   },
@@ -27,19 +23,19 @@
    "details": ""
   },
   {
-   "check": "all 19 photos appear and load",
+   "check": "all 18 photos appear and load",
    "pass": true,
    "details": "missing 0 ; broken 0 "
   },
   {
-   "check": "all 141 text blocks and contact facts present",
+   "check": "all 336 text blocks and contact facts present",
    "pass": true,
    "details": ""
   },
   {
-   "check": "every page of their site has a page here (5 pages)",
+   "check": "every page of their site has a page here (8 pages)",
    "pass": true,
-   "details": "/, /start-project, /portfolio, /services, /blog"
+   "details": "/, /start-project, /portfolio, /services, /blog, /page-5, /portfolio-2, /services-2"
   },
   {
    "check": "no broken internal links",
@@ -84,12 +80,12 @@
   {
    "check": "home: LCP under 2.5 s on a throttled phone",
    "pass": true,
-   "details": "LCP 1.06 s, 446 KB loaded before scrolling (159 KB JS)"
+   "details": "LCP 1.38 s, 419 KB loaded before scrolling (159 KB JS)"
   },
   {
    "check": "llms.txt describes the business",
    "pass": true,
-   "details": "1439 chars"
+   "details": "1664 chars"
   },
   {
    "check": "every photo, frame and section has its content (phone and desktop, every page)",
@@ -112,7 +108,7 @@
    "details": ""
   },
   {
-   "check": "components work (lightbox, carousels, cards and links, forms)",
+   "check": "components work (filters, carousels, lightbox, cards and links, forms)",
    "pass": true,
    "details": ""
   },
@@ -129,7 +125,7 @@
   {
    "check": "every page on a phone: no layout shift, right-sized photos, light first load",
    "pass": true,
-   "details": "heaviest: /start-project 795 KB"
+   "details": "heaviest: /start-project 798 KB"
   },
   {
    "check": "no console or network errors",
@@ -139,12 +135,26 @@
   {
    "check": "smooth scrolling (home page, mouse wheel)",
    "pass": true,
-   "details": "394 frames, 95th percentile 16.8 ms, 0 over 50 ms"
+   "details": "330 frames, 95th percentile 16.8 ms, 0 over 50 ms"
   },
   {
    "check": "Lighthouse mobile: performance 80+, accessibility 90+",
    "pass": true,
-   "details": "{\"perf\":92,\"a11y\":100,\"bp\":100,\"lcp_s\":3.1,\"cls\":0,\"tbt_ms\":32,\"weight_kb\":526,\"runs\":[92,92,93]}"
+   "details": "{\"perf\":93,\"a11y\":100,\"bp\":100,\"lcp_s\":2.8,\"cls\":0,\"tbt_ms\":67,\"weight_kb\":460,\"runs\":[93,93,95]}"
   }
- ]
+ ],
+ "lighthouse_local": {
+  "perf": 93,
+  "a11y": 100,
+  "bp": 100,
+  "lcp_s": 2.8,
+  "cls": 0,
+  "tbt_ms": 67,
+  "weight_kb": 460,
+  "runs": [
+   93,
+   93,
+   95
+  ]
+ }
 }

@@ -5,13 +5,13 @@
   "raised": "#292624",
   "ink": "#f2ede9",
   "muted": "#afa8a1",
-  "accent": "#c09030",
+  "accent": "#a58a4f",
   "accentInk": "#141312",
-  "accentText": "#c09030",
+  "accentText": "#a88d51",
   "paper": "#f8f5f0",
   "paperInk": "#1c1917",
   "paperMuted": "#6a635e",
-  "paperAccent": "#7f5f20"
+  "paperAccent": "#756138"
  },
  "fonts": {
   "display": "Montserrat",
@@ -20,7 +20,7 @@
   "weight": 600
  },
  "motion": "drift",
- "radius": "sharp",
+ "radius": "round",
  "home": "practice",
  "pageImages": {
   "about": "m007",
@@ -37,24 +37,24 @@
  },
  "fontPair": "own-montserrat-poppins",
  "ground": "neutral",
- "brandAccent": "#c09030",
+ "brandAccent": "#a58a4f",
  "mode": "dark",
- "rhythm": "ground-first",
+ "rhythm": "band-first",
  "shape": "angled",
- "cards": "lifted",
+ "cards": "glass",
  "buttons": "pill",
  "heads": "caps",
- "eyebrow": "none",
+ "eyebrow": "line",
  "texture": "none",
  "recipe": {
-  "hero": "fullbleed",
-  "about": "stack",
+  "hero": "frame",
+  "about": "layers",
   "services": "cards",
   "highlights": "ribbon",
-  "projects": "mosaic",
-  "stats": "ticker",
-  "process": "zigzag",
-  "reviews": "carousel",
+  "projects": "collage",
+  "stats": "cards",
+  "process": "cards",
+  "reviews": "spotlight",
   "logos": "cards",
   "cta": "minimal",
   "pageHero": "centered",
@@ -62,40 +62,46 @@
  },
  "params": {
   "hero": {
-   "align": "center"
+   "flip": "no",
+   "orn": "grid",
+   "align": "start",
+   "plane": "flat"
   },
   "about": {
    "flip": "no",
+   "ratio": "auto",
    "orn": "none",
    "plane": "flat"
   },
   "services": {
-   "orn": "none",
+   "orn": "line",
    "align": "center",
    "plane": "flat"
   },
   "highlights": {
    "orn": "none",
    "align": "center",
-   "plane": "flat"
+   "plane": "layered"
   },
   "projects": {
+   "ratio": "auto",
+   "orn": "none",
+   "align": "start",
+   "plane": "layered"
+  },
+  "stats": {
+   "orn": "grid",
+   "align": "center",
+   "plane": "flat"
+  },
+  "process": {
    "orn": "none",
    "align": "center",
    "plane": "flat"
   },
-  "stats": {
-   "flip": "no",
-   "orn": "none"
-  },
-  "process": {
-   "flip": "no",
-   "orn": "none",
-   "plane": "flat"
-  },
   "reviews": {
    "orn": "none",
-   "plane": "flat"
+   "align": "center"
   },
   "logos": {
    "orn": "none",
@@ -103,35 +109,39 @@
    "plane": "flat"
   },
   "cta": {
-   "orn": "line",
+   "orn": "ring",
    "align": "center"
   },
   "pageHero": {
-   "ratio": "auto",
+   "ratio": "tall",
    "orn": "none",
-   "plane": "layered"
+   "plane": "flat"
   },
   "footer": {
-   "orn": "none",
+   "orn": "line",
    "align": "center",
    "plane": "layered"
   },
   "motion": {
-   "reveal": "fade",
+   "reveal": "slide",
    "pace": "brisk"
   }
  },
  "layout": {
   "hero": {
-   "variant": "fullbleed",
+   "variant": "frame",
    "params": {
-    "align": "center"
+    "flip": "no",
+    "orn": "grid",
+    "align": "start",
+    "plane": "flat"
    }
   },
   "about": {
-   "variant": "stack",
+   "variant": "layers",
    "params": {
     "flip": "no",
+    "ratio": "auto",
     "orn": "none",
     "plane": "flat"
    }
@@ -139,7 +149,7 @@
   "services": {
    "variant": "cards",
    "params": {
-    "orn": "none",
+    "orn": "line",
     "align": "center",
     "plane": "flat"
    }
@@ -149,22 +159,24 @@
    "params": {
     "orn": "none",
     "align": "center",
-    "plane": "flat"
+    "plane": "layered"
    }
   },
   "projects": {
-   "variant": "mosaic",
+   "variant": "collage",
    "params": {
+    "ratio": "auto",
     "orn": "none",
-    "align": "center",
-    "plane": "flat"
+    "align": "start",
+    "plane": "layered"
    }
   },
   "stats": {
-   "variant": "ticker",
+   "variant": "cards",
    "params": {
-    "flip": "no",
-    "orn": "none"
+    "orn": "grid",
+    "align": "center",
+    "plane": "flat"
    }
   },
   "process": null,
@@ -173,22 +185,22 @@
   "cta": {
    "variant": "minimal",
    "params": {
-    "orn": "line",
+    "orn": "ring",
     "align": "center"
    }
   },
   "pageHero": {
    "variant": "centered",
    "params": {
-    "ratio": "auto",
+    "ratio": "tall",
     "orn": "none",
-    "plane": "layered"
+    "plane": "flat"
    }
   },
   "footer": {
    "variant": "panel",
    "params": {
-    "orn": "none",
+    "orn": "line",
     "align": "center",
     "plane": "layered"
    }
@@ -196,10 +208,10 @@
   "motion": {
    "variant": "drift",
    "params": {
-    "reveal": "fade",
+    "reveal": "slide",
     "pace": "brisk"
    }
   }
  },
- "note": "A dark, charcoal‑grounded layout with angled geometry and premium pill buttons highlights Elaan Interiors’ 25‑year legacy while feeling modern and luxurious. (chosen by openai/gpt-oss-120b; brand colours #184830, #486030, #c0a860, #e7ac2c)"
+ "note": "A dark, green‑grounded palette with premium glass cards and rounded pill buttons highlights Elaan Interiors’ sophisticated, interdisciplinary legacy while staying distinct from competitor layouts. (chosen by openai/gpt-oss-120b; brand colours #184830, #486030, #c0a860, #e7ac2c)"
 }

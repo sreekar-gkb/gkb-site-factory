@@ -1,34 +1,37 @@
 {
- "source": "gemini-3.8-flash",
- "hero": "m001",
- "intro": "m021",
+ "source": "@cf/meta/llama-4-scout-17b-16e-instruct",
+ "hero": "m007",
+ "intro": "m011",
  "featured": [
-  "m003",
-  "m004",
-  "m011",
+  "m002",
+  "m006",
+  "m008",
+  "m009",
+  "m010",
   "m022",
-  "m023",
-  "m025",
-  "m026",
-  "m027"
+  "m026"
  ],
  "logos": [
-  "m015"
+  "m013",
+  "m014",
+  "m015",
+  "m020",
+  "m029",
+  "m030"
  ],
  "people": [
-  "m016",
+  "m017",
   "m029",
   "m030"
  ],
  "decorative": [
-  "m002",
-  "m013",
-  "m014",
-  "m017",
-  "m018",
-  "m019",
-  "m020",
+  "m012",
+  "m021",
+  "m023",
+  "m024",
+  "m025",
+  "m027",
   "m028"
  ],
- "notes": "Features high-quality, professional 3D architectural renders and interior concepts alongside technical plan sheets."
+ "notes": "Most photos are clear and sharp, but some have low resolution or text overlays."
 }

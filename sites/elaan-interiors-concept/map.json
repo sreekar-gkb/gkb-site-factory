@@ -1,17 +1,6 @@
 {
  "decorative": [
-  "m052",
-  "m023",
-  "m024",
-  "m025",
-  "m026",
-  "m053",
-  "m054",
-  "m056",
-  "m057",
-  "m058",
-  "m059",
-  "m060"
+  "m052"
  ],
  "business": {
   "phones": [
@@ -34,6 +23,10 @@
    "/",
    5
   ],
+  "sub": [
+   "/",
+   111
+  ],
   "image": "m008",
   "ctas": [
    "Call Now",
@@ -43,7 +36,7 @@
  "stats": {
   "items": [
    [
-    "25",
+    "25+",
     "Years of Legacy"
    ],
    [
@@ -69,10 +62,6 @@
    ],
    [
     "/",
-    7
-   ],
-   [
-    "/",
     8
    ],
    [
@@ -80,7 +69,7 @@
     9
    ]
   ],
-  "image": "m008",
+  "image": "m006",
   "link": "Read more"
  },
  "services": {
@@ -97,7 +86,8 @@
     "text": [
      "/2023/11/14/luxury-interior-designing-company-in-hyderabad",
      8
-    ]
+    ],
+    "image": "m082"
    },
    {
     "title": [
@@ -105,9 +95,10 @@
      3
     ],
     "text": [
-     "/2022/06/30/residential-interior-designers-in-hyderabad",
-     1
-    ]
+     "/2023/11/14/luxury-interior-designing-company-in-hyderabad",
+     18
+    ],
+    "image": "m062"
    },
    {
     "title": [
@@ -115,9 +106,10 @@
      4
     ],
     "text": [
-     "/luxury-interior-designers-in-hyderabad",
-     12
-    ]
+     "/2023/11/14/luxury-interior-designing-company-in-hyderabad",
+     7
+    ],
+    "image": "m088"
    }
   ]
  },
@@ -218,12 +210,56 @@
      [
       "/about-us",
       20
+     ],
+     [
+      "/",
+      7
      ]
     ]
    }
   ],
   "images": [
    "m055"
+  ]
+ },
+ "gallery": {
+  "groups": [
+   {
+    "title": [
+     "/luxury-interior-designers-in-hyderabad",
+     2
+    ],
+    "images": [
+     [
+      "/luxury-interior-designers-in-hyderabad",
+      4
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/luxury-interior-designers-in-hyderabad",
+     7
+    ],
+    "images": [
+     [
+      "/luxury-interior-designers-in-hyderabad",
+      9
+     ]
+    ]
+   },
+   {
+    "title": [
+     "/luxury-interior-designers-in-hyderabad",
+     11
+    ],
+    "images": [
+     [
+      "/luxury-interior-designers-in-hyderabad",
+      13
+     ]
+    ]
+   }
   ]
  },
  "careers": {
@@ -274,6 +310,28 @@
      "/blogs",
      19
     ]
+   ],
+   [
+    "m031",
+    [
+     "/blogs",
+     22
+    ],
+    [
+     "/blogs",
+     24
+    ]
+   ],
+   [
+    "m032",
+    [
+     "/blogs",
+     27
+    ],
+    [
+     "/blogs",
+     28
+    ]
    ]
   ]
  },
@@ -289,10 +347,11 @@
  },
  "labels": {
   "about": "About Us",
-  "services": "Services",
+  "services": "Our Services",
+  "gallery": "Portfolio",
   "careers": "Jobs",
   "blog": "Blogs",
-  "contact": "Contact Us"
+  "contact": "Reach Us"
  },
  "footer": {
   "about": [
